@@ -1,0 +1,54 @@
+name: Refresh
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+    inputs:
+      shard:
+        description: "Shard to refresh: auto, all, or a number from 0 to 6"
+        default: auto
+      only:
+        description: "Comma-separated owner/repo lists to refresh instead of a shard"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh lists
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+          cache: false
+
+      - name: Install awelist
+        run: |
+          go install "github.com/0xmzn/awelist/cmd/awelist@$(tr -d '[:space:]' < awelist.version)"
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+
+      - name: Check out data branch
+        run: ./scripts/checkout-data.sh data
+
+      - name: Refresh lists
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHARD: ${{ inputs.shard || 'auto' }}
+          ONLY: ${{ inputs.only }}
+        run: ./scripts/refresh.sh
+
+      - name: Publish data branch
+        env:
+          MESSAGE: "data: refresh (run ${{ github.run_number }}, shard ${{ inputs.shard || 'auto' }})"
+        run: ./scripts/publish.sh data
