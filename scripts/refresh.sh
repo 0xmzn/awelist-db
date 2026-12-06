@@ -126,13 +126,19 @@ write_index() {
 		"${files[@]}" >"$data_dir/index.json"
 }
 
+graphql_remaining() {
+	gh api rate_limit --jq '"\(.resources.graphql.remaining)/\(.resources.graphql.limit), resets \(.resources.graphql.reset | todate)"' 2>/dev/null || echo unknown
+}
+
 write_summary() {
-	local processed=$1 failed=$2
+	local processed=$1 failed=$2 budget_start=$3 budget_end=$4
 	[[ -n ${GITHUB_STEP_SUMMARY:-} ]] || return 0
 	{
 		echo "## awelist-db refresh"
 		echo
 		echo "Shard: \`$shard\` of $shards · lists processed: $processed · failed: $failed · awelist \`${awelist_version:0:12}\`"
+		echo
+		echo "GraphQL budget: $budget_start → $budget_end"
 		echo
 		echo "| List | Status | Links | OK | Not found | Unsupported |"
 		echo "|---|---|---|---|---|---|"
@@ -156,15 +162,18 @@ main() {
 	mkdir -p "$data_dir/lists"
 	log "refreshing ${#selected[@]} lists (shard $shard of $shards, awelist ${awelist_version:0:12})"
 
-	local repo failed=0
+	local repo failed=0 budget_start budget_end
+	budget_start=$(graphql_remaining)
+	log "graphql budget: $budget_start"
 	for repo in "${selected[@]}"; do
 		refresh_list "$repo" || failed=$((failed + 1))
 	done
 
+	budget_end=$(graphql_remaining)
 	prune_removed
 	write_index
-	write_summary "${#selected[@]}" "$failed"
-	log "done: ${#selected[@]} lists, $failed failed"
+	write_summary "${#selected[@]}" "$failed" "$budget_start" "$budget_end"
+	log "done: ${#selected[@]} lists, $failed failed, graphql budget $budget_start -> $budget_end"
 
 	if ((${#selected[@]} > 0 && failed == ${#selected[@]})); then
 		log "every list failed, treating the run as broken"
