@@ -1,0 +1,269 @@
+- title: Official Resources
+  links:
+  - title: GitHub Repository
+    description: ""
+    url: https://github.com/backstage/backstage
+  - title: Documentation
+    description: ""
+    url: https://backstage.io/docs/
+  - title: Blog
+    description: ""
+    url: https://backstage.io/blog/
+  - title: Demo
+    description: ""
+    url: https://demo.backstage.io/
+  - title: Plugin Directory
+    description: Discover official and community plugins in one place.
+    url: https://backstage.io/plugins/
+- title: Plugins
+  description: A collection of awesome Backstage plugins to enhance your platform's capabilities.
+  subcategories:
+  - title: Core Plugins
+    links:
+    - title: Catalog
+      description: Provides an inventory of all components in your ecosystem.
+      url: https://github.com/backstage/backstage/tree/master/plugins/catalog
+    - title: TechDocs
+      description: Manage and display technical documentation for your components.
+      url: https://github.com/backstage/backstage/tree/master/plugins/techdocs
+    - title: Scaffolder
+      description: Create new components using templates.
+      url: https://github.com/backstage/backstage/tree/master/plugins/scaffolder
+    - title: Cost Insights
+      description: Gain insights into your cloud costs.
+      url: https://github.com/backstage/community-plugins/tree/main/workspaces/cost-insights/plugins/cost-insights
+  - title: Community Plugins
+    links:
+    - title: Community Plugins
+      description: Where Backstage maintains the list of community plugins available.
+      url: https://github.com/backstage/community-plugins
+    - title: GitHub Actions
+      description: Monitor your GitHub Actions workflows.
+      url: https://roadie.io/backstage/plugins/github-actions/
+    - title: Jenkins
+      description: Integrate Jenkins for CI/CD.
+      url: https://roadie.io/backstage/plugins/jenkins/
+    - title: SonarQube
+      description: Analyze and monitor code quality with SonarQube.
+      url: https://roadie.io/backstage/plugins/sonarqube/
+    - title: CircleCI
+      description: Monitor your CircleCI builds.
+      url: https://roadie.io/backstage/plugins/circle-ci/
+    - title: Prometheus
+      description: Monitor application performance using Prometheus.
+      url: https://roadie.io/backstage/plugins/prometheus/
+    - title: Qeta
+      description: Stack Overflow-inspired Q&A and knowledge sharing plugin for questions, answers, articles, collections, and AI-assisted collaboration.
+      url: https://github.com/drodil/backstage-plugin-qeta
+    - title: Bazaar
+      description: Discover and collaborate on internal projects within your organization.
+      url: https://github.com/backstage/community-plugins/tree/main/workspaces/bazaar/plugins/bazaar
+    - title: backstage-aws-cloudformation-plugin
+      description: Manage AWS CloudFormation stacks.
+      url: https://github.com/purple-technology/backstage-aws-cloudformation-plugin
+    - title: aws-lambda
+      description: Manage and monitor your AWS Lambda functions.
+      url: https://roadie.io/backstage/plugins/aws-lambda/
+    - title: AiKA
+      description: AI-powered assistant for context-aware answers from your internal docs and APIs.
+      url: https://backstage.spotify.com/discover/blog/aika-data-plugins-coming-to-portal/
+    - title: RAG AI Plugin
+      description: Adds retrieval-augmented generation using LLMs for your internal knowledge.
+      url: https://www.opslevel.com/resources/top-10-backstage-plugins-for-2025
+    - title: Announcements Plugin
+      description: Create and manage internal announcements directly in Backstage.
+      url: https://www.npmjs.com/package/@backstage-community/plugin-announcements
+    - title: Git Release Manager
+      description: Automate GitHub release workflows from within Backstage.
+      url: https://backstage.spotify.com/partners/spotify/plugin/git-release-manager/
+    - title: Port Plugin
+      description: Sync data from across your stack into scorecards and dashboards.
+      url: https://www.port.io/blog/top-5-backstage-plugins
+    - title: Env0 Plugin
+      description: Manage Infrastructure as Code (IaC) workflows and self-service provisioning.
+      url: https://www.env0.com/blog/new-backstage-plugin-manage-and-deploy-iac-from-your-internal-developer-portal
+    - title: Tech Insights Scorecards
+      description: Automate service maturity scorecards with centralized checks across your catalog.
+      url: https://roadie.io/backstage/plugins/tech-insights/
+    - title: Toolbox
+      description: Add a toolbox page with built-in and custom developer utilities directly inside Backstage.
+      url: https://github.com/drodil/backstage-plugin-toolbox
+    - title: Scaffolder Yeoman Module
+      description: Extend golden paths with Yeoman blueprints and new template actions like GitHub Issues or Terraform Cloud.
+      url: https://www.npmjs.com/package/@backstage/plugin-scaffolder-backend-module-yeoman
+    - title: Microsoft Graph Catalog Module
+      description: Synchronize Azure AD users and groups as Backstage entities.
+      url: https://www.npmjs.com/package/@backstage/plugin-catalog-backend-module-msgraph
+    - title: Azure DevOps Catalog Modules
+      description: Bring Azure Repos, Boards, and Pipelines metadata into the catalog backend.
+      url: https://www.npmjs.com/package/@backstage/plugin-catalog-backend-module-azure
+    - title: Search Backend Modules
+      description: Unlock faster, filtered search with Elasticsearch or Lunr-powered hybrid indexing.
+      url: https://www.npmjs.com/package/@backstage/plugin-search-backend-module-elasticsearch
+    - title: New Relic
+      description: Jump straight from service catalog entries to New Relic dashboards.
+      url: https://www.npmjs.com/package/@backstage-community/plugin-newrelic
+    - title: Apiiro
+      description: Surface Apiiro application risk context directly in Backstage entities.
+      url: https://github.com/backstage/community-plugins/blob/main/workspaces/apiiro/plugins/apiiro/README.md
+    - title: Wiz Security
+      description: Display Wiz cloud risk scores alongside scorecards to prioritize remediation.
+      url: https://github.com/wiz-sec-public/backstage-plugin-wiz
+    - title: Firefly
+      description: Bring cloud asset visibility, IaC coverage, and drift detection into the catalog.
+      url: https://www.firefly.ai/blog/introducing-fireflys-backstage-plugin-cloud-visibility-meets-developer-portals
+    - title: DevLake DORA
+      description: Community backend module surfacing DORA metrics from Apache DevLake.
+      url: https://roadie.io/backstage-weekly/128-backstagecon-recordings-devlake-plugin-new-releases/
+- title: Tutorials and Guides
+  links:
+  - title: Backstage Learn
+    description: ""
+    url: https://backstage.spotify.com/learn/
+  - title: Spotify Plugins Release Notes
+    description: Track updates to Soundcheck, Insights, RBAC, and other Spotify plugins.
+    url: https://backstage.spotify.com/release-notes/
+  - title: Getting Started with Backstage
+    description: ""
+    url: https://backstage.io/docs/getting-started/
+  - title: Creating a Plugin
+    description: ""
+    url: https://backstage.io/docs/plugins/create-a-plugin
+  - title: Integrating with Existing Infrastructure
+    description: ""
+    url: https://backstage.io/docs/integrations/
+  - title: Customizing the UI
+    description: ""
+    url: https://backstage.io/docs/getting-started/app-custom-theme/
+  - title: Module Federation
+    description: Compose frontend capabilities across app boundaries with dynamic module loading.
+    url: https://backstage.io/docs/frontend-system/building-apps/module-federation
+  - title: Plugin Directory Audit
+    description: Validate plugin metadata and readiness for directory publishing.
+    url: https://backstage.io/docs/next/plugins/plugin-directory-audit
+- title: Tools and Integrations
+  links:
+  - title: Portal
+    description: A no-code IDP based on Backstage and maintained by Spotify.
+    url: https://backstage.spotify.com/docs/portal/
+  - title: Backstage CLI
+    description: ""
+    url: https://backstage.io/docs/local-dev/cli-overview
+  - title: Upgrade Helper
+    description: Compare versions and plan dependency updates for Backstage upgrades.
+    url: https://backstage.github.io/upgrade-helper/?to=1.54.0
+  - title: Docker
+    description: Run Backstage in Docker containers.
+    url: https://github.com/backstage/backstage/blob/master/contrib/docker/
+  - title: Kubernetes
+    description: Deploy Backstage on Kubernetes.
+    url: https://github.com/backstage/backstage/blob/master/contrib/kubernetes/
+  - title: Backstage Helm Chart
+    description: Helm chart for deploying Backstage on Kubernetes.
+    url: https://github.com/backstage/charts
+  - title: Backstage ArgoCD Integration
+    description: Present ArgoCD's GitOps workflows in Backstage.
+    url: https://roadie.io/backstage/plugins/argo-cd/
+  - title: Kratix with Backstage
+    description: Integrate Kratix Platform Engineering Framework with Backstage to easily deploy promises.
+    url: https://docs.kratix.io/main/learn-more/how-kratix-complements/backstage
+  - title: Crossplane with Backstage
+    description: Guide on integrating Crossplane with Backstage.
+    url: https://www.youtube.com/watch?v=d2L6PWGfhXI
+- title: Community and Contributions
+  links:
+  - title: Backstage Community
+    description: Join the Backstage community to ask questions and share your knowledge.
+    url: https://github.com/backstage/community
+  - title: Good First Issues
+    description: Contribute to the project by tackling "Good First Issues" on GitHub.
+    url: https://github.com/backstage/backstage/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+  - title: Discord
+    description: Join the Backstage Discord server to connect with other developers and get live support.
+    url: https://discord.com/invite/MUpMjP2
+  - title: Get a Jump on ContribFest
+    description: Learn how to participate in the latest contribution event cycle.
+    url: https://backstage.io/blog/2026/02/25/get-a-jump-on-contribfest
+  - title: ContribFest App
+    description: Browse contribution opportunities and project tracks for ContribFest.
+    url: https://contribfest.backstage.io/
+  - title: Backstage Weekly
+    description: Weekly newsletter tracking releases, plugins, and community news.
+    url: https://roadie.io/backstage-weekly/
+- title: Articles and Presentations
+  subcategories:
+  - title: Videos
+    links:
+    - title: Introduction to Backstage
+      description: A video introduction to Backstage by Spotify.
+      url: https://www.youtube.com/watch?v=1XtJ5FAOjPk
+    - title: Creating a Plugin for Backstage
+      description: Learn how to create a plugin for Backstage.
+      url: https://www.youtube.com/watch?v=lLLw3tcBwWw
+    - title: BackstageCon 2026 Amsterdam playlist
+      description: Recorded talks from the Amsterdam conference.
+      url: https://www.youtube.com/watch?v=93M6jStFEf4&list=PL8iP9yIjU0Q0eZv3LncHLG3g5itFec995
+    - title: BackstageCon 2025 Atlanta playlist
+      description: Recorded talks from the Atlanta conference.
+      url: https://www.youtube.com/watch?v=vcMzVi92n-w&list=PL8iP9yIjU0Q33vpSaBlAvIhgDb-9smXUU
+  - title: Blog Posts
+    links:
+    - title: How Spotify Builds Infrastructure with Backstage
+      description: A blog post by Spotify on their experience with Backstage.
+      url: https://engineering.atspotify.com/2020/03/17/what-the-heck-is-backstage-anyway/
+    - title: "Backstage Wrapped 2025: Celebrating a mature framework with modern foundations"
+      description: Annual retrospective on Backstage growth, platform maturity, and highlights.
+      url: https://backstage.io/blog/2025/12/30/backstage-wrapped-2025
+    - title: BackstageCon + KubeCon NA 2025 Highlights
+      description: Recap of recent platform updates and community demos from Atlanta.
+      url: https://backstage.io/blog/2025/11/25/backstagecon-kubecon-25-atlanta
+    - title: BackstageCon + KubeCon EU 2026 Amsterdam
+      description: Schedule, CFP, and maintainer sessions for the Amsterdam event.
+      url: https://backstage.io/blog/2026/04/20/backstagecon-kubecon-26-amsterdam
+    - title: Backstage in Production Becomes a Platform Operating System
+      description: What changes when your portal grows into the primary interface for onboarding, templates, and permissions.
+      url: https://drodil.medium.com/backstage-in-production-becomes-a-platform-operating-system-f1ecd0b6fb7b
+    - title: "Backstage Meets AI: The MCP Integration"
+      description: Expose the catalog and scaffolder actions to AI clients through MCP tools.
+      url: https://drodil.medium.com/backstage-meets-ai-the-mcp-integration-ba3c67e41e05
+    - title: "Backstage TechDocs: Turning Documentation from Obligation to Culture"
+      description: Making TechDocs a maintained and trusted part of the developer experience.
+      url: https://drodil.medium.com/backstage-techdocs-turning-documentation-from-obligation-to-culture-38464c53c266
+    - title: Avoiding Pitfalls with Backstage Catalog
+      description: Common catalog modeling mistakes and how to avoid them.
+      url: https://drodil.medium.com/avoiding-pitfalls-with-backstage-catalog-209118cebaf2
+    - title: Backstage Does Not Need More Plugins, It Needs Better Gardens
+      description: Why a few well-maintained integrations beat a large plugin count.
+      url: https://drodil.medium.com/backstage-does-not-need-more-plugins-it-needs-better-gardens-3f9dfdc0d131
+    - title: Backstage v1.54.0 Release Notes
+      description: Latest stable minor release with platform updates and bug fixes ([v1.54.6](https://github.com/backstage/backstage/releases/tag/v1.54.6) latest patch).
+      url: https://backstage.io/docs/releases/v1.54.0/
+    - title: Backstage Security Audit 2024
+      description: Independent security audit results, findings, and remediation summary.
+      url: https://backstage.io/blog/2024/12/17/backstage-security-audit-2024/
+    - title: CVE-2024-26150 Security Notice
+      description: Scaffolder path traversal fix and recommended upgrades.
+      url: https://backstage.io/blog/2024/02/28/security-notice/
+    - title: Actions Registry + MCP Integration (v1.40.0)
+      description: Actions Registry services and MCP server integration notes.
+      url: https://backstage.io/docs/releases/v1.40.0
+    - title: MCP Actions Backend Plugin Docs
+      description: Expose Backstage actions as MCP tools for AI clients.
+      url: https://backstage.io/api/stable/modules/_backstage_plugin-mcp-actions-backend.html
+    - title: RFCs on GitHub
+      description: Track active proposals and community feedback.
+      url: https://github.com/backstage/backstage/labels/RFC
+- title: Related Projects
+  links:
+  - title: Lighthouse
+    description: Automate running Lighthouse for every commit and viewing the changes over time.
+    url: https://github.com/GoogleChrome/lighthouse-ci
+  - title: Roadie
+    description: Managed Backstage service for enterprises.
+    url: https://roadie.io/
+  - title: KubeStellar Console
+    description: Multi-cluster Kubernetes management portal complementary to Backstage; provides cluster health, GitOps, RBAC management and AI-assisted operations for platform engineering teams.
+    url: https://github.com/kubestellar/console
+  - title: OpenChoreo
+    description: CNCF Sandbox open-source internal developer platform for Kubernetes with a Backstage-powered developer portal, CI/CD, GitOps, and observability built in.
+    url: https://openchoreo.dev/

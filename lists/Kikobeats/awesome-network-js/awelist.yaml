@@ -1,0 +1,180 @@
+- title: High level
+  links:
+  - title: airpaste
+    description: 1-1 network pipe that auto discovers other peers using mdns.
+    url: https://github.com/mafintosh/airpaste
+  - title: blecat
+    description: 1-1 pipe over bluetooth low energy.
+    url: https://github.com/mafintosh/blecat
+  - title: deejay
+    description: Music player that broadcasts to everyone on the same network.
+    url: https://github.com/mafintosh/deejay
+  - title: dhtkv
+    description: CLI for storing arbitrary key/value data in the bittorrent mainline DHT.
+    url: https://github.com/maxogden/dhtkv
+  - title: gun
+    description: A realtime, decentralized, offline-first, graph database engine.
+    url: https://github.com/amark/gun
+  - title: hyperpipe
+    description: Distributed input/output pipe.
+    url: https://github.com/mafintosh/hyperpipe
+  - title: hypervision
+    description: P2P Television.
+    url: https://github.com/mafintosh/hypervision
+  - title: instant.io
+    description: Streaming file transfer over WebTorrent.
+    url: https://github.com/webtorrent/instant.io
+  - title: ipp-printer
+    description: Create a printer on your network.
+    url: https://github.com/watson/ipp-printer
+  - title: peercast
+    description: Like peerflix but for Chromecast.
+    url: https://github.com/mafintosh/peercast
+  - title: peerflix
+    description: Streaming torrent client.
+    url: https://github.com/mafintosh/peerflix
+  - title: peervisionary
+    description: Stream p2p content over your local network.
+    url: https://github.com/mafintosh/peervisionary
+  - title: peerwiki
+    description: browse all of wikipedia using bittorrent.
+    url: https://github.com/mafintosh/peerwiki
+  - title: screencat
+    description: WebRTC screensharing app.
+    url: https://github.com/maxogden/screencat
+  - title: signalhub
+    description: Simple signalling server that can be used to coordinate handshaking with webrtc or other fun stuff.
+    url: https://github.com/mafintosh/signalhub
+  - title: torrent-mount
+    description: Mount a torrent (or magnet link) as a filesystem in real time using torrent-stream and fuse.
+    url: https://github.com/mafintosh/torrent-mount
+  - title: webcat
+    description: pipe across the web using WebRTC.
+    url: https://github.com/mafintosh/webcat
+  - title: websocketd
+    description: Turn any program that uses stdin/stdout into a WebSocket server.
+    url: https://github.com/joewalnes/websocketd
+  - title: webtorrent
+    description: BitTorrent over WebRTC.
+    url: https://github.com/webtorrent/webtorrent
+  - title: wifi-triangulate
+    description: Finds your current position on planet earth using the wifi access point.
+    url: https://github.com/watson/wifi-triangulate
+- title: Modules
+  links:
+  - title: airplay-server
+    description: A low level AirPlay server.
+    url: https://github.com/watson/airplay-server
+  - title: chromecast-player
+    description: simple chromecast player.
+    url: https://github.com/xat/chromecast-player
+  - title: discovery-swarm
+    description: A network swarm that uses [discovery-channel](https://github.com/maxogden/discovery-channel) to find peers. Also check [webrtc-swarm](https://github.com/mafintosh/webrtc-swarm).
+    url: https://github.com/mafintosh/discovery-swarm
+  - title: dns-packet
+    description: Abstract-encoding compliant module for encoding / decoding DNS packets. Also see [dns-socket](https://github.com/mafintosh/dns-socket).
+    url: https://github.com/mafintosh/dns-packet
+  - title: etcdjs
+    description: Low level etcd v2 client written in Javascript with failover support.
+    url: https://github.com/mafintosh/etcdjs
+  - title: geocode-wifi
+    description: Get yours latitude/longitude based on your wifi access point.
+    url: https://github.com/watson/geocode-wifi
+  - title: hash-to-port
+    description: Hash a value to a valid port.
+    url: https://github.com/mafintosh/hash-to-port
+  - title: hyperdb
+    description: Distributed scalable database.
+    url: https://github.com/mafintosh/hyperdb
+  - title: ip-packet
+    description: Encode/decode raw ip packets.
+    url: https://github.com/mafintosh/ip-packet
+  - title: magnet-uri
+    description: Parse a magnet URI and return an object of keys/values.
+    url: https://github.com/webtorrent/magnet-uri
+  - title: mutex-server
+    description: Critical section controllers, like mutex and semaphore, in the network level.
+    url: https://github.com/samchon/mutex-server
+  - title: network-address
+    description: Get the local network address of your machine.
+    url: https://github.com/mafintosh/network-address
+  - title: network-simulator
+    description: Simulate a low-level computer network.
+    url: https://github.com/substack/network-simulator
+  - title: rtsp-stream
+    description: A transport agnostic RTSP serial multiplexer module for Node.
+    url: https://github.com/watson/rtsp-stream
+  - title: simple-peer
+    description: Simple WebRTC video/voice and data channels.
+    url: https://github.com/feross/simple-peer
+  - title: simple-websocket
+    description: Simple, EventEmitter API for WebSockets.
+    url: https://github.com/feross/simple-websocket
+  - title: torrent-discovery
+    description: Discover BitTorrent and WebTorrent peers.
+    url: https://github.com/webtorrent/torrent-discovery
+  - title: torrent-stream
+    description: The low level streaming torrent engine that peerflix uses.
+    url: https://github.com/mafintosh/torrent-stream
+  - title: udp-packet
+    description: Encode/decode raw udp packets.
+    url: https://github.com/substack/udp-packet
+  - title: rpc-websockets
+    description: JSON-RPC 2.0 implementation over WebSockets for Node.js and JavaScript.
+    url: https://github.com/elpheria/rpc-websockets
+- title: Protocols
+  links:
+  - title: airswarm
+    description: Network swarm that automagically discovers other peers on the network using multicast dns.
+    url: https://github.com/mafintosh/airswarm
+  - title: bittorrent-dht
+    description: BitTorrent DHT protocol implementation.
+    url: https://github.com/webtorrent/bittorrent-dht
+  - title: bittorrent-protocol
+    description: BitTorrent peer wire protocol implementation.
+    url: https://github.com/webtorrent/bittorrent-protocol
+  - title: bittorrent-tracker
+    description: BitTorrent tracker (client & server) implementation
+    url: https://github.com/webtorrent/bittorrent-tracker
+  - title: bonjour
+    description: A Bonjour/Zeroconf protocol implementation.
+    url: https://github.com/watson/bonjour
+  - title: castv2
+    description: An implementation of the Chromecast CASTV2 protocol.
+    url: https://github.com/thibauts/node-castv2
+  - title: dht-rpc
+    description: Make RPC calls over a [Kademlia](https://pdos.csail.mit.edu/~petar/papers/maymounkov-kademlia-lncs.pdf) based DHT.
+    url: https://github.com/mafintosh/dht-rpc
+  - title: dns-discovery
+    description: Discovery peers in a distributed system using regular dns and multicast dns.
+    url: https://github.com/mafintosh/dns-discovery
+  - title: hypercore
+    description: A p2p network for distributing and replicating static feeds of binary data.
+    url: https://github.com/mafintosh/hypercore
+  - title: ipfs
+    description: The InterPlanetary File System, a new peer-to-peer hypermedia protocol.
+    url: https://github.com/ipfs/js-ipfs-api
+  - title: k-bucket
+    description: Kademlia DHT K-bucket implementation as a binary tree.
+    url: https://github.com/tristanls/k-bucket
+  - title: k-rpc
+    description: Implementation of the k-rpc protocol used the BitTorrent DHT. Also see [k-rpc-socket](https://github.com/mafintosh/k-rpc-socket).
+    url: https://github.com/mafintosh/k-rpc
+  - title: mdns
+    description: mdns/zeroconf/bonjour service discovery.
+    url: https://github.com/agnat/node_mdns
+  - title: multicast-dns
+    description: Low level multicast-dns implementation.
+    url: https://github.com/mafintosh/multicast-dns
+  - title: peervision
+    description: Live p2p streaming protocol.
+    url: https://github.com/mafintosh/peervision
+  - title: polo
+    description: A zero configuration service discovery module.
+    url: https://github.com/mafintosh/polo
+  - title: rtsp-server
+    description: A low level module for creating RTSP servers.
+    url: https://github.com/watson/rtsp-server
+  - title: utp-native
+    description: micro transport protocol, a network protocol similar to tcp that runs on top of udp.
+    url: https://github.com/mafintosh/utp-native

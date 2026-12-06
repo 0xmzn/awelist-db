@@ -1,0 +1,651 @@
+- title: Libraries
+  description: List of useful AutoHotkey libraries. Library is code that has some reusable functionality that can be combined with your own code in order to create new functionality.
+  subcategories:
+  - title: Clipboard
+    links:
+    - title: WinClip
+      description: "by Deo - WinClip is a clipboard manipulation class extending AutoHotkey's clipboard capabilities including support for RTF, HTML and images. Forum thread: [link](https://autohotkey.com/board/topic/74670-class-winclip-direct-clipboard-manipulations/)."
+      url: https://github.com/TheArkive/WinClip_ahk2
+  - title: Console
+    links:
+    - title: AHKonsole
+      description: "by G33kdude - Class based AutoHotkey library for console support. This library enables you to create an object representing a console to interact with, as well as multiple console buffer objects to facilitate in double buffering. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=4955)."
+      url: https://github.com/G33kDude/Console
+    - title: LibCon
+      description: "by joedf - AutoHotkey Library For Console Support. This library enables you to write console applications and interact with other console instances. Basically, this library facilitates anything that has to do with writing and interacting with consoles. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=17)."
+      url: https://github.com/joedf/LibCon.ahk
+  - title: Data format
+    links:
+    - title: AHK_ctable
+      description: "by hoppfrosch - Library to handle strings in tabular format - Forum thread: [link](https://autohotkey.com/board/topic/61256-object-table/page-2#entry467816)."
+      url: https://github.com/hoppfrosch/AHK_cTable
+    - title: AutoHotkey-JSON
+      description: "by cocobelgica - JSON lib for AutoHotkey. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=627)."
+      url: https://github.com/cocobelgica/AutoHotkey-JSON
+    - title: CSV
+      description: "by trueski/kdoske - Library to work with CSV files and Listview functions. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=34853)."
+      url: https://github.com/hi5/CSV
+    - title: List manipulation functions
+      description: "by Laszlo - Function library to manipulate comma delimited lists. Forum thread: [link](https://autohotkey.com/board/topic/3020-list-manipulation-functions/)."
+      url: http://www.hars.us/SW/List.ahk
+    - title: ObjCSV
+      description: "by JnLlnd - Library to load/save CSV files to Objects and and Listview functions. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=41)."
+      url: https://github.com/JnLlnd/ObjCSV/
+    - title: ObjDump/ObjLoad
+      description: "by HotKeyIt - Serialize/deserialize object to/from variable/memory."
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=3573
+    - title: SerDes
+      description: "by cocobelgica - Serialize / de-serialize an AutoHotkey object structure. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=4212)."
+      url: https://github.com/cocobelgica/AutoHotkey-SerDes
+    - title: Table
+      description: "by VxE - Library to manipulate strings in tabular (TSV) format and Listview functions. Forum thread: [link](https://autohotkey.com/board/topic/61540-lib-string-based-table-manipulation-v028/)."
+      url: https://github.com/Jim-VxE/AHK-Lib-Table
+    - title: XA
+      description: "by trueski/hi5 - Serialize/deserialize array to/from XML. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=34849)."
+      url: https://github.com/hi5/XA
+  - title: Data Structures and Algorithms
+    links:
+    - title: Facade
+      description: "by Shambles - A Set of Functional Programming Libraries. - Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=59253)"
+      url: https://github.com/Shambles-Dev/AutoHotkey-Facade
+    - title: HashTable
+      description: "by Shambles - A Hash Table Implementation for AutoHotkey."
+      url: https://github.com/Shambles-Dev/AutoHotkey-HashTable
+    - title: LibCrypt
+      description: "by different authors - A collection of crypting and encoding functions."
+      url: https://github.com/ahkscript/LibCrypt.ahk
+    - title: Type_Checking
+      description: "by Shambles - Type Checking for AutoHotkey - Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=59857)"
+      url: https://github.com/Shambles-Dev/AutoHotkey-Type_Checking
+  - title: Database
+    links:
+    - title: AHKDb
+      description: "by AHKDb - A database library for tab-separated data."
+      url: https://github.com/AHKDb/AHKDb
+    - title: ahkDBA
+      description: "by IsNull - An OOP-SQL database access framework. Forum thread: [link](https://autohotkey.com/board/topic/71179)."
+      url: https://github.com/IsNull/ahkDBA
+    - title: Class_SQLiteDB
+      description: "by just Me - AHK SQLite API wrapper class. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=1064)."
+      url: https://github.com/AHK-just-me/Class_SQLiteDB
+    - title: "Leya - MySQL API"
+      description: "by kevgk - Work with MySQL databases in autohotkey, without exposing server credentials to the client."
+      url: https://github.com/kevgk/Leya
+  - title: Filesystem
+    links:
+    - title: FileGetProperties
+      description: "by kon - Functions for retrieving extended file properties."
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=3806
+  - title: Graphics
+    links:
+    - title: GDIp
+      description: "by tic - Full featured library that helps in interaction with Microsoft's gdiplus.dll - Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=6517)."
+      url: https://github.com/tariqporter/Gdip/
+    - title: ImagePut
+      description: "by iseahound - Image library for converting to files, streams, windows, base64, urls, cursors, screen coordinates, clipboard, pointers, handles, and more. Supports AutoHotkey v1 and v2. - Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=76301&p=330615)"
+      url: https://github.com/iseahound/ImagePut
+    - title: AHKv2-GDIP
+      description: "Update of the above GDI+ library compatiable with both AHK v1.1 and AHK v2 - Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=6517)."
+      url: https://github.com/mmikeww/AHKv2-Gdip
+    - title: GDIp_ImageSearch
+      description: "by tic - Library using gdiplus.dll for searching image instances on the screen. See the end of that thread for MasterFocus' improved version, or see his [GitHub repo here](https://github.com/MasterFocus/AutoHotkey/tree/master/Functions/Gdip_ImageSearch)"
+      url: https://autohotkey.com/board/topic/71100-
+    - title: Simple GDI class
+      description: "by GeekDude - A class aiming to make using low-level GDI functions simple."
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=5820
+    - title: Particle System
+      description: "by tidbit - A simple class to add particles to your GUI or onto your screen, using GDI+. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=26485)."
+      url: https://github.com/acorns/Particle-System
+  - title: GUI
+    subcategories:
+    - title: Combobox
+      links:
+      - title: CbAutoComplete
+        description: "by Pulover - Auto-completes typed values in an AHK ComboBox. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=15002)"
+        url: https://github.com/pulover/cbautocomplete
+    - title: Custom Controls
+      links:
+      - title: Rebar
+        description: "by Pulover - AHK class for AutoHotkey Rebar custom controls. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=139)"
+        url: https://github.com/Pulover/Class_Rebar
+      - title: Toolbar
+        description: "by Pulover - AHK Class for AutoHotkey Toolbar custom controls. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=138)"
+        url: https://github.com/Pulover/Class_Toolbar
+    - title: Edit
+      links:
+      - title: Edit v2.0
+        description: "by jballi - Library for the lightweight and surprisingly powerful default Edit control for displaying and editing text. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=5063)"
+        url: https://autohotkey.com/boards/viewtopic.php?f=6&t=5063
+    - title: General
+      links:
+      - title: AutoXYWH
+        description: "by tmplinshi - Move and resize controls automatically when a GUI is resized."
+        url: https://autohotkey.com/boards/viewtopic.php?f=6&t=1079
+      - title: TaskDialog
+        description: "by just Me - enhanced MsgBox for Win Vista+ - [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=4635)"
+        url: https://github.com/AHK-just-me/TaskDialog
+      - title: OnWin
+        description: "by cocobelgica - Call function on window event (WinWaitXXX async). Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=6463)"
+        url: https://github.com/cocobelgica/AutoHotkey-Util/blob/master/OnWin.ahk
+      - title: CGUI
+        description: "by ChrisS85 - An object-oriented GUI library for AutoHotkey. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=26990)"
+        url: https://github.com/lipkau/CGUI/
+      - title: Class_ScrollGUI
+        description: "by just me - Creates a scrollable GUI as a parent for AHK GUI windows. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=6316)"
+        url: https://github.com/AHK-just-me/Class_ScrollGUI
+    - title: ListBox
+      links:
+      - title: LBEX
+        description: "by [just me](https://github.com/AHK-just-me) - a collection of utility functions for ListBoxes. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=4755)"
+        url: https://github.com/AHK-just-me/LBEX
+      - title: TransparentListBox
+        description: "by just Me - Provides transparent listbox controls for AHK GUIs. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=108)"
+        url: https://github.com/AHK-just-me/Class_TransparentListBox
+    - title: ListView
+      links:
+      - title: LV_Colors
+        description: "by just Me - Individual background and/or text colours for a GUI ListView's cells or rows. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=1081)"
+        url: https://github.com/AHK-just-me/Class_LV_Colors/
+      - title: LV_EX
+        description: "by just me - Some additional functions for AHK GUI ListView controls. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=1256)"
+        url: https://github.com/AHK-just-me/LV_EX
+      - title: LV_InCellEdit
+        description: "by just Me - In-cell editing for ListView controls. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=1076)"
+        url: https://github.com/AHK-just-me/Class_LV_InCellEdit/
+      - title: LV_Rows
+        description: "by Pulover - Additional functions for AHK ListView controls. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=137)"
+        url: https://github.com/Pulover/Class_LV_Rows
+    - title: Menu
+      links:
+      - title: "[Lib] Menu"
+        description: "by just me - Some functions related to AHK menus. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=3068)"
+        url: https://autohotkey.com/boards/viewtopic.php?t=3068
+    - title: Web
+      links:
+      - title: Neutron
+        description: "by G33kDude - Set of tools for build HTML-based user interfaces with AutoHotkey. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=76865)"
+        url: https://github.com/G33kDude/Neutron.ahk/
+  - title: Hotkeys
+    links:
+    - title: CHotkeyControl
+      description: "by evilC - Replacement for AHK hotkey GuiControl that supports mouse buttons etc (Partially mature)."
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=9087
+    - title: HParse
+      description: "by Avi - Function to convert meaningful shortcuts (Ctrl+X) to AutoHotkey syntax (^x)."
+      url: https://autohotkey.com/board/topic/92805-
+  - title: Joystick
+    links:
+    - title: CvJoyInterface
+      description: "by evilC - Control a vJoy virtual joystick using AHK."
+      url: https://autohotkey.com/boards/viewtopic.php?t=5705
+    - title: JoystickWrapper
+      description: "by evilC - Full event-based, 8 axis, 128 button, 4 POV joystick reading (C# DLL, Uses Lexikos' CLR)."
+      url: https://autohotkey.com/boards/viewtopic.php?f=19&t=28889
+    - title: XInput
+      description: "by Lexikos - Read XBOX gamepads using XInput (Only way to independently read L/R triggers), control rumble motors."
+      url: https://autohotkey.com/board/topic/35848-xinput-xbox-360-controller-api/
+  - title: Maths
+    links:
+    - title: calc()
+      description: math expression evaluation incl brackets.
+      url: https://autohotkey.com/board/topic/59087-func-calc-math-expression-evaluation-incl-brackets/?p=655135
+    - title: Eval
+      description: "by Pulover - Evaluate expressions in strings. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=13565)"
+      url: https://github.com/pulover/eval
+    - title: Scientific Maths
+      description: "by Avi - Library facilitating high precision mathematics."
+      url: https://autohotkey.com/board/topic/93516-
+    - title: Time()
+      description: "by HotkeyIt - Count Days, hours, minutes, seconds between dates. Forum thread: [link](https://autohotkey.com/board/topic/42668-time-count-days-hours-minutes-seconds-between-dates/)"
+      url: https://autohotkey.com/board/topic/42668-time-count-days-hours-minutes-seconds-between-dates/
+  - title: Memory
+    links:
+    - title: classMemory
+      description: "by RHCP (Kalamity) - An AHK memory reading/writing class with pattern scans. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?t=1177)"
+      url: https://github.com/Kalamity/classMemory
+  - title: Networking
+    links:
+    - title: AHKhttp
+      description: Basic HTTP Server. Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=4890)
+      url: https://github.com/Skiouros/AHKhttp
+    - title: AHKsock
+      description: "by TheGood - Function based sockets library. Supports TCP. Forum [link](https://autohotkey.com/board/topic/53827-ahksock-a-simple-ahk-implementation-of-winsock-tcpip/)"
+      url: https://github.com/jleb/AHKsock
+    - title: Chrome.ahk
+      description: "by G33kDude - Automate Google Chrome using native AutoHotkey - Forum [link](https://www.autohotkey.com/boards/viewtopic.php?t=42890)"
+      url: https://github.com/G33kDude/Chrome.ahk
+    - title: FTP
+      description: "by jNizM - AutoHotkey wrapper for FTP Sessions (Class) - Forum [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=79142&p=344445#p344445)"
+      url: https://github.com/jNizM/Class_FTP
+    - title: Rufaydium WebDriver
+      description: "by Xeo786 - Webdriver Library to support any Chromium based browser only requiring webdriver (no selenium/websocket) - Forum [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&p=457302)"
+      url: https://github.com/Xeo786/Rufaydium-Webdriver
+    - title: Socket Class (überarbeitet)
+      description: "by Bentschi - Class based sockets library. Supports TCP and UDP."
+      url: https://autohotkey.com/board/topic/94376-
+    - title: Socket.ahk
+      description: "by GeekDude - Socket library based on Bentschi's - Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=35120)"
+      url: https://github.com/G33kDude/Socket.ahk
+    - title: WebSocket.ahk
+      description: "by GeekDude - Class based WebSocket library - Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=35117)"
+      url: https://github.com/G33kDude/WebSocket.ahk
+    - title: WinSCP.ahk
+      description: "by Lipkau - Lib allows the use of WinSCP in AHK"
+      url: https://github.com/lipkau/WinSCP.ahk
+  - title: Plotting (graphs, bars, charts and etc)
+    links:
+    - title: BarChart
+      description: "by Learning One - Library for making bar charts. Download ~~[link](https://dl.dropboxusercontent.com/u/171417982/AHK/BarChart/BarChart.zip)~~ (dead link)."
+      url: https://autohotkey.com/board/topic/82959-barchart/
+    - title: Excel Charts
+      description: "by Xx7 - Library for creating a graph in Excel, save the graph as an image and display it in a GUI."
+      url: https://autohotkey.com/board/topic/88438-excel-charts/
+    - title: XGraph
+      description: "by SKAN - Function library for graphically plotting real time data."
+      url: https://autohotkey.com/boards/viewtopic.php?t=3492
+    - title: SVGraph
+      description: "by CapnOdin - SVGraph bringing graphing and charting to AutoHotkey. Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=23892)"
+      url: https://github.com/CapnOdin/SVGraph
+    - title: gdiChartLib
+      description: "by nnnik - a gdip chart lib for autohotkey. Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=31533)"
+      url: https://github.com/nnnik/gdiChartLib
+  - title: System
+    links:
+    - title: RunAsTask
+      description: "by SKAN - Auto-elevates script without UAC prompt."
+      url: https://autohotkey.com/boards/viewtopic.php?t=4334
+    - title: Vista Audio Control Functions
+      description: "by Lexikos - Provides alternatives to some SoundSet/SoundGet subcommands, as well as some additional features that SoundSet/SoundGet do not support. Forum thread: [Link](https://autohotkey.com/board/topic/21984-vista-audio-control-functions/?p=143564)"
+      url: https://github.com/ahkscript/VistaAudio
+  - title: Text manipulation
+    links:
+    - title: String Things
+      description: "by tidbit - Stand-alone string manipulation functions."
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=53
+    - title: TF
+      description: "by hi5 - Functions for manipulation of text files such as *.txt, *.ahk, *.html, *.css etc and Strings (or variables). Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=576)."
+      url: https://github.com/hi5/TF
+- title: Library Distributions
+  description: List of useful AutoHotkey library distributions. Library Distribution is a system that is made for distributing libraries.
+  links:
+  - title: ahk-libs
+    description: Ryan Shipp's collection of libraries.
+    url: https://github.com/rshipp/ahk-libs
+  - title: ASPDM
+    description: package/stdlib distribution and management from the [ahkscript](https://github.com/ahkscript) folks. Trello [link](https://trello.com/b/XVP4M76d/package-stdlib-distribution-and-management).
+    url: https://github.com/ahkscript/ASPDM
+  - title: pAHKlight
+    description: Your Lightweight Guide to AutoHotkey libraries, classes, functions and tools.
+    url: https://github.com/hi5/pAHKlight
+- title: Scripts
+  description: List of useful AutoHotkey scripts. Script is code that is intended to be used as standalone programs, and is not meant to be integrated with other code.
+  subcategories:
+  - title: Clipboard
+    links:
+    - title: CL3
+      description: A clipboard manager (text only) with plugins (Search, predefined Slots, ClipChain, FIFO, Editor and more). Forum thread [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=814).
+      url: https://github.com/hi5/CL3
+    - title: ClipBoardMonitor
+      description: Monitor clipboard changes, show tooltip of word count for text or a temporary GUI for pictures.
+      url: https://github.com/536/my-startup-ahk-scripts/blob/master/startup/ClipBoardMonitor/ClipBoardMonitor.ahk
+    - title: Clipjump
+      description: "is a Multiple-Clipboard management utility for Windows. Source code: [GitHub](https://github.com/aviaryan/Clipjump). Forum threads: [link 1](https://autohotkey.com/boards/viewtopic.php?f=6&t=401), [link 2](https://autohotkey.com/board/topic/91488-clipjump-the-ultimate-clipboard-manager-updated-0708/)."
+      url: http://clipjump.sourceforge.net/
+  - title: Filesystem
+    links:
+    - title: ALTRun
+      description: A lightweight, open-source Alfred-style launcher for Windows. For apps, files (with Everything), web searches, calculations, clipboard history and snippets. Written in AutoHotkey v2.
+      url: https://github.com/zhugecaomao/ALTRun
+    - title: Belvedere
+      description: sets up rules for taking actions on files (move, copy, delete, etc) based on the name of a file, its extension, size, age, and more. More info [link](http://lifehacker.com/341950/belvedere-automates-your-self-cleaning-pc).
+      url: https://github.com/adampash/belvedere
+    - title: QuickAccessPopup
+      description: Multi purpose launcher and file switcher. Website [link](https://www.quickaccesspopup.com/).
+      url: https://github.com/JnLlnd/QuickAccessPopup
+    - title: SpicyKeys
+      description: "Use hotkeys to open or move/copy selected files in Windows Explorer. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=97171)"
+      url: https://github.com/spicykeys/spicykeys.github.io
+  - title: Graphics
+    links:
+    - title: Fun with GDIPlus
+      description: Interesting GDI+ examples.
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=6071
+  - title: GUI
+    links:
+    - title: Examples of Non-Standard GUIs (ActiveX, GDI, etc.)
+      description: Examples of GUIs using non-standard methods to produce beautiful user interfaces.
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=3851
+  - title: Maths
+    links:
+    - title: Monster
+      description: evaluate math expressions in strings (calculator).
+      url: https://autohotkey.com/board/topic/15675-monster-evaluate-math-expressions-in-strings/
+    - title: Unit Converter
+      description: unit converter that has most common English and scientific units and most common quantities from length to density to thermal conductivity. Also includes a section for physical and mathematic constants.
+      url: https://autohotkey.com/board/topic/39359-unit-converter/
+  - title: Mouse
+    links:
+    - title: EitherMouse
+      description: "Multiple mice, individual settings, auto swap mouse buttons on second mouse. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=3648)."
+      url: http://www.EitherMouse.com
+    - title: MouseGestureL
+      description: "Control applications by mouse gestures. Gestures and actions can be defined via customizable interface. Documentation in English and Japanese - Japanese Homepage [link](http://hp.vector.co.jp/authors/VA018351/mglahk.html)"
+      url: http://www.vector.co.jp/download/file/winnt/util/fh633547.html
+    - title: Radial Menu
+      description: "Powerful hotkey, launcher, mouse gestures system, and much more (skinable) - Forum thread: [link](https://autohotkey.com/board/topic/46856-radial-menu-scripts-updated-07122014/)"
+      url: https://autohotkey.com/board/topic/46856-radial-menu-scripts-updated-07122014/
+  - title: Typing
+    links:
+    - title: AU accounting hotkeys
+      description: Types Australian financial year dates and period labels, with a searchable picker, ABN and ACN formatting and draft workpaper snippets.
+      url: https://github.com/ryanduguid/au-accounting-hotkeys
+    - title: AutoComplete
+      description: "Suggests and completes words as you type. Forum thread: [link](https://autohotkey.com/board/topic/60998-autocomplete/)."
+      url: https://github.com/Uberi/Autocomplete
+    - title: DateHotkey
+      description: "Hotkey to easily receive current, past or upcomming date strings. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=89929)"
+      url: https://github.com/tiuub/DateHotkey
+    - title: Half-QWERTY
+      description: "One-handed Typing. Using the space bar as a modifier, the user can generate the characters of either side of a full-sized keyboard using only one hand. More information via Forum thread: [link](https://autohotkey.com/board/topic/1257-half-qwerty-one-handed-typing/)"
+      url: "https://autohotkey.com/board/topic/1257-half-qwerty-one-handed-typing/page-6#entry216183"
+    - title: KeyPress OSD
+      description: "On-Screen Display which displays every key or mouse button press at a clearly visible text size. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=225)"
+      url: https://github.com/marius-sucan/KeyPress-OSD
+    - title: Layout Switch
+      description: Shows the keyboard-layout code (EN, DE, …) in a badge right under the text caret on every layout change, like macOS' input source indicator, and cycles through a chosen list of languages with a macOS-style hotkey. Works over Win+S and the Start menu, follows the system accent colour, per-monitor DPI aware.
+      url: https://github.com/shokurov/ahk-layout-switch
+    - title: Lintalist
+      description: "Searchable interactive lists to copy & paste text with plugins. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=3378)."
+      url: http://lintalist.github.io/
+    - title: Portable Keyboard Layout
+      description: "helps people to learn better, more efficient keyboard layouts such as Dvorak, Colemak or Asset. Forum thread: [link](https://autohotkey.com/board/topic/25991-portable-keyboard-layout/)."
+      url: http://pkl.sourceforge.net/
+    - title: Static Hands
+      description: Super useful shortcuts with the CapsLock key that spare the need to move hands while typing. Super simple. No learning curve.
+      url: https://github.com/almogtavor/static-hands
+    - title: Thumbscript
+      description: "Allows you to type using the number pad, with only 2 number presses for every letter. Documentation: [link](http://thumbscript.com/howitworks.html)"
+      url: https://autohotkey.com/board/topic/27198-beta-thumbscript-ahk/
+    - title: TypingAid
+      description: "Suggests and completes words as you type. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=5644) GitHub [link](https://github.com/ManiacDC/TypingAid)."
+      url: https://github.com/ManiacDC/TypingAid/releases
+  - title: Window Management
+    links:
+    - title: Automatic Window Manager
+      description: "Save and restore last window position for each process. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=17907)"
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=17907
+    - title: bug.n
+      description: "Tiling Window Manager. Forum thread: [link](https://autohotkey.com/board/topic/30332-bugn-tiling-window-manager/)"
+      url: https://github.com/fuhsjr00/bug.n
+    - title: Min2Tray
+      description: "Minimize window to tray & more. Forum thread: [link](https://autohotkey.com/board/topic/4173-min2tray-v179-minimize-window-to-tray-much-more/)"
+      url: http://junyx.breadfan.de/Min2Tray/
+    - title: Open-Show-Apps
+      description: "Open, restore or minimize the desired Window's or Chrome's Apps. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=63579&p=272220#p272220)"
+      url: https://github.com/JuanmaMenendez/AutoHotkey-script-Open-Show-Apps
+    - title: SnapX
+      description: Enhances Windows/Aero Snap by taking over its hotkeys (Win+Left/Right, etc) and providing more fine-grained control over snap location and size. Works with multiple monitors, resolutions, and DPI levels.
+      url: https://github.com/benallred/SnapX/releases
+    - title: WindowPadX
+      description: "tool which provides some useful functionality within multi monitor environments. _WindowPadX is an enhancement of WindowPad, originally released by Lexikos, see original forum thread: [link](https://autohotkey.com/board/topic/19990-windowpad-window-moving-tool/)_"
+      url: https://github.com/hoppfrosch/WindowPadX
+  - title: Games
+    links:
+    - title: "Achromatic - ProgressPlatformer"
+      description: "Platform game. Forum thread: [link](https://autohotkey.com/board/topic/64529-achromatic-progressplatformer-refined/), GitHub: [link](https://github.com/Uberi/ProgressPlatformer)"
+      url: https://github.com/Uberi/ProgressPlatformer/releases
+    - title: AHK Mahjong Solitaire
+      description: "Mahjong game. Forum thread: [link](https://autohotkey.com//boards/viewtopic.php?f=19&t=40133)"
+      url: https://autohotkey.com/boards/codeboxplus/download/183219-1
+    - title: F1 Racer
+      description: "2 or 4 player racing game. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=19&t=4307&p=24024&hilit=racing#p24024)"
+      url: https://www.dropbox.com/sh/01ucst7jeybn9ed/AABCItk8VKlfVp67T0P_DJFia
+    - title: Infection
+      description: "Board game. Also known as Ataxx. Forum thread: [link](https://autohotkey.com/board/topic/35504-game-manytetris-customizable-pocket-tetris/)"
+      url: https://autohotkey.com/boards/download/file.php?id=3349&sid=b3444f44c767f7698ede586c81d40fe2
+    - title: Ishido
+      description: "Retro puzzle game. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=31825), GitHub: [link](https://github.com/flibioahk/ishido)"
+      url: https://github.com/flibioahk/ishido/archive/master.zip
+    - title: ManyTetris
+      description: "Multiple Tetris variants. Forum thread: [link](https://autohotkey.com/board/topic/35504-game-manytetris-customizable-pocket-tetris/)"
+      url: http://sector-seven.net/assets/stuff/ManyTetris.zip
+    - title: Out of the Sea
+      description: "Try to avoid being fished by evolving. GitHub: [link](https://github.com/Uberi/Ludum-Dare-24)"
+      url: http://ludumdare.com/compo/ludum-dare-24/?action=preview&uid=14126
+    - title: PABI Logical
+      description: "Remake of the amiga game Logical. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=33267), GitHub: [link](https://github.com/bichlepa/PABI-Logical)"
+      url: https://github.com/bichlepa/PABI-Logical/releases
+    - title: Sudoku
+      description: "Sudoku game and solver. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=15291)"
+      url: https://autohotkey.com/boards/codeboxplus/download/77645-1
+- title: Tools
+  description: List of useful AutoHotkey tools. Tools made for AutoHotkey
+  subcategories:
+  - title: Interpreter
+    links:
+    - title: AutoHotkey
+      description: AutoHotkey interpreter installer and binaries.
+      url: https://autohotkey.com/download/
+    - title: AutoHotkey DLL
+      description: "AutoHotkey.dll opens the world of AutoHotkey to other programming and scripting languages. Forum thread: [link](https://autohotkey.com/board/topic/39588-autohotkeydll/). Documentation ~~[link](http://hotkeyit.ahk4.net/files/AutoHotkey-txt.html)~~ (dead link)."
+      url: https://github.com/HotKeyIt/ahkdll-v1-release/
+    - title: AutoHotkey build for CE
+      description: "AutoHotkey for Pocket PCs / WinCE / Smartphones. Forum thread: [link](https://autohotkey.com/board/topic/24776-autohotkey-for-pocket-pcs-wince-smartphones/). Documentation [link](http://www.autohotkey.net/~Micha/AutohotkeyCE/html/index.htm)."
+      url: http://www.autohotkey.net/%7EMicha/AutohotkeyCE/AutoHotkeyCEUni.CAB
+    - title: AHK_X11
+      description: A rudimentary but functional implementation of AutoHotkey v1.0.24 for Linux by phil294. [Forum](https://www.autohotkey.com/boards/viewtopic.php?f=81&t=106640)
+      url: https://github.com/phil294/AHK_X11
+    - title: IronAHK
+      description: "Cross platform .NET rewrite - *unfinished*."
+      url: https://github.com/polyethene/IronAHK
+    - title: Keysharp
+      description: Continuation of IronAHK by mfeemster. [Forum](https://www.autohotkey.com/boards/viewtopic.php?f=80&t=77248)
+      url: https://bitbucket.org/mfeemster/keysharp/src/master/
+  - title: Debugging
+    links:
+    - title: "[Class] Console"
+      description: This class is meant to simplify debugging for scripts from simple text handling, to outputting and logging data & arrays. GitHub [link](https://github.com/AfterLemon/Class_Console).
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=2116
+    - title: Print Array
+      description: Function that prints array content in GUI.
+      url: https://autohotkey.com/board/topic/70490-print-array/
+    - title: Yunit
+      description: "by Uberi and infogulch - Simple unit testing framework for AutoHotkey."
+      url: https://github.com/Uberi/Yunit
+  - title: Decompilers
+    links:
+    - title: AutoHotkey decompiler
+      description: "for AHK 1.1+ Forum thread: [link](https://autohotkey.com/board/topic/82986-ahk-l-decompiler-payload-method/)."
+      url: "https://gist.github.com/Uberi/3334552#file-decompiler-ahk"
+    - title: "AutoHotkey decompiler - classic"
+      description: for AHK 1.0 does not work with password or /nodecompile protected files.
+      url: "https://autohotkey.com/docs/Scripts.htm#exe2ahk"
+  - title: Integrated Development Environment
+    links:
+    - title: AHK Studio
+      description: SciLexer.dll based IDE for AutoHotkey.
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=300
+    - title: Adventure (formerly AutoGUI)
+      description: "by [Alguimist](https://autohotkey.com/boards/memberlist.php?mode=viewprofile&u=64723) - AHK IDE with useful built-in plugins and GUI designer."
+      url: https://www.autohotkey.com/boards/viewtopic.php?f=64&t=89901
+    - title: AutoHotFlow
+      description: "Draw your applications. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=6399). GitHub [link](https://github.com/bichlepa/AutoHotFlow)."
+      url: https://www.dropbox.com/s/99cwiqpzlx4mtuz/AutoHotFlow%20Installation.exe?dl=1
+    - title: DRAKON Editor
+      description: Visual programming (with DRAKON diagrams) for AutoHotkey.
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=3108
+    - title: Notepad++ for AutoHotkey
+      description: Setup for popular code editor Notepad++ for AutoHotkey.
+      url: https://autohotkey.com/boards/viewtopic.php?f=7&t=50
+    - title: SciTE4AutoHotkey
+      description: SciTE-based IDE for AutoHotkey.
+      url: https://www.autohotkey.com/scite4ahk/
+    - title: SublimeAutoHotkey
+      description: AutoHotkey AHK language package for SublimeText including syntax highlighting, comments toggling, auto-completions, build system definitions, commands for ahkrun, ahkcompile, ahkrunpiped.
+      url: https://github.com/ahkscript/SublimeAutoHotkey
+    - title: Sublime 4 AutoHotkey
+      description: "Sublime 4 AutoHotkey is a patch for Sublime Text text editor which adds support for AutoHotkey. - (discontinued)"
+      url: https://autohotkey.com/board/topic/91066-sublime-4-autohotkey-updated-1311/
+    - title: vim-AHKcomplete
+      description: Vim plugin to add auto-completion. (omni-completion)
+      url: https://github.com/huleiak47/vim-AHKcomplete
+    - title: Vim autohotkey-ahk
+      description: Vim plugin to add syntax highlighting for AutoHotkey.
+      url: https://github.com/vim-scripts/autohotkey-ahk
+    - title: VSCode extension
+      description: Visual Studio Code (VSCode) plugin to add syntax highlighting for AutoHotkey.
+      url: https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-autohotkey
+    - title: AutoHotkey Plus Plus
+      description: AutoHotkey IntelliSense, debug, and language support for VS Code, forked by Mark Wiemer from AutoHotkey Plus by cweijan
+      url: https://marketplace.visualstudio.com/items?itemName=mark-wiemer.vscode-autohotkey-plus-plus
+  - title: GUI WYSIWYG Builders
+    links:
+    - title: Adventure (formerly AutoGUI)
+      description: "by [Alguimist](https://autohotkey.com/boards/memberlist.php?mode=viewprofile&u=64723) - WYSIWIG GUI Designer and Script Editor."
+      url: https://www.autohotkey.com/boards/viewtopic.php?f=64&t=89901
+    - title: GUI Creator (formerly Basic GUI Creator)
+      description: WYSIWYG GUI Creator for AutoHotkey.
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=303
+    - title: MagicBox
+      description: "by [Alguimist](https://autohotkey.com/boards/memberlist.php?mode=viewprofile&u=64723) - MagicBox is a development tool to assist in the creation of message boxes. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?p=100953#p100953)."
+      url: "https://autohotkey.com/boards/viewtopic.php?p=100953#p100953"
+  - title: Script Recorders and Writers
+    links:
+    - title: Pulover’s Macro Creator
+      description: "a Free Automation Tool and Script Generator. Recommended for beginners. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=143). GitHub [link](https://github.com/Pulover/PuloversMacroCreator)."
+      url: http://www.macrocreator.com/
+  - title: Web Syntax Highlighters
+    links:
+    - title: highlight.js
+      description: A syntax highlighter written in JavaScript supporting more than 130 languages (including AutoHotkey).
+      url: https://highlightjs.org/
+    - title: PrismJs
+      description: Lightweight minimal AutoHotkey syntax highlighting.
+      url: https://autohotkey.com/boards/viewtopic.php?f=22&t=3942
+    - title: Syntax Highlighter
+      description: Legacy syntax highlighter for AutoHotkey with default support for line numbers.
+      url: https://github.com/aviaryan/highlighter-ahk-zenburn
+  - title: Others
+    links:
+    - title: GoTo
+      description: Addon for any text editor that helps you jump to labels, hotkeys, hotstrings and functions in the active file.
+      url: https://autohotkey.com/board/topic/95009-
+    - title: GoToTilla
+      description: Addon which allows jumping to tokens within AHK source code.
+      url: https://gist.github.com/hoppfrosch/4b4943b1311fd6a92f02
+    - title: Context sensitive help in any editor
+      description: Addon for any text editor that provides context sensitive help by pressing F1.
+      url: https://autohotkey.com/board/topic/94493-
+    - title: CodeQuickTester
+      description: "by GeekDude - A lightweight dynamic code tester."
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=6113
+    - title: iWB2 Learner
+      description: "by jethrow - iWB2 Learner is a tool for gathering information about Internet Explorer webpages. Forum thread: [link](https://autohotkey.com/board/topic/84258-iwb2-learner-iwebbrowser2/)"
+      url: https://sourceforge.net/projects/ahkcn/files/Recommended/iWB2%20Learner/
+    - title: AHK-EXE-Swapper
+      description: "by evilC - Swap AHK version quickly! Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=6310)."
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=6310
+    - title: AEI
+      description: "by joedf - Displays AutoHotkey Environment Information and AHK support relevant System Information with a fancy update checker that auto-downloads with a progress bar. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=5825)."
+      url: https://github.com/joedf/AEI.ahk
+    - title: WinSpy
+      description: "by Alguimist - Useful window spy / information tool written in AHK."
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=28220
+  - title: (Use in) other programming languages
+    links:
+    - title: AutoHotkey.dll
+      description: "Part of the [AutoHotkey_H](#autohotkey_h) distribution. Load the autohotkey.dll from your other language, and pass normal AHK code to the dll file for execution. See here for a list of the [exported functions](https://hotkeyit.github.io/v2/docs/AHKH_Features.htm). Some older links: [python example](https://autohotkey.com/board/topic/56938-simple-python-intergration-example/), [c/c++ example](https://autohotkey.com/board/topic/39588-autohotkeydll/page-10#entry321945), [forum link](https://autohotkey.com/board/topic/39588-autohotkeydll/)"
+      url: https://hotkeyit.github.io/v2/docs/AutoHotkeyDll.htm
+    - title: ".NET Framework Interop (CLR, C#, VB)"
+      description: Forum thread and documentation for the CLR library. The original download ~~[link](https://dl.dropbox.com/u/20532918/Lib/CLR-1.2.zip)~~ is no longer available.
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=4633
+    - title: "ActiveScript - Host VBScript and JScript in-process"
+      description: Provides an interface to Active Scripting languages like VBScript and JScript, without relying on Microsoft's ScriptControl, which is not available to 64-bit programs.
+      url: https://autohotkey.com/boards/viewtopic.php?f=6&t=4555
+    - title: Exo-Javascript
+      description: "Write AHK with JavaScript - Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=5714), Exo-CLI (Interactive Command-line) [link](https://github.com/joedf/Exo-CLI.ahk)."
+      url: https://github.com/Aurelain/Exo
+    - title: LibLua
+      description: "*Note: lua.ahk and lua_ahkfunctions.ahk can be found [here](https://code.google.com/archive/p/wow-vending-machine/source)*."
+      url: https://autohotkey.com/board/topic/40690-ahk-lua-interop-stdlib-proof-of-concept/
+    - title: "Machine code functions: Bit Wizardry"
+      description: Tutorial [link](https://autohotkey.com/boards/viewtopic.php?f=7&t=32), C/C++ to MCode Generator forum [link](https://autohotkey.com/boards/viewtopic.php?f=6&t=4642).
+      url: https://autohotkey.com/board/topic/19483-machine-code-functions-bit-wizardry/
+    - title: Embed Perl
+      description: "Forum thread: [link](https://autohotkey.com/board/topic/11249-embedding-perl/)."
+      url: http://thomaslauer.com/comp/Calling_Perl_from_AHK_or_AU3
+    - title: PAHK
+      description: "Forum thread: [link](https://autohotkey.com/board/topic/89022-pahk-python-package-to-extend-python-with-autohotkey/)."
+      url: https://code.google.com/archive/p/pahk
+    - title: PYAHK
+      description: Documentation for the Python interface. The original download ~~[link](https://bitbucket.org/kitsu/pyahk/downloads)~~ is no longer available.
+      url: https://pyahk.readthedocs.io/en/latest/
+    - title: ahk
+      description: "A Python wrapper for AutoHotkey - Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=63184)"
+      url: https://github.com/spyoungtech/ahk
+    - title: AutoHotkey.py
+      description: "Write AutoHotkey scripts in Python - Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=86025)"
+      url: https://github.com/Perlence/AutoHotkey.py
+- title: Tutorials
+  description: List of useful AutoHotkey tutorials.
+  subcategories:
+  - title: Classes
+    links:
+    - title: Classes in AHK, Basic tutorial
+      description: AutoHotkey classes basic tutorial.
+      url: https://autohotkey.com/boards/viewtopic.php?f=7&t=6033
+    - title: Classes in AHK, a Dissection (Advanced)
+      description: AutoHotkey classes advanced tutorial.
+      url: https://autohotkey.com/boards/viewtopic.php?f=7&t=6177
+  - title: COM
+    links:
+    - title: MS Office COM Basics
+      description: Using AutoHotkey with MS Office.
+      url: https://autohotkey.com/boards/viewtopic.php?f=7&t=8978
+  - title: GUI
+    links:
+    - title: Use HTML and CSS for your GUIs!
+      description: Using HTML and CSS for creating GUIs.
+      url: https://autohotkey.com/boards/viewtopic.php?f=7&t=4588
+  - title: MCode (machine code)
+    links:
+    - title: MCode Tutorial
+      description: MCode (machine code) tutorial.
+      url: https://autohotkey.com/boards/viewtopic.php?f=7&t=32
+- title: Resources
+  description: List of useful AutoHotkey resources. Various websites, documentation, guides, videos and articles related to AutoHotkey.
+  subcategories:
+  - title: Documentation
+    links:
+    - title: Official documentation
+      description: Official uptodate AutoHotkey documentation. GitHub [link](https://github.com/Lexikos/AutoHotkey_L-Docs).
+      url: https://autohotkey.com/docs/AutoHotkey.htm
+  - title: Books
+    links:
+    - title: ahkbook
+      description: "a book on AutoHotkey (not completed yet). Forum thread: [link](https://autohotkey.com/board/topic/73014-ahkbook-a-free-online-book-for-autohotkey/)."
+      url: http://ahkscript.github.io/ahkbook/projectinfo.html
+  - title: Quick-start guides
+    links:
+    - title: Official quick start tutorial
+      description: "Official quick start tutorial - originally written by tidbit. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=7&t=27)."
+      url: https://autohotkey.com/docs/Tutorial.htm
+  - title: Websites
+    links:
+    - title: autohotkey.com
+      description: Official website of the AutoHotkey scripting language (downloads, forum, documentation).
+      url: https://autohotkey.com/
+    - title: autohotkey.com/foundation
+      description: Official webpage of [AutoHotkey Foundation LLC](https://autohotkey.com/foundation/), a non-profit LLC (Limited Liability Company) founded for this software. Certificate of Organization (pdf) [link](https://autohotkey.com/certificate_of_organization.pdf).
+      url: https://autohotkey.com/foundation
+    - title: ahkscript GitHub organization
+      description: Official ahkscript GitHub organization.
+      url: https://github.com/ahkscript
+- title: Forks
+  description: Forks of AHK which add new features to the core language
+  subcategories:
+  - title: AutoHotkey_H
+    links:
+    - title: AutoHotkey_H
+      description: AHK_H adds functionality to original AutoHotkey and offers true multi-threading using NewThread() function or AutoHotkey.dll. [Full list of v1 changes](https://hotkeyit.github.io/v1/docs/AutoHotkey.htm) + [Full list of v2 changes](https://hotkeyit.github.io/v2/docs/AutoHotkey.htm)
+      url: https://hotkeyit.github.io/v2/

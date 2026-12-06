@@ -1,0 +1,1163 @@
+- title: Getting Started
+  links:
+  - title: GameMaker Manual
+    description: ""
+    url: https://manual.gamemaker.io/
+  - title: GameMaker Release Notes
+    description: ""
+    url: https://gms.yoyogames.com/ReleaseNotes.html
+  - title: GameMaker Marketplace
+    description: ""
+    url: https://marketplace.gamemaker.io/
+  - title: Beginner GameMaker Tutorials
+    description: Tutorials from Shaun Spalding. A comprehensive introduction to basic features of the IDE. Highly recommended to check out the full playlist if you're a complete beginner.
+    url: https://www.youtube.com/watch?v=nBCDzE9MDbk&list=PLPRT_JORnIur4v19PHXCtJ5P05vaokFdP
+  - title: Advanced GameMaker Tutorials
+    description: Tutorials from DragoniteSpam that dive into more advanced topics related to the GML language. They also have comprehensive 3D and shader introduction videos.
+    url: https://www.youtube.com/watch?v=n8-MuIuOQFE&list=PL_hT--4HOvrfuDcYrTufdpgwoALAczPR2
+  subcategories:
+  - title: Recommendations
+    links:
+    - title: Aseprite's source code
+      description: Can be compiled for free.
+      url: https://github.com/aseprite/aseprite
+- title: Data Manipulation
+  description: This includes data structures and file formats that do not fit into a more specific category.
+  links:
+  - title: GML-OOP
+    description: A constructor library for operating the primary functionalities of GameMaker.
+    url: https://github.com/Mtax-Development/GML-OOP
+  - title: GML-Classes
+    description: Another project that adds OOP functionality to GameMaker.
+    url: https://github.com/Nikko-the-cat/GML-Classes
+  - title: Destructors
+    description: Allows you to use ds_* types such as lists and maps inside of structs.
+    url: https://github.com/DatZach/Destructors
+  - title: SNAP
+    description: Easy data format saving and loading. Please note that newer versions of GameMaker contain `json_parse` and `json_stringify`. However, if you are converting csv, ini, xml, etc, you may find this very useful.
+    url: https://github.com/JujuAdams/SNAP
+  - title: LWO
+    description: Lightweight objects using structs.
+    url: https://github.com/tabularelf/lwo
+  - title: Lock And Key
+    description: String and file encryption.
+    url: https://github.com/AlubJ/Lock-And-Key
+  - title: Map
+    description: Hash table implementations.
+    url: https://github.com/GameMakerDiscord/Map.gml
+  - title: Matrices
+    description: A collection of matrix handling scripts.
+    url: https://github.com/JujuAdams/matrices
+  - title: gm-stream
+    description: Data structure manipulation.
+    url: https://github.com/daikon-games/gm-stream
+  - title: ForEach
+    description: Adds a foreach implementation for arrays, ds_lists, ds_maps, ds_stacks, ds_queues, ds_priorities and structs.
+    url: https://github.com/KeeVeeGames/foreach.gml
+  - title: DeepCopy
+    description: Deep clone class instances / constructed structs, anonymous structs and arrays nested in any order!
+    url: https://github.com/KeeVeeGames/DeepCopy.gml
+  - title: Cottonwool
+    description: Safe surfaces without memory leaks.
+    url: https://github.com/JujuAdams/Cottonwool
+  - title: BSONGML
+    description: Save and load GML structured data in binary files, skirting memory and performance concerns associated with loading JSON as a string.
+    url: https://github.com/LAGameStudio/BSONGML
+  - title: Binder
+    description: A binary search library for efficient lookups on large datasets.
+    url: https://github.com/Homunculus84/Binder
+  - title: Airkiver
+    description: Game file archive tool.
+    url: https://github.com/AlubJ/Airkiver
+  - title: OKColor
+    description: An okay color manager for implementing OKLab/OKLCH colors.
+    url: https://github.com/KeeVeeGames/OKColor.gml
+  - title: Exception
+    description: A base class for custom exceptions.
+    url: https://github.com/KeeVeeGames/Exception.gml
+  - title: ArrayList
+    description: The most complete list class. Garbage collected, fast sort function, [] accessor and referencing as an array.
+    url: https://github.com/KeeVeeGames/ArrayList.gml
+  - title: Bit Buffers
+    description: Read and write buffers with per-bit granularity.
+    url: https://yellowafterlife.itch.io/gamemaker-bit-buffers
+  - title: sprite_add_gif
+    description: Dynamically load animated GIFs as sprites.
+    url: https://yellowafterlife.itch.io/gamemaker-sprite-add-gif
+  - title: Managix
+    description: Async memory & resources manager (texture groups, audio groups, etc). 💸
+    url: https://foxyofjungle.itch.io/managix
+  - title: Ngrams
+    description: Lightweight n-gram library for fuzzy search, predictive text or token sequence modeling.
+    url: https://github.com/tinkerer-red/Ngrams
+- title: Native Extensions
+  description: These work on specific platform(s) and enable the games to do something that would be impossible, impractical, or inefficient to do in GML alone. Native extensions related to a specific task (e.g. input handling) can be found in those sections.
+  links:
+  - title: GM-ExtensionGenerator
+    description: Official, schema-driven code generator for native extensions.
+    url: https://github.com/YoYoGames/GM-ExtensionGenerator
+  - title: zlib functions
+    description: Simple compression/decompression functions.
+    url: https://yellowafterlife.itch.io/gamemaker-zlib
+  - title: Window Taskbar
+    description: Windows only. Flash the game window border and/or its taskbar button.
+    url: https://yellowafterlife.itch.io/gamemaker-window-taskbar
+  - title: GMSDLL
+    description: A template project for building DLLs for GameMaker.
+    url: https://github.com/YAL-GameMaker/GMSDLL
+  - title: Extension Collection
+    description: A suite of various extensions.
+    url: https://samuel-venable.itch.io/gamemaker-extension-collection
+  - title: gameframe
+    description: Custom window caption and border for Windows.
+    url: https://github.com/YAL-GameMaker/gameframe
+  - title: GMD3D11
+    description: A DLL for interfacing with Windows Direct3D.
+    url: https://github.com/blueburncz/GMD3D11
+  - title: GM Sysinfo
+    description: Cross-platform extension for getting system information and resource usage.
+    url: https://github.com/SpikeHD/gm-sysinfo
+  - title: Video Player Extension
+    description: Play videos. However, the latest version of GMS has video support.
+    url: https://forum.gamemaker.io/index.php?threads/video-player-for-windows-macos-and-ubuntu.77882/
+  - title: GMESCAPI
+    description: Webcam capture.
+    url: https://marketplace.gamemaker.io/assets/9529/gmescapi
+  - title: Rousr Release
+    description: Unmaintained projects from the Rousr team (in case anyone asks where OutsideTheBox/Dissonance went).
+    url: https://gitlab.com/rousr-release/
+  - title: window_shape
+    description: Custom-shaped windows on Windows. 💸
+    url: https://yellowafterlife.itch.io/gamemaker-window-shape
+  - title: Windows' windows
+    description: Multiple windows on Windows. 💸
+    url: https://yellowafterlife.itch.io/gamemaker-winwin
+  - title: winMenu
+    description: Native menus on Windows. 💸
+    url: https://yellowafterlife.itch.io/gamemaker-winmenu
+  - title: window_set_icon
+    description: Change window and/or taskbar icons on Windows.
+    url: https://yellowafterlife.itch.io/window-set-icon
+  - title: file_dropper
+    description: Accept drag-and-dropping files onto a game window on Windows.
+    url: https://yellowafterlife.itch.io/gamemaker-file-dropper
+  - title: file_dragger
+    description: Drag-and-drop files *out* of the game window on Windows.
+    url: https://github.com/YAL-GameMaker/file_dragger
+  - title: Window Commands
+    description: Dispatch/intercept window controls like Minimize (and other window-related functions).
+    url: https://yellowafterlife.itch.io/gamemaker-window-commands
+  - title: wasm-bridge
+    description: A way to use JS extensions in GX/WebAssembly games.
+    url: https://github.com/Sidorakh/wasm-bridge
+  - title: Web Dynamic Textures
+    description: A dynamic texture page loading system for HTML5.
+    url: https://yellowafterlife.itch.io/gamemaker-web-dyn-textures
+  - title: GMWinBackdrop
+    description: Windows 11 backdrop materials.
+    url: https://topherlicious.itch.io/gmwinbackdrop
+  - title: GMSDLL.rs
+    description: Example on how to make native DLL extensions in Rust.
+    url: https://github.com/YAL-GameMaker/GMSDLL.rs?
+- title: Timing
+  description: Custom timers, timelines, and task scheduling.
+  links:
+  - title: DoLater
+    description: Deferred code execution improving on the native call_later() function.
+    url: https://github.com/JujuAdams/DoLater
+  - title: Stopwatch
+    description: GameMaker alarm replacement.
+    url: https://github.com/Lojemiru/Stopwatch
+  - title: wTimer
+    description: Robust alternative for alarms.
+    url: https://mors-games.itch.io/wtimer
+  - title: FrogAlarm
+    description: Another easy alternative to GameMaker alarms.
+    url: https://github.com/colmeye/FrogAlarms
+  - title: fuwafuwa
+    description: Easy-to-use timer system.
+    url: https://github.com/kemonologic/fuwafuwa
+  - title: Timer
+    description: Interval-based timing methods modeled after JS's setTimeout and setInterval.
+    url: https://github.com/nommiin/Timers
+  - title: GMTimeLine
+    description: A pure code alternative to GameMaker timelines.
+    url: https://github.com/TimVN/GMTimeLine
+  - title: Agenda
+    description: Schedule and delay the execution of callbacks.
+    url: https://github.com/benal20/Agenda.gml
+  - title: GMMT
+    description: Tweening framework with 30+ easing functions, keyframes, clips, motion paths, spring physics, oscillation, perlin noise, and full playback control.
+    url: https://github.com/erkan612/GMMT
+  - title: STAGING
+    description: Split initialization tasks over multiple frames, including support for asynchronous tasks.
+    url: https://github.com/sdelaughter/STAGING
+- title: Async
+  links:
+  - title: Coroutines
+    description: Asynchronous functions for GameMaker.
+    url: https://github.com/JujuAdams/Coroutines
+  - title: SimThreads
+    description: Simulated threads for GameMaker.
+    url: https://github.com/tabularelf/SimThreads
+  - title: MultiProcessing
+    description: A proof of concept for multiprocessing in GameMaker.
+    url: https://github.com/tinkerer-red/MultiProcessing
+  - title: Promises
+    description: An adaptation of JavaScript Promises.
+    url: https://github.com/YAL-GameMaker/Promise.gml
+  - title: GML Promise
+    description: Another JS-style promise library.
+    url: https://github.com/tinkerer-red/GML-Promise
+- title: Utilities
+  links:
+  - title: gm-core
+    description: Foundational utility suite and a great starting point for new GameMaker projects. Comes with quality of life methods, networking tools, testing framework, delta timing, and more.
+    url: https://github.com/gm-core
+  - title: FAST
+    description: Flexible Assistant Toolkit. Similar to gm-core but comes with input and resolution handling.
+    url: https://github.com/Hyomoto/FAST
+  - title: DDDEditor
+    description: General purpose game editor.
+    url: https://github.com/DragoniteSpam/DDDEditorGMS2
+  - title: handytools
+    description: A collection of Juju's libraries in one convenient project.
+    url: https://github.com/JujuAdams/handytools/
+  - title: GameMaker Scaffolding
+    description: Another cool all-encompassing template with a focus on building low-res, tile-based games.
+    url: https://github.com/babaganosch/GameMakerScaffolding
+  - title: Broadcast
+    description: Event handling library.
+    url: https://github.com/JulianDicken/Broadcast
+  - title: Polarca
+    description: Interpolation functions.
+    url: https://github.com/VitorEstevam/polarca
+  - title: Twerp
+    description: Easing function similar to lerp().
+    url: https://pixelatedpope.itch.io/twerp
+  - title: Dynamo
+    description: Dynamic data loader.
+    url: https://github.com/JujuAdams/Dynamo
+  - title: Gumshoe
+    description: Simple deep file search function.
+    url: https://github.com/JujuAdams/Gumshoe
+  - title: Mathematical Scripts
+    description: A collection of math scripts.
+    url: https://github.com/adam-rumpf/game-maker-scripts
+  - title: Seedpod
+    description: A collection of scripts to improve the GML programming experience.
+    url: https://github.com/daikon-games/gm-seedpod
+  - title: Trixscript
+    description: Juices up your game with useful functions.
+    url: https://trixelized.itch.io/trixscript
+  - title: CoreExtension
+    description: A collection of CC0 programming libraries. (archived)
+    url: https://github.com/blueburncz/CoreExtension
+  - title: Voxeledphoton's FreeGMScripts
+    description: Additional GML helper functions. Some may be out of date with 2.3+ syntax.
+    url: https://github.com/vphoton/FreeGMScripts
+  - title: Motion Scripts
+    description: Provides replacement methods for built-in motion variables.
+    url: https://avis.itch.io/motion-scripts
+  - title: Canvas
+    description: Another great solution for surface management.
+    url: https://github.com/tabularelf/Canvas
+  - title: GMLodash
+    description: Functional programming in GML.
+    url: https://github.com/DatZach/GMLodash
+  - title: Autoframer
+    description: Automatically handles resizing the game view across different display and window sizes.
+    url: https://github.com/mstop4/auto-framer
+  - title: GML+
+    description: A script collection with a goal to "fill the gaps" in GML. 💸
+    url: https://xgasoft.itch.io/gmlp
+  - title: GMLive
+    description: Livecoding / interactive programming. 💸
+    url: https://yellowafterlife.itch.io/gamemaker-live
+  - title: gml-highscorer
+    description: Highscore and trophy system.
+    url: https://github.com/Grisgram/gml-highscorer
+  - title: SSave
+    description: Simple file saving system.
+    url: https://github.com/stoozey/SSave
+  - title: Catspeak
+    description: Cross-platform programming language for modding support.
+    url: https://github.com/katsaii/catspeak-lang
+  - title: JITSpeak
+    description: Improves Catspeak performance.
+    url: https://github.com/BenjaminUrquhart/JITSpeak
+  - title: GMBenchmark
+    description: A tool to benchmark GML code.
+    url: https://github.com/DragoniteSpam/GMBenchmark
+  - title: Figgy
+    description: Centralized and persistent live configs for seamless game tuning and balancing.
+    url: https://github.com/glebtsereteli/Figgy
+  - title: RenderStack
+    description: Organize your game's rendering into a customizable order.
+    url: https://github.com/FoxyOfJungle/RenderStack
+  - title: GMLiteSearch
+    description: Fast, flexible full‑text search for GameMaker. Built for small to medium datasets (10k‑50k+ docs) with real‑time indexing, fuzzy search, n‑grams, BM25/TF‑IDF scoring, and persistence.
+    url: https://github.com/erkan612/GMLiteSearch
+  - title: Iota
+    description: Lightweight timestep library.
+    url: https://github.com/JujuAdams/iota
+  - title: GMVex
+    description: Vector graphics framework with SVG support, TrueType font rendering, path boolean operations and fill/stroke rendering.
+    url: https://github.com/erkan612/GMVex
+  - title: RunGML
+    description: A runtime scripting language with a Lisp-like syntax. Facilitates modding support via included JSON files, and debugging/live coding via an in-game console.
+    url: https://github.com/sdelaughter/RunGML
+  - title: Tweeny
+    description: A fire-and-forget tweening library with support for animation curves and ease functions
+    url: https://github.com/Kruger0/Tweeny
+  - title: GMSmartAgent
+    description: "Decision-weighting AI for GameMaker. Utility scoring with response curves, per-target options, commitment, a frame-budget scheduler with priority tiers, and agents that learn from player choices: habit and preference models, re-ranking and prediction. Pure GML."
+    url: https://github.com/erkan612/GMSmartAgent
+- title: Tools
+  description: Things that work with project files or GameMaker itself rather than being something that's used in-game.
+  links:
+  - title: Stitch for VSCode
+    description: Edit GameMaker projects in VSCode.
+    url: https://marketplace.visualstudio.com/items?itemName=bscotch.bscotch-stitch-vscode
+  - title: GMEdit
+    description: Code editor to use in conjunction with GameMaker.
+    url: https://github.com/YellowAfterlife/GMEdit
+  - title: YYP Maker
+    description: Makes `.yyp` files for you.
+    url: https://sahaun.itch.io/yyp-maker
+  - title: Rubber
+    description: Compile GameMaker projects via the command line. Here's a [great guide](https://www.patreon.com/posts/how-to-build-36556955) on how to use it.
+    url: https://github.com/GameMakerDiscord/Rubber
+  - title: GMSnip
+    description: Experimental tool to define unlimited code snippets in the IDE.
+    url: https://manta-ray.itch.io/gmsnip
+  - title: sfGML
+    description: Generate GML code from strongly-typed Haxe.
+    url: https://yellowafterlife.itch.io/gamemaker-haxe
+  - title: Win7 patcher for GM2024.11+
+    description: Makes games made in new GM versions run on Windows 7.
+    url: https://yellowafterlife.itch.io/gm2024-win7-patcher
+  - title: RerouteAudio
+    description: Organizes audio files compiled games into subdirectories. 💸
+    url: https://yellowafterlife.itch.io/gamemaker-reroute-audio
+  - title: GMLC
+    description: Runtime compiler and interpreter to load, compile, and execute GML code at runtime.
+    url: https://github.com/tinkerer-red/GMLC
+  - title: GMLVM
+    description: An easy to use complete GML interpreter to execute GML at runtime.
+    url: https://github.com/erkan612/GMLVM
+- title: Debugging
+  links:
+  - title: rt-shell
+    description: Easy to use in-game shell. Create your own commands, command meta data, command suggestions, history, etc.
+    url: https://github.com/daikon-games/rt-shell
+  - title: Snitch
+    description: Crash and logging system.
+    url: https://github.com/JujuAdams/Snitch
+  - title: DeerLog
+    description: Small log writer.
+    url: https://mulfok.itch.io/gamemaker-deerlog
+  - title: Meta
+    description: Runtime asset inspector.
+    url: https://github.com/nommiin/meta
+  - title: FPS Speedometer
+    description: Pretty framerate display.
+    url: https://dragonite.itch.io/fps-speedometer-for-gamemaker
+  - title: Duck
+    description: A fast GML analyzer to enforce code styling and detect errors.
+    url: https://github.com/imlazyeye/duck
+  - title: Gobo
+    description: An opinionated code formatter for GML.
+    url: https://github.com/Pizzaandy/Gobo/
+  - title: Gobo (EttyKitty fork)
+    description: A bit less opinionated code formatter for GML, with more options and functionality.
+    url: https://github.com/EttyKitty/Gobo/
+  - title: Inspectron
+    description: A fluent API for easily creating GameMaker debug views.
+    url: https://github.com/shdwcat/Inspectron
+  - title: GMPulse
+    description: A runtime inspector and control panel. 💸
+    url: https://topherlicious.itch.io/gmpulse
+  - title: Lookout
+    description: Helpful debug overlay views.
+    url: https://github.com/glebtsereteli/Lookout
+  - title: Olympus
+    description: Testing Framework.
+    url: https://github.com/bscotch/olympus
+  - title: Ganary
+    description: Uses Olympus to perform regression tests.
+    url: https://github.com/bscotch/ganary
+  - title: gm-verrific
+    description: The ultimate automated testing framework.
+    url: https://github.com/Alphish/gm-verrific
+  - title: gms2-test
+    description: Unit testing framework.
+    url: https://github.com/pmarincak/gms2-test
+  - title: Crispy
+    description: Unit testing in GameMaker.
+    url: https://github.com/bfrymire/crispy
+- title: Input Handling
+  links:
+  - title: Input
+    description: No nonsense gamepad/keyboard library.
+    url: https://codeberg.org/offalynne/Input
+  - title: InputTouch
+    description: Touch controls plugin for Input.
+    url: https://github.com/AlubJ/InputTouch
+  - title: XeroInput
+    description: Another library to handle multiple inputs for a single action.
+    url: https://www.reddit.com/r/gamemaker/comments/icoh6m/xeroinput_gms23_input_handler/
+  - title: InputCandy
+    description: Similar to Input as it acts as a wrapper for SDL, with actions and signalling, but also provides testing, on-screen diagnostics, and some other UI components related to peripherals, as well as pre-built end-user configuration menus that can be easily restyled.
+    url: https://github.com/LAGameStudio/InputCandy
+  - title: Good Vibes
+    description: Device vibration.
+    url: https://github.com/mrdaneeyul/good-vibes
+  - title: Mouse Queue
+    description: Tracks the Windows mouse pointer with high precision.
+    url: https://github.com/YAL-GameMaker/window_mouse_queue
+  - title: Native Cursors
+    description: System-level custom cursors. 💸
+    url: https://yellowafterlife.itch.io/gamemaker-native-cursors
+  - title: Native Mouselock
+    description: System-level mouse locking. 💸
+    url: https://yellowafterlife.itch.io/gamemaker-native-mouselock
+  - title: Raw Input
+    description: Use multiple mice and keyboards. 💸
+    url: https://yellowafterlife.itch.io/gamemaker-raw-input
+- title: User Interface
+  links:
+  - title: Scribble
+    description: Efficient multi-effects text renderer.
+    url: https://github.com/JujuAdams/scribble
+  - title: Scripture
+    description: Another easy to use, highly compatible text renderer.
+    url: https://pixelatedpope.itch.io/scripture
+  - title: Chatterbox
+    description: Narrative scripting tool.
+    url: https://github.com/JujuAdams/chatterbox
+  - title: Textboxy
+    description: Simple textboxes.
+    url: https://github.com/glitchroy/textboxy
+  - title: Crochet
+    description: An interactive dialogue editor for writers and programmers.
+    url: https://github.com/FaultyFunctions/Crochet
+  - title: NotificationSystem
+    description: Notifications in GameMaker.
+    url: https://github.com/babaganosch/NotificationSystem
+  - title: YUI
+    description: A UI system with live reloading, template system, data binding, and a drag and drop feature.
+    url: https://github.com/shdwcat/YUI
+  - title: Guido
+    description: Simple immediate mode GUI framework.
+    url: https://github.com/JujuAdams/Guido
+  - title: GMUI-Framework
+    description: A pure GML solution to structure and control your menus, drawing parallels to .NET UI.
+    url: https://github.com/AlertStudios/GMUI-Framework
+  - title: GMUI
+    description: Immediate mode GameMaker UI library, tons of UI components.
+    url: https://github.com/erkan612/GMUI
+  - title: MajorGUI
+    description: Surface-based GUI that allows 100% control over UI styling and functionality.
+    url: https://github.com/erkan612/MajorGUI_GML
+  - title: GMS2-UI-Library
+    description: A Library Full of useful scripts for implementing your UI designs in GameMaker.
+    url: https://github.com/nabilatsoulcade/GMS2-UI-Library
+  - title: Emu UI
+    description: Common UI elements (text input, checkboxes, radio buttons, dialog boxes, etc).
+    url: https://github.com/DragoniteSpam/Emu
+  - title: Easy And Fast Menu
+    description: Simple implementation to have a menu up and running in seconds. Seems like a great fit if you're not looking for a bigger solution like GMUI.
+    url: https://pkgames.itch.io/easy-and-fast-menus-for-gms-23
+  - title: Pause Menu
+    description: Another smaller implementation but has a cool animation between menu options.
+    url: https://jasontomlee.itch.io/pause-menu-gamemaker-1-2
+  - title: Magpie
+    description: Generic Inventory System.
+    url: https://dragonite.itch.io/magpie
+  - title: ImGuiGML
+    description: DLL/GML wrapper of Dear ImGui.
+    url: https://rousr.itch.io/imguigml
+  - title: GUI Framework
+    description: GUI implementation from Niris Games.
+    url: https://niris.itch.io/gui-framework
+  - title: Menu Tutorial
+    description: FriendlyCosmonaut.
+    url: https://www.youtube.com/watch?v=1ITZOrI2qkA&list=PLSFMekK0JFgx2vmcCnttxxhrNVTjUB8R1
+  - title: Smart Clickable GUI
+    description: Pixelated Pope.
+    url: https://www.youtube.com/watch?v=RbBgE3cUShc
+  - title: zitk
+    description: Another interesting, Dear ImGui-inspired GUI toolkit. In development, but worth keeping an eye on.
+    url: https://github.com/TandyRum1024/zitk
+  - title: gooey
+    description: Sprite-based UI Library for GameMaker LTS.
+    url: https://manta-ray.itch.io/gooey
+  - title: SimpleUI
+    description: Minimalistic UI framework.
+    url: https://github.com/evolutionleo/SimpleUI
+  - title: LimeUI
+    description: Flexpanel system for modern, touch-friendly interfaces.
+    url: https://github.com/Limekys/LimeUI
+  - title: Bento
+    description: Cross-platform UI framework.
+    url: https://github.com/JujuAdams/Bento
+  - title: InteractiveBooks
+    description: Highly flexible, interactable books.
+    url: https://marketplace.gamemaker.io/assets/4858/now-free-interactive-books
+  - title: SimpleBook
+    description: Simple book rendering framework.
+    url: https://github.com/Gizmo199/SimpleBook
+- title: Localization
+  links:
+  - title: polyglot
+    description: Localization library.
+    url: https://github.com/daikon-games/polyglot
+  - title: gm-i18n
+    description: Internationalization of texts simply and quickly, using JSON files.
+    url: https://github.com/CreativeHandOficial/gm-i18n
+  - title: Lexicon
+    description: Another localization solution focused on simplifying implementation.
+    url: https://github.com/tabularelf/lexicon
+  - title: GMLocalize
+    description: Not a full localization solution. Extracts text strings for localization from a GameMaker Studio 2 project and saves it to a JSON file.
+    url: https://github.com/DragoniteSpam/GMLocalize2
+  - title: Small Pentapop Localization Tool
+    description: Similar export tool to GMLocalize but exports to a csv.
+    url: https://github.com/AntonBergaker/small_pp_localization_tool
+  - title: gms2-mofile
+    description: Mofile reader used for localization.
+    url: https://github.com/pmarincak/gms2-mofile
+  - title: cmnLoc
+    description: Localization library with a text extractor, short syntax, and ICU/pluralization support. 💸
+    url: https://yellowafterlife.itch.io/gamemaker-cmn-loc
+  - title: MythLoco
+    description: A localization system with a web-based strings editor.
+    url: https://mythloco.co.uk
+  - title: Krug's Localize System
+    description: A localization system with real-time Google Sheets API synchronization.
+    url: https://github.com/Kruger0/Localize
+- title: Physics
+  links:
+  - title: Loj Hadron Collider
+    description: A robust, pixel-perfect collision engine.
+    url: https://github.com/Lojemiru/Loj-Hadron-Collider
+  - title: On Slopes and Grids
+    description: A tutorial to implement 45° slopes.
+    url: https://forum.gamemaker.io/index.php?threads/on-slopes-and-grids-subpixel-perfect-topdown-movement-and-collision-line-without-objects.4073/
+  - title: GMS2 Platforming System
+    description: GameMaker implementation by Ben Allen and an expansion on Shaun Spalding's original 1.4 platformer tutorial.
+    url: https://benal.itch.io/basic-modern-platforming-system
+  - title: Inverse Kinematics Extension
+    description: A library for working with inverse kinematics.
+    url: https://github.com/tonystr/Inverse-Kinematics-Extension-for-Gamemaker
+  - title: Verlet Integration Library
+    description: Verlet integration by Sarek Lambert.
+    url: https://jamjamteam.itch.io/verlet-integration-gamemake-studio-2
+  - title: GMVerlet-Integration
+    description: Verlet integration example used for visuals.
+    url: https://github.com/tabularelf/GMVerlet-Integration
+  - title: Top-Down Movement & Collision
+    description: Robust object-based collision system from Pixelated Pope.
+    url: https://pixelatedpope.itch.io/tdmc/devlog/156556/converting-tdmc-to-use-tiles
+  - title: GMPhysX
+    description: Adds NVIDIA PhysX to GameMaker for physics-based 2D/3D games. 💸
+    url: https://bytecauldron.itch.io/gmphysx
+  - title: Fracture
+    description: Physics-based destruction for procedural Box2D fracture effects.
+    url: https://github.com/GlebTsereteli/Fracture
+- title: Sprites
+  links:
+  - title: AESnips
+    description: A sprite playback system.
+    url: https://github.com/angelwire/AESnips
+  - title: phgen
+    description: Placeholder asset generation.
+    url: https://github.com/squircledev/phgen
+  - title: SpriteSource
+    description: Utilities for creating art asset pipelines.
+    url: https://github.com/bscotch/stitch/tree/develop/packages/sprite-source
+  - title: PixelUpscaler
+    description: Pixel art upscaling shader for awkward resolutions for GameMaker.
+    url: https://github.com/JujuAdams/Pixel-Art-Upscaling
+  - title: ASESync
+    description: Automatically syncs aseprite files in GameMaker.
+    url: https://sahaun.itch.io/asesync
+  - title: conveyorbelt
+    description: Similar to ASESync. Export Aseprite files to GameMaker sprites.
+    url: https://github.com/imissmyfriends/conveyorbelt
+  - title: Collage
+    description: Texture page builder and image manager. Mimics GameMaker's texture page packing while offering higher flexibility.
+    url: https://github.com/tabularelf/Collage
+  - title: GM Animate
+    description: Sprite animation manager.
+    url: https://github.com/KormexGit/GM-Animate
+- title: Audio
+  links:
+  - title: GMEXT-FMOD
+    description: Official support for FMOD in GameMaker.
+    url: https://github.com/YoYoGames/GMEXT-FMOD
+  - title: FML
+    description: GameMaker bindings for the FMOD Studio API.
+    url: https://github.com/Nikkilae/fml
+  - title: Echo/Delay Effect
+    description: Optimized delay effect. 💸
+    url: https://madwolf-studios.itch.io/audio-echodelay-effect-for-gamemaker-studio-2
+  - title: wavload
+    description: Demonstrates how to externally load .wav files.
+    url: https://github.com/nkrapivin/wavload
+  - title: audioExt
+    description: Sound External Loader/Unloader Manager.
+    url: https://github.com/tabularelf/audioExt
+  - title: ExternalAudio
+    description: Load external .wav files at runtime.
+    url: https://github.com/NuxiiGit/ExternalAudio
+  - title: Phonix
+    description: Compact audio system. Great for dynamic music!
+    url: https://github.com/Andre-404/Phonix/
+  - title: Vinyl
+    description: Live updating audio system.
+    url: https://github.com/JujuAdams/Vinyl
+  - title: LineAudio
+    description: Audio helper functions.
+    url: https://github.com/WangleLine/LineAudio
+  - title: Bard
+    description: An engine for designing and implementing good audio in GameMaker. Updated to make use of the more recent GameMaker audio effects.
+    url: https://github.com/gl326/bard-audio
+  - title: SynthEngine
+    description: A fully-featured musical synthesizer for GameMaker.
+    url: https://topherlicious.itch.io/synthengine
+  - title: MusicTheoryLib
+    description: Convenient music theory utilities for GameMaker.
+    url: https://topherlicious.itch.io/musictheorylib
+  - title: WaveForm
+    description: Render audio wave forms from audio buffers in GameMaker.
+    url: https://topherlicious.itch.io/waveform
+  - title: WaveWrite
+    description: Read and write WAV files in GameMaker.
+    url: https://topherlicious.itch.io/wavewrite
+  - title: GMMidi
+    description: Read and write MIDI files in GameMaker.
+    url: https://topherlicious.itch.io/gmmidi
+  - title: EZAFX
+    description: Instant preset audio effects for GameMaker.
+    url: https://topherlicious.itch.io/ezafx
+  - title: GMSync
+    description: Perfectly sync game elements to the rhythm of your music.
+    url: https://topherlicious.itch.io/gmsync
+  - title: MicVol
+    description: Easily monitor microphone volume in real time in GameMaker. 💸
+    url: https://topherlicious.itch.io/micvol
+- title: Levels
+  links:
+  - title: LDtk to GMS
+    description: LDtk Importer.
+    url: https://shynif.itch.io/ldtk-to-gms
+  - title: LDtkParser
+    description: Advanced LDtk Importer.
+    url: https://github.com/evolutionleo/LDtkParser
+  - title: Room Data Inspector
+    description: Collects room data and stores it into a JSON for later use.
+    url: https://github.com/heygleeson/GM-RoomInspector
+  - title: Random Dungeon Generator
+    description: Combines user-defined chambers to create a dungeon.
+    url: https://github.com/BlaXun/Random-Dungeon-Generator-GMS-2.3
+  - title: Random Level Generator
+    description: A random level generation example (similar to Nuclear Throne) using GameMaker.
+    url: https://github.com/GameMakerDiscord/random-level-gen-gms2
+  - title: Wave Function Collapse
+    description: Generates a random tile map but not production ready in its current state.
+    url: https://quadolorgames.itch.io/wfc-gml-demo
+  - title: Destructible Terrain
+    description: An example of collidable, destructible terrain in GameMaker Studio using surfaces and grids.
+    url: https://github.com/niksudan/gms2-destructible-terrain
+  - title: Cellular Automata Caves
+    description: Generates huge caves in a few hundred milliseconds.
+    url: https://alessiogamedev.itch.io/gms-cellular-automata-algorithm
+  - title: GMRoomLoader
+    description: Streamlined room loading at runtime. Great for reusable room prefabs and procedural generation.
+    url: https://github.com/glebtsereteli/GMRoomLoader
+- title: Particles
+  links:
+  - title: Particle Editor
+    description: Create particles with an easy UI and export into GML code.
+    url: https://gamemakercasts.itch.io/particle-editor
+  - title: Particles Wrapper
+    description: A simplistic particle system wrapper that is designed to make creating particles fun and easy.
+    url: https://github.com/GamemakerCasts/particles
+  - title: Advanced Particles
+    description: A particle implementation that comes with its own delta timing methods.
+    url: https://limekys.itch.io/advanced-particle-system
+  - title: Pulse
+    description: A library to create more complex particle emitters, systems and particles.
+    url: https://github.com/Delfos1/Pulse
+  - title: Burrn
+    description: Built-in particle system that uses the particle asset built into the IDE.
+    url: https://github.com/FoxyOfJungle/Burrn
+- title: Lighting
+  links:
+  - title: Bulb
+    description: 2D lighting and shadows.
+    url: https://github.com/JujuAdams/Bulb
+  - title: GameMaker Lighting Engine
+    description: Tile-based Lighting Engine that projects shadows.
+    url: https://github.com/bilouw/Gamemaker-Lighting-Engine
+  - title: Lighting Systems
+    description: Very fast dynamic 2D lighting implementation from GrizzliusMaximus using shadow casting.
+    url: https://www.youtube.com/playlist?list=PLYVea5brHS8YHECGPoEp4_gWU-k6nWzUy
+  - title: Crystal
+    description: Complete and efficient 2D lighting & shadows solution. 💸
+    url: https://foxyofjungle.itch.io/crystal-2d-lighting-engine
+- title: Shaders
+  links:
+  - title: TransFX
+    description: Transition Library.
+    url: https://short-bread.itch.io/transfx
+  - title: Post-Processing FX
+    description: 50+ high-quality, customizable effects. 💸
+    url: https://foxyofjungle.itch.io/post-processing-fx
+  - title: Lens Distortion FOV
+    description: Useful FOV depth effect. 💸
+    url: https://foxyofjungle.itch.io/lens-distortion-fov-shader
+  - title: Fast Blur Area
+    description: Fast alpha blur shader effect in two lines of code. 💸
+    url: https://foxyofjungle.itch.io/foxey-blur-area
+  - title: Transitions Pro
+    description: 42 customizable transitions. 💸
+    url: https://foxyofjungle.itch.io/foxey-transitions-pro
+  - title: Sketch Cartoon Shader
+    description: Turn your game visuals into a drawing/sketch style. 💸
+    url: https://foxyofjungle.itch.io/sketch-cartoon-shader
+  - title: 2D Water Reflections
+    description: Customizable water object to easily display reflections. 💸
+    url: https://foxyofjungle.itch.io/water-reflective
+  - title: BJRTFX
+    description: Zik's CRT Utility Shader.
+    url: https://zikbakguru.itch.io/bjrtfx
+  - title: bktGlitch
+    description: Glitch shader.
+    url: https://odditica.itch.io/bktglitch
+  - title: "H O R R I - F I"
+    description: VHS Shader.
+    url: https://gizmo199.itch.io/horri-fi
+  - title: Depth Sorted Silhouettes
+    description: Example project to demonstrate shader-based depth sorting silhouettes. Tested on PC, Mac, HTML5, and Android.
+    url: https://pixelatedpope.itch.io/depth-sorted-silhouette-example
+  - title: GMShaders.com
+    description: Shader tutorials from Xor. Originally hosted at "xorshaders.com".
+    url: https://gmshaders.com/
+  - title: 1PassBlur
+    description: Blur Shader with adjustable radius.
+    url: https://github.com/XorDev/1PassBlur/wiki
+  - title: Bokeh Blur
+    description: Extension of the 1PassBlur which provides a different look. Similar to a real lens blur. Although it's much slower than 1Pass or Dual-Kawase.
+    url: https://github.com/XorDev/Bokeh/wiki
+  - title: Dual-Kawase
+    description: Blur Shader that limits radius but is very efficient.
+    url: https://github.com/XorDev/Dual-Kawase/wiki
+  - title: Xor's Halftone
+    description: A wonderful, versatile halftone shader. Lots of tweakable settings.
+    url: https://xordev.itch.io/halftone
+  - title: Voronoi
+    description: Sampled pixels on a Voronoi diagram.
+    url: https://github.com/XorDev/GMS-Voronoi-Pixels
+  - title: Fire-Fun
+    description: Some fun magic fireballs.
+    url: https://github.com/XorDev/Fire-Fun/wiki
+  - title: Jump Flooding
+    description: GML implementation of the jump flooding algorithm, using shaders.
+    url: https://terohannula.itch.io/jump-flooding-algorithm
+  - title: Outline Shader
+    description: Draws outlines around sprites using a shader.
+    url: https://github.com/Grisgram/gml-outline-shader-drawer
+  - title: Chameleon
+    description: Palette Swapper.
+    url: https://github.com/Lojemiru/Chameleon
+  - title: Xpanda
+    description: Include code from external files in your shaders.
+    url: https://github.com/GameMakerDiscord/Xpanda
+  - title: Shadertoy to GameMaker
+    description: Convert shadertoy.com shaders to run in GameMaker (GLSL ES).
+    url: https://github.com/jfkn1ght/Shadertoy2GM
+  - title: Shader Tutorials
+    description: Gaming Reverends.
+    url: https://www.youtube.com/watch?v=ch4BYqkL1w8&list=PL0kTSdIvQNCNE-BDKOlYu628AalMmXy_P
+  - title: Shader Tutorials
+    description: DragoniteSpam.
+    url: https://www.youtube.com/watch?v=a4S7LXx6-sQ&list=PL_hT--4HOvrdkihto8Xu7hhp1-5Gj8zsa
+- title: 3D
+  links:
+  - title: 3D-2D
+    description: Official tool to turn 3D models into 2D sprites.
+    url: https://github.com/YoYoGames/3D-2D
+  - title: BBMOD
+    description: 3D Rendering Solution. Comes with several modules to import obj, 3D camera setup, integration with ColMesh, and more.
+    url: https://github.com/blueburn-cz/BBMOD
+  - title: ColMesh
+    description: 3D Collision Library from TheSnidr.
+    url: https://forum.gamemaker.io/index.php?threads/colmesh-3d-collisions-made-easy.82765/
+  - title: BSP 4 GMS
+    description: Import BSP files into GameMaker. Currently just a demo but worth keeping an eye on.
+    url: https://cdlegasse.itch.io/ozarq-bsp-4-gms
+  - title: dotobj
+    description: Lightweight .obj/.mtl 3D model loader written in native GML.
+    url: https://github.com/JujuAdams/dotobj
+  - title: Bronze Box
+    description: Example of how to build 3D world models from a 2D grid.
+    url: https://github.com/cicadian/Bronze-Box
+  - title: DopeFish Respawned
+    description: Extensive WAD manager to load DOOM maps in GameMaker.
+    url: https://lemontoast-games.itch.io/dopefish-respawned
+  - title: Blender to GameMaker
+    description: A collection of scripts to export and import Blender models to and from GameMaker.
+    url: https://github.com/blender-to-gmstudio
+  - title: DmrVBM
+    description: Import/Export tools to load vertex buffer data out of Blender and into GMS.
+    url: https://github.com/Dreamer13sq/DmrVBM-blender-to-gms2
+  - title: Penguin
+    description: 3D model conversion tool.
+    url: https://dragonite.itch.io/penguin
+  - title: Three Mice In a Trench Coat
+    description: Source for a GameMaker 3D game.
+    url: https://github.com/XorDev/ThreeMiceInaTrenchcoat
+  - title: sPart
+    description: 3D Particle System from TheSnidr.
+    url: https://marketplace.gamemaker.io/assets/7299/spart-3d-particle-system
+  - title: Terrain Editor
+    description: Exports terrain to GM models, obj, or vertex buffers.
+    url: https://dragonite.itch.io/terrain
+  - title: Snowy Snow
+    description: 3D Snow Shader.
+    url: https://dragonite.itch.io/snowy-snow
+  - title: Collisions
+    description: 3D collision system that works with native GML.
+    url: https://dragonite.itch.io/collisions
+  - title: Bonk
+    description: Another cool collision library handling a majority of collision shape use-cases.
+    url: https://github.com/JujuAdams/Bonk
+  - title: 3D Fragment Point Lights
+    description: 3D point lights using shaders. 💸
+    url: https://danieldavis.itch.io/ddg-point-light-shader-system
+  - title: 3D GameMaker Playlist
+    description: DragoniteSpam.
+    url: https://www.youtube.com/watch?v=ojfN--tdSNM&list=PL_hT--4HOvrcML9uqHe4fwBVTm650Vy3V
+  - title: 3D Collisions Playlist
+    description: DragoniteSpam.
+    url: https://www.youtube.com/watch?v=o7kjtTEMpeU&list=PL_hT--4HOvrf_VYo26LNl3zN5uwfuC3CC
+  - title: 3D Optimization Playlist
+    description: DragoniteSpam.
+    url: https://www.youtube.com/watch?v=knfAZbJJKNY&list=PL_hT--4HOvrf_CJSA7fVU1tkjGVv5Sq2t
+  - title: glTF parser
+    description: A model loader with support for animations.
+    url: https://bitbucket.org/tijit/gltf-parser-for-gamemaker-lts/src/main/
+  - title: GMFlux
+    description: Heightfield fluid simulation solver.
+    url: https://github.com/Fanatrick/GMFlux
+- title: Sprite Stacking
+  links:
+  - title: Beginners Guide to Sprite Stacking
+    description: A primer on sprite stacking from Avis. Check out part 2 from dev_dwarf as well.
+    url: https://medium.com/@avsnoopy/beginners-guide-to-sprite-stacking-in-gamemaker-studio-2-and-magica-voxel-part-1-f7a1394569c0
+  - title: Fauxton3D
+    description: Sprite stacking engine.
+    url: https://gizmo199.itch.io/fauxton3d
+  - title: Sprite Stacking Tutorials
+    description: Gizmo199.
+    url: https://www.youtube.com/watch?v=VIDN-nG3EOU&list=PL3Kbpztq9qwT9MbW_k4yyJU__or1r8P2j
+- title: Networking
+  links:
+  - title: Warp
+    description: A feature-rich framework for multiplayer games, written in GameMaker and Node.js.
+    url: https://github.com/evolutionleo/Warp
+  - title: EZ Networking
+    description: Host/client implementation with a chat feature.
+    url: https://jasontomlee.itch.io/easy-gms-networking-platformer-build
+  - title: Patchwire-GM
+    description: The network library from gm-core if you want to use this implementation without the entire gm-core suite.
+    url: https://github.com/gm-core/patchwire-gm
+  - title: GMHandshake
+    description: A Gist demonstrating a network handshake.
+    url: https://gist.github.com/nkrapivin/c73f5a962466a4ecb63187a009a300d8
+  - title: HTTP GML
+    description: Receive GET requests and upload files in GML.
+    url: https://github.com/Sidorakh/http.gml
+  - title: GMNest
+    description: Socket.IO extension for HTML5 games.
+    url: https://github.com/TimVN/GMNest
+  - title: MultiClient
+    description: Non-dll, multiple client launcher for network development.
+    url: https://github.com/tabularelf/MultiClient
+  - title: Multiplayer Networking Tutorial
+    description: Wizirdi.
+    url: https://www.youtube.com/watch?v=NbsXRuNijlo&list=PLxaJReoxlrY_S4MrCYjzFCSrNX1TUX626
+  - title: Good GameMaker Rollback
+    description: Rollback netcode library.
+    url: https://springrollgames.itch.io/ggmr
+  - title: GM Networking
+    description: Very simple network code demonstration.
+    url: https://github.com/gmclan-org/gm_networking
+  - title: Boomers Networking
+    description: Network library which mimics pre-GM:Studio favorite networking extension 39dll using GM native functions.
+    url: https://github.com/gmclan-org/gm_boomers_networking
+  - title: Rocket Networking Engine
+    description: Easy low-code multiplayer engine.
+    url: https://marketplace.gamemaker.io/assets/11424/rocket-networking-engine
+- title: Integrations
+  links:
+  - title: DHook
+    description: Discord integration.
+    url: https://github.com/tabularelf/DHook
+  - title: GMS2_RPC
+    description: Another Discord integration.
+    url: https://github.com/Mtax-Development/GMS2_RPC
+  - title: NekoPresence
+    description: Oops, all Discord integration.
+    url: https://marketplace.gamemaker.io/assets/9526/nekopresence
+  - title: GMHook
+    description: We really like Discord integration.
+    url: https://github.com/Kruger0/GMHook
+  - title: Steamworks.gml
+    description: "Various expansions to Steamworks SDK support in GameMaker: Studio."
+    url: https://github.com/YAL-GameMaker/steamworks.gml
+  - title: Parworks
+    description: Additional functionality for the YYG Steamworks extension.
+    url: https://github.com/nkrapivin/Parworks
+  - title: GOG.gml
+    description: A native extension for GOG.com SDK support.
+    url: https://github.com/GameMakerDiscord/GOG.gml
+  - title: GMTwitch
+    description: Twitch integration.
+    url: https://github.com/GameMakerDiscord/GMTwitch
+  - title: Github.gml
+    description: GitHub REST API.
+    url: https://github.com/AlubJ/GitHub.gml
+- title: Camera
+  links:
+  - title: "GameMaker Cameras: As Simple as Possible"
+    description: Pixelated Pope's guide on GameMaker's camera system.
+    url: https://www.youtube.com/watch?v=_g1LQ6aIJFk
+  - title: Camera System Guide
+    description: Getting started with cameras in GameMaker.
+    url: https://maddestudiosgames.com/gms2-meet-the-camera-system/
+  - title: Pixel Perfect Smooth Camera
+    description: An example of pixel-perfect yet smooth camera.
+    url: https://github.com/YAL-GameMaker/pixel-perfect-smooth-camera
+  - title: Dynamic Splitscreen
+    description: Local multiplayer split screen implementation that merges the camera when players are close.
+    url: https://maddestudios.itch.io/gms2-project-dynamic-splitscreen
+  - title: STANNcam
+    description: Camera and resolution manager.
+    url: https://github.com/jack27121/STANNcam
+  - title: Camera All-In-One
+    description: Editor, screenshake, view-resizing, follow modes, screen effects, etc. 💸
+    url: https://jasontomlee.itch.io/allinone-camera
+  - title: REZOL
+    description: Complete resolution & screen manager (with split-screen support). 💸
+    url: https://foxyofjungle.itch.io/rezol
+- title: Sequences
+  links:
+  - title: Sequences Tutorial
+    description: Shaun Spalding.
+    url: https://www.youtube.com/watch?v=WO6gzhrx5b8
+  - title: Making Splash Screen Sequences
+    description: Mash Arcade.
+    url: https://www.youtube.com/watch?v=hTh5UpFxx1E
+  - title: DuplicateSequence
+    description: Make a deep copy of sequence assets/structs for editing at runtime.
+    url: https://github.com/KeeVeeGames/DuplicateSequence.gml
+- title: State Machines
+  links:
+  - title: SnowState
+    description: Robust finite state machine.
+    url: https://github.com/sohomsahaun/SnowState
+  - title: FastSM
+    description: Lightweight alternative to SnowState.
+    url: https://github.com/JulianDicken/FastSM
+  - title: wFSM
+    description: Another Easy-to-use Finite State Machine library.
+    url: https://mors-games.itch.io/wfsm
+  - title: True State
+    description: Feature-rich finite state machine to handle complex objects.
+    url: https://pixelatedpope.itch.io/truestate
+  - title: Pinocchio
+    description: State-based animation system.
+    url: https://github.com/JujuAdams/Pinocchio
+  - title: BehaviorTree
+    description: A simple behavior tree system.
+    url: https://github.com/Gizmo199/BehaviorTree
+  - title: FSM AI
+    description: Finite state machine for NPC AI.
+    url: https://github.com/gmclan-org/FSM-AI-module
+- title: Pathing
+  links:
+  - title: Aquila
+    description: A* Pathfinding implementation.
+    url: https://dragonite.itch.io/aquila
+  - title: A-Star-Pathing
+    description: Another A* pathfinding implementation.
+    url: https://github.com/helloalbertdang/A-Star-Pathing
+  - title: Grid-based Pathfinding Scripts
+    description: Flexible pathfinding system with 3 different algorithms.
+    url: https://proton-squid.itch.io/pathfinding
+  - title: Pathfinding in graph
+    description: Shortest pathfinding system in (weighted) graph, using Dijkstra algorithm.
+    url: https://github.com/gmclan-org/dijkstra-graph
+  - title: PathPlus
+    description: Enhance GameMaker Paths with CatmullRom and Bezier Interpolations.
+    url: https://delfos1.itch.io/pathplus-for-gamemaker/devlog/1115089/pathplus-220-follower-and-spriter
+  - title: GMNav
+    description: High-performance, resumable navigation engine for GameMaker that handles grid, isometric, hex, and platformer maps with flow fields, dynamic costs, and multi-agent pathfinding.
+    url: https://github.com/erkan612/GMNav
+- title: Useful Extras
+  links:
+  - title: Animated Flag
+    description: Vertex-animated flag.
+    url: https://github.com/Grisgram/gml-animated-flag
+  - title: Danmaku Project
+    description: Bullet hell engine.
+    url: https://github.com/OmegaX1000/DanmakuProject
+  - title: OrbinautFramework
+    description: Accurate framework to make classic Sonic games.
+    url: https://github.com/TrianglyRU/OrbinautFramework
+  - title: Mouse Trail Effect
+    description: Shows how to trace a line with primitives to create a colorful trail.
+    url: https://all-x.itch.io/gms2-mouse-trail-effect
+  - title: Starfield Generator
+    description: A script to generate starfields in GameMaker's GML language.
+    url: https://github.com/PixelProphecy/gml_starfield_generator
+  - title: CleanShapes
+    description: Antialiased primitives library for GameMaker.
+    url: https://github.com/JujuAdams/Clean-Shapes
+  - title: GMLScripts.com
+    description: Dozens of helper scripts, organized similarly to the official documentation.
+    url: https://www.gmlscripts.com/script/index
+  - title: GM48 Resources
+    description: Free resources from the community to become better at GameMaker Studio, game development and game jams.
+    url: https://gm48.net/resources
+  - title: GameMaker Kitchen
+    description: Another great resource for open source libraries, assets, and snippets.
+    url: https://www.gamemakerkitchen.com/
+  - title: Dracula Theme
+    description: A dark theme for the IDE.
+    url: https://github.com/dracula/gamemaker-studio
+  - title: Gruvbox Theme
+    description: A retro groove theme for the IDE.
+    url: https://github.com/heygleeson/Gruvbox-GMTheme
+  - title: 2.3 Syntax in Detail
+    description: A full guide of the syntax features/changes in GML from Yal.
+    url: https://yal.cc/gamemaker-2-3-syntax-in-details/
+  - title: GameMaker Garbage Collection
+    description: How garbage collection works in GML.
+    url: https://gist.github.com/DatZach/96a30d6ae4225f8ec152719e57aed26b
+  - title: GitHub Yacc to GML Fix
+    description: Tell GitHub your repo is all GML, not Yacc.
+    url: https://www.reddit.com/r/gamemaker/comments/n5m35l/a_simple_fix_for_github_incorrectly_detecting/
+  - title: GameMaker Repo Badges
+    description: Fancy badges to add to your README files.
+    url: https://github.com/matthiaszarzecki/MadeWithGameMakerStudioBadges
+  - title: GameMaker Discord Community GitHub
+    description: Have you made a gamemaker tool you want to share? Consider submitting it to the official Discord's GitHub.
+    url: https://github.com/GameMakerDiscord
+  - title: Source Control with Git & GameMaker
+    description: FriendlyCosmonaut.
+    url: https://www.youtube.com/watch?v=UZG-P68xWio&list=PLSFMekK0JFgzmyDxVxj5Cctafu5UX_vUC
+  - title: Game Resolution & Aspect Ratio Management
+    description: Pixelated Pope.
+    url: https://www.youtube.com/watch?v=_g1LQ6aIJFk&list=PLXkVsacazW2qvdnKNzgBLkUwlgi3FU-VO
+  - title: Setting up a Virtual Machine for GameMaker
+    description: MicahTheManiac.
+    url: https://www.youtube.com/watch?v=cK5k1_zN4eM
+  - title: Making Attacks Feel Good
+    description: Blobfish.
+    url: https://www.youtube.com/watch?v=RWkMsD2WUz8
+  - title: Tome
+    description: Automatically generate documentation sites from GameMaker projects.
+    url: https://github.com/chesrowe/Tome/
+  - title: Piano example
+    description: Example of playing instrument notes by changing pitch, using only one audio file.
+    url: https://github.com/gmclan-org/piano_example
+  - title: Compatibility scripts
+    description: Scripts that are used by GM when importing GM:S 1.4 projects, taken directly from runtime files.
+    url: https://github.com/gmclan-org/compatibility-scripts
+  - title: Pause example
+    description: Simple example of a pause screen without using surfaces.
+    url: https://github.com/gmclan-org/pause_no_surface
+  - title: Build Automation, CI/CD
+    description: Tutorial on using GitHub Actions as a CI/CD pipeline to automate building games.
+    url: https://gist.github.com/shichen85/887d237cdc4338fa3f4e4749a14990db
+  - title: BROKVN
+    description: A visual novel engine.
+    url: https://cowcat.itch.io/brokvn-engine
+  - title: AssParser
+    description: Subtitle support for video playback.
+    url: https://github.com/DecadeDecaf/AssParser
+  - title: Ultimate Optimization Tier List
+    description: Excellent forum thread on GameMaker optimization.
+    url: https://forum.gamemaker.io/index.php?threads/the-ultimate-gamemaker-optimization-tier-list.122141/
+- title: Blogs
+  links:
+  - title: RefresherTowel
+    description: Contains several posts on level generation.
+    url: https://refreshertowelgames.wordpress.com/category/tutorial/
+  - title: Tony Str
+    description: Some great articles on working with JSON, regular expressions *(regex)*, and drawing circles in GML.
+    url: https://tonystr.net/
+  - title: Meseta on Game Dev
+    description: Seasoned GameMaker dev's thoughts on GameMaker concepts and libraries.
+    url: https://meseta.dev/
+  - title: Thoughts On GameMaker
+    description: Not a traditional blog but has great info on different GML techniques.
+    url: https://github.com/JujuAdams/ThoughtsOnGameMaker
+  - title: YellowAfterlife
+    description: Tutorials on intermediate/advanced topics.
+    url: https://yal.cc/category/gm/
+- title: YouTube
+  links:
+  - title: Jordan Guillou
+    description: Hobbyist indie dev with a few GameMaker-related tutorials.
+    url: https://www.youtube.com/channel/UCBmOLRTaPrfOxnTqpCLrwdQ
+  - title: DragoniteSpam
+    description: Covers highly technical elements of GameMaker with a focus on 3D.
+    url: https://www.youtube.com/c/DragoniteSpam
+  - title: Shaun Spalding
+    description: Previous community manager at YoYo Games. Has a wide variety of beginner-friendly GameMaker tutorials and helpful updates on new GameMaker features.
+    url: https://www.youtube.com/c/ShaunSpalding
+  - title: FriendlyCosmonaut
+    description: Great playlist on building a farming RPG in GameMaker with several other tutorials.
+    url: https://www.youtube.com/c/FriendlyCosmonaut
+  - title: Pixelated Pope
+    description: Guides on GameMaker resolution management, cameras, GUI, and more.
+    url: https://www.youtube.com/c/PixelatedPope
+  - title: Xor
+    description: Tons of shader demonstrations with a focus on 3D.
+    url: https://www.youtube.com/c/XorDev
+  - title: GamingEngineer
+    description: A GameMaker developer that has been in the community for many years. They have a wide variety videos showcasing what GameMaker is capable of, with a focus on 3D.
+    url: https://www.youtube.com/c/GamingEngineer
+  - title: TheSnidr
+    description: A lot of awesome 3D showcases and tutorials for GameMaker.
+    url: https://www.youtube.com/c/TheSnidr
+  - title: Peyton Burnham
+    description: GameMaker tutorials for top-down shooters and RPGs.
+    url: https://www.youtube.com/channel/UCfh2Q3TsvlxM1S2GvXQ4eeQ
+  - title: Gaming Reverends
+    description: If you want to learn foundational material regarding GameMaker shaders, the "Shaders for Hobby-Programmers" playlist is definitely worth checking out.
+    url: https://www.youtube.com/channel/UC7fkptPD1FHQyDc9Fnm9S_A
+  - title: Let's Learn This Together
+    description: Small indie dev company with a focus on providing GameMaker guides.
+    url: https://www.youtube.com/c/LetsLearnThisTogether
+  - title: Matharoo
+    description: Tons of free GameMaker tutorials and news about GameMaker.
+    url: https://www.youtube.com/c/GameMakerStationMatharoo
+  - title: GravityShift Games
+    description: A couple of genre-specific GameMaker tutorials, integrating databases into GameMaker, and more.
+    url: https://www.youtube.com/c/SlasherXGAMES/
+  - title: Slyddar
+    description: A channel dedicated to both DnD and GML tutorials.
+    url: https://www.youtube.com/c/Slyddar/
+  - title: SamSpadeGameDev
+    description: In-depth coding tutorials for the hobbyist game maker.
+    url: https://www.youtube.com/@SamSpadeGameDev
+  - title: gentoo's iceberg Playlist
+    description: Series based on iceberg to display advanced programming ideas in GameMaker.
+    url: https://www.youtube.com/playlist?list=PLks6h7R6jAUGrofUAQB178r6K8h43Ml5-

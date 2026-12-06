@@ -1,0 +1,319 @@
+- title: Integrations
+  links:
+  - title: "@appetize/Playwright"
+    description: Mobile tests for web or native apps on [Appetize](https://www.appetize.io)'s virtual devices using Playwright Test Runner.
+    url: https://docs.appetize.io/testing
+  - title: appwright
+    description: Mobile tests using Appium with Playwright Test Runner.
+    url: https://www.npmjs.com/package/appwright
+  - title: artillery-engine-playwright
+    description: Load testing with Playwright.
+    url: https://github.com/artilleryio/artillery/tree/main/packages/artillery-engine-playwright
+  - title: "@axe-core/Playwright"
+    description: Official Axe integration with Playwright.
+    url: https://github.com/dequelabs/axe-core-npm/blob/develop/packages/playwright/README.md
+  - title: axe-playwright
+    description: Unofficial integration of Axe with Playwright.
+    url: https://github.com/abhinaba-ghosh/axe-playwright
+  - title: Chromium for Serverless platforms
+    description: Prebuilt Chromium binaries for Playwright on serverless platforms.
+    url: "https://github.com/Sparticuz/chromium?tab=readme-ov-file#usage-with-playwright"
+  - title: CodeceptJS
+    description: Supercharged End 2 End Testing Framework for Node.js.
+    url: https://github.com/Codeception/CodeceptJS
+  - title: cucumber-playwright
+    description: A starter repo for writing E2E tests based on Cucumber with Playwright using TypeScript.
+    url: https://github.com/Tallyb/cucumber-playwright
+  - title: "@guidepup/Playwright"
+    description: VoiceOver and NVDA screen reader driver integration for Playwright.
+    url: https://github.com/guidepup/guidepup-playwright
+  - title: Happo
+    description: Catch unexpected visual and accessibility changes and UI bugs.
+    url: https://docs.happo.io/docs/playwright
+  - title: Playwright Angular Schematic
+    description: Adds Playwright Test to your Angular project.
+    url: https://github.com/playwright-community/playwright-ng-schematics
+  - title: playwright-bdd
+    description: BDD testing with Playwright runner and CucumberJS.
+    url: https://github.com/vitalets/playwright-bdd
+  - title: Playwright CRX
+    description: Playwright codegen as a chrome extension. Available in [Chrome Web Store](https://chromewebstore.google.com/detail/playwright-crx/jambeljnbnfbkcpnoiaedcabbgmnnlcd).
+    url: https://github.com/ruifigueira/playwright-crx
+  - title: playwright-graphql
+    description: Generates a type‑safe GraphQL client and fixtures for Playwright API tests, with a CLI for schema/operation generation and optional coverage reporting.
+    url: https://www.npmjs.com/package/playwright-graphql?activeTab=readme
+  - title: playwright-pytest
+    description: Official Pytest plugin for using Playwright pages with fixtures.
+    url: https://github.com/microsoft/playwright-pytest/
+  - title: Serenity/JS
+    description: Acceptance testing, reporting, and test integration framework for Playwright, implementing the [Screenplay Pattern](https://serenity-js.org/handbook/design/screenplay-pattern/).
+    url: https://serenity-js.org
+- title: Language Support
+  links:
+  - title: Playwright
+    description: Official Playwright in Node.js (JavaScript and TypeScript).
+    url: https://git.io/JT2bj
+  - title: playwright-dotnet
+    description: Official Playwright port to .NET.
+    url: https://github.com/microsoft/playwright-dotnet
+  - title: playwright-java
+    description: Official Playwright port to Java.
+    url: https://github.com/microsoft/playwright-java
+  - title: playwright-python
+    description: Official Playwright port to Python.
+    url: https://github.com/microsoft/playwright-python
+  - title: playwright-go
+    description: Playwright port for Golang.
+    url: https://github.com/playwright-community/playwright-go
+  - title: playwright-perl
+    description: Playwright port for Perl.
+    url: https://github.com/teodesian/playwright-perl
+  - title: playwright-php
+    description: Playwright port for PHP.
+    url: https://github.com/playwright-php/playwright
+  - title: playwright-ruby-client
+    description: Playwright port for Ruby.
+    url: https://github.com/YusukeIwaki/playwright-ruby-client
+  - title: playwright-rust
+    description: Playwright port for Rust.
+    url: https://github.com/padamson/playwright-rust
+- title: Utils
+  links:
+  - title: assay
+    description: Deterministic QA CLI that uses Playwright to drive every control on a local page and report where the page contradicts itself.
+    url: https://github.com/awss1i/assay
+  - title: "@bgotink/playwright-coverage"
+    description: Report coverage on Playwright tests using v8 coverage, without requiring any instrumentation.
+    url: https://github.com/bgotink/playwright-coverage
+  - title: BrowserClaw
+    description: AI browser automation via accessibility snapshots and ref targeting, built on Playwright.
+    url: https://github.com/idan-rubin/browserclaw
+  - title: eslint-plugin-playwright
+    description: ESLint plugin for your Playwright testing needs.
+    url: https://github.com/playwright-community/eslint-plugin-playwright
+  - title: "@global-cache/Playwright"
+    description: A key-value cache for sharing data between parallel workers and test runs.
+    url: https://github.com/vitalets/global-cache
+  - title: Heroshot
+    description: Documentation screenshot automation. Visual picker to define screenshots, one command to regenerate them all.
+    url: https://github.com/omachala/heroshot
+  - title: Libretto
+    description: Open-source Playwright-based toolkit and CLI for coding agents to inspect pages, capture network traffic, and generate automation scripts.
+    url: https://github.com/saffron-health/libretto
+  - title: Moon
+    description: Tools for executing Playwright tests in parallel in a Kubernetes cluster.
+    url: https://github.com/aerokube/moon
+  - title: nextcov
+    description: V8 code coverage collection and merging for Next.js apps tested with Playwright, unifying unit, component, and integration coverage into a single report.
+    url: https://github.com/stevez/nextcov
+  - title: octomind.dev
+    description: Auto-generated, run & maintained with AI-assisted test case discovery.
+    url: https://octomind.dev
+  - title: playwright-best-practices-skill
+    description: AI Skill to make agents experts at writing, debugging and maintaining Playwright tests.
+    url: https://github.com/currents-dev/playwright-best-practices-skill
+  - title: Playwright-cleanup
+    description: A Playwright cleanup tool that simplifies test cleanup by undoing any changes to the testing environment.
+    url: https://www.npmjs.com/package/playwright-cleanup
+  - title: playwright-elements
+    description: Playwright test extension for creation of reusable, chainable component elements to reduce page object boilerplate.
+    url: https://danteukraine.github.io/playwright-elements
+  - title: playwright-magic-steps
+    description: Auto-transform JavaScript comments into Playwright steps.
+    url: https://github.com/vitalets/playwright-magic-steps
+  - title: playwright-network-cache
+    description: Speed up Playwright tests by caching network requests on the filesystem.
+    url: https://github.com/vitalets/playwright-network-cache
+  - title: Playwright-performance
+    description: Plugin for measuring and analyzing performance of tested flows using Playwright.
+    url: https://www.npmjs.com/package/playwright-performance
+  - title: pixelpact
+    description: Extracts a visual contract from a reference page and reports the size, color, spacing and typography values that drifted in an implementation.
+    url: https://github.com/jamalkamaladdin/pixelpact
+  - title: playwright-python-language-injection
+    description: Language injection definitions for CSS/JS syntax highlighting when using `python-playwright` in PyCharm.
+    url: https://github.com/Mattwmaster58/playwright-python-language-injection
+  - title: playwright-recorder-plus
+    description: Higher-quality alternative to the built-in `recordVideo`, with H.264/VP9 output, pause/resume, crop, multi-page contexts, and inline audio scheduling.
+    url: https://github.com/MuTsunTsai/playwright-recorder-plus
+  - title: playwright-skill
+    description: 70+ production-tested Playwright skills for coding agents covering best practices, POM patterns, CI/CD, and migration paths.
+    url: https://github.com/testdino-hq/playwright-skill
+  - title: playwright-soak-test
+    description: Catches memory leaks by repeating a user flow in one browser session and tracking DOM node and listener counts.
+    url: https://github.com/denodell/playwright-soak-test
+  - title: playwright-test-coverage
+    description: Plugin to collect code coverage from running Playwright tests.
+    url: https://github.com/anishkny/playwright-test-coverage
+  - title: Playwright Test for VSCode
+    description: Official Playwright test extension for VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright
+  - title: playwright-ui5
+    description: Custom selector engine for sapui5.
+    url: https://github.com/detachhead/playwright-ui5
+  - title: playwright-xpath
+    description: Custom selector engine for xpath 2 and 3.
+    url: https://github.com/detachhead/playwright-xpath
+  - title: POMWright
+    description: TypeScript-based Page Object Model framework with automatic nested/chained locator generation.
+    url: https://github.com/DyHex/POMWright
+  - title: selenosis
+    description: Stateless Kubernetes-native hub that routes Selenium, Playwright, and MCP sessions to on-demand browser pods via custom resources.
+    url: https://github.com/alcounit/selenosis
+  - title: supercov
+    description: Wraps an existing Playwright test run to report line, branch and MC/DC coverage per test, worker and retry, without config or a custom reporter.
+    url: https://github.com/supercorp-ai/supercov
+  - title: TestingBot
+    description: Connect your Playwright tests with browsers in the Cloud.
+    url: https://testingbot.com
+  - title: Try Playwright
+    description: Interactive playground for running Playwright tests.
+    url: https://try.playwright.tech
+- title: Scraping & Automation
+  links:
+  - title: AntiBrow
+    description: Patched Chromium that returns a standard Playwright BrowserContext over CDP, with fingerprints applied in the C++ layer instead of injected scripts. MIT SDKs for Python and JavaScript, plus an MCP server mode.
+    url: https://github.com/antibrow/antibrow
+  - title: Browser Use Cloud
+    description: Managed stealth Chromium for Playwright over `connectOverCDP`, with CAPTCHA solving and residential proxies.
+    url: https://browser-use.com/playwright
+  - title: Browserless
+    description: Connects Playwright to remote managed browsers over WebSocket, with stealth and CAPTCHA handling.
+    url: https://github.com/browserless/browserless
+  - title: browsers-benchmark
+    description: Benchmark tool for testing browser automation engines against bot detection systems (Cloudflare, DataDome, reCAPTCHA, Akamai, PerimeterX, Kasada, ...).
+    url: https://github.com/techinz/browsers-benchmark
+  - title: camofox-browser
+    description: Stealth headless browser server usable as a Playwright-compatible automation backend, with anti-detection built in.
+    url: https://github.com/jo-inc/camofox-browser
+  - title: CloakBrowser
+    description: Stealth Chromium with source-level fingerprint patches and a Playwright-compatible wrapper for Python and JavaScript.
+    url: https://github.com/CloakHQ/CloakBrowser
+  - title: Figranium
+    description: Build complex browser workflows visually and execute them via API. Dockerized and Playwright-based.
+    url: https://github.com/figranium/figranium
+  - title: Human Browser
+    description: Playwright drop-in that runs scripts on managed cloud browsers with residential IPs and device fingerprints, with an A2A + MCP endpoint.
+    url: https://humanbrowser.cloud
+  - title: invisible_playwright
+    description: Drop-in Playwright replacement using a patched Firefox with source-level fingerprint and anti-detection patches.
+    url: https://github.com/feder-cr/invisible_playwright
+  - title: playwright-captcha
+    description: Automated captcha solving for Playwright, Patchright and Camoufox. Supports Cloudflare Turnstile, reCAPTCHA V2 & V3.
+    url: https://github.com/techinz/playwright-captcha
+- title: AI & Agents
+  links:
+  - title: agentic-playwright
+    description: Playwright and TypeScript test scaffold with a rules file, skills and lint gates for coding agents (Claude Code, Codex, Cursor, Copilot), installed with `npm create agentic-playwright`.
+    url: https://github.com/idavidov13/agentic-playwright
+  - title: Cutaway
+    description: Coding agents record polished demo videos of web flows from a JSON script, with a zooming camera, a human-paced cursor and motion blur.
+    url: https://github.com/half144/cutaway
+  - title: DemoForge
+    description: Turns a Playwright flow file into a narrated product demo video with auto-zoom on clicks.
+    url: https://github.com/DixitRam/Demo-Forge
+  - title: e2e
+    description: End-to-end testing framework using Playwright for browser tests, with natural-language agent steps, locator assertions, and replay of verified actions.
+    url: https://github.com/e2e-inc/e2e
+  - title: Playwright Agent CLI
+    description: Official command-line interface for browser automation designed for coding agents, with token-efficient commands and installable skills.
+    url: https://playwright.dev/agent-cli/introduction
+  - title: Playwright MCP
+    description: Official Model Context Protocol server that gives LLMs browser automation via Playwright accessibility snapshots.
+    url: https://github.com/microsoft/playwright-mcp
+  - title: show-your-work
+    description: Claude Code plugin that plays Playwright test recordings inline in the terminal, with before/after runs side by side.
+    url: https://github.com/iamumeransari/claude-show-your-work
+  - title: Webcmd
+    description: CLI built on Playwright that learns a site's navigation once and compiles it into deterministic per-site commands for coding agents.
+    url: https://github.com/agentrhq/webcmd
+- title: Reporters
+  links:
+  - title: allure-playwright
+    description: Allure integration with Playwright Test framework.
+    url: https://github.com/allure-framework/allure-js/tree/master/packages/allure-playwright
+  - title: Checkly
+    description: Uploads Playwright test results, screenshots, videos and traces to the Checkly platform for monitoring and debugging across global regions.
+    url: https://www.checklyhq.com/docs/detect/testing/playwright-reporter/
+  - title: currents-dev
+    description: A Cloud Dashboard to debug, troubleshoot and analyze parallel Playwright CI tests.
+    url: https://currents.dev/
+  - title: echoed
+    description: Makes tests observable by visualizing OpenTelemetry data in HTML.
+    url: https://github.com/mrasu/echoed
+  - title: kinora
+    description: "Self-hostable dashboard for Playwright reports across projects and over time: pass rate, trends, per-test flaky/fail rate, and an embedded trace viewer that opens failures inline."
+    url: https://github.com/Kinora-dev/kinora
+  - title: monocart-reporter
+    description: A Playwright test reporter, shows suites/cases/steps in html grid.
+    url: https://github.com/cenfun/monocart-reporter
+  - title: Piwi
+    description: Self-hosted Playwright dashboard with live run streaming, cross-project analytics, locator healing, flaky tracking, MCP server, and optional AI-assisted diagnosis.
+    url: https://github.com/PiwiTests/platform
+  - title: playwright-ctrf-json-reporter
+    description: A Playwright JSON test results reporter that follows the CTRF schema.
+    url: https://github.com/ctrf-io/playwright-ctrf-json-reporter
+  - title: playwright-opentelemetry
+    description: OpenTelemetry reporter for Playwright with trace propagation, OTLP export, and a viewer pairing screenshots with backend spans.
+    url: https://github.com/endformdev/playwright-opentelemetry
+  - title: playwright-slack-report
+    description: Publish your Playwright test results to your favorite Slack channel(s).
+    url: https://github.com/ryanrosello-og/playwright-slack-report
+  - title: playwright-smart-reporter
+    description: A feature-rich HTML reporter with stability grades, trend analytics, retry analysis, performance tracking, and optional AI-powered failure analysis.
+    url: https://www.npmjs.com/package/playwright-smart-reporter
+  - title: playwright-tesults-reporter
+    description: A library for uploading test results to Tesults from Playwright.
+    url: https://github.com/tesults/playwright-tesults-reporter
+  - title: playwright-xray
+    description: Playwright Xray Reporter, send test executions to Jira / Xray.
+    url: https://github.com/inluxc/playwright-xray
+  - title: qase
+    description: Playwright Qase Reporter, send test executions to [qase](https://qase.io).
+    url: https://github.com/qase-tms/qase-javascript/tree/main/qase-playwright
+  - title: TestDino
+    description: An AI Cloud platform for Playwright test analytics with instant failure debugging, flaky test detection, and ML categorization.
+    url: https://testdino.com
+  - title: testomatio-reporter
+    description: Runs and sends test executions to the TCMS testomatio, Jira / Linear / Azure DevOps task management.
+    url: https://github.com/testomatio/reporter
+  - title: playwright-timeline-reporter
+    description: An interactive timeline reporter to optimize your test run performance and worker utilization.
+    url: https://github.com/vitalets/playwright-timeline-reporter
+- title: Showcases
+  links:
+  - title: Elastic APM JS agent
+    description: Playwright is used to run benchmark tests across browsers.
+    url: https://github.com/elastic/apm-agent-rum-js
+  - title: playwright-examples
+    description: Various testing scenarios with Playwright.
+    url: https://github.com/microsoft/playwright-examples
+  - title: TypeScript
+    description: Playwright is used to test TypeScript.js across browsers.
+    url: https://github.com/microsoft/TypeScript
+  - title: VS Code
+    description: Playwright is used to run cross-browser tests on their web builds.
+    url: https://github.com/microsoft/vscode
+  - title: xterm.js
+    description: Playwright is used to run cross-browser integration tests.
+    url: https://github.com/xtermjs/xterm.js
+- title: Guides
+  links:
+  - title: Currents Blog
+    description: Playwright articles written by QA professionals.
+    url: https://currents.dev/blog/playwright
+  - title: Playwright Tips (videos)
+    description: Video walkthroughs of common challenges testing and monitoring with Playwright.
+    url: https://www.youtube.com/playlist?list=PLMZDRUOi3a8NtMq3PUS5iJc2pee38rurc
+  - title: Playwright Weekly
+    description: Curated aggregator of Playwright articles & news from the internet.
+    url: https://playwrightweekly.com
+  - title: playwrightsolutions.com
+    description: Curated Selection of Playwright Automated Test Problems and Solutions.
+    url: https://playwrightsolutions.com
+  - title: serenity-js.org
+    description: Learn how to write acceptance tests in business language using Playwright and the Serenity/JS Screenplay Pattern.
+    url: https://serenity-js.org/handbook/web-testing/your-first-web-scenario/
+  - title: Testing 3D applications with Playwright on GPU
+    description: Recipe to enable hardware acceleration for Playwright tests on CI.
+    url: https://blog.promaton.com/testing-3d-applications-with-playwright-on-gpu-1e9cfc8b54a9

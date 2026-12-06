@@ -1,0 +1,150 @@
+- title: Books
+  description: Books to read on chess.
+  links:
+  - title: Chess Problems
+    description: Collection of chess puzzles.
+    url: https://kairavacademydotcom.files.wordpress.com/2013/06/john-thursby-75-chess-problems.pdf
+  - title: Chess strategy
+    description: HTML version of chess strategy by Edward Lasker.
+    url: http://www.gutenberg.org/cache/epub/5614/pg5614-images.html
+  - title: Sicilian Dragon
+    description: Attacking plans for black.
+    url: http://www.chesscity.com/PDF/Sicilian_Dragon_Black_Attacks_ssd.pdf
+- title: FEN Parsers
+  description: Forsyth–Edwards Notation (FEN) is a standard notation for describing a particular board position of a chess game.
+  links:
+  - title: fenparser by tlehman
+    description: A parser for Forsyth-Edwards Notation wriitten in Python.
+    url: https://github.com/tlehman/fenparser
+  - title: fen by ucarion
+    description: A Rust Forsyth-Edwards notation parser with proper error handling.
+    url: https://github.com/ucarion/fen
+  - title: fen-diagram by andyherbert
+    description: JavaScript for generating chess diagrams using Forsyth-Edwards notation.
+    url: https://github.com/andyherbert/fen-diagram
+- title: Bots
+  description: Bots are algorithms involving artificial intelligence to play against a user.
+  links:
+  - title: latrunculorum
+    description: A simple chess bot in Python.
+    url: https://github.com/benwr/latrunculorum
+  - title: Chessbot
+    description: Bot written in Java.
+    url: https://github.com/jfabeel/Chessbot
+- title: Move Validators
+  description: Validators are tools for checking authenticity of a move.
+  links:
+  - title: chess.js
+    description: chess.js, Structured code for chess authentication.
+    url: https://github.com/jhlywa/chess.js
+  - title: npm chess package
+    description: An algebraic notation driven chess engine that can validate board position and produce a list of viable moves.
+    url: https://www.npmjs.com/package/chess
+  - title: Chessnut
+    description: Chessnut is a simple chess board model written in Python. It provides functionality of parsing FEN and generating a list of legal moves for each FEN representation.
+    url: https://github.com/cgearhart/Chessnut.git
+- title: Websites
+  description: Websites include platforms for people to play chess.
+  links:
+  - title: multiplayerchess.com
+    description: A simple single page chess playing application facilitating the play of chess.
+    url: http://multiplayerchess.com
+  - title: lichess.org
+    description: One of the most mature platforms for playing chess on the internet. It is open source too. It is equipped with daily puzzles and an TV to spectate other matches.
+    url: http://en.lichess.org/
+  - title: chess24.com
+    description: Play as well as learn chess from chess24 with the best of tutorials.
+    url: https://chess24.com/en/play/chess
+  - title: chessbase.com
+    description: Lucrative, single page application for playing chess.
+    url: http://play.chessbase.com/js/apps/playchess/
+  - title: chess.com
+    description: Learn and play chess with over 5 million other users.
+    url: http://www.chess.com/
+  - title: chesscademy.com
+    description: Watch videos, solve puzzles, and play games. All for free. (Works similar to Khan Academy.)
+    url: https://www.chesscademy.com/
+  - title: chesstempo.com
+    description: Online chess tactics training site.
+    url: http://chesstempo.com
+  - title: chessprogramming.wikispaces.com
+    description: Repository of information about programming computers to play chess.
+    url: https://chessprogramming.wikispaces.com/
+  - title: freechess.org
+    description: The 'Free Internet Chess Server' (FICS) is one of the oldest Internet chess servers. There are lots of client applications for almost every device, operation system or webbrowser available.
+    url: http://freechess.org/
+- title: Boards
+  description: Boards are tools for encapsulating the process of rendering a board.
+  links:
+  - title: Chessboard.js
+    description: chessboard.js is a standalone JavaScript chess board.
+    url: https://github.com/oakmac/chessboardjs/
+  - title: chess-board
+    description: A web component for displaying chess positions. It takes FEN string as input and renders the board as output.
+    url: https://github.com/laat/chess-board
+  - title: jchess
+    description: A jQuery based JavaScript library for parsing and displaying chess games. Currently takes FEN and PGN as inputs.
+    url: https://github.com/bmarini/jchess
+  - title: Chessboard-js
+    description: A responsive mobile-first JavaScript chessboard library.
+    url: https://github.com/caustique/chessboard-js
+- title: Board Notations
+  description: Notations are a way of expressing the properties of the board in textual format. [Tutorial on Chess Notations](http://chess.eusa.ed.ac.uk/Chess/Rules/notation.html).
+  links:
+  - title: FEN
+    description: A FEN "record" defines a particular game position, all in one text line and using only the ASCII character set.
+    url: https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation
+  - title: PNG
+    description: PGN is structured "for easy reading and writing by human users and for easy parsing and generation by computer programs."
+    url: http://www6.chessclub.com/help/PGN-spec
+  - title: Algebraic Chess Notation
+    description: ""
+    url: https://en.wikipedia.org/wiki/Algebraic_notation_(chess)
+  - title: ICCF numeric notation
+    description: Official chess game notation for all International Correspondence Chess Federation games.
+    url: https://en.wikipedia.org/wiki/ICCF_numeric_notation
+  - title: Smith Chess Notation
+    description: ""
+    url: http://www6.chessclub.com/chessviewer/smith.html
+  - title: Descriptive Notation
+    description: ""
+    url: https://en.wikipedia.org/wiki/Descriptive_notation
+- title: Pieces
+  description: This includes the tools for getting artwork for various pieces of chess.
+  links:
+  - title: Spiral Pieces in 3-D
+    description: ""
+    url: https://www.thingiverse.com/thing:470700
+  - title: Pieces on Wikipedia
+    description: ""
+    url: https://commons.wikimedia.org/wiki/Category:PNG_chess_pieces/Standard_transparent
+  - title: Chess Pieces in Unicode
+    description: ""
+    url: https://en.wikipedia.org/wiki/Chess_symbols_in_Unicode
+  - title: Icons on flaticons
+    description: ""
+    url: http://www.flaticon.com/search/chess
+  - title: Icons on thenounproject
+    description: ""
+    url: https://thenounproject.com/search/?q=chess
+- title: Talks
+  description: Talks on chess.
+  links:
+  - title: Understanding Chess Mastery
+    description: Talk on understanding chess mastery by Jennifer Shahade.
+    url: https://www.youtube.com/watch?v=fPopQaY7Og4
+  - title: How Chess Can Revolutionize Learning
+    description: Talk on how chess can revolutionize learning by Cody Pomeranz.
+    url: https://www.youtube.com/watch?v=A3yDvM8aplY
+  - title: Working backward to solve problems
+    description: Talk on working backward to solve problems by Maurice Ashley
+    url: https://www.youtube.com/watch?v=v34NqCbAA1c
+  - title: Chess Life
+    description: ""
+    url: https://www.youtube.com/watch?v=lgCSo1Txw3c
+  - title: Why Chess is Boring
+    description: Talk on why chess is boring by Bobby Fischer
+    url: https://www.youtube.com/watch?v=7EuxVOgrEig
+  - title: Chess Peeps
+    description: ""
+    url: https://www.youtube.com/watch?v=p027ysBt0_M

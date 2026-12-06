@@ -1,0 +1,308 @@
+- title: Code Architecture
+  description: Aims to improve the overall structure of the source code. Makes reasoning about the code easier.
+  links:
+  - title: redux-schema
+    description: Automatic actions, reducers and validation for Redux.
+    url: https://github.com/ddsol/redux-schema
+  - title: redux-tcomb
+    description: Immutable and type-checked state and actions for Redux.
+    url: https://github.com/gcanti/redux-tcomb
+  - title: redux-action-tree
+    description: The Cerebral signals running with Redux.
+    url: https://github.com/cerebral/redux-action-tree
+  - title: redux-elm
+    description: The Elm Architecture in JavaScript.
+    url: https://github.com/salsita/redux-elm
+- title: Utilities
+  links:
+  - title: redux-orm
+    description: Small, simple and immutable ORM to manage relational data in your Redux store.
+    url: https://github.com/tommikaikkonen/redux-orm
+  - title: redux-api-middleware
+    description: Redux middleware for calling an API.
+    url: https://github.com/agraboso/redux-api-middleware
+  - title: redux-ignore
+    description: Higher-order reducer to ignore Redux actions.
+    url: https://github.com/omnidan/redux-ignore
+  - title: redux-modifiers
+    description: Collection of generic functions for writing Redux reducers to operate on various data structures.
+    url: https://github.com/calvinfroedge/redux-modifiers
+  - title: rereduce
+    description: Reducer library for Redux.
+    url: https://github.com/slorber/rereduce
+  - title: redux-search
+    description: Redux bindings for client-side search.
+    url: https://github.com/treasure-data/redux-search
+  - title: redux-logger
+    description: Logger middleware for Redux.
+    url: https://github.com/evgenyrodionov/redux-logger
+  - title: redux-immutable
+    description: Redux-immutable is used to create an equivalent function of Redux combineReducers that works with Immutable.js state.
+    url: https://github.com/gajus/redux-immutable
+  - title: reselect
+    description: Selector library for Redux.
+    url: https://github.com/reactjs/reselect
+  - title: redux-requests
+    description: Manages in-flight requests with a Redux reducer to avoid issuing duplicate requests.
+    url: https://github.com/idolize/redux-requests
+  - title: redux-undo
+    description: Higher order reducer to add undo/redo functionality to Redux state containers.
+    url: https://github.com/omnidan/redux-undo
+  - title: redux-bug-reporter
+    description: Bug reporter and bug playback tool for Redux.
+    url: https://github.com/dtschust/redux-bug-reporter
+  - title: redux-transducers
+    description: Transducer utilities for Redux.
+    url: https://github.com/acdlite/redux-transducers
+  subcategories:
+  - title: Store Persistence
+    links:
+    - title: redux-storage
+      description: Persistence layer for Redux with flexible backends.
+      url: https://github.com/michaelcontento/redux-storage
+    - title: redux-persist
+      description: Persist and rehydrate a Redux store.
+      url: https://github.com/rt2zz/redux-persist
+  - title: Side Effects
+    description: Side Effects / Asynchronous Actions
+    links:
+    - title: redux-saga
+      description: Alternative side effect model for Redux apps.
+      url: https://github.com/yelouafi/redux-saga
+    - title: redux-promise-middleware
+      description: Redux middleware for resolving and rejecting promises with conditional optimistic updates.
+      url: https://github.com/pburtchaell/redux-promise-middleware
+    - title: redux-effects
+      description: You write pure functions, redux-effects handles the rest.
+      url: https://github.com/redux-effects/redux-effects
+    - title: redux-thunk
+      description: Thunk middleware for Redux.
+      url: https://github.com/gaearon/redux-thunk
+    - title: redux-connect
+      description: Provides decorator for resolving async props in react-router, extremely useful for handling server-side rendering in React.
+      url: https://github.com/makeomatic/redux-connect
+    - title: redux-loop
+      description: Port of elm-effects and the Elm Architecture to Redux that allows you to sequence your effects naturally and purely by returning them from your reducers.
+      url: https://github.com/redux-loop/redux-loop
+    - title: redux-side-effects
+      description: Redux toolset for keeping all the side effects inside your reducers while maintaining their purity.
+      url: https://github.com/salsita/redux-side-effects
+    - title: redux-logic
+      description: Redux middleware for organizing business logic and action side effects.
+      url: https://github.com/jeffbski/redux-logic
+    - title: redux-observable
+      description: RxJS middleware for action side effects in Redux using &quot;Epics&quot;.
+      url: https://github.com/redux-observable/redux-observable
+    - title: redux-ship
+      description: Composable, testable and typable side effects.
+      url: https://github.com/clarus/redux-ship
+- title: Code Style
+  description: Aims to make parts of the source code easier to read/write.
+  links:
+  - title: redux-act
+    description: Opinionated lib to create actions and reducers for Redux.
+    url: https://github.com/pauldijou/redux-act
+  - title: redux-crud
+    description: Set of standard actions and reducers for Redux CRUD Applications.
+    url: https://github.com/Versent/redux-crud
+- title: Dev tools / Inspection tools
+  links:
+  - title: redux-devtools-inspector
+    description: Another Redux DevTools Monitor.
+    url: https://github.com/alexkuz/redux-devtools-inspector
+  - title: redux-diff-logger
+    description: Diff logger between states for Redux.
+    url: https://github.com/fcomb/redux-diff-logger
+  - title: redux-devtools-chart-monitor
+    description: Chart monitor for Redux DevTools.
+    url: https://github.com/romseguy/redux-devtools-chart-monitor
+  - title: redux-devtools
+    description: DevTools for Redux with hot reloading, action replay, and customizable UI.
+    url: https://github.com/gaearon/redux-devtools
+  - title: redux-devtools-dispatch
+    description: Dispatch your actions manually to test if your app Reacts well.
+    url: https://github.com/YoruNoHikage/redux-devtools-dispatch
+  - title: redux-devtools-dock-monitor
+    description: Resizable and movable dock for Redux DevTools monitors.
+    url: https://github.com/gaearon/redux-devtools-dock-monitor
+  - title: redux-devtools-filterable-log-monitor
+    description: Filterable tree view monitor for Redux DevTools.
+    url: https://github.com/bvaughn/redux-devtools-filterable-log-monitor
+  - title: redux-devtools-log-monitor
+    description: The default monitor for Redux DevTools with a tree view.
+    url: https://github.com/gaearon/redux-devtools-log-monitor
+  - title: remote-redux-devtools
+    description: Redux DevTools remotely.
+    url: https://github.com/zalmoxisus/remote-redux-devtools
+- title: React Integration
+  links:
+  - title: redux-test-recorder
+    description: Redux middleware to automatically generate tests for reducers through ui interaction.
+    url: https://github.com/conorhastings/redux-test-recorder
+  - title: react-redux
+    description: Official React bindings for Redux.
+    url: https://github.com/reactjs/react-redux
+  - title: react-easy-universal
+    description: "Universal Routing &amp; Rendering with React &amp; Redux was too hard. Now it&#39;s easy."
+    url: https://github.com/keystonejs/react-easy-universal
+  - title: redux-form-material-ui
+    description: Set of wrapper components to facilitate using Material UI with Redux Form.
+    url: https://github.com/erikras/redux-form-material-ui
+  subcategories:
+  - title: Routing
+    links:
+    - title: redux-async-connect
+      description: It allows you to request async data, store them in Redux state and connect them to your React component.
+      url: https://github.com/Rezonans/redux-async-connect
+    - title: redux-tiny-router
+      description: Router made for Redux and made for universal apps. Stop using the router as a controller, it's just state.
+      url: https://github.com/Agamennon/redux-tiny-router
+    - title: redux-router
+      description: Redux bindings for React Router &ndash; keep your router state inside your Redux store.
+      url: https://github.com/acdlite/redux-router
+    - title: react-router-redux
+      description: Ruthlessly simple bindings to keep react-router and Redux in sync.
+      url: https://github.com/reactjs/react-router-redux
+    - title: ground-control
+      description: Scalable reducer management &amp; powerful data fetching for React Router &amp; Redux.
+      url: https://github.com/raisemarketplace/ground-control
+  - title: Forms
+    links:
+    - title: redux-form
+      description: Higher Order Component using react-redux to keep form state in a Redux store.
+      url: https://github.com/erikras/redux-form
+    - title: react-redux-form
+      description: Create forms easily in React with Redux.
+      url: https://github.com/davidkpiano/react-redux-form
+  - title: Component State
+    links:
+    - title: redux-react-local
+      description: Local component state via Redux.
+      url: https://github.com/threepointone/redux-react-local
+    - title: redux-ui
+      description: Easy UI state management for React Redux.
+      url: https://github.com/tonyhb/redux-ui
+- title: Other Integrations
+  subcategories:
+  - title: Flux
+    links:
+    - title: redux-actions
+      description: Flux Standard Action utilities for Redux.
+      url: https://github.com/acdlite/redux-actions
+    - title: redux-promise
+      description: FSA-compliant promise middleware for Redux.
+      url: https://github.com/acdlite/redux-promise
+  - title: Backbone
+    links:
+    - title: backbone-redux
+      description: Easy way to keep your backbone collections and Redux store in sync.
+      url: https://github.com/redbooth/backbone-redux
+  - title: Falcor
+    links:
+    - title: redux-falcor
+      description: Connect your Redux front-end to your falcor back-end.
+      url: https://github.com/ekosz/redux-falcor
+  - title: RxJS
+    links:
+    - title: redux-observable
+      description: RxJS middleware for action side effects in Redux using &quot;Epics&quot;.
+      url: https://github.com/redux-observable/redux-observable
+    - title: rx-redux
+      description: Reimplementation of Redux using RxJS.
+      url: https://github.com/jas-chen/rx-redux
+    - title: redux-rx
+      description: RxJS utilities for Redux.
+      url: https://github.com/acdlite/redux-rx
+    - title: redurx
+      description: "Redux&#39;ish Functional State Management using RxJS."
+      url: https://github.com/shiftyp/redurx
+  - title: Electron
+    links:
+    - title: redux-electron-store
+      description: Redux store enhancer that allows automatic synchronization between electron processes.
+      url: https://github.com/samiskin/redux-electron-store
+  - title: Deku
+    links:
+    - title: deku-redux
+      description: Bindings for Redux in deku &lt; v2.
+      url: https://github.com/troch/deku-redux
+  - title: Other
+    links:
+    - title: redux-rollbar-middleware
+      description: Redux middleware that wraps exceptions in actions and sends them to Rollbar with current state.
+      url: https://github.com/netguru/redux-rollbar-middleware
+    - title: kasia
+      description: React Redux toolset for the WordPress API.
+      url: https://github.com/outlandishideas/kasia
+- title: Boilerplate
+  description: Boilerplates /  Scaffolds / Starter Kits / Generators / Stack Ensembles
+  links:
+  - title: redux-cli
+    description: Opinionated CLI for building Redux/React apps quicker.
+    url: https://github.com/SpencerCDixon/redux-cli
+  - title: reactuate
+    description: React/Redux stack (not a boilerplate kit).
+    url: https://github.com/reactuate/reactuate
+  - title: react-chrome-extension-boilerplate
+    description: Boilerplate for Chrome Extension React.js project.
+    url: https://github.com/jhen0409/react-chrome-extension-boilerplate
+  - title: universal-redux
+    description: Npm package that lets you jump right into coding React and Redux with universal (isomorphic) rendering. Only manage Express setups or Webpack configurations if you want to.
+    url: https://github.com/bdefore/universal-redux
+  - title: generator-react-aspnet-boilerplate
+    description: Starting point for building isomorphic React applications with ASP.NET Core 1, leveraging existing techniques.
+    url: https://github.com/pauldotknopf/react-aspnet-boilerplate
+  - title: generator-redux
+    description: "CLI tools for Redux: next-gen functional Flux/React with devtools."
+    url: https://github.com/banderson/generator-redux
+  - title: generator-react-webpack-redux
+    description: React Webpack Generator including Redux support.
+    url: https://github.com/stylesuxx/generator-react-webpack-redux
+  - title: socrates
+    description: Small (8kb), batteries-included Redux store to reduce boilerplate and promote good habits.
+    url: https://github.com/matthewmueller/socrates
+- title: Miscellaneous
+  links:
+  - title: redux-core
+    description: Minimal Redux.
+    url: https://github.com/jas-chen/redux-core
+- title: Learning Material
+  links:
+  - title: Redux official documentation
+    description: does a great job at explaining Redux's core principles.
+    url: http://redux.js.org/
+  - title: guide on performance
+    description: The of React's official documentation explains well what immutable data structures are and why they play an important role.
+    url: https://facebook.github.io/react/docs/advanced-performance.html
+  - title: Redux Loop's readme
+    description: gives a good insight on Side Effects in the context of Redux.
+    url: https://github.com/redux-loop/redux-loop
+  - title: post
+    description: This goes over basic concepts of functional programming while building a YouTube instant search demo app.
+    url: http://jaysoo.ca/2016/01/13/functional-programming-little-ideas/
+  - title: introduction to Reactive Programming
+    description: This explains Reactive Programming with clarity.
+    url: https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
+  - title: article
+    description: Well written that talks about interesting computer science concepts implemented in functional languages and how these apply to JavaScript.
+    url: https://medium.com/@chetcorcos/functional-programming-for-javascript-people-1915d8775504
+- title: Community
+  links:
+  - title: Reddit
+    description: ""
+    url: https://www.reddit.com/r/reduxjs/
+  - title: Stack Overflow
+    description: ""
+    url: http://stackoverflow.com/questions/tagged/redux
+  - title: Discord
+    description: ""
+    url: https://discord.gg/0ZcbPKXt5bZ6au5t
+  - title: Slack
+    description: ""
+    url: http://slack.redux.io/
+  - title: Gitter
+    description: ""
+    url: https://gitter.im/reactjs/redux
+  - title: "`#rackt` on freenode"
+    description: ""
+    url: https://webchat.freenode.net/

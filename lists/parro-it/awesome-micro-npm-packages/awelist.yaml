@@ -1,0 +1,461 @@
+- title: Articles
+  links:
+  - title: One-line node modules
+    description: ""
+    url: https://github.com/sindresorhus/ama/issues/10
+  - title: Module best practices
+    description: ""
+    url: https://github.com/mattdesl/module-best-practices
+  - title: "Evaluating Packages Part 1 - Turn to community"
+    description: ""
+    url: http://bytearcher.com/articles/evaluating-packages-1-check-community/
+  - title: "Evaluating Packages Part 2 - Review repository"
+    description: ""
+    url: http://bytearcher.com/articles/evaluating-packages-2-review-repository/
+  - title: "Small modules: it’s not quite that simple"
+    description: ""
+    url: https://medium.com/@Rich_Harris/small-modules-it-s-not-quite-that-simple-3ca532d65de4
+  - title: In Defense of Hyper Modular JavaScript
+    description: ""
+    url: https://medium.freecodecamp.com/in-defense-of-hyper-modular-javascript-33934c79e113
+  - title: "Tiny npm package: Guidelines to create a Node.js module following the small package philosophy"
+    description: ""
+    url: http://g14n.info/2015/12/tiny-npm-package/
+  - title: The cost of small modules
+    description: ""
+    url: https://nolanlawson.com/2016/08/15/the-cost-of-small-modules/
+- title: Modules
+  subcategories:
+  - title: Array
+    links:
+    - title: is-sorted
+      description: A small module to check if an Array is sorted.
+      url: https://github.com/dcousens/is-sorted
+    - title: array-first
+      description: Get the first element or first n elements of an array.
+      url: https://github.com/jonschlinkert/array-first
+    - title: array-last
+      description: Return the last element in an array.
+      url: https://github.com/jonschlinkert/array-last
+    - title: arr-flatten
+      description: Recursively flatten an array or arrays.
+      url: https://github.com/jonschlinkert/arr-flatten
+    - title: dedupe
+      description: Remove duplicates from an array.
+      url: https://github.com/seriousManual/dedupe
+    - title: array-range
+      description: Creates a new array with given range.
+      url: https://github.com/mattdesl/array-range
+    - title: arr-diff
+      description: Returns an array with only the unique values from the first array, by excluding all values from additional arrays using strict equality for comparisons.
+      url: https://github.com/jonschlinkert/arr-diff
+    - title: filled-array
+      description: Returns an array filled with the specified input
+      url: https://github.com/sindresorhus/filled-array
+    - title: map-array
+      description: Map object keys and values into an array.
+      url: https://github.com/parro-it/map-array
+    - title: in-array
+      description: "Return true if any of passed values exists in array - faster than using indexOf."
+      url: https://github.com/jonschlinkert/in-array
+    - title: unordered-array-remove
+      description: Efficiently remove an element from an unordered array without doing a splice.
+      url: https://github.com/mafintosh/unordered-array-remove
+    - title: array-swap
+      description: Swap position of two items in an array.
+      url: https://github.com/michaelzoidl/swap-array
+    - title: mirrarray
+      description: Creates a keymirror object from an array of valid keys.
+      url: https://github.com/johnwquarles/mirrarray
+    - title: group-array
+      description: Group array of objects into lists.
+      url: https://github.com/doowb/group-array
+    - title: array.chunk
+      description: Split array/TypedArray to chunks of given size.
+      url: https://github.com/zhiyelee/array.chunk
+    - title: fast-cartesian
+      description: Fast cartesian product.
+      url: https://github.com/ehmicky/fast-cartesian
+  - title: String
+    links:
+    - title: decamelize
+      description: "Convert a camelized string into a lowercased one with a custom separator: unicornRainbow → unicorn_rainbow."
+      url: https://github.com/sindresorhus/decamelize
+    - title: pad-left
+      description: Left pad a string with zeros or a specified string.
+      url: https://github.com/jonschlinkert/pad-left
+    - title: to-camel-case
+      description: Convert a string to a camel case.
+      url: https://github.com/ianstormtaylor/to-camel-case
+    - title: to-capital-case
+      description: Convert a string to a capital case.
+      url: https://github.com/ianstormtaylor/to-capital-case
+    - title: to-constant-case
+      description: Convert a string to a constant case.
+      url: https://github.com/ianstormtaylor/to-constant-case
+    - title: to-dot-case
+      description: Convert a string to a dot case.
+      url: https://github.com/ianstormtaylor/to-dot-case
+    - title: to-no-case
+      description: Remove an existing case from a string.
+      url: https://github.com/ianstormtaylor/to-no-case
+    - title: to-pascal-case
+      description: Convert a string to a pascal case.
+      url: https://github.com/ianstormtaylor/to-pascal-case
+    - title: to-sentence-case
+      description: Convert a string to a sentence case.
+      url: https://github.com/ianstormtaylor/to-sentence-case
+    - title: to-snake-case
+      description: Convert a string to a snake case.
+      url: https://github.com/ianstormtaylor/to-snake-case
+    - title: to-space-case
+      description: Convert a string to a space case.
+      url: https://github.com/ianstormtaylor/to-space-case
+    - title: to-title-case
+      description: Convert a string to a title case.
+      url: https://github.com/ianstormtaylor/to-title-case
+    - title: node-slug
+      description: slugifies even utf-8 chars.
+      url: https://github.com/dodo/node-slug
+    - title: rtrim
+      description: "Strip whitespace - or other characters - from the end of a string."
+      url: https://github.com/sergejmueller/rtrim
+    - title: slice.js
+      description: Javascript library to enhance String.substring / Array.slice with python slice style.
+      url: https://github.com/hustcc/slice.js
+    - title: strip-ansi
+      description: Strip ANSI escape codes.
+      url: https://github.com/chalk/strip-ansi
+    - title: striptags
+      description: An implementation of PHP's strip_tags in Node.js.
+      url: https://github.com/ericnorris/striptags
+    - title: parse-next-json-value
+      description: Parse next JSON value from string allowing extraneous characters after value.
+      url: https://github.com/ErikOnBike/parse-next-json-value
+    - title: pluralize
+      description: A very tiny library to pluralize words
+      url: https://github.com/DaniAkash/pluralizer
+  - title: Date & Time
+    links:
+    - title: pretty-ms
+      description: "Convert milliseconds to a human readable string: 1337000000 → 15d 11h 23m 20s."
+      url: https://github.com/sindresorhus/pretty-ms
+    - title: hirestime
+      description: A wrapper around the built-in high resolution timer which simplifies the calculation of timestamps.
+      url: https://github.com/seriousManual/hirestime
+    - title: periods
+      description: Defined time-periods constants for Javascript, in milliseconds.
+      url: https://github.com/timruffles/periods
+    - title: fecha
+      description: Javascript Date formatting and parsing.
+      url: https://github.com/taylorhakes/fecha
+    - title: akamai-time-reference
+      description: Get reference time using Akamai's time reference service.
+      url: https://github.com/jucrouzet/akamai-time-reference
+    - title: timeago.js
+      description: A tiny(~1.7kb) library used to format date with `*** time ago` statement.
+      url: https://github.com/hustcc/timeago.js
+    - title: count-days-in-month
+      description: Get the number of days in a given month.
+      url: https://github.com/shinnn/count-days-in-month
+    - title: time-stamp
+      description: Get a formatted timestamp.
+      url: https://github.com/jonschlinkert/time-stamp
+    - title: twas
+      description: "Generate a relative time string (Example: \"3 seconds ago\")"
+      url: https://github.com/vutran/twas
+  - title: Object
+    links:
+    - title: map-obj
+      description: Map object keys and values into a new object.
+      url: https://github.com/sindresorhus/map-obj
+    - title: filter-obj
+      description: Filter object keys and values into a new object.
+      url: https://github.com/sindresorhus/filter-obj
+    - title: object-values
+      description: Get the values of an object.
+      url: https://github.com/sindresorhus/object-values
+    - title: object-pairs
+      description: Turn an object into list of [key, value] pairs for mapping, iterating or other purposes.
+      url: https://github.com/eush77/object-pairs
+    - title: zipmap
+      description: Returns a map with the keys mapped to the corresponding vals. zipmap also accepts a single value of objects or pairs.
+      url: https://github.com/landau/zipmap
+    - title: just-pluck
+      description: Pluck without the madness.
+      url: https://github.com/jarofghosts/just-pluck
+    - title: deep-equal
+      description: Node's assert.deepEqual() algorithm as a standalone module.
+      url: https://github.com/substack/node-deep-equal
+    - title: deep-assign
+      description: Recursive Object.assign().
+      url: https://github.com/sindresorhus/deep-assign
+    - title: set-value
+      description: Create nested values and any intermediaries dot notation (`'a.b.c'`) paths.
+      url: https://github.com/jonschlinkert/set-value
+    - title: get-value
+      description: Use property paths (a.b.c) to get a nested value from an object.
+      url: https://github.com/jonschlinkert/get-value
+    - title: has-value
+      description: Returns true if a value exists, false if empty. Works with deeply nested values using dot notation (`'a.b.c'`) paths.
+      url: https://github.com/jonschlinkert/has-value
+    - title: has-key-deep
+      description: Deep-search objects for keys. Keys can be searched by providing an array of keys, or using a dot-notiation.
+      url: https://github.com/ryanaghdam/has-key-deep
+    - title: flatkeys
+      description: Flatten object key hierarchies into a list of strings using a custom separator.
+      url: https://github.com/ricardobeat/flatkeys
+    - title: flatten-obj
+      description: Converts an object literal with deeply nested nodes to a simple key/value object.
+      url: https://github.com/watson/flatten-obj
+    - title: is-empty-object
+      description: Check if an object is empty.
+      url: https://github.com/gummesson/is-empty-object
+    - title: stringify-object
+      description: Stringify an object/array like JSON.stringify just without all the double-quotes.
+      url: https://github.com/yeoman/stringify-object
+    - title: sorted-object
+      description: Returns a copy of an object with its keys sorted.
+      url: https://github.com/domenic/sorted-object
+    - title: static-props
+      description: Defines static object attributes using `Object.defineProperties`
+      url: https://github.com/fibo/static-props
+    - title: missing-deep-keys
+      description: Returns an array of keys from first object that are missing in second.
+      url: https://github.com/vladgolubev/missing-deep-keys
+    - title: has-own-property
+      description: Check if an object has a local property.
+      url: https://github.com/LinusU/has-own-property
+    - title: merge-objects
+      description: Deep-merge two objects. Arrays that are values of the same object key get concatenated.
+      url: https://github.com/shevaroller/node-merge-objects
+    - title: deep-object-diff
+      description: Deep diff two JavaScript Objects while preserving the data structure. Including nested structures of Arrays and Objects.
+      url: https://github.com/mattphillips/deep-object-diff
+  - title: Function
+    links:
+    - title: compose-function
+      description: Compose a new function from smaller functions `f(g(x))`.
+      url: https://github.com/stoeffel/compose-function
+    - title: curry
+      description: A curry function without anything too clever.
+      url: https://github.com/dominictarr/curry
+    - title: once
+      description: Run a function exactly one time.
+      url: https://github.com/isaacs/once
+    - title: deep-bind
+      description: Bind a context to all functions in an object, including deeply nested functions.
+      url: https://github.com/jonschlinkert/deep-bind
+    - title: identity-function
+      description: Always return the input argument.
+      url: https://github.com/substack/identity-function
+    - title: mem
+      description: An optimization technique used to speed up consecutive function calls by caching the result of calls with identical input.
+      url: https://github.com/sindresorhus/mem
+    - title: throttle-debounce
+      description: Throttle/debounce your functions.
+      url: https://github.com/niksy/throttle-debounce
+    - title: compose-tiny
+      description: A very tiny and fast compose function.
+      url: https://github.com/hipstersmoothie/compose-tiny
+  - title: Math
+    links:
+    - title: is-even
+      description: A good way to tell if a number is even or not (avoids type issues). Uses `is-odd` and `is-number` under the hood.
+      url: https://github.com/jonschlinkert/is-even
+    - title: is-number
+      description: Returns `true` if the value is a number.
+      url: https://github.com/jonschlinkert/is-number
+    - title: is-odd
+      description: A good way to tell if a number is odd or not (avoids type issues). Uses `is-number` under the hood.
+      url: https://github.com/jonschlinkert/is-odd
+    - title: easy-math.js
+      description: A tiny easy math library including addition, multiplication, subtraction, and division.
+      url: https://github.com/kingzez/easy-math.js
+    - title: my-prime
+      description: A good way to tell if a number is prime or not.
+      url: https://github.com/jinnatul/my-prime
+    - title: fun-gcd
+      description: A tiny math library to get gcd of two numbers using Euclidean algorithm
+      url: https://github.com/zubayerhimel/fun-gcd
+  - title: Stream
+    links:
+    - title: through2
+      description: Tiny wrapper around Node streams2 Transform to avoid explicit subclassing noise.
+      url: https://github.com/rvagg/through2
+    - title: through2-filter
+      description: A through2 to create an Array.prototype.filter analog for streams.
+      url: https://github.com/brycebaril/through2-filter
+    - title: through2-map
+      description: A through2 to create an Array.prototype.map analog for streams.
+      url: https://github.com/brycebaril/through2-map
+    - title: stream-spigot
+      description: A readable stream generator, useful for testing or converting simple functions into Readable streams.
+      url: https://github.com/brycebaril/node-stream-spigot
+    - title: concat-stream
+      description: writable stream that concatenates strings or data and calls a callback with the result.
+      url: https://github.com/maxogden/concat-stream
+    - title: JSONStream
+      description: streaming JSON.parse and stringify
+      url: https://github.com/dominictarr/JSONStream
+    - title: through2-map-promise
+      description: A small promise-based wrapper for through2.
+      url: https://github.com/RangerMauve/through2-map-promise
+    - title: pump
+      description: pipe streams together and close all of them if one of them closes.
+      url: https://github.com/mafintosh/pump
+    - title: split
+      description: Break up a stream and reassemble it so that each line is a chunk.
+      url: https://github.com/dominictarr/split
+    - title: is-stream
+      description: Check if something is a Node.js stream.
+      url: https://github.com/sindresorhus/is-stream
+    - title: syncthrough
+      description: Transform your data as it pass by, synchronously.
+      url: https://github.com/mcollina/syncthrough
+  - title: Promise
+    links:
+    - title: pify
+      description: Promisify a callback-style function.
+      url: https://github.com/sindresorhus/pify
+    - title: promise-all-props
+      description: Like `Promise.all` but for object properties.
+      url: https://github.com/Siilwyn/promise-all-props
+    - title: sleep-promise
+      description: Resolves a promise after a specified delay.
+      url: https://github.com/brummelte/sleep-promise
+    - title: is-promise
+      description: Test whether an object looks like a promises-a+ promise.
+      url: https://github.com/then/is-promise
+  - title: Data Structure
+    links:
+    - title: quetie
+      description: Just the cutest and tiniest queue/deque implementation!
+      url: https://github.com/TomerAberbach/quetie
+  - title: File System
+    links:
+    - title: rimraf
+      description: A deep deletion module for node (like rm -rf).
+      url: https://github.com/isaacs/rimraf
+    - title: mkdirp
+      description: Recursively mkdir, like mkdir -p.
+      url: https://github.com/substack/node-mkdirp
+    - title: du
+      description: A simple JavaScript implementation of du -sb.
+      url: https://github.com/rvagg/node-du
+    - title: file-size
+      description: Lightweight filesize to human-readable / proportions w/o dependencies.
+      url: https://github.com/Nijikokun/file-size
+    - title: tmp
+      description: Temporary file and directory creator for node.js.
+      url: https://github.com/raszi/node-tmp
+    - title: fs-promise
+      description: Node fs methods as Promise/A+ (optional fs-extra, graceful-fs).
+      url: https://github.com/kevinbeaty/fs-promise
+    - title: read-git-user
+      description: "Reads the username and email from `.gitconfig` :wrench: and returns it as json object."
+      url: https://github.com/RocktimSaikia/read-git-user
+  - title: Browser
+    links:
+    - title: delegate
+      description: Lightweight event delegation.
+      url: https://github.com/zenorocha/delegate
+    - title: insert-css
+      description: Insert a string of css into the head
+      url: https://github.com/substack/insert-css
+    - title: dom-element-value
+      description: DOM element value getter/setter.
+      url: https://github.com/crysalead-js/dom-element-value
+    - title: image-promise
+      description: Load one or more `<img>`s in a Promise.
+      url: https://github.com/bfred-it/image-promise
+    - title: get-media-size
+      description: Get the original size of any `img`/`video`/`svg`/`canvas` tags or canvas context.
+      url: https://github.com/bfred-it/get-media-size
+    - title: document-ready
+      description: Document ready listener for modern browsers.
+      url: https://github.com/bendrucker/document-ready
+    - title: copee
+      description: Copy text from browser to clipboard...natively!
+      url: https://github.com/styfle/copee
+  - title: Semver
+    links:
+    - title: semver
+      description: The semantic version parser used by npm.
+      url: https://github.com/npm/node-semver
+    - title: semver-max
+      description: Find maximum (or minimum) version according to semver.
+      url: https://github.com/eush77/semver-max
+    - title: semver-first-satisfied
+      description: Find minimum in an array of version that satisfies a semver range.
+      url: https://github.com/parro-it/semver-first-satisfied
+  - title: CLI
+    links:
+    - title: abbrev
+      description: Calculate the set of unique abbreviations for a given set of strings.
+      url: https://github.com/isaacs/abbrev-js
+    - title: glob
+      description: Glob functionality for node.js.
+      url: https://github.com/isaacs/node-glob
+    - title: username
+      description: Get the username of the current user.
+      url: https://github.com/sindresorhus/username
+    - title: minimist
+      description: Parse argument options.
+      url: https://github.com/substack/minimist
+    - title: png-to-ico
+      description: Convert png to windows ico format.
+      url: https://github.com/steambap/png-to-ico
+    - title: help-version
+      description: Easily handle --help and --version arguments in your CLI application
+      url: https://github.com/eush77/help-version
+  - title: Module management
+    links:
+    - title: pkg-conf
+      description: Get namespaced config from the closest package.json.
+      url: https://github.com/sindresorhus/pkg-conf
+    - title: normalize-pkg
+      description: Normalize values in package.json to improve compatibility, programmatic readability and usefulness with third party libs.
+      url: https://github.com/jonschlinkert/normalize-pkg
+  - title: Generators
+    links:
+    - title: is-generator
+      description: Check whether a given value is a generator function.
+      url: https://github.com/blakeembrey/is-generator
+  - title: Other
+    links:
+    - title: uuid
+      description: Generate RFC-compliant UUIDs in JavaScript.
+      url: https://github.com/kelektiv/node-uuid
+    - title: node-mime
+      description: Comprehensive MIME type mapping API based on mime-db module.
+      url: https://github.com/broofa/node-mime
+    - title: not-defined
+      description: Checks if foo is not defined, i.e. undefined, null, an empty string, array or object.
+      url: https://github.com/fibo/not-defined
+    - title: is-fqdn
+      description: Check if a string represent a fully qualified domain name.
+      url: https://github.com/parro-it/is-fqdn
+    - title: shurley
+      description: Parses URLs from user input (with potential typos in protocols, bad copy+paste, etc.) and returns a proper URL.
+      url: https://github.com/BrunoBernardino/shurley
+    - title: mime-type-check
+      description: Get the MIME type of a file by its extension.
+      url: https://github.com/RocktimSaikia/mime-type-check
+    - title: nanoid
+      description: A tiny (130 bytes), secure, URL-friendly, unique string ID generator for JavaScript
+      url: https://github.com/ai/nanoid
+  - title: Tools
+    links:
+    - title: npm-deprecated-check
+      description: Check for deprecated packages and recommend alternative packages.
+      url: https://github.com/KID-joker/npm-deprecated-check
+- title: Related lists
+  description: This section contains awesome lists that you may find useful if you use or write small NPM modules.
+  links:
+  - title: awesome-nodejs
+    description: A curated list of delightful Node.js packages and resources.
+    url: https://github.com/sindresorhus/awesome-nodejs
+  - title: awesome-npm
+    description: Awesome npm resources and tips.
+    url: https://github.com/sindresorhus/awesome-npm

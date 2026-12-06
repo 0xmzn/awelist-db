@@ -1,0 +1,545 @@
+- title: Composer
+  links:
+  - title: Official Website
+    description: ""
+    url: https://getcomposer.org/
+  - title: GitHub
+    description: ""
+    url: https://github.com/composer/composer
+  - title: Issues
+    description: ""
+    url: https://github.com/composer/composer/issues
+  - title: Source
+    description: ""
+    url: https://github.com/composer/composer/tree/HEAD/src/Composer
+  - title: Documentation
+    description: ""
+    url: https://getcomposer.org/doc/
+  - title: Getting Started Guide and Installation Instructions
+    description: ""
+    url: https://getcomposer.org/doc/00-intro.md
+  - title: Find Packages on Packagist
+    description: ""
+    url: https://packagist.org/
+  - title: CheatSheet
+    description: Overview of CLI commands and `composer.json` schema.
+    url: https://composer.json.jolicode.com/
+  - title: Composer Installers
+    description: Composer installers for multiple frameworks.
+    url: https://github.com/composer/installers
+  subcategories:
+  - title: Support
+    subcategories:
+    - title: Stack Overflow
+      links:
+      - title: Ask a new question
+        description: ""
+        url: https://stackoverflow.com/questions/ask?tags=composer-php+php
+      - title: Find questions tagged `composer-php`
+        description: ""
+        url: https://stackoverflow.com/questions/tagged/composer-php
+    - title: IRC
+      links:
+      - title: "#composer"
+        description: "IRC channels are on `irc.freenode.org` for users and [#composer-dev](https://irc.com/#composer-dev) for development."
+        url: "https://irc.com/#composer"
+- title: Plugins
+  links:
+  - title: Documentation for Plugins
+    description: This offical documentation is good starting point, when writing a Composer plugin.
+    url: https://getcomposer.org/doc/articles/plugins.md
+  - title: Composer-Asset-Plugin
+    description: A npm/Bower Dependencies Manager for Composer.
+    url: https://github.com/fxpio/composer-asset-plugin
+  - title: Composer-AWS
+    description: The plugin loads repository data and downloads packages from Amazon S3 (with authentication support for private repositories).
+    url: https://github.com/naderman/composer-aws
+  - title: Composer-Composition
+    description: Provides an API, for checking your environment at runtime.
+    url: https://github.com/bamarni/composition
+  - title: Composer-Suggest
+    description: Enables you to install a custom group of suggested packages, based on keyword patterns.
+    url: https://github.com/nfreear/composer-suggest
+  - title: Composer-Versions-Check
+    description: Shows outdated packages from last major versions after using the update command (showing "Latest is vX.Y.Z").
+    url: https://github.com/Soullivaneuh/composer-versions-check
+  - title: Composer-Changelogs
+    description: Provides a summary of the updates with links to changelog/releasenote/tag. The output is ready to be pasted into the commit message when updating the composer.lock file.
+    url: https://github.com/pyrech/composer-changelogs
+  - title: Composer-Merge-Plugin
+    description: Merges multiple `composer.json` files at Composer runtime.
+    url: https://github.com/wikimedia/composer-merge-plugin
+  - title: Composer-Bin-Plugin
+    description: Adds support for managing dependencies for multiple packages in a single repository or isolate bin dependencies.
+    url: https://github.com/bamarni/composer-bin-plugin
+  - title: Composer-Inheritance-Plugin
+    description: Opinionated version of Wikimedia composer-merge-plugin to work in pair with Bamarni composer-bin-plugin.
+    url: https://github.com/theofidry/composer-inheritance-plugin
+  - title: Composer-MonoRepo-Plugin
+    description: The plugin helps to manage dependencies for multiple packages in a single repository.
+    url: https://github.com/beberlei/composer-monorepo-plugin
+  - title: Composer-Patches-Plugin
+    description: Enables you to provide patches for any package from any package. When the dependency is fetched, the patch is applied on top.
+    url: https://github.com/netresearch/composer-patches-plugin
+  - title: Composer-Patches
+    description: The plugin applies a patch from a local or remote file to any required package.
+    url: https://github.com/cweagans/composer-patches
+  - title: Composer-Patches
+    description: Applies a patch from a local or remote file to any package that is part of a given composer project.
+    url: https://github.com/vaimo/composer-patches
+  - title: Composer-Patchset
+    description: "Automatically fetch, update and apply patches to any composer package with a twist - store the patchset as a composer package itself."
+    url: https://github.com/mageops/php-composer-plugin-patchset
+  - title: Composer-Plugin-QA
+    description: Comprehensive Plugin for composer to execute PHP Quality assurance Tools.
+    url: https://github.com/Webysther/composer-plugin-qa
+  - title: Composer-Cleanup-Plugin
+    description: Removes tests & documentation folders from the vendor dir.
+    url: https://github.com/barryvdh/composer-cleanup-plugin
+  - title: Composer-Cleaner
+    description: The tool removes unnecessary files and directories from the vendor directory.
+    url: https://github.com/dg/composer-cleaner
+  - title: Composer-Ignore-Plugin
+    description: Enables you to remove files and folders from the vendor folder (to make a cleaner and smaller deployment to production). It's an alternative to `.gitattributes`.
+    url: https://github.com/lichunqiang/composer-ignore-plugin
+  - title: Composer-Vendor-Cleaner
+    description: Plugin removes unnecessary development files and directories from `vendor` directory by glob pattern syntax.
+    url: https://github.com/liborm85/composer-vendor-cleaner
+  - title: Composer-Skrub
+    description: The plugin helps to remove junk from Composer installations and trim build sizes.
+    url: https://github.com/ssx/skrub
+  - title: Drupal Vendor Hardening Composer Plugin
+    description: Removes extraneous directories from the project's vendor directory & adds .htaccess and web.config files to the root of the project's vendor directory.
+    url: https://github.com/drupal/core-vendor-hardening
+  - title: Composer-Shared-Package-Plugin
+    description: Allows you to share selected packages between your projects by creating symlinks.
+    url: https://github.com/Letudiant/composer-shared-package-plugin
+  - title: Composer-Symlinker
+    description: Enables you to load packages from different directories (instead of loading them from /vendor).
+    url: https://github.com/e-picas/composer-symlinker
+  - title: Prestissimo
+    description: A parallel downloader using `phpext_curl`.
+    url: https://github.com/hirak/prestissimo
+  - title: Composer-Curl-Plugin
+    description: The plugin uses `phpext_curl` for downloading packages.
+    url: https://github.com/ngyuki/composer-curl-plugin
+  - title: Composer-Custom-Directory-Installer
+    description: A composer plugin, to install different types of composer packages in custom directories outside the default composer installation path (vendor folder).
+    url: https://github.com/mnsami/composer-custom-directory-installer
+  - title: Composer-Dependency-Analyzer
+    description: The plugin helps to find dependency issues, including dead, unused, shadow and misplaced dependencies.
+    url: https://github.com/shipmonk-rnd/composer-dependency-analyser
+  - title: Composer-Dependency-Analyzer
+    description: Allows you to build a dependency graph for an installed composer project.
+    url: https://packagist.org/packages/jms/composer-deps-analyzer
+  - title: Graph-Composer
+    description: Provides a graph visualization for your project's `composer.json` and its dependencies.
+    url: https://github.com/clue/graph-composer
+  - title: PackageVersions
+    description: Provides a very quick and easy access to installed composer dependency versions.
+    url: https://github.com/Ocramius/PackageVersions
+  - title: PackageVersions Deprecated
+    description: Is a fork of Ocramius/PackageVersions providing compatibility with Composer 1 and 2 on PHP 7+.
+    url: https://github.com/composer/package-versions-deprecated
+  - title: Composer-Locator
+    description: Provides a means of locating the installation path for a given Composer package name.
+    url: https://github.com/mindplay-dk/composer-locator
+  - title: PackageInfo
+    description: Enables you to retrieve all package informations (like version, tag, release date, description).
+    url: https://github.com/ThaDafinser/PackageInfo
+  - title: Composer-Git-Hooks
+    description: A library for easily managing git hooks in your composer config.
+    url: https://github.com/BrainMaestro/composer-git-hooks
+  - title: Symfony-Flex
+    description: Provides [recipe-based](https://github.com/symfony/recipes) installation and configuration management for Symfony packages.
+    url: https://github.com/symfony/flex
+  - title: Narrowspark-Automatic
+    description: Automates the most common tasks of applications, boost package downloads, adds a composer security audit and more.
+    url: https://github.com/narrowspark/automatic
+  - title: PHPCodeSniffer-Composer-Installer
+    description: The plugin enables you to install [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) coding standards (rulesets).
+    url: https://github.com/PHPCSStandards/composer-installer
+  - title: Composer-Warmup
+    description: The plugin adds the command `warmup-opcode` to Composer, which triggers the compilation of all PHP files discovered in your project into the Opcache.
+    url: https://github.com/jderusse/composer-warmup
+  - title: Foxy
+    description: Composer plugin that executes npm/yarn packages installation operations, when composer package is installed or updated.
+    url: https://github.com/fxpio/foxy
+  - title: NodeJS-Installer
+    description: Installer for Node.js and npm.
+    url: https://github.com/thecodingmachine/nodejs-installer
+  - title: Node-Composer
+    description: Installer for Node.js, npm and yarn.
+    url: https://github.com/mariusbuescher/node-composer
+  - title: Imposter-Plugin
+    description: Wrapping all composer vendor packages inside your own namespace. Intended for WordPress plugins.
+    url: https://github.com/typisttech/imposter-plugin
+  - title: Composer Preload
+    description: The plugin generates a `vendor/preload.php` file to warm up the Opcache.
+    url: https://github.com/Ayesh/Composer-Preload
+  - title: PHP Inc
+    description: Automatically includes files for autoload and autoload-dev to facilitate using functions and grouped definitions within composer loaded applications.
+    url: https://github.com/krakphp/php-inc
+  - title: Composer Registry Manager
+    description: Enables you to switch between different composer repositories.
+    url: https://github.com/slince/composer-registry-manager
+  - title: Production-Dependencies-Guard
+    description: Prevents development packages from being added into require and getting into production environment.
+    url: https://github.com/kalessil/production-dependencies-guard
+  - title: Composer-Plugin-Exclude-Files
+    description: A plugin for excluding files required by packages using the 'files' autoloading mechanism.
+    url: https://github.com/mcaskill/composer-plugin-exclude-files
+  - title: Composer-Downloads-Plugin
+    description: Lightweight mechanism to download external resources (ZIP/TAR files) with only a `url` and `path`.
+    url: https://github.com/civicrm/composer-downloads-plugin
+  - title: Private-Composer-Installer
+    description: Install helper outsourcing sensitive keys from the package URL into environment variables.
+    url: https://github.com/ffraenz/private-composer-installer
+  - title: CycloneDX-PHP-Composer
+    description: Creates a [CycloneDX](https://cyclonedx.org/) "Software Bill-of-Materials" (SBOM) for the dependencies of a project. The SBOM enables dependency monitoring and risk analysis by [OWASP DependencyTrack](https://dependencytrack.org/).
+    url: https://github.com/CycloneDX/cyclonedx-php-composer
+  - title: Composer-Compile-Plugin
+    description: Allow PHP libraries to define simple, freeform compilation tasks. Support post-install hooks in any package.
+    url: https://github.com/civicrm/composer-compile-plugin
+  - title: Composer-Link
+    description: Adds the ability to link local packages for development.
+    url: https://github.com/SanderSander/composer-link
+  - title: Composer-REPL
+    description: The plugin provides the `composer repl` command, which gives you a PHP language shell (read-eval-print loop).
+    url: https://github.com/ramsey/composer-repl
+  - title: Composer-Diff
+    description: Compares `composer.lock` changes and generates a Markdown report for usage in a pull request description.
+    url: https://github.com/IonBazan/composer-diff
+  - title: Composer-Velocita
+    description: "Fast and reliable Composer package downloads using [Velocita](https://github.com/isaaceindhoven/velocita-proxy): a caching reverse proxy that does not require you to modify your projects."
+    url: https://github.com/isaaceindhoven/composer-velocita
+  - title: Composer Translation Validator
+    description: Validates translation files in your project, supports several file formats (regarding different frameworks) and provides useful validators for comparison, consistency and syntax checks.
+    url: https://github.com/move-elevator/composer-translation-validator
+  - title: Composer-Fanfare
+    description: Displays a colored ASCII art banner after install/update, with color presets, gradients and animations.
+    url: https://github.com/wazum/composer-fanfare
+  - title: WP Org Closed Plugin
+    description: Marks packages as abandoned if closed on WordPress.org.
+    url: https://github.com/typisttech/wp-org-closed-plugin
+- title: Tools
+  links:
+  - title: Composer SemVer Checker
+    description: Enables you identify constraint to version resolution issues, by doing a semantic version check for Packagist hosted packages.
+    url: https://semver.madewithlove.com/
+  - title: Composer-Yaml
+    description: This tool converts `composer.yml` to `composer.json`.
+    url: https://github.com/igorw/composer-yaml
+  - title: Studio
+    description: "A workbench for developing Composer packages. Its an alternative to editing dependencies in the vendor folder or using [PathRepositories](https://getcomposer.org/doc/05-repositories.md#path) to load a local clone of your dependency into your project."
+    url: https://github.com/franzliedke/studio
+  - title: OctoLinker Browser Extension
+    description: Enables you to navigate Composer/NPM dependencies on GitHub.
+    url: https://github.com/OctoLinker/OctoLinker
+  - title: ComposerRequireChecker
+    description: A CLI tool to analyze dependencies and verify that no unknown imported symbols are used in the sources of a package.
+    url: https://github.com/maglnet/ComposerRequireChecker
+  - title: Composer-Unused
+    description: A CLI tool, which scans your code and shows unused Composer dependencies.
+    url: https://github.com/composer-unused/composer-unused
+  - title: Composer-Normalize
+    description: The plugin helps to keep your `composer.json` file(s) consistent by restructuring and sorting entries (normalizing).
+    url: https://github.com/ergebnis/composer-normalize
+  - title: Composer-Service
+    description: Enables you to run Composer as a service on a remote server.
+    url: https://github.com/pborreli/composer-service
+  - title: Composer PreferLowest Checker
+    description: Strictly compare the specified minimum versions of your composer.json with the ones actually used by the prefer-lowest composer update command option.
+    url: https://github.com/dereuromark/composer-prefer-lowest
+  - title: Bramus/Composer-Autocomplete
+    description: A Bash/Shell autocompletion script for Composer.
+    url: https://github.com/bramus/composer-autocomplete
+  - title: Composer/Xdebug-Handler
+    description: Helps you to restart a CLI process without loading the xdebug extension.
+    url: https://github.com/composer/xdebug-handler
+  - title: Composer Semver Range Checker
+    description: A tool to help check the satisfiable ranges of a composer constraint.
+    url: https://gitlab.com/MattyRad/composer.guru
+  - title: Composer Audit to SARIF Action
+    description: Convert Composer audit reports to SARIF files on GitHub Actions.
+    url: https://github.com/typisttech/composer-audit-to-sarif-action
+- title: Scripts
+  links:
+  - title: ParameterHandler
+    description: Allows you to manage your ignored parameters when running a composer install or update.
+    url: https://github.com/Incenteev/ParameterHandler
+  - title: Tooly
+    description: Manage needed PHAR files in your project `composer.json`. Every PHAR file will be saved in the composer binary directory. Optional with GPG verification for every PHAR.
+    url: https://github.com/tommy-muehle/tooly-composer-script
+  - title: Melody
+    description: One-file composer scripts.
+    url: https://github.com/sensiolabs/melody
+  - title: Composer-Travis-Lint
+    description: Allows you to lint the Travis CI configuration file (`.travis.yml`).
+    url: https://github.com/raphaelstolt/composer-travis-lint
+  - title: Composer-Multitest
+    description: Enables you to run a Composer script against multiple, locally installed PHP versions, which are managed by PHPBrew or phpenv.
+    url: https://github.com/raphaelstolt/composer-multitest
+  - title: ScriptsDev
+    description: Enables you to use a `scripts-dev` section, which triggers scripts only in dev mode.
+    url: https://github.com/neronmoon/scriptsdev
+  - title: PhantomJS-Installer
+    description: A Composer Package which installs the PhantomJS binary (Linux, Windows, Mac) into /bin of your project.
+    url: https://github.com/jakoch/phantomjs-installer
+  - title: Composer-Vendor-Cleanup
+    description: A script which removes whitelisted unnecessary files (like tests/docs etc.) from the vendor directory.
+    url: https://github.com/0xch/composer-vendor-cleanup
+  - title: Composer-Substitution-Plugin
+    description: A Composer plugin replacing placeholders in the `scripts` section by dynamic values.
+    url: https://github.com/villfa/composer-substitution-plugin
+- title: Services
+  links:
+  - title: Dependabot
+    description: Dependabot is a dependency update service. It monitors and updates your dependencies by sending a pull-request. The service is free for public repos and personal account repos.
+    url: https://github.com/security/advanced-security
+- title: Tutorials
+  links:
+  - title: A short & simple Composer tutorial
+    description: ""
+    url: https://dev-metal.com/composer-tutorial/
+  - title: PHP Dependency Management with Composer
+    description: ""
+    url: https://www.sitepoint.com/re-introducing-composer/
+  - title: Composer Primer
+    description: ""
+    url: https://daylerees.com/composer-primer/
+  - title: PHP Composer Magento Tutorial by Alan Storm
+    description: ""
+    url: https://alanastorm.com/php_composer_magento_tutorial/
+  - title: Creating and Using Composer Packages
+    description: ""
+    url: https://www.packtpub.com/en-us/learning/how-to-tutorials/creating-and-using-composer-packages/
+- title: Blogs
+  links:
+  - title: Jordi Boggiano (seldaek)
+    description: ""
+    url: https://seld.be/
+  - title: Nils Adermann (naderman)
+    description: ""
+    url: https://naderman.de/
+  - title: Composer Stability Flags
+    description: ""
+    url: https://igor.io/2013/02/07/composer-stability-flags.html
+  - title: Composer Versioning
+    description: ""
+    url: https://igor.io/2013/01/07/composer-versioning.html
+  - title: The long journey of making PHPs Composer memory-efficient and fast (toflar)
+    description: ""
+    url: https://medium.com/@yanick.witschi/the-long-journey-of-making-phps-composer-memory-efficient-and-fast-63d12944aaa8
+- title: Videos
+  links:
+  - title: "Composer Best Practices 2018 - Nils Adermann @ scotphp18"
+    description: ""
+    url: https://www.youtube.com/watch?v=eQkFjMfyqFY
+  - title: "Composer Best Practices 2018 - Nils Adermann @ phpday 2018"
+    description: ""
+    url: https://www.youtube.com/watch?v=EpvihKaQyLs
+  - title: "Managing dependencies is more than running \"composer update\" -  Nils Adermann @ phpsrb17"
+    description: ""
+    url: https://www.youtube.com/watch?v=QL6w8H2eHQE
+  - title: Composer Best Practices — Jordi Boggiano @ phptek 2015
+    description: ""
+    url: https://www.youtube.com/watch?v=uNlYpSTiAcA
+  - title: Wonderful World of Composer
+    description: ""
+    url: https://symfonycasts.com/screencast/composer
+  - title: PHP Composer Quickstart
+    description: ""
+    url: https://www.youtube.com/watch?v=Ejr4Xqs9V2I
+  - title: "How Composer helped shape the new way of writing PHP - Nils Adermann @ Drupal Camp Frankfurt"
+    description: ""
+    url: https://www.youtube.com/watch?v=C2jfLM-Egvg
+  - title: "Composer Package Management - Nils Adermann @ T3CON12DE"
+    description: ""
+    url: https://www.youtube.com/watch?v=P4Qnp90TG0g
+  - title: "Composer 2 - Jordi Boggiano @ Symfony UK usergroup 2020"
+    description: ""
+    url: https://www.youtube.com/watch?v=BAgwWhRo82w
+  - title: "Lessons learned building the Composer internals - Jordi Boggiano @ CODEiD Odessa PHP Conference 2017"
+    description: ""
+    url: https://www.youtube.com/watch?v=pjvbn6TBZqM
+- title: Slides
+  links:
+  - title: Source
+    description: ""
+    url: https://naderman.de/slippy/src/
+  - title: "PHP Reinvented - How Composer helped shape the new way of writing PHP"
+    description: ""
+    url: https://naderman.de/slippy/src/?file=2014-04-13-PHP-Reinvented.html
+  - title: Composer Update
+    description: ""
+    url: https://naderman.de/slippy/src/?file=2015-02-03-Composer-Update.html
+  - title: Dependency Management with Composer PHP Reinvented
+    description: ""
+    url: https://naderman.de/slippy/src/?file=2015-02-01-Dependency-Management-with-Composer-PHP-Reinvented.html
+  - title: Managing dependencies is more than running "composer update"
+    description: ""
+    url: https://naderman.de/slippy/slides/2017-06-30-DPC-Dependency-Management-is-more-than-composer-update.pdf
+  - title: Composer Best Practices @ T3DD17
+    description: ""
+    url: https://naderman.de/slippy/slides/2017-07-13-T3DD17-Composer-Best-Practices.pdf
+  - title: Gain Control over your Dependencies with Private Packagist
+    description: ""
+    url: https://naderman.de/slippy/slides/2017-07-14-T3DD17-Gain-control-over-your-dependencies-with-private-packagist.pdf
+  - title: Composer.lock demystified
+    description: ""
+    url: https://naderman.de/slippy/slides/2018-01-26-composer-lock-demystified.pdf
+  - title: Compoer In-Depth @ Contao Konferenz 2018
+    description: ""
+    url: https://naderman.de/slippy/slides/2018-06-08-Contao-Konferenz-2018-Composer-In-Depth.pdf
+  - title: Composer Best Practices 2018
+    description: ""
+    url: https://naderman.de/slippy/slides/2018-06-27-Composer-Best-Practices-2018.pdf
+  - title: Developing and Deploying Magento with Composer Best Practices
+    description: ""
+    url: https://naderman.de/slippy/slides/2018-06-18-Developing-and-Deploying-Magento-with-Composer-Best-Practices.pdf
+  - title: Composer Platform Config (check-platform-reqs) @ SymfonCon 2018
+    description: ""
+    url: https://naderman.de/slippy/slides/2018-12-07-SymfonCon-Composer-Platform-Config.pdf
+  - title: Source
+    description: ""
+    url: http://slides.seld.be/
+  - title: Dependency Management with Composer (2013)
+    description: ""
+    url: http://slides.seld.be/?file=2013-10-04+Dependency+Management+with+Composer.html
+  - title: In Depth with Composer (2013)
+    description: ""
+    url: http://slides.seld.be/?file=2013-10-05+In-Depth+with+Composer.html
+  - title: Composer Best Practices (2015)
+    description: ""
+    url: http://slides.seld.be/?file=2015-07-25+Composer+Best+Practices.html
+  - title: Introduction to Composer (2015)
+    description: ""
+    url: http://slides.seld.be/?file=2015-06-30+Introduction+to+Composer.html
+  - title: Composer in 2016
+    description: ""
+    url: http://slides.seld.be/?file=2016-07-22+Composer+in+2016.html
+  - title: Lessons Learned Building the Composer Internals (2018)
+    description: ""
+    url: http://slides.seld.be/?file=2018-04-20+Lessons+Learned+Building+the+Composer+Internals.html
+- title: Packagist
+  description: "[Packagist](https://packagist.org) is the PHP Package Repository."
+  subcategories:
+  - title: Setup a Packagist Mirror
+    links:
+    - title: Packagist Mirror
+      description: This script helps to setup a packagist mirror. It is the maintained and stable version of [Packagist Crawler](https://github.com/hirak/packagist-crawler).
+      url: https://github.com/Webysther/packagist-mirror
+    - title: Docker Image
+      description: This Docker image helps to create a customized packagist mirror.
+      url: https://github.com/Webysther/packagist-mirror-docker
+    - title: Packagist Mirror from Indonesia
+      description: Another implementation for creating a packagist mirror.
+      url: https://github.com/IndraGunawan/packagist-mirror
+  - title: Packagist Mirrors
+    description: "About metadata mirrors: https://packagist.org/mirrors"
+    links:
+    - title: packagist.pages.dev
+      description: Global, CloudFlare
+      url: https://packagist.pages.dev/
+    - title: packagist.org
+      description: Canada *Main mirror*
+      url: https://packagist.org
+    - title: https://pkg.xyz/
+      description: China , [https://developer.aliyun.com/composer](https://developer.aliyun.com/composer)
+      url: https://pkg.xyz/
+    - title: packagist.jp
+      description: Japan
+      url: https://packagist.jp
+    - title: https://packagist.kr/
+      description: Korea
+      url: https://packagist.kr/
+- title: Composer Repositories
+  subcategories:
+  - title: Registry Manager
+    links:
+    - title: https://github.com/slince/composer-registry-manager
+      description: The plugin helps you to switch between different composer repositories.
+      url: https://github.com/slince/composer-registry-manager
+  - title: Private repositories
+    links:
+    - title: fxpio/tug
+      description: Enables you to host a private Composer registry on AWS Serverless serving your private PHP packages, which are hosted on GitHub or GitLab services.
+      url: https://github.com/fxpio/tug
+  - title: Private Packagist
+    links:
+    - title: Private Packagist Cloud
+      description: A Composer Repository as a Service for private packages and to mirror packages from other repositories.
+      url: https://packagist.com
+    - title: Private Packagist Enterprise
+      description: On-premise self-hosted version of Private Packagist.
+      url: https://packagist.com
+    - title: Private Packagist API Client
+      description: A PHP client for the Private Packagist API. The client handles authentication, signature generation and access to all endpoints.
+      url: https://github.com/packagist/private-packagist-api-client
+  - title: Repman
+    links:
+    - title: repman.io
+      description: "& [repman-io/repman](https://github.com/repman-io/repman) - A Private PHP Package Repository Manager & Packagist Proxy."
+      url: https://repman.io
+    - title: repman-io/composer-plugin
+      description: This plugin enables downloading via Repman by adding a distribution mirror URL for all your dependencies (without need to update the `composer.lock` file).
+      url: https://github.com/repman-io/composer-plugin
+- title: Packagist-compatible repositories
+  links:
+  - title: WordPress Packagist
+    description: Mirrors the WordPress plugin and theme directories as a Composer repository.
+    url: https://wpackagist.org/
+  - title: WordPress Packages
+    description: Composer repository for WordPress.org plugins and themes.
+    url: https://wp-packages.org/
+  - title: WP Sec Adv
+    description: Composer repository for WordPress security advisories.
+    url: https://github.com/typisttech/wpsecadv
+  - title: Asset Packagist
+    description: Enables installation of Bower and NPM packages as native Composer packages.
+    url: https://asset-packagist.org/
+  - title: Firegento
+    description: A Composer Repository providing Magento Modules.
+    url: https://packages.firegento.com/
+  - title: Drupal Packagist
+    description: Composer repositories for Drupal 7 and 8 core, modules, and themes.
+    url: https://www.drupal.org/node/2822344
+  - title: Satis Server
+    description: This docker container provides a Satis Server and enables you to run a private, self-hosted Composer repository with support for Git, Mercurial, and Subversion, HTTP API, HTTPs support, webhook handler and scheduled builds.
+    url: https://github.com/lukaszlach/satis-server
+  - title: Cloudsmith
+    description: A fully managed package management SaaS with PHP/Composer support (and many others).
+    url: https://cloudsmith.com/
+  - title: Release Belt
+    description: Self–hosted Composer repository implementation to quickly integrate ZIP files of third party non–Composer releases.
+    url: https://github.com/Rarst/release-belt
+  - title: Packeton
+    description: Private self-hosted Composer repository for vendors. Fork of packagist with adding support for authorization, customer users, groups, webhooks.
+    url: https://github.com/vtsykun/packeton
+  - title: RepoFlow
+    description: Simple and fast platform for hosting private Composer registries. Also supports Docker, npm, PyPI, Maven, and RubyGems. Offers free options for both cloud and self-hosted setups.
+    url: https://www.repoflow.io
+  - title: Buddy
+    description: Composer registry for private PHP packages in the Buddy.Works cloud. Packages are published from a pipeline with the Composer Publish action or with `bdy artifact composer publish`, and installed with `composer install` and an access token.
+    url: https://buddy.works/blog/composer-private-packages
+  subcategories:
+  - title: Satis
+    links:
+    - title: GitLab-Composer
+      description: This is a branch/tag indexer for GitLab repositories.
+      url: https://github.com/wemakecustom/gitlab-composer
+    - title: Satisfy
+      description: Satis composer repository manager with a Web UI.
+      url: https://github.com/project-satisfy/satisfy
+    - title: Satis Control Panel
+      description: A simple web UI for managing your Satis Repository with optional CI integration.
+      url: https://github.com/realshadow/satis-control-panel
+    - title: Satis Go
+      description: A web server for managing Satis configuration and hosting the generated Composer repository.
+      url: https://github.com/benschw/satis-go
+  - title: Toran Proxy
+    links:
+    - title: ToranProxy
+      description: "(deprecated) - In addition to providing a composer repository ToranProxy acts as a proxy server for Packagist and GitHub."
+      url: https://toranproxy.com/

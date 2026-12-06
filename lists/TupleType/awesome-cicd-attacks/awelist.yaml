@@ -1,0 +1,284 @@
+- title: Techniques
+  description: A curated list of unique and useful CI/CD attack techniques.
+  subcategories:
+  - title: Publicly Exposed Sensitive Data
+    links:
+    - title: (The) Postman Carries Lots of Secrets
+      description: Postman's public API network leaks thousands of secrets due to confusing UI, forks, and insufficient secret scanning.
+      url: https://trufflesecurity.com/blog/postman-carries-lots-of-secrets
+    - title: "All the Small Things: Azure CLI Leakage and Problematic Usage Patterns"
+      description: Azure CLI leaks secrets to CI/CD logs due to usage patterns.
+      url: https://www.paloaltonetworks.com/blog/prisma-cloud/secrets-leakage-user-error-azure-cli/
+    - title: Anyone can Access Deleted and Private Repository Data on GitHub
+      description: As long as it's part of a fork network.
+      url: https://trufflesecurity.com/blog/anyone-can-access-deleted-and-private-repo-data-github
+    - title: "Beyond S3: Exposed Resources on AWS"
+      description: Public EBS, RDS, AMI and Elasticsearch clusters exposed to the internet.
+      url: https://duo.com/blog/beyond-s3-exposed-resources-on-aws
+    - title: "CloudQuarry: Digging for secrets in public AMIs"
+      description: Researchers found 500GB of credentials, private repos, and keys in public AWS AMIs, impacting various industries.
+      url: https://securitycafe.ro/2024/05/08/aws-cloudquarry-digging-for-secrets-in-public-amis/
+    - title: Employee Personal GitHub Repos Expose Internal Azure and Red Hat Secrets
+      description: Employee's personal GitHub repos expose internal Azure & Red Hat secrets.
+      url: https://www.aquasec.com/blog/github-repos-expose-azure-and-red-hat-secrets/
+    - title: "Fortune 500 at Risk: 250M Artifacts Exposed via Misconfigured Registries"
+      description: Misconfigured public registries with software artifacts containing sensitive proprietary code and secrets.
+      url: https://www.aquasec.com/blog/250m-artifacts-exposed-via-misconfigured-registries/
+    - title: GitLab Secrets
+      description: A tool that can reveal deleted GitLab commits that potentially contain sensitive information and are not accessible via the public Git history.
+      url: https://github.com/RichardoC/gitlab-secrets
+    - title: Hidden GitHub Commits and How to Reveal Them
+      description: A tool that can reveal deleted GitHub commits that potentially contain sensitive information and are not accessible via the public Git history.
+      url: https://neodyme.io/en/blog/github_secrets/
+    - title: "Holes in Your Bitbucket: Why Your CI/CD Pipeline Is Leaking Secrets"
+      description: Bitbucket Secured Variables leak secrets via artifact objects; recommendations include using dedicated secrets managers and code scanning.
+      url: https://cloud.google.com/blog/topics/threat-intelligence/bitbucket-pipeline-leaking-secrets
+    - title: Millions of Secrets Exposed via Web Application Frontends
+      description: Millions of secrets exposed in web app frontends via JavaScript and debug pages.
+      url: https://web.archive.org/web/20230531032433/https://redhuntlabs.com/blog/millions-of-secrets-exposed-via-web-application-frontend/
+    - title: Publicly Exposed AWS Document DB Snapshots
+      description: Publicly exposed AWS DocumentDB snapshot of Cinemark Brazil revealed millions of customer records.
+      url: https://ramimac.me/exposed-docdb
+    - title: Thousands of images on Docker Hub leak auth secrets, private keys
+      description: Researchers found thousands of Docker Hub images leaking private keys and API secrets.
+      url: https://www.bleepingcomputer.com/news/security/thousands-of-images-on-docker-hub-leak-auth-secrets-private-keys/
+  - title: Initial Code Execution
+    links:
+    - title: ActionsTOCTOU (Time Of Check to Time Of Use)
+      description: A tool to monitor for an approval event and then quickly replace a file in the PR head with a local file specified as a parameter.
+      url: https://github.com/AdnaneKhan/ActionsTOCTOU/
+    - title: AWS Targeted by a Package Backfill Attack
+      description: Scan commit history for internal packages to execute dependency confusion.
+      url: https://www.mend.io/blog/aws-targeted-by-a-package-backfill-attack/
+    - title: Can you trust ChatGPT's package recommendations?
+      description: Exploit generative AI platforms' tendency to generate non-existent coding libraries to execute Dependecy Confusion.
+      url: https://vulcan.io/blog/ai-hallucinations-package-risk
+    - title: Can You Trust Your VSCode Extensions?
+      description: Impersonate popular VSCode extensions and trick unknowing developers into downloading them.
+      url: https://www.aquasec.com/blog/can-you-trust-your-vscode-extensions/
+    - title: Deep dive into Visual Studio Code extension security vulnerabilities
+      description: VS Code extensions have vulnerabilities (command injection, path traversal, zip slip) that can compromise developer machines.
+      url: https://snyk.io/blog/visual-studio-code-extension-security-vulnerabilities-deep-dive/
+    - title: "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies"
+      description: Researchers uploaded malicious packages with internal company names, gaining access to Apple, Microsoft, and others due to dependency confusion.
+      url: https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610
+    - title: Dependency Confusions in Docker and remote pwning of your infra
+      description: Docker dependency confusion occurs when a misconfigured Docker mirror pulls malicious public images instead of private ones.
+      url: https://www.errno.fr/DockerDependencyConfusion.html
+    - title: "Erosion of Trust: Unmasking Supply Chain Vulnerabilities in the Terraform Registry"
+      description: Terraform modules are not protected by the Dependency Lock File, consequently, a seemingly harmless module could potentially introduce malicious code.
+      url: https://boostsecurity.io/blog/erosion-of-trust-unmasking-supply-chain-vulnerabilities-in-the-terraform-registry
+    - title: Fixing typos and breaching microsoft's perimeter
+      description: Bypass GitHub workflow approval requirement by becoming a contributor.
+      url: https://johnstawinski.com/2024/04/15/fixing-typos-and-breaching-microsofts-perimeter/
+    - title: GitHub Dataset Research Reveals Millions Potentially Vulnerable to RepoJacking
+      description: Millions of GitHub repos are vulnerable to RepoJacking due to org renames, leading to potential code execution.
+      url: https://www.aquasec.com/blog/github-dataset-research-reveals-millions-potentially-vulnerable-to-repojacking/
+    - title: Gitloker attacks abuse GitHub notifications to push malicious OAuth apps
+      description: Attackers use fake GitHub notifications to trick users into authorizing malicious OAuth apps that steal repo access.
+      url: https://www.bleepingcomputer.com/news/security/gitloker-attacks-abuse-github-notifications-to-push-malicious-oauth-apps/
+    - title: Hacking GitHub AWS integrations again
+      description: Attacking misconfigured pipelines that use OIDC.
+      url: https://dagrz.com/writing/aws-security/hacking-github-aws-oidc/
+    - title: How I hacked into Google's internal corporate assets
+      description: More ways to find dependencies in code for Dependency Confusion.
+      url: https://observationsinsecurity.com/2024/04/25/how-i-hacked-into-googles-internal-corporate-assets/
+    - title: How to completely own an airline in 3 easy steps
+      description: Misconfigured CI system accessible from the internet.
+      url: https://maia.crimew.gay/posts/how-to-hack-an-airline/
+    - title: How We Hacked a Software Supply Chain for $50K
+      description: Scraped JavaScript front-end files of the target and used ASTs to identify import/require statements which lead to discovering a public container with NPM credentials.
+      url: https://www.landh.tech/blog/20250211-hack-supply-chain-for-50k/
+    - title: "Introducing MavenGate: a supply chain attack method for Java and Android applications"
+      description: Many public and popular libraries that have long been abandoned are still being used in huge projects. Access to projects can be hijacked through domain name purchases.
+      url: https://blog.oversecured.com/Introducing-MavenGate-a-supply-chain-attack-method-for-Java-and-Android-applications/
+    - title: "Keeping your GitHub Actions and workflows secure Part 1: Preventing pwn requests"
+      description: Combining pull_request_target workflow trigger with an explicit checkout of an untrusted PR may lead to repository compromise.
+      url: https://securitylab.github.com/research/github-actions-preventing-pwn-requests/
+    - title: "Keeping your GitHub Actions and workflows secure Part 2: Untrusted input"
+      description: GitHub Actions command injection.
+      url: https://securitylab.github.com/research/github-actions-untrusted-input/
+    - title: "Malicious code analysis: Abusing SAST (mis)configurations to hack CI systems"
+      description: Misconfigured SAST tools can be exploited to execute malicious code on CI systems, allowing attackers to steal credentials or deploy malicious artifacts.
+      url: https://medium.com/cider-sec/malicious-code-analysis-abusing-sast-mis-configurations-to-hack-ci-systems-13d5c1b37ffe
+    - title: PPE — Poisoned Pipeline Execution
+      description: Poisoned Pipeline Execution (PPE) lets attackers run malicious code in a CI/CD system without direct access.
+      url: https://medium.com/cider-sec/ppe-poisoned-pipeline-execution-34f4e8d0d4e9
+    - title: "Security alert: social engineering campaign targets technology industry employees"
+      description: Phishing GitHub users to download and execute repositories.
+      url: https://github.blog/2023-07-18-security-alert-social-engineering-campaign-targets-technology-industry-employees/
+    - title: The (In)security Landscape of AI-Powered GitHub Actions (Part 2/2)
+      description: Vulnerabilities in AI-powered GitHub Actions. Syntactical permission checks that let attackers impersonate trusted apps and Dependabot Deputy Confusion Injection.
+      url: https://www.wiz.io/blog/github-actions-security-ai-powered-actions-vulnerabilities
+    - title: The Monsters in Your Build Cache – GitHub Actions Cache Poisoning
+      description: Allows attackers to compromise workflows even with limited permissions by exploiting vulnerabilities or dependency flaws, attackers steal cache tokens, fill the cache to force evictions, and replace legitimate entries with malicious code.
+      url: https://adnanthekhan.com/2024/05/06/the-monsters-in-your-build-cache-github-actions-cache-poisoning/
+    - title: Thousands of npm accounts use email addresses with expired domains
+      description: Maintainer Email hijacking.
+      url: https://therecord.media/thousands-of-npm-accounts-use-email-addresses-with-expired-domains
+    - title: "Understanding typosquatting methods - for a secure supply chain"
+      description: Typosquatting involves publishing malicious packages with names similar to legitimate ones, exploiting typos to inject malicious code.
+      url: https://bytesafe.dev/posts/understanding-typosquatting-methods/
+    - title: "Vulnerable GitHub Actions Workflows Part 1: Privilege Escalation Inside Your CI/CD Pipeline"
+      description: GitHub Actions workflow_run PE.
+      url: https://www.legitsecurity.com/blog/github-privilege-escalation-vulnerability
+    - title: What the fork? Imposter commits in GitHub Actions and CI/CD
+      description: GitHub Actions vulnerability allows forked commits to bypass workflow security settings.
+      url: https://www.chainguard.dev/unchained/what-the-fork-imposter-commits-in-github-actions-and-ci-cd
+    - title: "whoAMI: A cloud image name confusion attack"
+      description: Dependency Confusion using AWS AMIs.
+      url: https://securitylabs.datadoghq.com/articles/whoami-a-cloud-image-name-confusion-attack/
+    - title: "WordPress Plugin Confusion: How an update can get you pwned"
+      description: Unclaimed WordPress plugins are vulnerable to takeover via the plugin directory.
+      url: https://vavkamil.cz/2021/11/25/wordpress-plugin-confusion-update-can-get-you-pwned/
+  - title: Post Exploitation
+    links:
+    - title: From Self-Hosted GitHub Runner to Self-Hosted Backdoor
+      description: Attackers exploit misconfigured runners and weak PAT security to gain persistence, escalate privileges, and move laterally.
+      url: https://www.praetorian.com/blog/self-hosted-github-runners-are-backdoors/
+    - title: Hacking Terraform State for Privilege Escalation
+      description: Modifying a Terraform state file allows attackers to delete infrastructure or execute code via custom providers.
+      url: https://blog.plerion.com/hacking-terraform-state-privilege-escalation/
+    - title: Hijacking GitHub runners to compromise the organization
+      description: Registering a GitHub runner with the ubuntu-latest tag grants access to jobs originally designated for GitHub-provisioned runners.
+      url: https://www.synacktiv.com/publications/hijacking-github-runners-to-compromise-the-organization
+    - title: How We Discovered Vulnerabilities in CI/CD Pipelines of Popular Open-Source Projects
+      description: Extracting all repository and organization secrets in GitHub Actions.
+      url: https://cycode.com/blog/github-actions-vulnerabilities
+    - title: "Invisible Ghost: Alarming Vulnerability in GitHub Copilot"
+      description: Using hidden Unicode characters to manipulate GitHub Copilot's suggestions.
+      url: https://www.apexhq.ai/blog/blog/invisible-ghost-alarming-vulnerability-in-github-copilot/
+    - title: "Leaking Secrets From GitHub Actions: Reading Files And Environment Variables, Intercepting Network/Process Communication, Dumping Memory"
+      description: "Leaking secrets from vulnerable GitHub Actions workflows is possible via several methods: reading files/environment variables, intercepting communication, and dumping runner memory."
+      url: https://karimrahal.com/2023/01/05/github-actions-leaking-secrets/
+    - title: Living off the pipeline
+      description: Inventory how development tools (typically CLIs), have lesser-known RCE-By-Design features.
+      url: https://github.com/boostsecurityio/lotp
+    - title: Registering self-hosted CircleCI runner
+      description: Can be used to steal secrets of job executed on the malicious runner.
+      url: "broken_links.md/#httpstwittercomalxk7istatus1524353383976558593t5esgwtom2218sgygy5vdoas19"
+    - title: "The GitHub Actions Worm: Compromising GitHub Repositories Through the Actions Dependency Tree"
+      description: A novel GitHub Actions worm exploits the action dependency tree. Attackers compromise an action, then infect dependent actions via branch pushes or tag overwrites, spreading malware recursively.
+      url: https://www.paloaltonetworks.com/blog/prisma-cloud/github-actions-worm-dependencies/
+  - title: Defense Evasion
+    links:
+    - title: "#redteam tip: want to discretely extract credentials from a CI/CD pipeline?"
+      description: Draft pull requests won't alert repository contributors, but will still trigger pipelines.
+      url: https://twitter.com/_alxk/status/1442519103885959172?s=21
+    - title: Abusing Repository Webhooks to Access Internal CI/CD Systems at Scale
+      description: Repository webhooks, used to trigger CI/CD pipelines, can be abused to access internal systems.
+      url: https://www.paloaltonetworks.com/blog/prisma-cloud/repository-webhook-abuse-access-ci-cd-systems-at-scale/
+    - title: Bypassing required reviews using GitHub Actions
+      description: GitHub Actions can bypass required reviews, allowing malicious code pushes to protected branches.
+      url: https://medium.com/cider-sec/bypassing-required-reviews-using-github-actions-6e1b29135cc7
+    - title: Forging signed commits on GitHub
+      description: A bug in GitHub's API allowed forging signed commits. By exploiting a regex flaw in an internal Codespaces API endpoint, an attacker could create commits signed by any user, despite GitHub's web flow signature.
+      url: https://iter.ca/post/gh-sig-pwn/
+    - title: GitHub comments abused to push malware via Microsoft repo URLs
+      description: Hidden GitHub comment link.
+      url: https://www.bleepingcomputer.com/news/security/github-comments-abused-to-push-malware-via-microsoft-repo-urls/
+    - title: How a Single Vulnerability Can Bring Down the JavaScript Ecosystem
+      description: Cache poisoning attack on the NPM registry rendering packages unavailable.
+      url: https://www.landh.tech/blog/20240603-npm-cache-poisoning/
+    - title: One Supply Chain Attack to Rule Them All – Poisoning GitHub's Runner Images
+      description: A critical vulnerability in GitHub Actions, involving a misconfigured self-hosted runner in the actions/runner-images repository, allowed potential compromise of all GitHub and Azure hosted runner images.
+      url: https://adnanthekhan.com/2023/12/20/one-supply-chain-attack-to-rule-them-all/
+    - title: PR sneaking
+      description: Methods of sneaking malicious code into GitHub pull requests.
+      url: https://github.com/mortenson/pr-sneaking
+    - title: Remove evidence of malicious pull requests on GitHub
+      description: Changing account's email to block-listed domain, automatically bans the account.
+      url: https://x.com/adnanthekhan/status/1829116171045474374
+    - title: StarJacking – Making Your New Open Source Package Popular in a Snap
+      description: StarJacking is a technique where attackers make malicious open-source packages appear popular.
+      url: https://checkmarx.com/blog/starjacking-making-your-new-open-source-package-popular-in-a-snap/
+    - title: The massive bug at the heart of the npm ecosystem
+      description: NPM Manifest Confusion.
+      url: https://blog.vlt.sh/blog/the-massive-hole-in-the-npm-ecosystem
+    - title: Trojan Source
+      description: Rather than inserting logical bugs, adversaries can attack the encoding of source code files to inject vulnerabilities.
+      url: https://trojansource.codes/
+    - title: "Unpinnable Actions: How Malicious Code Can Sneak into Your GitHub Actions Workflows"
+      description: GitHub Actions, even when pinned to a commit SHA, can still pull in malicious code via mutable dependencies like Docker images, unlocked packages, or external scripts.
+      url: https://www.paloaltonetworks.com/blog/prisma-cloud/unpinnable-actions-github-security/
+    - title: Why npm lockfiles can be a security blindspot for injecting malicious modules
+      description: Malicious code can be injected into npm projects via lockfiles (package-lock.json or yarn.lock) because these large, machine-generated files are rarely reviewed thoroughly.
+      url: https://snyk.io/blog/why-npm-lockfiles-can-be-a-security-blindspot-for-injecting-malicious-modules/
+    - title: Working as unexpected
+      description: Creating a GitHub branch that matches a branch protection rule pattern with a workflow file that triggers on push to gain access to environment secrets.
+      url: https://www.chainguard.dev/unchained/working-as-unexpected
+    - title: "Zuckerpunch - Abusing Self Hosted GitHub Runners at Facebook"
+      description: Hide commits in a GitHub PR.
+      url: https://marcyoung.us/post/zuckerpunch/
+- title: Tools
+  links:
+  - title: ADOKit
+    description: Azure DevOps Services Attack Toolkit.
+    url: https://github.com/xforcered/ADOKit
+  - title: Gato
+    description: GitHub Attack Toolkit.
+    url: https://github.com/praetorian-inc/gato
+  - title: Gato-X
+    description: "GitHub Attack Toolkit - Extreme Edition."
+    url: https://github.com/AdnaneKhan/Gato-X
+  - title: GH Archive
+    description: A project to record the public GitHub timeline, archive it, and make it easily accessible for further analysis.
+    url: https://www.gharchive.org/
+  - title: GHTorrent Project
+    description: A queryable offline mirror of the GitHub API data. [Tutorial](https://ghtorrent.github.io/tutorial/).
+    url: http://ghtorrent-downloads.ewi.tudelft.nl/mysql/
+  - title: git-dumper
+    description: Dump Git repository from a website.
+    url: https://github.com/arthaud/git-dumper
+  - title: GitFive
+    description: OSINT tool to investigate GitHub profiles.
+    url: https://github.com/mxrch/gitfive
+  - title: Grep.app
+    description: Search GitHub using regex.
+    url: https://grep.app/
+  - title: Jenkins Attack Framework
+    description: This tool can manage Jenkins tasks, like listing jobs, dumping credentials, running commands/scripts, and managing API tokens.
+    url: https://github.com/Accenture/jenkins-attack-framework
+  - title: Nord Stream
+    description: A tool to extract secrets stored inside CI/CD environments.
+    url: https://github.com/synacktiv/nord-stream
+  - title: pwn_jenkins
+    description: Notes about attacking Jenkins servers.
+    url: https://github.com/gquere/pwn_jenkins
+  - title: Secrets Patterns Database
+    description: The largest open-source database for detecting secrets, API keys, passwords, tokens, and more.
+    url: https://github.com/mazen160/secrets-patterns-db
+  - title: Sourcegraph
+    description: A web-based code search and navigation tool for public repositories.
+    url: https://sourcegraph.com/search
+  - title: Token-Spray
+    description: Automate token validation using Nuclei.
+    url: https://blog.projectdiscovery.io/nuclei-v2-5-3-release/
+  - title: zizmor
+    description: Static analysis for GitHub Actions.
+    url: https://github.com/zizmorcore/zizmor
+- title: Case Studies
+  links:
+  - title: 10 real-world stories of how we've compromised CI/CD pipelines
+    description: Examples include exploiting S3 misconfigurations, Jenkins plugin flaws, GitLab runner privilege escalations, Kubernetes pod annotation vulnerabilities, and compromised developer laptops.
+    url: https://www.nccgroup.com/research-blog/10-real-world-stories-of-how-we-ve-compromised-cicd-pipelines/
+  - title: GitHub Actions Attack Diagram
+    description: Includes public vulnerability research presented at Black Hat USA 2024 and DEF CON 32.
+    url: https://github.com/jstawinski/GitHub-Actions-Attack-Diagram
+  - title: Playing with Fire – How We Executed a Critical Supply Chain Attack on PyTorch
+    description: Researchers exploited a critical PyTorch vulnerability via a malicious pull request to execute code on self-hosted runners.
+    url: https://johnstawinski.com/2024/01/11/playing-with-fire-how-we-executed-a-critical-supply-chain-attack-on-pytorch/
+- title: Similar Projects
+  links:
+  - title: Common Threat Matrix for CI/CD Pipeline
+    description: ""
+    url: https://github.com/rung/threat-matrix-cicd
+  - title: Open Software Supply Chain Attack Reference (OSC&R)
+    description: ""
+    url: https://pbom.dev/
+  - title: Risk Explorer for Software Supply Chains
+    description: ""
+    url: "https://riskexplorer.endorlabs.com/#/attack-tree"
+  - title: SDLC Infrastructure Threat Framework (SITF)
+    description: A comprehensive framework for analyzing and defending against attacks targeting Software Development Life Cycle Infrastructure.
+    url: https://github.com/wiz-sec-public/SITF

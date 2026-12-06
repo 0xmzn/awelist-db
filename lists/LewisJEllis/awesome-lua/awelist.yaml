@@ -1,0 +1,713 @@
+- title: Resources
+  subcategories:
+  - title: Implementations, Interpreters, and Bindings
+    links:
+    - title: Lua
+      description: Lua's original ANSI C interpreter.
+      url: http://www.lua.org/download.html
+    - title: Lua Repo
+      description: The official Lua repo, as seen by the Lua team, mirrored to GitHub.
+      url: https://github.com/lua/lua
+    - title: LuaJIT
+      description: High-performance Just-In-Time compiler for Lua.
+      url: http://luajit.org/luajit.html
+    - title: LLVM-Lua
+      description: Compiles Lua to LLVM.
+      url: https://github.com/neopallium/llvm-lua
+    - title: lua.vm.js
+      description: Lua VM on the web; a direct port of the C interpreter via LLVM, emscripten, and asm.js.
+      url: https://github.com/daurnimator/lua.vm.js
+    - title: Moonshine
+      description: A Lua VM implemented in JavaScript. Slower than lua.vm.js, but with better docs, examples, and JS interfacing.
+      url: https://github.com/gamesys/moonshine
+    - title: Fengari
+      description: The Lua VM rewritten in Javascript with seamless JS and DOM interoperability.
+      url: https://fengari.io/
+    - title: MoonSharp
+      description: "A Lua interpreter written entirely in C# for the .NET, Mono and Unity platforms."
+      url: https://github.com/xanathar/moonsharp
+    - title: UniLua
+      description: "A pure C# implementation of Lua 5.2, focused on compatibility with the Unity game engine."
+      url: https://github.com/xebecnan/UniLua
+    - title: lupa
+      description: Python bindings to LuaJIT2.
+      url: https://github.com/scoder/lupa
+    - title: golua
+      description: Golang bindings to the Lua C API.
+      url: https://github.com/aarzilli/golua
+    - title: GopherLua
+      description: Lua 5.1 VM and compiler implemented in Go with Go APIs.
+      url: https://github.com/yuin/gopher-lua
+    - title: LuaBridge
+      description: A lightweight library for mapping data, functions, and classes back and forth between C++ and Lua.
+      url: https://github.com/vinniefalco/LuaBridge
+  - title: Package Managers
+    links:
+    - title: LuaRocks
+      description: De-facto tool for installing Lua modules as packages called "rocks", plus public rock repository and website. Much like npm or pip.
+      url: https://luarocks.org/
+  - title: Build Tools and Standalone Makers
+    links:
+    - title: Lake
+      description: A build engine written in Lua, similar to Ruby's rake.
+      url: https://github.com/stevedonovan/Lake
+    - title: Luabuild
+      description: Highly customizable Lua 5.2 build system.
+      url: https://github.com/stevedonovan/luabuild
+    - title: luastatic
+      description: Simple tool for turning Lua programs into standalone executables.
+      url: https://github.com/ers35/luastatic
+    - title: omnia
+      description: A batteries-included creator of standalone executables, built on top of luastatic.
+      url: https://github.com/tongson/omnia
+  - title: Debugging and Profiling
+    links:
+    - title: ProFi
+      description: Simple profiler that works with LuaJIT and produces a report file.
+      url: https://gist.github.com/perky/2838755
+    - title: luatrace
+      description: Toolset for tracing/analyzing/profiling script execution and generating detailed reports.
+      url: https://github.com/geoffleyland/luatrace
+    - title: StackTracePlus
+      description: Drop-in upgrade to Lua's stack traces which adds local context and improves readability.
+      url: https://github.com/ignacio/StackTracePlus
+    - title: MobDebug
+      description: Powerful remote debugger with breakpoints and stack inspection. Used by ZeroBraneStudio.
+      url: https://github.com/pkulchenko/MobDebug
+    - title: lovebird
+      description: Browser-based debug console. Originally made for LÖVE, but works in any project with LuaSocket support.
+      url: https://github.com/rxi/lovebird
+  - title: IDEs and Plugins
+    links:
+    - title: Lua Development Tools
+      description: Eclipse plugin which provides code completion, debugging, and more. Built on Metalua.
+      url: https://eclipse.org/ldt/
+    - title: Lua for IDEA
+      description: IntelliJ IDEA plugin which, among other things, provides code completion, smart highlighting, and experimental debugging.
+      url: https://bitbucket.org/sylvanaar2/lua-for-idea/wiki/Home
+    - title: ZeroBraneStudio
+      description: Lightweight, customizable, cross-platform Lua-dedicated IDE with code completion and analysis, written in Lua. Has broad debugging support for numerous Lua engines.
+      url: https://studio.zerobrane.com/
+    - title: BabeLua
+      description: Lua editor/debugger extension for VS2012-13 with highlighting, auto-completion, linting, and formatting capabilities.
+      url: https://archive.codeplex.com/?p=babelua
+    - title: lua-mode
+      description: Emacs major mode for editing Lua.
+      url: https://github.com/immerrr/lua-mode
+    - title: vscode-lua
+      description: VSCode intellisense and linting.
+      url: https://github.com/trixnz/vscode-lua
+  - title: Utility Belts
+    links:
+    - title: Lua Fun
+      description: High-performance functional programming library designed for LuaJIT.
+      url: https://github.com/luafun/luafun
+    - title: Moses
+      description: Functional programming utility belt, inspired by Underscore.js.
+      url: https://github.com/Yonaba/Moses
+    - title: Penlight
+      description: Broad, heavyweight utility library, inspired by Python's standard libs. Provides the batteries that Lua doesn't.
+      url: https://github.com/stevedonovan/Penlight
+    - title: lua-stdlib
+      description: Middle-weight standard library extension; adds some useful data structures, utility functions, and basic functional stuff.
+      url: https://github.com/lua-stdlib/lua-stdlib
+    - title: Microlight
+      description: A little library of useful Lua functions; the 'extra light' version of Penlight.
+      url: https://github.com/stevedonovan/Microlight
+    - title: compat53
+      description: Compatibility module providing Lua-5.3-style APIs for Lua 5.2 and 5.1.
+      url: https://luarocks.org/modules/siffiejoe/compat53
+    - title: RxLua
+      description: Reactive Extensions, Observables, etc.
+      url: https://github.com/bjornbytes/RxLua
+  - title: Game Engines
+    links:
+    - title: LÖVE 2D
+      description: Desktop game development platform. Cross-platform, feature-complete, well-adopted.
+      url: http://love2d.org/
+    - title: Corona SDK
+      description: Development platform for iOS and Android. Proprietary, but used by numerous top games and apps, totaling over 150 million downloads.
+      url: https://coronalabs.com/
+    - title: MOAI
+      description: Open source, cross-platform, mobile game development framework. Minimalist C++ engine powered by Lua scripting.
+      url: http://getmoai.com/
+    - title: Drystal
+      description: Open source, games can run on Linux or on any platform with a recent web browser.
+      url: https://drystal.github.io/
+    - title: Amulet
+      description: Open source, audio/visual toolkit suitable for small games and experimentation. It runs on Windows, Mac, Linux, HTML5 and iOS.
+      url: http://www.amulet.xyz/
+    - title: LÖVR
+      description: 3D framework for creating virtual reality experiences, inspired by LÖVE 2D.
+      url: https://lovr.org
+  - title: Game Development
+    links:
+    - title: Coronium
+      description: Simple cloud platform supporting analytics, data objects, user management, and more.
+      url: https://develephant.github.io/coronium-core-docs/
+    - title: awesome-love2d
+      description: A list like this one, but focused on game dev and the LÖVE platform.
+      url: https://github.com/love2d-community/awesome-love2d
+    - title: lurker
+      description: Shortens the iteration cycle by auto-swapping changed Lua files in a running LÖVE project.
+      url: https://github.com/rxi/lurker
+    - title: HUMP
+      description: A set of lightweight helpers for LÖVE; a game-oriented utility belt.
+      url: http://vrld.github.io/hump/
+    - title: moaifiddle
+      description: Edit and share short scripts for the MOAI game engine and run them in the browser using WebGL.
+      url: https://moaifiddle.com
+    - title: Jumper
+      description: Fast, lightweight, and easy-to-use pathfinding library for grid-based games.
+      url: https://github.com/Yonaba/Jumper
+    - title: lume
+      description: Utility belt library geared toward game development.
+      url: https://github.com/rxi/lume/
+    - title: NoobHub
+      description: Network multiplayer for Corona, LÖVE, and more, following a simple pub-sub model.
+      url: https://github.com/Overtorment/NoobHub
+    - title: bump.lua
+      description: Minimal rectangle-based collision detection which handles tunnelling and basic collision resolution.
+      url: https://github.com/kikito/bump.lua
+    - title: HardonCollider
+      description: Detect collisions between arbitrarily positioned and rotated shapes of any type.
+      url: http://vrld.github.io/HardonCollider/
+    - title: flux
+      description: A fast, lightweight tweening library for Lua with easing functions and the ability to group tweens together.
+      url: https://github.com/rxi/flux
+    - title: tween.lua
+      description: Small library for tweening, with several easing functions.
+      url: https://github.com/kikito/tween.lua
+    - title: termtris
+      description: A tetris clone, written in literate style with "an emphasis on learn-from-ability".
+      url: https://github.com/tylerneylon/termtris
+    - title: PacPac
+      description: A Pac-man clone, made with LÖVE.
+      url: https://github.com/tylerneylon/pacpac
+    - title: Mari0
+      description: Fusion of Mario and Portal, made with LÖVE. See also its [wikipedia entry](https://en.wikipedia.org/wiki/Mari0).
+      url: https://github.com/Stabyourself/mari0
+    - title: Journey to the Center of Hawkthorne
+      description: 2D platformer based on Community's [Digital Estate Planning](https://en.wikipedia.org/wiki/Digital_Estate_Planning) episode, made with LÖVE.
+      url: https://github.com/hawkthorne/hawkthorne-journey
+  - title: Logging
+    links:
+    - title: lua-log
+      description: Asynchronous logging library with pluggable writers for file system, network, ZeroMQ, and more.
+      url: https://github.com/moteus/lua-log
+    - title: LuaLogging
+      description: Log4j-inspired logging library supporting various appenders.
+      url: https://github.com/Neopallium/lualogging
+    - title: luasyslog
+      description: Log to syslog, based on LuaLogging.
+      url: https://luarocks.org/modules/luarocks/luasyslog
+  - title: Web/Networking Platforms
+    links:
+    - title: OpenResty
+      description: A fast and scalable web application platform created by extending Nginx with Lua. Today's de-facto Lua web platform, used heavily by Cloudflare, Taobao, Tencent, and others.
+      url: http://openresty.org/en/
+    - title: turbo
+      description: Event-driven, non-blocking, LuaJIT-based networking suite and framework, inspired by Tornado.
+      url: https://turbo.readthedocs.io/en/latest/
+    - title: Kepler Project
+      description: A collection of web-oriented projects using a common set of standards and components.
+      url: https://github.com/keplerproject
+    - title: Pegasus.lua
+      description: Pegasus.lua is a http server to work with web applications written in Lua language.
+      url: https://github.com/EvandroLG/pegasus.lua
+  - title: OpenResty
+    links:
+    - title: awesome-resty
+      description: A list like this one, but focused on OpenResty.
+      url: https://github.com/bungle/awesome-resty
+    - title: ngx_lua
+      description: The core piece of OpenResty. Embeds Lua in Nginx and exposes, among other things, the cosocket API for non-blocking sockets (compatible with LuaSocket's API).
+      url: https://www.nginx.com/resources/wiki/modules/lua/
+    - title: OpenResty GitHub Organization
+      description: Home of the repositories for ngx_lua, ngx_openresty, and many related modules.
+      url: https://github.com/openresty
+    - title: lua-resty-http
+      description: Lua HTTP client driver, built on the cosocket API.
+      url: https://github.com/pintsized/lua-resty-http
+    - title: Lapis
+      description: Full-stack framework for Lua and OpenResty. Like the Django or Rails of Lua. Supports Moonscript.
+      url: http://leafo.net/lapis/
+    - title: ledge
+      description: Lua module providing scriptable, RFC-compliant HTTP cache functionality.
+      url: https://github.com/pintsized/ledge
+    - title: Sailor
+      description: An MVC web framework compatible with OpenResty, Apache and other webservers.
+      url: https://github.com/sailorproject/sailor
+    - title: Kong
+      description: Microservice & API Management Layer.
+      url: https://github.com/Kong/kong
+  - title: Command-line Utilities
+    links:
+    - title: ansicolors
+      description: Simple function for printing to the console in color.
+      url: https://github.com/kikito/ansicolors.lua
+    - title: cliargs
+      description: A simple command-line argument parsing module.
+      url: https://github.com/amireh/lua_cliargs
+    - title: lua-term
+      description: Terminal operations and manipulations.
+      url: https://github.com/hoelzro/lua-term
+    - title: argparse
+      description: A feature-rich command line parser inspired by argparse for Python.
+      url: https://github.com/mpeterv/argparse
+  - title: Concurrency and Multithreading
+    links:
+    - title: Lumen
+      description: Simple concurrent task scheduling.
+      url: https://github.com/xopxe/Lumen
+    - title: ConcurrentLua
+      description: Implements an Erlang-style message-passing concurrency model.
+      url: https://github.com/lefcha/concurrentlua
+    - title: cqueues
+      description: Library for managing sockets, signals, and threads based on an event loop with coroutines.
+      url: http://25thandclement.com/~william/projects/cqueues.html
+    - title: llthreads
+      description: A simple wrapper for low-level pthreads & WIN32 threads.
+      url: https://github.com/Neopallium/lua-llthreads
+    - title: llthreads2
+      description: Newer rewrite of llthreads.
+      url: https://github.com/moteus/lua-llthreads2
+    - title: lanes
+      description: Library implementing a message passing model with one OS thread per Lua thread.
+      url: https://github.com/LuaLanes/lanes
+    - title: luaproc
+      description: Message-passing model which allows multiple threads per OS thread and easily generalizes across a network. See also [the paper](http://www.inf.puc-rio.br/~roberto/docs/ry08-05.pdf) where it originated.
+      url: https://github.com/askyrme/luaproc
+  - title: Templating
+    links:
+    - title: lustache
+      description: Mustache template implementation.
+      url: http://olivinelabs.com/lustache/
+    - title: etlua
+      description: Embedded Lua templates, ERB-style.
+      url: https://github.com/leafo/etlua
+    - title: lua-resty-template
+      description: Lua-oriented template engine for OpenResty, somewhat Jinja-like.
+      url: https://github.com/bungle/lua-resty-template
+  - title: Documentation
+    links:
+    - title: LDoc
+      description: Documentation generator which modernizes and extends [LuaDoc](http://keplerproject.github.io/luadoc/).
+      url: http://stevedonovan.github.io/ldoc/
+    - title: Locco
+      description: Lua port of [Docco](http://ashkenas.com/docco/), the "quick-and-dirty, hundred-line-long, literate-programming-style documentation generator".
+      url: http://rgieseke.github.io/locco/
+    - title: docroc
+      description: Parse comments into a Lua table to generate documentation.
+      url: https://github.com/bjornbytes/docroc
+  - title: Object-oriented Programming
+    links:
+    - title: 30log
+      description: Minimalist OOP library with basic classes, inheritance, and mixins in 30 lines.
+      url: https://github.com/Yonaba/30log
+    - title: middleclass
+      description: Simple but robust OOP library with inheritance, methods, metamethods, class variables and mixins.
+      url: https://github.com/kikito/middleclass
+  - title: File system and OS
+    links:
+    - title: LuaFileSystem
+      description: Extends and complements Lua's built-in set of file system functions.
+      url: http://keplerproject.github.io/luafilesystem/
+    - title: luaposix
+      description: Bindings for POSIX APIs, including curses.
+      url: https://github.com/luaposix/luaposix
+    - title: lunix
+      description: Bindings to common Unix system APIs, striving for thread-safety.
+      url: http://25thandclement.com/~william/projects/lunix.html
+    - title: lua-path
+      description: File system path manipulation library.
+      url: https://github.com/moteus/lua-path
+  - title: Time and Date
+    links:
+    - title: LuaDate
+      description: Date and time module with parsing, formatting, addition/subtraction, localization, and ISO 8601 support.
+      url: https://github.com/Tieske/date
+    - title: cron.lua
+      description: Time-related functions for Lua, inspired by JavaScript's setTimeout and setInterval.
+      url: https://github.com/kikito/cron.lua
+    - title: luatx
+      description: Time, date, and timezone library.
+      url: https://github.com/daurnimator/luatz
+  - title: Image Manipulation
+    links:
+    - title: magick
+      description: Lua bindings to ImageMagick for LuaJIT using FFI.
+      url: https://github.com/leafo/magick
+  - title: Digital Signal Processing
+    links:
+    - title: LuaFFT
+      description: An easy to use Fast Fourier Transformation package in pure Lua.
+      url: https://github.com/h4rm/luafft
+    - title: Worp
+      description: Sound/music/DSP engine written for LuaJIT.
+      url: http://worp.zevv.nl/about.html
+  - title: Hardware and Embedded Systems
+    links:
+    - title: eLua
+      description: Lua, extended with optimizations and specific features for efficient and portable embedded software development.
+      url: http://www.eluaproject.net/
+  - title: Math and Scientific Computing
+    links:
+    - title: SciLua
+      description: Numerical/scientific computing framework built on LuaJIT, with an interface to R.
+      url: http://scilua.org/
+    - title: Torch7
+      description: Scientific computing framework with wide support for machine learning algorithms, used by Facebook, Google, and more.
+      url: http://torch.ch/
+    - title: lhf's Lua Tools
+      description: "Assorted libraries and tools, many math- or data-related."
+      url: http://webserver2.tecgraf.puc-rio.br/~lhf/ftp/lua/
+  - title: Parsing and Serialization
+    links:
+    - title: lua-cjson
+      description: Blazing fast JSON encoding/decoding implemented in C and exposed to Lua.
+      url: https://github.com/mpx/lua-cjson/
+    - title: luajson
+      description: JSON encoder/decoder implemented in Lua on top of LPeg.
+      url: https://github.com/harningt/luajson
+    - title: dkjson
+      description: JSON encoder/decoder implemented in pure Lua.
+      url: http://dkolf.de/src/dkjson-lua.fsl/home
+    - title: json.lua
+      description: A fast and tiny JSON library in pure Lua.
+      url: https://github.com/rxi/json.lua
+    - title: LuaExpat
+      description: SAX XML parser via binding to the Expat library.
+      url: https://matthewwild.co.uk/projects/luaexpat/
+    - title: SLAXML
+      description: Pure Lua SAX-like streaming XML parser.
+      url: https://github.com/Phrogz/SLAXML
+    - title: lua-MessagePack
+      description: Pure Lua implementation of MessagePack.
+      url: https://github.com/fperrad/lua-MessagePack
+    - title: lua-cmsgpack
+      description: A MessagePack C implementation with Lua bindings, as used by Redis.=
+      url: https://github.com/antirez/lua-cmsgpack
+    - title: LPeg
+      description: A pattern-matching library for Lua, based on Parsing Expression Grammars.
+      url: http://www.inf.puc-rio.br/~roberto/lpeg/
+    - title: lpeg_patterns
+      description: A collection of LPeg patterns.
+      url: https://github.com/daurnimator/lpeg_patterns
+    - title: LuLPeg
+      description: A pure Lua implementation of LPeg v0.12.
+      url: https://github.com/pygy/LuLPeg
+    - title: LPegLJ
+      description: A pure LuaJIT implementation of LPeg v1.0.
+      url: https://github.com/sacek/LPegLJ
+    - title: LPegLabel
+      description: An extension of LPeg adding support for labeled failures.
+      url: https://github.com/sqmedeiros/lpeglabel
+    - title: lyaml
+      description: YAML encoding/decoding via binding to LibYAML.
+      url: https://github.com/gvvaughan/lyaml
+    - title: lunamark
+      description: Converts Markdown to other textual formats including HTML and LaTeX. Uses LPeg for fast parsing.
+      url: https://github.com/jgm/lunamark
+    - title: LXSH
+      description: A collection of lexers and syntax highlighters written with LPeg.
+      url: https://github.com/xolox/lua-lxsh
+    - title: lua-pb
+      description: Protocol Buffers implementation.
+      url: https://github.com/Neopallium/lua-pb
+  - title: Humanize
+    links:
+    - title: i18n.lua
+      description: Internationalization library with locales, formatting, and pluralization.
+      url: https://github.com/kikito/i18n.lua
+    - title: inspect.lua
+      description: Human-readable representation of Lua tables.
+      url: https://github.com/kikito/inspect.lua
+    - title: serpent
+      description: Serializer and pretty printer.
+      url: https://github.com/pkulchenko/serpent
+    - title: Ser
+      description: Dead simple serializer with good performance.
+      url: https://github.com/gvx/Ser
+    - title: say
+      description: Simple string key-value store for i18n.
+      url: https://github.com/Olivine-Labs/say
+  - title: Compression
+    links:
+    - title: lua-zlib
+      description: Simple streaming interface to zlib for gzip/gunzip.
+      url: https://github.com/brimworks/lua-zlib
+    - title: lua-zip
+      description: Lua binding to libzip. Reads and writes zip files.
+      url: https://github.com/brimworks/lua-zip
+  - title: Cryptography
+    links:
+    - title: LuaCrypto
+      description: Lua bindings to OpenSSL.
+      url: https://github.com/mkottman/luacrypto
+    - title: lua-lockbox
+      description: A collection of cryptographic primitives written in pure Lua.
+      url: https://github.com/somesocks/lua-lockbox
+    - title: luatweetnacl
+      description: Bindings to tweetnacl, modern high-security cryptographic library.
+      url: https://github.com/philanc/luatweetnacl
+    - title: luaossl
+      description: "\"Most comprehensive OpenSSL module in the Lua universe\" - used by lapis, kong, and lua-http."
+      url: https://github.com/wahern/luaossl
+  - title: Network
+    links:
+    - title: LuaSocket
+      description: Networking extension which provides a socket API for TCP and UDP, and implements HTTP, FTP, and SMTP.
+      url: https://github.com/diegonehab/luasocket
+    - title: lua-websockets
+      description: WebSocket client and server modules. Webserver-agnostic, implemented in Lua on top of LuaSocket.
+      url: https://github.com/lipp/lua-websockets
+    - title: lua-cURLv3
+      description: Lua binding to libcurl.
+      url: https://github.com/Lua-cURL/Lua-cURLv3
+    - title: lua-http
+      description: Asynchronous HTTP and WebSocket library with client and server APIs, TLS, and HTTP/2; based on cqueues.
+      url: https://github.com/daurnimator/lua-http
+  - title: Data Stores
+    links:
+    - title: LuaSQL
+      description: Simple interface for connecting to ODBC, ADO, Oracle, MySQL, SQLite and PostgreSQL.
+      url: http://keplerproject.github.io/luasql/
+    - title: pgmoon
+      description: Lua PostgreSQL driver for OpenResty, LuaSocket, and cqueues.
+      url: https://github.com/leafo/pgmoon
+    - title: lua-resty-mysql
+      description: Lua MySQL driver for OpenResty.
+      url: https://github.com/openresty/lua-resty-mysql
+    - title: lua-resty-cassandra
+      description: Lua Cassandra client driver for OpenResty and others.
+      url: https://github.com/jbochi/lua-resty-cassandra
+    - title: redis-lua
+      description: Pure Lua client library for Redis.
+      url: https://github.com/nrk/redis-lua
+    - title: lua-resty-redis
+      description: Lua Redis client driver for OpenResty.
+      url: https://github.com/openresty/lua-resty-redis
+    - title: lredis
+      description: Asynchronous Redis client with pipelining and Pub/Sub support; based on cqueues.
+      url: https://github.com/daurnimator/lredis
+  - title: Message Brokers
+    links:
+    - title: lua-zmq
+      description: Lua bindings to ZeroMQ.
+      url: https://github.com/Neopallium/lua-zmq
+    - title: lzmq
+      description: A newer Lua binding to ZeroMQ.
+      url: https://github.com/zeromq/lzmq
+    - title: lua-resty-kafka
+      description: Kafka client driver based on OpenResty cosockets.
+      url: https://github.com/doujiang24/lua-resty-kafka
+    - title: lua-resty-rabbitmqstomp
+      description: RabbitMQ client library based on OpenResty cosockets.
+      url: https://github.com/wingify/lua-resty-rabbitmqstomp
+  - title: Testing
+    links:
+    - title: busted
+      description: BDD-style unit testing framework with great docs and Moonscript support.
+      url: http://olivinelabs.com/busted/
+    - title: telescope
+      description: Flexible and highly customizable testing library.
+      url: https://github.com/norman/telescope
+    - title: luassert
+      description: Assertion library extending Lua's built-in assertions.
+      url: https://github.com/Olivine-Labs/luassert
+    - title: lust
+      description: Minimal test framework.
+      url: https://github.com/bjornbytes/lust
+  - title: Foreign Function Interfaces
+    links:
+    - title: LuaJIT FFI
+      description: LuaJIT's mechanism for calling external C functions and using C data structures from pure Lua code.
+      url: http://luajit.org/ext_ffi.html
+    - title: luaffi
+      description: Standalone FFI library, compatible with the LuaJIT FFI interface.
+      url: https://github.com/jmckaskill/luaffi
+  - title: Analysis Tools and ASTs
+    links:
+    - title: luadec51
+      description: Lua Decompiler for Lua version 5.1.
+      url: https://github.com/sztupy/luadec51
+    - title: luacov
+      description: Simple coverage analyzer, used by busted and telescope for checking test coverage.
+      url: http://keplerproject.github.io/luacov/
+    - title: luacov-coveralls
+      description: LuaCov reporter for coveralls.io.
+      url: https://github.com/moteus/luacov-coveralls
+    - title: luacheck
+      description: Simple static analyzer which detects accidental globals and undefined or shadowed locals.
+      url: https://github.com/mpeterv/luacheck
+    - title: Metalua
+      description: Pure Lua parser and compiler, used for generating ASTs. A number of other tools make use of the Metalua parser in this way.
+      url: https://github.com/fab13n/metalua
+    - title: LuaInspect
+      description: Lua's most powerful code analysis and linting tool, built on Metalua. Used by ZeroBraneStudio, among others.
+      url: https://github.com/davidm/lua-inspect
+    - title: LuaMinify
+      description: Minifier which also brings its own static analysis tools, lexer, and parser.
+      url: https://github.com/stravant/LuaMinify
+    - title: Typed Lua
+      description: A typed superset of Lua that compiles to plain Lua.
+      url: https://github.com/andremm/typedlua
+    - title: lua-parser
+      description: A Lua 5.3 parser written using LPegLabel, with improved error messages.
+      url: https://github.com/andremm/lua-parser
+  - title: Experimental, etc
+    links:
+    - title: punchdrunk.js
+      description: Moonshine + LÖVE API reimplementation = run LÖVE games in the browser.
+      url: https://github.com/TannerRogalsky/punchdrunk
+    - title: luvit
+      description: Node.js's underlying architecture (libUV) with Lua on top instead of JavaScript.
+      url: https://github.com/luvit/luvit
+    - title: graphql-lua
+      description: Lua implementation of [GraphQL](http://graphql.org/).
+      url: https://github.com/bjornbytes/graphql-lua
+  - title: Scriptable by Lua
+    links:
+    - title: luakit
+      description: Fast, small, webkit based browser framework extensible by Lua.
+      url: https://luakit.github.io/luakit/
+    - title: Hammerspoon
+      description: A powerful, extensible OS X automation tool. A community-maintained fork of [Mjolnir](http://www.mjolnir.io/).
+      url: http://www.hammerspoon.org
+    - title: kpie
+      description: A scripting utility to juggle windows.
+      url: https://github.com/skx/kpie
+    - title: lumail
+      description: A console-based mail client, with extensive scripting capabilities.
+      url: https://lumail.org/
+    - title: AwesomeWM
+      description: A highly configurable and extensible window manager for X, scripted and configured by Lua.
+      url: https://awesomewm.org/
+    - title: Textadept
+      description: Extremely lightweight, customizable, cross-platform editor, written (mostly) in (and scripted by) Lua.
+      url: https://foicica.com/textadept/
+    - title: KoReader
+      description: An ebook reader application supports PDF, DJVU, EPUB, FB2 and much more, running on Kindle, Kobo, PocketBook and Android devices.
+      url: https://github.com/koreader/koreader
+  - title: Miscellaneous
+    links:
+    - title: MoonScript
+      description: Moonscript is a dynamic scripting language that compiles to Lua. It reduces verbosity and provides a rich set of features like comprehensions and classes. Its author calls it 'CoffeeScript for Lua'.
+      url: http://moonscript.org/
+    - title: sitegen
+      description: A static site generator which uses MoonScript and supports HTML and Markdown, page grouping, and plugins.
+      url: http://leafo.net/sitegen/
+- title: Resources
+  subcategories:
+  - title: Community
+    links:
+    - title: lua-l
+      description: The official Lua mailing list, and one of the focal points of the Lua community.
+      url: http://www.lua.org/lua-l.html
+    - title: Lua.Space
+      description: The Lua community blog.
+      url: http://lua.space/
+    - title: Lua Users Foundation
+      description: An association of individuals with the mission of supporting and promoting Lua and its community and ecosystems.
+      url: https://github.com/lua-users-foundation
+    - title: lua-users.org
+      description: A site for and by users of Lua, featuring an IRC channel, a web archive of lua-l, and a large wiki.
+      url: http://lua-users.org/
+    - title: Lua Workshop
+      description: Annual 2-day meeting of the Lua community, in rotating locations.
+      url: "https://www.lua.org/community.html#workshop"
+    - title: Lua Conf
+      description: Annual 1-day Lua conference in Brazil.
+      url: http://luaconf.com/
+    - title: FOSDEM
+      description: Annual 2-day gathering of F/OSS developers in Brussels which sometimes has a "Lua devroom".
+      url: https://fosdem.org/
+  - title: References
+    links:
+    - title: Reference Manual
+      description: The official definition of the Lua language.
+      url: http://www.lua.org/manual/5.3/
+    - title: lua-users wiki
+      description: A large community-maintained collection of Lua information and resources, supplementing the official website.
+      url: http://lua-users.org/wiki/
+    - title: Lua Unofficial FAQ
+      description: Answers all sorts of Lua-related questions, including many of the form 'How to ___?'.
+      url: http://www.luafaq.org/
+  - title: Glossaries
+    links:
+    - title: Lua 5.3 Glossary
+      description: A glossary of some essential Lua terms.
+      url: https://rawgit.com/dlaurie/lua-notes/master/glossary.html
+  - title: Style Guides
+    links:
+    - title: Lua-users style guide
+      description: A general, high-level style guide; unopinionated, easily agreed on.
+      url: http://lua-users.org/wiki/LuaStyleGuide
+    - title: Olivine style guide
+      description: A more opinionated and specific, and therefore more rigorous, guide.
+      url: https://github.com/Olivine-Labs/lua-style-guide
+  - title: Tutorials
+    links:
+    - title: Lua Crash Course
+      description: Short crash course readover, or reference for when you forget the basics.
+      url: http://www.coppeliarobotics.com/helpFiles/en/luaCrashCourse.htm
+    - title: Learn Lua in 15 Minutes
+      description: A well-commented example file which covers the basics.
+      url: http://tylerneylon.com/a/learn-lua/
+    - title: Learning Lua from JS
+      description: An overview of the similarities and differences between Lua and JS; a great start for JavaScript folks looking to pick up Lua.
+      url: http://phrogz.net/lua/LearningLua_FromJS.html
+    - title: lua-users tutorial
+      description: In-depth collection of tutorials aimed at newcomers.
+      url: http://lua-users.org/wiki/LuaTutorial
+    - title: Lua Missions
+      description: A series of 'Missions' to work through which are designed to teach aspects of Lua along the way.
+      url: https://github.com/kikito/lua_missions
+    - title: Creating an Image Server
+      description: Walks through setting up and using OpenResty to build a simple image processing server; a great starting point for playing with OpenResty.
+      url: http://leafo.net/posts/creating_an_image_server.html
+  - title: Articles
+    links:
+    - title: Embedding Lua in C
+      description: An introductory walkthrough of embedding Lua in a C program. A bit dated, but still a great walkthrough.
+      url: https://debian-administration.org/article/264/Embedding_a_scripting_language_inside_your_C/C_code
+    - title: "Lua: Good, bad, and ugly parts"
+      description: A thorough summary of the good, different, bad, and ugly aspects of Lua, including many subtle quirks, by the author of ZeroBraneStudio.
+      url: http://notebook.kulchenko.com/programming/lua-good-different-bad-and-ugly-parts
+    - title: Lua states, libraries, coroutines and memory
+      description: Diagrams and explains some more advanced concepts of the Lua VM, particularly when interfacing with C.
+      url: http://www.thijsschreijer.nl/blog/?p=693
+  - title: Talks & Slides
+    links:
+    - title: Roberto's Talks
+      description: History of talks given by Lua's chief architect, with slides for each.
+      url: http://www.inf.puc-rio.br/~roberto/talks/index.html
+    - title: Lua Workshop Talks
+      description: High-quality talks are given at each ~annual Lua Workshop, and a history of them is online, slides included.
+      url: "http://www.lua.org/wshop14.html#abstracts"
+  - title: Books
+    links:
+    - title: Programming in Lua
+      description: The authoritative intro to all aspects of Lua programming, written by Lua's chief architect. Three editions released; first edition available online.
+      url: http://www.lua.org/pil/
+    - title: Lua Quick Reference
+      description: A quick reference on how to program in and embed Lua 5.1 through 5.3, by the creator of Textadept.
+      url: https://foicica.com/lua/
+    - title: Programming Gems
+      description: A collection of articles covering existing wisdom and practices on programming well in Lua, in a broad variety of use cases.
+      url: http://www.lua.org/gems/
+    - title: Lua Programming
+      description: A shorter overview of the language, up to date for Lua 5.2, and available online.
+      url: https://en.wikibooks.org/wiki/Lua_Programming
+  - title: Other Lists
+    links:
+    - title: awesome-resty
+      description: A list like this one, but focused on OpenResty.
+      url: https://github.com/bungle/awesome-resty
+    - title: awesome-love2d
+      description: A list like this one, but focused on game dev and the LÖVE platform.
+      url: https://github.com/love2d-community/awesome-love2d
+    - title: Where Lua is Used
+      description: A comprehensive list of stand-alone programs written in or extensible using Lua.
+      url: https://sites.google.com/site/marbux/home/where-lua-is-used

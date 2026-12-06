@@ -1,0 +1,355 @@
+- title: Audio Related Packages
+  subcategories:
+  - title: Read-Write
+    links:
+    - title: audiolazy
+      description: "[:octocat:](https://github.com/danilobellini/audiolazy) [:package:](https://pypi.python.org/pypi/audiolazy/) - Expressive Digital Signal Processing (DSP) package for Python."
+      url: https://github.com/danilobellini/audiolazy
+    - title: audioread
+      description: "[:octocat:](https://github.com/beetbox/audioread) [:package:](https://pypi.python.org/pypi/audioread/) - Cross-library (GStreamer + Core Audio + MAD + FFmpeg) audio decoding."
+      url: https://github.com/beetbox/audioread
+    - title: mutagen
+      description: "[:octocat:](https://github.com/quodlibet/mutagen) [:package:](https://pypi.python.org/pypi/mutagen) - Reads and writes all kind of audio metadata for various formats."
+      url: https://mutagen.readthedocs.io/
+    - title: pyAV
+      description: "[:octocat:](https://github.com/mikeboers/PyAV) - PyAV is a Pythonic binding for FFmpeg or Libav."
+      url: http://docs.mikeboers.com/pyav/
+    - title: pyfar
+      description: "[:octocat:](https://github.com/pyfar/pyfar) [:package:](https://pypi.org/project/pyfar/) - Read audio files, SOFA files, and COMSOL data with the [pyfar.io](https://pyfar.readthedocs.io/en/stable/modules/pyfar.io.html) module."
+      url: https://pyfar.readthedocs.io
+    - title: (Py)Soundfile
+      description: "[:octocat:](https://github.com/bastibe/PySoundFile) [:package:](https://pypi.python.org/pypi/SoundFile) - Library based on libsndfile, CFFI, and NumPy."
+      url: http://pysoundfile.readthedocs.io/
+    - title: pySox
+      description: "[:octocat:](https://github.com/rabitt/pysox) [:package:](https://pypi.python.org/pypi/pysox/) - Wrapper for sox."
+      url: https://github.com/rabitt/pysox
+    - title: stempeg
+      description: "[:octocat:](https://github.com/faroit/stempeg) [:package:](https://pypi.python.org/pypi/stempeg/) - read/write of STEMS multistream audio."
+      url: https://github.com/faroit/stempeg
+    - title: tinytag
+      description: "[:octocat:](https://github.com/devsnd/tinytag) [:package:](https://pypi.python.org/pypi/tinytag/) - reading music meta data of MP3, OGG, FLAC and Wave files."
+      url: https://github.com/devsnd/tinytag
+  - title: "Transformations - General DSP"
+    links:
+    - title: acoustics
+      description: "[:octocat:](https://github.com/python-acoustics/python-acoustics/) [:package:](https://pypi.python.org/pypi/acoustics) - useful tools for acousticians."
+      url: http://python-acoustics.github.io/python-acoustics/
+    - title: AudioTK
+      description: "[:octocat:](https://github.com/mbrucher/AudioTK) - DSP filter toolbox (lots of filters)."
+      url: https://github.com/mbrucher/AudioTK
+    - title: AudioTSM
+      description: "[:octocat:](https://github.com/Muges/audiotsm) [:package:](https://pypi.python.org/pypi/audiotsm/) - real-time audio time-scale modification procedures."
+      url: https://audiotsm.readthedocs.io/
+    - title: Gammatone
+      description: "[:octocat:](https://github.com/detly/gammatone) - Gammatone filterbank implementation."
+      url: https://github.com/detly/gammatone
+    - title: pyFFTW
+      description: "[:octocat:](https://github.com/pyFFTW/pyFFTW) [:package:](https://pypi.python.org/pypi/pyFFTW/) - Wrapper for FFTW(3)."
+      url: http://pyfftw.github.io/pyFFTW/
+    - title: NSGT
+      description: "[:octocat:](https://github.com/grrrr/nsgt) [:package:](https://pypi.python.org/pypi/nsgt) - Non-stationary gabor transform, constant-q."
+      url: https://grrrr.org/research/software/nsgt/
+    - title: matchering
+      description: "[:octocat:](https://github.com/sergree/matchering) [:package:](https://pypi.org/project/matchering/) - Automated reference audio mastering."
+      url: https://github.com/sergree/matchering
+    - title: MDCT
+      description: "[:octocat:](https://github.com/nils-werner/mdct) [:package:](https://pypi.python.org/pypi/mdct) - MDCT transform."
+      url: https://github.com/nils-werner/mdct
+    - title: phonometry
+      description: "[:octocat:](https://github.com/jmrplens/phonometry) [:package:](https://pypi.org/project/phonometry/) - Standard-conformant acoustic measurement (formerly PyOctaveBand): fractional-octave filtering, sound level metrology, psychoacoustics, building and underwater acoustics, each metric checked against its governing standard."
+      url: https://jmrplens.github.io/phonometry/
+    - title: pydub
+      description: "[:octocat:](https://github.com/jiaaro/pydub) [:package:](https://pypi.python.org/pypi/mdct) - Manipulate audio with a simple and easy high level interface."
+      url: http://pydub.com
+    - title: pyfar
+      description: "[:octocat:](https://github.com/pyfar/pyfar) [:package:](https://pypi.org/project/pyfar/) - Perform general DSP and filtering tailored for acoustic signals with the [pyfar.dsp](https://pyfar.readthedocs.io/en/stable/modules/pyfar.dsp.html) module."
+      url: https://pyfar.readthedocs.io
+    - title: pytftb
+      description: "[:octocat:](https://github.com/scikit-signal/pytftb) - Implementation of the MATLAB Time-Frequency Toolbox."
+      url: http://tftb.nongnu.org
+    - title: pyroomacoustics
+      description: "[:octocat:](https://github.com/LCAV/pyroomacoustics) [:package:](https://pypi.python.org/pypi/pyroomacoustics) - Room Acoustics Simulation (RIR generator)"
+      url: https://github.com/LCAV/pyroomacoustics
+    - title: PyRubberband
+      description: "[:octocat:](https://github.com/bmcfee/pyrubberband) [:package:](https://pypi.python.org/pypi/pyrubberband/) - Wrapper for [rubberband](http://breakfastquay.com/rubberband/) to do pitch-shifting and time-stretching."
+      url: https://github.com/bmcfee/pyrubberband
+    - title: PyWavelets
+      description: "[:octocat:](https://github.com/PyWavelets/pywt) [:package:](https://pypi.python.org/pypi/PyWavelets) - Discrete Wavelet Transform in Python."
+      url: http://pywavelets.readthedocs.io
+    - title: Resampy
+      description: "[:octocat:](https://github.com/bmcfee/resampy) [:package:](https://pypi.python.org/pypi/resampy) - Sample rate conversion."
+      url: http://resampy.readthedocs.io
+    - title: SFS-Python
+      description: "[:octocat:](https://github.com/sfstoolbox/sfs-python) [:package:](https://pypi.python.org/pypi/sfs/) - Sound Field Synthesis Toolbox."
+      url: http://www.sfstoolbox.org
+    - title: sound_field_analysis
+      description: "[:octocat:](https://github.com/AppliedAcousticsChalmers/sound_field_analysis-py) [:package:](https://pypi.org/project/sound-field-analysis/) - Analyze, visualize and process sound field data recorded by spherical microphone arrays."
+      url: https://appliedacousticschalmers.github.io/sound_field_analysis-py/
+    - title: STFT
+      description: "[:octocat:](https://github.com/nils-werner/stft) [:package:](https://pypi.python.org/pypi/stft) - Standalone package for Short-Time Fourier Transform."
+      url: http://stft.readthedocs.io
+  - title: Feature extraction
+    links:
+    - title: aubio
+      description: "[:octocat:](https://github.com/aubio/aubio) [:package:](https://pypi.python.org/pypi/aubio) - Feature extractor, written in C, Python interface."
+      url: http://aubio.org/
+    - title: audioFlux
+      description: "[:octocat:](https://github.com/libAudioFlux/audioFlux) [:package:](https://pypi.python.org/pypi/audioflux) - A library for audio and music analysis, feature extraction."
+      url: https://github.com/libAudioFlux/audioFlux
+    - title: audiolazy
+      description: "[:octocat:](https://github.com/danilobellini/audiolazy) [:package:](https://pypi.python.org/pypi/audiolazy/) - Realtime Audio Processing lib, general purpose."
+      url: https://github.com/danilobellini/audiolazy
+    - title: essentia
+      description: "[:octocat:](https://github.com/MTG/essentia) - Music related low level and high level feature extractor, C++ based, includes Python bindings."
+      url: http://essentia.upf.edu
+    - title: python_speech_features
+      description: "[:octocat:](https://github.com/jameslyons/python_speech_features) [:package:](https://pypi.python.org/pypi/python_speech_features) - Common speech features for ASR."
+      url: https://github.com/jameslyons/python_speech_features
+    - title: pyYAAFE
+      description: "[:octocat:](https://github.com/Yaafe/Yaafe) - Python bindings for YAAFE feature extractor."
+      url: https://github.com/Yaafe/Yaafe
+    - title: speechpy
+      description: "[:octocat:](https://github.com/astorfi/speechpy) [:package:](https://pypi.python.org/pypi/speechpy) - Library for Speech Processing and Recognition, mostly feature extraction for now."
+      url: https://github.com/astorfi/speechpy
+    - title: spafe
+      description: "[:octocat:](https://github.com/SuperKogito/spafe) [:package:](https://pypi.org/project/spafe/) - Python library for features extraction from audio files."
+      url: https://github.com/SuperKogito/spafe
+  - title: Data augmentation
+    links:
+    - title: audiomentations
+      description: "[:octocat:](https://github.com/iver56/audiomentations) [:package:](https://pypi.org/project/audiomentations/) - Audio Data Augmentation."
+      url: https://github.com/iver56/audiomentations
+    - title: muda
+      description: "[:octocat:](https://github.com/bmcfee/muda) [:package:](https://pypi.python.org/pypi/muda) - Musical Data Augmentation."
+      url: https://muda.readthedocs.io/en/latest/
+    - title: pydiogment
+      description: "[:octocat:](https://github.com/SuperKogito/pydiogment) [:package:](https://pypi.org/project/pydiogment/) - Audio Data Augmentation."
+      url: https://github.com/SuperKogito/pydiogment
+  - title: Speech Processing
+    links:
+    - title: aeneas
+      description: "[:octocat:](https://github.com/readbeyond/aeneas/) [:package:](https://pypi.python.org/pypi/aeneas/) - Forced aligner, based on MFCC+DTW, 35+ languages."
+      url: https://www.readbeyond.it/aeneas/
+    - title: deepspeech
+      description: "[:octocat:](https://github.com/mozilla/DeepSpeech) [:package:](https://pypi.org/project/deepspeech/) - Pretrained automatic speech recognition."
+      url: https://github.com/mozilla/DeepSpeech
+    - title: gentle
+      description: "[:octocat:](https://github.com/lowerquality/gentle) - Forced-aligner built on Kaldi."
+      url: https://github.com/lowerquality/gentle
+    - title: Parselmouth
+      description: "[:octocat:](https://github.com/YannickJadoul/Parselmouth) [:package:](https://pypi.org/project/praat-parselmouth/) - Python interface to the [Praat](http://www.praat.org) phonetics and speech analysis, synthesis, and manipulation software."
+      url: https://github.com/YannickJadoul/Parselmouth
+    - title: persephone
+      description: "[:octocat:](https://github.com/persephone-tools/persephone) [:package:](https://pypi.org/project/persephone/) - Automatic phoneme transcription tool."
+      url: https://persephone.readthedocs.io/en/latest/
+    - title: pyannote.audio
+      description: "[:octocat:](https://github.com/pyannote/pyannote-audio) [:package:](https://pypi.org/project/pyannote-audio/) - Neural building blocks for speaker diarization."
+      url: https://github.com/pyannote/pyannote-audio
+    - title: pyAudioAnalysis
+      description: "² [:octocat:](https://github.com/tyiannak/pyAudioAnalysis) [:package:](https://pypi.python.org/pypi/pyAudioAnalysis/) - Feature Extraction, Classification, Diarization."
+      url: https://github.com/tyiannak/pyAudioAnalysis
+    - title: py-webrtcvad
+      description: "[:octocat:](https://github.com/wiseman/py-webrtcvad) [:package:](https://pypi.python.org/pypi/webrtcvad/) - Interface to the WebRTC Voice Activity Detector."
+      url: https://github.com/wiseman/py-webrtcvad
+    - title: pypesq
+      description: "[:octocat:](https://github.com/vBaiCai/python-pesq) - Wrapper for the PESQ score calculation."
+      url: https://github.com/vBaiCai/python-pesq
+    - title: pystoi
+      description: "[:octocat:](https://github.com/mpariente/pystoi) [:package:](https://pypi.org/project/pystoi) - Short Term Objective Intelligibility measure (STOI)."
+      url: https://github.com/mpariente/pystoi
+    - title: visqol-python
+      description: "[:octocat:](https://github.com/talker93/visqol-python) [:package:](https://pypi.org/project/visqol-python/) - Port of Google's ViSQOL audio/speech quality metric (MOS-LQO) that installs without Bazel."
+      url: https://github.com/talker93/visqol-python
+    - title: PyWorldVocoder
+      description: "[:octocat:](https://github.com/JeremyCCHsu/Python-Wrapper-for-World-Vocoder) - Wrapper for Morise's World Vocoder."
+      url: https://github.com/JeremyCCHsu/Python-Wrapper-for-World-Vocoder
+    - title: Montreal Forced Aligner
+      description: "[:octocat:](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) - Forced aligner, based on Kaldi (HMM), English (others can be trained)."
+      url: https://montrealcorpustools.github.io/Montreal-Forced-Aligner/
+    - title: SIDEKIT
+      description: "[:package:](https://pypi.python.org/pypi/SIDEKIT/) - Speaker and Language recognition."
+      url: http://lium.univ-lemans.fr/sidekit/
+    - title: SpeechRecognition
+      description: "[:octocat:](https://github.com/Uberi/speech_recognition) [:package:](https://pypi.python.org/pypi/SpeechRecognition/) - Wrapper for several ASR engines and APIs, online and offline."
+      url: https://github.com/Uberi/speech_recognition
+  - title: Environmental Sounds
+    links:
+    - title: sed_eval
+      description: "[:octocat:](https://github.com/TUT-ARG/sed_eval) [:package:](https://pypi.org/project/sed_eval/) - Evaluation toolbox for Sound Event Detection"
+      url: http://tut-arg.github.io/sed_eval
+  - title: "Perceptial Models - Auditory Models"
+    links:
+    - title: cochlea
+      description: "[:octocat:](https://github.com/mrkrd/cochlea) [:package:](https://pypi.python.org/pypi/cochlea/) - Inner ear models."
+      url: https://github.com/mrkrd/cochlea
+    - title: Brian2
+      description: "[:octocat:](https://github.com/brian-team/brian2) [:package:](https://pypi.python.org/pypi/Brian2) - Spiking neural networks simulator, includes cochlea model."
+      url: http://briansimulator.org/
+    - title: Loudness
+      description: "[:octocat:](https://github.com/deeuu/loudness) - Perceived loudness, includes Zwicker, Moore/Glasberg model."
+      url: https://github.com/deeuu/loudness
+    - title: pyloudnorm
+      description: "[:octocat:](https://github.com/csteinmetz1/pyloudnorm) - Audio loudness meter and normalization, implements ITU-R BS.1770-4."
+      url: https://www.christiansteinmetz.com/projects-blog/pyloudnorm
+    - title: Sound Field Synthesis Toolbox
+      description: "[:octocat:](https://github.com/sfstoolbox/sfs-python) [:package:](https://pypi.python.org/pypi/sfs/) - Sound Field Synthesis Toolbox."
+      url: http://www.sfstoolbox.org
+  - title: Source Separation
+    links:
+    - title: commonfate
+      description: "[:octocat:](https://github.com/aliutkus/commonfate) [:package:](https://pypi.python.org/pypi/commonfate) - Common Fate Model and Transform."
+      url: https://github.com/aliutkus/commonfate
+    - title: NTFLib
+      description: "[:octocat:](https://github.com/stitchfix/NTFLib) - Sparse Beta-Divergence Tensor Factorization."
+      url: https://github.com/stitchfix/NTFLib
+    - title: NUSSL
+      description: "[:octocat:](https://github.com/interactiveaudiolab/nussl) [:package:](https://pypi.python.org/pypi/nussl) - Holistic source separation framework including DSP methods and deep learning methods."
+      url: https://interactiveaudiolab.github.io/project/nussl.html
+    - title: NIMFA
+      description: "[:octocat:](https://github.com/marinkaz/nimfa) [:package:](https://pypi.python.org/pypi/nimfa) - Several flavors of non-negative-matrix factorization."
+      url: http://nimfa.biolab.si
+  - title: Music Information Retrieval
+    links:
+    - title: Catchy
+      description: "[:octocat:](https://github.com/jvbalen/catchy) - Corpus Analysis Tools for Computational Hook Discovery."
+      url: https://github.com/jvbalen/catchy
+    - title: chord-detection
+      description: "[:octocat:](https://github.com/sevagh/chord-detection) - Algorithms for chord detection and key estimation."
+      url: https://github.com/sevagh/chord-detection
+    - title: Madmom
+      description: "[:octocat:](https://github.com/CPJKU/madmom) [:package:](https://pypi.python.org/pypi/madmom) - MIR packages with strong focus on beat detection, onset detection and chord recognition."
+      url: https://madmom.readthedocs.io/en/latest/
+    - title: mir_eval
+      description: "[:octocat:](https://github.com/craffel/mir_eval) [:package:](https://pypi.python.org/pypi/mir_eval) - Common scores for various MIR tasks. Also includes bss_eval implementation."
+      url: http://craffel.github.io/mir_eval/
+    - title: msaf
+      description: "[:octocat:](https://github.com/urinieto/msaf) [:package:](https://pypi.python.org/pypi/msaf) - Music Structure Analysis Framework."
+      url: http://pythonhosted.org/msaf/
+    - title: librosa
+      description: "[:octocat:](https://github.com/librosa/librosa) [:package:](https://pypi.python.org/pypi/librosa) - General audio and music analysis."
+      url: http://librosa.github.io/librosa/
+  - title: Deep Learning
+    links:
+    - title: Kapre
+      description: "[:octocat:](https://github.com/keunwoochoi/kapre) [:package:](https://pypi.python.org/pypi/kapre) - Keras Audio Preprocessors"
+      url: https://github.com/keunwoochoi/kapre
+    - title: TorchAudio
+      description: "[:octocat:](https://github.com/pytorch/audio) - PyTorch Audio Loaders"
+      url: https://github.com/pytorch/audio
+    - title: nnAudio
+      description: "[:octocat:](https://github.com/KinWaiCheuk/nnAudio) [:package:](https://pypi.org/project/nnAudio/) - Accelerated audio processing using 1D convolution networks in PyTorch."
+      url: https://github.com/KinWaiCheuk/nnAudio
+  - title: "Symbolic Music - MIDI - Musicology"
+    links:
+    - title: Music21
+      description: "[:octocat:](https://github.com/cuthbertLab/music21) [:package:](https://pypi.python.org/pypi/music21) - Toolkit for Computer-Aided Musicology."
+      url: http://web.mit.edu/music21/
+    - title: Mido
+      description: "[:octocat:](https://github.com/olemb/mido) [:package:](https://pypi.python.org/pypi/mido) - Realtime MIDI wrapper."
+      url: https://mido.readthedocs.io/en/latest/
+    - title: mingus
+      description: "[:octocat:](https://github.com/bspaans/python-mingus) [:package:](https://pypi.org/project/mingus) - Advanced music theory and notation package with MIDI file and playback support."
+      url: https://github.com/bspaans/python-mingus
+    - title: Pretty-MIDI
+      description: "[:octocat:](https://github.com/craffel/pretty-midi) [:package:](https://pypi.python.org/pypi/pretty-midi) - Utility functions for handling MIDI data in a nice/intuitive way."
+      url: http://craffel.github.io/pretty-midi/
+  - title: Realtime applications
+    links:
+    - title: Jupylet
+      description: "[:octocat:](https://github.com/nir/jupylet) - Subtractive, additive, FM, and sample-based sound synthesis."
+      url: https://github.com/nir/jupylet
+    - title: PYO
+      description: "[:octocat:](https://github.com/belangeo/pyo) - Realtime audio dsp engine."
+      url: http://ajaxsoundstudio.com/software/pyo/
+    - title: python-sounddevice
+      description: "[:octocat:](http://python-sounddevice.readthedocs.io) [:package:](https://pypi.python.org/pypi/sounddevice) - PortAudio wrapper providing realtime audio I/O with NumPy."
+      url: https://github.com/spatialaudio/python-sounddevice
+    - title: ReTiSAR
+      description: "[:octocat:](https://github.com/AppliedAcousticsChalmers/ReTiSAR) - Binaural rendering of streamed or IR-based high-order spherical microphone array signals."
+      url: https://github.com/AppliedAcousticsChalmers/ReTiSAR
+  - title: Web Audio
+    links:
+    - title: TimeSide (Beta)
+      description: "[:octocat:](https://github.com/Parisson/TimeSide/tree/dev) - high level audio analysis, imaging, transcoding, streaming and labelling."
+      url: https://github.com/Parisson/TimeSide/tree/dev
+  - title: Audio Dataset and Dataloaders
+    links:
+    - title: beets
+      description: "[:octocat:](https://github.com/beetbox/beets) [:package:](https://pypi.python.org/pypi/beets) - Music library manager and [MusicBrainz](https://musicbrainz.org/) tagger."
+      url: http://beets.io/
+    - title: musdb
+      description: "[:octocat:](https://github.com/sigsep/sigsep-mus-db) [:package:](https://pypi.python.org/pypi/musdb) - Parse and process the MUSDB18 dataset."
+      url: http://dsdtools.readthedocs.io
+    - title: medleydb
+      description: "[:octocat:](https://github.com/marl/medleydb) - Parse [medleydb](http://medleydb.weebly.com/) audio + annotations."
+      url: http://medleydb.readthedocs.io
+    - title: Soundcloud API
+      description: "[:octocat:](https://github.com/soundcloud/soundcloud-python) [:package:](https://pypi.python.org/pypi/soundcloud) - Wrapper for [Soundcloud API](https://developers.soundcloud.com/)."
+      url: https://github.com/soundcloud/soundcloud-python
+    - title: Youtube-Downloader
+      description: "[:octocat:](https://github.com/rg3/youtube-dl) [:package:](https://pypi.python.org/pypi/youtube_dl) - Download youtube videos (and the audio)."
+      url: http://rg3.github.io/youtube-dl/
+    - title: audiomate
+      description: "[:octocat:](https://github.com/ynop/audiomate) [:package:](https://pypi.python.org/pypi/audiomate/) - Loading different types of audio datasets."
+      url: https://github.com/ynop/audiomate
+    - title: mirdata
+      description: "[:octocat:](https://github.com/mir-dataset-loaders/mirdata) [:package:](https://pypi.python.org/pypi/mirdata) - Common loaders for Music Information Retrieval (MIR) datasets."
+      url: https://mirdata.readthedocs.io/en/latest/
+  - title: Wrappers for Audio Plugins
+    links:
+    - title: VamPy Host
+      description: "[:package:](https://pypi.python.org/pypi/vamp) - Interface compiled vamp plugins."
+      url: https://code.soundsoftware.ac.uk/projects/vampy-host
+- title: Tutorials
+  links:
+  - title: Whirlwind Tour Of Python
+    description: "[:octocat:](https://github.com/jakevdp/WhirlwindTourOfPython ) - fast-paced introduction to Python essentials, aimed at researchers and developers."
+    url: https://jakevdp.github.io/WhirlwindTourOfPython/
+  - title: Introduction to Numpy and Scipy
+    description: "[:octocat:](https://github.com/scipy-lectures/scipy-lecture-notes) - Highly recommended tutorial, covers large parts of the scientific Python ecosystem."
+    url: http://www.scipy-lectures.org/index.html
+  - title: Numpy for MATLAB® Users
+    description: Short overview of equivalent python functions for switchers.
+    url: https://docs.scipy.org/doc/numpy/user/numpy-for-matlab-users.html
+  - title: MIR Notebooks
+    description: "[:octocat:](https://github.com/stevetjoa/stanford-mir) - collection of instructional iPython Notebooks for music information retrieval (MIR)."
+    url: http://musicinformationretrieval.com/
+  - title: Selected Topics in Audio Signal Processing
+    description: Exercises as iPython notebooks.
+    url: https://github.com/spatialaudio/selected-topics-in-audio-signal-processing-exercises
+  - title: Live-coding a music synthesizer
+    description: Live-coding video showing how to use the SoundDevice library to reproduce realistic sounds. [Code](https://github.com/cool-RR/python_synthesizer).
+    url: https://www.youtube.com/watch?v=SSyQ0kRHzis
+  - title: pyfar examples
+    description: Introduction and examples for the python packages for acoustics research (pyfar).
+    url: https://pyfar-gallery.readthedocs.io/en/latest/examples_gallery.html
+- title: Books
+  links:
+  - title: Python Data Science Handbook
+    description: Jake Vanderplas, Excellent Book and accompanying tutorial notebooks.
+    url: https://github.com/jakevdp/PythonDataScienceHandbook
+  - title: Fundamentals of Music Processing
+    description: Meinard Müller, comes with Python exercises.
+    url: https://www.audiolabs-erlangen.de/fau/professor/mueller/bookFMP
+- title: Scientific Papers
+  links:
+  - title: Python for audio signal processing
+    description: John C. Glover, Victor Lazzarini and Joseph Timoney, Linux Audio Conference 2011.
+    url: http://eprints.maynoothuniversity.ie/4115/1/40.pdf
+  - title: "librosa: Audio and Music Signal Analysis in Python"
+    description: ", [Video](https://www.youtube.com/watch?v=MhOdbtPhbLU) - Brian McFee, Colin Raffel, Dawen Liang, Daniel P.W. Ellis, Matt McVicar, Eric Battenberg, Oriol Nieto, Scipy 2015."
+    url: http://conference.scipy.org/proceedings/scipy2015/pdfs/brian_mcfee.pdf
+  - title: "pyannote.audio: neural building blocks for speaker diarization"
+    description: ", [Video](https://www.youtube.com/watch?v=37R_R82lfwA) - Hervé Bredin, Ruiqing Yin, Juan Manuel Coria, Gregory Gelly, Pavel Korshunov, Marvin Lavechin, Diego Fustes, Hadrien Titeux, Wassim Bouaziz, Marie-Philippe Gill, ICASSP 2020."
+    url: https://arxiv.org/abs/1911.01255
+- title: Other Resources
+  links:
+  - title: Coursera Course
+    description: Audio Signal Processing, Python based course from UPF of Barcelona and Stanford University.
+    url: https://www.coursera.org/learn/audio-signal-processing
+  - title: Digital Signal Processing Course
+    description: Masters Course Material (University of Rostock) with many Python examples.
+    url: http://dsp-nbsphinx.readthedocs.io/en/nbsphinx-experiment/index.html
+  - title: Slack Channel
+    description: Music Information Retrieval Community.
+    url: https://mircommunity.slack.com

@@ -1,0 +1,178 @@
+- title: Basics
+  description: Basic resources for getting started with Splunk.
+  links:
+  - title: Splunk Website
+    description: Splunk's Homepage.
+    url: https://splunk.com
+  - title: Downloads
+    description: Download page.
+    url: https://www.splunk.com/download
+  - title: Previous Releases
+    description: Previous versions of Splunk Enterprise, Splunk Forwarders.
+    url: https://www.splunk.com/page/previous_releases
+  - title: Splunk Answers
+    description: Splunk's Community Questions and Answers.
+    url: https://answers.splunk.com
+  - title: SplunkBase
+    description: Splunk and Community built apps and add-ons.
+    url: https://splunkbase.splunk.com
+  - title: Splunk Blogs
+    description: Blog posts on various topics.
+    url: https://blogs.splunk.com/
+  - title: Splunk Dev
+    description: Develop on Splunk.
+    url: https://dev.splunk.com
+  - title: Free Dev License
+    description: Request a free Splunk Developer license.
+    url: https://dev.splunk.com/enterprise/dev_license/
+  - title: Splunk Docs
+    description: Documentation.
+    url: https://docs.splunk.com/
+  - title: Storage
+    description: Web Based Storage Requirement Calculator.
+    url: https://splunk-sizing.appspot.com/
+- title: Apps
+  description: Recommended Splunk Apps.
+  links:
+  - title: Splunk App for Infrastructure
+    description: Correlate logs and metrics for infrastructure monitoring.
+    url: https://www.splunk.com/en_us/software/splunk-enterprise/server-and-infrastructure-monitoring-and-troubleshooting.html
+  - title: Splunkbase Entry
+    description: Download page.
+    url: https://splunkbase.splunk.com/app/3975/
+  - title: SAI Documentation
+    description: Splunk App for Infrastructure Documentation.
+    url: https://docs.splunk.com/Documentation/InfraApp
+  - title: SAI Install Guide
+    description: ""
+    url: https://docs.splunk.com/Documentation/InfraApp/latest/Install/About
+  - title: Miscellaneous Scripts for fixing issues with the Universal Forwarder
+    description: This kit was compiled based on common issues with Splunk deployments and managing idiosyncrasies that tend to naturally occur.
+    url: https://github.com/jimmyatSplunk/SplunkForwarderRepairKit
+  subcategories:
+  - title: Premium Apps
+    description: Premium Apps for Splunk.
+    subcategories:
+    - title: Enterprise Security
+      description: Splunk Enterprise Security is the nerve centre of the security ecosystem, giving teams the insight to quickly detect and respond to internal and external attacks, simplify threat management minimizing risk.
+      links:
+      - title: ES Home Page
+        description: Splunk's Home Page for Enterprise Security.
+        url: https://www.splunk.com/en_us/software/enterprise-security.html
+      - title: ES Splunkbase Entry
+        description: Download page (if licensed).
+        url: https://splunkbase.splunk.com/app/263/
+      - title: ES Documentation
+        description: Splunk documentation for Enterprise Security.
+        url: https://docs.splunk.com/Documentation/ES/latest
+      - title: Awesome-ES
+        description: An Awesome list for all things Enterprise Security.
+        url: https://github.com/sduff/awesome-es/
+    - title: IT Service Intelligence
+      description: Splunk IT Service Intelligence (ITSI) is a monitoring and analytics solution powered by artificial intelligence for IT Operations (AIOps) that provides visibility into health and key performance indicators of critical IT and business services, and its infrastructure.
+      links:
+      - title: ITSI Home Page
+        description: Splunk's Home Page for IT Service Intelligence.
+        url: https://www.splunk.com/en_us/software/it-service-intelligence.html
+      - title: ITSI Splunkbase Entry
+        description: Download page (if licensed).
+        url: https://splunkbase.splunk.com/app/1841/
+      - title: ITSI Documentation
+        description: ITSI Documentation.
+        url: https://docs.splunk.com/Documentation/ITSI/latest
+      - title: Awesome-ITSI
+        description: An Awesome list for all things IT Service Intelligence.
+        url: https://github.com/sduff/awesome-itsi/
+- title: Visualisations
+  links:
+  - title: Event Timeline Viz
+    description: Interactive timeline with call-outs for events.
+    url: https://splunkbase.splunk.com/app/4370/
+  - title: Timeline
+    description: Interactive timeline.
+    url: https://splunkbase.splunk.com/app/3120/
+  - title: Halo
+    description: Hierarchical, relational pie charts.
+    url: https://splunkbase.splunk.com/app/3514/
+  - title: Heat Map
+    description: A grid of related measurements, colour intensity derived from the value.
+    url: https://splunkbase.splunk.com/app/4460/
+  - title: Calendar Heat Map
+    description: Heatmap broken down by days.
+    url: https://splunkbase.splunk.com/app/3162/
+  - title: Punchcard
+    description: Punchcard Visualisation.
+    url: https://splunkbase.splunk.com/app/3129/
+  - title: Horizon Chart
+    description: Horizon Chart Visualisation.
+    url: https://splunkbase.splunk.com/app/3117/
+  - title: Sankey Diagram
+    description: Sankey Diagram Visualisation.
+    url: https://splunkbase.splunk.com/app/3112/
+  - title: WebGL Globe
+    description: Spinning globe with events correlated to locations (flashy C-level eye-candy).
+    url: https://splunkbase.splunk.com/app/3674/
+  - title: Splunkbase Custom Visualizations
+    description: Download other custom visualizations from Splunkbase.
+    url: "https://splunkbase.splunk.com/apps/#/app_content/visualizations"
+- title: Conferences, Meet-Ups and Socialising
+  links:
+  - title: UserGroups
+    description: Find a nearby usergroup.
+    url: https://usergroups.splunk.com/
+  - title: .Conf
+    description: Splunk's annual conference website.
+    url: https://conf.splunk.com
+  - title: Past .Conf Material
+    description: Watch past presentations and download the slides from past .conf presentations.
+    url: https://conf.splunk.com/watch/conf-online.html
+  - title: Splunk UserGroups Slack
+    description: Splunk's publicly accessible Slack.
+    url: http://splk.it/slack
+  - title: /r/Splunk
+    description: Unofficial Sub-Reddit.
+    url: https://reddit.com/r/splunk
+  - title: IRC
+    description: "Instructions for connecting to `#splunk` of Efnet."
+    url: https://wiki.splunk.com/Community:IRC
+  - title: Splunk Store
+    description: Order some Splunk Schwag you missed from a meetup or .conf.
+    url: https://www.mylogocloud.com/splunk
+  - title: Splunk Trust
+    description: The Splunk Trust is an invite only group of Splunk Ninjas.
+    url: https://www.splunk.com/en_us/community/splunk-trust.html
+- title: Unofficial Resources
+  description: Useful Splunk resources that are not specifically associated with Splunk Inc.
+  subcategories:
+  - title: Personal Home Pages
+    links:
+    - title: Simon Duff
+      description: Miscellaneous scripts and visualisations.
+      url: https://simonduff.net/splunk
+    - title: Ryan Faircloth
+      description: Security and Syslog related materials.
+      url: https://www.rfaircloth.com/
+    - title: George Starcher
+      description: Many Splunk related items, including details on Splunk ES's Extreme Search.
+      url: http://www.georgestarcher.com/
+    - title: Anthony Tellez
+      description: Security and Machine Learning items.
+      url: https://anthonygtellez.github.io/
+    - title: Duane Waddle
+      description: Miscellaneous Splunk items.
+      url: https://www.duanewaddle.com/
+    - title: Vladimir's GitHub
+      description: Code for a number of Splunk resources, including [CIM Validation](https://github.com/hire-vladimir/SA-cim_vladiator).
+      url: https://github.com/hire-vladimir/
+    - title: Nico's GitHub
+      description: Repository of searches and dashboards to assist with optimising concurrency settings.
+      url: https://github.com/nicovdw/
+    - title: David Veuve
+      description: Some early resources on Splunk basics and optimisations (infrequently updated).
+      url: https://www.davidveuve.com/tech/
+  - title: SPL Repositories
+    description: Collections of useful Splunk searches
+    links:
+    - title: GoSplunk
+      description: Search Engine for Splunk Queries split by sourcetype and use-case.
+      url: https://gosplunk.com/

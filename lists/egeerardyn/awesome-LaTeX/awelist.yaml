@@ -1,0 +1,629 @@
+- title: Distributions
+  links:
+  - title: MacTeX
+    description: Most common LaTeX distribution for macOS, basically TeXLive with some Mac-specific tools added.
+    url: https://tug.org/mactex/
+  - title: TeX Live
+    description: Most common LaTeX distribution for Unix-like operating systems, including GNU/Linux. Also works on Windows.
+    url: https://www.tug.org/texlive/
+  - title: MikTeX
+    description: Most common LaTeX distribution for Windows, but also available for Mac, Linux or as Docker image.
+    url: https://miktex.org
+- title: Docker Images
+  description: When one aims for a ready-to-run LaTeX environment without installing, Docker images might be the choice.
+  links:
+  - title: reitzig/texlive-docker
+    description: Minimal TeXLive system with package installation possibility.
+    url: https://github.com/reitzig/texlive-docker
+  - title: Island of TeX/texlive
+    description: Debian-based full TeXLive system.
+    url: https://gitlab.com/islandoftex/images/texlive
+  - title: dante-ev/docker-texlive
+    description: Debian-based full TeXLive system with additions with Pandoc, Perl, and Python pre-installed.
+    url: https://github.com/dante-ev/docker-texlive
+- title: Engines
+  links:
+  - title: pdfTeX
+    description: TeX compiler that produces PDF files immediately instead of DVI files (nowadays, this is the standard compiler for many users).
+    url: https://www.tug.org/applications/pdftex/
+  - title: XeTeX
+    description: TeX compiler that provides better unicode and font support than TeX/pdfTeX (i.e. you can use the fonts of your operating system instead of only TeX fonts).
+    url: https://xetex.sourceforge.net
+  - title: LuaTeX
+    description: (La)TeX compiler that supports Lua code for scripting and has improved unicode and font support than standard TeX/pdfTeX.
+    url: https://www.luatex.org
+  - title: tectonic
+    description: Modern, self contained (La)TeX compiler powered by XeTeX and TeXLive.
+    url: https://tectonic-typesetting.GitHub.io/en-US/
+  - title: SwiftLaTeX
+    description: pdfTeX and XeTeX compiled to WebAssembly, so you can compile LaTeX entirely in the browser or embed a TeX engine in a webpage.
+    url: https://github.com/SwiftLaTeX/SwiftLaTeX
+  subcategories:
+  - title: LaTeX formulas on the web
+    links:
+    - title: Auto-LaTeX Equations with Google Docs
+      description: Render high-quality math equations directly in Google Docs.
+      url: https://sites.google.com/site/autolatexequations
+    - title: MathJax
+      description: JavaScript engine to render mathematical formulas on the web. The outcome looks really slick.
+      url: https://www.mathjax.org
+    - title: mimeTeX
+      description: Rather old tool to render LaTeX formulas to PNG figures for your web site, without actually needing a LaTeX installation on your server.
+      url: https://ctan.org/pkg/mimetex
+    - title: mathTeX
+      description: "Successor of mimeTeX: it produces nicer-looking images but it requires LaTeX to be installed on your server."
+      url: https://ctan.org/pkg/mathtex
+    - title: KaTeX
+      description: Math rendering library made by Khan Academy focusing on fast load times. All output is processed as plain HTML instead of fixed images.
+      url: https://katex.org
+    - title: Franklin.jl
+      description: Static site generator with KaTeX support, code evaluation, LaTeX-like commands and optional pre-rendering, in Julia.
+      url: https://franklinjl.org/
+    - title: xhub
+      description: Browser extension that lets you use LaTeX in GitHub pages.
+      url: https://github.com/nschloe/xhub
+    - title: MathLive
+      description: Web component for editing and displaying math with LaTeX, including virtual keyboards and MathML/speech export.
+      url: https://mathlive.io/
+- title: Editors
+  description: Because editing LaTeX code with notepad is not awesome. There are many editors out there, below are the most awesome editors. A complete list of LaTeX editors is collected at TeX.StackExchange as [big list of LaTeX Editors/IDEs](https://tex.stackexchange.com/q/339/9075).
+  links:
+  - title: List of popular LaTeX editors
+    description: Community-maintained list of popular LaTeX editors including a screenshot and a short description.
+    url: https://tex.stackexchange.com/questions/339/latex-editors-ides
+  subcategories:
+  - title: LaTeX-focused
+    description: "Some of the most awesome editor for LaTeX do just that: edit LaTeX."
+    links:
+    - title: Kile
+      description: Great LaTeX editor originally from the Linux/KDE community. It runs fine on Windows and macOS as well.
+      url: https://kile.sourceforge.io
+    - title: TeXMaker
+      description: Pretty good alternative to Kile.
+      url: https://www.xm1math.net/texmaker/
+    - title: TeXStudio
+      description: Cross-platform LaTeX editor that stems from TeXMaker.
+      url: https://www.texstudio.org
+    - title: WinEdt
+      description: The LaTeX editor many people swear by. Only for ![windows](fig/windows.svg).
+      url: https://www.winedt.com
+    - title: TeXnicCenter
+      description: Quite old but free and decent editor for LaTeX.
+      url: https://www.texniccenter.org
+    - title: LyX
+      description: Cross-platform WYSIWYM editor that uses LaTeX behind the scenes to render documents.
+      url: https://www.lyx.org
+    - title: TeXShop
+      description: No-nonsense editor for LaTeX documents which is included in MacTeX.
+      url: https://pages.uoregon.edu/koch/texshop/
+    - title: TeXWorks
+      description: No-nonsense editor for LaTeX code, modeled after TeXShop, but this one is cross-platform.
+      url: https://www.tug.org/texworks/
+    - title: BakomaTex
+      description: Commercial LaTeX editor that allows to edit your document both using its source code and WYSIWYG.
+      url: https://bakoma-tex.com
+    - title: Texifier
+      description: Commercial LaTeX editor for macOS and iOS, with excellent features (document overview, synchronised PDF display, autocompletion, sync across devices, etc.) that never get in the way of writing.
+      url: https://www.texifier.com/
+    - title: TeX64
+      description: Native macOS LaTeX editor with AI-powered error fixing, equation OCR, live PDF preview, and structured math editing.
+      url: https://tex64.com
+    - title: Oleafly
+      description: Free, open-source desktop editor for LaTeX, Typst, and Markdown with live PDF preview, SyncTeX, bundled engines, and Git-native projects.
+      url: https://github.com/Oleafly/Oleafly
+    - title: Gummi
+      description: Simple GTK LaTeX editor with a continuously updating live preview pane.
+      url: https://github.com/alexandervdm/gummi
+    - title: Texpile
+      description: Free and open-source desktop editor that edits LaTeX visually (like LyX) or by source with IntelliSense, with local compilation and built-in Git. Also supports Typst and Markdown.
+      url: https://texpile.com
+    - title: LaTeX Editor
+      description: Single-executable desktop editor with live PDF preview, two-way SyncTeX, LaTeX-aware spell checking, and one-key project snapshots written as a standard Git repository. Needs a separate TeX distribution.
+      url: https://github.com/s-balli/latex-editor
+    - title: ModernTex
+      description: Native macOS LaTeX editor for academic writing, with synced source and PDF, plain-language error messages, submission-readiness checks, a visual TikZ designer and a table editor. Free 7-day trial, then a one-time $19.99.
+      url: https://purplelink.llc/moderntex/
+  - title: General purpose text editors
+    description: "These editors are no one-trick ponies: sure, they edit LaTeX, but they can do a lot more!"
+    links:
+    - title: Atom
+      description: Hackable text editor by GitHub, discontinued in 2022. [![Atom][awesome]](https://github.com/mehcode/awesome-atom)
+      url: https://atom.io
+    - title: LaTeXTools
+      description: Atom port of the Sublime Text package of the same name.
+      url: https://atom.io/packages/latextools
+    - title: Sublime Text
+      description: Fast, cross-platform proprietary text editor. [![Sublime Text][awesome]](https://github.com/dreikanter/sublime-bookmarks)
+      url: https://www.sublimetext.com
+    - title: LaTeXing
+      description: Free plug-in to edit LaTeX.
+      url: https://github.com/LaTeXing/LaTeXing
+    - title: LaTeXTools
+      description: Free LaTeX plugin for Sublime Text.
+      url: https://github.com/SublimeText/LaTeXTools
+    - title: Emacs
+      description: Extensible, customizable free text editor. [![Emacs][awesome]](https://github.com/emacs-tw/awesome-emacs)
+      url: https://www.gnu.org/software/emacs/
+    - title: AucTeX
+      description: Emacs plugin for LaTeX that also shows a preview of equations and figures.
+      url: https://www.gnu.org/software/auctex/
+    - title: RefTeX
+      description: Emacs plugin for LaTeX that adds support for labels, references, and citations.
+      url: https://www.gnu.org/software/auctex/reftex
+    - title: Vim
+      description: Highly configurable modal text editor. [![Vim][awesome]](https://github.com/mhinz/vim-galore)
+      url: https://www.vim.org
+    - title: Vim-LaTeX
+      description: Comprehensive set of tools to view, edit, and compile LaTeX documents within Vim.
+      url: https://vim-latex.sourceforge.net
+    - title: LaTeX Live Preview
+      description: Instantly previews your LaTeX document.
+      url: https://github.com/xuhdev/vim-latex-live-preview
+    - title: vimtex
+      description: Modern Vim plugin for editing LaTeX files. Has a variety of features including live preview and forward search.
+      url: https://github.com/lervag/vimtex
+    - title: IntelliJ
+      description: Java IDE by JetBrains that can be extended with plugins.
+      url: https://www.jetbrains.com/idea/
+    - title: TeXiFy-IDEA
+      description: Free LaTeX plugin for IntelliJ IDEA.
+      url: https://github.com/Hannah-Sten/TeXiFy-IDEA
+    - title: LaTeX Pro
+      description: LaTeX and BibTeX plugin for IntelliJ IDEA and other JetBrains IDEs, with project-wide navigation and refactoring, local builds, PDF preview with SyncTeX, and bibliography management. Paid ($30/yr, 7-day trial).
+      url: https://plugins.jetbrains.com/plugin/33154-latex-pro
+    - title: VS Code
+      description: Free, extensible code editor by Microsoft. [![VS Code][awesome]](https://github.com/viatsko/awesome-vscode)
+      url: https://code.visualstudio.com/
+    - title: LaTeX Workshop
+      description: LaTeX extension for Visual Studio Code.
+      url: https://github.com/James-Yu/LaTeX-Workshop
+    - title: a-nau/latex-devcontainer
+      description: Devcontainer setup for easy LaTeX usage without local installation.
+      url: https://github.com/a-nau/latex-devcontainer
+  - title: Online editors
+    description: Online editors that allow you to edit documents collaboratively.
+    links:
+    - title: List of popular online LaTeX editors
+      description: Community-maintained list of popular online LaTeX editor including equation editors.
+      url: "https://tex.stackexchange.com/questions/3/compiling-documents-online/1654#1654"
+    - title: Authorea
+      description: Online editor with built-in Git support and bibliography tools.
+      url: https://www.authorea.com
+    - title: Modern LaTeX Editor
+      description: Online editor, no-signup hybrid code editor + visual editor that mixes Notion/Google Docs/Microsoft Word-like editing with raw LaTeX code blocks.
+      url: https://github.com/InMDev/Modern-LaTeX-Editor
+    - title: Octree
+      description: Online editor with AI writing assistance.
+      url: https://www.useoctree.com
+    - title: Androma TeX Editor
+      description: Collaborative LaTeX editor integrated into a mathematics wiki, with issue tracking, pull requests, and WASM-based compilation.
+      url: https://androma.org
+    - title: Overleaf
+      description: Online editor, also with a WYSIWYM editor and Git support. Also available as [Overleaf Community Edition](https://github.com/overleaf/overleaf) (self-hosted, AGPL licensed).
+      url: https://www.overleaf.com
+    - title: olcli
+      description: Command-line interface for Overleaf to sync, manage, and compile projects from the terminal.
+      url: https://github.com/aloth/olcli
+    - title: overleaf-comments-export
+      description: Exports comment threads, replies and tracked changes to Markdown and JSON, and annotates the compiled PDF with highlights on the commented text.
+      url: https://github.com/Mangluu/overleaf-comments-export
+    - title: SciTeX Cloud
+      description: Self-hostable online editor with AI assistant integration, figure/table/citation management, real-time collaboration, and an MCP server (29 tools).
+      url: https://github.com/scitex-ai/scitex-hub
+    - title: WebLaTeX
+      description: Web-based VS Code with Git Integration + Copilot + Grammar & Spell Checker + Live Collaboration Support based on GitHub Codespace and Dev container.
+      url: https://github.com/sanjib-sen/weblatex
+    - title: Papeeria
+      description: Online editor with built-in Git support.
+      url: https://papeeria.com
+    - title: JaxEdit
+      description: Online LaTeX editor with Live Preview and nice presentation mode.
+      url: https://zohooo.GitHub.io/jaxedit/
+    - title: Vexlio
+      description: Online diagram editor with built-in LaTeX equation support including live preview and easy exports.
+      url: https://vexlio.com/
+    - title: TeXbrain
+      description: Free, open-source browser-based LaTeX editor with in-browser compilation, live PDF preview and Git integration. No account or install required.
+      url: https://tex.swimmingbrain.dev
+    - title: LetX
+      description: Online editor with real-time multi-author collaboration (CRDT), bidirectional SyncTeX, 1000+ journal/thesis templates, and a hosted MCP server so Claude and ChatGPT can create, edit and compile projects.
+      url: https://letx.app
+    - title: Sarmate.net
+      description: Online editor with 5 built-in WYSIWYG helpers (TikZ figures, probability trees, sign tables, color boxes, LaTeX tables) that auto-generate clean LaTeX code. Cloud compilation, real-time collaboration, free tier.
+      url: https://www.sarmate.net
+    - title: TeXlyre
+      description: Local-first, open-source browser editor for LaTeX with in-browser WebAssembly compilation, offline editing, and peer-to-peer collaboration via WebRTC.
+      url: https://texlyre.github.io/texlyre/
+    - title: CoCalc
+      description: Collaborative online LaTeX editor with real-time editing, TimeTravel history, and first-class SageTeX, PythonTeX, and Knitr support. Freemium.
+      url: https://cocalc.ai/features/latex-editor
+    - title: VerbTeX
+      description: LaTeX editor for the browser plus native Android, iOS, and Windows apps, with optional offline compilation on device. Freemium.
+      url: https://verbosus.com/
+    - title: Murfy
+      description: Online LaTeX editor with real-time collaboration and built-in AI assistance for writing and error fixing. Freemium.
+      url: https://www.murfy.ai/en
+    - title: Aldine
+      description: Self-hosted online editor with real-time collaboration in which every project is a Git repository, with branches in the editor and push/pull to GitHub, GitLab and Gitea.
+      url: https://aldine.dev
+- title: Language Servers
+  description: Language servers bring IDE features (completion, diagnostics, navigation, and more) to any editor that speaks the [Language Server Protocol](https://microsoft.github.io/language-server-protocol/), such as Neovim, VS Code, Emacs, and Helix.
+  links:
+  - title: TexLab
+    description: Language server for LaTeX and BibTeX with completion, definitions, references, rename, formatting, and forward search.
+    url: https://github.com/latex-lsp/texlab
+  - title: Badness
+    description: Language server, formatter, and linter for LaTeX built on a lossless, error-tolerant syntax tree in the style of rust-analyzer.
+    url: https://github.com/jolars/badness
+- title: Bibliography tools
+  links:
+  - title: JabRef
+    description: Very powerful cross-platform (Java) bibtex editor.
+    url: https://www.jabref.org
+  - title: Papis
+    description: Extremely customizable, powerful and simple cross-platform (Python) library manager. It has a very complete Command-Line-Interface, several GUIs and scripting capability.
+    url: https://github.com/papis/papis
+  - title: Bibdesk
+    description: Great bibliography editor for ![mac](fig/apple.svg).
+    url: https://bibdesk.sourceforge.net
+  - title: Zotero
+    description: Reference manager for your browser that also exports to bibtex and integrates with many LaTeX editors.
+    url: https://www.zotero.org
+  - title: Mendeley
+    description: Both an app and cloud client to manage your references and PDFs. Can sync out to a bibtex file for your LaTeX workflow.
+    url: https://www.mendeley.com
+  - title: betterbib
+    description: Command-line utility for improving your BibTeX files. Fetches information from online sources.
+    url: https://github.com/texworld/betterbib
+  - title: OneCite
+    description: Universal citation management and academic reference toolkit that converts messy references into perfectly formatted citations. Supports DOI, arXiv ID, titles, and more, with output in BibTeX, APA, and MLA formats.
+    url: https://github.com/HzaCode/OneCite
+  - title: CrossRef Local
+    description: Local CrossRef database (167M papers) with full-text search, impact factor data, Python API for bibliography enrichment, and an MCP server (15 tools).
+    url: https://github.com/scitex-ai/crossref-local
+  - title: OpenAlex Local
+    description: Local OpenAlex database (284M scholarly works) with abstracts and semantic search for literature discovery, and an MCP server.
+    url: https://github.com/scitex-ai/openalex-local
+  - title: Biber
+    description: Modern bibliography processor for biblatex, with Unicode support and more flexible sorting than BibTeX.
+    url: https://ctan.org/pkg/biber
+  - title: BiblioAudit
+    description: Command-line tool to check, verify, and repair citations in BibTeX files across 12+ academic databases.
+    url: https://github.com/Official-Satyam-Tiwari/Reference-Architect
+  - title: latexci BibTeX tools
+    description: Browser-based .bib cleaner (removes duplicates, normalizes author names, escapes special characters) plus DOI, arXiv, PubMed and ISBN to BibTeX lookups, with no install and no account.
+    url: https://latexci.com/tools/bibtex
+- title: Build Tools
+  description: Compiling LaTeX documents can be tedious, build tools help you to manage the compilation process.
+  links:
+  - title: Arara
+    description: "([GitHub repo](https://github.com/islandoftex/arara)) - Simple tool that allows you to specify which tools to call inside your document and it can be extended quite easily."
+    url: https://www.ctan.org/pkg/arara
+  - title: latexmk
+    description: Build tool that is the commonly used by many LaTeX editors (LaTeXing, TeXShop, etc.) to build your LaTeX files.
+    url: https://www.ctan.org/pkg/latexmk
+  - title: TeXLive.net
+    description: Public compile service (used by LearnLaTeX.org) that turns an HTTP POST of a LaTeX document into a PDF.
+    url: https://texlive.net/
+  - title: LaTeX.Online
+    description: Cloud compiler that builds a PDF from a Git repository, a URL, or pasted TeX; also available as a self-hosted Docker image.
+    url: https://latexonline.cc/
+  subcategories:
+  - title: GitHub Actions
+    links:
+    - title: xu-cheng/latex-action
+      description: GitHub Action to compile LaTeX documents.
+      url: https://github.com/xu-cheng/latex-action
+    - title: dante-ev/latex-action
+      description: DANTE e.V.'s GitHub action to compile LaTeX documents. Offers a full TeXLive and pre-installed Perl and Python.
+      url: https://github.com/dante-ev/latex-action
+- title: Misc. Tools
+  links:
+  - title: CaTeX
+    description: Concatenates LaTeX documents with attention for properly merging the preamble.
+    url: https://github.com/Alexis-benoist/CaTeX
+  - title: Pandoc
+    description: This program converts almost any document format (LaTeX, DOC, markdown, etc.) to almost any other format. A great tool to aid workflows where multiple formats are used.
+    url: https://pandoc.org
+  - title: SciTeX Writer
+    description: Manuscript compilation system with templates for manuscripts, revisions, and supplementary materials, plus figure, table, and citation handling, and an MCP server (38 tools).
+    url: https://github.com/scitex-ai/scitex-writer
+  - title: Kroki
+    description: Unified HTTP API that renders text-based diagrams, including PGF/TikZ, to SVG, PNG, or PDF. Self-hostable.
+    url: https://kroki.io
+  subcategories:
+  - title: Formatters
+    description: Formatters keep the layout of your LaTeX source consistent, so that you can focus on the content.
+    links:
+    - title: latexindent
+      description: Perl script that indents and reformats LaTeX documents, highly configurable through YAML settings and shipped with the major TeX distributions.
+      url: https://ctan.org/pkg/latexindent
+    - title: tex-fmt
+      description: Extremely fast LaTeX formatter written in Rust, with sensible defaults and minimal configuration.
+      url: https://github.com/WGUNDERWOOD/tex-fmt
+    - title: Badness
+      description: Deterministic, rule-based, and idempotent LaTeX formatter written in Rust (also a linter and language server).
+      url: https://github.com/jolars/badness
+  - title: Quality Check Tools
+    links:
+    - title: ChkTeX
+      description: Linter / code checker for LaTeX documents.
+      url: https://www.nongnu.org/chktex/
+    - title: blacktex
+      description: Command-line tool that replaces commonly occurring LaTeX anti-patterns and cleans up your files.
+      url: https://github.com/texworld/blacktex
+    - title: TeXtidote
+      description: A cross-platform (Java) spelling, grammar and style checker for LaTeX documents.
+      url: https://github.com/sylvainhalle/textidote
+    - title: Badness
+      description: Error-tolerant LaTeX linter with rich diagnostics and source snippets (also a formatter and language server).
+      url: https://github.com/jolars/badness
+    - title: latex2arxiv
+      description: "CLI tool that prepares a LaTeX project for arXiv submission: prunes unreachable files, strips draft markup, validates the bibliography, and catches desk-rejection errors before upload. Also available as a GitHub Action and MCP server for AI agents."
+      url: https://github.com/YuZh98/latex2arxiv
+    - title: paper-preflight
+      description: Checks every cited reference of a LaTeX project against Crossref, dblp, arXiv, DataCite, PubMed and OpenAlex records (existence, metadata mismatches, retractions) and reports undefined, duplicate and unused citation keys. Also available as a pre-commit hook, GitHub Action and MCP server.
+      url: https://github.com/amos689/paper-preflight
+  - title: Tools centered around equations
+    links:
+    - title: Codecogs Eqn Editor
+      description: Online LaTeX equation editor that allows you to produce figures containing an equation.
+      url: https://editor.codecogs.com/
+    - title: EqualX
+      description: Graphical LaTeX formula editor.
+      url: https://equalx.sourceforge.io/
+    - title: KLaTeXFormula
+      description: Cross-platform alternative for LaTeXit.
+      url: https://klatexformula.sourceforge.io
+    - title: Laeqed
+      description: Crossplatform LaTeX formula to PNG convertor.
+      url: https://www.thrysoee.dk/laeqed/
+    - title: LaTeXEqEdit
+      description: LaTeX formula editor for Windows.
+      url: https://latexeqedit.sourceforge.net/
+    - title: LaTeXiT
+      description: Equation editor that makes it easy to drag-and-drop rendered equations (as PDF, PNG, etc.) into your non-LaTeX documents on the Mac.
+      url: https://www.chachatelier.fr/latexit/
+    - title: LaTeX to Image
+      description: Convert LaTeX to PNG, JPEG, or SVG images. Big symbols menu and easy drag-and-drop equations.
+      url: https://thomasahle.com/latex2png/
+    - title: pix2tex
+      description: "LaTeX OCR: converts images of equations into LaTeX code."
+      url: https://lukas-blecher.github.io/LaTeX-OCR/
+    - title: Image to LaTeX
+      description: AI-powered converter that transforms images of handwritten notes, equations, or tables into clean LaTeX code.
+      url: https://www.underleaf.ai/tools/image-to-latex
+    - title: Mathpix
+      description: OCR app and API that converts images and PDFs of printed or handwritten equations, tables, and text into LaTeX. Freemium; paid Pro and API.
+      url: https://mathpix.com/
+    - title: IguanaTex
+      description: PowerPoint add-in that inserts LaTeX equations typeset by your local TeX distribution and keeps the source with each shape, so you can edit and re-typeset it later.
+      url: https://github.com/Jonathan-LeRoux/IguanaTex
+    - title: MathPoint
+      description: PowerPoint and Word add-in that typesets LaTeX equations, TikZ figures and tables on a server, so no local TeX installation is needed. Freemium.
+      url: https://tex64.com/mathpoint
+- title: LaTeX-compatible GUI tools
+  links:
+  - title: TikzEdt
+    description: "(also: [GitHub repo](https://github.com/hchapman/tikzedt)) - WYSIWYG and text-based editor for TikZ pictures."
+    url: http://www.tikzedt.org
+  - title: TikZ-Editor
+    description: Live-previewing editor for TikZ figures.
+    url: https://github.com/fredokun/TikZ-Editor
+  - title: IPE
+    description: Drawing tool that integrates well with LaTeX commands and documents.
+    url: https://ipe.otfried.org
+  - title: GeoGebra
+    description: Cross-platform geometry tool with output to TikZ.
+    url: https://www.geogebra.org/
+  - title: Dia
+    description: Cross-platform diagramming tool that can export to PSTricks and MetaPost code.
+    url: https://wiki.gnome.org/Apps/Dia
+  - title: TikZiT
+    description: GUI tool for creating graphs and string diagrams using PGF/TikZ.
+    url: https://tikzit.GitHub.io
+  - title: LaTeXDraw
+    description: Vector-based drawing tool having LaTeX as first-class citizen.
+    url: https://latexdraw.sourceforge.net/
+  - title: RustFig
+    description: "xfig rebuilt for Windows, macOS, Linux and the browser (no X server): LaTeX text typeset on the canvas, and every fig2dev export built in (TikZ, PSTricks, pict2e, pstex/pdftex, PDF, EPS, SVG). Reads and writes xfig's .fig files."
+    url: https://fabianhassler.github.io/rustfig/
+- title: Packages
+  links:
+  - title: CTAN
+    description: The Comprehensive TeX Archive Network is the place to look for useful packages and documentation.
+    url: https://www.ctan.org
+  subcategories:
+  - title: References
+    links:
+    - title: Cross-reference packages explained
+      description: "Elaboration on cross-reference packages (cleveref, varioref, theoremref, nameref, etc.): Which to use, which conflict?"
+      url: https://tex.stackexchange.com/a/36312/9075
+  - title: Tables
+    links:
+    - title: Excel2LaTeX
+      description: Excel (2010 and older) macros to produce LaTeX `tabular` code.
+      url: https://www.ctan.org/pkg/excel2latex?lang=en
+    - title: csv2latex
+      description: Converts CSV files from your favorite programs to LaTeX `tabular`s.
+      url: https://freshmeat.sourceforge.net/projects/csv2latex
+    - title: Tables Generator
+      description: This website provides a graphical interface to input your table and produces properly-formatted code for LaTeX, Markdown, HTML, etc.
+      url: https://www.tablesgenerator.com
+    - title: pgfplotstable
+      description: This package displays numerical tables rounded to desired precision in various display formats. It can even read CSV files to include directly in your LaTeX document.
+      url: https://www.ctan.org/pkg/pgfplotstable?lang=en
+  - title: Graphics
+    subcategories:
+    - title: TikZ
+      description: TikZ is an awesome package with many plugins that allow you to create figures from within your LaTeX documents. Typically, it is easier to get to work with `pdflatex` than PSTricks is.
+      links:
+      - title: TeXample
+        description: Blog about LaTeX, with a big collection of TikZ figures.
+        url: https://texample.net
+      - title: pgfplots
+        description: Truly awesome plotting library on top of and in the style of TikZ/pgf. This library can load in CSV data files, perform some calculations and create beautiful plots.
+        url: https://pgfplots.sourceforge.net
+      - title: A very minimal introduction to TikZ (PDF)
+        description: Short introductory document to the world of TikZ, written by Jacques Crémer.
+        url: https://cremeronline.com/LaTeX/minimaltikz.pdf
+      - title: PetarV-/TikZ
+        description: Collection of publication-ready PGF/TikZ figures by Petar Veličković.
+        url: https://github.com/PetarV-/TikZ
+      - title: matlab2tikz
+        description: Convert your MATLAB plots to PGFPlots/TikZ.
+        url: https://github.com/matlab2tikz/matlab2tikz
+      - title: tikzplotlib
+        description: Convert your Matplotlib plots to PGFPlots/TikZ.
+        url: https://github.com/nschloe/tikzplotlib
+      - title: TikZBlog
+        description: Step-by-Step Tutorials about How to Draw Illustrations in LaTeX.
+        url: https://latexdraw.com
+      - title: OpenTikZ
+        description: Community library of copyable TikZ icons and editable, parametric templates for academic conceptual diagrams (system/architecture, pipelines, flowcharts); CC0 content, with a Claude Code skill to edit figures on request.
+        url: https://github.com/opentikz/opentikz
+      - title: TikZJax
+        description: Renders TikZ diagrams to SVG in the browser by running TeX via WebAssembly.
+        url: https://tikzjax.com
+  - title: Source Code
+    links:
+    - title: minted
+      description: The minted package uses [pygments](https://pygments.org/) to generate the listings. In this way, LaTeX is able to format more than 300 programming and markup languages and other text formats.
+      url: https://www.ctan.org/pkg/minted
+  - title: Typography
+    links:
+    - title: microtype
+      description: This package improves the appearance of your documents by enabling margin kerning and font expansion.
+      url: https://ctan.org/pkg/microtype
+  - title: Presentations, Slides
+    links:
+    - title: nics
+      description: An opinionated alternative to Beamer, that we created with the hopes to make common tasks very easy and beautifully rendered by default. Has awesome documentation and a detailed cheatsheet to help you getting started.
+      url: https://nics.nilcons.com/
+- title: Templates
+  links:
+  - title: LaTeX templates
+    description: Collection of templates for papers, posters, resumés, theses, books, presentations, … for LaTeX.
+    url: https://latextemplates.com
+  - title: Ultimate Beamer Theme List
+    description: Links to various beamer themes along with PDF previews.
+    url: https://github.com/martinbjeldbak/ultimate-beamer-theme-list
+  - title: LaTeX Beamer Theme Overview
+    description: Visual overview of beamer themes included in TeXLive.
+    url: https://github.com/UweZiegenhagen/LaTeX-Beamer-Theme-Overview/blob/main/OVERVIEW.md
+  - title: TeXtured
+    description: A typographically elegant, clean, and structured LaTeX template (primarily intended for theses).
+    url: https://github.com/jdujava/TeXtured
+- title: Symbols
+  links:
+  - title: Comprehensive LaTeX symbol list
+    description: Very extensive list of symbols for LaTeX. Available in [A4](https://mirrors.ctan.org/info/symbols/comprehensive/symbols-a4.pdf) and [letter](https://mirrors.ctan.org/info/symbols/comprehensive/symbols-letter.pdf) sizes.
+    url: https://www.ctan.org/tex-archive/info/symbols/comprehensive/
+  - title: Detexify
+    description: You draw the symbol and this site/app will tell you the LaTeX command.
+    url: https://detexify.kirelabs.org/classify.html
+- title: Resources
+  links:
+  - title: TUG
+    description: The TeX User Group is a way to get in touch with other (La)TeX users.
+    url: https://www.tug.org
+  - title: "Dickimaw Books: LaTeX resources"
+    description: Great overview of resources useful for LaTeX.
+    url: https://www.dickimaw-books.com/latexresources.html
+  - title: LaTeX cookbook
+    description: Sibling of TeXample, contains quite a bit of example code.
+    url: https://latex-cookbook.net
+  - title: Visual FAQ
+    description: Typesetting issues and a link to appropriate TeX FAQ answers.
+    url: https://ctan.org/pkg/visualfaq
+  - title: MartinThoma's LaTeX example
+    description: GitHub repository containing example LaTeX documents.
+    url: https://github.com/MartinThoma/LaTeX-examples/
+  - title: LaTeX community
+    description: Forum about LaTeX.
+    url: https://latex.org/forum
+  - title: BibTeX Style Examples
+    description: Example output of common BibTeX styles (BST files).
+    url: https://kjt.stir.ac.uk/software/latex/showbst.html
+  - title: TeXnique
+    description: A LaTeX Typesetting Game.
+    url: https://texnique.xyz
+- title: Showcases
+  links:
+  - title: Showcase of beautiful typography done in TeX & friends
+    description: Set of examples demonstrating the power of LaTeX.
+    url: https://tex.stackexchange.com/questions/1319/showcase-of-beautiful-typography-done-in-tex-friends
+  - title: Showcase of beautiful invitations in TeX
+    description: Showcase of invitations typeset using LaTeX.
+    url: https://tex.stackexchange.com/q/281415/9075
+  - title: Showcase of "programming your document" paradigm
+    description: Collection of LaTeX documents demonstrating how LaTeX can be used like a programming language.
+    url: https://tex.stackexchange.com/q/219774/9075
+  - title: "TUG: TeX showcase"
+    description: Website from the TUG that shows some examples of what LaTeX can do.
+    url: https://www.tug.org/texshowcase/
+  - title: Awesome LaTeX drawing
+    description: Curated list of academic drawing examples for using LaTeX.
+    url: https://github.com/xinychen/awesome-latex-drawing
+- title: Tutorials
+  links:
+  - title: LearnLaTeX.org
+    description: Browser-based LaTeX tutorial.
+    url: https://www.learnlatex.org/
+  - title: The (Not So) Short Introduction to LaTeX2e
+    description: Very comprehensive introduction to LaTeX.
+    url: https://mirrors.ctan.org/info/lshort/english/lshort.pdf
+  - title: Begin LaTeX in minutes
+    description: Brief intro to LaTeX for beginners that helps you use LaTeX with ease.
+    url: https://github.com/luong-komorebi/Begin-Latex-in-minutes
+  - title: Getting to Grips with LaTeX
+    description: Complete guide going through the majority of things you need to know about LaTeX.
+    url: https://www.andy-roberts.net/writing/latex
+  - title: LaTeX introductions in languages other than English
+    description: Collection of introductions in many languages.
+    url: https://tex.stackexchange.com/questions/84384/latex-introductions-in-languages-other-than-english/84385
+- title: Books
+  links:
+  - title: "Wikibooks: LaTeX"
+    description: The LaTeX wikibook. Not really a paper book, but it is equally extensive.
+    url: https://en.wikibooks.org/wiki/LaTeX
+  - title: The LaTeX Companion, F. Mittelbach (2004)
+    description: ""
+    url: https://www.informit.com/store/latex-companion-9780201362992
+  - title: LaTeX Graphics Companion, M. Goossens (2007)
+    description: ""
+    url: https://www.informit.com/store/latex-graphics-companion-9780321508928
+  - title: TeX by Topic (2007)
+    description: ""
+    url: https://ctan.org/pkg/texbytopic
+  - title: TeX for the Impatient (2020)
+    description: ""
+    url: https://ctan.org/pkg/impatient
+  - title: Formatting Information (2020)
+    description: "This is the HTML5-based online version of the book *Formatting Information - An introduction to typesetting with LATEX*. It has been continuously updated since the early 2000s."
+    url: https://latex.silmaril.ie/formattinginformation/
+- title: Blogs
+  links:
+  - title: TeXblog
+    description: Blog about LaTeX and everything related.
+    url: https://texblog.net
+  - title: texblog.org
+    description: Blog on LaTeX and related topics (tutorials, packages, code snippets, etc.).
+    url: https://texblog.org
+  - title: TeX Hour
+    description: A weekly video meeting.
+    url: https://texhour.github.io/
+- title: Social media
+  links:
+  - title: "LinkedIn: TeX/LaTeX User Group"
+    description: ""
+    url: https://www.linkedin.com/groups/1600297
+  - title: "Twitter: @TeXtip"
+    description: Tips related to (La)TeX by [John D. Cook](https://www.johndcook.com/).
+    url: https://twitter.com/TeXtip
+  - title: TeX.StackExchange
+    description: StackExchange TeX section.
+    url: https://tex.stackexchange.com
+  - title: TopAnswers TeX
+    description: Free and open-source Q&A site for TeX and friends.
+    url: https://topanswers.xyz/tex

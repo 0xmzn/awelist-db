@@ -1,0 +1,372 @@
+- title: Clients
+  description: You use these to connect to IRC.
+  links:
+  - title: Textual
+    description: Very customizable, ZNC integration, iCloud sync ($4.99). ([source](https://github.com/Codeux-Software/Textual)) `macOS`
+    url: https://www.textualapp.com/
+  - title: LimeChat
+    description: One window for multiple servers, keyboard shortcuts, fast & stable. ([source](https://github.com/psychs/limechat)) `macOS` `iOS`
+    url: http://limechat.net/mac/
+  - title: HexChat
+    description: Based on XChat, easy to use, spell check & multiple languages. ([source](https://github.com/hexchat/hexchat)) `Windows` `macOS` `Linux`
+    url: https://hexchat.github.io
+  - title: gamja
+    description: A simple IRC web client. `Web`
+    url: https://codeberg.org/emersion/gamja
+  - title: Kiwi IRC
+    description: Powerful modern IRC messenger for the web. ([source](https://github.com/kiwiirc/kiwiirc), [demo](https://kiwiirc.com/nextclient/)) `Web`
+    url: https://kiwiirc.com
+  - title: CIRC
+    description: Uses the chrome.sockets APIs to connect directly to IRC servers without needing a proxy. ([source](https://github.com/flackr/circ)) `Chrome`
+    url: https://flackr.github.io/circ/
+  - title: Quassel
+    description: Distributed (clients can attach to and detach from a central core that stays permanently online). ([source](https://github.com/quassel/quassel)) `Linux` `macOS` `Windows`
+    url: https://quassel-irc.org
+  - title: Circe
+    description: For use in Emacs, sane defaults. `Emacs`
+    url: https://github.com/emacs-circe/circe
+  - title: Smuxi
+    description: User-friendly, based on GNOME / GTK+. ([source](https://github.com/meebey/smuxi)) `Linux` `Windows` `macOS`
+    url: https://smuxi.im
+  - title: KvIRC
+    description: Free, portable, based on Qt GUI toolkit. ([source](https://github.com/kvirc/KVIrc)) `Linux` `macOS` `Windows`
+    url: https://www.kvirc.net
+  - title: Konversation
+    description: User-friendly client built on the KDE Platform. ([source](https://github.com/KDE/konversation)) `Linux`
+    url: https://konversation.kde.org
+  - title: sic
+    description: "**S**imple **I**RC **c**lient - a terminal client in less than 250 lines of C. `Linux` `macOS`"
+    url: https://tools.suckless.org/sic/
+  - title: irssi
+    description: Terminal client, multi-protocol friendly for module authors, GPLv2. `Linux` `macOS` `Cygwin` `BSD`
+    url: https://irssi.org
+  - title: Revolution IRC
+    description: Feature-full, actively maintained Android IRC client. `Android`
+    url: https://github.com/MCMrARM/revolution-irc
+  - title: AdiIRC
+    description: Never has a client offered such granular settings for every aspect of the IRC experience. `Windows` `WINE`
+    url: https://adiirc.com
+  - title: IRC for Android™
+    description: Android/Chrome OS client for power users, with ZNC built-ins, notification logic, reliable DCC, keybinds for hardware keyboards, etc. `Android` `ChromeOS`
+    url: https://www.countercultured.net/android/
+  - title: Iridium
+    description: Friendly IRC client built in Vala and GTK, designed for elementary OS. ([source](https://github.com/avojak/iridium)) `Linux`
+    url: https://appcenter.elementary.io/com.github.avojak.iridium/
+  - title: MERK
+    description: Open source, multiple-document interface GUI client with a rich plugin framework supporting 40+ events; plugins created directly inside the app. `Windows` `macOS` `Linux` `Python`
+    url: https://github.com/nutjob-laboratories/merk
+  - title: mIRC
+    description: One of the most popular IRC clients for Windows, with a built-in scripting language. `Windows`
+    url: https://www.mirc.co.uk
+  - title: ObsidianIRC
+    description: Modern WebSocket IRC client with Discord-like UI. ([source](https://github.com/obbyworld/obby)) `Linux` `Windows` `macOS` `Android` `iOS` `Web`
+    url: https://hello.obby.world/
+  - title: XChat
+    description: Precursor to HexChat, multi-platform graphical IRC client. `Windows` `Linux`
+    url: https://xchat.org
+  - title: ircII
+    description: One of the oldest IRC clients, initially released in 1989. `Linux` `macOS`
+    url: http://www.eterna23.net/ircii/
+  - title: BitchX
+    description: Terminal-based client popular on Unix-like systems. ([screenshots](https://bitchx.sourceforge.net/category/screenshots.html)) `Linux` `macOS` `Windows`
+    url: https://bitchx.sourceforge.net/
+  - title: Goguma
+    description: An IRC client for mobile devices, from the creator of soju. ([source](https://codeberg.org/emersion/goguma)) `Android` `Linux`
+    url: https://goguma.im/
+- title: Bouncers
+  description: Useful for disconnecting and reconnecting without losing the chat session.
+  subcategories:
+  - title: Hosted
+    links:
+    - title: IRCCloud
+      description: Group chat for teams, friends, and communities. Stay connected, chat from anywhere, and never miss a message (+client) (£0-£3.50/month).
+      url: https://www.irccloud.com
+    - title: iOS App
+      description: Official. `Objective-C`
+      url: https://github.com/irccloud/ios
+    - title: Android App
+      description: Official. `Java`
+      url: https://github.com/irccloud/android
+    - title: Nimbus
+      description: Standalone client. `macOS` `Objective-C`
+      url: https://github.com/jnordberg/irccloudapp
+  - title: Self-hosted
+    links:
+    - title: Convos
+      description: Always online web IRC client. ([source](https://github.com/convos-chat/convos)) `Perl` `JavaScript` `Web`
+      url: https://convos.chat
+    - title: ZNC
+      description: Most popular. Many different plugins. ([source](https://github.com/znc/znc)) `C++`
+      url: https://wiki.znc.in/ZNC
+    - title: BIP IRC Proxy
+      description: Always online, lightweight and secure Open Source IRC proxying with backlogging. ([source](https://salsa.debian.org/debian/bip)) `C`
+      url: https://packages.debian.org/sid/bip
+    - title: TheLounge
+      description: Responsive, self-hosted & support for multiple users. ([source](https://github.com/thelounge/thelounge), [demo](https://demo.thelounge.chat/)) `JavaScript` `Node.js` `Web`
+      url: https://thelounge.chat
+    - title: WeeChat
+      description: A fast, light and extensible chat client. ([source](https://github.com/weechat/weechat)) `Linux` `macOS`
+      url: https://weechat.org
+    - title: soju
+      description: A user-friendly IRC bouncer. `Go`
+      url: https://codeberg.org/emersion/soju
+    - title: sms-webhook
+      description: A simple webhook to receive SMS messages on IRC. `Go`
+      url: https://github.com/terminaldweller/sms-webhook
+    - title: psyBNC
+      description: Multi-user, permanent IRC bouncer with encryption support. `Linux`
+      url: https://psybnc.org/
+- title: Daemons
+  description: Used for running your own IRC server or network.
+  links:
+  - title: ircd.js
+    description: Server will allow clients to connect, join channels, change topics; basic stuff.
+    url: https://github.com/alexyoung/ircd.js
+  - title: InspIRCd
+    description: Modular, stable, written from scratch. ([source](https://github.com/inspircd/inspircd))
+    url: https://www.inspircd.org
+  - title: miniircd
+    description: Very simple and limited.
+    url: https://github.com/jrosdahl/miniircd
+  - title: ngIRCd
+    description: Portable and lightweight for small or private networks. ([source](https://github.com/ngircd/ngircd))
+    url: https://ngircd.barton.de
+  - title: Ergo
+    description: Modern server that's portable and designed around specifications (bleeding-edge IRCv3 support). ([source](https://github.com/ergochat/ergo))
+    url: https://ergo.chat/
+  - title: UnrealIRCd
+    description: Modular, advanced IRCd serving thousands of networks since 1999. ([source](https://github.com/unrealircd/unrealircd))
+    url: https://www.unrealircd.org
+  - title: RobustIRC
+    description: IRC server without netsplits. ([source](https://github.com/robustirc/robustirc))
+    url: https://robustirc.net
+- title: Services
+  description: Used to provide user accounts and bots like NickServ/ChanServ to your network.
+  links:
+  - title: Atheme
+    description: Designed for large networks with high scalability requirements. ([source](https://github.com/atheme/atheme))
+    url: https://atheme.github.io
+  - title: anope
+    description: Designed for flexibility and ease of use. ([source](https://github.com/anope/anope))
+    url: https://www.anope.org
+- title: Bots
+  description: IRC users which provide services for humans, e.g. integrations or information.
+  links:
+  - title: Eggdrop
+    description: Oldest IRC bot still in active development. Feature rich, uses Tcl scripting. ([source](https://github.com/eggheads/eggdrop)) `C`
+    url: https://www.eggheads.org
+  - title: Sopel
+    description: Tonnes of ready made features, tutorial, fully documented. ([source](https://github.com/sopel-irc/sopel)) `Python`
+    url: https://sopel.chat
+  - title: Limnoria
+    description: Robust, user friendly, developer friendly. `Python`
+    url: https://github.com/ProgVal/Limnoria
+  - title: Twitch Plays
+    description: Takes input from the chat and presses the corresponding key. `Python`
+    url: https://github.com/aidanrwt/twitch-plays
+  - title: Skybot
+    description: Main goals are simplicity and power. `Python`
+    url: https://github.com/rmmh/skybot
+  - title: lazybot
+    description: User-friendly and powerful. `Clojure`
+    url: https://github.com/Raynes/lazybot
+  - title: IRC-BF
+    description: "`Brainfuck`"
+    url: https://gitlab.com/ddevault/bf-irc-bot
+  - title: geordi
+    description: Compiles and runs C++ code snippets. `C++`
+    url: https://github.com/Eelis/geordi
+  - title: CloudBot
+    description: Simple, fast, expandable. `Python`
+    url: https://github.com/TotallyNotRobots/CloudBot
+  - title: yossarian-bot
+    description: Large default plugin set, Cinch-based. `Ruby`
+    url: https://github.com/woodruffw/yossarian-bot
+  - title: helga
+    description: Pluggable chat bot supporting multiple protocols. `Python`
+    url: https://github.com/shaunduncan/helga
+  - title: EveIRC
+    description: Extendable chat/channel/server-management service-providing bot. Using the [Cinch Framework](https://github.com/cinchrb/cinch). `Ruby`
+    url: https://github.com/Inspyre-Technologies/EveIRC
+  - title: BitBot
+    description: Modular, event-driven bot featuring a REST API, individual user settings and much more. ([bitbot.dev](https://bitbot.dev)) `Python`
+    url: https://github.com/bitbot-irc/bitbot
+  - title: Cardinal
+    description: Python Twisted IRC bot with a focus on ease of plugin development. `Python`
+    url: https://github.com/JohnMaguire/Cardinal
+  - title: pyHoneybot
+    description: Python Twisted IRC bot with a focus on ease of plugin development. ([source](https://github.com/pyhoneybot/honeybot)) `Python`
+    url: https://pyhoneybot.github.io/honeybot-store/
+  - title: wayback
+    description: An archiving tool with an IRC interface integrated with various archiving services.
+    url: https://github.com/wabarc/wayback
+  - title: milla
+    description: New generation LLM-powered bot with lua scripting support. `Go`
+    url: https://github.com/terminaldweller/milla
+  - title: MansionNET Bot Suite
+    description: "Collection of self-hostable IRC bots: AI chat assistant, real-time weather, privacy-focused search, YouTube metadata, and AI-powered trivia. `Python`"
+    url: https://github.com/MansionNET
+- title: Encryption
+  description: Plugins and tools for encrypting IRC messages.
+  links:
+  - title: irssi-otr
+    description: Off-the-Record (OTR) messaging plugin for irssi. `C`
+    url: https://github.com/cryptodotis/irssi-otr
+  - title: weechat-otr
+    description: Off-the-Record (OTR) messaging plugin for WeeChat. `Python`
+    url: https://github.com/mmb/weechat-otr
+  - title: FiSH-irssi
+    description: Blowfish encryption in ECB/CBC modes with Diffie-Hellman key exchange for irssi. `C`
+    url: https://github.com/falsovsky/FiSH-irssi
+- title: Frameworks
+  description: Helpful to write bots or integrate IRC with applications.
+  links:
+  - title: node-irc
+    description: "`JavaScript`"
+    url: https://github.com/Throne3d/node-irc
+  - title: goirc
+    description: Event-based, stateful, lacking documentation. `Go`
+    url: https://github.com/fluffle/goirc
+  - title: Hubot IRC Adapter
+    description: The IRC adapter for hubot. `JavaScript`
+    url: https://github.com/nandub/hubot-irc
+  - title: go-ircevent
+    description: Event-based. `Go`
+    url: https://github.com/thoj/go-ircevent
+  - title: slate-irc
+    description: Plugin system, simple api, arbitrary input stream, debug support. `JavaScript`
+    url: https://github.com/slate/slate-irc
+  - title: PircBotX
+    description: Event based IRC Library with a straightforward API (updated fork of [PircBot](https://www.jibble.org/pircbot.php)). `Java`
+    url: https://github.com/pircbotx/pircbotx
+  - title: IRC::Client
+    description: "`Perl6` based extendable IRC client framework."
+    url: https://github.com/lizmat/IRC-Client
+  - title: irccd
+    description: Flexible IRC bot customizable with JavaScript. `C++`
+    url: https://projects.malikania.fr/irccd/index.html
+  subcategories:
+  - title: Bridges
+    description: Sends messages back and forth.
+    links:
+    - title: discord-irc
+      description: Discord ↔ IRC. `JavaScript`
+      url: https://github.com/reactiflux/discord-irc
+    - title: dibridge
+      description: Discord ↔ IRC (with puppets). `Python`
+      url: https://github.com/OpenTTD/dibridge
+    - title: Dis4IRC
+      description: Discord ↔ IRC. `Kotlin`
+      url: https://github.com/zachbr/Dis4IRC
+    - title: slack-irc
+      description: Slack ↔ IRC. `JavaScript`
+      url: https://github.com/ekmartin/slack-irc
+    - title: irc-slack
+      description: Slack ↔ IRC. `Go`
+      url: https://github.com/insomniacslk/irc-slack
+    - title: BitlBee
+      description: XMPP, Jabber, Google Talk, MSN Messenger, Yahoo! Messenger, AIM, ICQ, Twitter API, HipChat ↔ IRC. `C`
+      url: https://www.bitlbee.org/main.php/news.r.html
+    - title: teleirc
+      description: Telegram ↔ IRC. `JavaScript`
+      url: https://github.com/RITlug/teleirc
+    - title: toxirc
+      description: Tox ↔ IRC. `C`
+      url: https://github.com/e0ff/toxirc
+    - title: skyweb2irc
+      description: Skype (webclient API) ↔ IRC. `JavaScript`
+      url: https://github.com/ProgVal/skyweb2irc
+    - title: matterbridge
+      description: IRC ↔ Mattermost ↔ Discord ↔ XMPP ↔ Gitter ↔ Slack ↔ Discord ↔ Telegram ↔ etc. `Go`
+      url: https://github.com/42wim/matterbridge
+    - title: Heisenbridge
+      description: Bouncer-style Matrix IRC bridge. `Python`
+      url: https://github.com/hifi/heisenbridge
+    - title: Appservice-IRC
+      description: Gateway and bridge Matrix ↔ IRC. `JavaScript`
+      url: https://github.com/matrix-org/matrix-appservice-irc
+    - title: matterircd
+      description: Matterbridge ↔ IRC, Slack ↔ IRC, Mastodon ↔ IRC. `Go`
+      url: https://github.com/42wim/matterircd
+- title: Channels
+  description: IRC channels.
+  subcategories:
+  - title: Discovery
+    links:
+    - title: netsplit.de Search
+      description: Searches 563 different networks.
+      url: https://netsplit.de/channels/
+    - title: KiwiIRC Search
+      description: Searches 318 different networks.
+      url: https://kiwiirc.com/search
+  - title: Platforms
+    links:
+    - title: "#Ubuntu"
+      description: "@Libera.Chat - Official Ubuntu support channel. ([rules](https://ubuntu.com/community/docs/ethos/code-of-conduct))"
+      url: https://ubuntu.com/community/docs/support
+- title: Networks
+  description: A collection of IRC servers is known as a network.
+  links:
+  - title: Libera.Chat
+    description: Network mostly focused on free and open source projects, run by former freenode staff.
+    url: https://libera.chat
+  - title: MansionNET
+    description: Privacy-focused community network running UnrealIRCd with Anope services; open to all, no tracking, no ads. (`irc.inthemansion.com:6697`, webchat at `webirc.inthemansion.com`)
+    url: https://inthemansion.com
+  - title: Snoonet
+    description: Community of redditors and subreddits. ([rules](https://snoonet.org/rules/))
+    url: https://snoonet.org
+  - title: OFTC
+    description: Community for free and open source software communities.
+    url: https://oftc.net
+  - title: LibertaCasa
+    description: Privacy endorsing community serving as a safe and open space for the discussion of various topics.
+    url: https://liberta.casa
+- title: Articles
+  description: Articles and blog posts about IRC.
+  links:
+  - title: Please don't use Slack for FOSS projects
+    description: Drew DeVault's Blog.
+    url: https://drewdevault.com/2015/11/01/Please-stop-using-slack.html
+  - title: IRC is dead, long live IRC
+    description: Pingdom.
+    url: https://www.pingdom.com/blog/irc-is-dead-long-live-irc/
+  - title: IRC Has Lost 60% Of Its Users Since 2003, But Life As A Robot Is Just Beginning
+    description: Alex Williams (TechCrunch).
+    url: https://techcrunch.com/2013/01/06/irc-has-lost-60-of-its-users-since-2003-but-life-as-a-robot-is-just-beginning/
+- title: Guides
+  description: How-to's, documentation and books.
+  links:
+  - title: "#irchelp"
+    description: A vast amount of reasonably up-to-date information.
+    url: https://www.irchelp.org
+- title: Protocol
+  description: Information and resources about the IRC protocol itself.
+  links:
+  - title: IRCv3 Working Group
+    description: A group of IRC software authors working to enhance, improve, maintain and standardize the IRC protocol. ([source](https://github.com/ircv3/ircv3.github.io))
+    url: https://ircv3.net
+  - title: Modern IRC Documents
+    description: An attempt to write an update to the original IRC protocol documentation. ([source](https://github.com/ircdocs/modern-irc))
+    url: https://modern.ircdocs.horse
+  - title: IRC Definition Files
+    description: Lists of numerics, modes, ISUPPORT tokens and other protocol details. ([source](https://github.com/ircdocs/irc-defs))
+    url: https://defs.ircdocs.horse
+  - title: grawity's IRC docs
+    description: Collection of misc IRC protocol documentation.
+    url: https://github.com/grawity/irc-docs
+  - title: Protocol Statistics
+    description: Statistics around the server software in use on networks today. ([source](https://github.com/ircdocs/irc-stats))
+    url: https://stats.ircdocs.horse
+  - title: IRC Parser Tests
+    description: A CC0 set of test suites, to ensure IRC message parsers are consistent.
+    url: https://github.com/ircdocs/parser-tests
+- title: Miscellaneous
+  description: Items that belong on the list but defy classification.
+  links:
+  - title: superseriousstats
+    description: Fast and efficient program to create statistics out of various types of chat logs. `PHP` `Web`
+    url: https://github.com/tommyrot/superseriousstats
+  - title: img2irc
+    description: Convert images to halfblock ANSI or IRC, with a bunch of post-processing filters. `Rust`
+    url: https://github.com/waveplate/img2irc

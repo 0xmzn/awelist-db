@@ -1,0 +1,320 @@
+- title: Tools
+  links:
+  - title: Drupal Console
+    description: The Drupal CLI. A tool to generate boilerplate code, interact with and debug Drupal.
+    url: https://drupalconsole.com/
+  - title: DrupalVM
+    description: Drupal VM makes building Drupal development environments quick and easy, and introduces developers to the wonderful world of Drupal development on virtual machines or Docker containers (instead of crufty old MAMP/WAMP-based development).
+    url: https://www.drupalvm.com/
+  - title: Drush
+    description: Drush is a command line shell and Unix scripting interface for Drupal. Drush core ships with lots of useful commands for interacting with code like modules/themes/profiles. Similarly, it runs update.php, executes sql queries and DB migrations, and misc utilities like run cron or clear cache.
+    url: http://www.drush.org/
+  - title: Yo Hedley!
+    description: Scaffold a headless Drupal backend, Angular app client, and Behat tests.
+    url: https://github.com/Gizra/generator-hedley
+  - title: DDEV-Local
+    description: A Docker-based tool to create and manage local development environments. Use for other PHP apps too. Also see the [Get Started Guide](https://www.drud.com/get-started/)
+    url: https://github.com/drud/ddev
+- title: Modules
+  links:
+  - title: Administration menu
+    description: Provides a theme-independent administration interface (aka. navigation, back-end).
+    url: https://www.drupal.org/project/admin_menu
+  - title: Administration views
+    description: Replaces administrative overview/listing pages with actual views for superior usability.
+    url: https://www.drupal.org/project/admin_views
+  - title: Backup and Migrate
+    description: Back up and restore your Drupal MySQL database, code, and files or migrate a site between environments. Backup and Migrate supports gzip, bzip and zip compression as well as automatic scheduled backups.
+    url: https://www.drupal.org/project/backup_migrate
+  - title: Better Exposed Filters
+    description: Back up and restore your Drupal MySQL database, code, and files or migrate a site between environments. Backup and Migrate supports gzip, bzip and zip compression as well as automatic scheduled backups.
+    url: https://www.drupal.org/project/better_exposed_filters
+  - title: "CKEditor - WYSIWYG HTML editor"
+    description: "This module will allow Drupal to replace textarea fields with the CKEditor - a visual HTML editor, usually called a WYSIWYG editor."
+    url: https://www.drupal.org/project/ckeditor
+  - title: Colorbox
+    description: Colorbox is a light-weight customizable lightbox plugin for jQuery. This module allows for integration of Colorbox into Drupal.
+    url: https://www.drupal.org/project/colorbox
+  - title: Context
+    description: Context allows you to manage contextual conditions and reactions for different portions of your site. You can think of each context as representing a "section" of your site.
+    url: https://www.drupal.org/project/context
+  - title: Display Suite
+    description: Display Suite allows you to take full control over how your content is displayed using a drag and drop interface.
+    url: https://www.drupal.org/project/ds
+  - title: RESTful module
+    description: Allows Drupal to be operated via RESTful HTTP requests, using best practices for security, performance, and usability.
+    url: https://www.drupal.org/project/restful
+  - title: Organic groups module
+    description: Enable users to create and manage their own 'groups'.
+    url: https://www.drupal.org/project/og
+  - title: Message
+    description: Enables logging and displaying system events in a number of different use cases.
+    url: https://www.drupal.org/project/message
+  - title: Message Notify
+    description: Forward messages when they are generated.
+    url: https://www.drupal.org/project/message_notify
+  - title: Message Subscribe
+    description: Register to be notified when messages are generated for specific content.
+    url: https://www.drupal.org/project/message_subscribe
+  - title: Module Filter
+    description: The modules list page can become quite big when dealing with a fairly large site or even just a dev site meant for testing new and various modules being considered.
+    url: https://www.drupal.org/project/module_filter
+  - title: Entities Diagram Graph
+    description: Generates a graph of the entities, fields and their relationship of a particular installation of Drupal 7.
+    url: https://www.drupal.org/sandbox/bricel/2654176
+  - title: Owl Carousel
+    description: This module integrates the wonderful Owl Carousel slider built by OwlFonk.
+    url: https://www.drupal.org/project/OwlCarousel
+  - title: csv2sql
+    description: Convert CSV to SQL and create a table in your Drupal installation.
+    url: https://www.drupal.org/project/csv2sql
+  - title: Logs HTTP
+    description: Provides JSON event pushing to Logs via the tag/http endpoint.
+    url: https://www.drupal.org/project/logs_http
+  - title: Features
+    description: Enables the capture and management of features in Drupal. A feature is a collection of Drupal entities which taken together satisfy a certain use-case.
+    url: https://www.drupal.org/project/features
+  - title: Commerce
+    description: Used to build eCommerce websites and applications of all sizes.
+    url: https://www.drupal.org/project/commerce
+  - title: Views
+    description: Allows administrators and site designers to create, manage, and display lists of content.
+    url: https://www.drupal.org/project/views
+  - title: Panels
+    description: Allows a site administrator to create customized layouts for multiple uses.
+    url: https://www.drupal.org/project/panels
+  - title: Panelizer
+    description: Allows a site administrator to create customized layouts for multiple uses.
+    url: https://www.drupal.org/project/panelizer
+  - title: Pathauto
+    description: The Pathauto module automatically generates URL/path aliases for various kinds of content (nodes, taxonomy terms, users) without requiring the user to manually specify the path alias.
+    url: https://www.drupal.org/project/pathauto
+  - title: Ctools
+    description: This suite is primarily a set of APIs and tools to improve the developer experience.
+    url: https://www.drupal.org/project/ctools
+  - title: Search API
+    description: Provides a framework for easily creating searches on any entity known to Drupal, using any kind of search engine.
+    url: https://www.drupal.org/project/search_api
+  - title: Slick
+    description: Slick is a powerful and performant slideshow/carousel solution leveraging Ken Wheeler's Slick carousel. See http://kenwheeler.github.io/slick
+    url: https://www.drupal.org/project/slick
+  - title: Token
+    description: Provides additional tokens not supported by core (most notably fields), as well as a UI for browsing tokens.
+    url: https://www.drupal.org/project/token
+  - title: Ubercart
+    description: Ubercart is the most popular Drupal E-Commerce platform for your website. It implements everything you need to start selling products online.
+    url: https://www.drupal.org/project/ubercart
+  - title: Rules
+    description: The Rules module allows site administrators to define conditionally executed actions based on occurring events (known as reactive or ECA rules).
+    url: https://www.drupal.org/project/rules
+  - title: Entity API
+    description: Extends the entity API of Drupal core in order to provide a unified way to deal with entities and their properties.
+    url: https://www.drupal.org/project/entity
+  - title: Entity cache
+    description: Puts core entities into Drupal's cache API.
+    url: https://www.drupal.org/project/entitycache
+  - title: elFinder file manager
+    description: elFinder is a open source AJAX file manager
+    url: https://www.drupal.org/project/elfinder
+  - title: IMCE
+    description: IMCE is an image/file uploader and browser that supports personal directories and quota.
+    url: https://www.drupal.org/project/imce
+  - title: Date
+    description: Contains both a flexible date/time field type Date field and a Date API that other modules can use.
+    url: https://www.drupal.org/project/date
+  - title: Devel
+    description: Suite of modules containing fun for module developers and themers.
+    url: https://www.drupal.org/project/devel
+  - title: Migrate
+    description: Provides a flexible framework for migrating content into Drupal from other sources.
+    url: https://www.drupal.org/project/migrate
+  - title: Entity validator
+    description: Allows you to define a plugin and set methods to validate the object you'r dealing with.
+    url: https://www.drupal.org/project/entity_validator
+  - title: Webform
+    description: Webform is the module for making forms and surveys in Drupal.
+    url: https://www.drupal.org/project/webform
+  - title: WYSIWYG
+    description: Allows the use of client-side editors to edit content.
+    url: https://www.drupal.org/project/wysiwyg
+- title: Documentation
+  links:
+  - title: Installation Guide
+    description: ""
+    url: https://www.drupal.org/docs/7/install
+  - title: Site Building Guide
+    description: ""
+    url: https://www.drupal.org/documentation/build
+  - title: Administration & Security Guide
+    description: ""
+    url: https://www.drupal.org/docs/7/administering-drupal-7-site
+  - title: Structure Guide
+    description: ""
+    url: https://www.drupal.org/docs/7/nodes-content-types-and-fields
+  - title: Multilingual Guide
+    description: ""
+    url: https://www.drupal.org/docs/7/multilingual
+  - title: Theming Guide
+    description: ""
+    url: https://www.drupal.org/docs/7/theming
+  - title: Mobile Guide
+    description: ""
+    url: https://www.drupal.org/docs/7/mobile
+  - title: API Reference
+    description: ""
+    url: https://api.drupal.org/api/drupal
+  - title: Examples for Developers
+    description: ""
+    url: https://www.drupal.org/project/examples
+  - title: Troubleshooting
+    description: ""
+    url: https://www.drupal.org/troubleshooting
+  - title: The Drupal Cookbook (for beginners)
+    description: ""
+    url: https://www.drupal.org/documentation/customization/tutorials/beginners-cookbook
+- title: Articles
+  links:
+  - title: Let’s Talk about Decoupled Authentication
+    description: ""
+    url: http://www.gizra.com/content/restful-access-token/
+  - title: Creating a Dynamic Email Template in Drupal
+    description: ""
+    url: http://www.gizra.com/content/dynamic-email-template/
+  - title: Getting started with a Core Initiative
+    description: ""
+    url: http://www.gizra.com/content/getting-started-with-drupal-core-initiative/
+  - title: "Drupal 8: Migrate Nodes with Attachments Easily"
+    description: ""
+    url: http://www.gizra.com/content/drupal-8-attachment-migration/
+  - title: Migration Best Practices
+    description: ""
+    url: http://www.gizra.com/content/migration-best-practices/
+  - title: Cross-Site Scripting attack detection
+    description: ""
+    url: http://www.gizra.com/content/xss-attack/
+  - title: simpleTest with Behat for Drupal 8
+    description: ""
+    url: http://www.gizra.com/content/simpletest-behat-drupal-8/
+  - title: Logs, The Easy Way
+    description: ""
+    url: http://www.gizra.com/content/logs-easy-way/
+  - title: Todo app with RESTful backend
+    description: ""
+    url: http://www.gizra.com/content/todo-restful-backend/
+  - title: "Message-subscribe - A New Subscription System"
+    description: ""
+    url: http://www.gizra.com/content/message-subscribe-new-subscription-system/
+  - title: What is Message module, and its new features
+    description: ""
+    url: http://www.gizra.com/content/what-message-module-and-its-new-features/
+  - title: "Message notify - Multilingual email notifications"
+    description: ""
+    url: http://www.gizra.com/content/message-notify-multilingual-email-notifications/
+  - title: "Data Migration - part 1"
+    description: ""
+    url: http://www.gizra.com/content/data-migration-part-1/
+  - title: "Data Migration - part 2"
+    description: ""
+    url: http://www.gizra.com/content/data-migration-part-2/
+  - title: How to install Drupal using Composer
+    description: ""
+    url: http://whaaat.com/installing-drush-9-using-composer
+  - title: Using composer to set up Drupal 8
+    description: ""
+    url: https://www.lullabot.com/articles/goodbye-drush-make-hello-composer
+  - title: Drupal Headless Architecture with Inferno.js [Live Demo]
+    description: ""
+    url: https://snipcart.com/blog/drupal-headless-architecture-tutorial
+- title: Distributions
+  links:
+  - title: Commerce kickstart
+    description: Commerce Kickstart is the quickest way to get up and running with Drupal Commerce.
+    url: https://www.drupal.org/project/commerce_kickstart
+  - title: OpenScholar
+    description: The easiest way to power all of your institution's websites.
+    url: https://www.drupal.org/project/openscholar
+  - title: Open Atrium
+    description: Open Atrium, maintained by Phase2 Technology, is a Drupal distribution that allows you to confidently engage with your colleagues through convenient collaboration.
+    url: https://www.drupal.org/project/openatrium
+  - title: OpenPublic
+    description: For government and public policy organizations, open source only works if it’s built for the security, accessibility, and flexibility requirements of the public sector.
+    url: https://www.drupal.org/project/openpublic
+  - title: OpenPublish
+    description: OpenPublish is a Drupal 7 packaged distribution designed for the online news industry. It is deployed in a variety of media outlets sites including magazines, newspapers, journals, trade publications, broadcast, wire service, multimedia sites and membership publications.
+    url: https://www.drupal.org/project/openpublish
+- title: Books
+  links:
+  - title: "Drupal 7 The Essentials - Johan Falk"
+    description: ""
+    url: https://archive.org/details/Drupal7TheEssentials
+- title: Videos
+  links:
+  - title: "Drupal 8 Basics - LevelUpTuts"
+    description: ""
+    url: https://www.youtube.com/playlist?list=PLLnpHn493BHE9mfp6z5--UowO-6SOzcuI
+  - title: "Drupal 7 Tutorials - LevelUpTuts"
+    description: ""
+    url: https://www.youtube.com/playlist?list=PL15BE2E8313A4E809
+  - title: "Decoupled Drupal: When, Why, and How"
+    description: ""
+    url: https://www.youtube.com/watch?v=bLWa3SbEEa8
+  - title: Building Modern APIs with RESTful
+    description: ""
+    url: https://www.youtube.com/playlist?list=PLZOQ_ZMpYrZv8_c7jd_CkO_93-DnyVFY5
+  - title: "DrupalCon Portland 2013 - Organic Groups \\\\ Message"
+    description: ""
+    url: https://www.youtube.com/watch?v=XglUUroifsg
+  - title: Drupalize Me
+    description: ""
+    url: https://drupalize.me
+- title: Podcasts
+  links:
+  - title: Lullabot Podcast
+    description: ""
+    url: https://www.lullabot.com/podcasts
+  - title: DrupalEasy Podcast
+    description: ""
+    url: https://www.drupaleasy.com/podcast
+  - title: Talking Drupal
+    description: ""
+    url: http://www.talkingdrupal.com
+  - title: Acquia Engage
+    description: ""
+    url: https://dev.acquia.com/learn?type_1=podcast
+- title: Community
+  links:
+  - title: Reddit
+    description: ""
+    url: https://www.reddit.com/r/drupal/
+  - title: Stack Overflow
+    description: ""
+    url: http://stackoverflow.com/questions/tagged/drupal
+  - title: "`@drupal` on Twitter"
+    description: ""
+    url: https://twitter.com/drupal
+  - title: "`#drupal` on Freenode"
+    description: ""
+    url: http://webchat.freenode.net/?channels=drupal
+  - title: "`#drupal-contribute` on Freenode"
+    description: ""
+    url: http://webchat.freenode.net/?channels=drupal-contribute
+  - title: "`#drupal-support` on Freenode"
+    description: ""
+    url: http://webchat.freenode.net/?channels=drupal-support
+  - title: Drupal Israel Meetup Group
+    description: "*(Hebrew)*"
+    url: https://www.meetup.com/Drupal-Israel/
+  - title: Drupal NYC Meetup Group
+    description: ""
+    url: https://www.meetup.com/drupalnyc/
+- title: Tips
+  links:
+  - title: Solr Script
+    description: Handy script to install Apache Solr.
+    url: https://github.com/RoySegall/solr-script
+  - title: Ubuntu development environment setup
+    description: Provides steps for configuring ubuntu so it will be ready for PHP and Drupal development.
+    url: https://github.com/Gizra/KnowledgeBase/wiki/Ubuntu-and-development-environment-setup
+  - title: "MacOS: New Machine configuration"
+    description: Provides files and scripts for configuring MacOS for development.
+    url: https://github.com/Gizra/KnowledgeBase/wiki/MacOS:-New-Machine

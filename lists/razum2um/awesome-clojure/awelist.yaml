@@ -1,0 +1,1053 @@
+- title: Awesome macros usage
+  description: Answers why the lisp shines, killer features in action
+  links:
+  - title: core.async
+    description: transforms AST into CSP programs
+    url: https://github.com/clojure/core.async
+  - title: cloroutine
+    description: suspends and continuations (coroutines)
+    url: https://github.com/leonoel/cloroutine
+  - title: missionary
+    description: a reactive dataflow programming toolkit
+    url: https://github.com/leonoel/missionary
+  - title: photon
+    description: realtime web, like Meteor, but for Clojure(Script)
+    url: https://github.com/venantius/photon
+  - title: metaclj
+    description: staged compilation
+    url: https://github.com/brandonbloom/metaclj
+  - title: meander
+    description: transparent data transformation using datastructure pattermatching
+    url: https://github.com/noprompt/meander
+  - title: proteus
+    description: introduce mutable variables (don't use, just learn how to map your mind into immutable world)
+    url: https://github.com/ztellman/proteus
+- title: Advanced datastructures
+  links:
+  - title: specter
+    description: an elegant API for querying and transforming nested and recursive data
+    url: https://github.com/redplanetlabs/specter
+  - title: meander
+    description: transparent data transformation (defined as pattern-matching)
+    url: https://github.com/noprompt/meander
+  - title: Persistent AVL trees
+    description: persistent sorted maps and sets with log-time rank queries
+    url: https://github.com/clojure/data.avl
+  - title: Finger Tree
+    description: double-list, counted-double-list, counted-sorted-set
+    url: https://github.com/clojure/data.finger-tree
+  - title: Hitchhiker Tree
+    description: create fast, snapshottable, massively scalable databases
+    url: https://github.com/datacrypt-project/hitchhiker-tree
+  - title: Hierarchical set
+    description: ""
+    url: https://github.com/llasram/hier-set
+  - title: Ordered
+    description: ordered sets and maps
+    url: https://github.com/amalloy/ordered
+  - title: Lazy Map
+    description: whose values are only calculated when accessed
+    url: https://github.com/Malabarba/lazy-map-clojure
+  - title: Duratom
+    description: persisted atoms
+    url: https://github.com/jimpil/duratom
+  - title: Durable Queue
+    description: queue persisted on disk
+    url: https://github.com/Factual/durable-queue
+  - title: bifurcan
+    description: "linear map/set/list (stores entries contiguously in memory), ;writtern in java, but test suite (read: usage examples) [in clojure](https://github.com/lacuna/bifurcan/blob/master/test/bifurcan)"
+    url: https://github.com/lacuna/bifurcan
+- title: Web Framework
+  description: Actually don't search rails/django here, but compose them by yourself
+  links:
+  - title: Compojure
+    description: ""
+    url: https://github.com/weavejester/compojure
+  - title: Compojure-api
+    description: ""
+    url: https://github.com/metosin/compojure-api
+  - title: Luminus
+    description: ""
+    url: http://www.luminusweb.net/
+  - title: Duct
+    description: ""
+    url: https://github.com/weavejester/duct
+  - title: Pedestal
+    description: ""
+    url: https://github.com/pedestal/pedestal
+  - title: Datsys
+    description: ""
+    url: https://github.com/metasoarous/datsys
+  - title: yada
+    description: ""
+    url: https://github.com/juxt/yada
+  - title: Hoplon
+    description: ""
+    url: http://hoplon.io/
+  - title: Fulcro
+    description: ""
+    url: https://github.com/fulcrologic/fulcro
+  - title: Coast
+    description: ""
+    url: http://coastonclojure.com/
+  - title: Reitit
+    description: ""
+    url: https://github.com/metosin/reitit
+  - title: Tadam
+    description: ""
+    url: https://www.tadam-framework.dev/
+  - title: Column
+    description: ""
+    url: https://gitlab.com/demonshreder/column
+  - title: Biff
+    description: ""
+    url: https://biffweb.com/
+- title: Dependency injection
+  description: Managed lifecycle of stateful objects
+  links:
+  - title: Component
+    description: ""
+    url: https://github.com/stuartsierra/component
+  - title: System
+    description: ""
+    url: https://github.com/danielsz/system
+  - title: mount
+    description: ""
+    url: https://github.com/tolitius/mount
+  - title: Integrant
+    description: ""
+    url: https://github.com/weavejester/integrant
+  - title: clip
+    description: ""
+    url: https://github.com/juxt/clip
+  - title: piotr-yuxuan/closeable-map
+    description: ""
+    url: https://github.com/piotr-yuxuan/closeable-map
+  - title: darkleaf/di
+    description: ""
+    url: https://github.com/darkleaf/di
+- title: Build Automation and Package management
+  description: Libraries for project build automation and package/dependency management.
+  links:
+  - title: Leiningen
+    description: ""
+    url: https://github.com/technomancy/leiningen
+  - title: Boot
+    description: ""
+    url: https://github.com/boot-clj/boot
+  - title: tools.build
+    description: ""
+    url: https://www.clojure.org/guides/tools_build
+  - title: build.simple
+    description: ""
+    url: https://github.com/gnl/build.simple
+  - title: clojurephant
+    description: (Gradle plugin)
+    url: https://github.com/clojurephant/clojurephant
+  - title: shadow-cljs
+    description: (Clojurescript)
+    url: https://github.com/thheller/shadow-cljs
+- title: Version Control Management
+  description: Code utilities for interacting with VCS software
+  links:
+  - title: clj-jgit
+    description: ""
+    url: https://github.com/clj-jgit/clj-jgit
+- title: Date and Time
+  description: Libraries for working with dates and times.
+  links:
+  - title: clj-time
+    description: ""
+    url: https://github.com/clj-time/clj-time
+  - title: clojure.java-time
+    description: Java 8 Date-Time API
+    url: https://github.com/dm3/clojure.java-time
+  - title: holi
+    description: Calendar operations that are aware of weekends and holidays
+    url: https://github.com/luciolucio/holi
+  - title: timewords
+    description: ""
+    url: https://github.com/tokenmill/timewords
+  - title: tick
+    description: Clojure(Script) library, intended as replacement for clj-time
+    url: https://github.com/juxt/tick
+- title: GUI
+  links:
+  - title: seesaw
+    description: ""
+    url: https://github.com/daveray/seesaw
+  - title: trikl
+    description: ""
+    url: https://github.com/lambdaisland/trikl
+  - title: fx-clj
+    description: ""
+    url: https://github.com/aaronc/fx-clj
+- title: Audio
+  links:
+  - title: Overtone
+    description: ""
+    url: http://overtone.github.io/
+  - title: Alda
+    description: ""
+    url: https://github.com/alda-lang/alda
+- title: HTTP
+  description: Libraries for working with HTTP.
+  links:
+  - title: clj-http
+    description: Apache HttpComponents client wrapper
+    url: https://github.com/dakrone/clj-http
+  - title: http-kit
+    description: Simple, high-performance event-driven HTTP client and server
+    url: https://github.com/http-kit/http-kit
+  - title: ring
+    description: HTTP server abstraction
+    url: https://github.com/ring-clojure/ring
+  - title: kvlt
+    description: Uniform, asychronous client interface for HTTP across JVM / Node / browsers
+    url: https://github.com/nervous-systems/kvlt
+  - title: aleph
+    description: Async client/server based on Netty, with defaults for HTTP, TCP and UDP
+    url: https://github.com/clj-commons/aleph
+  - title: hato
+    description: An HTTP client for Clojure, wrapping JDK 11's HttpClient
+    url: https://github.com/gnarroway/hato
+- title: Database
+  description: Databases and database client libraries
+  links:
+  - title: Datomic
+    description: ""
+    url: http://www.datomic.com/
+  - title: xtdb
+    description: bitemporal database for SQL, Datalog & graph queries
+    url: https://github.com/xtdb/xtdb
+  - title: Datahike
+    description: ""
+    url: https://github.com/replikativ/datahike
+  - title: Datascript
+    description: ""
+    url: https://github.com/tonsky/datascript
+  - title: Datalevin
+    description: ""
+    url: https://github.com/juji-io/datalevin
+  - title: next.jdbc
+    description: ""
+    url: https://github.com/seancorfield/next-jdbc
+  - title: clojure.java.jdbc
+    description: ""
+    url: https://github.com/clojure/java.jdbc
+  - title: clojure.jdbc
+    description: ""
+    url: https://github.com/funcool/clojure.jdbc
+  - title: cravendb
+    description: ""
+    url: https://github.com/robashton/cravendb
+  - title: Monger
+    description: for MongoDB
+    url: http://clojuremongodb.info/
+  - title: Monglorious
+    description: for MongoDB
+    url: https://baumandm.github.io/monglorious/
+  - title: cmql
+    description: for MongoDB
+    url: https://github.com/tkaryadis/cmql-core
+  - title: clj-rethinkdb
+    description: for RethinkDB
+    url: https://github.com/apa512/clj-rethinkdb
+  - title: Revise
+    description: for RethinkDB
+    url: https://github.com/bitemyapp/revise
+  - title: Spandex
+    description: for ElasticSearch
+    url: https://github.com/mpenet/spandex
+  - title: Elastisch
+    description: for ElasticSearch
+    url: http://clojureelasticsearch.info/
+  - title: neocons
+    description: for Neo4j
+    url: http://clojureneo4j.info/
+  - title: Alia
+    description: for Cassandra
+    url: https://github.com/mpenet/alia
+  - title: aerospike-clj
+    description: for Aerospike
+    url: https://github.com/AppsFlyer/aerospike-clj
+- title: Connection pools
+  description: Database connection pools
+  links:
+  - title: hikari-cp
+    description: ""
+    url: https://github.com/tomekw/hikari-cp
+  - title: metabase/connection-pool
+    description: ""
+    url: https://github.com/metabase/connection-pool
+- title: Structural Migrations
+  description: Keeps database and others in sync
+  links:
+  - title: Lobos
+    description: ""
+    url: https://github.com/budu/lobos
+  - title: Ragtime
+    description: ""
+    url: https://github.com/weavejester/ragtime
+  - title: Joplin
+    description: ""
+    url: https://github.com/juxt/joplin
+  - title: Migratus
+    description: ""
+    url: https://github.com/yogthos/migratus
+  - title: Drift
+    description: ""
+    url: https://github.com/macourtney/drift
+- title: Redis
+  links:
+  - title: carmine
+    description: ""
+    url: https://github.com/ptaoussanis/carmine
+  - title: celtuce
+    description: ""
+    url: https://github.com/lerouxrgd/celtuce
+- title: JSON
+  links:
+  - title: cheshire
+    description: ""
+    url: https://github.com/dakrone/cheshire
+  - title: jsonista
+    description: ""
+    url: https://github.com/metosin/jsonista
+- title: Protocol Buffers and gRPC
+  links:
+  - title: pronto
+    description: ""
+    url: https://github.com/AppsFlyer/pronto
+  - title: lein-protodeps
+    description: ""
+    url: https://github.com/AppsFlyer/lein-protodeps
+  - title: protojure
+    description: ""
+    url: https://github.com/metosin/protojure
+- title: ORM and SQL generation
+  description: DSL for SQL generation.
+  links:
+  - title: Walkable
+    description: ""
+    url: https://github.com/walkable-server/walkable
+  - title: Korma
+    description: ""
+    url: https://github.com/korma/Korma
+  - title: Specql
+    description: ""
+    url: https://github.com/tatut/specql/
+  - title: stch-library/sql
+    description: ""
+    url: https://github.com/stch-library/sql
+  - title: sqlingvo
+    description: ""
+    url: https://github.com/r0man/sqlingvo
+  - title: sqlium
+    description: ""
+    url: https://github.com/TheLadders/sqlium/
+  - title: honeysql
+    description: ""
+    url: https://github.com/jkk/honeysql
+  - title: Toucan
+    description: ""
+    url: https://github.com/metabase/toucan
+- title: Security
+  description: Authentication, authorization and other security related libraries.
+  links:
+  - title: Buddy
+    description: ""
+    url: https://github.com/funcool/buddy
+  - title: caesium
+    description: (libsodium bindings)
+    url: https://github.com/lvh/caesium
+  - title: Friend
+    description: ""
+    url: https://github.com/cemerick/friend
+  - title: secrets.clj
+    description: ""
+    url: https://github.com/lk-geimfari/secrets.clj
+  - title: bolt
+    description: ""
+    url: https://github.com/juxt/bolt
+  - title: EACL
+    description: Situated ReBAC authorization library inspired by SpiceDB and backed by Datomic Pro, Datahike, Datalevin or DataScript.
+    url: https://github.com/theronic/eacl
+- title: RESTful API
+  description: Libraries for developing RESTful APIs.
+  links:
+  - title: Liberator
+    description: ""
+    url: http://clojure-liberator.github.io/liberator/
+  - title: Compojure-api
+    description: ""
+    url: https://github.com/metosin/compojure-api
+  - title: Friboo
+    description: ""
+    url: https://github.com/zalando/friboo
+  - title: yada
+    description: ""
+    url: https://github.com/juxt/yada
+  - title: router
+    description: ""
+    url: https://github.com/darkleaf/router
+  - title: reitit
+    description: ""
+    url: https://github.com/metosin/reitit
+- title: GraphQL API
+  description: Libraries for developing GraphQL APIs.
+  links:
+  - title: Lacinia
+    description: ""
+    url: https://lacinia.readthedocs.io/en/latest/
+- title: Emails
+  links:
+  - title: postal
+    description: ""
+    url: https://github.com/drewr/postal
+- title: HTML Manipulation
+  description: Libraries for working with HTML.
+  links:
+  - title: Enlive
+    description: ""
+    url: https://github.com/cgrand/enlive/wiki
+  - title: hiccup
+    description: ""
+    url: https://github.com/weavejester/hiccup
+  - title: clostache
+    description: ""
+    url: https://github.com/fhd/clostache
+  - title: selmer
+    description: ""
+    url: https://github.com/yogthos/Selmer
+- title: Data Validation
+  description: Libraries for validating data.
+  links:
+  - title: Guardrails
+    description: ""
+    url: https://github.com/fulcrologic/guardrails
+  - title: Malli
+    description: ""
+    url: https://github.com/metosin/malli
+  - title: Validateur
+    description: ""
+    url: http://clojurevalidations.info/
+  - title: Prismatic's schema
+    description: ""
+    url: https://github.com/plumatic/schema
+  - title: Bouncer
+    description: ""
+    url: https://github.com/leonardoborges/bouncer
+  - title: clova
+    description: ""
+    url: https://github.com/markwoodhall/clova
+  - title: Orchestra
+    description: ""
+    url: https://github.com/jeaye/orchestra
+  - title: struct
+    description: ""
+    url: https://github.com/funcool/struct
+  - title: domaintypes
+    description: ""
+    url: https://github.com/friemen/domaintypes
+- title: Type System
+  description: Optional type system for Clojure
+  links:
+  - title: core.typed
+    description: ""
+    url: https://github.com/clojure/core.typed
+- title: Pattern Matching
+  links:
+  - title: core.match
+    description: ""
+    url: https://github.com/clojure/core.match
+  - title: defun
+    description: ""
+    url: https://github.com/killme2008/defun
+  - title: cats.match
+    description: ""
+    url: https://github.com/zalando/cats.match
+  - title: Akar
+    description: ""
+    url: https://github.com/missingfaktor/akar
+  - title: Meander
+    description: ""
+    url: https://github.com/noprompt/meander
+  - title: Verbal-Exprejon
+    description: ""
+    url: https://github.com/WeshGuillaume/Verbal-Exprejon
+- title: Async processing
+  links:
+  - title: core.async
+    description: ""
+    url: https://github.com/clojure/core.async/
+  - title: pulsar
+    description: ""
+    url: https://github.com/puniverse/pulsar
+  - title: manifold
+    description: ""
+    url: https://github.com/ztellman/manifold
+  - title: goose
+    description: ""
+    url: https://github.com/nilenso/goose
+- title: Monads
+  links:
+  - title: cats
+    description: ""
+    url: https://github.com/funcool/cats
+  - title: algo.monads
+    description: ""
+    url: https://github.com/clojure/algo.monads
+  - title: Fluokitten
+    description: ""
+    url: https://github.com/uncomplicate/fluokitten
+- title: WebSocket
+  links:
+  - title: Chord
+    description: ""
+    url: https://github.com/jarohen/chord
+  - title: Sente
+    description: ""
+    url: https://github.com/ptaoussanis/sente
+  - title: aleph
+    description: ""
+    url: https://github.com/ztellman/aleph
+- title: Testing
+  links:
+  - title: Expectations
+    description: ""
+    url: https://github.com/clojure-expectations/expectations
+  - title: Midje
+    description: ""
+    url: https://github.com/marick/Midje
+  - title: test-doubles
+    description: ""
+    url: https://github.com/GreenPowerMonitor/test-doubles
+  - title: kaocha
+    description: ""
+    url: https://github.com/lambdaisland/kaocha
+  - title: StateFlow
+    description: ""
+    url: https://github.com/nubank/state-flow
+  - title: Datest
+    description: ""
+    url: https://github.com/amokfa/datest
+- title: Webdriver automation
+  links:
+  - title: Etaoin
+    description: ""
+    url: https://github.com/igrishaev/etaoin
+- title: Code Analysis and Linter
+  links:
+  - title: Slamhound
+    description: ""
+    url: https://github.com/technomancy/slamhound
+  - title: eastwood
+    description: ""
+    url: https://github.com/jonase/eastwood
+  - title: kibit
+    description: ""
+    url: https://github.com/jonase/kibit
+  - title: yagni
+    description: ""
+    url: https://github.com/venantius/yagni
+  - title: lein-bikeshed
+    description: ""
+    url: https://github.com/dakrone/lein-bikeshed
+  - title: spectrum
+    description: ""
+    url: https://github.com/arohner/spectrum
+  - title: cloverage
+    description: ""
+    url: https://github.com/cloverage/cloverage
+  - title: clj-kondo
+    description: ""
+    url: https://github.com/borkdude/clj-kondo
+  - title: splint
+    description: ""
+    url: https://github.com/NoahTheDuke/splint
+- title: Science and Data Analysis
+  description: Libraries, extended REPLs, and other tools for scientific and statistical data anylysis and visualization.
+  links:
+  - title: Incanter
+    description: ""
+    url: https://github.com/incanter/incanter
+  - title: Cascalog
+    description: ""
+    url: http://cascalog.org/
+  - title: Onyx
+    description: ""
+    url: https://github.com/onyx-platform/onyx
+  - title: sparklling
+    description: ""
+    url: https://github.com/gorillalabs/sparkling
+  - title: flambo
+    description: ""
+    url: https://github.com/yieldbot/flambo
+  - title: Neanderthal
+    description: ""
+    url: https://github.com/uncomplicate/neanderthal
+  - title: Streaming Histograms
+    description: ""
+    url: https://github.com/bigmlcom/histogram
+  - title: Gorilla REPL
+    description: ""
+    url: http://gorilla-repl.org/
+  - title: "Bayadera - Bayesian Data Analysis on the GPU"
+    description: ""
+    url: https://github.com/uncomplicate/bayadera
+  - title: ClojureCUDA
+    description: ""
+    url: https://github.com/uncomplicate/clojurecuda
+  - title: "Neanderthal - fast matrix and linear algebra"
+    description: ""
+    url: https://github.com/uncomplicate/neanderthal
+  - title: "ClojureCL - parallel computations with OpenCL"
+    description: ""
+    url: https://github.com/uncomplicate/clojurecl
+  - title: "Loom - graph library for Clojure"
+    description: ""
+    url: https://github.com/aysylu/loom
+- title: Machine Learning
+  links:
+  - title: neanderthal
+    description: fast matrix library
+    url: https://github.com/uncomplicate/neanderthal
+  - title: clojurecuda
+    description: ""
+    url: https://github.com/uncomplicate/clojurecuda
+  - title: clojurecl
+    description: ""
+    url: https://github.com/uncomplicate/clojurecl
+  - title: bayadera
+    description: bayesian data analysis on the GPU
+    url: https://github.com/uncomplicate/bayadera
+  - title: cortex
+    description: ""
+    url: https://github.com/originrose/cortex
+  - title: Flare
+    description: ""
+    url: https://github.com/aria42/flare
+  - title: "MXNet - Clojure API"
+    description: ""
+    url: https://mxnet.apache.org/versions/1.7.0/api/clojure
+  - title: clj-bigml
+    description: ""
+    url: https://github.com/bigmlcom/clj-bigml
+  - title: Deeplearning4j
+    description: ""
+    url: https://github.com/deeplearning4j/deeplearning4j
+  - title: Enclog
+    description: ""
+    url: https://github.com/jimpil/enclog
+  - title: lambda-ml
+    description: ""
+    url: https://github.com/cloudkj/lambda-ml
+  - title: clojure-tensorflow
+    description: ""
+    url: https://github.com/kieranbrowne/clojure-tensorflow
+  - title: dl4clj (deeplearning4j to clojure)
+    description: ""
+    url: https://github.com/yetanalytics/dl4clj
+  - title: Anglican
+    description: ""
+    url: https://probprog.github.io/anglican/
+  - title: clj-ml
+    description: ""
+    url: https://github.com/antoniogarrote/clj-ml
+  - title: Clatern
+    description: ""
+    url: https://github.com/rinuboney/clatern
+  - title: k9
+    description: ""
+    url: https://github.com/gigasquid/k9
+  - title: Statistiker
+    description: ""
+    url: https://github.com/clojurewerkz/statistiker
+  - title: Synaptic
+    description: ""
+    url: https://github.com/japonophile/synaptic
+  - title: Infer
+    description: ""
+    url: https://github.com/aria42/infer
+  - title: clj-synapses
+    description: ""
+    url: https://github.com/mrdimosthenis/clj-synapses
+  - title: scicloj.ml
+    description: ""
+    url: https://github.com/scicloj/scicloj.ml
+  - title: vis
+    description: open-source coding agent written in Clojure; the model writes Python, folds its own context and runs evals on your own tasks
+    url: https://github.com/Blockether/vis
+- title: Computer Vision
+  links:
+  - title: origami
+    description: OpenCV 4 wrapper
+    url: https://github.com/hellonico/origami
+  - title: clj-tesseract
+    description: ""
+    url: https://github.com/antoniogarrote/clj-tesseract
+  - title: vision
+    description: ""
+    url: http://nakkaya.com/vision.html
+- title: Text Processing
+  links:
+  - title: clojure-opennlp
+    description: ""
+    url: https://github.com/dakrone/clojure-opennlp
+  - title: postagga
+    description: ""
+    url: https://github.com/turbopape/postagga
+  - title: beagle
+    description: ""
+    url: https://github.com/tokenmill/beagle
+  - title: lmgrep
+    description: ""
+    url: https://github.com/dainiusjocas/lucene-grep
+- title: Parsing
+  links:
+  - title: Instaparse
+    description: ""
+    url: https://github.com/Engelberg/instaparse
+  - title: kern
+    description: ""
+    url: https://github.com/blancas/kern
+  - title: duckling
+    description: ""
+    url: https://github.com/wit-ai/duckling
+  - title: buran
+    description: RSS/Atom feed consumer and producer
+    url: https://github.com/alekseysotnikov/buran
+- title: Exceptions and Error Handling
+  links:
+  - title: Ex
+    description: ""
+    url: https://github.com/mpenet/ex
+  - title: Perseverance
+    description: ""
+    url: https://github.com/grammarly/perseverance
+  - title: Dire
+    description: ""
+    url: https://github.com/MichaelDrogalis/dire
+- title: Rule-based Programming
+  links:
+  - title: O'Doyle Rules
+    description: ""
+    url: https://github.com/oakes/odoyle-rules
+  - title: Clara Rules
+    description: ""
+    url: https://github.com/cerner/clara-rules
+  - title: Arete
+    description: ""
+    url: https://github.com/yipeeio/arete
+- title: Editor Plugins
+  links:
+  - title: Calva (VSCode)
+    description: ""
+    url: https://github.com/BetterThanTomorrow/calva
+  - title: clojure-lsp (multiple editors)
+    description: ""
+    url: https://github.com/clojure-lsp/clojure-lsp
+  - title: CIDER (Emacs)
+    description: ""
+    url: https://github.com/clojure-emacs/cider
+  - title: smartparens (Emacs)
+    description: ""
+    url: https://github.com/Fuco1/smartparens
+  - title: rainbow-delimiters (Emacs)
+    description: ""
+    url: https://github.com/Fanael/rainbow-delimiters
+  - title: aggressive-indent (Emacs)
+    description: ""
+    url: https://github.com/Malabarba/aggressive-indent-mode
+  - title: Conjure (Neovim)
+    description: ""
+    url: https://github.com/Olical/conjure
+  - title: vim-cljfmt (Vim)
+    description: ""
+    url: https://github.com/venantius/vim-cljfmt
+  - title: vim-eastwood (Vim)
+    description: ""
+    url: https://github.com/venantius/vim-eastwood
+  - title: vim-fireplace (Vim)
+    description: ""
+    url: https://github.com/tpope/vim-fireplace
+  - title: vim-redl (Vim)
+    description: ""
+    url: https://github.com/dgrnbrg/vim-redl
+  - title: vim-leiningen (Vim)
+    description: ""
+    url: https://github.com/tpope/vim-salve
+  - title: rainbow_parentheses.vim (Vim)
+    description: ""
+    url: https://github.com/junegunn/rainbow_parentheses.vim
+  - title: vim-iced (Vim)
+    description: ""
+    url: https://github.com/liquidz/vim-iced
+  - title: Cursive (IntelliJ)
+    description: ""
+    url: https://cursive-ide.com/
+  - title: proto-repl (Atom)
+    description: ""
+    url: https://atom.io/packages/proto-repl
+  - title: Parinfer (multiple editors)
+    description: ""
+    url: http://shaunlebron.github.io/parinfer/
+  - title: Bracket Pair Colorizer (VSCode)
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer
+  - title: clojureVSCode (VSCode)
+    description: ""
+    url: https://github.com/avli/clojureVSCode
+  - title: Notepad++
+    description: modified config files of Lisp
+    url: https://github.com/linpengcheng/ClojureBoxNpp
+- title: Documentation
+  description: Utilities and libraries for (non-LP) code and project documentation
+  links:
+  - title: codox
+    description: ""
+    url: https://github.com/weavejester/codox
+- title: Literate Programming
+  links:
+  - title: marginalia
+    description: ""
+    url: https://github.com/gdeer81/marginalia
+  - title: klipse
+    description: ""
+    url: https://github.com/viebel/klipse
+  - title: blackfog
+    description: ""
+    url: https://github.com/neromous/blackfog.dsl
+- title: Archives and Compression
+  links:
+  - title: swindon (java.util.zip wrapper)
+    description: ""
+    url: https://github.com/AeroNotix/swindon
+- title: Miscellaneous
+  links:
+  - title: potemkin
+    description: reexport vars in another ns / act like a clojure map
+    url: https://github.com/ztellman/potemkin
+  - title: clj-tuple
+    description: ""
+    url: https://github.com/ztellman/clj-tuple
+  - title: slingshot
+    description: ""
+    url: https://github.com/scgilardi/slingshot
+  - title: virgil
+    description: ""
+    url: https://github.com/ztellman/virgil
+  - title: javastar
+    description: ""
+    url: https://github.com/tailrecursion/javastar
+  - title: riddley
+    description: ""
+    url: https://github.com/ztellman/riddley
+  - title: kezban
+    description: ""
+    url: https://github.com/ertugrulcetin/kezban
+  - title: clj-grpc
+    description: ""
+    url: https://github.com/otwieracz/clj-grpc
+- title: Debugging
+  links:
+  - title: flow-storm-debugger
+    description: ""
+    url: https://github.com/flow-storm/flow-storm-debugger
+  - title: playback
+    description: ""
+    url: https://github.com/gnl/playback
+  - title: tools.trace
+    description: ""
+    url: https://github.com/clojure/tools.trace
+  - title: debugger
+    description: ""
+    url: https://github.com/razum2um/clj-debugger
+  - title: debug-repl
+    description: ""
+    url: https://github.com/GeorgeJahad/debug-repl
+  - title: ritz
+    description: ""
+    url: https://github.com/pallet/ritz
+  - title: redl
+    description: ""
+    url: https://github.com/dgrnbrg/redl
+  - title: limit-break
+    description: ""
+    url: https://github.com/technomancy/limit-break
+  - title: spyscope
+    description: ""
+    url: https://github.com/dgrnbrg/spyscope
+  - title: aprint
+    description: ""
+    url: https://github.com/razum2um/aprint
+  - title: packed-printer
+    description: ""
+    url: https://github.com/cgrand/packed-printer
+  - title: pretty
+    description: ""
+    url: https://github.com/AvisoNovate/pretty
+  - title: prone
+    description: ""
+    url: https://github.com/magnars/prone
+  - title: figwheel
+    description: ""
+    url: https://github.com/bhauman/lein-figwheel
+  - title: ultra
+    description: ""
+    url: https://github.com/venantius/ultra
+  - title: mate-clj
+    description: ""
+    url: https://github.com/AppsFlyer/mate-clj
+  - title: scope-capture
+    description: ""
+    url: https://github.com/vvvvalvalval/scope-capture
+- title: CI
+  links:
+  - title: lambdacd
+    description: ""
+    url: https://github.com/flosell/lambdacd
+- title: Project Management
+  links:
+  - title: milestones
+    description: ""
+    url: https://github.com/turbopape/milestones
+- title: Terminal UI
+  links:
+  - title: clojure-lanterna
+    description: ""
+    url: https://github.com/MultiMUD/clojure-lanterna
+  - title: triki
+    description: ""
+    url: https://github.com/lambdaisland/trikl
+  - title: zaffre
+    description: ""
+    url: https://github.com/aaron-santos/zaffre
+  - title: closh
+    description: ""
+    url: https://github.com/dundalek/closh
+  - title: piotr-yuxuan/malli-cli
+    description: ""
+    url: https://github.com/piotr-yuxuan/malli-cli
+- title: Graphviz
+  links:
+  - title: zipper-viz
+    description: ""
+    url: https://github.com/lambdaisland/zipper-viz
+  - title: dorothy
+    description: ""
+    url: https://github.com/daveray/dorothy
+  - title: viz.cljc
+    description: ""
+    url: https://github.com/jebberjeb/viz.cljc
+  - title: fsmviz
+    description: ""
+    url: https://github.com/jebberjeb/fsmviz
+  - title: rhizome
+    description: ""
+    url: https://github.com/ztellman/rhizome
+  - title: re-frame-flow
+    description: Graph based visualization tool for re-frame event chains (ClojureScript)
+    url: https://github.com/ertugrulcetin/re-frame-flow
+- title: Game Development
+  links:
+  - title: jme-clj
+    description: A Clojure 3D Game Engine (Wrapper), Powered by jMonkeyEngine
+    url: https://github.com/ertugrulcetin/jme-clj
+  - title: play-cljc
+    description: A Clojure and ClojureScript game library
+    url: https://github.com/oakes/play-cljc
+- title: Guides
+  links:
+  - title: The Clojure Style Guide
+    description: ""
+    url: https://github.com/bbatsov/clojure-style-guide
+  - title: Clojure Distilled
+    description: ""
+    url: http://yogthos.github.io/ClojureDistilled.html
+  - title: clojure-cookbook
+    description: ""
+    url: https://github.com/clojure-cookbook/clojure-cookbook
+  - title: A Brief Beginner's Guide To Clojure
+    description: ""
+    url: http://www.unexpected-vortices.com/clojure/brief-beginners-guide/index.html
+  - title: Clojure for the Brave and True
+    description: ""
+    url: http://www.braveclojure.com/
+  - title: Clojure from the ground up
+    description: ""
+    url: https://aphyr.com/tags/Clojure-from-the-ground-up
+  - title: Error message catalog
+    description: ""
+    url: https://github.com/yogthos/clojure-error-message-catalog
+  - title: Clojure by Example
+    description: ""
+    url: https://kimh.github.io/clojure-by-example/
+- title: Video tutorials
+  subcategories:
+  - title: YouTube
+    links:
+    - title: Misophistful's channel
+      description: Understand concepts such as list comprehension, threading macros, generative testing, destructuring, core.match and introductions to Light Table, Datomic and Game development with Clojure
+      url: https://www.youtube.com/user/Misophistful/videos
+    - title: Fred Overflow's channel
+      description: Introductions to Functional programming and TDD with Clojure
+      url: https://www.youtube.com/channel/UC9m7D4XKPJqTPCLSBym3BCg/search?query=Clojure
+    - title: Clojure Pills screencast
+      description: Introduction to Clojure one function at a time
+      url: https://www.youtube.com/channel/UCH0CkLvbv6yEyrUnw9qujpQ/videos
+    - title: Clojure Pills screencast
+      description: Fun and beginner friendly content related to the overall clojure ecosystem
+      url: https://www.youtube.com/c/onthecodeagain/videos
+    - title: Data persistance with Postgres, Clojure and JDBC
+      description: ""
+      url: https://www.youtube.com/channel/UCrwwOZ4h2FQhAdTMfjyQfQA/playlists
+    - title: Clojure Tutorials by Timothy Baldridge
+      description: More advanced videos on core.async, transducers, transients, logic programming and a "Function of the day" series.
+      url: https://www.youtube.com/channel/UC6yONKYeoE2P3bsahDtsimg/videos
+- title: Websites
+  links:
+  - title: Clojure
+    description: ""
+    url: http://clojure.org/
+  - title: Clojure Slack
+    description: ""
+    url: http://clojurians.net/
+  - title: clojuredocs
+    description: ""
+    url: http://clojuredocs.org
+  - title: clojure-doc
+    description: ""
+    url: http://clojure-doc.org/
+  - title: The Clojure Toolbox
+    description: ""
+    url: http://www.clojure-toolbox.com/
+  - title: ZEEF/Clojure
+    description: ""
+    url: https://clojure.zeef.com/vlad.bokov
+  - title: Clojure Land
+    description: ""
+    url: https://clojure.land
+- title: Twitter
+  links:
+  - title: oss_clj
+    description: ""
+    url: https://twitter.com/oss_clj
+- title: Exercises
+  links:
+  - title: rich4clojure
+    description: ""
+    url: https://github.com/PEZ/rich4clojure
+  - title: Wonderland Clojure Katas
+    description: ""
+    url: https://github.com/gigasquid/wonderland-clojure-katas
+  - title: Clojure Koans
+    description: ""
+    url: http://clojurekoans.com
+  - title: exercism.io
+    description: ""
+    url: http://exercism.io/languages/clojure
+  - title: Codewars
+    description: ""
+    url: https://www.codewars.com/kata/search/clojure

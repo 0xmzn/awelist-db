@@ -1,0 +1,434 @@
+- title: Software Tools
+  description: Software tools for analyzing embedded/IoT devices and firmware.
+  subcategories:
+  - title: Analysis Frameworks
+    links:
+    - title: EXPLIoT
+      description: Pentest framework like Metasploit but specialized for IoT.
+      url: https://gitlab.com/expliot_framework/expliot
+    - title: "FACT - The Firmware Analysis and Comparison Tool"
+      description: Full-featured static analysis framework including extraction of firmware, analysis utilizing different plug-ins and comparison of different firmware versions.
+      url: https://fkie-cad.github.io/FACT_core/
+    - title: Improving your firmware security analysis process with FACT
+      description: Conference talk about FACT :tv:.
+      url: https://passthesalt.ubicast.tv/videos/improving-your-firmware-security-analysis-process-with-fact/
+    - title: FwAnalyzer
+      description: Analyze security of firmware based on customized rules. Intended as additional step in DevSecOps, similar to CI.
+      url: https://github.com/cruise-automation/fwanalyzer
+    - title: HAL – The Hardware Analyzer
+      description: A comprehensive reverse engineering and manipulation framework for gate-level netlists.
+      url: https://github.com/emsec/hal
+    - title: HomePWN
+      description: Swiss Army Knife for Pentesting of IoT Devices.
+      url: https://github.com/ElevenPaths/HomePWN
+    - title: IoTSecFuzz
+      description: "Framework for automatisation of IoT layers security analysis: hardware, software and communication."
+      url: https://gitlab.com/invuls/iot-projects/iotsecfuzz
+    - title: Killerbee
+      description: Framework for Testing & Auditing ZigBee and IEEE 802.15.4 Networks.
+      url: https://github.com/riverloopsec/killerbee
+    - title: PRET
+      description: Printer Exploitation Toolkit.
+      url: https://github.com/RUB-NDS/PRET
+    - title: Routersploit
+      description: Framework dedicated to exploit embedded devices.
+      url: https://github.com/threat9/routersploit
+  - title: Analysis Tools
+    links:
+    - title: Binwalk
+      description: Searches a binary for "interesting" stuff, as well as extracts arbitrary files.
+      url: https://github.com/ReFirmLabs/binwalk
+    - title: "cwe\\_checker"
+      description: "Finds vulnerable patterns in binary executables - ELF support for x86, ARM, and MIPS, experimental bare-metal support."
+      url: https://github.com/fkie-cad/cwe_checker
+    - title: emba
+      description: Analyze Linux-based firmware of embedded devices.
+      url: https://github.com/e-m-b-a/emba
+    - title: Firmadyne
+      description: Tries to emulate and pentest a firmware.
+      url: https://github.com/firmadyne/firmadyne
+    - title: Firmwalker
+      description: Searches extracted firmware images for interesting files and information.
+      url: https://github.com/craigz28/firmwalker
+    - title: Firmware Slap
+      description: Discovering vulnerabilities in firmware through concolic analysis and function clustering.
+      url: https://github.com/ChrisTheCoolHut/Firmware_Slap
+    - title: Ghidra
+      description: Software Reverse Engineering suite; handles arbitrary binaries, if you provide CPU architecture and endianness of the binary.
+      url: https://ghidra-sre.org/
+    - title: Radare2
+      description: Software Reverse Engineering framework, also handles popular formats and arbitrary binaries, has an extensive command line toolset.
+      url: https://github.com/radare/radare2
+    - title: Trommel
+      description: Searches extracted firmware images for interesting files and information.
+      url: https://github.com/CERTCC/trommel
+  - title: Extraction Tools
+    links:
+    - title: FACT Extractor
+      description: Detects container format automatically and executes the corresponding extraction tool.
+      url: https://github.com/fkie-cad/fact_extractor
+    - title: Firmware Mod Kit
+      description: Extraction tools for several container formats.
+      url: https://github.com/rampageX/firmware-mod-kit/wiki
+    - title: The SRecord package
+      description: Collection of tools for manipulating EPROM files (can convert lots of binary formats).
+      url: http://srecord.sourceforge.net/
+  - title: Support Tools
+    links:
+    - title: JTAGenum
+      description: Add JTAG capabilities to an Arduino.
+      url: https://github.com/cyphunk/JTAGenum
+    - title: OpenOCD
+      description: Free and Open On-Chip Debugging, In-System Programming and Boundary-Scan Testing.
+      url: http://openocd.org/
+  - title: Misc Tools
+    links:
+    - title: Cotopaxi
+      description: Set of tools for security testing of Internet of Things devices using specific network IoT protocols.
+      url: https://github.com/Samsung/cotopaxi
+    - title: dumpflash
+      description: Low-level NAND Flash dump and parsing utility.
+      url: https://github.com/ohjeongwook/dumpflash
+    - title: flashrom
+      description: Tool for detecting, reading, writing, verifying and erasing flash chips.
+      url: https://github.com/flashrom/flashrom
+    - title: Samsung Firmware Magic
+      description: Decrypt Samsung SSD firmware updates.
+      url: https://github.com/chrivers/samsung-firmware-magic
+- title: Hardware Tools
+  links:
+  - title: Bus Blaster
+    description: Detects and interacts with hardware debug ports like [UART](https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter) and [JTAG](https://en.wikipedia.org/wiki/JTAG).
+    url: http://dangerousprototypes.com/docs/Bus_Blaster
+  - title: Bus Pirate
+    description: Detects and interacts with hardware debug ports like UART and JTAG.
+    url: http://dangerousprototypes.com/docs/Bus_Pirate
+  - title: Shikra
+    description: Detects and interacts with hardware debug ports like UART and JTAG. Among other protocols.
+    url: https://int3.cc/products/the-shikra
+  - title: JTAGULATOR
+    description: Detects JTAG Pinouts fast.
+    url: http://www.grandideastudio.com/jtagulator/
+  - title: Saleae
+    description: Easy to use Logic Analyzer that support many protocols :euro:.
+    url: https://www.saleae.com/
+  - title: Ikalogic
+    description: Alternative to Saleae logic analyzers :euro:.
+    url: https://www.ikalogic.com/pages/logic-analyzer-sp-series-sp209
+  - title: HydraBus
+    description: Open source multi-tool hardware similar to the BusPirate but with NFC capabilities.
+    url: https://hydrabus.com/hydrabus-1-0-specifications/
+  - title: ChipWhisperer
+    description: Detects Glitch/Side-channel attacks.
+    url: https://newae.com/chipwhisperer/
+  - title: Glasgow
+    description: Tool for exploring and debugging different digital interfaces.
+    url: https://github.com/GlasgowEmbedded/Glasgow
+  - title: J-Link
+    description: J-Link offers USB powered JTAG debug probes for multiple different CPU cores :euro:.
+    url: https://www.segger.com/products/debug-probes/j-link/models/model-overview/
+  subcategories:
+  - title: Bluetooth BLE Tools
+    links:
+    - title: UberTooth One
+      description: Open source 2.4 GHz wireless development platform suitable for Bluetooth experimentation.
+      url: https://greatscottgadgets.com/ubertoothone/
+    - title: Bluefruit LE Sniffer
+      description: Easy to use Bluetooth Low Energy sniffer.
+      url: https://www.adafruit.com/product/2269
+  - title: ZigBee Tools
+    links:
+    - title: ApiMote
+      description: ZigBee security research hardware for learning about and evaluating the security of IEEE 802.15.4/ZigBee systems. Killerbee compatible.
+      url: http://apimote.com
+    - title: Freakduino
+      description: Low Cost Battery Operated Wireless Arduino Board that can be turned into a IEEE 802.15.4 protocol sniffer.
+      url: https://freaklabsstore.com/index.php?main_page=product_info&cPath=22&products_id=219&zenid=fpmu2kuuk4abjf6aurt3bjnfk4
+  - title: SDR Tools
+    links:
+    - title: RTL-SDR
+      description: Cheapest SDR for beginners. It is a computer based radio scanner for receiving live radio signals frequencies from 500 kHz up to 1.75 GHz.
+      url: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
+    - title: HackRF One
+      description: Software Defined Radio peripheral capable of transmission or reception of radio signals from 1 MHz to 6 GHz (half-duplex).
+      url: https://greatscottgadgets.com/hackrf/
+    - title: YardStick One
+      description: Half-duplex sub-1 GHz wireless transceiver.
+      url: https://greatscottgadgets.com/yardstickone/
+    - title: LimeSDR
+      description: Software Defined Radio peripheral capable of transmission or reception of radio signals from 100 KHz to 3.8 GHz (full-duplex).
+      url: https://www.crowdsupply.com/lime-micro/limesdr
+    - title: BladeRF 2.0
+      description: Software Defined Radio peripheral capable of transmission or reception of radio signals from 47 MHz to 6 GHz (full-duplex).
+      url: https://www.nuand.com/bladerf-2-0-micro/
+    - title: USRP B Series
+      description: Software Defined Radio peripheral capable of transmission or reception of radio signals from 70 MHz to 6 GHz (full-duplex).
+      url: https://www.ettus.com/product-categories/usrp-bus-series/
+  - title: RFID NFC Tools
+    links:
+    - title: Proxmark 3 RDV4
+      description: Powerful general purpose RFID tool. From Low Frequency (125kHz) to High Frequency (13.56MHz) tags.
+      url: https://www.proxmark.com/
+    - title: ChamaleonMini
+      description: Programmable, portable tool for NFC security analysis.
+      url: http://chameleontiny.com/
+    - title: HydraNFC
+      description: Powerful 13.56MHz RFID / NFC platform. Read / write / crack / sniff / emulate.
+      url: https://hydrabus.com/hydranfc-1-0-specifications/
+- title: Books
+  links:
+  - title: Practical IoT Hacking
+    description: 2020, Fotios Chantzis, Evangel Deirme, Ioannis Stais, Paulino Calderon, Beau Woods
+    url: https://www.amazon.com/Fotios-Chantzis-ebook/dp/B085BVVSN6/
+  - title: "The Hardware Hacking Handbook: Breaking Embedded Security with Hardware Attacks"
+    description: 2020, Jasper van Woudenberg, Colin O'Flynn
+    url: https://nostarch.com/hardwarehacking
+  - title: "The Hacker's Hardware Toolkit: The best collection of hardware gadgets for Red Team hackers, Pentesters and security researchers"
+    description: 2019, Yago Hansen
+    url: https://github.com/yadox666/The-Hackers-Hardware-Toolkit/blob/master/TheHackersHardwareToolkit.pdf
+  - title: "The IoT Hacker's Handbook: A Practical Guide to Hacking the Internet of Things"
+    description: 2019, Aditya Gupta
+    url: https://www.apress.com/us/book/9781484242995
+  - title: "Hardware Security: A Hands-on Learning Approach"
+    description: 2018, Mark Swarup Tehranipoor
+    url: https://www.elsevier.com/books/hardware-security/bhunia/978-0-12-812477-2
+  - title: "Pentesting Hardware - A Practical Handbook (DRAFT)"
+    description: 2018, Mark Carney
+    url: https://github.com/unprovable/PentestHardware
+  - title: "Inside Radio: An Attack and Defense Guide"
+    description: 2018, Qing Yang, Lin Huang
+    url: https://link.springer.com/book/10.1007/978-981-10-8447-8
+  - title: IoT Penetration Testing Cookbook
+    description: 2017, Aditya Gupta, Aaron Guzman
+    url: https://www.packtpub.com/networking-and-servers/iot-penetration-testing-cookbook
+  - title: "The Hardware Hacker: Adventures in Making and Breaking Hardware"
+    description: 2017, Andrew Huang
+    url: https://nostarch.com/hardwarehackerpaperback
+  - title: "The Car Hacker's Handbook: A Guide for the Penetration Tester"
+    description: 2016, Craig Smith
+    url: https://nostarch.com/carhacking
+  - title: The Art of PCB Reverse Engineering
+    description: 2015, Keng Tiong Ng
+    url: https://visio-for-engineers.blogspot.com/p/order.html
+  - title: "Abusing the Internet of Things: Blackouts, Freakouts, and Stakeouts"
+    description: 2015, Nitesh Dhanjan
+    url: https://shop.oreilly.com/product/0636920033547.do
+  - title: Hacking Wireless Exposed
+    description: 2015, Joshua Wright , Johnny Cache
+    url: https://www.mhprofessional.com/9780071827638-usa-hacking-exposed-wireless-third-edition-group
+  - title: "Hardware Security: Design, Threats, and Safeguards"
+    description: 2014, Debdeep Mukhopadhyay
+    url: https://www.taylorfrancis.com/books/9780429066900
+  - title: The Firmware Handbook (Embedded Technology)
+    description: 2014, Jack Ganssle
+    url: https://www.elsevier.com/books/the-firmware-handbook/ganssle/978-0-7506-7606-9
+  - title: Hacking the XBOX
+    description: 2013, Andrew Huang
+    url: https://nostarch.com/xboxfree
+- title: Research Papers
+  links:
+  - title: "SAFER: Development and Evaluation of an IoT Device Risk Assessment Framework in a Multinational Organization"
+    description: 2020, Oser et al
+    url: https://dl.acm.org/doi/abs/10.1145/3414173
+  - title: Detecting IoT Devices and How They Put Large Heterogeneous Networks at Security Risk
+    description: 2019, Agarwal et al
+    url: https://www.mdpi.com/1424-8220/19/19/4107
+  - title: "BenchIoT: A Security Benchmark for the Internet of Things"
+    description: 2019, Almakhdhub et al
+    url: https://nebelwelt.net/publications/files/19DSN.pdf
+  - title: "SoK: Security Evaluation of Home-Based IoT Deployments"
+    description: 2019, Alrawi et al
+    url: https://alrawi.github.io/static/papers/alrawi_sok_sp19.pdf
+  - title: Challenges in Designing Exploit Mitigations for Deeply Embedded Systems
+    description: 2019, Abbasi et al
+    url: https://ieeexplore.ieee.org/abstract/document/8806725
+  - title: "PeriScope: An Effective Probing and Fuzzing Framework for the Hardware-OS Boundary"
+    description: 2019, Song et al
+    url: https://www.ndss-symposium.org/wp-content/uploads/2019/02/ndss2019_04A-1_Song_paper.pdf
+  - title: "What You Corrupt Is Not What You Crash: Challenges in Fuzzing Embedded Devices"
+    description: 2018, Muench et al
+    url: http://www.eurecom.fr/en/publication/5417/download/sec-publi-5417.pdf
+  - title: Embedded Device Vulnerability Analysis Case Study Using Trommel
+    description: 2017, O'Meara et al
+    url: https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=509271
+  - title: How to Break Secure Boot on FPGA SoCs through Malicious Hardware
+    description: 2017, Jacob et al
+    url: https://eprint.iacr.org/2017/625.pdf
+  - title: Towards Automated Classification of Firmware Images and Identification of Embedded Devices
+    description: 2017, Costin et al
+    url: http://s3.eurecom.fr/docs/ifip17_costin.pdf
+  - title: Embedded Security Testing with Peripheral Device Caching and Runtime Program State Approximation
+    description: 2016, Kammerstetter et al
+    url: https://www.thinkmind.org/download.php?articleid=securware_2016_2_10_30082
+  - title: Towards Automated Dynamic Analysis for Linux-based Embedded Firmware
+    description: 2016, Chen et al
+    url: https://www.dcddcc.com/docs/2016_paper_firmadyne.pdf
+  - title: "Automated Dynamic Firmware Analysis at Scale: A Case Study on Embedded Web Interfaces"
+    description: 2016, Costin et al
+    url: http://s3.eurecom.fr/docs/asiaccs16_costin.pdf
+  - title: "Firmalice - Automatic Detection of Authentication Bypass Vulnerabilities in Binary Firmware"
+    description: 2015, Shoshitaishvili et al
+    url: https://www.ndss-symposium.org/wp-content/uploads/2017/09/11_1_2.pdf
+  - title: "Embedded Systems Security: Threats, Vulnerabilities, and Attack Taxonomy"
+    description: 2015, Papp et al
+    url: http://www.cse.psu.edu/~pdm12/cse597g-f15/readings/cse597g-embedded_systems.pdf
+  - title: "Avatar: A Framework to Support Dynamic Security Analysis of Embedded Systems' Firmwares"
+    description: 2014, Zaddach et al
+    url: http://www.eurecom.fr/en/publication/4158/download/rs-publi-4158.pdf
+  - title: Analysis of embedded applications by evolutionary fuzzing
+    description: 2014, Alimi et al
+    url: http://ieeexplore.ieee.org/document/6903734/
+  - title: A Large-Scale Analysis of the Security of Embedded Firmwares
+    description: 2014, Costin et al
+    url: http://www.s3.eurecom.fr/docs/usenixsec14_costin.pdf
+  - title: "FIE on Firmware: Finding Vulnerabilities in Embedded Systems using Symbolic Execution"
+    description: 2013, Davidson et al
+    url: https://www.usenix.org/system/files/conference/usenixsecurity13/sec13-paper_davidson.pdf
+- title: Case Studies
+  links:
+  - title: Binary Hardening in IoT products
+    description: ""
+    url: https://cyber-itl.org/2019/08/26/iot-data-writeup.html
+  - title: Cracking Linksys “Encryption”
+    description: ""
+    url: http://www.devttys0.com/2014/02/cracking-linksys-crypto/
+  - title: Deadly Sins Of Development
+    description: Conference talk presenting several real world examples on real bad implementations :tv:.
+    url: https://youtu.be/nXyglaY9N9w
+  - title: Dumping firmware from a device's SPI flash with a buspirate
+    description: ""
+    url: https://www.iotpentest.com/2019/06/dumping-firmware-from-device-using.html
+  - title: Hacking the DSP-W215, Again
+    description: ""
+    url: http://www.devttys0.com/2014/05/hacking-the-dspw215-again/
+  - title: Hacking the PS4
+    description: Introduction to PS4's security.
+    url: https://cturt.github.io/ps4.html
+  - title: IoT Security@CERN
+    description: ""
+    url: https://doi.org/10.5281/zenodo.1035034
+  - title: Multiple vulnerabilities found in the D-link DWR-932B
+    description: ""
+    url: https://pierrekim.github.io/blog/2016-09-28-dlink-dwr-932b-lte-routers-vulnerabilities.html
+  - title: Pwning the Dlink 850L routers and abusing the MyDlink Cloud protocol
+    description: ""
+    url: https://pierrekim.github.io/blog/2017-09-08-dlink-850l-mydlink-cloud-0days-vulnerabilities.html
+  - title: PWN Xerox Printers (...again)
+    description: ""
+    url: https://www.fkie.fraunhofer.de/content/dam/fkie/de/documents/xerox_phaser_6700_white_paper.pdf
+  - title: Reversing Firmware With Radare
+    description: ""
+    url: https://www.bored-nerds.com/reversing/radare/automotive/2019/07/07/reversing-firmware-with-radare.html
+  - title: Reversing the Huawei HG533
+    description: ""
+    url: http://jcjc-dev.com/2016/04/08/reversing-huawei-router-1-find-uart/
+- title: Free Training
+  links:
+  - title: CSAW Embedded Security Challenge 2019
+    description: CSAW 2019 Embedded Security Challenge (ESC).
+    url: https://github.com/TrustworthyComputing/csaw_esc_2019
+  - title: Embedded Security CTF
+    description: "Microcorruption: Embedded Security CTF."
+    url: https://microcorruption.com
+  - title: Hardware Hacking 101
+    description: Workshop @ BSides Munich 2019.
+    url: https://github.com/rdomanski/hardware_hacking/tree/master/my_talks/Hardware_Hacking_101
+  - title: IoTGoat
+    description: IoTGoat is a deliberately insecure firmware based on OpenWrt.
+    url: https://github.com/scriptingxss/IoTGoat
+  - title: Rhme-2015
+    description: First riscure Hack me hardware CTF challenge.
+    url: https://github.com/Riscure/RHme-2015
+  - title: Rhme-2016
+    description: Riscure Hack me 2 is a low level hardware CTF challenge.
+    url: https://github.com/Riscure/Rhme-2016
+  - title: Rhme-2017/2018
+    description: Riscure Hack Me 3 embedded hardware CTF 2017-2018.
+    url: https://github.com/Riscure/Rhme-2017
+- title: Websites
+  links:
+  - title: Hacking Printers Wiki
+    description: All things printer.
+    url: http://hacking-printers.net/wiki/index.php/Main_Page
+  - title: OWASP Embedded Application Security Project
+    description: Development best practices and list of hardware and software tools.
+    url: https://owasp.org/www-project-embedded-application-security/
+  - title: OWASP Internet of Things Project
+    description: IoT common vulnerabilities and attack surfaces.
+    url: https://owasp.org/www-project-internet-of-things/
+  - title: Router Passwords
+    description: Default login credential database sorted by manufacturer.
+    url: https://192-168-1-1ip.mobi/default-router-passwords-list/
+  - title: Siliconpr0n
+    description: A Wiki/Archive of all things IC reversing.
+    url: https://siliconpr0n.org/
+  subcategories:
+  - title: Blogs
+    links:
+    - title: RTL-SDR
+      description: ""
+      url: https://www.rtl-sdr.com/
+    - title: /dev/ttyS0's Embedded Device Hacking
+      description: ""
+      url: http://www.devttys0.com/blog/
+    - title: Exploiteers
+      description: ""
+      url: https://www.exploitee.rs/
+    - title: Hackaday
+      description: ""
+      url: https://hackaday.com
+    - title: jcjc's Hack The World
+      description: ""
+      url: https://jcjc-dev.com/
+    - title: Quarkslab
+      description: ""
+      url: https://blog.quarkslab.com/
+    - title: wrong baud
+      description: ""
+      url: https://wrongbaud.github.io/
+    - title: Firmware Security
+      description: ""
+      url: https://firmwaresecurity.com/
+    - title: PenTestPartners
+      description: ""
+      url: https://www.pentestpartners.com/internet-of-things/
+    - title: Attify
+      description: ""
+      url: https://blog.attify.com/
+    - title: Patayu
+      description: ""
+      url: https://payatu.com/blog
+    - title: "GracefulSecurity - Hardware tag"
+      description: ""
+      url: https://gracefulsecurity.com/category/hardware/
+    - title: "Black Hills - Hardware Hacking tag"
+      description: ""
+      url: https://www.blackhillsinfosec.com/tag/hardware-hacking/
+  - title: Tutorials and Technical Background
+    links:
+    - title: Azeria Lab
+      description: Miscellaneous ARM related Tutorials.
+      url: https://azeria-labs.com/
+    - title: JTAG Explained
+      description: A walkthrough covering UART and JTAG bypassing a protected login shell.
+      url: "https://blog.senr.io/blog/jtag-explained#"
+    - title: Reverse Engineering Serial Ports
+      description: Detailed tutorial about how to spot debug pads on a PCB.
+      url: http://www.devttys0.com/2012/11/reverse-engineering-serial-ports/
+    - title: UART explained
+      description: An in depth explanation of the UART protocol.
+      url: https://www.mikroe.com/blog/uart-serial-communication
+  - title: YouTube Channels
+    links:
+    - title: Flashback Team
+      description: A duo of hackers explaining their step by step approach to finding and exploiting vulnerabilities in embedded devices.
+      url: https://www.youtube.com/c/FlashbackTeam
+    - title: StackSmashing
+      description: Reverse engineering and hardware hacking of embedded devices.
+      url: https://www.youtube.com/c/stacksmashing
+- title: Conferences
+  description: Conferences focused on embedded and/or IoT security.
+  links:
+  - title: Hardwear.io
+    description: ""
+    url: https://hardwear.io/

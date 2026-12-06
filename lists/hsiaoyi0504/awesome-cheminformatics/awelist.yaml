@@ -1,0 +1,361 @@
+- title: Applications
+  description: <a id="app-visualization"></a>
+  subcategories:
+  - title: Visualization
+    links:
+    - title: PyMOL
+      description: Python-enhanced molecular graphics tool.
+      url: https://sourceforge.net/projects/pymol/
+    - title: Jmol
+      description: Browser-based HTML5 viewer and stand-alone Java viewer for chemical structures in 3D.
+      url: http://jmol.sourceforge.net/
+    - title: VMD
+      description: Molecular visualization program for displaying, animating, and analyzing large biomolecular systems using 3-D graphics and built-in scripting.
+      url: http://www.ks.uiuc.edu/Research/vmd/
+    - title: Chimera
+      description: Highly extensible program for interactive molecular visualization and analysis. [Source](https://www.cgl.ucsf.edu/chimera/docs/sourcecode.html) is available.
+      url: https://www.cgl.ucsf.edu/chimera/
+    - title: ChimeraX
+      description: The next-generation molecular visualization program, following UCSF Chimera. Source is available [here](https://www.cgl.ucsf.edu/chimerax/docs/devel/conventions.html).
+      url: https://www.cgl.ucsf.edu/chimerax/
+    - title: DataWarrior
+      description: A program for data Visualization and analysis which combines dynamic graphical views and interactive row filtering with chemical intelligence.
+      url: http://www.openmolecules.org/datawarrior/index.html
+  - title: Command Line Tools
+    links:
+    - title: Open Babel
+      description: Chemical toolbox designed to speak the many languages of chemical data.
+      url: http://openbabel.org/wiki/Main_Page
+    - title: MayaChemTools
+      description: Collection of Perl and Python scripts, modules, and classes that support day-to-day computational discovery needs.
+      url: http://www.mayachemtools.org/index.html
+    - title: Packmol
+      description: Initial configurations for molecular dynamics simulations by packing optimization.
+      url: http://m3g.iqm.unicamp.br/packmol/home.shtml
+    - title: BCL::Commons
+      description: ""
+      url: http://meilerlab.org/index.php/bclcommons/show/b_apps_id/1
+  - title: Docking
+    links:
+    - title: AutoDock Vina
+      description: Molecular docking and virtual screening.
+      url: http://vina.scripps.edu/
+    - title: smina
+      description: Customized [AutoDock Vina](http://vina.scripps.edu/) to better support scoring function development and high-performance energy minimization.
+      url: https://sourceforge.net/projects/smina/
+  - title: Virtual Machine
+    links:
+    - title: myChEMBL
+      description: A version of ChEMBL built using Open Source software (Ubuntu, PostgreSQL, RDKit)
+      url: http://chembl.blogspot.com/2015/07/mychembl-20-has-landed.html
+    - title: 3D e-Chem Virtual Machine
+      description: Virtual machine with all software and sample data to run 3D-e-Chem Knime workflows
+      url: https://github.com/3D-e-Chem/3D-e-Chem-VM
+- title: Libraries
+  description: <a id="lib-general"></a>
+  subcategories:
+  - title: General Purpose
+    links:
+    - title: RDKit
+      description: Collection of cheminformatics and machine-learning software written in C++ and Python.
+      url: http://www.rdkit.org/
+    - title: Indigo
+      description: "Universal molecular toolkit that can be used for molecular fingerprinting, substructure search, and molecular visualization written in C++ package, with Java, C#, and Python wrappers."
+      url: https://github.com/epam/Indigo
+    - title: CDK (Chemistry Development Kit)
+      description: "Algorithms for structural chemo- and bioinformatics, implemented in Java."
+      url: https://sourceforge.net/projects/cdk/
+    - title: ChemmineR
+      description: Cheminformatics package for analyzing drug-like small molecule data in R.
+      url: https://www.bioconductor.org/packages/release/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html
+    - title: ChemPy
+      description: A Python package useful for chemistry (mainly physical/inorganic/analytical chemistry)
+      url: https://github.com/bjodah/chempy
+    - title: MolecularGraph.jl
+      description: A graph-based molecule modeling and chemoinformatics analysis toolkit fully implemented in Julia
+      url: https://github.com/mojaie/MolecularGraph.jl
+    - title: datamol
+      description: "- Molecular Manipulation Made Easy. A light wrapper build on top of RDKit."
+      url: https://github.com/datamol-org/datamol
+    - title: CGRtools
+      description: Toolkit for processing molecules, reactions and condensed graphs of reactions. Can be used for chemical standardization, MCS search, tautomers generation with backward compatibility to RDKit and NetworkX.
+      url: https://github.com/cimm-kzn/CGRtools
+  - title: Format Checking
+    links:
+    - title: ChEMBL_Structure_Pipeline (formerly standardiser)
+      description: Tool designed to provide a simple way of standardising molecules as a prelude to e.g. molecular modelling exercises.
+      url: https://github.com/chembl/ChEMBL_Structure_Pipeline
+    - title: MolVS
+      description: Molecule validation and standardization based on [RDKit](http://www.rdkit.org/).
+      url: https://github.com/mcs07/MolVS
+    - title: rd_filters
+      description: A script to run structural alerts using the RDKit and ChEMBL
+      url: https://github.com/PatWalters/rd_filters
+    - title: pdb-tools
+      description: A swiss army knife for manipulating and editing PDB files.
+      url: https://github.com/haddocking/pdb-tools
+  - title: Visualization
+    links:
+    - title: Kekule.js
+      description: Front-end JavaScript library for providing the ability to represent, draw, edit, compare and search molecule structures on web browsers.
+      url: http://partridgejiang.github.io/Kekule.js/
+    - title: 3Dmol.js
+      description: An object-oriented, webGL based JavaScript library for online molecular visualization.
+      url: https://github.com/3dmol/3Dmol.js
+    - title: JChemPaint
+      description: Chemical 2D structure editor application/applet based on the [Chemistry Development Kit](https://sourceforge.net/projects/cdk/).
+      url: https://github.com/JChemPaint/jchempaint
+    - title: rdeditor
+      description: Simple RDKit molecule editor GUI using PySide.
+      url: https://github.com/EBjerrum/rdeditor
+    - title: nglviewer
+      description: Interactive molecular graphics for Jupyter notebooks.
+      url: http://nglviewer.org/nglview/latest/
+    - title: RDKit.js
+      description: "Official JavaScript distribution of cheminformatics functionality from the RDKit - a C++ library for cheminformatics."
+      url: https://www.npmjs.com/package/@rdkit/rdkit
+  - title: Molecular Descriptors
+    links:
+    - title: mordred
+      description: Molecular descriptor calculator based on [RDKit](http://www.rdkit.org/).
+      url: https://github.com/mordred-descriptor/mordred
+    - title: DescriptaStorus
+      description: Descriptor computation(chemistry) and (optional) storage for machine learning.
+      url: https://github.com/bp-kelley/descriptastorus
+    - title: mol2vec
+      description: Vector representations of molecular substructures.
+      url: https://github.com/samoturk/mol2vec
+    - title: Align-it
+      description: Align molecules according their pharmacophores.
+      url: "http://silicos-it.be.s3-website-eu-west-1.amazonaws.com/software/align-it/1.0.4/align-it.html#alignit-generating-pharmacophore-points"
+    - title: Rcpi
+      description: R/Bioconductor package to generate various descriptors of proteins, compounds and their interactions.
+      url: https://nanx.me/Rcpi/index.html
+  - title: Machine Learning
+    links:
+    - title: DeepChem
+      description: Deep learning library for Chemistry based on Tensorflow
+      url: https://github.com/deepchem/deepchem
+    - title: Chemprop
+      description: Directed message passing neural networks for property prediction of molecules and reactions with uncertainty and interpretation.
+      url: https://github.com/chemprop/chemprop
+    - title: ChemML
+      description: ChemML is a machine learning and informatics program suite for the analysis, mining, and modeling of chemical and materials data. (based on Tensorflow)
+      url: https://github.com/hachmannlab/chemml
+    - title: olorenchemengine
+      description: Molecular property prediction with unified API for diverse models and respresentations, with integrated uncertainty quantification, interpretability, and hyperparameter/architecture tuning.
+      url: https://github.com/Oloren-AI/olorenchemengine
+    - title: OpenChem
+      description: OpenChem is a deep learning toolkit for Computational Chemistry with PyTorch backend.
+      url: https://github.com/Mariewelt/OpenChem
+    - title: DGL-LifeSci
+      description: DGL-LifeSci is a [DGL](https://www.dgl.ai/)-based package for various applications in life science with graph neural network.
+      url: https://github.com/awslabs/dgl-lifesci
+    - title: chainer-chemistry
+      description: A Library for Deep Learning in Biology and Chemistry.
+      url: https://github.com/pfnet-research/chainer-chemistry
+    - title: pytorch-geometric
+      description: A PyTorch library provides implementation of many graph convolution algorithms.
+      url: https://pytorch-geometric.readthedocs.io/en/latest/
+    - title: chemmodlab
+      description: A Cheminformatics Modeling Laboratory for Fitting and Assessing Machine Learning Models in R.
+      url: https://github.com/jrash/ChemModLab
+    - title: Summit
+      description: A python package for optimizing chemical reactions using machine learning (contains 10 algorithms + several benchmarks).
+      url: https://github.com/sustainable-processes/summit
+    - title: synomega
+      description: Retrosynthesis and reaction-prediction toolkit (D-MPNN template classifier + RDKit) with single-step retro/forward prediction, multi-step route planning, a continuous synthesizability score, and multi-component evolution.
+      url: https://github.com/zbc0315/synomega
+  - title: Web APIs
+    links:
+    - title: webchem
+      description: Chemical Information from the Web.
+      url: https://github.com/ropensci/webchem
+    - title: PubChemPy
+      description: Python wrapper for the PubChem PUG REST API.
+      url: http://pubchempy.readthedocs.io
+    - title: ChemSpiPy
+      description: Python wrapper for the ChemSpider API.
+      url: http://chemspipy.readthedocs.org
+    - title: CIRpy
+      description: Python wrapper for the [NCI Chemical Identifier Resolver (CIR)](https://cactus.nci.nih.gov/chemical/structure).
+      url: http://cirpy.readthedocs.org/
+    - title: Beaker
+      description: "[RDKit](http://www.rdkit.org/) and [OSRA](https://cactus.nci.nih.gov/osra/) in the [Bottle](http://bottlepy.org/docs/dev/) on [Tornado](http://www.tornadoweb.org/en/stable/)."
+      url: https://github.com/chembl/chembl_beaker
+    - title: chemminetools
+      description: Open source web framework for small molecule analysis based on Django.
+      url: https://github.com/girke-lab/chemminetools
+    - title: ambit
+      description: offers chemoinformatics functionality via REST web services.
+      url: http://ambit.sourceforge.net/
+  - title: Databases
+    links:
+    - title: razi
+      description: Cheminformatic extension for the SQLAlchemy database.
+      url: https://github.com/rvianello/razi
+    - title: Chemical Translation Service
+      description: Source code of the [Chemical Translation Service](https://cts.fiehnlab.ucdavis.edu/) web service.
+      url: https://bitbucket.org/fiehnlab/fiehnlab-cts/src/master/
+  - title: Docking
+    links:
+    - title: Rosetta
+      description: A comprehensive software suite for modeling macromolecular structures. Used larely for protein-protein docking.
+      url: https://www.rosettacommons.org/docs/latest/Home
+    - title: DOCKSTRING
+      description: Automates and standardizes ligand preparation for AutoDock Vina.
+      url: https://github.com/dockstring/dockstring
+  - title: Molecular Dynamics
+    links:
+    - title: Gromacs
+      description: Molecular dynamics package mainly designed for simulations of proteins, lipids and nucleic acids.
+      url: http://www.gromacs.org/
+    - title: OpenMM
+      description: High performance toolkit for molecular simulation including extensive language bindings for Python, C, C++, and even Fortran.
+      url: http://openmm.org/
+    - title: NAMD
+      description: a parallel molecular dynamics code designed for high-performance simulation of large biomolecular systems.
+      url: https://www.ks.uiuc.edu/Research/namd/
+    - title: MDTraj
+      description: Analysis of molecular dynamics trajectories.
+      url: https://github.com/mdtraj/mdtraj
+    - title: cclib
+      description: Parsers and algorithms for computational chemistry logfiles.
+      url: https://github.com/cclib/cclib
+    - title: ProDy
+      description: A Python package for protein dynamics analysis
+      url: https://github.com/prody/ProDy
+  - title: Others
+    links:
+    - title: eiR
+      description: Accelerated similarity searching of small molecules
+      url: https://github.com/girke-lab/eiR
+    - title: OPSIN
+      description: Open Parser for Systematic IUPAC nomenclature
+      url: https://github.com/dan2097/opsin
+    - title: Cookiecutter for Computational Molecular Sciences
+      description: Python-centric Cookiecutter for Molecular Computational Chemistry Packages by [MolSSL](https://molssi.org/)
+      url: https://github.com/MolSSI/cookiecutter-cms
+    - title: Auto-QChem
+      description: an automated workflow for the generation and storage of DFT calculations for organic molecules.
+      url: https://github.com/PrincetonUniversity/auto-qchem
+    - title: Gypsum-DL
+      description: a program for converting 2D SMILES strings to 3D models.
+      url: https://git.durrantlab.pitt.edu/jdurrant/gypsum_dl
+    - title: RDchiral
+      description: Wrapper for RDKit's RunReactants to improve stereochemistry handling
+      url: https://github.com/connorcoley/rdchiral
+    - title: confgen
+      description: Webapp for generating conformers
+      url: https://github.com/Et9797/confgen-webapp
+- title: Journals
+  links:
+  - title: Journal of Cheminformatics
+    description: ""
+    url: https://jcheminf.biomedcentral.com/
+  - title: Journal of Chemical Information and Modeling (ACS Publications)
+    description: ""
+    url: https://pubs.acs.org/journal/jcisd8
+- title: Resources
+  subcategories:
+  - title: Courses
+    links:
+    - title: Learncheminformatics.com
+      description: "\"Cheminformatics: Navigating the world of chemical data\" courese at Indiana University."
+      url: http://learncheminformatics.com/
+    - title: Python for chemoinformatics
+      description: ""
+      url: https://github.com/Mishima-syk/py4chemoinformatics
+    - title: TeachOpenCADD
+      description: A teaching platform for computer-aided drug design (CADD) using open source packages and data.
+      url: https://github.com/volkamerlab/TeachOpenCADD
+    - title: Cheminformatics OLCC
+      description: Cheminformatics course of the Collaborative Intercollegiate Online Chemistry Course (OLCC) course of University of Arkansas at Little Rock by Robert Belford
+      url: https://chem.libretexts.org/Courses/Intercollegiate_Courses/Cheminformatics_OLCC_(2019)
+    - title: BigChem
+      description: All lectures of [BigChem](http://bigchem.eu/) (A Horizon 2020 MSC ITN EID project, which provides innovative education in large chemical data analysis.)
+      url: http://bigchem.eu/alllectures
+    - title: Molecular modeling course
+      description: by Dr. [Jay Ponder](https://dasher.wustl.edu/), a professor from WashU St.Louis.
+      url: https://dasher.wustl.edu/chem478/
+    - title: Simulation in Chemistry and Biochemistry
+      description: by Dr. [Jay Ponder](https://dasher.wustl.edu/), a professor from WashU St.Louis.
+      url: https://dasher.wustl.edu/chem430/
+  - title: Blogs
+    links:
+    - title: Open Source Molecular Modeling
+      description: Updateable catalog of open source molecular modeling software.
+      url: https://opensourcemolecularmodeling.github.io/README.html
+    - title: PubChem Blog
+      description: News, updates and tutorials about [PubChem](https://pubchem.ncbi.nlm.nih.gov/).
+      url: https://pubchemblog.ncbi.nlm.nih.gov/
+    - title: The ChEMBL-og blog
+      description: Stories and news from Computational Chemical Biology Group at [EMBL-EBI](https://www.ebi.ac.uk/).
+      url: http://chembl.blogspot.tw/
+    - title: ChEMBL blog
+      description: ChEMBL on GitHub.
+      url: http://chembl.github.io/
+    - title: SteinBlog
+      description: Blog of [Christoph Steinbeck](http://www.steinbeck-molecular.de/steinblog/index.php/about/), who is the head of cheminformatics and metabolism at the EMBL-EBI.
+      url: http://www.steinbeck-molecular.de/steinblog/
+    - title: Practical Cheminformatics
+      description: Blog with in-depth examples of practical application of cheminformatics.
+      url: http://practicalcheminformatics.blogspot.com/
+    - title: "So much to do, so little time - Trying to squeeze sense out of chemical data"
+      description: Bolg of [Rajarshi Guha](http://blog.rguha.net/?page_id=8), who is a research scientist at NIH Center for Advancing Translational Science. * Some old blogs [1](https://rguha.wordpress.com/) [2](http://www.rguha.net/index.html).
+      url: http://blog.rguha.net/
+    - title: Noel O'Blog
+      description: Blog of [Noel O'Boyle](https://www.redbrick.dcu.ie/~noel/), who is a Senior Software Engineer at NextMove Software.
+      url: http://baoilleach.blogspot.tw/
+    - title: chem-bla-ics
+      description: Blog of [Egon Willighagen](http://egonw.github.io/), who is an assistant professor at Maastricht University.
+      url: http://chem-bla-ics.blogspot.tw/
+    - title: steeveslab-blog
+      description: Some examples using [RDKit](http://www.rdkit.org/).
+      url: http://asteeves.github.io/
+    - title: Macs in Chemistry
+      description: Provide a resource for chemists using Apple Macintosh computers.
+      url: http://www.macinchem.org/
+    - title: DrugDiscovery.NET
+      description: Blog of [Andreas Bender](http://www.andreasbender.de/), who is a Reader for Molecular Informatics at University of Cambridge.
+      url: http://www.drugdiscovery.net/
+    - title: Is life worth living?
+      description: Some examples for cheminformatics libraries.
+      url: https://iwatobipen.wordpress.com/
+    - title: Cheminformatics 2.0
+      description: Blog of [Alex M. Clark](https://twitter.com/aclarkxyz), a research scientist at Collaborative Drug Discovery.
+      url: https://cheminf20.org/
+    - title: Depth-First
+      description: Blog of [Richard L. Apodaca](https://depth-first.com/about/), a chemist living in La Jolla, California.
+      url: https://depth-first.com/
+    - title: Cheminformania
+      description: Blog of [Ph.D, Esben Jannik Bjerrum](https://www.cheminformania.com/about/esben-jannik-bjerrum/), who is a Principle Scientist and a Machine Learning and AI specialists at AstraZeneca.
+      url: https://www.cheminformania.com
+  - title: Books
+    links:
+    - title: Computational Approaches in Cheminformatics and Bioinformatics
+      description: Include insights from public (NIH), academic, and industrial sources at the same time.
+      url: https://books.google.com/books/about/Computational_Approaches_in_Cheminformat.html?id=bLqV4rYQoYsC
+    - title: Chemoinformatics for Drug Discovery
+      description: Materials about how to use Chemoinformatics strategies to improve drug discovery results.
+      url: https://onlinelibrary.wiley.com/doi/book/10.1002/9781118742785
+    - title: Molecular Descriptors for Chemoinformatics
+      description: More than 3300 descriptors and related terms for chemoinformatic analysis of chemical compound properties.
+      url: https://onlinelibrary.wiley.com/doi/book/10.1002/9783527628766
+- title: See Also
+  links:
+  - title: deeplearning-biology
+    description: Chemoinformatics and drug discovery section in deeplearning-biology repo.
+    url: "https://github.com/hussius/deeplearning-biology#chemoinformatics-and-drug-discovery-"
+  - title: awesome-python-chemistry
+    description: Another list focuses on Python stuff related to Chemistry.
+    url: https://github.com/lmmentel/awesome-python-chemistry
+  - title: awesome-small-molecule-ml
+    description: A list of papers, data sets, and other resources for machine learning for small-molecule drug discovery.
+    url: https://github.com/benb111/awesome-small-molecule-ml
+  - title: awesome-molecular-docking
+    description: A curated list of molecular docking software, datasets, and other closely related resources.
+    url: https://github.com/yangnianzu0515/awesome-molecular-docking
+  - title: MolSSI Molecular Software Database
+    description: ＊[Pages created by Tobias Kind, PhD](https://fiehnlab.ucdavis.edu/staff/kind/metabolomics)
+    url: https://molssi.org/software-search/

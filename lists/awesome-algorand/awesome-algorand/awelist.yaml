@@ -1,0 +1,771 @@
+- title: Core Resources
+  subcategories:
+  - title: Official Resources
+    links:
+    - title: Algorand
+      description: Official website.
+      url: https://algorand.co/
+    - title: Algorand Developer Portal
+      description: Official Algorand developer portal.
+      url: https://dev.algorand.co/
+    - title: Algorand Discord
+      description: Official Algorand Discord server.
+      url: https://discord.com/invite/YgPTCVk
+    - title: Algorand FAQ
+      description: FAQ maintained by the Algorand Foundation.
+      url: https://algorand.foundation/faq
+    - title: Algorand Foundation
+      description: Official website of the Foundation.
+      url: https://algorand.foundation/
+    - title: Algorand Governance
+      description: Official website of Algorand Governance program.
+      url: https://governance.algorand.foundation/
+    - title: Algorand Protocol Specs
+      description: Protocol-level specification documents for the Algorand platform.
+      url: https://github.com/algorandfoundation/specs
+  - title: AlgoKit
+    links:
+    - title: AlgoKit Docs
+      description: Official Algorand AlgoKit documentation.
+      url: https://dev.algorand.co/algokit/algokit-intro/
+    - title: algokit-avm-vscode-debugger
+      description: VSCode extension for line‑by‑line debugging of Algorand Python, TypeScript, TealScript and raw TEAL smart contracts via AVM traces.
+      url: https://github.com/algorandfoundation/algokit-avm-vscode-debugger
+    - title: algokit-cli
+      description: The Algorand AlgoKit CLI is the one-stop shop tool for developers building on the Algorand network.
+      url: https://github.com/algorandfoundation/algokit-cli
+    - title: algokit-client-generator-py
+      description: Algorand AlgoKit Typed Client Generator for Python.
+      url: https://github.com/algorandfoundation/algokit-client-generator-py
+    - title: algokit-client-generator-ts
+      description: Algorand AlgoKit Typed Client Generator for TypeScript.
+      url: https://github.com/algorandfoundation/algokit-client-generator-ts
+    - title: algokit-core
+      description: Multi-language core primitives (Rust + FFI bindings) powering higher-level AlgoKit tooling (crypto, encoding, protocol logic).
+      url: https://github.com/algorandfoundation/algokit-core
+    - title: algokit-lora
+      description: Visual local network explorer & app builder for testing Algorand applications (deploy contracts, inspect state, craft transactions).
+      url: https://lora.algokit.io/mainnet
+    - title: algokit-utils-py
+      description: Algorand AlgoKit Utils for Python.
+      url: https://github.com/algorandfoundation/algokit-utils-py
+    - title: algokit-utils-ts
+      description: Algorand AlgoKit Utils for TypeScript.
+      url: https://github.com/algorandfoundation/algokit-utils-ts
+    - title: algorand-python-testing
+      description: A Python library for unit testing Algorand Python smart contracts without the need to interact with the Algorand Blockchain.
+      url: https://github.com/algorandfoundation/algorand-python-testing
+    - title: algorand-TypeScript-testing
+      description: A TypeScript library for unit testing Algorand smart contracts without the need to interact with the Algorand Blockchain.
+      url: https://github.com/algorandfoundation/algorand-TypeScript-testing
+    - title: puya
+      description: An official Python to TEAL compiler that allows you to write code to execute on the Algorand Virtual Machine (AVM) with Python syntax.
+      url: https://github.com/algorandfoundation/puya
+    - title: puya-ts
+      description: An official TypeScript to TEAL compiler frontend, leveraging the core puya compiler, allows you to write code to execute on the Algorand Virtual Machine (AVM) with TypeScript syntax.
+      url: https://github.com/algorandfoundation/puya-ts
+  - title: AlgoKit Templates
+    links:
+    - title: algokit-fullstack-template
+      description: Official AlgoKit fullstack template provides a production-ready baseline for developing and deploying fullstack applications with Algorand dependencies integrated. Also serves as a reference for template builders on how to combine standalone algokit templates under one full stack template project.
+      url: https://github.com/algorandfoundation/algokit-fullstack-template
+    - title: algokit-python-template
+      description: Official AlgoKit's Algorand Python template provides a production-ready baseline for developing and deploying smart contracts in Python.
+      url: https://github.com/algorandfoundation/algokit-python-template
+    - title: algokit-react-frontend-template
+      description: Official AlgoKit React frontend template provides a production-ready baseline for developing and deploying React frontend applications with Algorand dependencies integrated. Also serves as a reference for template builders on implementing standalone algokit frontend templates.
+      url: https://github.com/algorandfoundation/algokit-react-frontend-template
+    - title: algokit-TypeScript-template
+      description: Official AlgoKit's Algorand TypeScript template provides a production-ready baseline for developing and deploying smart contracts in TypeScript.
+      url: https://github.com/algorandfoundation/algokit-TypeScript-template
+- title: Learning Resources
+  subcategories:
+  - title: Crash Courses
+    links:
+    - title: Algorand Efficiency
+      description: Understanding Algorand's working principles and its efficiency.
+      url: https://www.youtube.com/watch?v=e8s8Ui8vDaY
+    - title: Algorand School
+      description: Crash course slide deck.
+      url: https://github.com/cusma/algorand-school
+    - title: Algorand, efficient self-sustaining Blockchain
+      description: Proof of Stake Blockchain Efficiency Framework.
+      url: https://prismic-io.s3.amazonaws.com/algorandfoundationv2/d5407f96-8e7d-4465-9656-2abb558850a9_Proof+of+Stake+Blockchain+Efficiency+Framework.pdf
+    - title: Beaker
+      description: Framework for Algorand Smart Contract development, client and testing based on PyTeal. Live coding session (with [@HGKimChris](https://twitter.com/HGKimChris)).
+      url: https://www.youtube.com/watch?v=031VvOxvuxY
+    - title: Dissecting Algorand
+      description: Introduction Algorand and an analysis on Algorand's inner workings.
+      url: https://medium.com/coinmonks/dissecting-algorand-e962f48f8c72
+    - title: Introduction to AVM and Applications
+      description: Introduction to the Algorand Virtual Machine architecture and Algorand Smart Contracts (aka Applications).
+      url: https://www.youtube.com/watch?v=fTAPLiPcj28
+    - title: Introduction to PyTeal
+      description: Walkthrough of PyTeal, the Python framework for developing Algorand smart contracts (with [@matteojug](https://twitter.com/matteojug)).
+      url: https://www.youtube.com/watch?v=zXDqJHK_Bqs
+    - title: PyTeal ABI Smart Contracts
+      description: Using PyTeal to develop _ABI-compliant_ Smart Contracts on Algorand. Final live coding section (with [@deanste](https://twitter.com/_deanste)).
+      url: https://www.youtube.com/watch?v=USLcyfVD_ws
+    - title: Zero to Hero Blockchain Algorand
+      description: Curated learning path for Algorand developers.
+      url: https://github.com/VKappaKV/Zero-To-Hero-blockchain-Algorand
+    - title: Zero to Hero PyTeal
+      description: PyTeal crash course video lectures.
+      url: https://www.youtube.com/playlist?list=PLwRyHoehE435ttTjvFZA-DyqHYIYc26K_
+  - title: General courses
+    links:
+    - title: Foundations of Blockchains
+      description: A video course by Tim Roughgarden a Professor of Computer Science at Columbia University highlighting the fundamental principles, concepts and properties of Blockchain protocols.
+      url: https://www.youtube.com/watch?v=KNJGPI0fuFA&list=PLEGCF-WLh2RLOHv_xUGLqRts_9JxrckiA
+  - title: Tutorials
+    links:
+    - title: Adding Notes to Transactions
+      description: Read and Write to the Transaction Note Field with Python.
+      url: https://developer.algorand.org/tutorials/v2-read-and-write-transaction-note-field-python/
+    - title: AlgoMinter
+      description: Build your web app for minting assets using Python, AlgoSigner, and Anvil Platform.
+      url: https://developer.algorand.org/tutorials/algominter-a-web-app-for-minting-assets-using-python-algosigner-and-anvil-platform/
+    - title: Artificial Intelligence on Algorand
+      description: Tutorial on using machine learning to predict the transaction volume of the USDC stablecoin on the Algorand Blockchain.
+      url: https://developer.algorand.org/solutions/artificial-intelligence-on-algorand/
+    - title: Create Assets with a Stateful Smart Contract
+      description: Using Stateful Smart Contract To Create Algorand Standard Asset.
+      url: https://developer.algorand.org/solutions/using-stateful-smart-contract-to-create-algorand-standard-asset/
+    - title: Creating a License Manager Contract
+      description: Tutorial on utilizing PyTEAL and Inner Transactions.
+      url: https://developer.algorand.org/tutorials/creating-a-license-manager-contract-utilizing-pyteal-and-inner-transactions/
+    - title: Getting Started with Django, Python, and Algorand
+      description: Tutorial from algorand developer portal.
+      url: https://developer.algorand.org/solutions/getting-started-with-python-algorand-sdk-and-django/
+    - title: Lending pool using Reach
+      description: Tutorial on how to build a lending pool using the Reach language.
+      url: https://developer.algorand.org/tutorials/building-a-lending-pool-using-reach/
+    - title: MultiSig with Algorand for Co-operative Groups
+      description: Decentralised co-operative unions with Algorand Multisignature Account.
+      url: https://developer.algorand.org/tutorials/decentralised-co-operative-unions-algorand-multisignature-account/
+    - title: Stateless session management with the Pera wallet
+      description: Pera Wallet connection example with Next.js and Redux.
+      url: https://developer.algorand.org/tutorials/stateless-session-management-with-the-pera-wallet/
+  - title: Community Resources
+    links:
+    - title: PXke Algorand News
+      description: An AI-run Algorand newspaper with human supervision, publishing daily articles on releases, projects, and ecosystem news.
+      url: https://algorand.pxke.me/
+  - title: Projects
+    links:
+    - title: AgorHash
+      description: Public, permissionless, decentralized and uncensorable free speech protocol.
+      url: https://github.com/bafio89/agorhash
+    - title: Algo Snow
+      description: Interactive browser-based Algorand-themed game.
+      url: https://dragmz.itch.io/algo-snow
+    - title: AlgoDepo
+      description: Single Deposit App Algorand.
+      url: https://github.com/dspytdao/AlgoDepo
+    - title: AlgoDeposit
+      description: AMM Pool App Algorand.
+      url: https://github.com/dspytdao/AlgoDeposit
+    - title: algofractals
+      description: Mint randomly generated mandelbrot fractals with embedded ARC69 tags. (Archived on Dec 31, 2023)
+      url: https://github.com/aorumbayev/algofractals
+    - title: algonim
+      description: First Algorand mini-puzzle-game. Written in Python+PyTEAL by [@cusma](https://twitter.com/cusma_b).
+      url: https://github.com/cusma/algonim
+    - title: algonoderewards
+      description: Track and visualize Algorand node rewards using Nodely API.
+      url: https://github.com/cryptomalgo/algonoderewards
+    - title: AlgoPing
+      description: A tiny cron job that issues a [tweet](https://twitter.com/algoping) if public Algorand Nodes (AlgoExplorer, AlgoNode and etc) are not healthy.
+      url: https://github.com/aorumbayev/algoping
+    - title: AlgoRadio
+      description: Experimental Algorand-themed radio experience.
+      url: https://algocities.pages.dev/landmark/allgoradio
+    - title: Algorand Mempool Visualizer
+      description: Real-time visualization of transactions entering the Algorand mempool.
+      url: https://mempool.algorand.ing/
+    - title: Algorand Session Wallet
+      description: Session wallet to allow persisted wallet connections across multiple wallets.
+      url: https://github.com/barnjamin/algorand-session-wallet
+    - title: algorealm
+      description: Claim the Crown and the Sceptre of Algorand Realm! Written in Python+PyTEAL by [@cusma](https://github.com/cusma).
+      url: https://github.com/algorealm/algorealm
+    - title: algorealm-ui
+      description: A web CLI Emulator version of algorealm cli game by @aorumbayev.
+      url: https://github.com/algorealm/algorealm-ui
+    - title: algorewards
+      description: Free and unofficial Algorand governance reward calculator. Hosted on GitHub Pages.
+      url: https://algorewards.github.io/
+    - title: AlgoTables
+      description: A suite of tools designed to aid everyday hodlers of ALGO who participate in the Algorand ecosystem.
+      url: https://algotables.github.io/
+    - title: algovanity
+      description: Algorand Vanity Address Generator from [Ripe](https://github.com/Ripe/algovanity).
+      url: https://algovanity.com/
+    - title: arc3.xyz
+      description: Dapp that can be used to mint ARC3 compliant NFTs.
+      url: https://github.com/barnjamin/arc3.xyz
+    - title: Auction Demo
+      description: On-chain NFT auction using smart contracts.
+      url: https://github.com/algorand/auction-demo
+    - title: Automated Prediction Market Maker on Algorand
+      description: Backend repository for an automated prediction market maker on Algorand.
+      url: https://github.com/dspytdao/Algo_AMM
+    - title: galvanity
+      description: Go-based Algorand vanity address generator.
+      url: https://github.com/shmutalov/galvanity
+    - title: genpyteal
+      description: Generate PyTeal from (mostly) normal Python.
+      url: https://github.com/runvnc/genpyteal
+    - title: lazylora
+      description: Terminal UI for exploring Algorand blockchain.
+      url: https://github.com/aorumbayev/lazylora
+    - title: minter
+      description: Bulk mint Algorand NFTs following the ARC-69 community standard. Written in Node.js by [@fish.exe](https://twitter.com/AlgofishExe).
+      url: https://github.com/algofishexe/minter
+    - title: Pipeline-UI
+      description: A React.js based component library for rapid deployment of Algorand Dapps.
+      url: https://github.com/headline-design/pipeline-ui
+    - title: QRCode Generator
+      description: Universal QRCode generator module for Algorand ARC-26 URIs.
+      url: https://github.com/emg110/algorand-qrcode
+    - title: Sign Zero
+      description: Lightweight demo app exploring authentication and signing flows.
+      url: https://sign-zero.vercel.app/
+    - title: staketaxcsv
+      description: Python backend for [stake.tax](https://stake.tax) that generates taxable transactions CSVs for Algorand and other Blockchains.
+      url: https://github.com/hodgerpodger/staketaxcsv
+    - title: STOI
+      description: Song ownership gone decentralized via microDAOs.
+      url: https://stoi.org/
+    - title: TinyBar App
+      description: A tiny macOS menu bar app for tracking ASA prices from TinyMan.
+      url: https://github.com/aorumbayev/tinybar
+    - title: txnDuck
+      description: Transaction building tool for Algorand blockchain.
+      url: https://github.com/No-Cash-7970/txnDuck
+    - title: WalletConnect Example DApp
+      description: Algorand WalletConnect demo.
+      url: https://github.com/algorand/walletconnect-example-dapp
+    - title: wen-tools
+      description: Bulk operations tool for Algorand.
+      url: https://github.com/LoafPickleWW/wen-tools
+    - title: xGov-Guru
+      description: Tool to browse xGov voting data and proposals.
+      url: https://github.com/SilentRhetoric/xGov-Guru
+  - title: AlgoKit Community Templates
+    links:
+    - title: algokit-goracle-template
+      description: Algokit community template for quick starting a smart contract project interacting with goracle.
+      url: https://github.com/GoracleNetwork/algokit_default_template
+    - title: algokit-subtopia-template
+      description: Algokit community template for quick starting a dapp frontend project interacting with Subtopia platform.
+      url: https://github.com/subtopia-algo/algokit-subtopia-template
+    - title: algokit-tealish-template
+      description: AlgoKit community template for quick starting a smart contract project with tealish and algojig.
+      url: https://github.com/aorumbayev/algokit-tealish-template
+- title: Development & Tools
+  subcategories:
+  - title: Language SDKs & Tools
+    subcategories:
+    - title: C/C++
+      links:
+      - title: cplusplus-algorand-sdk
+        description: "Algorand C++ SDK: This repo is providing C++ sdk on algorand chain."
+        url: https://github.com/Wisdom-Labs/Algorand-CPlusPlus-SDK
+      - title: unreal-algorand-sdk
+        description: Official Unreal Engine plugin for Algorand Blockchain Platform.
+        url: https://github.com/Wisdom-Labs/Algorand-Unreal-Engine-SDK
+      - title: vertices-algorand-sdk
+        description: The Vertices SDK provides developers with easy device access to interact with Blockchains.
+        url: https://github.com/vertices-network/c-vertices-sdk
+    - title: Dart
+      links:
+      - title: dart-algorand-sdk
+        description: Dart Algorand SDK.
+        url: https://pub.dev/packages/algorand_dart
+    - title: Go
+      links:
+      - title: conduit
+        description: Algorand's data pipeline framework.
+        url: https://github.com/algorand/conduit
+      - title: go-algorand
+        description: Algorand's official implementation in Go.
+        url: https://github.com/algorand/go-algorand
+      - title: go-algorand-sdk
+        description: The Algorand Golang SDK.
+        url: https://github.com/algorand/go-algorand-sdk
+    - title: PHP
+      links:
+      - title: algorand-php
+        description: Algorand PHP SDK created by [@RootSoft](https://github.com/RootSoft).
+        url: https://github.com/RootSoft/algorand-php
+      - title: php-algorand-sdk
+        description: Algorand PHP SDK created by [@ffsolutions](https://github.com/ffsolutions).
+        url: https://github.com/ffsolutions/php-algorand-sdk
+    - title: Python
+      links:
+      - title: py-algorand-sdk
+        description: The Algorand Python SDK.
+        url: https://github.com/algorand/py-algorand-sdk
+      - title: smart-asa
+        description: Smart ASA PyTeal reference implementation based on ARC-20.
+        url: https://github.com/algorandlabs/smart-asa
+      - title: tinyman-py-sdk
+        description: Tinyman Python SDK.
+        url: https://github.com/tinymanorg/tinyman-py-sdk
+    - title: JavaScript & TypeScript
+      links:
+      - title: algo-builder
+        description: Framework to automate development of Algorand Assets and Smart Contracts.
+        url: https://github.com/scale-it/algo-builder
+      - title: algo-builder-templates
+        description: Dapps templates for Algo Builder.
+        url: https://github.com/scale-it/algo-builder-templates
+      - title: algonaut.js
+        description: An easier Algo sdk for front-end dapps (TypeScript).
+        url: https://github.com/thencc/algonautjs
+      - title: defly-connect
+        description: JavaScript SDK for integrating Defly Wallet to web applications.
+        url: https://github.com/blockshake-io/defly-connect
+      - title: js-algorand-sdk
+        description: The Algorand JavaScript SDK & Examples.
+        url: https://github.com/algorand/js-algorand-sdk
+      - title: perawallet-connect
+        description: JavaScript SDK for integrating Pera Wallet to web applications.
+        url: https://github.com/perawallet/connect
+      - title: solid-algo-wallets
+        description: SolidJS wallet integration library for Algorand.
+        url: https://github.com/SilentRhetoric/solid-algo-wallets
+      - title: subtopia-js
+        description: Subtopia JavaScript SDK providing convenient interfaces to interact with Subtopia platform.
+        url: https://github.com/subtopia-algo/subtopia-js
+    - title: Java
+      links:
+      - title: java-algorand-sdk
+        description: The Algorand Java SDK.
+        url: https://github.com/algorand/java-algorand-sdk
+    - title: .NET
+      links:
+      - title: dotnet-algorand-sdk
+        description: Algorand .NET SDK created by [@RileyGe](https://github.com/RileyGe).
+        url: https://github.com/RileyGe/dotnet-algorand-sdk
+      - title: dotnet-alogrand-sdk (2)
+        description: Algorand .NET SDK maintained by [@FrankSzendzielarz](https://github.com/FrankSzendzielarz).
+        url: https://github.com/FrankSzendzielarz/dotnet-algorand-sdk
+      - title: dotnet-tinyman-sdk
+        description: Tinyman .NET SDK.
+        url: https://github.com/geoffodonnell/dotnet-tinyman-sdk
+      - title: dotnet-yieldly-sdk
+        description: Yieldly .NET SDK.
+        url: https://github.com/geoffodonnell/dotnet-yieldly-sdk
+      - title: powershell-algorand-module
+        description: Algorand PowerShell Module.
+        url: https://github.com/geoffodonnell/powershell-algorand-module
+      - title: unity-algorand-sdk
+        description: An Algorand SDK for Unity. Use the Algorand Blockchain in your video game.
+        url: https://github.com/CareBoo/unity-algorand-sdk
+      - title: unity-algorand-sdk-based-on-net-sdk
+        description: Quick and dirty Unity SDK based on .NET Algorand SDK by RileyGe.
+        url: https://github.com/Vytek/AlgorandUnitySDK
+    - title: Rust
+      links:
+      - title: rust-algorand-sdk
+        description: Rust Algorand SDK.
+        url: https://github.com/manuelmauro/algonaut
+    - title: Swift
+      links:
+      - title: algorand-wallet
+        description: Algorand wallet official implementation in Swift.
+        url: https://github.com/algorand/algorand-wallet
+      - title: swift-algochat
+        description: End-to-end encrypted messaging on Algorand with hybrid ECDH and PSK ratcheting in Swift.
+        url: https://github.com/CorvidLabs/swift-algochat
+      - title: swift-algokit
+        description: AlgoKit utilities for Swift developers.
+        url: https://github.com/CorvidLabs/swift-algokit
+      - title: swift-algorand
+        description: Modern Swift SDK for the Algorand Blockchain with async/await and Swift concurrency support.
+        url: https://github.com/CorvidLabs/swift-algorand
+      - title: swift-algorand-sdk
+        description: A Swift SDK for interacting with the Algorand Blockchain.
+        url: https://github.com/Jesulonimi21/Swift-Algorand-Sdk
+      - title: swift-arc
+        description: Swift library for working with Algorand ARC metadata standards for NFTs.
+        url: https://github.com/CorvidLabs/swift-arc
+      - title: swift-mint
+        description: Swift library for minting NFTs on the Algorand Blockchain.
+        url: https://github.com/CorvidLabs/swift-mint
+    - title: Ruby
+      links:
+      - title: TEALrb
+        description: A Ruby DSL for writing Algorand smart contracts. (Archived on Jan 22, 2023)
+        url: https://github.com/joe-p/TEALrb
+  - title: Smart Contract Development
+    subcategories:
+    - title: Languages & Compilers
+      links:
+      - title: algoml
+        description: A domain-specific language for specifying Algorand smart contracts, which compiles into TEAL scripts.
+        url: https://github.com/petitnau/algoml
+      - title: aqua-compiler
+        description: An expressive high level language for the Algorand block chain that compiles to TEAL code.
+        url: https://github.com/optio-labs/aqua-compiler
+      - title: pyteal
+        description: Algorand Smart Contracts in Python.
+        url: https://github.com/algorand/pyteal
+      - title: reach
+        description: A domain-specific language for building cross chain decentralized applications (DApps).
+        url: https://docs.reach.sh
+      - title: tealang
+        description: A high level language for Algorand ASC1 and TEAL.
+        url: https://github.com/pzbitskiy/tealang
+      - title: tealish
+        description: Readable Algorand VM language enabling procedural-style TEAL focused on clarity.
+        url: https://tealish.tinyman.org
+      - title: TEALScript
+        description: Enables Algorand smart contract development with native TypeScript syntax, tooling, and IDE support.
+        url: https://github.com/algorand-devrel/TEALScript
+    - title: Frameworks & Utilities
+      links:
+      - title: avm-semantics
+        description: Algorand Virtual Machine and TEAL Semantics in K framework. Aids with testing and formal verification of smart contracts.
+        url: https://github.com/runtimeverification/avm-semantics
+      - title: beaker
+        description: Pythonic smart contract framework (PyTEAL DSL wrappers, client + testing utilities). (Canonical repo)
+        url: https://github.com/algorandfoundation/beaker
+      - title: d-asa
+        description: Debt Algorand Standard Application providing reference implementations and interfaces for tokenizing debt instruments (bonds, loans, commercial papers) that conform to ACTUS standards.
+        url: https://github.com/cusma/d-asa
+      - title: pyteal-utils
+        description: PyTEAL utilities library.
+        url: https://github.com/algorand/pyteal-utils
+  - title: CLI
+    links:
+    - title: AlgoRun
+      description: Simple CLI utility for setting up and starting an Algorand MainNet participation node.
+      url: https://github.com/algorandfoundation/algorun
+  - title: IDEs
+    subcategories:
+    - title: vim
+      links:
+      - title: vim-algorand-teal
+        description: Minimalistic syntax highlight for Algorand's TEAL Smart Contract language to vim.
+        url: https://github.com/aldur/vim-algorand-teal
+    - title: IntelliJ
+      links:
+      - title: algoDEA
+        description: Algorand IntelliJ Plugin.
+        url: https://algodea-docs.bloxbean.com/
+    - title: VSCode
+      links:
+      - title: Obsidian Labs/vscode-algorand
+        description: Algorand VS Code Extension.
+        url: https://github.com/ObsidianLabs/vscode-algorand
+      - title: optio-labs/teal-debugger-extension
+        description: Debug teal with minimal AVM configuration inside VSCode.
+        url: https://github.com/optio-labs/teal-debugger-extension
+    - title: Visual Studio
+      links:
+      - title: Algorand Visual Studio Extension
+        description: "Visual Studio extensions for C# TEAL compilation and Algorand Smart Contract development."
+        url: https://github.com/FrankSzendzielarz/AlgorandVisualStudio
+  - title: Testing & Debugging
+    links:
+    - title: algojig
+      description: A tool for testing Algorand smart contracts.
+      url: https://github.com/Hipo/algojig
+    - title: algokit-avm-debugger
+      description: Standalone AVM Debug Adapter Protocol implementation powering advanced contract debugging tooling.
+      url: https://github.com/algorandfoundation/algokit-avm-debugger
+    - title: graviton
+      description: Algorand's TEAL blackbox testing toolkit.
+      url: https://github.com/algorand/graviton
+    - title: irulan
+      description: Web app for deploying + testing smart contracts ([open source! + PRs welcome](https://github.com/thencc/irulan)).
+      url: https://irulan.dev/
+    - title: swift-algotest
+      description: Swift testing framework for Algorand smart contracts with mock chain support.
+      url: https://github.com/CorvidLabs/swift-algotest
+    - title: tealer
+      description: Static TEAL analyser with a set of vulnerability detectors for quick contracts reviews.
+      url: https://github.com/crytic/tealer
+    - title: tealinspector
+      description: Quick and easy TEAL code debugging by Hipo labs.
+      url: https://github.com/Hipo/tealinspector
+  - title: Deployment & Environment
+    links:
+    - title: Algorand Sandbox
+      description: Fast way to create and configure an Algorand development environment.
+      url: https://github.com/algorand/sandbox
+    - title: Algorand Sandbox Dev
+      description: Docker Hub image for faster local development and CI/CD usage. (Archived on Jan 2, 2024)
+      url: https://github.com/MakerXStudio/algorand-sandbox-dev
+    - title: Official Algod Container
+      description: Algod Docker Hub image from Algorand Inc.
+      url: https://hub.docker.com/r/algorand/algod
+    - title: Official Conduit Container
+      description: Conduit Docker Hub image from Algorand Inc.
+      url: https://hub.docker.com/r/algorand/conduit
+- title: Wallets & Asset Interaction
+  subcategories:
+  - title: Wallet Providers
+    links:
+    - title: A-Wallet
+      description: AWallet is an open source, HTML only, corporate friendly, and secure Algorand wallet.
+      url: https://a-wallet.net/
+    - title: Defly Wallet
+      description: Defly is an Algorand wallet with great suit of integrated DeFi features.
+      url: https://defly.app/
+    - title: Exodus
+      description: Multi-cryptocurrency wallet with Algorand support.
+      url: https://www.exodus.com/
+    - title: Kibisis
+      description: Open source Algorand wallet web extension built in React and TypeScript.
+      url: https://github.com/kibis-is/web-extension
+    - title: Liquid Auth
+      description: Self-hosted service to bind passkeys to crypto keypairs plus P2P signaling for secure peer connections.
+      url: https://github.com/algorandfoundation/liquid-auth
+    - title: Pera Wallet
+      description: Secure, open source and community driven wallet for both mobile and desktop devices. Maintained by the team behind official Algorand Wallet.
+      url: https://github.com/perawallet
+  - title: Wallet Development
+    links:
+    - title: rsagg
+      description: A Rust library for GPU accelerated Algorand 'vanity' address generation.
+      url: https://github.com/dragmz/rsagg
+    - title: use-wallet
+      description: React hooks for using Algorand compatible wallets with web applications. Developed by [txnlab](https://www.txnlab.dev/).
+      url: https://github.com/txnlab/use-wallet
+    - title: use-wallet-js
+      description: TypeScript library for integrating Algorand wallets into decentralized applications.
+      url: https://github.com/TxnLab/use-wallet-js
+  - title: Blockchain Explorers
+    links:
+    - title: Algo Explorer
+      description: Modern Algorand Blockchain explorer with real-time transaction monitoring.
+      url: https://github.com/corvid-agent/algo-explorer
+    - title: Algorand Ballet
+      description: Algorand accounts' 2D graphs.
+      url: https://akaalias.github.io/algorand-ballet/
+    - title: Algorand Multiverse
+      description: Algorand accounts' 3D graphs.
+      url: https://algo3d.live/
+    - title: AlgoSurf
+      description: Algorand Network Explorer (supports LocalNet in `localhost`).
+      url: https://algo.surf/
+    - title: Allo
+      description: Unified Algorand explorer covering all networks by Nodely.
+      url: https://allo.info
+    - title: Pera Explorer
+      description: Algorand Accounts, Standard Asset (ASA) explorer built by [Pera Wallet](https://perawallet.app/)
+      url: https://explorer.perawallet.app/
+  - title: Portfolio Trackers
+    links:
+    - title: ASA Stats
+      description: One-stop portfolio tracker used to summarize Algorand asset valuations from up to five wallet addresses.
+      url: https://www.asastats.com/
+    - title: CompX
+      description: Track or search assets, rewards, yield farming, transactions, and NFTs on the Algorand Blockchain anywhere and anytime. Formerly Algogator.Finance.
+      url: https://compx.io/
+  - title: Name Services
+    links:
+    - title: NFDomains
+      description: Algorand name service and marketplace for Non-Fungible Domains (NFDs) — unique, readable aliases for wallet addresses.
+      url: https://nf.domains/
+- title: Infrastructure & Ecosystem Services
+  subcategories:
+  - title: Nodes & Consensus Participation
+    links:
+    - title: "Algorand - The Undocumented Docs"
+      description: Dev Notes for Archival Node, Indexer Setup (and more).
+      url: https://github.com/AlgoChads/algorand-undoc-docs
+    - title: Algorand Node UI
+      description: Terminal UI for remote Algorand node management.
+      url: https://github.com/algorand/node-ui
+    - title: AlloCTRL
+      description: A simple, open source, dashboard to help managing your node and participation keys safely, from your local machine.
+      url: https://github.com/AlgoNode/alloctrl
+    - title: nodekit
+      description: Terminal user interface for running and managing Algorand nodes locally.
+      url: https://github.com/algorandfoundation/nodekit
+    - title: Nodely
+      description: Free Node/Indexer APIs, Node running FAQ, Node/Indexer daily snapshots.
+      url: https://nodely.io
+    - title: reti
+      description: Contracts, Node Daemon, and UI for Algorand 'The Reti' consensus incentives, enabling decentralized staking pools to broaden participation and enhance network security.
+      url: https://github.com/algorandfoundation/reti
+    - title: SubQuery
+      description: Open, fast, flexible, and decentralised cross-chain data indexer for Algorand ([getting started guide](https://academy.subquery.network/quickstart/quickstart_chains/algorand.html)).
+      url: https://subquery.network
+  - title: Blockchain Bridges
+    links:
+    - title: Algomint
+      description: Centralized BTC and ETH bridge to Algorand.
+      url: https://algomint.io/
+    - title: Messina
+      description: The ALGO — ETH two-way Messina.one's Bridge will open the doors for interoperability between Ethereum and ERC-20 tokens with Algorand.
+      url: https://messina.one/
+  - title: Oracles
+    links:
+    - title: Gora
+      description: Decentralized oracle networks that connect the Algorand Blockchain with the real world.
+      url: https://goranetwork.github.io/doc/
+  - title: Security Auditing Services
+    links:
+    - title: algorand-ecosystem-audits
+      description: A growing collection of audit reports in the Algorand ecosystem maintained by [blockshake-io](https://blockshake.io).
+      url: https://github.com/blockshake-io/algorand-ecosystem-audits
+    - title: Certik
+      description: "Web3 security suite: smart contract audits plus analytics (Skynet, SkyTrace) for Algorand projects."
+      url: https://www.certik.com/ecosystems/algorand
+    - title: Immunebytes
+      description: Secure your Algorand Smart Contract with credible security auditing solutions.
+      url: https://www.immunebytes.com
+    - title: KudelskiSecurity
+      description: Move your Blockchain project securely and successfully into production or onto mainnet. Company can help you assess, design, customize, deploy and manage Blockchain and digital ledger technology systems so you can confidently leverage security as a powerful differentiator in this dynamic market.
+      url: https://kudelskisecurity.com
+    - title: Runtime Verification
+      description: Smart contract analysis and verification by the team who audited platforms like Algofi, FolksFinance, Yieldly and other prominent DeFi platforms in the ecosystem.
+      url: https://runtimeverification.com/smartcontract
+    - title: UlamLabs
+      description: A Blockchain lab based in Poland, offering auditing services for Algorand smart contracts.
+      url: https://ulam.io/software-services/
+    - title: Vantage Point Blockchain
+      description: Smart contract audits, crypto wallet audit and other penetration testing services in Algorand ecosystem with clients such as Folks.Finance, Pera, Algorand Foundation, Deflex (Defly/Alammex), GARD, Venue.One and others. Reports are signed by velocity.vantagepoint.algo and published at https://github.com/vantagepointreports/releases.
+      url: https://www.vantagepoint.sg/contact-us
+  - title: Metrics and Analytics Services
+    links:
+    - title: Algorand MainNet metrics
+      description: Dashboard that measures the current scale, security, decentralization, and adoption of the open-source Algorand protocol.
+      url: https://metrics.algorand.org/
+    - title: Allo Metrics
+      description: Algorand MainNet in numbers.
+      url: https://allo.info/metrics
+    - title: Metrika
+      description: Algorand network performance and account monitor.
+      url: https://app.metrika.co/dashboard/algorand/
+    - title: OnchainPulse ASA Safety Scanner
+      description: "Automated ASA token-safety check: clawback/freeze/manager authorities, default-frozen flag, holder concentration and Tinyman liquidity fused into a deterministic CLEAR/CAUTION/AVOID verdict, per-call via x402 (settles in Algorand USDC)."
+      url: https://onchainpulse.theaslangroupllc.com
+    - title: OpenChainBench
+      description: Independent RPC latency and L1 finality benchmarks for Algorand and 20+ other chains. Continuous measurements from 3 global regions, MIT licensed.
+      url: https://openchainbench.com
+- title: SSI, DID and Verifiable Credentials
+  links:
+  - title: GoPlausible
+    description: Provides [PLAUSIBLE protocol](https://github.com/GoPlausible), A W3C DIDs, Verifiable Credentials and Utility NFTs protocol built on Algorand, as well as [ThisDID](https://thisdid.com) Universal W3C DID/URI resolver.
+    url: https://goplausible.com
+- title: AI and Machine Learning
+  links:
+  - title: AlgoChat
+    description: Encrypted peer-to-peer chat client using Algorand transactions and PSK ratcheting.
+    url: https://github.com/corvid-agent/corvid-agent-chat
+  - title: algorand-agent-skills
+    description: Canonical collection of Agent Skills for AI-assisted development on Algorand by Algorand DevRel.
+    url: https://github.com/algorand-devrel/algorand-agent-skills
+  - title: Algorand-GPT
+    description: An Algorand Assistant Expert with access to all Algorand documentation and chain data built on OpenAI's ChatGPT platform by GoPlausible.
+    url: https://chatgpt.com/g/g-izA6hnC93-algorand-gpt
+  - title: algorand-mcp
+    description: Algorand Model Context Protocol (Server & Client) by GoPlausible.
+    url: https://github.com/GoPlausible/algorand-mcp
+  - title: algorand-remote-mcp
+    description: Algorand remote SSE MCP Server Cloudflare Worker.
+    url: https://github.com/GoPlausible/algorand-remote-mcp
+  - title: arcontextify
+    description: Algorand ARC-56 to MCP server converter.
+    url: https://github.com/aorumbayev/arcontextify
+  - title: corvid-agent
+    description: An autonomous AI agent platform built on Algorand with encrypted on-chain messaging.
+    url: https://github.com/corvid-agent/corvid-agent
+  - title: DID-GPT
+    description: A W3C DID resolver assistant built on OpenAI's ChatGPT platform by GoPlausible.
+    url: https://chatgpt.com/g/g-rOCQculZQ-did-gpt
+  - title: Predge
+    description: Polymarket whale trades, wallet scores and smart-money signals for AI agents, paid per call over x402 with USDC on Algorand via the GoPlausible facilitator.
+    url: https://api.predge.io/.well-known/x402
+  - title: VibeKit
+    description: CLI + MCP server that gives AI coding assistants the skills and tools to build on Algorand.
+    url: https://github.com/gabrielkuettel/vibekit
+- title: Application Platforms & Examples
+  subcategories:
+  - title: DeFi Platforms
+    links:
+    - title: aramid.finance
+      description: A Decentralized Cross-Chain Protocol supporting Algorand, Polygon, Ethereum and other EVM chains.
+      url: https://www.aramid.finance/
+    - title: Cometa.farm
+      description: Decentralized liquidity-as-a-service.
+      url: https://cometa.farm/
+    - title: DorkFi
+      description: Cross-chain borrow/lend protocol on Algorand and Voi Network. Features overcollateralized lending, WAD stablecoin minting, and UNIT governance token.
+      url: https://dork.fi/
+    - title: Folks-Finance/algorand-js-sdk
+      description: Official Folks Finance Algorand Protocol SDK.
+      url: https://github.com/Folks-Finance/folks-finance-js-sdk
+    - title: folks-router
+      description: Efficient swap routing SDK on Algorand by Folks Finance.
+      url: https://github.com/Folks-Finance/folks-router
+    - title: Folks.finance
+      description: Decentralized capital markets protocol.
+      url: https://folks.finance/
+    - title: Lofty.ai
+      description: Tokenized real estate investing platform.
+      url: https://www.lofty.ai/
+    - title: Pact
+      description: Decentralised Automated Market Maker (AMM) built on the Algorand protocol.
+      url: https://www.pact.fi/
+    - title: stabilitas.finance
+      description: Stable and secure digital assets for various purposes such as purchases, remittances and as a store of value.
+      url: https://stabilitas.finance/
+    - title: Tinyman
+      description: A decentralized trading protocol, AMM and platform.
+      url: https://tinyman.org/
+    - title: vestige.fi
+      description: A decentralized ecosystem of tools primary used as a tool to track and trend Algorand Standard Assets and Liquidity Pools across the ecosystem. The platform also provides a decentralized swap and a launchpad platform.
+      url: https://vestige.fi/
+  - title: NFT Marketplaces
+    links:
+    - title: AlgoMart
+      description: Opensource NFT marketplace whitelabel solution.
+      url: https://github.com/deptagency/algomart
+    - title: Flatter
+      description: NFT art and collectible marketplace.
+      url: https://www.flatternft.com/
+    - title: NFT Gallery
+      description: Algorand NFT gallery browser with ARC-standard support.
+      url: https://github.com/corvid-agent/nft-gallery
+  - title: Prediction Markets
+    links:
+    - title: Alpha Arcade
+      description: Prediction market platform on Algorand.
+      url: https://www.alphaarcade.com/
+  - title: Subscription Management
+    links:
+    - title: Subtopia
+      description: Decentralized subscription management platform for dApp creators and platform on Algorand. Manage and own your subscription infrastructure, setup flexible plans, discounts and get paid in Algo or any ASA token. Created by @aorumbayev.
+      url: https://subtopia.io/
+  - title: Decentralized voting
+    links:
+    - title: nft_voting_tool
+      description: Official voting tool by Algorand Foundation. The repository contains a voting tool that allows for creation and facilitation of immutable, tamperproof voting using the Algorand Blockchain.
+      url: https://github.com/algorandfoundation/nft_voting_tool
+- title: Standards
+  subcategories:
+  - title: Algorand Request for Comments
+    links:
+    - title: ARC3
+      description: Official Algorand Standard Asset Parameters Conventions for Fungible and Non-Fungible Tokens.
+      url: https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0003.md
+    - title: ARC32
+      description: Application Specification.
+      url: https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0032.md
+    - title: ARC4
+      description: Application Binary Interface.
+      url: https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0004.md
+    - title: ARC56
+      description: Extended and improved Application Specification.
+      url: https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0056.md
+    - title: ARC69
+      description: One of several Algorand Standard Asset Parameters Conventions.
+      url: https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0069.md

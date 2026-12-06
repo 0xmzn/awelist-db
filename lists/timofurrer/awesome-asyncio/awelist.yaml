@@ -1,0 +1,273 @@
+- title: Web Frameworks
+  description: Libraries to build web applications.
+  links:
+  - title: FastAPI
+    description: A very high performance Python 3.6+ API framework based on type hints. Powered by Starlette and Pydantic.
+    url: https://github.com/tiangolo/fastapi
+  - title: Django
+    description: An established, high-level Python web framework with a huge community and ecosystem.
+    url: https://www.djangoproject.com/
+  - title: Starlette
+    description: A lightweight ASGI framework/toolkit for building high performance services.
+    url: https://github.com/encode/starlette
+  - title: aiohttp
+    description: Http client/server for asyncio (PEP-3156).
+    url: https://github.com/KeepSafe/aiohttp
+  - title: sanic
+    description: Python 3.5+ web server that's written to go fast.
+    url: https://github.com/channelcat/sanic
+  - title: Quart
+    description: An asyncio web microframework with the same API as Flask.
+    url: https://github.com/pallets/quart
+  - title: autobahn
+    description: WebSocket and WAMP supporting asyncio and Twisted, for clients and servers.
+    url: https://github.com/crossbario/autobahn-python
+  - title: websockets
+    description: A library for building WebSocket servers and clients in Python with a focus on correctness and simplicity.
+    url: https://github.com/aaugustin/websockets/
+  - title: Tornado
+    description: Performant web framework and asynchronous networking library.
+    url: http://www.tornadoweb.org/en/stable/
+  - title: uvicorn
+    description: The lightning-fast ASGI server.
+    url: https://github.com/encode/uvicorn
+- title: Message Queues
+  description: Libraries to implement applications using message queues.
+  links:
+  - title: aioamqp
+    description: AMQP implementation using asyncio.
+    url: https://github.com/Polyconseil/aioamqp
+  - title: pyzmq
+    description: Python bindings for ZeroMQ.
+    url: https://github.com/zeromq/pyzmq
+  - title: aiozmq
+    description: Alternative Asyncio integration with ZeroMQ.
+    url: https://github.com/aio-libs/aiozmq
+  - title: crossbar
+    description: Crossbar.io is a networking platform for distributed and microservice applications.
+    url: https://github.com/crossbario/crossbar
+  - title: asyncio-nats
+    description: Client for the NATS messaging system.
+    url: https://github.com/nats-io/asyncio-nats
+  - title: aiokafka
+    description: Client for Apache Kafka.
+    url: https://github.com/aio-libs/aiokafka
+- title: Database Drivers
+  description: Libraries to connect to databases.
+  links:
+  - title: asyncpg
+    description: Fast PostgreSQL Database Client Library for Python/asyncio.
+    url: https://github.com/MagicStack/asyncpg
+  - title: asyncpgsa
+    description: Asyncpg with sqlalchemy core support.
+    url: https://github.com/CanopyTax/asyncpgsa
+  - title: aiopg
+    description: Library for accessing a PostgreSQL database.
+    url: https://github.com/aio-libs/aiopg/
+  - title: aiomysql
+    description: Library for accessing a MySQL database
+    url: https://github.com/aio-libs/aiomysql
+  - title: aioodbc
+    description: Library for accessing a ODBC databases.
+    url: https://github.com/aio-libs/aioodbc
+  - title: pymongo
+    description: The Official MongoDB Python driver, offering both synchronous and asynchronous APIs.
+    url: https://github.com/mongodb/mongo-python-driver
+  - title: redis-py
+    description: Redis Python Client (which includes [aioreadis](https://github.com/aio-libs/aioredis) now).
+    url: https://github.com/redis/redis-py
+  - title: aiocouchdb
+    description: CouchDB client built on top of aiohttp (asyncio).
+    url: https://github.com/aio-libs/aiocouchdb
+  - title: aioinflux
+    description: InfluxDB client built on top of aiohttp.
+    url: https://github.com/plugaai/aioinflux
+  - title: aioes
+    description: Asyncio compatible driver for elasticsearch.
+    url: https://github.com/aio-libs/aioes
+  - title: peewee-async
+    description: ORM implementation based on [peewee](https://github.com/coleifer/peewee) and aiopg.
+    url: https://github.com/05bit/peewee-async
+  - title: GINO
+    description: is a lightweight asynchronous Python ORM based on [SQLAlchemy](https://www.sqlalchemy.org/) core, with [asyncpg](https://github.com/MagicStack/asyncpg) dialect.
+    url: https://github.com/fantix/gino
+  - title: Tortoise ORM
+    description: native multi-backend ORM with Django-like API and easy relations management.
+    url: https://github.com/tortoise/tortoise-orm
+  - title: Databases
+    description: Async database access for SQLAlchemy core, with support for PostgreSQL, MySQL, and SQLite.
+    url: https://github.com/encode/databases
+  - title: Prisma Client Python
+    description: "An auto-generated, fully type safe ORM powered by Pydantic and tailored specifically for your schema - supports SQLite, PostgreSQL, MySQL, MongoDB, MariaDB and more."
+    url: https://github.com/RobertCraigie/prisma-client-py
+  - title: Piccolo
+    description: An ORM / query builder which can work in async and sync modes, with a nice admin GUI, and ASGI middleware.
+    url: https://github.com/piccolo-orm/piccolo
+  - title: Beanie
+    description: An async MongoDB ODM built on [pymongo](https://github.com/mongodb/mongo-python-driver) and [Pydantic](https://pydantic-docs.helpmanual.io).
+    url: https://beanie-odm.dev
+- title: Networking
+  description: Libraries to communicate in your network.
+  links:
+  - title: AsyncSSH
+    description: Provides an asynchronous client and server implementation of the SSHv2 protocol.
+    url: https://github.com/ronf/asyncssh
+  - title: aiodns
+    description: Simple DNS resolver for asyncio.
+    url: https://github.com/saghul/aiodns
+  - title: aioping
+    description: Fast asyncio implementation of ICMP (ping) protocol.
+    url: https://github.com/stellarbit/aioping
+  - title: httpx
+    description: asynchronous HTTP client for Python 3 with [requests](https://github.com/psf/requests) compatible API.
+    url: https://github.com/encode/httpx
+- title: GraphQL
+  description: Libraries to build GraphQL servers.
+  links:
+  - title: Ariadne
+    description: Schema-first Python library for implementing GraphQL servers.
+    url: https://ariadnegraphql.org
+  - title: Tartiflette
+    description: Schema-first Python 3.6+ GraphQL engine built on top of `libgraphqlparser`.
+    url: https://tartiflette.io/
+  - title: Strawberry
+    description: Code-first Python 3 GraphQL server with Django, Flask and FastAPI/Starlette support.
+    url: https://strawberry.rocks
+- title: Testing
+  description: Libraries to test asyncio based applications.
+  links:
+  - title: aiomock
+    description: A python mock library that supports async methods.
+    url: https://github.com/nhumrich/aiomock/
+  - title: asynctest
+    description: Enhance the standard unittest package with features for testing. asyncio libraries
+    url: https://github.com/Martiusweb/asynctest/
+  - title: pytest-asyncio
+    description: Pytest support for asyncio.
+    url: https://github.com/pytest-dev/pytest-asyncio
+  - title: aresponses
+    description: Asyncio http mocking. Similar to the [responses](https://github.com/getsentry/responses) library used for [requests](https://github.com/requests/requests).
+    url: https://github.com/CircleUp/aresponses
+  - title: aioresponses
+    description: Helper for mock/fake web requests in Python aiohttp package.
+    url: https://github.com/pnuckowski/aioresponses
+- title: Alternative Loops
+  description: Alternative asyncio loop implementations.
+  links:
+  - title: uvloop
+    description: Ultra fast implementation of asyncio event loop on top of libuv.
+    url: https://github.com/MagicStack/uvloop
+- title: Misc
+  description: Other awesome asyncio libraries.
+  links:
+  - title: aiochan
+    description: CSP-style concurrency with channels, select and multiprocessing on top of asyncio.
+    url: https://github.com/zh217/aiochan
+  - title: aiocache
+    description: Cache manager for different backends.
+    url: https://github.com/argaen/aiocache
+  - title: aiofiles
+    description: File support for asyncio.
+    url: https://github.com/Tinche/aiofiles/
+  - title: aiopath
+    description: Asynchronous `pathlib` for asyncio.
+    url: https://github.com/alexdelorenzo/aiopath
+  - title: aiodebug
+    description: A tiny library for monitoring and testing asyncio programs.
+    url: https://github.com/qntln/aiodebug
+  - title: aiorun
+    description: A `run()` function that handles all the usual boilerplate for startup and graceful shutdown.
+    url: https://github.com/cjrh/aiorun
+  - title: aiosc
+    description: Lightweight Open Sound Control implementation.
+    url: https://github.com/artfwo/aiosc
+  - title: aioserial
+    description: A drop-in replacement of [pySerial](https://github.com/pyserial/pyserial).
+    url: https://github.com/changyuheng/aioserial
+  - title: aiozipkin
+    description: Distributed tracing instrumentation for asyncio with zipkin
+    url: https://github.com/aio-libs/aiozipkin
+  - title: asgiref
+    description: Backend utils for ASGI to WSGI integration, includes sync_to_async and async_to_sync function wrappers.
+    url: https://github.com/django/asgiref
+  - title: async_property
+    description: Python decorator for async properties.
+    url: https://github.com/ryananguiano/async_property
+  - title: ruia
+    description: An async web scraping micro-framework based on asyncio.
+    url: https://github.com/howie6879/ruia
+  - title: kubernetes_asyncio
+    description: Asynchronous client library for Kubernetes.
+    url: https://github.com/tomplus/kubernetes_asyncio
+  - title: aiomisc
+    description: Miscellaneous utils for `asyncio`.
+    url: https://github.com/aiokitchen/aiomisc
+  - title: taskiq
+    description: Asynchronous distributed task manager (like celery, but async).
+    url: https://taskiq-python.github.io/
+- title: Writings
+  description: Documentation, blog posts, and other awesome writing about asyncio.
+  links:
+  - title: Official asyncio documentation
+    description: Asynchronous I/O, event loop, coroutines and tasks.
+    url: https://docs.python.org/3/library/asyncio.html
+  - title: Short well-written intro to asyncio
+    description: Generators, Coroutines, Native Coroutines and async/await.
+    url: https://masnun.com/python-generators-coroutines-native-coroutines-and-async-await/
+  - title: AsyncIO for the Working Python Developer
+    description: A gentle introduction to asynchronous programming from basic examples working up to URL fetching.
+    url: https://hackernoon.com/asyncio-for-the-working-python-developer-5c468e6e2e8e
+  - title: Test limits of Python aiohttp
+    description: Making 1 million requests with python-aiohttp.
+    url: https://pawelmhm.github.io/asyncio/python/aiohttp/2016/04/22/asyncio-aiohttp.html
+  - title: ASGI (Asynchronous Server Gateway Interface)
+    description: A spiritual successor to WSGI, intended to provide a standard interface between async-capable Python web servers, frameworks, and applications.
+    url: https://asgi.readthedocs.io/en/latest/
+  - title: First Principles Introduction to Asyncio
+    description: A no-buzzword first principles introduction to the internal workings of asyncio.
+    url: https://hackernoon.com/a-simple-introduction-to-pythons-asyncio-595d9c9ecf8c
+  - title: Developing and Testing an Asynchronous API with FastAPI and Pytest
+    description: This tutorial looks at how to develop and test an asynchronous API with FastAPI using Test-Driven Development (TDD).
+    url: https://testdriven.io/blog/fastapi-crud/
+  - title: Python Concurrency with asyncio
+    description: Learn how to speed up slow Python code with concurrent programming and the cutting-edge asyncio library.
+    url: https://www.manning.com/books/python-concurrency-with-asyncio
+- title: Talks
+  description: Recordings of awesome talks about asyncio.
+  links:
+  - title: Topics of Interest (Python Asyncio)
+    description: "[screencast](https://youtu.be/lYe8W04ERnY) | [slides](https://speakerdeck.com/dabeaz/topics-of-interest-async) - PyCon Brasil 2015 keynote (David Beazley)."
+    url: https://youtu.be/ZzfHjytDceU
+  - title: Python Asynchronous I/O Walkthrough
+    description: 8-part code walkthrough (Philip Guo).
+    url: https://www.youtube.com/playlist?list=PLpEcQSRWP2IjVRlTUptdD05kG-UkJynQT
+  - title: Async/await in Python 3.5 and why it is awesome
+    description: EuroPython 2016 (Yury Selivanov).
+    url: https://www.youtube.com/watch?v=m28fiN9y_r8&t=132s
+  - title: "Fear and Awaiting in Async: A Savage Journey to the Heart of the Coroutine Dream"
+    description: "[screencast](https://www.youtube.com/watch?v=Bm96RqNGbGo) - PyOhio 2016 keynote (David Beazley)."
+    url: https://www.youtube.com/watch?v=E-1Y4kSsAFc
+  - title: Asynchronous Python for the Complete Beginner
+    description: "[slides](https://speakerdeck.com/pycon2017/miguel-grinberg-asynchronous-python-for-the-complete-beginner) - PyCon 2017 (Miguel Grinberg)."
+    url: https://www.youtube.com/watch?v=iG6fr81xHKA
+  - title: Demystifying Python's Async and Await Keywords
+    description: JetBrains TV 2020 (Michael Kennedy)
+    url: https://www.youtube.com/watch?v=F19R_M4Nay4
+- title: Alternatives to asyncio
+  description: Alternative approaches to async programming in Python, some of which attempt to support some compatibility with `asyncio`, others are not compatible at all.
+  links:
+  - title: curio
+    description: The coroutine concurrency library.
+    url: https://github.com/dabeaz/curio
+  - title: Curio-Asyncio Bridge
+    description: basic curio -> asyncio coroutine bridge.
+    url: https://github.com/dabeaz/curio/issues/190
+  - title: trio
+    description: Pythonic async I/O for humans and snake people.
+    url: https://github.com/python-trio/trio
+  - title: trio-asyncio
+    description: re-implementation of the asyncio mainloop on top of Trio.
+    url: https://github.com/python-trio/trio-asyncio
+  - title: AnyIO
+    description: High level asynchronous concurrency and networking framework that works on top of either trio or asyncio.
+    url: https://github.com/agronholm/anyio

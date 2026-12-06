@@ -1,0 +1,347 @@
+- title: Apps
+  subcategories:
+  - title: .ssh/config`
+    links:
+    - title: "`assh`"
+      description: "Transparent wrapper (ProxyCommand) that adds regex, aliases, gateways, includes, dynamic hostnames to *SSH* and `ssh-config`. _Previously: `advanced-ssh-config`_"
+      url: https://github.com/moul/assh
+    - title: storm
+      description: Manage your *SSH* like a boss.
+      url: https://github.com/emre/storm
+    - title: ansible-ssh-config
+      description: Letting *Ansible* manage `ssh_config`.
+      url: https://github.com/gaqzi/ansible-ssh-config
+    - title: ec2ssh
+      description: A `ssh_config` manager for *AWS EC2*.
+      url: https://github.com/mirakui/ec2ssh
+    - title: ssh-config
+      description: A tool to help manage your `.ssh/config` file.
+      url: https://github.com/dbrady/ssh-config
+  - title: Tools using the SSH protocol
+    links:
+    - title: scp
+      description: Secure remote file copy utility over *SSH*.
+      url: http://linux.die.net/man/1/scp
+    - title: rsync
+      description: Fast incremental transfer utility that supports *SSH*.
+      url: https://rsync.samba.org
+    - title: sftp
+      description: File transfer protocol over *SSH*.
+      url: https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol
+    - title: curl
+      description: Command line tool and library to transfer data (support `sftp`).
+      url: http://curl.haxx.se
+  - title: Servers
+    links:
+    - title: sshportal
+      description: simple, fun, and transparent SSH (& Telnet) Bastion Server
+      url: https://github.com/moul/sshportal
+    - title: ssh2docker
+      description: "*SSH* server to Docker containers."
+      url: https://github.com/moul/ssh2docker
+    - title: ssh-proxy
+      description: Dockerized SSH bastion to proxy SSH connections to arbitrary containers.
+      url: https://github.com/ml-tooling/ssh-proxy
+    - title: whosthere
+      description: A *SSH* server that knows who you are. `$ ssh whoami.filippo.io`.
+      url: https://github.com/FiloSottile/whosthere
+    - title: sshfront
+      description: Programmable *SSH* frontend.
+      url: https://github.com/gliderlabs/sshfront
+    - title: ssh-chat
+      description: Chat over *SSH*.
+      url: https://github.com/shazow/ssh-chat
+    - title: sshcommand
+      description: Turn *SSH* into a thin client specifically for your app.
+      url: https://github.com/dokku/sshcommand
+    - title: sshmuxd
+      description: "`sshmux` frontend."
+      url: https://github.com/joushou/sshmuxd
+    - title: x84
+      description: A *python* `telnet`/`ssh` server for modern *UTF-8* and classic *cp437* network virtual terminals. In spirit of classic software such as *ami/x*, *teleguard*, *renegade*, *iniquity*.
+      url: https://github.com/jquast/x84
+    - title: teleport
+      description: Modern *SSH* server for clusters and teams.
+      url: https://github.com/gravitational/teleport
+    - title: ShellHub
+      description: A *SSH* gateway for remotely accessing any Linux device behind firewall and NAT.
+      url: https://github.com/shellhub-io/shellhub
+  - title: Network
+    links:
+    - title: Mosh
+      description: The mobile shell.
+      url: https://mosh.mit.edu
+    - title: sshfs
+      description: Filesystem client based on the *SSH* File Transfer Protocol.
+      url: https://github.com/libfuse/sshfs
+    - title: ngrok
+      description: Introspected tunnels to localhost.
+      url: https://github.com/inconshreveable/ngrok
+    - title: localtunnel
+      description: Expose localhost servers to the Internet.
+      url: https://github.com/progrium/localtunnel
+    - title: sshuttle
+      description: Transparent proxy server that works as a poor man's *VPN*. Forwards over `ssh`. Doesn't require admin. Works with *Linux* and *MacOS*. Supports *DNS tunneling*.
+      url: https://github.com/sshuttle/sshuttle
+    - title: sshttp
+      description: "*SSH*/*HTTP(S)* multiplexer. Run a webserver and a `sshd` on the same port w/o changes."
+      url: https://github.com/stealth/sshttp
+    - title: switcher
+      description: Run *SSH* and *HTTP(S)* on the same port.
+      url: https://github.com/jamescun/switcher
+    - title: sslh
+      description: "Applicative Protocol Multiplexer (i.e: *SSH* + *HTTPS*)."
+      url: https://github.com/yrutschle/sslh
+    - title: tund
+      description: "*SSH* reverse tunnel daemon."
+      url: https://github.com/aphyr/tund
+    - title: autossh
+      description: Automatically respawn *SSH* session after network interruption.
+      url: http://www.harding.motd.ca/autossh/
+    - title: wssh
+      description: "*SSH* to WebSockets Bridge."
+      url: https://github.com/aluzzardi/wssh
+    - title: docker-volume-sshfs
+      description: "`sshfs` docker volume plugin."
+      url: https://github.com/vieux/docker-volume-sshfs
+    - title: quicssh
+      description: QUIC proxy for SSH
+      url: https://github.com/moul/quicssh
+    - title: sshpiper
+      description: The missing reverse proxy for ssh scp.
+      url: https://github.com/tg123/sshpiper
+    - title: sshhub
+      description: "Web Service: access your SSH servers behind firewalls (ssh-teamviewer)."
+      url: https://sshhub.de
+  - title: Multiplexers
+    links:
+    - title: tmux
+      description: Terminal multiplexer.
+      url: https://tmux.github.io
+    - title: clusterssh
+      description: Cluster admin via *SSH*.
+      url: https://github.com/duncs/clusterssh
+    - title: tmux-cssh
+      description: "`tmux` with a *ClusterSSH*-like behavior."
+      url: https://github.com/dennishafemann/tmux-cssh
+    - title: tm
+      description: "`tmux` manager / helper."
+      url: https://github.com/Ganneff/tm
+    - title: i2cssh
+      description: "`csshX` like *SSH* tool for *iTerm2*."
+      url: https://github.com/wouterdebie/i2cssh
+    - title: ClusterSSH
+      description: Controls a number of `xterm` windows via a single graphical console.
+      url: http://sourceforge.net/projects/clusterssh/
+  - title: SSH keys / Authentication
+    links:
+    - title: authy-ssh
+      description: Easy *two-factor* authentication for *SSH* servers.
+      url: https://github.com/authy/authy-ssh
+    - title: github-auth
+      description: "*SSH* key management for GitHub users."
+      url: https://github.com/chrishunt/github-auth
+    - title: cipherhub
+      description: Encrypt messages based on *SSH* public keys with easy import from GitHub.
+      url: https://github.com/substack/cipherhub
+    - title: Slack notifications
+      description: "([archived version](https://web.archive.org/web/20160505202303/http://www.ryanbrink.com/slack-ssh-session-notifications/)) - Guide to setup Slack notifications (can be modified for other services)."
+      url: http://www.ryanbrink.com/slack-ssh-session-notifications/
+    - title: totp-ssh-fluxer
+      description: A way to make sure your `sshd` port changes every 30 seconds.
+      url: https://github.com/benjojo/totp-ssh-fluxer
+    - title: github-keygen
+      description: Easy creation of secure *SSH* configuration for your GitHub account(s).
+      url: https://github.com/dolmen/github-keygen
+    - title: kr
+      description: Kr agent that route access request to the paired mobile phone where Kryptonite is installed.
+      url: https://github.com/KryptCo/kr
+    - title: ServerAuth
+      description: Automatically sync SSH access across servers
+      url: https://serverauth.com
+    - title: HIBA
+      description: Central management of access to a fleet of machines without pushing authorized_users files.
+      url: https://github.com/google/hiba
+  - title: SSH agent
+    links:
+    - title: ssh-ident
+      description: Different agents and different keys for different projects, with `ssh`.
+      url: https://github.com/ccontavalli/ssh-ident
+    - title: oh-my-zsh/plugins/ssh-agent
+      description: "`ssh-agent` plugin for `zsh`."
+      url: https://github.com/robbyrussell/oh-my-zsh
+    - title: sshecret
+      description: Automatically create and manage multiple agents for multiple keys.
+      url: https://github.com/thcipriani/sshecret
+  - title: Tools
+    links:
+    - title: xxh
+      description: Bring your favorite shell wherever you go through the ssh.
+      url: https://github.com/xxh/xxh
+    - title: sshrc
+      description: Bring your `.bashrc`, `.vimrc`, etc. with you when you `ssh`.
+      url: https://github.com/danrabinowitz/sshrc
+    - title: kyrat
+      description: SSH wrapper script that brings your dotfiles always with you on Linux and OSX.
+      url: https://github.com/fsquillace/kyrat
+    - title: ssh-vault
+      description: encrypt/decrypt files using ssh keys
+      url: https://github.com/ssh-vault/ssh-vault
+    - title: ssh-ping
+      description: check if host is reachable using ssh_config
+      url: https://github.com/vaporup/ssh-tools
+    - title: SSHPry v2
+      description: Spy & Control os SSH Connected client's TTY
+      url: https://github.com/nopernik/SSHPry2.0
+    - title: redial
+      description: Terminal Based SSH Session Manager for Unix Systems
+      url: https://github.com/taypo/redial
+  - title: Automation
+    links:
+    - title: Ansible
+      description: App deployment, configuration management and orchestration over *SSH*.
+      url: https://github.com/ansible/ansible
+    - title: rtop
+      description: Interactive, remote system monitoring tool based on *SSH*.
+      url: https://github.com/rapidloop/rtop
+    - title: "DSH - Dancer's shell / distributed shell"
+      description: Wrapper for executing multiple remote shell commands from one command line.
+      url: https://www.netfort.gr.jp/~dancer/software/dsh.html.en
+    - title: parallel-ssh
+      description: Provides parallel versions of OpenSSH and related tools.
+      url: https://github.com/ParallelSSH/parallel-ssh
+    - title: SSH Power Tool
+      description: Execute commands and upload files to many servers simultaneously without using pre-shared keys.
+      url: https://code.google.com/p/sshpt/
+  - title: Web
+    links:
+    - title: Secure Shell chrome extension
+      description: ""
+      url: https://chrome.google.com/webstore/detail/secure-shell/pnhechapfaindjhompbnflcldabbghjo?hl=en
+    - title: GateOne
+      description: HTML5-powered terminal emulator and *SSH* client.
+      url: https://github.com/liftoff/GateOne
+    - title: KeyBox
+      description: Web-based *SSH* console that centrally manages administrative access to systems.
+      url: https://github.com/skavanagh/KeyBox
+    - title: Apache Guacamole
+      description: Apache Guacamole is a HTML5 based clientless remote desktop gateway. It supports standard protocols like VNC, RDP, and SSH.
+      url: https://guacamole.incubator.apache.org/
+    - title: SSHmon
+      description: Real-time GUI to monitor SSH connections and establish port forwardings.
+      url: https://github.com/hpello/sshmon
+  - title: Testing / Honeypots
+    links:
+    - title: ssh-hammer
+      description: "*SSH* load testing tool."
+      url: https://github.com/shazow/ssh-hammer
+    - title: kippo
+      description: "*SSH* Honeypot."
+      url: https://github.com/desaster/kippo
+    - title: cowrie
+      description: "*SSH* Honeypot (based on kippo)."
+      url: https://github.com/micheloosterhof/cowrie
+    - title: sshmitm
+      description: "*SSH* monkey-in-the-middle."
+      url: http://linux.die.net/man/8/sshmitm
+    - title: ssh-audit
+      description: A tool for *SSH* server auditing.
+      url: https://github.com/arthepsy/ssh-audit
+    - title: sshesame
+      description: A fake SSH server that lets everyone in and logs their activity.
+      url: https://github.com/jaksi/sshesame
+  - title: Alternatives to SSH
+    links:
+    - title: GoTTY
+      description: Share your terminal as web application.
+      url: https://github.com/yudai/gotty
+    - title: telnet
+      description: An unencrypted network protocol and an application used to connect to remote computers and issue commands.
+      url: http://www.telnet.org/htm/faq.htm
+    - title: ttyd
+      description: Share your terminal over the web.
+      url: https://github.com/tsl0922/ttyd
+    - title: rsh
+      description: An unencrypted network protocol and application used to connect to remote computers and issue commands.
+      url: https://en.wikipedia.org/wiki/Remote_Shell
+- title: Libraries
+  links:
+  - title: libssh
+    description: The *SSH* library.
+    url: https://www.libssh.org
+  - title: crypto/ssh
+    description: Built-in *SSH* client and server library.
+    url: https://godoc.org/golang.org/x/crypto/ssh
+  - title: sftp
+    description: "*SFTP* support for the go.crypto/ssh package."
+    url: https://github.com/pkg/sftp
+  - title: go-sshkit
+    description: Toolkit for building *SSH* servers and clients in Go.
+    url: https://github.com/shazow/go-sshkit
+  - title: Socker
+    description: Library for Go to simplify the use of *SSH*.
+    url: https://github.com/cosiner/socker
+  - title: go-sshkeys
+    description: Golang SSH Keys manipulation library
+    url: https://github.com/moul/go-sshkeys
+  - title: jsch
+    description: Pure *java*, *BSD* licensed, *SSH2* client library.
+    url: http://www.jcraft.com/jsch/
+  - title: ssh2
+    description: "*SSH2* client and server modules written in pure *JavaScript* for *node.js*."
+    url: https://github.com/mscdex/ssh2
+  - title: paramiko
+    description: Native *Python* *SSHv2* protocol library.
+    url: https://github.com/paramiko/paramiko
+  - title: net-ssh
+    description: Pure *Ruby* implementation of an *SSH* (protocol 2) client.
+    url: https://github.com/net-ssh/net-ssh
+- title: Resources
+  subcategories:
+  - title: Tutorials
+    links:
+    - title: How to use SSH to Connect to a Remote Server
+      description: ""
+      url: https://www.digitalocean.com/community/tutorials/how-to-use-ssh-to-connect-to-a-remote-server-in-ubuntu
+    - title: Best practices
+      description: ""
+      url: https://blog.0xbadc0de.be/archives/300
+    - title: Granting Temporary Access to Your Servers (Using Signed SSH Keys)
+      description: ""
+      url: http://linux-audit.com/granting-temporary-access-to-servers-using-signed-ssh-keys/
+    - title: How to SSH login without a password
+      description: ""
+      url: https://www.rosehosting.com/blog/ssh-login-without-password-using-ssh-keys/
+    - title: "Gist: SSH Recipes"
+      description: Collection of recipes for writing awesome ssh config files.
+      url: https://gist.github.com/mjalajel/beaa91a5f8d04ebb464c2c28da01406a
+  - title: Security
+    links:
+    - title: 01/14/2016
+      description: Integer Overflow `CVE 2016 077[7-8]`.
+      url: https://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2016-0777
+    - title: "Security/Guidelines/OpenSSH - MozillaWiki"
+      description: "`sshd\\_config` for `6.7+`, `5.3`."
+      url: https://wiki.mozilla.org/Security/Guidelines/OpenSSH
+    - title: Applied-Crypto-Hardening
+      description: "`sshd\\_config` for `6.X`"
+      url: https://github.com/BetterCrypto/Applied-Crypto-Hardening
+  - title: Documentation
+    links:
+    - title: man page
+      description: ""
+      url: http://linux.die.net/man/1/ssh
+    - title: Specifications (OpenSSH)
+      description: ""
+      url: http://www.openssh.com/specs.html
+    - title: Wikipedia article
+      description: ""
+      url: https://en.wikipedia.org/wiki/Secure_Shell
+  - title: Community
+    links:
+    - title: StackOverflow
+      description: ""
+      url: http://stackoverflow.com/questions/tagged/ssh
+    - title: ServerFault
+      description: ""
+      url: http://serverfault.com/questions/tagged/ssh

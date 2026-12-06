@@ -1,0 +1,137 @@
+- title: Standalone Code Points
+  links:
+  - title: U+2E2E
+    description: "REVERSED QUESTION MARK - the “irony mark” to express irony/sarcasm. A useful character&#x2E2E;"
+    url: https://codepoints.net/U+2E2E
+  - title: U+D800
+    description: "to [U+DFFF](https://codepoints.net/U+DFFF) - surrogate code points. They are only reserved to ease [UTF-16 encoding](https://en.wikipedia.org/wiki/UTF-16)."
+    url: https://codepoints.net/U+D800
+  - title: U+FEFF
+    description: "ZERO WIDTH NO-BREAK SPACE - it’s name suggests, that it can be used like U+2060 WORD JOINER. And in fact the latter was introduced to inherit its semantics. This is because U+FEFF had become a special beacon called the [byte order mark](https://en.wikipedia.org/wiki/Byte_order_mark), that was placed on the beginning of some UTF-8 files. In complying software (including many text editors) this character is stripped from the start of a file and handled as metadata. In non-complying software (like the PHP interpreter) this leads to all sorts of fun behaviour."
+    url: https://codepoints.net/U+FEFF
+  - title: U+FFFD
+    description: "REPLACEMENT CHARACTER - when a character cannot be displayed (e.g., decoding an erroneous UTF-8 sequency), this code point steps into the breach."
+    url: https://codepoints.net/U+FFFD
+  - title: U+1D455
+    description: is missing. It would be an italic small “h”. It was not encoded, because it would be identical to the Planck constant ℎ ([U+210E](https://codepoints.net/U+210E)).
+    url: https://codepoints.net/U+1D455
+  - title: U+FF03
+    description: "FULLWIDTH NUMBER SIGN - it is the \"Japanese Hashtag\" `＃`. Sites like Twitter accept it as equivalent to the regular `#` ([U+0023](https://codepoints.net/U+0023))."
+    url: https://codepoints.net/U+FF03
+- title: Code Points that Affect Others
+  links:
+  - title: U+202D
+    description: "and [U+202E](https://codepoints.net/U+202E) - change the text direction. Relevant XKCD:"
+    url: https://codepoints.net/U+202D
+  - title: U+FE0E
+    description: "VARIATION SELECTOR-15 - force black-_&_-white emoji. If this code point follows an emoji, an explicit monochrome rendering of the emoji is requested (if the client supports it)."
+    url: https://codepoints.net/U+FE0E
+  - title: U+FE0F
+    description: "VARIATION SELECTOR-16 - force colorful emoji. If this code point follows an emoji, an explicit colorful rendering of the emoji is requested (if the client supports it)."
+    url: https://codepoints.net/U+FE0F
+  subcategories:
+  - title: Breaking and Gluing other characters
+    links:
+    - title: U+00A0
+      description: "NO-BREAK SPACE - force adjacent characters to stick together. Well known as `&nbsp;` in HTML."
+      url: https://codepoints.net/U+00A0
+    - title: U+00AD
+      description: "SOFT HYPHEN - (in HTML: `&shy;`) like ZERO WIDTH SPACE, but show a hyphen if (and only if) a break occurs."
+      url: https://codepoints.net/U+00AD
+    - title: U+200B
+      description: "ZERO WIDTH SPACE - the inverse to U+00A0: create no space, but allow word breaking."
+      url: https://codepoints.net/U+200B
+    - title: U+200D
+      description: "ZERO WIDTH JOINER - force adjacent characters to be joined together (e.g., arabic characters or supported emoji). Apple uses this to compose some emoji like different families."
+      url: https://codepoints.net/U+200D
+    - title: U+2060
+      description: "WORD JOINER - the same as U+00A0, but completely invisible. Good for writing `@font-face` on Twitter."
+      url: https://codepoints.net/U+2060
+- title: Record Holders and Extremes
+  links:
+  - title: U+0000
+    description: "&lt;control> - first code point."
+    url: https://codepoints.net/U+0000
+  - title: U+10FFFF
+    description: "(_non-character_) - last code point. The whole rest of its plane apart from U+10FFFE, the code points in the 0x100000-0x10FFFD range, are private use characters, guaranteed to be never filled by a future Unicode standard."
+    url: https://codepoints.net/U+10FFFF
+  - title: U+1F402
+    description: "OX - shortest name."
+    url: https://codepoints.net/U+1F402
+  - title: U+FDFA
+    description: "ARABIC LIGATURE SALLALLAHOU ALAYHE WASALLAM - longest decomposition form: 18 characters."
+    url: https://codepoints.net/U+FDFA
+  - title: U+5146
+    description: "and [U+16B61](https://codepoints.net/U+16B61) - code points that represent the highest “single-digit” number. In both cases that’s 1,000,000,000,000, a trillion."
+    url: https://codepoints.net/U+5146
+  - title: U+0F33
+    description: "TIBETAN DIGIT HALF ZERO - code point that represents the _lowest_ “single-digit” number and at the same time the only negative one, -½."
+    url: https://codepoints.net/U+0F33
+  - title: U+006F
+    description: "LATIN SMALL LETTER O - leads the list of characters with confusable shapes. Of all the possible mappings in the [list of confusable characters](http://www.unicode.org/reports/tr39/#Data_Files), the small “o” leads with a whopping 73 entries of similar looking glyphs, followed by [U+006C](https://codepoints.net/U+006C) LATIN SMALL LETTER L with 70 entries."
+    url: https://codepoints.net/U+006F
+  - title: U+1F4C0
+    description: "DVD - only code point name without any vowel ([source](https://twitter.com/ken_lunde/status/960188623390846976))"
+    url: https://codepoints.net/U+1F4C0
+  - title: U+3106C
+    description: "CJK UNIFIED IDEOGRAPH 3106C - the character with the most [strokes](https://en.wikipedia.org/wiki/Chinese_character_strokes): 84. Take your time to write this one!"
+    url: https://codepoints.net/U+3106C
+- title: For Funsies
+  links:
+  - title: U+1680
+    description: "OGHAM SPACE MARK - a space that looks like a dash. Great to bring programmers close to madness: `1 + 2 === 3`."
+    url: https://codepoints.net/U+1680
+  - title: U+037E
+    description: "GREEK QUESTION MARK - a look-alike to the semicolon. Also a fun way to annoy developers."
+    url: https://codepoints.net/U+037E
+  - title: U+1DD2
+    description: "COMBINING US ABOVE - this is the most romantic code point."
+    url: https://codepoints.net/U+1DD2
+  - title: U+F8FF
+    description: "PRIVATE USE CODEPOINT - this private use code point is rendered as Apple logo on many Apple devices."
+    url: https://codepoints.net/U+F8FF
+  - title: U+1F574
+    description: "MAN IN BUSINESS SUIT LEVITATING - A rather curious character, that only made it into Unicode for its appearance in the Webdings font (for reasons of backwards compatibility)."
+    url: https://codepoints.net/U+1F574
+  - title: U+1F596
+    description: "RAISED HAND WITH PART BETWEEN MIDDLE AND RING FINGERS - the Vulcan salute. Live long and prosper! &#x1F596;"
+    url: https://codepoints.net/U+1F596
+  - title: U+1F918
+    description: "SIGN OF THE HORNS - Rock on! &#x1F918;"
+    url: https://codepoints.net/U+1F918
+  - title: U+2800
+    description: "BRAILLE PATTERN BLANK - A Braille pattern that has zero of its six or eight dots filled in. According to the standard: “* while this character is imaged as a fixed-width blank in many fonts, it does not act as a space” Essentially it is rendered as white-space, but since it is designated as *not* white-space it isn't matched by white-space-validating regular expressions. This can be used to bypass all kinds of validation that disallows or trims white-space."
+    url: https://codepoints.net/U+2800
+  subcategories:
+  - title: Games
+    description: "For plain-text gaming, Unicode is well equipped with several complete sets:"
+    links:
+    - title: Chess figures
+      description: .
+      url: https://codepoints.net/U+2654..U+265F
+    - title: Card suits
+      description: and even a whole [deck of cards](https://codepoints.net/playing_cards) complete with joker and back of card.
+      url: https://codepoints.net/U+2660..U+2667
+    - title: Die faces
+      description: and a nice [die emoji](https://codepoints.net/U+1F3B2).
+      url: https://codepoints.net/U+2680..U+2685
+    - title: Go pieces
+      description: .
+      url: https://codepoints.net/U+2686..U+2689
+    - title: Draughts (or checkers) pieces
+      description: .
+      url: https://codepoints.net/U+26C0..U+26C3
+    - title: Shogi pieces
+      description: ", a [Japanese variant of chess](https://en.wikipedia.org/wiki/Shogi)."
+      url: https://codepoints.net/U+2616,U+2617,U+26C9,U+26CA
+    - title: Domino tiles
+      description: ""
+      url: https://codepoints.net/domino_tiles
+    - title: Mahjong tiles
+      description: ""
+      url: https://codepoints.net/mahjong_tiles
+- title: Other Lists of Code Points
+  links:
+  - title: Cross-platform terminal characters
+    description: a list of characters that work on most terminals.
+    url: https://github.com/ehmicky/cross-platform-terminal-characters

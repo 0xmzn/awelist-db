@@ -1,0 +1,837 @@
+- title: Overview
+  description: In a Stanford class providing an [overview of cloud computing](https://web.stanford.edu/class/cs349d/docs/L01_overview.pdf), the software architecture of the platform is described as in the right diagram →
+  links:
+  - title: The EnterpriseReady SaaS Feature Guides
+    description: The majority of the features making B2B users happy will be implemented by the IAM perimeter.
+    url: https://www.enterpriseready.io
+  - title: IAM is hard. It's really hard.
+    description: "“Overly permissive AWS IAM policies that allowed `s3:GetObject` to `*` (all) resources”, led to \\$80 million fine for Capital One. The only reason why you can't overlook IAM as a business owner."
+    url: https://web.archive.org/web/20200809095434/https://twitter.com/kmcquade3/status/1291801858676228098
+  - title: IAM Is The Real Cloud Lock-In
+    description: A little *click-baity*, but author admit that “It depends on how much you trust them to 1. Stay in business; 2. Not jack up your prices; 3. Not deprecate services out from under you; 4. Provide more value to you in business acceleration than they take away in flexibility.”
+    url: https://forrestbrazeal.com/2019/02/18/cloud-irregular-iam-is-the-real-cloud-lock-in/
+- title: Security
+  description: Security is one of the most central pillar of IAM foundations. Here are some broad concepts.
+  links:
+  - title: Enterprise Information Security
+    description: Mozilla's security and access guidelines.
+    url: https://infosec.mozilla.org
+  - title: Mitigating Cloud Vulnerabilities
+    description: “This document divides cloud vulnerabilities into four classes (misconfiguration, poor access control, shared tenancy vulnerabilities, and supply chain vulnerabilities)”.
+    url: https://web.archive.org/web/20250529050934/https://media.defense.gov/2020/Jan/22/2002237484/-1/-1/0/CSI-MITIGATING-CLOUD-VULNERABILITIES_20200121.PDF
+  - title: Cartography
+    description: 🆓 A Neo4J-based tool to map out dependencies and relationships between services and resources. Supports AWS, GCP, GSuite, Okta and GitHub.
+    url: https://github.com/cartography-cncf/cartography
+  - title: Open guide to AWS Security and IAM
+    description: ""
+    url: "https://github.com/open-guides/og-aws#security-and-iam"
+- title: Account Management
+  description: "The foundation of IAM: the definition and life-cycle of users, groups, roles and permissions."
+  links:
+  - title: As a user, I want…
+    description: A meta-critic of account management, in which features expected by the business clash with real user needs, in the form of user stories written by a fictional project manager.
+    url: https://mobile.twitter.com/oktopushup/status/1030457418206068736
+  - title: Things end users care about but programmers don't
+    description: "In the same spirit as above, but broader: all the little things we overlook as developers but users really care about. In the top of that list lies account-centric features, diverse integration and import/export tools. I.e. all the enterprise customers needs to cover."
+    url: https://instadeq.com/blog/posts/things-end-users-care-about-but-programmers-dont/
+  - title: Separate the account, user and login/auth details
+    description: Sound advice to lay down the foundation of a future-proof IAM API.
+    url: https://news.ycombinator.com/item?id=21151830
+  - title: Identity Beyond Usernames
+    description: On the concept of usernames as identifiers, and the complexities introduced when unicode characters meets uniqueness requirements.
+    url: https://lord.io/blog/2020/usernames/
+  - title: Kratos
+    description: 💸 User login, user registration, 2FA and profile management.
+    url: https://github.com/ory/kratos
+  - title: UserFrosting
+    description: 🆓 Modern PHP user login and management framework.
+    url: https://github.com/userfrosting/UserFrosting
+- title: Cryptography
+  description: The whole authentication stack is based on cryptography primitives. This can't be overlooked.
+  links:
+  - title: Cryptographic Right Answers
+    description: An up to date set of recommendations for developers who are not cryptography engineers. There's even a [shorter summary](https://news.ycombinator.com/item?id=16749140) available.
+    url: https://latacora.micro.blog/2018/04/03/cryptographic-right-answers.html
+  - title: Real World Crypto Symposium
+    description: Aims to bring together cryptography researchers with developers, focusing on uses in real-world environments such as the Internet, the cloud, and embedded devices.
+    url: https://web.archive.org/web/20260428040052/https://rwc.iacr.org/
+  - title: An Overview of Cryptography
+    description: “This paper has two major purposes. The first is to define some of the terms and concepts behind basic cryptographic methods, and to offer a way to compare the myriad cryptographic schemes in use today. The second is to provide some real examples of cryptography in use today.”
+    url: https://www.garykessler.net/library/crypto.html
+  - title: "Papers we love: Cryptography"
+    description: Foundational papers of cryptography.
+    url: https://github.com/papers-we-love/papers-we-love/blob/master/cryptography/README.md
+  - title: Lifetimes of cryptographic hash functions
+    description: “If you are using compare-by-hash to generate addresses for data that can be supplied by malicious users, you should have a plan to migrate to a new hash every few years”.
+    url: http://valerieaurora.org/hash.html
+  subcategories:
+  - title: Identifiers
+    description: Tokens, primary keys, UUIDs, … Whatever the end use, you'll have to generate these numbers with some randomness and uniqueness properties.
+    links:
+    - title: Security Recommendations for Any Device that Depends on Randomly-Generated Numbers
+      description: "“The phrase 'random number generator' should be parsed as follows: It is a random generator of numbers. It is not a generator of random numbers.”"
+      url: https://www.av8n.com/computer/htm/secure-random.htm
+    - title: "RFC #4122: UUID - Security Considerations"
+      description: "“Do not assume that UUIDs are hard to guess; they should not be used as security capabilities (identifiers whose mere possession grants access)”. UUIDs are designed to be unique, not to be random or unpredictable: do not use UUIDs as a secret."
+      url: "https://www.rfc-editor.org/rfc/rfc4122#section-6"
+    - title: Awesome Identifiers
+      description: A benchmark of all identifier formats.
+      url: https://adileo.github.io/awesome-identifiers/
+    - title: Awesome GUID
+      description: Funny take on the global aspect of unique identifiers.
+      url: https://github.com/secretGeek/AwesomeGUID
+- title: Zero-trust Network
+  description: Zero trust network security operates under the principle “never trust, always verify”.
+  links:
+  - title: "BeyondCorp: A New Approach to Enterprise Security"
+    description: Quick overview of Google's Zero-trust Network initiative.
+    url: https://www.usenix.org/system/files/login/articles/login_dec14_02_ward.pdf
+  - title: What is BeyondCorp? What is Identity-Aware Proxy?
+    description: More companies add extra layers of VPNs, firewalls, restrictions and constraints, resulting in a terrible experience and a slight security gain. There's a better way.
+    url: https://web.archive.org/web/20251205052156/https://medium.com/google-cloud/what-is-beyondcorp-what-is-identity-aware-proxy-de525d9b3f90
+  - title: oathkeeper
+    description: 💸 Identity & Access Proxy and Access Control Decision API that authenticates, authorizes, and mutates incoming HTTP requests. Inspired by the BeyondCorp / Zero Trust white paper.
+    url: https://github.com/ory/oathkeeper
+  - title: Pomerium
+    description: 💸 An identity-aware proxy that enables secure access to internal applications.
+    url: https://github.com/pomerium/pomerium
+  - title: heimdall
+    description: 🆓 A cloud-native, identity-aware proxy and policy enforcement point that orchestrates authentication and authorization systems via versatile rules, supporting protocol-agnostic identity propagation.
+    url: https://github.com/dadrus/heimdall
+- title: Machine Identity
+  description: "Workloads, services and devices are principals too. They need identities to authenticate to one another and be granted access: the non-human counterpart to human user accounts."
+  links:
+  - title: SPIFFE/SPIRE
+    description: 🆓 A CNCF framework issuing short-lived, cryptographically-verifiable identities (SVIDs) to workloads across heterogeneous environments.
+    url: https://github.com/spiffe/spire
+  - title: NanoMDM
+    description: 🆓 Minimalist Apple MDM server and library to enroll and manage the identity of Apple devices, inspired by MicroMDM.
+    url: https://github.com/micromdm/nanomdm
+- title: Authentication
+  description: Protocols and technologies to verify that you are who you pretend to be.
+  links:
+  - title: "API Tokens: A Tedious Survey"
+    description: An overview and comparison of all token-based authentication schemes for end-user APIs.
+    url: https://fly.io/blog/api-tokens-a-tedious-survey/
+  - title: A Child's Garden of Inter-Service Authentication Schemes
+    description: In the same spirit as above, but this time at the service level.
+    url: https://web.archive.org/web/20200507173734/https://latacora.micro.blog/a-childs-garden/
+  - title: Scaling backend authentication at Facebook
+    description: "How-to in a nutshell: 1. Small root of trust; 2. TLS isn't enough; 3. Certificate-based tokens; 4. Crypto Auth Tokens (CATs). See the [slides](https://web.archive.org/web/20260306052223/https://rwc.iacr.org/2018/Slides/Lewi.pdf) for more details."
+    url: https://www.youtube.com/watch?v=kY-Bkv3qxMc
+- title: Password-based auth
+  description: The oldest scheme for auth.
+  links:
+  - title: The new NIST password guidance
+    description: A summary of [NIST Special Publication 800-63B](https://pages.nist.gov/800-63-3/sp800-63b.html) covering new password complexity guidelines.
+    url: https://pciguru.wordpress.com/2019/03/11/the-new-nist-password-guidance/
+  - title: Password Storage Cheat Sheet
+    description: The only way to slow down offline attacks is by carefully choosing hash algorithms that are as resource intensive as possible.
+    url: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html
+  - title: Password expiration is dead
+    description: Recent scientific research calls into question the value of many long-standing password-security practices such as password expiration policies, and points instead to better alternatives such as enforcing banned-password lists and MFA.
+    url: https://techcrunch.com/2019/06/02/password-expiration-is-dead-long-live-your-passwords/
+  - title: Practical Recommendations for Stronger, More Usable Passwords
+    description: "This study recommend the association of: blocklist checks against commonly leaked passwords, password policies without character-class requirements, minimum-strength policies."
+    url: http://www.andrew.cmu.edu/user/nicolasc/publications/Tan-CCS20.pdf
+  - title: Banks, Arbitrary Password Restrictions and Why They Don't Matter
+    description: “Arbitrary low limits on length and character composition are bad. They look bad, they lead to negative speculation about security posture and they break tools like password managers.”
+    url: https://www.troyhunt.com/banks-arbitrary-password-restrictions-and-why-they-dont-matter/
+  - title: Dumb Password Rules
+    description: 🆓 Shaming sites with dumb password rules.
+    url: https://github.com/duffn/dumb-password-rules
+  - title: Password Manager Resources
+    description: 🆓 A collection of password rules, change URLs and quirks by sites.
+    url: https://github.com/apple/password-manager-resources
+  - title: A Well-Known URL for Changing Passwords
+    description: 🆓 Specification defining site resource for password updates.
+    url: https://github.com/w3c/webappsec-change-password-url
+  - title: How to change the hashing scheme of already hashed user's passwords
+    description: "Good news: you're not stuck with a legacy password saving scheme. Here is a trick to transparently upgrade to stronger hashing algorithm."
+    url: https://news.ycombinator.com/item?id=20109360
+- title: Multi-factor auth
+  description: Building upon password-only auth, users are requested in these schemes to present two or more pieces of evidence (or factors).
+  links:
+  - title: "Breaking Password Dependencies: Challenges in the Final Mile at Microsoft"
+    description: "The primary source of account hacks is password spraying (on legacy auth like SMTP, IMAP, POP, etc.), second is replay attack. Takeaway: password are insecure, use and enforce MFA."
+    url: https://www.youtube.com/watch?v=B_mhJO2qHlQ
+  - title: "Beyond Passwords: 2FA, U2F and Google Advanced Protection"
+    description: An excellent walk-trough over all these technologies.
+    url: https://www.troyhunt.com/beyond-passwords-2fa-u2f-and-google-advanced-protection/
+  - title: A Comparative Long-Term Study of Fallback Authentication
+    description: "Key take-away: “schemes based on email and SMS are more usable. Mechanisms based on designated trustees and personal knowledge questions, on the other hand, fall short, both in terms of convenience and efficiency.”"
+    url: https://maximiliangolla.com/files/2019/papers/usec2019-30-wip-fallback-long-term-study-finalv5.pdf
+  - title: "Secrets, Lies, and Account Recovery: Lessons from the Use of Personal Knowledge Questions at Google"
+    description: “Our analysis confirms that secret questions generally offer a security level that is far lower than user-chosen passwords. (…) Surprisingly, we found that a significant cause of this insecurity is that users often don't answer truthfully. (…) On the usability side, we show that secret answers have surprisingly poor memorability”.
+    url: https://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/43783.pdf
+  - title: How effective is basic account hygiene at preventing hijacking
+    description: Google security team's data shows 2FA blocks 100% of automated bot hacks.
+    url: https://security.googleblog.com/2019/05/new-research-how-effective-is-basic.html
+  - title: "Your Pa\\$\\$word doesn't matter"
+    description: "Same conclusion as above from Microsoft: “Based on our studies, your account is more than 99.9% less likely to be compromised if you use MFA.”"
+    url: https://techcommunity.microsoft.com/t5/Azure-Active-Directory-Identity/Your-Pa-word-doesn-t-matter/ba-p/731984
+  - title: Attacking Google Authenticator
+    description: Probably on the verge of paranoia, but might be a reason to rate limit 2FA validation attempts.
+    url: https://unix-ninja.com/p/attacking_google_authenticator
+  - title: Compromising online accounts by cracking voicemail systems
+    description: "Or why you should not rely on automated phone calls as a method to reach the user and reset passwords, 2FA or for any kind of verification. Not unlike SMS-based 2FA, it is currently insecure and can be compromised by the way of its weakest link: voicemail systems."
+    url: https://www.martinvigo.com/voicemailcracker/
+  - title: Getting 2FA Right in 2019
+    description: On the UX aspects of 2FA.
+    url: https://blog.trailofbits.com/2019/06/20/getting-2fa-right-in-2019/
+  - title: 2FA is missing a key feature
+    description: “When my 2FA code is entered incorrectly I'd like to know about it”.
+    url: https://syslog.ravelin.com/2fa-is-missing-a-key-feature-c781c3861db
+  - title: SMS Multifactor Authentication in Antarctica
+    description: Doesn't work because there are no cellphone towers at stations in Antarctica.
+    url: https://brr.fyi/posts/sms-mfa
+  - title: Authelia
+    description: 🆓 Open-source authentication and authorization server providing two-factor authentication and single sign-on (SSO) for your applications via a web portal.
+    url: https://github.com/authelia/authelia
+  - title: Kanidm
+    description: 🆓 Simple, secure and fast identity management platform.
+    url: https://github.com/kanidm/kanidm
+  subcategories:
+  - title: SMS-based
+    description: "TL;DR: don't. For details, see articles below."
+    links:
+    - title: SMS 2FA auth is deprecated by NIST
+      description: NIST has said that 2FA via SMS is bad and awful since 2016.
+      url: https://techcrunch.com/2016/07/25/nist-declares-the-age-of-sms-based-2-factor-authentication-over/
+    - title: "SMS: The most popular and least secure 2FA method"
+      description: ""
+      url: https://www.allthingsauth.com/2018/02/27/sms-the-most-popular-and-least-secure-2fa-method/
+    - title: Is SMS 2FA Secure? No.
+      description: Definitive research project demonstrating successful attempts at SIM swapping.
+      url: https://www.issms2fasecure.com
+    - title: Hackers Hit Twitter C.E.O. Jack Dorsey in a 'SIM Swap.' You're at Risk, Too.
+      description: ""
+      url: https://archive.ph/AhNAI
+    - title: AT&T rep handed control of his cellphone account to a hacker
+      description: ""
+      url: https://www.theregister.com/2017/07/10/att_falls_for_hacker_tricks/
+- title: Password-less auth
+  links:
+  - title: An argument for passwordless
+    description: Passwords are not the be-all and end-all of user authentication. This article tries to tell you why.
+    url: https://web.archive.org/web/20190515230752/https://biarity.gitlab.io/2018/02/23/passwordless/
+  - title: Magic Links – Are they Actually Outdated?
+    description: What are magic links, their origin, pros and cons.
+    url: https://zitadel.com/blog/magic-links
+  subcategories:
+  - title: WebAuthn
+    description: "Part of the [FIDO2 project](https://en.wikipedia.org/wiki/FIDO_Alliance#FIDO2), and also known under the user-friendly name of *passkeys*."
+    links:
+    - title: WebAuthn guide
+      description: Introduce WebAuthn as a standard supported by all major browsers, and allowing “servers to register and authenticate users using public key cryptography instead of a password”.
+      url: https://webauthn.guide
+    - title: Clearing up some misconceptions about Passkeys
+      description: Or why passkeys are not worse than passwords.
+      url: https://www.stavros.io/posts/clearing-up-some-passkeys-misconceptions/
+  - title: Security key
+    links:
+    - title: Webauthn and security keys
+      description: "Describe how authentication works with security keys, details the protocols, and how they articulates with WebAuthn. Key takeaway: “There is no way to create a U2F key with webauthn however. (…) So complete the transition to webauthn of your login process first, then transition registration.”"
+      url: https://www.imperialviolet.org/2018/03/27/webauthn.html
+    - title: Getting started with security keys
+      description: A practical guide to stay safe online and prevent phishing with FIDO2, WebAuthn and security keys.
+      url: https://web.archive.org/web/20260401133706/https://paulstamatiou.com/getting-started-with-security-keys/
+    - title: OpenSK
+      description: 🆓 Open-source implementation for security keys written in Rust that supports both FIDO U2F and FIDO2 standards.
+      url: https://github.com/google/OpenSK
+    - title: YubiKey Guide
+      description: Guide to using YubiKey as a SmartCard for storing GPG encryption, signing and authentication keys, which can also be used for SSH. Many of the principles in this document are applicable to other smart card devices.
+      url: https://github.com/drduh/YubiKey-Guide
+  - title: Public-Key Infrastructure (PKI)
+    description: Certificate-based authentication.
+    links:
+    - title: PKI for busy people
+      description: Quick overview of the important stuff.
+      url: https://gist.github.com/hoffa/5a939fd0f3bcd2a6a0e4754cb2cf3f1b
+    - title: Everything you should know about certificates and PKI but are too afraid to ask
+      description: PKI lets you define a system cryptographically. It's universal and vendor neutral.
+      url: https://smallstep.com/blog/everything-pki.html
+    - title: "`lemur`"
+      description: 🆓 Acts as a broker between CAs and environments, providing a central portal for developers to issue TLS certificates with 'sane' defaults.
+      url: https://github.com/Netflix/lemur
+    - title: CFSSL
+      description: 🆓 A swiss army knife for PKI/TLS by CloudFlare. Command line tool and an HTTP API server for signing, verifying, and bundling TLS certificates.
+      url: https://github.com/cloudflare/cfssl
+    - title: JA4+
+      description: 💸 A suite of network fingerprinting methods to facilitate threat-hunting and analysis.
+      url: https://github.com/FoxIO-LLC/ja4
+  - title: JWT
+    description: "[JSON Web Token](https://en.wikipedia.org/wiki/JSON_Web_Token) is a bearer's token."
+    links:
+    - title: Introduction to JSON Web Tokens
+      description: Get up to speed on JWT with this article.
+      url: https://jwt.io/introduction/
+    - title: Learn how to use JWT for Authentication
+      description: Learn how to use JWT to secure your web app.
+      url: https://github.com/dwyl/learn-json-web-tokens
+    - title: Using JSON Web Tokens as API Keys
+      description: Compared to API keys, JWTs offers granular security, homogeneous auth architecture, decentralized issuance, OAuth2 compliance, debuggability, expiration control, device management.
+      url: https://auth0.com/blog/using-json-web-tokens-as-api-keys/
+    - title: Hardcoded secrets, unverified tokens, and other common JWT mistakes
+      description: A good recap of all JWT pitfalls.
+      url: https://web.archive.org/web/2021/https://r2c.dev/blog/2020/hardcoded-secrets-unverified-tokens-and-other-common-jwt-mistakes/
+    - title: Adding JSON Web Token API Keys to a DenyList
+      description: On token invalidation.
+      url: https://auth0.com/blog/denylist-json-web-token-api-keys/
+    - title: Stop using JWT for sessions
+      description: And [why your "solution" doesn't work](http://cryto.net/%7Ejoepie91/blog/2016/06/19/stop-using-jwt-for-sessions-part-2-why-your-solution-doesnt-work/), because [stateless JWT tokens cannot be invalidated or updated](https://news.ycombinator.com/item?id=18354141). They will introduce either size issues or security issues depending on where you store them. Stateful JWT tokens are functionally the same as session cookies, but without the battle-tested and well-reviewed implementations or client support.
+      url: http://cryto.net/~joepie91/blog/2016/06/13/stop-using-jwt-for-sessions/
+    - title: JWT, JWS and JWE for Not So Dummies!
+      description: A signed JWT is known as a JWS (JSON Web Signature). In fact a JWT does not exist itself — either it has to be a JWS or a JWE (JSON Web Encryption). Its like an abstract class — the JWS and JWE are the concrete implementations.
+      url: https://web.archive.org/web/20221112173931/https://medium.facilelogin.com/jwt-jws-and-jwe-for-not-so-dummies-b63310d201a3
+    - title: JOSE is a Bad Standard That Everyone Should Avoid
+      description: The standards are either completely broken or complex minefields hard to navigate.
+      url: https://paragonie.com/blog/2017/03/jwt-json-web-tokens-is-bad-standard-that-everyone-should-avoid
+    - title: JWT.io
+      description: Allows you to decode, verify and generate JWT.
+      url: https://jwt.io
+- title: Authorization
+  description: Now we know you are you. But are you allowed to do what you want to do?
+  subcategories:
+  - title: Policy models
+    description: As a concept, access control policies can be designed to follow very different archetypes, from classic [Access Control Lists](https://en.wikipedia.org/wiki/Access-control_list) to Role Based Access Control. In this section we explore lots of different patterns and architectures.
+    links:
+    - title: Why Authorization is Hard
+      description: Because it needs multiple tradeoffs on Enforcement which is required in so many places, on Decision architecture to split business logic from authorization logic, and on Modeling to balance power and complexity.
+      url: https://www.osohq.com/post/why-authorization-is-hard
+    - title: The never-ending product requirements of user authorization
+      description: How a simple authorization model based on roles is not enough and gets complicated fast due to product packaging, data locality, enterprise organizations and compliance.
+      url: https://alexolivier.me/posts/the-never-ending-product-requirements-of-user-authorization
+    - title: RBAC like it was meant to be
+      description: How we got from DAC (unix permissions, secret URL), to MAC (DRM, MFA, 2FA, SELinux), to RBAC. Details how the latter allows for better modeling of policies, ACLs, users and groups.
+      url: https://tailscale.com/blog/rbac-like-it-was-meant-to-be/
+    - title: The Case for Granular Permissions
+      description: Discuss the limitations of RBAC and how ABAC (Attribute-Based Access Control) addresses them.
+      url: https://cerbos.dev/blog/the-case-for-granular-permissions
+    - title: In Search For a Perfect Access Control System
+      description: The historical origins of authorization schemes. Hints at the future of sharing, trust and delegation between different teams and organizations.
+      url: https://web.archive.org/web/20240421203937/https://goteleport.com/blog/access-controls/
+    - title: GCP's IAM syntax is better than AWS's
+      description: The minutiae of permission design in GCP improves the developer's experience.
+      url: https://web.archive.org/web/20251208231427/https://ucarion.com/iam-operation-syntax
+    - title: Semantic-based Automated Reasoning for AWS Access Policies using SMT
+      description: Zelkova is how AWS does it. This system perform symbolic analysis of IAM policies, and solve the reachability of resources according user's rights and access constraints. Also see the higher-level [introduction given at re:inforce 2019](https://youtu.be/x6wsTFnU3eY?t=2111).
+      url: https://d1.awsstatic.com/Security/pdfs/Semantic_Based_Automated_Reasoning_for_AWS_Access_Policies_Using_SMT.pdf
+    - title: Authorization Academy
+      description: An in-depth, vendor-agnostic treatment of authorization that emphasizes mental models. This guide shows the reader how to think about their authorization needs in order to make good decisions about their authorization architecture and model.
+      url: https://www.osohq.com/academy
+  - title: RBAC frameworks
+    description: "[Role-Based Access Control](https://en.wikipedia.org/wiki/Role-based_access_control) is the classical model to map users to permissions by the way of roles."
+    links:
+    - title: Athenz
+      description: 🆓 Set of services and libraries supporting service authentication and role-based authorization for provisioning and configuration.
+      url: https://github.com/AthenZ/athenz
+    - title: Biscuit
+      description: Merges concepts from cookies, JWTs, macaroons and Open Policy Agent. “It provide a logic language based on Datalog to write authorization policies. It can store data, like JWT, or small conditions like Macaroons, but it is also able to represent more complex rules like role-based access control, delegation, hierarchies.”
+      url: https://www.clever-cloud.com/blog/engineering/2021/04/12/introduction-to-biscuit/
+    - title: Cerbos
+      description: 💸 An authorization endpoint to write context-aware access control policies.
+      url: https://github.com/cerbos/cerbos
+    - title: FerrisKey
+      description: 🆓 Self-hosted, open-source, RBAC system written in Rust.
+      url: https://github.com/ferriskey/ferriskey
+  - title: ABAC frameworks
+    description: "[Attribute-Based Access Control](https://en.wikipedia.org/wiki/Attribute-based_access_control) is an evolution of RBAC, in which roles are replaced by attributes, allowing the implementation of more complex policy-based access control."
+    links:
+    - title: Keto
+      description: 💸 Policy decision point. It uses a set of access control policies, similar to AWS policies, in order to determine whether a subject is authorized to perform a certain action on a resource.
+      url: https://github.com/ory/keto
+    - title: Ladon
+      description: 💸 Access control library, inspired by AWS.
+      url: https://github.com/ory/ladon
+    - title: Casbin
+      description: 🆓 Open-source access control library for Golang projects.
+      url: https://github.com/apache/casbin
+    - title: Open Policy Agent
+      description: 🆓 An open-source general-purpose decision engine to create and enforce ABAC policies.
+      url: https://github.com/open-policy-agent/opa
+  - title: ReBAC frameworks
+    description: The [Relationship-Based Access Control](https://en.wikipedia.org/wiki/Relationship-based_access_control) model is a more flexible and powerful version of RBAC and is the preferred one for cloud systems.
+    links:
+    - title: "Zanzibar: Google's Consistent, Global Authorization System"
+      description: Scales to trillions of access control lists and millions of authorization requests per second to support services used by billions of people. It has maintained 95th-percentile latency of less than 10 milliseconds and availability of greater than 99.999% over 3 years of production use. [Other bits not in the paper](https://nitter.tiekoetter.com/LeaKissner/status/1136626971566149633). [Zanzibar Academy](https://zanzibar.academy/) is a site dedicated to explaining how Zanzibar works.
+      url: https://web.archive.org/web/20191207160155/https://ai.google/research/pubs/pub48190
+    - title: SpiceDB
+      description: 💸 An open source database system for managing security-critical application permissions inspired by Zanzibar.
+      url: https://github.com/authzed/spicedb
+    - title: Permify
+      description: 💸 Another open-source authorization as a service inspired by Google Zanzibar, and see [how it compares to other Zanzibar-inspired tools](https://permify.notion.site/Differentiation-Between-Zanzibar-Products-ad4732da62e64655bc82d3abe25f48b6).
+      url: https://github.com/Permify/permify
+    - title: Topaz
+      description: 💸 An open-source project which combines the policy-as-code and decision logging of OPA with a Zanzibar-modeled directory.
+      url: https://github.com/aserto-dev/topaz
+    - title: Open Policy Administration Layer
+      description: 💸 Open Source administration layer for OPA, detecting changes to both policy and policy data in realtime and pushing live updates to OPA agents. OPAL brings open-policy up to the speed needed by live applications.
+      url: https://github.com/permitio/opal
+  - title: AWS policy tools
+    description: Tools and resources exclusively targeting the [AWS IAM policies](http://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies.html) ecosystem.
+    links:
+    - title: An AWS IAM Security Tooling Reference
+      description: A comprehensive list of (maintained) tools for AWS IAM.
+      url: https://ramimac.me/aws-iam-tools-2024
+    - title: Become an AWS IAM Policy Ninja
+      description: “In my nearly 5 years at Amazon, I carve out a little time each day, each week to look through the forums, customer tickets to try to find out where people are having trouble.”
+      url: https://www.youtube.com/watch?v=y7-fAT3z8Lo
+    - title: AWS IAM Roles, a tale of unnecessary complexity
+      description: The history of fast-growing AWS explains how the current scheme came to be, and how it compares to GCP's resource hierarchy.
+      url: https://infosec.rodeo/posts/thoughts-on-aws-iam/
+    - title: Policy Sentry
+      description: 🆓 Writing security-conscious IAM Policies by hand can be very tedious and inefficient. Policy Sentry helps users to create least-privilege policies in a matter of seconds.
+      url: https://github.com/salesforce/policy_sentry
+    - title: IAM Floyd
+      description: 🆓 AWS IAM policy statement generator with fluent interface. Helps with creating type safe IAM policies and writing more restrictive/secure statements by offering conditions and ARN generation via IntelliSense. Available for Node.js, Python, .Net and Java.
+      url: https://github.com/udondan/iam-floyd
+    - title: IAMbic
+      description: 💸 GitOps for IAM. The Terraform of Cloud IAM. IAMbic is a multi-cloud identity and access management (IAM) control plane that centralizes and simplifies cloud access and permissions. It maintains an eventually consistent, human-readable, bi-directional representation of IAM in version control.
+      url: https://github.com/noqdev/iambic
+  - title: Macaroons
+    description: A clever curiosity to distribute and delegate authorization.
+    links:
+    - title: Google's Macaroons in Five Minutes or Less
+      description: If I'm given a Macaroon that authorizes me to perform some action(s) under certain restrictions, I can non-interactively build a second Macaroon with stricter restrictions that I can then give to you.
+      url: https://web.archive.org/web/20240521142227/https://blog.bren2010.io/blog/googles-macaroons
+    - title: "Macaroons: Cookies with Contextual Caveats for Decentralized Authorization in the Cloud"
+      description: Google's original paper.
+      url: https://web.archive.org/web/20191009113323/https://ai.google/research/pubs/pub41892
+    - title: Google paper's author compares Macaroons and JWTs
+      description: As a consumer/verifier of macaroons, they allow you (through third-party caveats) to defer some authorization decisions to someone else. JWTs don't.
+      url: https://news.ycombinator.com/item?id=14294463
+  - title: Other tools
+    links:
+    - title: Gubernator
+      description: 🆓 High performance rate-limiting micro-service and library.
+      url: https://github.com/gubernator-io/gubernator
+- title: OAuth2 & OpenID
+  description: "[OAuth 2.0](https://en.wikipedia.org/wiki/OAuth#OAuth_2.0) is a *delegated authorization* framework. [OpenID Connect (OIDC)](https://en.wikipedia.org/wiki/OpenID_Connect) is an *authentication* layer on top of it."
+  links:
+  - title: Descope
+    description: Drag and drop your auth. Add authentication, user management, and authorization to your app with a few lines of code.
+    url: https://www.descope.com/?utm_source=awesome-iam&utm_medium=referral&utm_campaign=awesome-iam-oss-sponsorship
+  - title: Awesome OpenID Connect
+    description: A curated list of providers, services, libraries, and resources for OpenID Connect.
+    url: https://github.com/cerberauth/awesome-openid-connect
+  - title: An Illustrated Guide to OAuth and OpenID Connect
+    description: Explain how these standards work using simplified illustrations.
+    url: https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc
+  - title: OAuth 2 Simplified
+    description: A reference article describing the protocol in simplified format to help developers and service providers implement it.
+    url: https://aaronparecki.com/oauth-2-simplified/
+  - title: OAuth 2.0 and OpenID Connect (in plain English)
+    description: Starts with an historical context on how these standards came to be, clears up the inaccuracies in the vocabulary, then details the protocols and its pitfalls to make it less intimidating.
+    url: https://www.youtube.com/watch?v=996OiexHze0
+  - title: OAuth in one picture
+    description: A nice summary card.
+    url: https://mobile.twitter.com/kamranahmedse/status/1276994010423361540
+  - title: How to Implement a Secure Central Authentication Service in Six Steps
+    description: Got multiple legacy systems to merge with their own login methods and accounts? Here is how to merge all that mess by the way of OIDC.
+    url: https://shopify.engineering/implement-secure-central-authentication-service-six-steps
+  - title: Open-Sourcing BuzzFeed's SSO Experience
+    description: OAuth2-friendly adaptation of the Central Authentication Service (CAS) protocol. You'll find there good OAuth user flow diagrams.
+    url: https://increment.com/security/open-sourcing-buzzfeeds-single-sign-on-process/
+  - title: OAuth 2.0 Security Best Current Practice
+    description: “Updates and extends the OAuth 2.0 Security Threat Model to incorporate practical experiences gathered since OAuth 2.0 was published and covers new threats relevant due to the broader application”.
+    url: https://datatracker.ietf.org/doc/html/rfc9700
+  - title: Hidden OAuth attack vectors
+    description: How to identify and exploit some of the key vulnerabilities found in OAuth 2.0 authentication mechanisms.
+    url: https://portswigger.net/web-security/oauth
+  - title: PKCE Explained
+    description: “PKCE is used to provide one more security layer to the authorization code flow in OAuth and OpenID Connect.”
+    url: https://www.loginradius.com/blog/engineering/pkce/
+  - title: Hydra
+    description: 💸 Open-source OIDC & OAuth2 Server Provider.
+    url: https://github.com/ory/hydra
+  - title: Keycloak
+    description: 🆓 Open-source Identity and Access Management. Supports OIDC, OAuth 2 and SAML 2, LDAP and AD directories, password policies.
+    url: https://github.com/keycloak/keycloak
+  - title: Casdoor
+    description: 🆓 A UI-first centralized authentication / Single-Sign-On (SSO) platform. Supports OAuth 2, OIDC, SAML 2, CAS, LDAP and SCIM, social logins, user management, WebAuthn and TOTP/MFA.
+    url: https://github.com/casdoor/casdoor
+  - title: authentik
+    description: 💸 Open-source Identity Provider similar to Keycloak.
+    url: https://github.com/goauthentik/authentik
+  - title: ZITADEL
+    description: 💸 An Open-Source solution built with Go and Angular to manage all your systems, users and service accounts together with their roles and external identities. ZITADEL provides you with OIDC, OAuth 2.0, login & register flows, passwordless and MFA authentication. All this is built on top of eventsourcing in combination with CQRS to provide a great audit trail.
+    url: https://github.com/zitadel/zitadel
+  - title: obligator
+    description: 🆓 Simple and opinionated OpenID Connect server designed for self-hosters. Single static binary with flat-file or SQLite storage.
+    url: https://github.com/lastlogin-net/obligator
+- title: SAML
+  description: Security Assertion Markup Language (SAML) 2.0 is a means to exchange authorization and authentication between services, like OAuth/OpenID protocols above.
+  links:
+  - title: SAML vs. OAuth
+    description: "“OAuth is a protocol for authorization: it ensures Bob goes to the right parking lot. In contrast, SAML is a protocol for authentication, or allowing Bob to get past the guardhouse.”"
+    url: https://web.archive.org/web/20230327071347/https://www.cloudflare.com/learning/access-management/what-is-oauth/
+  - title: The Difference Between SAML 2.0 and OAuth 2.0
+    description: “Even though SAML was actually designed to be widely applicable, its contemporary usage is typically shifted towards enterprise SSO scenarios. On the other hand, OAuth was designed for use with applications on the Internet, especially for delegated authorisation.”
+    url: https://www.ubisecure.com/uncategorized/difference-between-saml-and-oauth/
+  - title: What's the Difference Between OAuth, OpenID Connect, and SAML?
+    description: Identity is hard. Another take on the different protocol is always welcome to help makes sense of it all.
+    url: https://www.okta.com/identity-101/whats-the-difference-between-oauth-openid-connect-and-saml/
+  - title: The Beer Drinker's Guide to SAML
+    description: SAML is arcane at times. A another analogy might helps get more sense out of it.
+    url: https://duo.com/blog/the-beer-drinkers-guide-to-saml
+  - title: "SAML: A Fractal of Bad Design"
+    description: "“SAML is being crushed under the weight of its own complexity.” The author lists five flaws that compound: **“1. Built on XML; 2. Canonicalization; 3. Enveloped signatures; 4. 'Kitchen-sink' design; 5. Ossification.”** So instead of one more mitigation, identity providers get a deprecation plan: stop onboarding SAML integrations, migrate customers to OIDC, set a sunset date."
+    url: https://blog.trailofbits.com/2026/09/21/saml-a-fractal-of-bad-design/
+  - title: SAML is insecure by design
+    description: Not only weird, SAML is also insecure by design, as it relies on signatures based on XML canonicalization, not XML byte stream. Which means you can exploit XML parser/encoder differences.
+    url: https://joonas.fi/2021/08/saml-is-insecure-by-design/
+  - title: The Difficulties of SAML Single Logout
+    description: On the technical and UX issues of single logout implementations.
+    url: https://shibboleth.atlassian.net/wiki/spaces/CONCEPT/pages/928645229/SLOIssues
+  - title: The SSO Wall of Shame
+    description: A documented rant on the excessive pricing practiced by SaaS providers to activate SSO on their product. The author's point is, as a core security feature, SSO should be reasonably priced and not part of an exclusive tier.
+    url: https://sso.tax
+- title: Secret Management
+  description: Architectures, software and hardware allowing the storage and usage of secrets to allow for authentication and authorization, while maintaining the chain of trust.
+  links:
+  - title: Secret at Scale at Netflix
+    description: Solution based on blind signatures. See the [slides](https://web.archive.org/web/20251203022343/https://rwc.iacr.org/2018/Slides/Mehta.pdf).
+    url: https://www.youtube.com/watch?v=K0EOPddWpsE
+  - title: High Availability in Google's Internal KMS
+    description: Not GCP's KMS, but the one at the core of their infrastructure. See the [slides](https://web.archive.org/web/20251203022343/https://rwc.iacr.org/2018/Slides/Kanagala.pdf).
+    url: https://www.youtube.com/watch?v=5T_c-lqgjso
+  - title: HashiCorp Vault
+    description: 💸 Secure, store and tightly control access to tokens, passwords, certificates, encryption keys.
+    url: https://github.com/hashicorp/vault
+  - title: Infisical
+    description: 💸 An alternative to HashiCorp Vault.
+    url: https://github.com/Infisical/infisical
+  - title: "`sops`"
+    description: 🆓 Editor of encrypted files that supports YAML, JSON, ENV, INI and BINARY formats and encrypts with AWS KMS, GCP KMS, Azure Key Vault, age, and PGP.
+    url: https://github.com/getsops/sops
+  - title: "`gitleaks`"
+    description: 🆓 Audit Git repos for secrets.
+    url: https://github.com/gitleaks/gitleaks
+  - title: "`trufflehog`"
+    description: 💸 Searches through Git repositories for high entropy strings and secrets, digging deep into commit history.
+    url: https://github.com/trufflesecurity/trufflehog
+  subcategories:
+  - title: Hardware Security Module (HSM)
+    description: HSMs are physical devices guaranteeing security of secret management at the hardware level.
+    links:
+    - title: "HSM: What they are and why it's likely that you've (indirectly) used one today"
+      description: Really basic overview of HSM usages.
+      url: https://web.archive.org/web/20260404010649/https://rwc.iacr.org/2015/Slides/RWC-2015-Hampton.pdf
+    - title: Tidbits on AWS Cloud HSM hardware
+      description: AWS CloudHSM Classic is backed by SafeNet's Luna HSM, current CloudHSM rely on Cavium's Nitrox, which allows for partitionable "virtual HSMs".
+      url: https://news.ycombinator.com/item?id=16759383
+    - title: Keystone
+      description: 🆓 Open-source project for building trusted execution environments (TEE) with secure hardware enclaves, based on the RISC-V architecture.
+      url: https://github.com/keystone-enclave/keystone
+    - title: Project Oak
+      description: 🆓 A specification and a reference implementation for the secure transfer, storage and processing of data.
+      url: https://github.com/project-oak/oak
+    - title: Everybody be cool, this is a robbery!
+      description: A case study of vulnerability and exploitability of a HSM (in French, sorry).
+      url: https://www.sstic.org/2019/presentation/hsm/
+- title: Trust & Safety
+  description: "Once you've got a significant user base, it is called a community. You'll then be responsible to protect it: the customer, people, the company, the business, and facilitate all interactions and transactions happening therein."
+  links:
+  - title: Trust and safety 101
+    description: A great introduction on the domain and its responsibilities.
+    url: https://www.csoonline.com/article/3206127/trust-and-safety-101.html
+  - title: What the Heck is Trust and Safety?
+    description: A couple of real use-case to demonstrate the role of a TnS team.
+    url: https://www.linkedin.com/pulse/what-heck-trust-safety-kenny-shi
+  - title: "Awesome List of Billing and Payments: Fraud links"
+    description: Section dedicated to fraud management for billing and payment, from our sister repository.
+    url: "https://github.com/kdeldycke/awesome-billing#fraud"
+  subcategories:
+  - title: User Identity
+    description: "Most businesses do not collect customer's identity to create user profiles to sell to third party, no. But you still have to: local laws require to keep track of contract relationships under the large [Know You Customer (KYC)](https://en.wikipedia.org/wiki/Know_your_customer) banner."
+    links:
+    - title: The Laws of Identity
+      description: "Is this paper aims at identity metasystem, its laws still provides great insights at smaller scale, especially the first law: to always allow user control and ask for consent to earn trust."
+      url: https://www.identityblog.com/stories/2005/05/13/TheLawsOfIdentity.pdf
+    - title: How Uber Got Lost
+      description: “To limit "friction" Uber allowed riders to sign up without requiring them to provide identity beyond an email — easily faked — or a phone number. (…) Vehicles were stolen and burned; drivers were assaulted, robbed and occasionally murdered. The company stuck with the low-friction sign-up system, even as violence increased.”
+      url: https://archive.ph/hvjKl
+    - title: "A Comparison of Personal Name Matching: Techniques and Practical Issues"
+      description: Customer name matching has lots of application, from account deduplication to fraud monitoring.
+      url: http://users.cecs.anu.edu.au/~Peter.Christen/publications/tr-cs-06-02.pdf
+    - title: Statistically Likely Usernames
+      description: 🆓 Wordlists for creating statistically likely usernames for use in username-enumeration, simulated password-attacks and other security testing tasks.
+      url: https://github.com/insidetrust/statistically-likely-usernames
+    - title: Facebook Dangerous Individuals and Organizations List
+      description: Some groups and content are illegal in some juridictions. This is an example of a blocklist.
+      url: https://theintercept.com/document/facebook-dangerous-individuals-and-organizations-list-reproduced-snapshot/
+    - title: Ballerine
+      description: 💸 An open-source infrastructure for user identity and risk management.
+      url: https://github.com/ballerine-io/ballerine
+    - title: Sherlock
+      description: 🆓 Hunt down social media accounts by username across social networks.
+      url: https://github.com/sherlock-project/sherlock
+  - title: Fraud
+    description: As an online service provider, you're exposed to fraud, crime and abuses. You'll be surprised by how much people gets clever when it comes to money. Expect any bug or discrepancies in your workflow to be exploited for financial gain.
+    links:
+    - title: After Car2Go eased its background checks, 75 of its vehicles were stolen in one day.
+      description: Why background check are sometimes necessary.
+      url: https://web.archive.org/web/20230526073109/https://www.bloomberg.com/news/articles/2019-07-11/mercedes-thieves-showed-just-how-vulnerable-car-sharing-can-be
+    - title: Investigation into the Unusual Signups
+      description: A really detailed analysis of suspicious contributor signups on OpenStreetMap. This beautiful and high-level report demonstrating an orchestrated and directed campaign might serve as a template for fraud reports.
+      url: https://openstreetmap.lu/MWGGlobalLogicReport20181226.pdf
+    - title: United States v. Javice
+      description: "Counting records is not verifying identities. A startup with 293,192 users claimed 4.265 million to its buyer, and had a data scientist generate a synthetic file of that size. The validation did not catch it: “Neither Frank nor JPMC asked Vendor-1 to verify the authenticity or accuracy of data in the Synthetic Data Set, but instead retained Vendor-1 to count the number of records and verify the percentage of the submitted data fields that were populated with data.”"
+      url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.596549/gov.uscourts.nysd.596549.1.0_1.pdf
+    - title: "MIDAS: Detecting Microcluster Anomalies in Edge Streams"
+      description: 🆓 A proposed method to “detects microcluster anomalies, or suddenly arriving groups of suspiciously similar edges, in edge streams, using constant time and memory.”
+      url: https://github.com/Stream-AD/MIDAS
+    - title: Gephi
+      description: 🆓 Open-source platform for visualizing and manipulating large graphs.
+      url: https://github.com/gephi/gephi
+  - title: Moderation
+    description: Any online communities, not only those related to gaming and social networks, requires their operator to invest a lot of resource and energy to moderate it.
+    links:
+    - title: "Still Logged In: What AR and VR Can Learn from MMOs"
+      description: "“If you host an online community, where people can harm another person: you are on the hook. And if you can't afford to be on the hook, don't host an online community”."
+      url: https://youtu.be/kgw8RLHv1j4?t=534
+    - title: You either die an MVP or live long enough to build content moderation
+      description: "“You can think about the solution space for this problem by considering three dimensions: cost, accuracy and speed. And two approaches: human review and machine review. Humans are great in one of these dimensions: accuracy. The downside is that humans are expensive and slow. Machines, or robots, are great at the other two dimensions: cost and speed - they're much cheaper and faster. But the goal is to find a robot solution that is also sufficiently accurate for your needs.”"
+      url: https://mux.com/blog/you-either-die-an-mvp-or-live-long-enough-to-build-content-moderation/
+    - title: The despair and darkness of people will get to you
+      description: Moderation of huge social networks is performed by an army of outsourced subcontractors. These people are exposed to the worst and generally ends up with PTSD.
+      url: https://restofworld.org/2020/facebook-international-content-moderators/
+    - title: The Cleaners
+      description: A documentary on these teams of underpaid people removing posts and deleting accounts.
+      url: https://thoughtmaybe.com/the-cleaners/
+  - title: Threat Intelligence
+    description: How to detect, unmask and classify offensive online activities. Most of the time these are monitored by security, networking and/or infrastructure engineering teams. Still, these are good resources for T&S and IAM people, who might be called upon for additional expertise for analysis and handling of threats.
+    links:
+    - title: Awesome Threat Intelligence
+      description: "“A concise definition of Threat Intelligence: evidence-based knowledge, including context, mechanisms, indicators, implications and actionable advice, about an existing or emerging menace or hazard to assets that can be used to inform decisions regarding the subject's response to that menace or hazard.”"
+      url: https://github.com/hslatman/awesome-threat-intelligence
+    - title: SpiderFoot
+      description: 🆓 An open source intelligence (OSINT) automation tool. It integrates with just about every data source available and uses a range of methods for data analysis, making that data easy to navigate.
+      url: https://github.com/poppopjmp/spiderfoot
+    - title: OSINT Stuff Tool Collection
+      description: "“A collection of several hundred online tools for OSINT”: domain, IP, email, username and social-network lookups useful for unmasking fraud and abuse."
+      url: https://github.com/cipher387/osint_stuff_tool_collection
+    - title: Maigret
+      description: 🆓 “Collect a dossier on a person by username from 3000+ sites”, useful for account enumeration and unmasking fraud or abuse.
+      url: https://github.com/soxoj/maigret
+    - title: Standards related to Threat Intelligence
+      description: Open standards, tools and methodologies to support threat intelligence analysis.
+      url: https://www.threat-intelligence.eu/standards/
+    - title: MISP taxonomies and classification
+      description: Tags to organize information on “threat intelligence including cyber security indicators, financial fraud or counter-terrorism information.”
+      url: https://www.misp-project.org/taxonomies.html
+    - title: "Browser Fingerprinting: A survey"
+      description: Fingerprints can be used as a source of signals to identify bots and fraudsters.
+      url: https://arxiv.org/pdf/1905.01051.pdf
+    - title: The challenges of file formats
+      description: At one point you will let users upload files in your system. Here is a [corpus of suspicious media files](https://github.com/corkami/pocs) that can be leveraged by scammers =to bypass security or fool users.
+      url: https://speakerdeck.com/ange/the-challenges-of-file-formats
+    - title: SecLists
+      description: 🆓 Collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+      url: https://github.com/danielmiessler/SecLists
+    - title: PhishingKitTracker
+      description: 🆓 CSV database of email addresses used by threat actor in phishing kits.
+      url: https://github.com/neonprimetime/PhishingKitTracker
+    - title: PhoneInfoga
+      description: 🆓 Tools to scan phone numbers using only free resources. The goal is to first gather standard information such as country, area, carrier and line type on any international phone numbers with a very good accuracy. Then search for footprints on search engines to try to find the VoIP provider or identify the owner.
+      url: https://github.com/sundowndev/PhoneInfoga
+    - title: Confusable Homoglyphs
+      description: 🆓 Homoglyphs is a common phishing trick.
+      url: https://git.sr.ht/~valhalla/confusable_homoglyphs
+  - title: Captcha
+    description: Another line of defense against spammers.
+    links:
+    - title: Awesome Captcha
+      description: Reference all open-source captcha libraries, integration, alternatives and cracking tools.
+      url: https://github.com/ZYSzys/awesome-captcha
+    - title: reCaptcha
+      description: 💸 Still an effective, economical and quick solution when your company can't afford to have a dedicated team to fight bots and spammers at internet scale.
+      url: https://www.google.com/recaptcha
+    - title: You (probably) don't need ReCAPTCHA
+      description: Starts with a rant on how the service is a privacy nightmare and is tedious UI-wise, then list alternatives.
+      url: https://web.archive.org/web/20190611190134/https://kevv.net/you-probably-dont-need-recaptcha/
+    - title: Anubis
+      description: 🆓 An open-source solution to protect upstream resources from scraper bots.
+      url: https://github.com/TecharoHQ/anubis
+    - title: Anti-captcha
+      description: 💸 Captchas solving service.
+      url: https://anti-captcha.com
+- title: Blocklists
+  description: The first mechanical line of defense against abuses consist in plain and simple deny-listing. This is the low-hanging fruit of fraud fighting, but you'll be surprised how they're still effective.
+  links:
+  - title: Bloom Filter
+    description: Perfect for this use-case, as bloom filters are designed to quickly check if an element is not in a (large) set. Variations of bloom filters exist for specific data types.
+    url: https://en.wikipedia.org/wiki/Bloom_filter
+  - title: How Radix trees made blocking IPs 5000 times faster
+    description: Radix trees might come handy to speed-up IP blocklists.
+    url: https://web.archive.org/web/2021/https://blog.sqreen.com/demystifying-radix-trees/
+  subcategories:
+  - title: Hostnames and Subdomains
+    description: Useful to identified clients, catch and block swarms of bots, and limit effects of dDOS.
+    links:
+    - title: "`hosts`"
+      description: 🆓 Consolidates reputable hosts files, and merges them into a unified hosts file with duplicates removed.
+      url: https://github.com/StevenBlack/hosts
+    - title: "`nextdns/metadata`"
+      description: 💸 Extensive collection of list for security, privacy and parental control.
+      url: https://github.com/nextdns/metadata
+    - title: The Public Suffix List
+      description: 🆓 Mozilla's registry of public suffixes, under which Internet users can (or historically could) directly register names.
+      url: https://github.com/publicsuffix/list
+    - title: Country IP Blocks
+      description: 🆓 CIDR country-level IP data, straight from the Regional Internet Registries, updated hourly.
+      url: https://github.com/herrbischoff/country-ip-blocks
+    - title: "`common-domain-prefix-suffix-list.tsv`"
+      description: Top-5000 most common domain prefix/suffix list.
+      url: https://gist.github.com/erikig/826f49442929e9ecfab6d7c481870700
+    - title: "`xkeyscorerules100.txt`"
+      description: NSA's [XKeyscore](https://en.wikipedia.org/wiki/XKeyscore) matching rules for TOR and other anonymity preserving tools.
+      url: https://gist.github.com/sehrgut/324626fa370f044dbca7
+    - title: AMF site blocklist
+      description: Official French denylist of money-related fraud sites.
+      url: https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde
+  - title: Emails
+    links:
+    - title: Burner email providers
+      description: 🆓 A list of temporary email providers. And its [derivative Python module](https://github.com/disposable-email-domains/disposable-email-domains).
+      url: https://github.com/wesbos/burner-email-providers
+    - title: MailChecker
+      description: 💸 Cross-language temporary (disposable/throwaway) email detection library.
+      url: https://github.com/FGRibreau/mailchecker
+    - title: "`check-if-email-exists`"
+      description: 💸 Verify an email address's reachability over SMTP without sending anything, catching typos, disposable domains and role accounts at signup.
+      url: https://github.com/reacherhq/check-if-email-exists
+    - title: Temporary Email Address Domains
+      description: A list of domains for disposable and temporary email addresses. Useful for filtering your email list to increase open rates (sending email to these domains likely will not be opened).
+      url: https://gist.github.com/adamloving/4401361
+    - title: "`gman`"
+      description: 🆓 “A Ruby gem to check if the owner of a given email address or website is working for THE MAN (a.k.a verifies government domains).” Good resource to hunt for potential government customers in your user base.
+      url: https://github.com/benbalter/gman
+  - title: Reserved IDs
+    links:
+    - title: General List of Reserved Words
+      description: This is a general list of words you may want to consider reserving, in a system where users can pick any name.
+      url: https://gist.github.com/stuartpb/5710271
+    - title: Hostnames and usernames to reserve
+      description: List of all the names that should be restricted from registration in automated systems.
+      url: https://ldpreload.com/blog/names-to-reserve
+  - title: Profanity
+    links:
+    - title: List of Dirty, Naughty, Obscene, and Otherwise Bad Words
+      description: 🆓 Profanity blocklist from Shutterstock.
+      url: https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words
+    - title: "`profanity-check`"
+      description: 🆓 Uses a linear SVM model trained on 200k human-labeled samples of clean and profane text strings.
+      url: https://github.com/vzhou842/profanity-check
+- title: Privacy
+  description: As the guardian of user's data, the IAM stack is deeply bounded by the respect of privacy.
+  links:
+  - title: "Paper we love: Privacy"
+    description: A collection of scientific studies of schemes providing privacy by design.
+    url: https://github.com/papers-we-love/papers-we-love/tree/master/privacy
+  - title: Have I been Pwned?
+    description: Data breach index.
+    url: https://haveibeenpwned.com
+  - title: Automated security testing for Software Developers
+    description: Most privacy breaches were allowed by known vulnerabilities in third-party dependencies. Here is how to detect them by the way of CI/CD.
+    url: https://fahrplan.events.ccc.de/camp/2019/Fahrplan/system/event_attachments/attachments/000/003/798/original/security_cccamp.pdf
+  - title: Email marketing regulations around the world
+    description: 🆓 As the world becomes increasingly connected, the email marketing regulation landscape becomes more and more complex.
+    url: https://github.com/threeheartsdigital/email-marketing-regulations
+  subcategories:
+  - title: Anonymization
+    description: As a central repository of user data, the IAM stack stakeholders have to prevent any leakage of business and customer data. To allow for internal analytics, anonymization is required.
+    links:
+    - title: The False Allure of Hashing for Anonymization
+      description: Hashing is not sufficient for anonymization no. But still it is good enough for pseudonymization (which is allowed by the GDPR).
+      url: https://web.archive.org/web/20220927004103/https://goteleport.com/blog/hashing-for-anonymization/
+    - title: "Four cents to deanonymize: Companies reverse hashed email addresses"
+      description: “Hashed email addresses can be easily reversed and linked to an individual”.
+      url: https://freedom-to-tinker.com/2018/04/09/four-cents-to-deanonymize-companies-reverse-hashed-email-addresses/
+    - title: Why differential privacy is awesome
+      description: Explain the intuition behind [differential privacy](https://en.wikipedia.org/wiki/Differential_privacy), a theoretical framework which allow sharing of aggregated data without compromising confidentiality. See follow-up articles with [more details](https://desfontain.es/privacy/differential-privacy-in-more-detail.html) and [practical aspects](https://desfontain.es/privacy/differential-privacy-in-practice.html).
+      url: https://desfontain.es/privacy/differential-privacy-awesomeness.html
+    - title: Presidio
+      description: 🆓 Context aware, pluggable and customizable data protection and PII data anonymization service for text and images.
+      url: https://github.com/data-privacy-stack/presidio
+  - title: GDPR
+    description: The well-known European privacy framework
+    links:
+    - title: GDPR Tracker
+      description: Europe's reference site.
+      url: https://gdpr.eu
+    - title: GDPR Developer Guide
+      description: Best practices for developers.
+      url: https://github.com/LINCnil/GDPR-Developer-Guide
+    - title: GDPR – A Practical guide for Developers
+      description: A one-page summary of the above.
+      url: https://techblog.bozho.net/gdpr-practical-guide-developers/
+    - title: Dark Patterns after the GDPR
+      description: This paper demonstrates that, because of the lack of GDPR law enforcements, dark patterns and implied consent are ubiquitous.
+      url: https://arxiv.org/pdf/2001.02479.pdf
+    - title: GDPR Enforcement Tracker
+      description: List of GDPR fines and penalties.
+      url: http://enforcementtracker.com
+- title: UX/UI
+  description: "As stakeholder of the IAM stack, you're going to implement in the backend the majority of the primitives required to build-up the sign-up tunnel and user onboarding. This is the first impression customers will get from your product, and can't be overlooked: you'll have to carefully design it with front-end experts. Here is a couple of guides to help you polish that experience."
+  links:
+  - title: The 2020 State of SaaS Product Onboarding
+    description: Covers all the important facets of user onboarding.
+    url: https://userpilot.com/saas-product-onboarding/
+  - title: User Onboarding Teardowns
+    description: A huge list of deconstructed first-time user signups.
+    url: https://www.useronboard.com/user-onboarding-teardowns/
+  - title: Discover UI Design Decisions Of Leading Companies
+    description: From Leaked Screenshots & A/B Tests.
+    url: https://goodui.org/leaks/
+  - title: Conversion Optimization
+    description: A collection of tactics to increase the chance of users finishing the account creation funnel.
+    url: "https://web.archive.org/web/2020/https://www.nickkolenda.com/conversion-optimization-psychology/#cro-tactic11"
+  - title: 11 Tips for Better Signup / Login UX
+    description: Some basic tips on the login form.
+    url: https://learnui.design/blog/tips-signup-login-ux.html
+  - title: Don't get clever with login forms
+    description: Create login forms that are simple, linkable, predictable, and play nicely with password managers.
+    url: http://bradfrost.com/blog/post/dont-get-clever-with-login-forms/
+  - title: Why are the username and password on two different pages?
+    description: "To support both SSO and password-based login. Now if breaking the login funnel in 2 steps is too infuriating to users, solve this as Dropbox does: [an AJAX request when you enter your username](https://news.ycombinator.com/item?id=19174355)."
+    url: https://www.twilio.com/blog/why-username-and-password-on-two-different-pages
+  - title: HTML attributes to improve your users' two factor authentication experience
+    description: “In this post we will look at the humble `<input>` element and the HTML attributes that will help speed up our users' two factor authentication experience”.
+    url: https://www.twilio.com/blog/html-attributes-two-factor-authentication-autocomplete
+  - title: Remove password masking
+    description: Summarizes the results from an academic study investigating the impact removing password masking has on consumer trust.
+    url: http://passwordmasking.com
+  - title: For anybody who thinks "I could build that in a weekend," this is how Slack decides to send a notification
+    description: Notifications are hard. Really hard.
+    url: https://twitter.com/ProductHunt/status/979912670970249221
+- title: Competitive Analysis
+  description: Keep track on the activity of open-source projects and companies operating in the domain.
+  links:
+  - title: Best-of Digital Identity
+    description: Ranking, popularity and activity status of open-source digital identity projects.
+    url: https://github.com/jruizaranguren/best-of-digital-identity
+  - title: AWS Security, Identity & Compliance announcements
+    description: The source of all new features added to the IAM perimeter.
+    url: https://aws.amazon.com/new/?whats-new-content-all.sort-by=item.additionalFields.postDateTime&whats-new-content-all.sort-order=desc&awsf.whats-new-categories=marketing-marchitecture%23security-identity-and-compliance
+  - title: GCP IAM release notes
+    description: "Also of note: [Identity Platform](https://cloud.google.com/identity-platform/docs/release-notes), [Resource Manager](https://cloud.google.com/resource-manager/docs/release-notes), [Key Management Service/HSM](https://cloud.google.com/kms/docs/release-notes), [Access Context Manager](https://cloud.google.com/access-context-manager/docs/release-notes), [Identity-Aware Proxy](https://cloud.google.com/iap/docs/release-notes), [Data Loss Prevention](https://cloud.google.com/dlp/docs/release-notes) and [Security Scanner](https://cloud.google.com/security-scanner/docs/release-notes)."
+    url: https://cloud.google.com/iam/docs/release-notes
+  - title: Unofficial Weekly Google Cloud Platform newsletter
+    description: "Relevant keywords: [`IAM`](https://www.gcpweekly.com/gcp-resources/tag/iam/) and [`Security`](https://www.gcpweekly.com/gcp-resources/tag/security/)."
+    url: https://www.gcpweekly.com
+  - title: DigitalOcean Accounts changelog
+    description: All the latest accounts updates on DO.
+    url: http://docs.digitalocean.com/release-notes/accounts/
+  - title: 163 AWS services explained in one line each
+    description: "Help makes sense of their huge service catalog. In the same spirit: [AWS In Plain English](https://expeditedsecurity.com/aws-in-plain-english/)."
+    url: "https://web.archive.org/web/20260301070017/https://adayinthelifeof.nl/2020/05/20/aws.html#discovering-aws"
+  - title: Google Cloud Developer's Cheat Sheet
+    description: Describe all GCP products in 4 words or less.
+    url: "https://github.com/priyankavergadia/google-cloud-4-words#the-google-cloud-developers-cheat-sheet"
+- title: History
+  links:
+  - title: cryptoanarchy.wiki
+    description: Cypherpunks overlaps with security. This wiki compiles information about the movement, its history and the people/events of note.
+    url: https://cryptoanarchy.wiki

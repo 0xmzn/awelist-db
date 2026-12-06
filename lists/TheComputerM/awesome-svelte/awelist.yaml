@@ -1,0 +1,725 @@
+- title: Resources
+  subcategories:
+  - title: Official Resources
+    links:
+    - title: Official Guide
+      description: ""
+      url: https://svelte.dev/tutorial
+    - title: API Reference
+      description: ""
+      url: https://svelte.dev/docs
+    - title: GitHub Repo
+      description: ""
+      url: https://github.com/sveltejs/svelte
+    - title: Changelog
+      description: ""
+      url: https://github.com/sveltejs/svelte/blob/master/packages/svelte/CHANGELOG.md
+  - title: Community
+    links:
+    - title: Bluesky
+      description: ""
+      url: https://bsky.app/profile/svelte.dev
+    - title: Discord
+      description: ""
+      url: https://svelte.dev/chat
+    - title: Reddit
+      description: ""
+      url: https://www.reddit.com/r/sveltejs/
+    - title: Japan Discord
+      description: Svelte 日本.
+      url: https://discord.com/invite/YTXq3ZtBbx
+  - title: Conferences
+    links:
+    - title: Svelte Summit
+      description: ""
+      url: https://sveltesummit.com/
+  - title: Podcasts
+    links:
+    - title: Svelte Radio
+      description: ""
+      url: https://www.svelteradio.com/
+  - title: YouTube Channels
+    links:
+    - title: Svelte Society
+      description: ""
+      url: https://www.youtube.com/channel/UCZSr5B0l07JXK2FIeWA0-jw
+    - title: Svelte Mastery
+      description: ""
+      url: https://www.youtube.com/channel/UCg6SQd5jnWo5Y70rZD9SQFA
+    - title: Joy of Code
+      description: ""
+      url: https://www.youtube.com/@JoyofCodeDev
+  - title: Tutorials
+    links:
+    - title: "Getting Started with Svelte 5: A Guide for React Developers"
+      description: Edistys
+      url: https://www.edistys.dev/blog/getting-started-with-svelte-5-a-guide-for-react-developers
+    - title: "Svelte 5 Basics - Complete Svelte 5 Course for Beginners"
+      description: Syntax (YouTube)
+      url: https://www.youtube.com/watch?v=8DQailPy3q8
+    - title: TutorialSearch
+      description: Free cross-platform search engine indexing 50,000+ tutorials from Udemy, Skillshare, Pluralsight, and other major learning platforms across 45+ categories.
+      url: https://tutorialsearch.io/?q=svelte
+  - title: Studies
+    description: Studies and research on the Svelte framework.
+    links:
+    - title: SvelteScaling
+      description: Does Svelte Scale? _(pre-v5)_
+      url: https://svelte-scaling.acmion.com/
+    - title: Will it Scale?
+      description: Finding Svelte's inflection point. _(pre-v5)_
+      url: https://github.com/halfnelson/svelte-it-will-scale
+- title: Integrations
+  subcategories:
+  - title: Preprocessing
+    links:
+    - title: svelte-preprocess
+      description: A preprocessor for PostCSS, SCSS, Less, Stylus, Coffeescript, TypeScript, Pug and much more.
+      url: https://github.com/sveltejs/svelte-preprocess
+    - title: MDSveX
+      description: Preprocessor for MDX markdown.
+      url: https://github.com/pngwn/MDsveX
+    - title: svelte-switch-case
+      description: Switch case syntax for Svelte.
+      url: https://github.com/l-portet/svelte-switch-case
+    - title: svelte-preprocess-less
+      description: Preprocessor for less.
+      url: https://github.com/ls-age/svelte-preprocess-less
+    - title: modular-css
+      description: Preprocessor support for modular-css.
+      url: https://github.com/tivac/modular-css/tree/main/packages/svelte
+    - title: svelte-preprocess-sass
+      description: Preprocessor for sass.
+      url: https://github.com/ls-age/svelte-preprocess-sass
+    - title: svelte-preprocess-markdown
+      description: Write Svelte components in markdown syntax.
+      url: https://github.com/AlexxNB/svelte-preprocess-markdown
+    - title: "@nvl/sveltex"
+      description: Svelte + Markdown + LaTeX.
+      url: https://github.com/nvlang/sveltex
+  - title: Mobile
+    description: UI frameworks for mobile.
+    links:
+    - title: Svelte Native
+      description: Svelte controlling native components via Nativescript.
+      url: https://svelte.nativescript.org/
+    - title: Framework7
+      description: Full featured HTML framework for building iOS & Android apps.
+      url: https://framework7.io/svelte/
+    - title: Capacitor
+      description: Build native mobile apps with web technology and Svelte.
+      url: https://capacitorjs.com/solution/svelte
+    - title: Capgo
+      description: Live updates / OTA for Capacitor apps.
+      url: https://capgo.app
+- title: State Libraries
+  links:
+  - title: svelte-asyncable
+    description: The Svelte store contract with support for asynchronous values.
+    url: https://github.com/sveltetools/svelte-asyncable
+  - title: exome
+    description: Simple proxy based state manager for deeply nested states.
+    url: https://github.com/Marcisbee/exome
+  - title: tanstack-store
+    description: Framework agnostic type-safe store w/ reactive framework adapters.
+    url: https://tanstack.com/store/latest/docs/framework/svelte/quick-start
+- title: UI Libraries
+  links:
+  - title: lomer-ui
+    description: A dead-simple CLI tool to instantly kickstart your components.
+    url: https://ui.lomer.dev
+  - title: shadcn-svelte
+    description: Beautifully designed components that you can copy and paste into your apps.
+    url: https://www.shadcn-svelte.com/
+  - title: SvelteUI
+    description: "all inclusive Svelte library - Components, Actions, Utilities, Animations."
+    url: https://svelteui.dev/
+  - title: Flowbite Svelte
+    description: Open-source Svelte UI components built with Tailwind CSS and Flowbite.
+    url: https://flowbite-svelte.com/
+  - title: Skeleton
+    description: Skeleton uses Tailwind utility classes and design system to easily create theme-able user interfaces.
+    url: https://www.skeleton.dev/docs/get-started
+  - title: Sveltestrap
+    description: Bootstrap 4 & 5 components.
+    url: https://github.com/sveltestrap/sveltestrap
+  - title: carbon-components-svelte
+    description: Svelte implementation of the IBM Carbon Design System.
+    url: https://github.com/IBM/carbon-components-svelte
+  - title: Svelte Material UI
+    description: Material UI Components.
+    url: https://github.com/hperrin/svelte-material-ui
+  - title: Melt UI
+    description: A collection of accessible, reusable, and composable headless component builders and utilities.
+    url: https://github.com/melt-ui/melt-ui
+  - title: attractions
+    description: A pretty cool and modern UI kit. _(pre-v5)_
+    url: https://github.com/illright/attractions
+  - title: ionic-svelte
+    description: Svelte integration with Ionic's UI for mobile app development, including many starters.
+    url: https://github.com/Tommertom/svelte-ionic-app
+  - title: YeSvelte
+    description: YeSvelte is flexible Svelte UI component library built on top of Bootstrap css.
+    url: https://www.yesvelte.com/
+  - title: Svelte UX
+    description: Large collection of components, actions, stores, and utilities to build highly interactive applications
+    url: https://github.com/techniq/svelte-ux
+  - title: STDF
+    description: Mobile web component library based on Svelte and Tailwind.
+    url: https://stdf.design
+  - title: M3 Svelte
+    description: Robust component library implementing Material Design 3
+    url: https://github.com/KTibow/m3-svelte
+  - title: AgnosUI
+    description: Highly configurable headless framework agnostic component library
+    url: https://amadeusitgroup.github.io/AgnosUI/latest/
+  - title: daisyUI
+    description: "The most popular component library for Tailwind CSS - `daisyUI` adds component class names to Tailwind CSS so you can make beautiful websites faster than ever."
+    url: https://daisyui.com/
+  - title: Smelte
+    description: UI framework with material components built with Tailwind CSS. _(pre-v5)_
+    url: https://github.com/matyunya/smelte
+  - title: SVAR Core for Svelte
+    description: A collection of 20+ Svelte UI components for building fast-performing, interactive and responsive web apps.
+    url: https://github.com/svar-widgets/core
+  - title: AgnosticUI
+    description: Accessible Svelte Component Primitives (that also work with React, Vue 3, and Angular).
+    url: https://github.com/agnosticui/agnosticui
+  - title: Svelte Animations
+    description: Consist of Svelte Magic UI, Svelte Aceternity UI, Svelte Luxe Components over 200+ Free Animation Components & 2 Templates
+    url: https://animation-svelte.vercel.app
+  - title: Svelte Marketing Blocks
+    description: A powerful library of 100+ marketing and UI blocks built using Shadcn Svelte, Tailwind CSS v4, and Svelte 5.
+    url: https://sv-blocks.vercel.app
+  - title: Quaff
+    description: An extensive UI framework featuring modern and elegant components following Material Design 3 principles.
+    url: https://quaff.dev
+  - title: retroui-svelte
+    description: A retro-styled component library for Svelte built on top of shadcn-svelte, offering 40+ customizable UI components for funky and playful interfaces.
+    url: https://retroui-svelte.netlify.app
+  - title: svelte-audio-ui
+    description: A set of accessible and composable Audio UI components. Built on top of shadcn-svelte, inspired by audio-ui, it's designed for you to copy, paste, and own.
+    url: https://svelte-audio-ui.vercel.app
+  - title: AgentsKit
+    description: Headless chat and agent components plus a store for building AI apps in Svelte, with a framework-agnostic core supporting streaming, tools, memory and RAG.
+    url: https://github.com/AgentsKit-io/agentskit
+  - title: human-kit
+    description: "Headless, accessible UI primitives for Svelte 5 - ARIA semantics, keyboard interaction and focus management included, styling left entirely to you."
+    url: https://ui.human-kit.com
+- title: UI Components
+  subcategories:
+  - title: Table
+    description: Tables and data grids.
+    links:
+    - title: "@vincjo/datatables"
+      description: A toolkit for creating datatable components with Svelte.
+      url: https://github.com/vincjo/datatables
+    - title: svelte-table
+      description: A table implementation that allows sorting and filtering.
+      url: https://github.com/dasDaniel/svelte-table
+    - title: svelte-generic-crud-table
+      description: Agnostic web-component for object-arrays with CRUD functionality. Sort and resize columns. Multiple tables per page.
+      url: https://github.com/ivosdc/svelte-generic-crud-table
+    - title: svelte-generic-table-pager
+      description: Svelte-generic-crud-table with paginator.
+      url: https://github.com/ivosdc/svelte-generic-table-pager
+    - title: powertable
+      description: PowerTable is a JavaScript component that turns JSON data into an interactive HTML table. This facilitates manual inspection, sorting, filtering, searching, and editing of the data.
+      url: https://github.com/muonw/powertable
+    - title: svelte-pivottable
+      description: Svelte-based pivot table library with drag'n'drop functionality.
+      url: https://github.com/jjagielka/svelte-pivottable
+    - title: SVAR DataGrid
+      description: A Svelte datagrid with in-cell editing, sorting, context menu, collapsible and frozen columns, tree data view, paging and virtual scrolling.
+      url: https://github.com/svar-widgets/grid
+    - title: svelte-datagrid
+      description: Powerful data grid library based on [revogrid](https://rv-grid.com) with best features from Excel.
+      url: https://github.com/revolist/svelte-datagrid
+    - title: "@wjfe/dataview"
+      description: Table for data visualization purposes with advanced features like column pinning, and the only component in the world that does cross-table column position synchronization for master-child scenarios.
+      url: https://github.com/WJSoftware/wjfe-dataview
+  - title: Notification
+    description: "Toaster / snackbar - Notify the user with a modeless temporary little popup."
+    links:
+    - title: svelte-notifications
+      description: Toast notifications component that can be used in any JS application.
+      url: https://github.com/beyonk-adventures/svelte-notifications
+    - title: svelte-favicon-badge
+      description: A custom component that adds a favicon and a badge that you can use to show for example number of unread messages, etc.
+      url: https://github.com/kevmodrome/svelte-favicon-badge
+    - title: "@zerodevx/svelte-toast"
+      description: Simple elegant toast notifications.
+      url: https://github.com/zerodevx/svelte-toast
+    - title: svelte-french-toast
+      description: Buttery smooth toast notifications for Svelte, inspired by React Hot Toast. Lightweight, customizable, and beautiful by default.
+      url: https://github.com/kbrgl/svelte-french-toast
+    - title: svelte-sonner
+      description: An opinionated toast component for Svelte.
+      url: https://github.com/wobsoriano/svelte-sonner
+    - title: Ding
+      description: Zero-dependency toast notifications for Svelte 5 with spring physics, where one toast stays on screen and a new call morphs it in place instead of stacking.
+      url: https://github.com/YusufCeng1z/ding
+  - title: Grid
+    links:
+    - title: svelte-grid-responsive
+      description: Bootstrap-inspired responsive grid system.
+      url: https://github.com/andrelmlins/svelte-grid-responsive
+    - title: svelte-flex
+      description: A simple and reusable flexbox component for Svelte.
+      url: https://github.com/himynameisdave/svelte-flex
+  - title: Icons
+    links:
+    - title: unplugin-icons
+      description: Access thousands of icons as components on-demand universally.
+      url: https://github.com/unplugin/unplugin-icons
+    - title: svelte-fa
+      description: Tiny FontAwesome 5 and 6 component.
+      url: https://github.com/Cweili/svelte-fa
+    - title: svelte-awesome
+      description: Awesome SVG icon component, built with Font Awesome icons.
+      url: https://github.com/RobBrazier/svelte-awesome
+    - title: steeze-ui/icons
+      description: Effortless Icon Packs & Components for Svelte, React, Vue and more.
+      url: https://github.com/steeze-ui/icons
+    - title: svelte-icons
+      description: Icon components.
+      url: https://github.com/AnxiousDarkly/svelte-icons
+    - title: svelte-heroicons
+      description: Icons, crafted by the creators of Tailwind CSS.
+      url: https://github.com/krowten/svelte-heroicons
+    - title: svelte-icomoon
+      description: It makes it very simple to use SVG icons in your Svelte projects.
+      url: https://github.com/aykutkardas/svelte-icomoon
+    - title: svelte-unicons
+      description: Unicons svg icons for Svelte based on @iconscout/unicons.
+      url: https://github.com/devShamim/svelte-unicons
+    - title: "@thesvg/svelte"
+      description: 5,600+ SVG brand and cloud icon components for Svelte. AWS, Azure, GCP, and 4,000+ brand logos.
+      url: https://github.com/glincker/thesvg
+    - title: lucide-svelte
+      description: Implementation of the lucide icon library for svelte applications.
+      url: https://github.com/lucide-icons/lucide
+    - title: svelte-icons-pack
+      description: Based on <https://github.com/react-icons/react-icons>.
+      url: https://github.com/leshak/svelte-icons-pack
+    - title: svesome
+      description: A fontawesome v6 icons wrapper for svelte its awesome.
+      url: https://github.com/pouchlabs/svesome
+    - title: hugeicons
+      description: Beautiful, production-ready icon package for Svelte with complete icon coverage.
+      url: https://github.com/hugeicons/svelte
+    - title: moving icons
+      description: A collection of beautifully crafted, animated Lucide icons.
+      url: https://github.com/jis3r/icons
+    - title: favicons.page
+      description: A `use:favicon` action that shows any website's icon as a sandboxed SVG, served by a privacy-first, self-hostable favicon service.
+      url: https://github.com/peleda-app/favicons/tree/main/clients/js
+  - title: Calendar
+    description: Display non-editable events in a calendar.
+    links:
+    - title: svelte-fullcalendar
+      description: A component wrapper around FullCalendar.
+      url: https://github.com/YogliB/svelte-fullcalendar
+    - title: svelte-calendar
+      description: A lightweight datepicker with neat animations and a unique UX.
+      url: https://github.com/6eDesign/svelte-calendar
+    - title: date-picker-svelte
+      description: A date and time picker for Svelte with clean UX.
+      url: https://github.com/probablykasper/date-picker-svelte
+    - title: "@schedule-x/svelte"
+      description: A material design event calendar library.
+      url: https://github.com/schedule-x/schedule-x
+  - title: Maps
+    links:
+    - title: svelte-googlemaps
+      description: Google Maps component.
+      url: https://github.com/beyonk-adventures/svelte-googlemaps
+    - title: svelte-mapbox
+      description: MapBox map and autocomplete components.
+      url: https://github.com/beyonk-adventures/svelte-mapbox
+    - title: leaflet-svelte
+      description: Svelte wrapper for Leaflet.
+      url: https://github.com/anoram/leaflet-svelte
+    - title: esri-svelte
+      description: Web application that shows how to use the ArcGIS API for JavaScript with Svelte.
+      url: https://github.com/gavinr-maps/esri-svelte-example
+    - title: svelte-maplibre
+      description: Svelte bindings for the MapLibre mapping library.
+      url: https://github.com/dimfeld/svelte-maplibre
+  - title: Charts
+    links:
+    - title: svelte-frappe-charts
+      description: Svelte bindings for frappe-charts.
+      url: https://github.com/himynameisdave/svelte-frappe-charts
+    - title: Layer Cake
+      description: A framework for mostly-reusable graphics with svelte
+      url: https://github.com/mhkeller/layercake
+    - title: LayerChart
+      description: Large collection of composable Svelte components to build a wide range of visualizations, built upon Layer Cake
+      url: https://github.com/techniq/layerchart
+    - title: SVAR Gantt Chart
+      description: An interactive, customizable Gantt chart component written in Svelte
+      url: https://github.com/svar-widgets/gantt
+  - title: Graphs
+    links:
+    - title: svelte-flow
+      description: A customizable Svelte component for building node-based editors and interactive diagrams by the creators of React Flow
+      url: https://svelteflow.dev
+  - title: Miscellaneous
+    links:
+    - title: number-flow
+      description: A component to transition, format, and localize numbers.
+      url: https://github.com/barvian/number-flow
+    - title: Svelte Tweakpane UI
+      description: UI elements from [Tweakpane](https://tweakpane.github.io/docs/) wrapped in a collection of idiomatic Svelte components.
+      url: https://kitschpatrol.com/svelte-tweakpane-ui
+    - title: svelte-tree-viewer
+      description: A lightweight component to render tree views.
+      url: https://github.com/kpulkit29/svelte-tree-viewer
+    - title: svelte-copyright
+      description: A Svelte component to format and display a copyright notice.
+      url: https://github.com/himynameisdave/svelte-copyright
+    - title: svelte-splitpanes
+      description: Full featured resizeable views panels.
+      url: https://github.com/orefalo/svelte-splitpanes
+    - title: mathjax-svelte
+      description: A Svelte component for MathJax.
+      url: https://github.com/WoolDoughnut310/mathjax-svelte
+    - title: svelte-stepper
+      description: A Svelte component for building animated step flows.
+      url: https://github.com/efstajas/svelte-stepper
+    - title: css-3d-progress
+      description: A 3D Progress Bar component
+      url: https://github.com/rofixro/css-3d-progress
+    - title: svelte-speedometer
+      description: Svelte component for showing speedometer like gauge using d3.
+      url: https://github.com/palerdot/svelte-speedometer
+    - title: embedz
+      description: Easy, dependency free embeds for Svelte and Vue.
+      url: https://github.com/embedz/embedz
+    - title: EmbedPDF
+      description: A modular, high-performance PDF viewer and editor built for Svelte, powered by PDFium. Fully extensible with plugins for annotations, redaction, thumbnails, and more.
+      url: https://www.embedpdf.com/docs/svelte/introduction
+    - title: File Viewer
+      description: An offline-first Svelte component that previews 206 file extensions with lazy renderer presets and no server-side conversion.
+      url: https://github.com/flyfish-dev/file-viewer/tree/main/packages/components/svelte
+    - title: Edra
+      description: Best Rich Text Editor, made for Svelte Developers with Tiptap.
+      url: https://edra.tsuzat.com
+    - title: svelte-streamdown
+      description: Port of [streamdown](https://streamdown.ai/). An all in one markdown renderer optimized for streaming with built in styles, math, mermaid, code highlighting support and more.
+      url: https://github.com/beynar/svelte-streamdown
+    - title: svelte-bash
+      description: A customizable terminal-style component for Svelte 5.
+      url: https://github.com/YusufCeng1z/svelte-bash
+    - title: crd-ui
+      description: Credit and debit card visualization for payment forms and saved-card views, with live brand detection and a 3D flip.
+      url: https://github.com/JuandaGarcia/crd-ui
+- title: Scaffold
+  description: Templates / boilerplate / starter kits / stack ensemble / Yeoman generator.
+  links:
+  - title: create-vite
+    description: Generates scaffold for a vite + svelte app.
+    url: "https://github.com/vitejs/vite/tree/main/packages/create-vite#readme"
+  - title: create-svelte
+    description: A CLI for creating a new SvelteKit project.
+    url: "https://github.com/sveltejs/kit/tree/master/packages/create-svelte#readme"
+  - title: saasstarter
+    description: A open source, fast, and free to host Svelte SaaS template.
+    url: https://github.com/CriticalMoments/CMSaasStarter
+  - title: Product Plate
+    description: An open-source SvelteKit + Convex starter for building SaaS products.
+    url: https://github.com/rodrgds/productplate
+  - title: svelte-pwa-template
+    description: A starter template for PWAs based in the official Template. _(pre-v5)_
+    url: https://github.com/tretapey/svelte-pwa
+  - title: vite-svelte-docker-template
+    description: Template for Svelte + Docker + Vite + Vitest.
+    url: https://github.com/bavragor/vite-svelte-docker-template
+  - title: svelte-docs-starter
+    description: A modern documentation template built with Svelte 5, MDSvex, and Tailwind CSS.
+    url: https://github.com/code-gio/svelte-docs-starter
+  - title: template-svelte
+    description: An official quickstart template with Phaser.
+    url: https://github.com/phaserjs/template-svelte
+  - title: generic-app-template
+    description: A open-source modern full-stack web application template built with SvelteKit + shadcn-svelte. Supports i18n, theming, cookie managment, SEO management, static content with mdsvex, a shell component and more.
+    url: https://github.com/GantonL/templates/tree/main/sveltekit-shadcn-v5
+  - title: My SvelteKit Starter
+    description: A production-ready SvelteKit boilerplate optimized for AI-assisted development, featuring Svelte 5 runes, Tailwind CSS v4, shadcn-svelte style components, i18n, and pre-configured agent instructions.
+    url: https://github.com/moisesvalero/my-sveltekit-starter
+  - title: microfolio
+    description: A static portfolio generator for creatives built with SvelteKit and Tailwind CSS 4, where content is just folders and Markdown files instead of a database, with interactive maps, EXIF metadata extraction and no tracking.
+    url: https://github.com/aker-dev/microfolio
+  - title: Svelte Commerce
+    description: A headless SvelteKit storefront that connects to Shopify, WooCommerce, Medusa, Saleor, Vendure and 21 other ecommerce backends through swappable connector packages.
+    url: https://github.com/itswadesh/svelte-commerce
+- title: Utilities
+  subcategories:
+  - title: Animations
+    links:
+    - title: AutoAnimate
+      description: A zero-config, drop-in animation utility that adds smooth transitions to your Svelte app.
+      url: https://auto-animate.formkit.com/
+    - title: svelte-typewriter
+      description: A simple and reusable typewriter effect for your Svelte applications.
+      url: https://github.com/henriquehbr/svelte-typewriter
+    - title: moving-icons
+      description: beautifully crafted, moving icons. for svelte. 🧡
+      url: https://github.com/jis3r/icons
+    - title: ssgoi
+      description: Native app-like page transitions with spring physics, 60fps on mobile, SSR-ready, and all modern browser support.
+      url: https://github.com/meursyphus/ssgoi
+  - title: Drag & Drop
+    links:
+    - title: neodrag
+      description: One Draggable to rule them all 💍.
+      url: https://github.com/PuruVJ/neodrag
+  - title: Forms
+    links:
+    - title: Superforms
+      description: SvelteKit library for handling server and client validation, and client-side display of forms.
+      url: https://superforms.rocks
+    - title: Formsnap
+      description: High level Svelte components for forms, built on top of Superforms and Zod.
+      url: https://www.formsnap.dev/
+    - title: felte
+      description: Extensible form library, with built-in Yup, Zod, Vest, and Superstruct validation.
+      url: https://felte.dev/
+    - title: vest
+      description: 🦺 Declarative form validation framework inspired by unit testing.
+      url: https://github.com/ealush/vest
+    - title: svelte-formly
+      description: A good solution to generate and control a dynamic forms using core and custom rules with customize styles. _(pre-v5)_
+      url: https://github.com/arabdevelop/svelte-formly
+    - title: svelte-form-builder
+      description: A No-code Drag n Drop Form Builder built for Svelte.
+      url: https://github.com/pragmatic-engineering/svelte-form-builder-community
+    - title: Svelte Form Builder
+      description: Create forms with Shadcn Svelte, Superforms and ZOD | Valibot Schema within minutes.
+      url: https://svelte-form-builder.vercel.app
+    - title: Formisch
+      description: A form library for Svelte with focus on performance, type safety and bundle size.
+      url: https://formisch.dev/svelte/guides/introduction/
+    subcategories:
+    - title: Form Components
+      description: Individual form components.
+      links:
+      - title: svelte-checkbox
+        description: A checkbox component (cool animation, customizable). _(pre-v5)_
+        url: https://github.com/HosseinShabani/svelte-checkbox
+      - title: svelte-toggle
+        description: Basic toggle component with styling. _(pre-v5)_
+        url: https://github.com/beyonk-adventures/svelte-toggle
+  - title: HTTP Requests
+    links:
+    - title: sswr
+      description: Svelte stale while revalidate (SWR) data fetching strategy.
+      url: https://github.com/ConsoleTVs/sswr
+    - title: svelte-query
+      description: Fetch, cache and update data in your Svelte applications all without touching any "global state".
+      url: https://sveltequery.vercel.app/
+    - title: tanstack-svelte-query
+      description: Framework agnostic type-safe query and mutation library for Svelte.
+      url: https://tanstack.com/query/latest/docs/svelte/overview
+    - title: "@stitchapi/svelte"
+      description: "Streaming-first StitchAPI bindings: typed, validated `stitchStore` / `stitchStreamStore` Svelte stores that re-render as response deltas arrive."
+      url: https://github.com/rejifald/StitchAPI/tree/main/packages/svelte
+  - title: Sound & Video
+    links:
+    - title: svelte-sound
+      description: Svelte Actions to play interaction sounds on target DOM events.
+      url: https://github.com/Rajaniraiyn/svelte-sound
+  - title: WebGL
+    links:
+    - title: svelthree
+      description: Component library for declarative construction of reactive and reusable three.js scene graphs.
+      url: https://github.com/vatro/svelthree
+    - title: threlte
+      description: Threlte is a renderer and component library for using Three.js in a declarative and state-driven way in Svelte apps.
+      url: https://threlte.xyz
+  - title: PWA
+    links:
+    - title: SvelteKit-Adapter-Versioned-Worker
+      description: An easy-to-use service worker build plugin where you don't need to worry about cache durations.
+      url: https://github.com/hedgehog125/SvelteKit-Adapter-Versioned-Worker
+  - title: Portal
+    links:
+    - title: svelte-portal
+      description: Component for rendering outside the DOM of parent component.
+      url: https://github.com/romkor/svelte-portal
+    - title: svelte-teleport
+      description: A component to teleport elements across the DOM.
+      url: https://github.com/nasso/svelte-teleport
+  - title: Fonts
+    links:
+    - title: svelte-web-fonts/google
+      description: Tiny component for easily loading Fonts via the Google Fonts API including autocompletion.
+      url: https://github.com/svelte-web-fonts/google
+  - title: Internationalization
+    links:
+    - title: svelte-fluent
+      description: Components for easy integration of [Fluent](https://projectfluent.org/) localization.
+      url: https://github.com/nubolab-ffwd/svelte-fluent
+    - title: svelte-i18n
+      description: Internationalization library for Svelte.
+      url: https://github.com/kaisermann/svelte-i18n
+    - title: VoerkaI18n
+      description: Internationalization solution for `Javascript/Typescript/Vue/React/Solidjs/SvelteJs/ReactNative`
+      url: https://zhangfisher.github.io/voerka-i18n/
+    - title: sveltekit-i18n
+      description: For integrating [i18n](https://www.npmjs.com/package/i18n) style localization in SvelteKit.
+      url: https://github.com/jarda-svoboda/sveltekit-i18n
+    - title: "@tolgee/svelte"
+      description: Web-based localization tool enabling users to translate directly in the Svelte app they develop.
+      url: https://github.com/tolgee/tolgee-js/tree/main/packages/svelte
+    - title: "@i18n-pro/svelte"
+      description: Lightweight, simple, flexible, automatic translation internationalization tool for Svelte.
+      url: https://github.com/i18n-pro/svelte
+    - title: ParaglideJS
+      description: Tiny, typesafe i18n library with translated links out of the box.
+      url: https://inlang.com/m/dxnzrydw/library-inlang-paraglideJsAdapterSvelteKit
+    - title: wuchale
+      description: Internationalization library that lets you just write your code, no function calls or other ceremonies needed.
+      url: https://github.com/K1DV5/wuchale
+    - title: svelte-intlayer
+      description: Per-component i18n focused on bundle size. Declarative + compiler based i18n.
+      url: https://github.com/aymericzip/intlayer
+- title: Routers
+  description: For Single Page Applications (SPAs) and more.
+  links:
+  - title: svelte-router-spa
+    description: Router adds routing to your Single Page Applications (SPA). Includes localisation, guards and nested layouts.
+    url: https://github.com/jorgegorka/svelte-router
+  - title: svelte-routing
+    description: A declarative Svelte routing library with SSR support.
+    url: https://github.com/EmilTholin/svelte-routing
+  - title: tinro
+    description: A tiny, dependency free and highly declarative router.
+    url: https://github.com/AlexxNB/tinro
+  - title: svelte-spa-router
+    description: Optimized for Single Page Applications (SPA) with hash based routing and support for parameters.
+    url: https://github.com/ItalyPaleAle/svelte-spa-router
+  - title: svelte-client-router
+    description: Svelte Client Router is everything you need and think when routing SPA's.
+    url: https://github.com/arthurgermano/svelte-client-router
+  - title: "@danielsharkov/svelte-router"
+    description: A simple & easy to use SPA router, developed with page transitions in mind.
+    url: https://github.com/DanielSharkov/svelte-router
+  - title: "@shaun/svelterouter"
+    description: Another vue-router inspired Svelte router.
+    url: https://github.com/shaunlee/svelterouter
+  - title: Elegua
+    description: Small (< 180LoC), fast, easy, full featured SPA router
+    url: https://github.com/howesteve/elegua
+  - title: svelte5-router
+    description: First Svelte 5 SPA router with nesting, hooks, and more.. Use components, snippets, or both!
+    url: https://github.com/mateothegreat/svelte5-router
+  - title: "@wjfe/n-savant"
+    description: Fast, reactive router with always-on path and hash routing, and the router that invented multi-hash routing.
+    url: https://github.com/WJSoftware/wjfe-n-savant
+  - title: sv-router
+    description: Type-safe SPA router with file-based or code-based routing.
+    url: https://github.com/colinlienard/sv-router
+  - title: ufbr
+    description: An Universal File Based Router with Svelte support.
+    url: https://github.com/zakarialaoui10/ufbr
+- title: Frameworks
+  links:
+  - title: SvelteKit
+    description: The fastest way to build Svelte apps.
+    url: https://svelte.dev/docs/kit/introduction
+  - title: Routify
+    description: Routes for Svelte, automated by your file structure.
+    url: https://routify.dev/
+  - title: Elder.js
+    description: Opinionated static site generator and web framework for Svelte built with SEO in mind. _(pre-v5)_
+    url: https://github.com/elderjs/elderjs
+  - title: JungleJS
+    description: The Jamstack framework for Svelte with GraphQL. _(pre-v5)_
+    url: https://www.junglejs.org/
+  - title: svelte-document
+    description: Create documents (PDFs), resumes, or presentations entirely in Svelte.
+    url: https://github.com/mblouka/svelte-document
+- title: Dev Tools
+  links:
+  - title: Frontman
+    description: Open-source AI coding agent that lives in your browser with click-to-edit and hot reload for Svelte apps.
+    url: https://github.com/frontman-ai/frontman
+  subcategories:
+  - title: Adapters
+    links:
+    - title: JesterKit EXE
+      description: An adapter to distribute your SvelteKit web app as a single executable binary with zero runtime dependencies. Unlike static builds, it preserves all Kit features like SSR, API endpoints, server hooks, etc.
+      url: https://github.com/Hugo-Dz/exe
+  - title: Lint
+    description: Lint and format your code.
+    links:
+    - title: prettier-plugin-svelte
+      description: Format your components using prettier.
+      url: https://github.com/sveltejs/prettier-plugin-svelte
+    - title: svelte-check
+      description: Check your code.
+      url: https://www.npmjs.com/package/svelte-check
+    - title: eslint-plugin-svelte
+      description: An ESLint plugin for Svelte using AST.
+      url: https://github.com/sveltejs/eslint-plugin-svelte
+  - title: Test
+    links:
+    - title: svelte-jester
+      description: A Jest transformer to compile your components before importing them into tests.
+      url: https://github.com/mihar-22/svelte-jester
+    - title: "@testing-library/svelte"
+      description: Simple and complete Svelte DOM testing utilities that encourage good testing practices.
+      url: https://github.com/testing-library/svelte-testing-library
+    - title: jest-transform-svelte
+      description: Jest Transformer for Svelte components.
+      url: https://github.com/rspieker/jest-transform-svelte
+    - title: Mockatoo
+      description: Hosted mock OAuth provider for testing GitHub, Google and six other sign-ins in SvelteKit apps without real accounts, with a [SvelteKit guide](https://mockatoo.globalunderdog.com/docs/sveltekit) for Better Auth and Auth.js.
+      url: https://mockatoo.globalunderdog.com
+  - title: Editors
+    description: Text editor plugins.
+    subcategories:
+    - title: Visual Studio Code
+      links:
+      - title: Svelte for VS Code
+        description: Provides syntax highlighting and rich intellisense for your components.
+        url: https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode
+      - title: Svelte 3 Snippets
+        description: Svelte 3 Snippets for VS Code.
+        url: https://marketplace.visualstudio.com/items?itemName=fivethree.vscode-svelte-snippets
+    - title: Sublime Text
+      links:
+      - title: Svelte
+        description: Syntax highlighting and support for Sublime Text.
+        url: https://packagecontrol.io/packages/Svelte
+    - title: Vim
+      links:
+      - title: vim-svelte-plugin
+        description: Syntax highlighting and support for Vim.
+        url: https://github.com/leafOfTree/vim-svelte-plugin
+      - title: coc-svelte
+        description: Syntax highlighting and support for (Neo)Vim.
+        url: https://github.com/coc-extensions/coc-svelte
+    - title: JetBrains
+      links:
+      - title: Svelte
+        description: Syntax highlighting and support for JetBrains.
+        url: https://plugins.jetbrains.com/plugin/12375-svelte
+- title: Application Examples
+  subcategories:
+  - title: Desktop
+    links:
+    - title: Oxide-Lab
+      description: Privacy-focused local LLM chat application built with Svelte 5 frontend and Rust backend using the `candle` ML framework.
+      url: https://github.com/FerrisMind/oxide-lab
+    - title: Zephyr
+      description: Open-source mod manager for PC games with built-in Archipelago multiworld randomizer support, built with Svelte 5 and Tauri 2.
+      url: https://github.com/Prismo-Studio/Zephyr
+    - title: PR Cockpit
+      description: "An extremely fast GitHub for reviewing pull requests: PRs open in about 20 ms. Keyboard-first, with a CLI for coding agents. Svelte 5 runes UI over a Bun server."
+      url: https://github.com/theolundqvist/pr-cockpit
+    - title: NiceDB
+      description: Desktop database client for PostgreSQL, MySQL, MongoDB, Redis and twenty other engines, with a Svelte 5 interface in a Tauri 2 shell.
+      url: https://github.com/maxib0n/NiceDB

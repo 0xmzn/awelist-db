@@ -1,0 +1,416 @@
+- title: Static type checkers
+  links:
+  - title: basedmypy
+    description: Based static typing with baseline functionality.
+    url: https://github.com/KotlinIsland/basedmypy
+  - title: basedpyright
+    description: Pyright fork with improvements to VSCode support and various other fixes.
+    url: https://github.com/detachhead/basedpyright
+  - title: mypy
+    description: Optional static typing (PEP 484).
+    url: https://github.com/python/mypy
+  - title: pyanalyze
+    description: Extensible static analyzer and type checker.
+    url: https://github.com/quora/pyanalyze
+  - title: PyCharm
+    description: IDE for Professional Developers.
+    url: https://www.jetbrains.com/pycharm/
+  - title: pylyzer
+    description: A fast static code analyzer & language server for Python, written in Rust.
+    url: https://github.com/mtshiba/pylyzer/
+  - title: pyrefly
+    description: A fast type checker and language server for Python.
+    url: https://github.com/facebook/pyrefly
+  - title: pyright
+    description: Fast type checker meant for large Python source bases. It can run in a “watch” mode and performs fast incremental updates when files are modified.
+    url: https://github.com/Microsoft/pyright
+  - title: pycroscope
+    description: A semi-static type checker for Python code. It imports the modules it type checks, enabling `pycroscope` to understand many dynamic constructs that other type checkers will reject. This makes it possible to extend `pycroscope` with plugins that interact directly with your code.
+    url: https://github.com/JelleZijlstra/pycroscope
+  - title: pytype
+    description: "Tool to check and infer types - without requiring type annotations."
+    url: https://github.com/google/pytype
+  - title: ty
+    description: An extremely fast Python type checker, written in Rust, from the creators of Ruff and uv.
+    url: https://github.com/astral-sh/ty
+  - title: zuban
+    description: A Mypy-compatible Python type checker and Language Server built in Rust.
+    url: https://github.com/zubanls/zuban
+- title: Dynamic type checkers
+  links:
+  - title: beartype
+    description: Unbearably fast $O(1)$ runtime type-checking in pure Python.
+    url: https://github.com/beartype/beartype
+  - title: pydantic
+    description: Data parsing using Python type hinting. Supports dataclasses.
+    url: https://github.com/pydantic/pydantic
+  - title: pytypes
+    description: Provides a rich set of utilities for runtime typechecking.
+    url: https://github.com/Stewori/pytypes
+  - title: strongtyping
+    description: Decorator which checks whether the function is called with the correct type of parameters.
+    url: https://github.com/FelixTheC/strongtyping
+  - title: typedpy
+    description: Type-safe, strict Python. Works well with standard Python.
+    url: https://github.com/loyada/typedpy
+  - title: typeguard
+    description: Another one runtime type checker.
+    url: https://github.com/agronholm/typeguard
+  - title: trycast
+    description: Parse JSON-like values whose shape is defined by typed dictionaries (TypedDicts) and other standard Python type hints.
+    url: https://github.com/davidfstr/trycast
+  - title: type_enforced
+    description: Fast runtime type enforcement for annotations with no dependencies. Includes fast $O(1)$ and full $O(n)$ operations.
+    url: https://github.com/connor-makowski/type_enforced
+- title: Stub packages
+  links:
+  - title: boto3-stubs
+    description: Stubs for [boto3](https://github.com/boto/boto3).
+    url: https://github.com/youtype/types-boto3
+  - title: botostubs
+    description: Gives you code assistance for any boto3 API in any IDE.
+    url: https://github.com/jeshan/botostubs
+  - title: celery-types
+    description: Type stubs for [Celery](https://github.com/celery/celery) and its related packages [django-celery-results](https://github.com/celery/django-celery-results), [ampq](https://github.com/celery/py-amqp), [kombu](https://github.com/celery/kombu), [billiard](https://github.com/celery/billiard), [vine](https://github.com/celery/vine) and [ephem](https://github.com/brandon-rhodes/pyephem).
+    url: https://github.com/sbdchd/celery-types
+  - title: django-stubs
+    description: Stubs for [Django](https://github.com/django/django).
+    url: https://github.com/typeddjango/django-stubs
+  - title: djangorestframework-stubs
+    description: Stubs for [DRF](https://github.com/encode/django-rest-framework).
+    url: https://github.com/typeddjango/djangorestframework-stubs
+  - title: lxml-stubs
+    description: Stubs for [lxml](https://lxml.de).
+    url: https://github.com/lxml/lxml-stubs
+  - title: PyQt5-stubs
+    description: Stubs for [PyQt5](https://www.riverbankcomputing.com/software/pyqt/intro).
+    url: https://github.com/stlehmann/PyQt5-stubs
+  - title: python-phonenumbers-stubs
+    description: Stubs for [phonenumbers](https://github.com/daviddrysdale/python-phonenumbers).
+    url: https://github.com/AA-Turner/python-phonenumbers-stubs
+  - title: pythonista-stubs
+    description: Stubs for [Pythonista](http://omz-software.com/pythonista/docs/ios/).
+    url: https://github.com/hbmartin/pythonista-stubs
+  - title: scipy-stubs
+    description: Stubs for [SciPy](https://github.com/scipy/scipy).
+    url: https://github.com/jorenham/scipy-stubs
+  - title: sqlalchemy-stubs
+    description: Stubs for [SQLAlchemy](https://github.com/sqlalchemy/sqlalchemy).
+    url: https://github.com/dropbox/sqlalchemy-stubs
+  - title: sqlalchemy2-stubs
+    description: Official stubs and mypy plugin for [SQLAlchemy](https://www.sqlalchemy.org).
+    url: https://docs.sqlalchemy.org/en/14/orm/extensions/mypy.html
+  - title: jaxtyping
+    description: Enhanced type annotations for [PyTorch](https://pytorch.org/), Numpy, Jax, etc.
+    url: https://github.com/patrick-kidger/jaxtyping
+  - title: types-aiobotocore
+    description: Stubs for [aiobotocore](https://github.com/aio-libs/aiobotocore).
+    url: https://github.com/youtype/types_aiobotocore_docs
+  - title: typeshed
+    description: Collection of library stubs, with static types.
+    url: https://github.com/python/typeshed
+- title: Additional types
+  links:
+  - title: annotated-types
+    description: Reusable constraint types to use with `typing.Annotated`.
+    url: https://github.com/annotated-types/annotated-types
+  - title: annotated-doc
+    description: Document parameters, class attributes, return types, and variables inline, with `typing.Annotated`.
+    url: https://github.com/fastapi/annotated-doc
+  - title: meiga
+    description: Simple, typed and monad-based Result type.
+    url: https://github.com/alice-biometrics/meiga
+  - title: option
+    description: Rust like `Option` and `Result` types.
+    url: https://github.com/MaT1g3R/option
+  - title: optype
+    description: "Opinionated `collections.abc` and `operators` alternative: Flexible single-method protocols and typed operators with predictable names."
+    url: https://github.com/jorenham/optype
+  - title: phantom-types
+    description: Phantom types.
+    url: https://github.com/antonagestam/phantom-types
+  - title: returns
+    description: Make your functions return something meaningful, typed, and safe.
+    url: https://github.com/dry-python/returns
+  - title: safetywrap
+    description: Fully typesafe, Rust-like `Result` and `Option` types.
+    url: https://github.com/mplanchard/safetywrap
+  - title: useful-types
+    description: Collection of useful protocols and type aliases.
+    url: https://github.com/hauntsaninja/useful_types
+- title: Backports and improvements
+  links:
+  - title: future-typing
+    description: Backport for type hinting generics in standard collections and union types as `X | Y`.
+    url: https://github.com/PrettyWood/future-typing
+  - title: typing-extensions
+    description: Backported and experimental type hints.
+    url: https://github.com/python/typing_extensions
+  - title: typing-utils
+    description: "Backport 3.8+ runtime typing utils(for eg: get_origin) & add issubtype & more."
+    url: https://github.com/bojiang/typing_utils
+- title: Tools
+  subcategories:
+  - title: Linters
+    links:
+    - title: flake8-annotations-complexity
+      description: Plugin for flake8 to validate annotations complexity.
+      url: https://github.com/best-doctor/flake8-annotations-complexity
+    - title: flake8-annotations
+      description: Plugin for flake8 to check for presence of type annotations in function definitions.
+      url: https://github.com/sco1/flake8-annotations
+    - title: flake8-pyi
+      description: Plugin for Flake8 that provides specializations for type hinting stub files.
+      url: https://github.com/ambv/flake8-pyi
+    - title: flake8-type-checking
+      description: Plugin to help you guard any type-annotation-only import correctly.
+      url: https://github.com/snok/flake8-type-checking
+    - title: flake8-typing-only-imports
+      description: flake8 plugin that helps identify which imports to put into type-checking blocks, and how to adjust your type annotations once imports are moved.
+      url: https://github.com/sondrelg/flake8-typing-only-imports
+    - title: wemake-python-styleguide
+      description: The strictest and most opinionated Python linter ever.
+      url: https://github.com/wemake-services/wemake-python-styleguide
+    - title: Ruff
+      description: Extremely fast linter which supports lint rules from many other lint tools, such as flake8.
+      url: https://github.com/astral-sh/ruff/
+  - title: Testing
+    links:
+    - title: mypy-test
+      description: Test mypy plugins, stubs, custom types.
+      url: https://github.com/orsinium-labs/mypy-test
+    - title: pytest-mypy-plugins
+      description: Pytest plugin for testing mypy types, stubs, and plugins.
+      url: https://github.com/typeddjango/pytest-mypy-plugins
+    - title: pytest-mypy-testing
+      description: Pytest plugin to test mypy static type analysis.
+      url: https://github.com/davidfritzsche/pytest-mypy-testing
+    - title: pytest-mypy
+      description: Mypy static type checker plugin for Pytest.
+      url: https://github.com/dbader/pytest-mypy
+  - title: Working with types
+    links:
+    - title: com2ann
+      description: Tool for translation of type comments to type annotations.
+      url: https://github.com/ilevkivskyi/com2ann
+    - title: mypy-baseline
+      description: Integrate mypy with existing codebase. A CLI tool that filters out existing type errors and reports only new ones.
+      url: https://github.com/orsinium-labs/mypy-baseline
+    - title: mypy-protobuf
+      description: Tool to generate mypy stubs from protobufs.
+      url: https://github.com/dropbox/mypy-protobuf
+    - title: mypy-silent
+      description: Silence mypy by adding or removing code comments.
+      url: https://github.com/whtsky/mypy-silent/
+    - title: mypyc
+      description: Compiles mypy-annotated, statically typed Python modules into CPython C extensions.
+      url: https://github.com/python/mypy/tree/master/mypyc
+    - title: typeforce
+      description: CLI tool that enriches your Python environment with type annotations, empowering mypy.
+      url: https://github.com/orsinium-labs/typeforce
+    - title: typesplainer
+      description: A Python type explainer.
+      url: https://github.com/wasi-master/typesplainer
+    - title: typing-inspect
+      description: The typing_inspect module defines experimental API for runtime inspection of types defined in the `typing` module.
+      url: https://github.com/ilevkivskyi/typing_inspect
+    - title: mypy_primer
+      description: Run Python type checkers over millions of lines of code.
+      url: https://github.com/hauntsaninja/mypy_primer
+  - title: Helper tools to add annotations to existing code
+    links:
+    - title: autotyping
+      description: Automatically add simple return type annotations for functions (bool, None, Optional).
+      url: https://github.com/JelleZijlstra/autotyping
+    - title: infer-types
+      description: CLI tool to automatically infer and add type annotations into Python code.
+      url: https://github.com/orsinium-labs/infer-types
+    - title: jsonschema-gentypes
+      description: Generate Python types based on `TypedDict` from a JSON Schema.
+      url: https://github.com/camptocamp/jsonschema-gentypes
+    - title: monkeytype
+      description: Collects runtime types of function arguments and return values, and can automatically generate stub files or even add draft type annotations directly to your code based on the types collected at runtime.
+      url: https://github.com/instagram/MonkeyType
+    - title: no_implicit_optional
+      description: "A codemod to make your implicit optional type hints [PEP 484](https://peps.python.org/pep-0484/#union-types) compliant."
+      url: https://github.com/hauntsaninja/no_implicit_optional
+    - title: pyannotate
+      description: Insert annotations into your source code based on call arguments and return types observed at runtime.
+      url: https://github.com/dropbox/pyannotate
+    - title: pytest-annotate
+      description: Pyannotate plugin for pytest.
+      url: https://github.com/kensho-technologies/pytest-annotate
+    - title: pytest-monkeytype
+      description: MonkeyType plugin for pytest.
+      url: https://github.com/mariusvniekerk/pytest-monkeytype
+    - title: RightTyper
+      description: A tool that generates types for your function arguments and return values. RightTyper lets your code run at nearly full speed with almost no memory overhead.
+      url: https://github.com/RightTyper/RightTyper
+  - title: Mypy plugins
+    links:
+    - title: kubernetes-typed
+      description: Plugin for Kubernetes [CRD](https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/) type checking.
+      url: https://github.com/gordonbondon/kubernetes-typed
+    - title: loguru-mypy
+      description: Plugin for [loguru](https://github.com/Delgan/loguru) support.
+      url: https://github.com/kornicameister/loguru-mypy
+    - title: mypy-zope
+      description: Plugin for [zope.interface](https://zopeinterface.readthedocs.io/en/latest/) support.
+      url: https://github.com/Shoobx/mypy-zope
+    - title: mypy/plugins
+      description: Plugins already integrated into mypy.
+      url: https://github.com/python/mypy/tree/master/mypy/plugins
+    - title: NumPy
+      description: Plugin for [NumPy](https://numpy.org) support.
+      url: https://numpy.org/devdocs/reference/typing.html
+    - title: pydantic
+      description: Plugin for additional [Pydantic](https://docs.pydantic.dev/latest/) support.
+      url: https://docs.pydantic.dev/latest/integrations/mypy/
+- title: Integrations
+  links:
+  - title: mypy-playground
+    description: Online playground for mypy.
+    url: https://github.com/ymyzk/mypy-playground
+  - title: mypy-pycharm-plugin
+    description: Mypy integration for PyCharm.
+    url: https://github.com/dropbox/mypy-PyCharm-plugin
+  - title: pylance
+    description: PyRight integration for VSCode.
+    url: https://github.com/microsoft/pylance-release
+  - title: vim-mypy
+    description: Mypy integration for Vim.
+    url: https://github.com/Integralist/vim-mypy
+  - title: nbQA
+    description: Run type checkers (e.g. Mypy) on Jupyter Notebooks.
+    url: https://github.com/nbQA-dev/nbQA
+  - title: typeshed-stats
+    description: Library and command-line tool to gather stats on [typeshed](https://github.com/python/typeshed) packages.
+    url: https://github.com/AlexWaygood/typeshed-stats
+  - title: typeshed_client
+    description: Retrieve information from [typeshed](https://github.com/python/typeshed) and other typing stubs.
+    url: https://github.com/JelleZijlstra/typeshed_client
+- title: Articles
+  subcategories:
+  - title: PEPs
+    links:
+    - title: PEP-3107
+      description: Function Annotations.
+      url: https://www.python.org/dev/peps/pep-3107
+    - title: PEP-482
+      description: Literature Overview for Type Hints.
+      url: https://www.python.org/dev/peps/pep-0482/
+    - title: PEP-483
+      description: The Theory of Type Hints.
+      url: https://www.python.org/dev/peps/pep-0483/
+    - title: PEP-484
+      description: Type Hints.
+      url: https://www.python.org/dev/peps/pep-0484/
+    - title: PEP-526
+      description: Syntax for Variable Annotations.
+      url: https://www.python.org/dev/peps/pep-0526/
+    - title: PEP-544
+      description: "Protocols: Structural subtyping (static duck typing)."
+      url: https://www.python.org/dev/peps/pep-0544/
+    - title: PEP-557
+      description: Data Classes.
+      url: https://www.python.org/dev/peps/pep-0557/
+    - title: PEP-560
+      description: Core support for typing module and generic types.
+      url: https://www.python.org/dev/peps/pep-0560/
+    - title: PEP-561
+      description: Distributing and Packaging Type Information.
+      url: https://www.python.org/dev/peps/pep-0561/
+    - title: PEP-563
+      description: Postponed Evaluation of Annotations.
+      url: https://www.python.org/dev/peps/pep-0563/
+    - title: PEP-585
+      description: Type Hinting Generics In Standard Collections.
+      url: https://www.python.org/dev/peps/pep-0585/
+    - title: PEP-586
+      description: Literal Types.
+      url: https://www.python.org/dev/peps/pep-0586/
+    - title: PEP-589
+      description: "TypedDict: Type Hints for Dictionaries with a Fixed Set of Keys."
+      url: https://www.python.org/dev/peps/pep-0589/
+    - title: PEP-591
+      description: Adding a final qualifier to typing.
+      url: https://www.python.org/dev/peps/pep-0591/
+    - title: PEP-593
+      description: Flexible function and variable annotations.
+      url: https://www.python.org/dev/peps/pep-0593/
+    - title: PEP-604
+      description: Complementary syntax for `Union[]`.
+      url: https://www.python.org/dev/peps/pep-0604/
+    - title: PEP-612
+      description: Parameter Specification Variables.
+      url: https://www.python.org/dev/peps/pep-0612/
+    - title: PEP-613
+      description: Explicit Type Aliases.
+      url: https://www.python.org/dev/peps/pep-0613/
+  - title: Third-party articles
+    links:
+    - title: 1-minute guide to real constants in Python
+      description: Full tutorial about `Final` constants and inheritance.
+      url: https://sobolevn.me/2018/07/real-python-contants
+    - title: Simple dependent types in Python
+      description: Full tutorial about `Literal` types.
+      url: https://sobolevn.me/2019/01/simple-dependent-types-in-python
+    - title: Testing mypy stubs, plugins, and types
+      description: Full tutorial about testing mypy types.
+      url: https://sobolevn.me/2019/08/testing-mypy-types
+    - title: Our journey to type checking 4 million lines of Python
+      description: Dropbox has been one of the first companies to adopt Python static type checking at this scale.
+      url: https://dropbox.tech/application/our-journey-to-type-checking-4-million-lines-of-python
+    - title: PyTest MonkeyType Introduction
+      description: Type Annotate an existing Python Django Codebase with MonkeyType.
+      url: https://dev.to/ldrscke/type-annotate-an-existing-python-django-codebase-with-monkeytype-254i
+    - title: The state of type hints in Python
+      description: As of May 2018.
+      url: https://bernat.tech/posts/the-state-of-type-hints-in-python/
+    - title: Type hints cheat sheet
+      description: Cheat sheet on writing type annotations by MyPy team.
+      url: https://mypy.readthedocs.io/en/latest/cheat_sheet_py3.html
+    - title: Typechecking Django and DRF
+      description: Full tutorial about type-checking Django.
+      url: https://sobolevn.me/2019/08/typechecking-django-and-drf
+    - title: Type Check Your Django Application
+      description: An article based on two recent talks on adding type checks to Django.
+      url: https://kracekumar.com/post/type_check_your_django_app/
+    - title: typing
+      description: Official Python documentation for `typing` module.
+      url: https://docs.python.org/3/library/typing.html
+    - title: Python-typing-koans
+      description: A set of examples to learn optional static typing in Python.
+      url: https://github.com/kracekumar/python-typing-koans/
+    - title: Python Type Checking (Guide)
+      description: In this guide, you will get a look into Python type checking.
+      url: https://realpython.com/python-type-checking/
+    - title: Adding type hints to urllib3
+      description: "Tests are not enough: Case study adding type hints to urllib3."
+      url: https://sethmlarson.dev/blog/2021-10-18/tests-arent-enough-case-study-after-adding-types-to-urllib3
+    - title: Adam Johnsons Blog
+      description: Adam Johnson blogs about typing practices.
+      url: https://adamj.eu/tech/tag/mypy/
+    - title: ParamSpec Guide
+      description: Newly released feature in `PEP612` allows you do a lot of advanced typing things with functions and their signatures.
+      url: https://sobolevn.me/2021/12/paramspec-guide
+    - title: Static Typing Python Decorators
+      description: Accurately static typing decorators in Python is an icky business. The wrapper function obfuscates type information required to statically determine the types of the parameters and the return values of the wrapped function.
+      url: https://rednafi.github.io/reflections/static-typing-python-decorators.html
+    - title: How do mypy, Pyright, and ty compare?
+      description: A detailed comparison of the three major Python static type checkers covering features, performance, and trade-offs.
+      url: https://pydevtools.com/handbook/explanation/how-do-mypy-pyright-and-ty-compare/
+    - title: "ty: A Complete Guide"
+      description: Comprehensive guide to ty, the fast Python type checker from Astral.
+      url: https://pydevtools.com/handbook/explanation/ty-complete-guide/
+- title: Related
+  links:
+  - title: awesome-python
+    description: Curated list of awesome Python frameworks, libraries, software and resources.
+    url: https://github.com/vinta/awesome-python
+  - title: Python Developer Tooling Handbook
+    description: Comprehensive handbook covering Python type checkers, linters, and development tools with reference pages for [mypy](https://pydevtools.com/handbook/reference/mypy/), [Pyright](https://pydevtools.com/handbook/reference/pyright/), and [ty](https://pydevtools.com/handbook/reference/ty/).
+    url: https://pydevtools.com/
+  - title: python-typecheckers
+    description: "List of Python type checkers: static and runtime."
+    url: https://github.com/ethanhs/python-typecheckers

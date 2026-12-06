@@ -1,0 +1,659 @@
+- title: Resources
+  subcategories:
+  - title: Documentation
+    links:
+    - title: MongoDB Server Introduction
+      description: ""
+      url: https://www.mongodb.com/docs/manual/introduction/
+    - title: MongoDB Server Documentation
+      description: ""
+      url: https://www.mongodb.com/docs/manual/
+    - title: MongoDB Tutorials
+      description: ""
+      url: https://www.mongodb.com/docs/manual/tutorial/
+    - title: MongoDB Driver Documentation
+      description: ""
+      url: https://www.mongodb.com/docs/drivers/
+    - title: MongoDB Connectors
+      description: ""
+      url: https://www.mongodb.com/connectors/
+  - title: Articles
+    links:
+    - title: 14 Things I Wish I'd Known When Starting with MongoDB (Phil Factor)
+      description: ""
+      url: https://www.infoq.com/articles/Starting-With-MongoDB/
+    - title: A Custom WordPress Dashboard with MongoDB Atlas, Microsoft Azure, & Serverless Functions (Ahmad Awais)
+      description: ""
+      url: https://ahmadawais.com/wordpress-mongodb-atlas-microsoft-azure-serverless-functions/
+    - title: Building with Patterns
+      description: Series of articles regarding MongoDB Design Patterns and common use case of each Design Pattern with real world examples.
+      url: https://www.mongodb.com/blog/post/building-with-patterns-a-summary
+    - title: Five Things About Scaling MongoDB (A. Jesse Jiryu Davis, MongoDB Inc.)
+      description: Scale 101
+      url: https://emptysqua.re/blog/five-things/
+    - title: Optimizing MongoDB Compound Indexes (A. Jesse Jiryu Davis, MongoDB Inc.)
+      description: Everything you need/have to know about indexes
+      url: https://emptysqua.re/blog/optimizing-mongodb-compound-indexes/
+    - title: Server Discovery And Monitoring In PyMongo, Perl, And C (A. Jesse Jiryu Davis, MongoDB Inc.)
+      description: ""
+      url: https://emptysqua.re/blog/server-discovery-and-monitoring-in-pymongo-perl-and-c/
+    - title: Monitoring MongoDB performance metrics (Jean-Mathieu Saponaro, Datadog)
+      description: ""
+      url: https://www.datadoghq.com/blog/monitoring-mongodb-performance-metrics-wiredtiger/
+    - title: Tuning MongoDB performance for production systems (Marek Trunkat, Apify)
+      description: The techniques and MongoDB Cloud features to debug performance issues and expose sub-optimal queries
+      url: https://blog.apify.com/tuning-mongodb-performance/
+  - title: Books
+    links:
+    - title: 50 Tips and Tricks for MongoDB Developers
+      description: Advanced MongoDB tips and tricks, given by a MongoDB inc. engineer
+      url: https://www.oreilly.com/library/view/50-tips-and/9781449306779/
+    - title: MongoDB Applied Design Patterns (Rick Copeland)
+      description: ""
+      url: https://www.oreilly.com/library/view/mongodb-applied-design/9781449340056/
+    - title: MongoDB in Action, Third Edition (Arek Borucki)
+      description: ""
+      url: https://www.manning.com/books/mongodb-in-action-third-edition
+    - title: Practical MongoDB Aggregations E-Book
+      description: "Free e-book: How to develop effective and optimal data manipulation and analytics pipelines"
+      url: https://www.practical-mongodb-aggregations.com/
+    - title: The Little MongoDB Book
+      description: Basic introduction
+      url: https://github.com/mongodb-developer/the-little-mongodb-book
+  - title: Talks
+    links:
+    - title: MongoDB Schema Design (Tugdual Grall, MongoDB Inc.)
+      description: "[47']"
+      url: https://www.youtube.com/watch?v=csKBT8zkRf0
+    - title: Partial and Fuzzy Matching with MongoDB (John Page, MongoDB Inc.)
+      description: "[35']"
+      url: https://www.youtube.com/watch?v=hXbLHInH5qU
+    - title: Scaling MongoDB on Amazon Web Services (Michael Saffitz, Apptentive)
+      description: "[50']"
+      url: https://www.youtube.com/watch?v=bkjVhEQocFI
+  - title: Tutorials
+    links:
+    - title: Deploy a Highly-Available MongoDB Replica Set on AWS
+      description: ""
+      url: https://eladnava.com/deploy-a-highly-available-mongodb-replica-set-on-aws/
+    - title: Sharded Cluster with Docker Compose
+      description: ""
+      url: https://github.com/minhhungit/mongodb-cluster-docker-compose
+  - title: More
+    links:
+    - title: MongoDB source code
+      description: ""
+      url: https://github.com/mongodb/mongo
+    - title: MongoDB University
+      description: Certifications and free online courses
+      url: https://learn.mongodb.com/
+    - title: MongoDB 101 by Academy 3T
+      description: Free and self-paced MongoDB courses for beginners
+      url: https://studio3t.com/academy/
+- title: Libraries
+  subcategories:
+  - title: Ballerina
+    links:
+    - title: ballerina-mongodb
+      description: Official Ballerina driver
+      url: https://github.com/ballerina-platform/module-ballerinax-mongodb
+  - title: C
+    links:
+    - title: mongo-c-driver
+      description: Official C driver
+      url: https://github.com/mongodb/mongo-c-driver
+  - title: C++
+    links:
+    - title: mongo-cxx-driver
+      description: Official C++ driver
+      url: https://github.com/mongodb/mongo-cxx-driver
+  - title: "C#/.NET"
+    links:
+    - title: FluentStorage
+      description: .NET polycloud storage framework which provides a unified API across 15+ providers, including MongoDB GridFS
+      url: https://github.com/robinrodricks/FluentStorage
+    - title: mongo-csharp-driver
+      description: "Official C# driver"
+      url: https://github.com/mongodb/mongo-csharp-driver
+    - title: mongo-efcore-provider
+      description: Official Entity Framework (EF) Core provider for MongoDB
+      url: https://github.com/mongodb/mongo-efcore-provider
+    - title: MongoRepository
+      description: "Repository abstraction layer on top of the C# driver"
+      url: https://github.com/RobThree/MongoRepository
+  - title: D
+    links:
+    - title: vibe.d
+      description: D web framework shipping with a MongoDB driver
+      url: "https://vibed.org/docs#mongo"
+  - title: Dart
+    links:
+    - title: mongo_dart
+      description: Community Dart driver
+      url: https://github.com/mongo-dart/mongo_dart
+  - title: Delphi
+    links:
+    - title: Alcinoe
+      description: Library for Delphi that includes a MongoDB client
+      url: https://github.com/MagicFoundation/Alcinoe
+    - title: TMongoWire
+      description: Minimal community Delphi driver
+      url: https://github.com/stijnsanders/TMongoWire
+  - title: Elixir
+    links:
+    - title: elixir-mongodb-driver
+      description: Community Elixir driver
+      url: https://github.com/zookzook/elixir-mongodb-driver
+    - title: mongodb
+      description: Community Elixir driver
+      url: https://github.com/kobil-systems/mongodb
+    - title: mongodb_ecto
+      description: Adapter for the Ecto database wrapper
+      url: https://github.com/kobil-systems/mongodb_ecto
+  - title: Erlang
+    links:
+    - title: mongodb-erlang
+      description: Community Erlang driver
+      url: https://github.com/comtihon/mongodb-erlang
+  - title: Go
+    links:
+    - title: Bongo
+      description: ODM based on mgo
+      url: https://github.com/go-bongo/bongo
+    - title: bsonic
+      description: Parse Lucene-style query syntax into BSON filters for MongoDB
+      url: https://github.com/kyle-williams-1/bsonic
+    - title: mgo
+      description: Community Go driver
+      url: https://github.com/globalsign/mgo
+    - title: mongo-go-driver
+      description: Official Go driver
+      url: https://github.com/mongodb/mongo-go-driver
+  - title: Haskell
+    links:
+    - title: mongodb
+      description: Community Haskell driver
+      url: https://github.com/mongodb-haskell/mongodb/
+  - title: Java
+    links:
+    - title: Jongo
+      description: Query in Java as in Mongo shell
+      url: https://github.com/bguerout/jongo
+    - title: Hibernate OGM
+      description: The power and simplicity of JPA for NoSQL datastores
+      url: https://github.com/hibernate/hibernate-ogm
+    - title: mongo-java-driver
+      description: Official Java driver
+      url: https://github.com/mongodb/mongo-java-driver
+    - title: Mongojack
+      description: Based on Jackson, allows you to easily handle your mongo objects as POJOs
+      url: https://github.com/mongojack/mongojack
+    - title: Morphia
+      description: Java ODM
+      url: https://github.com/MorphiaOrg/morphia
+    - title: Morphium
+      description: Java ODM and caching layer
+      url: https://github.com/sboesebeck/morphium
+    - title: Spring Data MongoDB
+      description: Spring based, object-document support and repositories
+      url: https://github.com/spring-projects/spring-data-mongodb
+  - title: JavaScript
+    links:
+    - title: Camo
+      description: Class-based ES6 ODM for Mongo-like databases
+      url: https://github.com/scottwrobinson/camo
+    - title: connect-mongo
+      description: MongoDB session store for Connect and Express written in Typescript.
+      url: https://github.com/jdesboeufs/connect-mongo
+    - title: deno_mongo
+      description: Community Deno driver
+      url: https://github.com/denodrivers/mongo
+    - title: MEAN.JS
+      description: Full stack based on MongoDB, Express, AngularJS, and Node.js
+      url: https://github.com/meanjs/mean
+    - title: MERN (mern-starter)
+      description: Full stack based on MongoDB, Express, React and Node.js
+      url: https://github.com/Hashnode/mern-starter
+    - title: Meteor
+      description: Real-time/reactive client-server framework based on MongoDB, with lots of features
+      url: https://github.com/meteor/meteor
+    - title: Monarch ORM
+      description: Type-safe ODM for MongoDB with complete type inference
+      url: https://github.com/monarch-orm/monarch
+    - title: MongoMQ2
+      description: A general-purpose message and event queuing library for MongoDB
+      url: https://github.com/morris/mongomq2
+    - title: Mongoose
+      description: Node.js asynchronous ODM
+      url: https://github.com/Automattic/mongoose
+    - title: CASL Mongoose
+      description: Permissions management library integrated with Mongoose
+      url: https://github.com/stalniy/casl/tree/master/packages/casl-mongoose
+    - title: mongration
+      description: Node.js migration framework
+      url: https://github.com/awapps/mongration
+    - title: Neuledge
+      description: Universal schema-based ORM with multi-state representation for entities
+      url: https://github.com/neuledge/engine-js
+    - title: node-mongodb-native
+      description: Official Node.js driver
+      url: https://github.com/mongodb/node-mongodb-native
+    - title: Typegoose
+      description: Define Mongoose models using TypeScript classes
+      url: https://github.com/typegoose/typegoose
+  - title: Kotlin
+    links:
+    - title: driver-kotlin-coroutine
+      description: Official Kotlin driver
+      url: https://github.com/mongodb/mongo-java-driver/tree/master/driver-kotlin-coroutine
+    - title: kmongo
+      description: Kotlin toolkit based on the Java driver
+      url: https://github.com/Litote/kmongo
+  - title: Lisp
+    links:
+    - title: cl-mongo
+      description: Community Common Lisp interface
+      url: https://github.com/fons/cl-mongo
+  - title: OCaml
+    links:
+    - title: Mongo.ml
+      description: Community OCaml driver
+      url: http://massd.github.io/mongo/
+  - title: PHP
+    links:
+    - title: laravel-mongodb
+      description: Official Eloquent model and query builder for Laravel
+      url: https://github.com/mongodb/laravel-mongodb
+    - title: PHP Driver
+      description: Official PHP driver
+      url: https://github.com/mongodb/mongo-php-driver
+    - title: Doctrine MongoDB ODM
+      description: "and [MongoDB ODM Bundle for Symfony](https://github.com/doctrine/DoctrineMongoDBBundle) - Fully featured ORM with Symfony integration"
+      url: https://github.com/doctrine/mongodb-odm
+    - title: MongoDB Bundle
+      description: Integration of the official library with Symfony, without ORM
+      url: https://github.com/facile-it/mongodb-bundle
+    - title: yii-mongodb
+      description: Yii 2 MongoDB extension
+      url: https://github.com/yiisoft/yii2-mongodb
+    - title: opentelemetry php auto-mongodb
+      description: Automatic monitoring of MongoDB commands with OpenTelemetry
+      url: https://github.com/opentelemetry-php/contrib-auto-mongodb
+    - title: mongo-php-adapter
+      description: Adapter for applications using `ext-mongo`
+      url: https://github.com/alcaeus/mongo-php-adapter
+  - title: PowerShell
+    links:
+    - title: Mdbc
+      description: MongoDB cmdlets for PowerShell
+      url: https://github.com/nightroman/Mdbc
+  - title: Python
+    links:
+    - title: AtlasQ
+      description: MongoDB Atlas Search wrapper with MongoEngine syntax
+      url: https://github.com/certego/AtlasQ
+    - title: Beanie
+      description: Asynchronous ODM based on [Motor](https://motor.readthedocs.io/en/stable/) and [Pydantic](https://pydantic-docs.helpmanual.io/), which supports migrations out of the box
+      url: https://github.com/roman-right/beanie
+    - title: Djongo
+      description: MongoDB connector for Django compatible with Django ORM
+      url: https://github.com/nesdis/djongo
+    - title: Mongo-Thingy
+      description: Powerful schema-less ODM for MongoDB and Python (sync + async)
+      url: https://github.com/numberly/mongo-thingy
+    - title: MongoEngine
+      description: ODM on top of PyMongo
+      url: https://github.com/MongoEngine/mongoengine
+    - title: Motor
+      description: Official non-blocking Python driver for Tornado or asyncio
+      url: https://github.com/mongodb/motor
+    - title: PyMongo
+      description: Official Python driver
+      url: https://github.com/mongodb/mongo-python-driver
+    - title: ODMantic
+      description: Asynchronous ODM on top of pydantic
+      url: https://github.com/art049/odmantic
+    - title: TxMongo
+      description: Twisted's MongoDB driver
+      url: https://github.com/twisted/txmongo
+  - title: R
+    links:
+    - title: mongolite
+      description: Fast and simple client for R
+      url: https://github.com/jeroen/mongolite
+    - title: mdbplyr
+      description: Build MongoDB queries and aggregations as if you were using `dplyr`, no more head-crushing JSON fights!
+      url: https://github.com/pbosetti/mdbplyr
+  - title: Ruby
+    links:
+    - title: mongo-ruby-driver
+      description: Official Ruby driver
+      url: https://github.com/mongodb/mongo-ruby-driver
+    - title: Mongoid
+      description: ODM framework
+      url: https://github.com/mongodb/mongoid
+  - title: Rust
+    links:
+    - title: mongodb-rust-driver
+      description: Official Rust driver
+      url: https://github.com/mongodb/mongo-rust-driver
+  - title: Scala
+    links:
+    - title: driver-scala
+      description: Official Scala driver
+      url: https://github.com/mongodb/mongo-java-driver/tree/master/driver-scala
+    - title: ReactiveMongo
+      description: Non-blocking Scala driver
+      url: https://github.com/ReactiveMongo/ReactiveMongo
+    - title: Spark-MongoDB
+      description: Read/write data with Spark SQL
+      url: https://github.com/Stratio/Spark-MongoDB
+  - title: Smalltalk
+    links:
+    - title: MongoTalk
+      description: Community Smalltalk driver
+      url: https://github.com/pharo-nosql/mongotalk
+  - title: Swift
+    links:
+    - title: MongoSwift
+      description: Official MongoDB Swift driver (discontinued)
+      url: https://github.com/mongodb/mongo-swift-driver
+    - title: MongoKitten
+      description: Community asynchronous Swift driver
+      url: https://github.com/orlandos-nl/MongoKitten
+- title: Tools
+  subcategories:
+  - title: Administration
+    links:
+    - title: mgob
+      description: Full-featured MongoDB dockerized backup agent
+      url: https://github.com/stefanprodan/mgob
+    - title: mongoctl
+      description: Manage MongoDB servers and replica sets using JSON configurations
+      url: https://github.com/mongolab/mongoctl
+    - title: mongodb-tools
+      description: Three neat Python scripts to work with collections and indexes
+      url: https://github.com/jwilder/mongodb-tools
+    - title: MongoRescue
+      description: Backup and disaster recovery tool streaming archives to local or S3 storage, with embedded dashboard, continuous PITR, and age encryption
+      url: https://github.com/YigitCittan/mongorescue
+    - title: mtools
+      description: Collection of scripts to set up test environments and visualize log files
+      url: https://github.com/rueckstiess/mtools
+    - title: nginx-gridfs
+      description: Nginx module for serving files from GridFS
+      url: https://github.com/mdirolf/nginx-gridfs
+    - title: pt-mongodb-query-digest
+      description: Aggregates queries from query profiler and reports query usage statistics
+      url: https://www.percona.com/doc/percona-toolkit/LATEST/pt-mongodb-query-digest.html
+    - title: pt-mongodb-summary
+      description: MongoDB cluster status overview command line tool
+      url: https://www.percona.com/doc/percona-toolkit/LATEST/pt-mongodb-summary.html
+    - title: MongoDB Atlas
+      description: MongoDB Inc. DBaaS offer (works with AWS, Azure, or GCP)
+      url: https://www.mongodb.com/products/platform
+    - title: MongoDB Cloud Manager
+      description: MongoDB Inc. databases management offer
+      url: https://www.mongodb.com/cloud/cloud-manager
+    - title: ObjectRocket
+      description: Rackspace DBaaS offer (has other database types too)
+      url: https://www.objectrocket.com/
+    - title: Scalegrid
+      description: Fully managed DBaaS (with option to bring your own Azure/AWS account)
+      url: https://scalegrid.io
+  - title: Data
+    links:
+    - title: mongo-connector
+      description: Streaming replication to Elasticsearch, Solr, or MongoDB
+      url: https://github.com/yougov/mongo-connector
+    - title: mongo_fdw
+      description: PostgreSQL foreign data wrapper
+      url: https://github.com/EnterpriseDB/mongo_fdw
+    - title: mongo-hadoop
+      description: Hadoop connector
+      url: https://github.com/mongodb/mongo-hadoop
+    - title: Mongolastic
+      description: MongoDB to Elasticsearch (and vice-versa) migration tool
+      url: https://github.com/ozlerhakan/mongolastic
+    - title: OLake
+      description: Open-source MongoDB to Apache Iceberg replication using change streams or oplog CDC, with parallel full loads. Written in Go
+      url: https://github.com/datazip-inc/olake
+    - title: Cluster to cluster sync
+      description: MongoDB Inc. solution for continuous data sync between separate clusters
+      url: https://www.mongodb.com/products/cluster-to-cluster-sync
+  - title: Deployment
+    links:
+    - title: ansible-role-mongodb
+      description: Ansible role
+      url: https://github.com/UnderGreen/ansible-role-mongodb
+    - title: chef-mongodb
+      description: Chef cookbook
+      url: https://github.com/edelight/chef-mongodb
+    - title: DockerHub Official Docker Image
+      description: ""
+      url: https://hub.docker.com/_/mongo/
+    - title: Helm Chart
+      description: ""
+      url: https://github.com/helm/charts/tree/master/stable/mongodb
+    - title: puppet-mongodb
+      description: Puppet module (formerly puppetlabs-mongodb)
+      url: https://github.com/voxpupuli/puppet-mongodb
+  - title: Desktop
+    links:
+    - title: Compass
+      description: Free Cross-platform GUI from MongoDB
+      url: https://github.com/mongodb-js/compass
+    - title: DocKit
+      description: Open-source MongoDB GUI client with built-in Data AI Agent for natural language queries, collection management, and import/export. Cross-platform (Tauri + Vue 3).
+      url: https://github.com/geek-fun/dockit
+    - title: MongoDB for VS Code
+      description: Connect to MongoDB and prototype queries from VS Code
+      url: https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode
+    - title: MongoDB MCP Server
+      description: Official Model Context Protocol server for interacting with MongoDB databases and MongoDB Atlas
+      url: https://github.com/mongodb-js/mongodb-mcp-server
+    - title: MongoHub
+      description: Mac native client
+      url: https://github.com/jeromelebel/MongoHub-Mac
+    - title: MQLens
+      description: Free, native, cross-platform GUI with all auth modes, TLS/SSH/SOCKS5, aggregation explain plans, schema analysis, GridFS, embedded mongosh and an optional AI query assistant; encrypted credentials, zero telemetry
+      url: https://github.com/mqlens/mqlens-mongodb
+    - title: Tabularis MongoDB plugin
+      description: MongoDB support for the Tabularis desktop client, including collection browsing, document queries and aggregation pipelines
+      url: https://github.com/TabularisDB/tabularis-mongodb-plugin
+    - title: WebDB
+      description: Web-based and open-source "efficient database IDE". Provides ERDs, data generators, an AI assistant, a NoSQL structure manager, a time machine, auto-completion and more
+      url: https://github.com/WebDB-App/app
+    - title: Beekeeper Studio
+      description: Cross-platform database manager with native MongoDB support in the paid tiers (Professional and Business), plus MySQL, Postgres, SQLite, and more.
+      url: https://www.beekeeperstudio.io/db/mongodb-client/
+    - title: BsonJet
+      description: Native cross-platform GUI (no Electron, no Java), free for personal use; copy databases between servers, encrypted backups, replica set health
+      url: https://bsonjet.com
+    - title: DataGrip
+      description: Cross-platform JetBrains' IDE
+      url: https://www.jetbrains.com/datagrip/
+    - title: Mingo
+      description: MongoDB Admin. Intuitive UI. Fast. Reliable
+      url: https://mingo.io/
+    - title: Monghoul
+      description: MongoDB GUI with smart autocomplete, visual aggregation builder, and built-in MCP server
+      url: https://www.monghoul.com/
+    - title: Moon Modeler
+      description: Data modeling tool for MongoDB and relational databases
+      url: https://www.datensen.com/
+    - title: NoSQLBooster
+      description: Feature-rich but easy-to-use cross-platform IDE (formerly MongoBooster)
+      url: https://nosqlbooster.com
+    - title: Studio 3T
+      description: Cross-platform GUI, stable and powerful (formerly MongoChef and Robo 3T)
+      url: https://studio3t.com/
+    - title: TablePlus
+      description: Native, lightweight GUI on macOS
+      url: https://tableplus.com/
+    - title: VisuaLeaf
+      description: MongoDB GUI designed for speed, clarity, and effortless data exploration
+      url: https://visualeaf.com/
+  - title: Development
+    links:
+    - title: Argon
+      description: Git-style branching, time travel, and merge; create disposable database sandboxes for tests and AI agents
+      url: https://github.com/argon-lab/argon
+    - title: "C# Analyzer"
+      description: View the MongoDB Query API equivalents of your builder expressions in Visual Studio
+      url: https://github.com/mongodb/mongo-csharp-analyzer
+    - title: Keploy
+      description: Records real MongoDB query results and replays them as mocks in tests, without a running database
+      url: https://github.com/keploy/keploy
+    - title: mgodatagen
+      description: Random data generator
+      url: https://github.com/feliixx/mgodatagen
+    - title: migrate-mongo
+      description: Database migration tool
+      url: https://github.com/seppevs/migrate-mongo
+    - title: Mongo Playground
+      description: Online query playground
+      url: https://github.com/feliixx/mongoplayground
+    - title: Mongo Seeding
+      description: Node.js library, CLI and Docker image for populating databases using JS and JSON files
+      url: https://github.com/pkosiec/mongo-seeding
+    - title: Mongoeye
+      description: "Schema and data analyzer: explore data in your collections"
+      url: https://github.com/mongoeye/mongoeye
+    - title: sql-to-mongo-db-query-converter
+      description: Query converter from SQL to MongoDB
+      url: https://github.com/vincentrussell/sql-to-mongo-db-query-converter
+    - title: Variety
+      description: "Schema analyzer: see what fields are in your collection and what's their content"
+      url: https://github.com/variety/variety
+    - title: VS Code Extension
+      description: ""
+      url: https://github.com/mongodb-js/vscode
+    - title: MongoDB Atlas App Services
+      description: MongoDB Inc. solution to run code without the operational overhead
+      url: https://www.mongodb.com/atlas/app-services
+    - title: MongoDB Realm
+      description: MongoDB Inc. solution for mobile data sync
+      url: https://www.mongodb.com/realm
+  - title: Monitoring
+    links:
+    - title: mongo-munin
+      description: Collection of Munin plugins
+      url: https://github.com/erh/mongo-munin
+    - title: nagios-plugin-mongodb
+      description: Nagios plugin (in Python)
+      url: https://github.com/mzupan/nagios-plugin-mongodb
+    - title: Percona Monitoring and Management
+      description: Free and open-source platform for managing and monitoring databases performances
+      url: https://github.com/percona/pmm
+    - title: SolidPing
+      description: Self-hosted uptime monitor with a MongoDB ping check and alerting
+      url: https://github.com/fclairamb/solidping
+    - title: mongotail
+      description: Log all MongoDB queries in a "tail"able way
+      url: https://github.com/mrsarm/mongotail
+    - title: Datadog
+      description: SaaS-based monitoring
+      url: https://www.datadoghq.com/blog/monitor-mongodb-performance-with-datadog/
+    - title: Solarwindws Database Performance Monitor
+      description: SaaS-based query performance analytics and monitoring
+      url: https://www.solarwinds.com/database-performance-monitor
+  - title: Low-Code
+    links:
+    - title: Appsmith
+      description: Open-source Retool alternative
+      url: https://github.com/appsmithorg/appsmith
+    - title: Appwrite
+      description: Open-source Firebase alternative
+      url: https://github.com/appwrite/appwrite
+    - title: Budibase
+      description: Open-source Retool alternative
+      url: https://github.com/Budibase/budibase
+    - title: ILLA Builder
+      description: Open-source Retool alternative
+      url: https://github.com/illacloud/illa-builder
+    - title: Tooljet
+      description: Open-source Retool alternative
+      url: https://github.com/ToolJet/ToolJet
+    - title: DronaHQ
+      description: Retool alternative
+      url: https://www.dronahq.com/
+    - title: Retool
+      description: Drag-and-drop editor with pre-built components to build internal tools
+      url: https://retool.com/
+  - title: Shell
+    links:
+    - title: masume
+      description: Keyboard-first terminal database client with AI chat and an MCP server
+      url: https://github.com/masumedb/masume
+    - title: MongoDB Atlas CLI
+      description: Official Atlas API command-line client
+      url: https://github.com/mongodb/mongodb-atlas-cli
+    - title: mongosh
+      description: Official command-line client
+      url: https://github.com/mongodb-js/mongosh
+  - title: Web
+    links:
+    - title: adminMongo
+      description: Web-based user interface to handle connections and databases needs
+      url: https://github.com/mrvautin/adminMongo
+    - title: mongo-express
+      description: Web-based admin interface built with Express
+      url: https://github.com/mongo-express/mongo-express
+    - title: mongoadmin
+      description: Admin interface built with Django
+      url: https://github.com/thomasst/mongoadmin
+    - title: Mongoku
+      description: MongoDB client for the web
+      url: https://github.com/huggingface/Mongoku
+    - title: Rockmongo
+      description: PHPMyAdmin for MongoDB, sort of
+      url: https://github.com/iwind/rockmongo
+    - title: HumongouS.io
+      description: Easy online GUI and data-visualization dashboards
+      url: https://www.humongous.io
+- title: Applications
+  description: "Those open-source applications have MongoDB somewhere in their stack:"
+  links:
+  - title: BookCars
+    description: Cross-platform, customizable and cost-efficient car rental management application
+    url: https://github.com/aelassas/bookcars
+  - title: CodeCombat
+    description: Multiplayer programming game for learning how to code
+    url: https://github.com/codecombat/codecombat
+  - title: Countly
+    description: Mobile & web analytics and marketing platform built with Node.js
+    url: https://github.com/countly/countly-server
+  - title: Errbit
+    description: A Ruby on Rails based tool for collecting and managing errors from other applications.
+    url: https://github.com/errbit/errbit
+  - title: FactorJS
+    description: JavaScript CMS built with Mongoose
+    url: https://github.com/fiction-com/factor
+  - title: GrandNode
+    description: Multi-platform e-commerce shopping cart built with ASP.NET
+    url: https://github.com/grandnode/grandnode
+  - title: LastSaaS
+    description: Open-source SaaS platform foundation with multi-tenant auth, Stripe billing, and MCP server, built with Go and MongoDB
+    url: https://github.com/jonradoff/lastsaas
+  - title: Leanote
+    description: Evernote clone built with Go
+    url: https://github.com/leanote/leanote
+  - title: NodeBB
+    description: Node.js based forum software ("built for the modern web")
+    url: https://github.com/NodeBB/NodeBB
+  - title: Reaction
+    description: Event-driven, real-time commerce platform built with ES6
+    url: https://github.com/reactioncommerce/reaction
+  - title: SaaS Boilerplate
+    description: Boilerplate for SaaS products, built with TypeScript, React and Express
+    url: https://github.com/async-labs/saas
+  - title: Unchained Engine
+    description: Headless GraphQL e-commerce framework for Node.js
+    url: https://github.com/unchainedshop/unchained
+  - title: uptime
+    description: Remote monitoring application built with Node.js and Bootstrap
+    url: https://github.com/fzaninotto/uptime
+  - title: WildDuck Mail Server
+    description: Scalable high availability email server that uses MongoDB for email storage
+    url: https://github.com/nodemailer/wildduck

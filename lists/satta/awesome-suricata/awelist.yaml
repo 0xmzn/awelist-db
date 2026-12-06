@@ -1,0 +1,284 @@
+- title: Input Tools
+  links:
+  - title: PacketStreamer
+    description: Distributed tcpdump for cloud native environments.
+    url: https://github.com/deepfence/PacketStreamer
+- title: Output Tools
+  links:
+  - title: suricata-kafka-output
+    description: Suricata Eve Kafka Output Plugin for Suricata 6.
+    url: https://github.com/Center-Sun/suricata-kafka-output
+  - title: suricata-redis-output
+    description: Suricata Eve Redis Output Plugin for Suricata 7.
+    url: https://github.com/jasonish/suricata-redis-output
+  - title: Meer
+    description: A "spooler" for Suricata / Sagan.
+    url: https://github.com/quadrantsec/meer
+  - title: FEVER
+    description: Fast, extensible, versatile event router for Suricata's EVE-JSON format.
+    url: https://github.com/DCSO/fever
+  - title: Suricata-Logstash-Templates
+    description: Templates for Kibana/Logstash to use with Suricata IDPS.
+    url: https://github.com/pevma/Suricata-Logstash-Templates
+  - title: Lilith
+    description: Reads EVE files into SQL as well as search stored data.
+    url: https://github.com/VVelox/Lilith
+- title: Operations, Monitoring and Troubleshooting
+  links:
+  - title: slinkwatch
+    description: Automatic enumeration and maintenance of Suricata monitoring interfaces.
+    url: https://github.com/DCSO/slinkwatch
+  - title: suri-stats
+    description: A tool to work on suricata `stats.log` file.
+    url: https://github.com/regit/suri-stats
+  - title: Mauerspecht
+    description: Simple Probing Tool for Corporate Walled Garden Networks.
+    url: https://github.com/DCSO/mauerspecht
+  - title: ansible-suricata
+    description: Suricata Ansible role (slightly outdated).
+    url: https://github.com/GitMirar/ansible-suricata
+  - title: MassDeploySuricata
+    description: Mass deploy and update Suricata IDPS using Ansible IT automation platform.
+    url: https://github.com/pevma/MassDeploySuricata
+  - title: docker-suricata
+    description: Suricata Docker image.
+    url: https://github.com/jasonish/docker-suricata
+  - title: Suricata-Monitoring
+    description: LibreNMS JSON / Nagios monitor for Suricata stats.
+    url: https://github.com/VVelox/Suricata-Monitoring
+  - title: Terraform Module for Suricata
+    description: Terraform module to setup Google Cloud packet mirroring and send packets to Suricata.
+    url: https://github.com/onetwopunch/terraform-google-suricata
+  - title: InfluxDB Suricata Input Plugin
+    description: Input Plugin for Telegraf to collect and forward Suricata `stats` logs (included out of the box in recent Telegraf releases).
+    url: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/suricata
+  - title: suricata_exporter
+    description: Simple Prometheus exporter written in Go exporting stats metrics scraped from Suricata socket.
+    url: https://github.com/corelight/suricata_exporter
+  - title: TriageWall
+    description: Local-first analyst workbench for triaging and investigating Suricata and Wazuh alerts with a tunable prefilter and Ollama classifier.
+    url: https://github.com/aaronphifer/triagewall
+- title: Programming Libraries and Toolkits
+  links:
+  - title: rust-suricatax-rule-parser
+    description: Experimental Suricata Rule Parser in Rust.
+    url: https://github.com/jasonish/rust-suricatax-rule-parser
+  - title: go-suricata
+    description: Go Client for Suricata (Interacting via Socket).
+    url: https://github.com/ks2211/go-suricata
+  - title: gonids
+    description: Go library to parse intrusion detection rules for engines like Snort and Suricata.
+    url: https://github.com/google/gonids
+  - title: surevego
+    description: Suricata EVE-JSON parser in Go.
+    url: https://github.com/rhaist/surevego
+  - title: suricataparser
+    description: Pure python parser for Snort/Suricata rules.
+    url: https://github.com/m-chrome/py-suricataparser
+  - title: py-idstools
+    description: Snort and Suricata Rule and Event Utilities in Python (Including a Rule Update Tool).
+    url: https://github.com/jasonish/py-idstools
+- title: Dashboards and Templates
+  links:
+  - title: KTS
+    description: Kibana 4 Templates for Suricata IDPS Threat Hunting.
+    url: https://github.com/StamusNetworks/KTS
+  - title: KTS5
+    description: Kibana 5 Templates for Suricata IDPS Threat Hunting.
+    url: https://github.com/StamusNetworks/KTS5
+  - title: KTS6
+    description: Kibana 6 Templates for Suricata IDPS Threat Hunting.
+    url: https://github.com/StamusNetworks/KTS6
+  - title: KTS7
+    description: Kibana 7 Templates for Suricata IDPS Threat Hunting.
+    url: https://github.com/StamusNetworks/KTS7
+- title: Development Tools
+  links:
+  - title: Suricata Language Server
+    description: An implementation of the Language Server Protocol for Suricata signatures. It adds syntax check, hints and auto-completion to your preferred editor once it is configured.
+    url: https://github.com/StamusNetworks/suricata-language-server
+  - title: suricata-ls-vscode
+    description: Suricata IntelliSense Extension using the Suricata Language Server.
+    url: https://github.com/StamusNetworks/suricata-ls-vscode
+  - title: suricata-highlight-vscode
+    description: Suricata Rules Support for Visual Studio Code (syntax highlighting, etc).
+    url: https://github.com/dgenzer/suricata-highlight-vscode
+  - title: SublimeSuricata
+    description: Basic Suricata syntax highlighter for Sublime Text.
+    url: https://github.com/ozuriexv/SublimeSuricata
+  - title: Suricata-Check
+    description: A command-line utility to provide feedback on Suricata rules. It can detect issues such as covering syntax validity, interpretability, rule specificity, rule coverage, and efficiency.
+    url: https://suricata-check.teuwen.net/readme.html
+- title: Documentation and Guides
+  links:
+  - title: SEPTun
+    description: Suricata Extreme Performance Tuning guide.
+    url: https://github.com/pevma/SEPTun
+  - title: SEPTun-Mark-II
+    description: "Suricata Extreme Performance Tuning guide - Mark II."
+    url: https://github.com/pevma/SEPTun-Mark-II
+  - title: suricata-4-analysts
+    description: The Security Analyst's Guide to Suricata.
+    url: https://github.com/StamusNetworks/suricata-4-analysts
+  - title: Suricata Community Style Guide
+    description: A collaborative document to collect style guidelines from the community of rule writers.
+    url: https://github.com/sidallocation/suricata-style-guide
+- title: Analysis Tools
+  links:
+  - title: Suricata Analytics
+    description: Various resources that are useful when interacting with Suricata data.
+    url: https://github.com/StamusNetworks/suricata-analytics
+  - title: Malcolm
+    description: A powerful, easily deployable network traffic analysis tool suite for full packet capture artifacts (PCAP files), Zeek logs and Suricata alerts.
+    url: https://github.com/cisagov/Malcolm
+  - title: Evebox
+    description: Web Based Event Viewer (GUI) for Suricata EVE Events in Elastic Search.
+    url: https://github.com/jasonish/evebox
+- title: Rule Sets and Lists
+  links:
+  - title: nids-rule-library
+    description: Collection of various open-source and commercial rulesets.
+    url: "https://github.com/klingerko/nids-rule-library#readme"
+  - title: Stamus Lateral Movement Detection Rules
+    description: Suricata ruleset to detect lateral movement.
+    url: https://www.stamus-networks.com/blog/new-open-ruleset-for-detecting-lateral-movement-with-suricata
+  - title: QuadrantSec Suricata Rules
+    description: Set of Suricata rules published by QuadrantSec.
+    url: https://github.com/quadrantsec/suricata-rules
+  - title: Cluster25/detection
+    description: Cluster25's detection rules.
+    url: https://github.com/Cluster25/detection
+  - title: NF IDS rules
+    description: ""
+    url: https://networkforensic.dk/SNORT/NF-local.zip
+  - title: NF SCADA IDS Rules
+    description: ""
+    url: https://networkforensic.dk/SNORT/NF-SCADA.zip
+  - title: NF Scanners IDS Rules
+    description: ""
+    url: https://networkforensic.dk/SNORT/NF-Scanners.zip
+  - title: Quantum Insert detection for Suricata
+    description: Suricata rules accompanying Fox-IT's QUANTUM 2015 blog/BroCon talk.
+    url: https://github.com/fox-it/quantuminsert/blob/master/detection/suricata/README.md
+  - title: Hunting rules
+    description: Suricata IDS alert rules for network anomaly detection from Travis Green.
+    url: https://github.com/travisbgreen/hunting-rules
+  - title: "3CORESec NIDS - Lateral Movement"
+    description: Suricata ruleset focusing on lateral movement techniques (paid).
+    url: https://dtection.io/ruleset/3cs_lateral
+  - title: "3CORESec NIDS - Sinkholes"
+    description: Suricata ruleset focused on a curated list of public malware sinkholes (free).
+    url: https://dtection.io/ruleset/3cs_sinkholes
+  - title: PAW Patrules
+    description: Another free (CC BY-NC-SA) collection of rules for the Suricata engine.
+    url: https://pawpatrules.fr
+  - title: opnsense-suricata-nmaps
+    description: OPNSense's Suricata IDS/IPS Detection Rules Against NMAP Scans.
+    url: https://github.com/aleksibovellan/opnsense-suricata-nmaps
+  - title: Antiphishing
+    description: Suricata rules and datasets to detect phishing attacks.
+    url: https://github.com/julioliraup/Antiphishing
+  - title: Suricata Ruleset Index
+    description: OISF's curated, machine-readable list of sources used by Suricata-Update.
+    url: https://github.com/OISF/suricata-intel-index
+  - title: EveBox Rules
+    description: Suricata Rule Browser, indexes many free rulesets, including rules from the Suricata Ruleset Index.
+    url: https://rules.evebox.org
+  - title: Whatoblock Blocklists
+    description: Hourly IP blocklists built from honeypot observations, with a Suricata export (account required; a free sample feed is available).
+    url: https://whatoblock.com/
+  - title: Agentic Attack Detections
+    description: Suricata rules for AI agent attack frameworks (ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes), each tested with a replayed flow.
+    url: https://github.com/ThreatDefence/agentic-attack-detections
+- title: Rule/Security Content Management and Handling
+  links:
+  - title: sidallocation.org
+    description: Sid Allocation working group, list of SID ranges.
+    url: https://sidallocation.org/
+  - title: Scirius
+    description: Web application for Suricata ruleset management and threat hunting.
+    url: https://github.com/StamusNetworks/scirius
+  - title: IOCmite
+    description: Tool to create dataset for suricata with indicators of MISP instances and add sightings in MISP if an indicator of dataset generates an alert.
+    url: https://github.com/sebdraven/IOCmite
+  - title: luaevilbit
+    description: An Evil bit implementation in luajit for Suricata.
+    url: https://github.com/regit/luaevilbit
+  - title: Lawmaker
+    description: Suricata IDS rule and fleet management system.
+    url: https://www.3coresec.com/solutions/lawmaker
+  - title: surify-cli
+    description: Generate suricata-rules from collection of IOCs (JSON, CSV or flags) based on your suricata template.
+    url: https://github.com/dgenzer/surify-cli
+  - title: suricata-prettifier
+    description: Command-line tool to format and syntax highlight Suricata rules.
+    url: https://github.com/theY4Kman/suricata-prettifier
+  - title: OTX-Suricata
+    description: Create rules and configuration for Suricata to alert on indicators from an OTX account.
+    url: https://github.com/AlienVault-OTX/OTX-Suricata
+  - title: Aristotle
+    description: Simple Python program that allows for the filtering and modifying of Suricata and Snort rulesets based on interpreted key-value pairs present in the metadata keyword within each rule.
+    url: https://github.com/secureworks/aristotle
+- title: Plugins and Extensions
+  links:
+  - title: suricata-zabbix
+    description: Zabbix application layer plugin for Suricata.
+    url: https://github.com/catenacyber/suricata-zabbix
+- title: Systems Using Suricata
+  links:
+  - title: SELKS
+    description: A Suricata-based intrusion detection system/intrusion prevention system/network security monitoring distribution.
+    url: https://github.com/StamusNetworks/SELKS
+  - title: Amsterdam
+    description: Docker based Suricata, Elasticsearch, Logstash, Kibana, Scirius aka SELKS.
+    url: https://github.com/StamusNetworks/Amsterdam
+  - title: pfSense
+    description: A free network firewall distribution, based on the FreeBSD operating system with a custom kernel and including third party free software packages for additional functionality.
+    url: https://www.pfsense.org
+  - title: OPNsense
+    description: An open source, easy-to-use and easy-to-build FreeBSD based firewall and routing platform.
+    url: https://opnsense.org
+  - title: Artica
+    description: Suricata IDS integration for the [Artica](https://artica.systems) gateway appliance.
+    url: https://github.com/dtouzeau/artica-suricata
+  - title: Shovel
+    description: Web interface to explore Suricata EVE outputs, with a primary focus on network analysis in CTF competitions.
+    url: https://github.com/FCSC-FR/shovel
+- title: Training
+  links:
+  - title: Experimental Suricata Training Environment
+    description: Suricata Training Environment based on Docker(-Compose).
+    url: https://github.com/jasonish/experimental-suricata-training
+  - title: CDMCS
+    description: "Cyber Defence Monitoring Course: Rule-based Threat Detection."
+    url: https://github.com/ccdcoe/CDMCS/tree/master
+- title: Simulation and Testing
+  links:
+  - title: Leonidas
+    description: Automated Attack Simulation in the Cloud, complete with detection use cases.
+    url: https://github.com/WithSecureLabs/leonidas
+  - title: speeve
+    description: Fast, probabilistic EVE-JSON generator for testing and benchmarking of EVE-consuming applications.
+    url: https://github.com/satta/speeve
+  - title: Dalton
+    description: Suricata and Snort IDS rule and pcap testing system.
+    url: https://github.com/secureworks/dalton
+- title: Data Sets
+  links:
+  - title: suricata-sample-data
+    description: Repository of creating different example suricata data sets.
+    url: https://github.com/FrankHassanabad/suricata-sample-data
+- title: Misc
+  links:
+  - title: Suriwire
+    description: Wireshark plugin to display Suricata analysis info.
+    url: https://github.com/regit/suriwire
+  - title: bash_cata
+    description: A simple script that processes the generated Suricata eve-log in real time and, based on alerts, adds an ip-address to the MikroTik Address Lists for a specified time for subsequent blocking.
+    url: https://github.com/isMTv/bash_cata
+  - title: suriGUI
+    description: GUI for Suricata + Qubes OS.
+    url: https://github.com/control-owl/suriGUI
+  - title: SuriGuard
+    description: Web-based management system for Suricata IDS/IPS, featuring advanced analytics and visualization capabilities.
+    url: https://github.com/SEc-123/SuriGuard1

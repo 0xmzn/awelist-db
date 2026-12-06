@@ -1,0 +1,142 @@
+- title: Articles
+  links:
+  - title: Why we should stop using Grunt & Gulp
+    description: Blog post by Keith Cirkel.
+    url: https://www.keithcirkel.co.uk/why-we-should-stop-using-grunt/
+  - title: How to Use npm as a Build Tool
+    description: Sequel to »Why we should stop using Grunt & Gulp«.
+    url: https://www.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/
+  - title: Why I Left Gulp and Grunt for npm Scripts
+    description: Article by Cory House.
+    url: https://medium.freecodecamp.com/why-i-left-gulp-and-grunt-for-npm-scripts-3d6853dd22b8
+  - title: Helpers and tips for npm run scripts
+    description: Blog post by Michael Kühnel covering advanced topics.
+    url: http://michael-kuehnel.de/tooling/2018/03/22/helpers-and-tips-for-npm-run-scripts.html
+  - title: Running cross-platform tasks via npm package scripts
+    description: The most comprehensive guide to using npm Scripts by Dr. Axel Rauschmayer.
+    url: https://exploringjs.com/nodejs-shell-scripting/ch_package-scripts.html
+- title: Videos/Talks
+  links:
+  - title: Advanced front-end automation with npm scripts
+    description: Talk at Nordic.js 2015 by Kate Hudson.
+    url: https://www.youtube.com/watch?v=0RYETb9YVrk
+  - title: How to create a build system with npm scripts
+    description: Video tutorial series on setting up a front-end build system.
+    url: http://www.penta-code.com/how-to-create-a-build-system-with-npm-scripts/
+- title: Task Runners
+  description: Tools for running multiple commands or npm scripts in parallel or sequentially.
+  links:
+  - title: script-runner
+    description: Simple task runner with a terse syntax.
+    url: https://github.com/paulpflug/script-runner
+  - title: npm-run-all2
+    description: Fully featured task runner.
+    url: https://github.com/bcomnes/npm-run-all2
+  - title: redrun
+    description: Expand scripts from package.json to improve execution speed.
+    url: https://github.com/coderaiser/redrun
+- title: File Watchers
+  description: Tools to watch your source files and run a build command whenever any of the files change.
+  links:
+  - title: onchange
+    description: "`onchange <glob> -- <command>`."
+    url: https://github.com/Qard/onchange
+  - title: watch
+    description: "`watch <command> <directory>`."
+    url: https://github.com/mikeal/watch
+- title: Dev Servers
+  links:
+  - title: http-server
+    description: Simple zero-configuration command-line http server.
+    url: https://github.com/indexzero/http-server
+  - title: live-server
+    description: Simple development http server with live reload capability.
+    url: https://github.com/tapio/live-server
+- title: Cross-platform Utilities
+  description: Utilities to perform common command-line tasks without worrying about cross-platform compatibility.
+  links:
+  - title: rimraf
+    description: Delete files or directories; like `rm -rf`.
+    url: https://github.com/isaacs/rimraf
+  - title: del-cli
+    description: Safer file and folder deletion.
+    url: https://github.com/sindresorhus/del-cli
+  - title: mkdirp
+    description: Create a directory, creating parent directories if needed; like `mkdir -p`.
+    url: https://github.com/substack/node-mkdirp
+  - title: cpr
+    description: "`cp -r` for Node.js."
+    url: https://github.com/davglass/cpr
+  - title: cpy-cli
+    description: File/directory copying/renaming.
+    url: https://github.com/sindresorhus/cpy-cli
+  - title: copyfiles
+    description: Copy a list of files into a directory.
+    url: https://github.com/calvinmetcalf/copyfiles
+  - title: sync-files
+    description: "`rsync`-like directory syncing with watch mode."
+    url: https://github.com/byteclubfr/node-sync-files
+  - title: echo-cli
+    description: Cross-platform `echo` with JS escape sequence support.
+    url: https://github.com/iamakulov/echo-cli
+  - title: clear-cli
+    description: Clear the terminal.
+    url: https://github.com/sindresorhus/clear-cli
+  - title: cross-env
+    description: Set environment variables for scripts, unix-style.
+    url: https://github.com/kentcdodds/cross-env
+  - title: cross-os
+    description: Run platform-specific npm scripts.
+    url: https://github.com/milewski/cross-os
+  - title: ntee
+    description: Utility that reads from standard input and writes to standard output and files; like Unix `tee`.
+    url: https://github.com/stefanmaric/ntee
+  - title: catw
+    description: Print a file to stdout, with optional watch mode; sorta like Unix `cat`.
+    url: https://github.com/substack/catw
+  subcategories:
+  - title: Utility Packs
+    links:
+    - title: shx
+      description: "Collection of common Unix utilities implemented in Node.js; example usage: `shx rm somefile`."
+      url: https://github.com/shelljs/shx
+- title: Other Utilities
+  links:
+  - title: hashmark
+    description: Take contents of a file and output as new file with a hash in the name.
+    url: https://github.com/keithamus/hashmark
+  - title: gzip-size-cli
+    description: Get the gzipped size of a file or stdin.
+    url: https://github.com/sindresorhus/gzip-size-cli
+  - title: opn-cli
+    description: Open websites, files, executables, etc. with the user's preferred application.
+    url: https://github.com/sindresorhus/opn-cli
+  - title: headr
+    description: Add header / banner info to a file.
+    url: https://github.com/heldr/headr
+  - title: Bower files CLI
+    description: Get main bower files on the command line.
+    url: https://github.com/thompsonemerson/bower-files-cli
+  - title: cli-error-notifier
+    description: Send native desktop notifications when npm scripts fail.
+    url: https://github.com/micromata/cli-error-notifier
+- title: Miscellaneous
+  links:
+  - title: screwy
+    description: The npm scripts GUI.
+    url: https://github.com/samueleaton/screwy
+  - title: Forrest
+    description: npm scripts desktop client.
+    url: https://github.com/stefanjudis/forrest
+  - title: run-npm
+    description: Run locally-installed node module executables. Useful for debugging npm scripts.
+    url: https://github.com/timoxley/npm-run
+  - title: npm-quick-run
+    description: Quickly run npm scripts by prefix without typing the full name.
+    url: https://github.com/bahmutov/npm-quick-run
+  - title: edit-script
+    description: Edit npm scripts from the command line without worrying about JSON escaping.
+    url: https://github.com/RyanZim/edit-script
+  - title: ntl
+    description: Interactive cli menu to list and run npm scripts.
+    url: https://github.com/ruyadorno/ntl

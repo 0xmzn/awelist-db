@@ -1,0 +1,114 @@
+- title: Plugins
+  description: "Kustomize has 3 plugin types: `generator`, `transformer`, and `validator`."
+  subcategories:
+  - title: Generators
+    links:
+    - title: Secretize
+      description: Generating Kubernetes Secret from various sources. It's like a Swiss Army knife, but for Kubernetes secrets (Containerized KRM, Exec KRM, Exec).
+      url: https://github.com/bbl/secretize
+    - title: SopsSecretGenerator
+      description: Generating Secrets from sops-encrypted files (Exec KRM, Exec).
+      url: https://github.com/goabout/kustomize-sopssecretgenerator/
+    - title: KSops
+      description: Generating Secrets from sops-encrypted files (Exec).
+      url: https://github.com/viaduct-ai/kustomize-sops
+    - title: PolicyGenerator
+      description: Generating Open Cluster Management policies (Exec).
+      url: https://github.com/open-cluster-management-io/policy-generator-plugin
+    - title: KRMFfnBuiltin
+      description: Running builtin generators transformers (Exec).
+      url: https://github.com/kaweezle/krmfnbuiltin
+    - title: Merger
+      description: Generating manifests seamlessly by extending Kustomize merge strategies using schemaless StrategicMerge (Containerized KRM, Exec KRM).
+      url: https://github.com/aabouzaid/kustomize-plugin-merger
+  - title: Transformers
+    links:
+    - title: HelmValuesTransformer
+      description: Transforming values in HelmRelease CustomResource. It helps manage many HelmRelease values in a single transformer file (Exec).
+      url: https://github.com/openinfradev/kustomize-helm-transformer
+    - title: TemplateTransformer
+      description: Providing a set of KRM Functions to run built-in transformers in place (Containerized KRM, Exec KRM).
+      url: https://github.com/joshdk/template-transformer
+  - title: Validators
+    links:
+    - title: KubeconformValidator
+      description: Validating Kubernetes manifests using embedded Kubeconform (Containerized KRM, Exec KRM).
+      url: https://github.com/aabouzaid/kustomize-kubeconformvalidator
+- title: Guides
+  description: Kustomize guides based on their level or type, like 📰 Article, 📺 Video, 🧪 Lab.
+  subcategories:
+  - title: Novice
+    links:
+    - title: Declarative Management of Kubernetes Objects Using Kustomize
+      description: The official Kubernetes documentation task for Kustomize.
+      url: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/kustomization/
+    - title: Configure Kubernetes with Kustomize
+      description: A guide helps to get started with Kustomize, understand its intended use cases, and find resources for using it with other Google Cloud tools.
+      url: https://cloud.google.com/anthos-config-management/docs/concepts/kustomize
+    - title: Organizing the YAML mess with Kustomize
+      description: A talk shows how Kustomize could help to manage Kubernetes YAML files with a growing number of services and environments.
+      url: https://www.youtube.com/watch?v=1fCAwFGX38U
+    - title: "Kustomize: Deploy Your App with Template Free YAML"
+      description: A talk introduces Kustomize, a declarative application management system that allows deployments to be described as template-free YAML.
+      url: https://www.youtube.com/watch?v=ahMIBxufNR0
+  - title: Intermediate
+    links:
+    - title: "ArgoCD GitOps Tutorial - Working with Kustomize"
+      description: A hands-on lab covers using Kustomize in GitOps, and it goes through the Kustomize syntax and deploying a Kustomized application.
+      url: https://redhat-scholars.github.io/argocd-tutorial/argocd-tutorial/03-kustomize.html
+    - title: 3 ways to customize off-the-shelf Helm charts with Kustomize
+      description: A guide covers 3 different ways to use Kustomize and Helm together.
+      url: https://tech.aabouzaid.com/2020/09/3-ways-to-customize-off-the-shelf-helm-charts-with-kustomize-kubernetes.html
+    - title: Using Kustomize Components with Cluster API
+      description: A clear use case of using Kustomize Components.
+      url: https://blog.scottlowe.org/2021/11/01/using-kustomize-components-with-cluster-api/
+  - title: Advanced
+    links:
+    - title: Advanced Kustomize features
+      description: A guide covers more than 5 advanced Kustomize capabilities.
+      url: https://www.innoq.com/en/blog/advanced-kustomize-features/
+    - title: Set OpenAPI patch strategy for Kubernetes Custom Resources
+      description: A guide shows how to provide a schema to control the patch strategy of the CRDs.
+      url: https://tech.aabouzaid.com/2022/11/set-openapi-patch-strategy-for-kubernetes-custom-resources-kustomize.html
+    - title: Customizing Kustomize with Client-Side Custom Resources
+      description: A talk covers extending Kustomize via plugins to address common yet idiosyncratic application needs.
+      url: https://www.youtube.com/watch?v=YlFUv4F5PYc
+    - title: "Own your YAML: extending Kustomize via Plugins"
+      description: A talk shows how to create custom resources using Kustomize external plugins.
+      url: https://www.youtube.com/watch?v=Xoh_OpLoVtI
+    - title: Kustomize Enhancement with KRM Functions
+      description: A detailed guide covers the KRM concept and how to use it in Kustomize plugins.
+      url: https://www.innoq.com/en/blog/kustomize-enhancement-with-krm-functions/
+  - title: Tips & Tricks
+    links:
+    - title: Delete a manifest from a Kustomize base
+      description: A handy way to delete a named manifest using Kustomize patch.
+      url: https://tech.aabouzaid.com/2021/05/delete-a-manifest-from-kustomize-base.html
+    - title: Apply Kustomize builtin transformers on a single resource
+      description: A way to use internal transformers on specific resources.
+      url: https://tech.aabouzaid.com/2022/04/apply-kustomize-builtin-transformers-on-a-single-resource.html
+    - title: Pass extra data to the Containerized KRM function
+      description: Different cases of sharing data with the Containerized KRM function.
+      url: https://tech.aabouzaid.com/2022/12/pass-extra-data-to-the-containerized-krm-function.html
+- title: Snippets
+  description: Snippets are Kustmoize use-case-specific examples that can help with common day-to-day operations.
+  links:
+  - title: Add Pod security context
+    description: Ensure the security context is added to containers in the Pod.
+    url: https://github.com/3deep5me/awesome-kustomize/blob/add-security-context-component/snippets/add-pod-security-context/kustomization.yaml
+- title: Misc
+  links:
+  - title: Asdf-kustomize
+    description: Kustomize plugin for asdf version manager.
+    url: https://github.com/Banno/asdf-kustomize
+- title: Related lists
+  links:
+  - title: Awesome Kubernetes
+    description: A curated list of awesome Kubernetes resources.
+    url: https://github.com/ramitsurana/awesome-kubernetes
+  - title: Awesome Kubectl plugins
+    description: A curated list of awesome Kubectl plugins.
+    url: https://github.com/ishantanu/awesome-kubectl-plugins
+  - title: Awesome Helm
+    description: A curated list of awesome Helm charts and resources.
+    url: https://github.com/cdwv/awesome-helm

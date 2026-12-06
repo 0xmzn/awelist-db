@@ -1,0 +1,420 @@
+- title: Admins
+  description: Tools to manage databases, permissions, etc.
+  links:
+  - title: hss
+    description: Never type the annoying ssh commands again.
+    url: https://github.com/six-ddc/hss
+  - title: MongoHub
+    description: Native OSx client for mongo
+    url: https://github.com/fotonauts/MongoHub-Mac/releases
+  - title: Robomongo
+    description: a cross platform Admin for MongoDB
+    url: http://robomongo.org/
+- title: Benchmarking
+  description: Tools to benchmark your code or services
+  links:
+  - title: apachebench (ab)
+    description: ""
+    url: http://httpd.apache.org/docs/2.2/programs/ab.html
+  - title: boom
+    description: ""
+    url: https://github.com/rakyll/boom
+  - title: httperf
+    description: ""
+    url: http://www.hpl.hp.com/research/linux/httperf/
+  - title: phantomas
+    description: website perf evaluation tool
+    url: https://github.com/macbre/phantomas
+  - title: siege
+    description: ""
+    url: http://www.joedog.org/siege-home/
+  - title: Vegeta
+    description: ""
+    url: https://github.com/tsenart/vegeta
+  - title: wrk
+    description: ""
+    url: https://github.com/wg/wrk
+  - title: redis-faina
+    description: Instagram's Redis counter/timing stats based on the MONITOR command
+    url: https://github.com/Instagram/redis-faina
+- title: Data
+  description: Tools for handling online and offline data
+  links:
+  - title: s3cmd
+    description: the S3 CLI tool for Amazon
+    url: https://github.com/s3tools/s3cmd
+- title: Diagnostics
+  description: Tools for checking diagnosing your system while you work
+  links:
+  - title: glances
+    description: ""
+    url: https://github.com/nicolargo/glances
+  - title: nmon
+    description: ""
+    url: http://nmon.sourceforge.net/pmwiki.php
+  - title: gtop
+    description: ""
+    url: https://github.com/aksakalli/gtop
+- title: Desktop
+  description: Tools for improving and hacking around with your vanilla desktop
+  links:
+  - title: Alfred
+    description: OSX productivity app `/OSX/`
+    url: http://www.alfredapp.com/
+  - title: hydra
+    description: script your desktop `/OSX/`
+    url: https://github.com/sdegutis/hydra
+  - title: Keycastr
+    description: show your keys while presenting/casting `/OSX/`
+    url: https://github.com/sdeken/keycastr
+- title: Documentation
+  description: Tools to document your project
+  links:
+  - title: Log4brains
+    description: Docs-as-code knowledge base to manage Architecture Decision Records (ADR) for your project and publish them automatically as a static website.
+    url: https://github.com/thomvaill/log4brains
+- title: Dotfiles
+  links:
+  - title: dotfiles.github.io
+    description: Collected dotfile resources. Has sections with dotfile bootstraps and lists of frameworks for various shells and editors.
+    url: https://dotfiles.github.io/
+  - title: Zach Holman's
+    description: oh-my-zsh, osx, Zsh, vi, Ruby, Git, and more
+    url: https://github.com/holman/dotfiles
+  - title: Mathias Bynens's
+    description: .files, including ~/.osx — sensible hacker defaults for OS X
+    url: https://github.com/mathiasbynens/dotfiles
+  - title: Thoughtbot's
+    description: A set of vim, zsh, git, and tmux configuration files
+    url: https://github.com/thoughtbot/dotfiles
+  - title: Paul Miller's
+    description: Colourful & robust OS X configuration files and utilities
+    url: https://github.com/paulmillr/dotfiles
+- title: Editors
+  description: Only awesome tools and addons for your favorite editor
+  subcategories:
+  - title: Atom
+    links:
+    - title: atom-beautify
+      description: Beautify HTML (including Handlebars), CSS (including Sass and Less), JavaScript, and much more in Atom.
+      url: https://github.com/Glavin001/atom-beautify
+    - title: file-icons
+      description: Adds file specific icons to atom for improved visual grepping.
+      url: https://github.com/DanBrooker/file-icons
+    - title: highlight-selected
+      description: Double click on a word to highlight it throughout the open file.
+      url: https://github.com/richrace/highlight-selected
+    - title: minimap
+      description: A graphical map (preview) of the full source code.
+      url: https://github.com/atom-minimap/minimap
+    - title: minimap-git-diff
+      description: A minimap binding for the Atom git-diff package.
+      url: https://github.com/atom-minimap/minimap-git-diff
+    - title: minimap-highlight-selected
+      description: A minimap binding for the highlight-selected package.
+      url: https://github.com/atom-minimap/minimap-highlight-selected
+    - title: atom-project-manager
+      description: Get easy access to all your projects and manage them with project specific settings and options.
+      url: https://github.com/danielbrodin/atom-project-manager
+    - title: atom-tree-view-git-status
+      description: Show the Git repository status in the Atom tree-view.
+      url: https://github.com/subesokun/atom-tree-view-git-status
+    - title: atom-pigments
+      description: An Atom package to display colors in project and files.
+      url: https://github.com/abe33/atom-pigments
+  - title: Vim
+    links:
+    - title: Completor
+      description: async autocomplete with support for omni and semantic completion.
+      url: https://github.com/maralla/completor.vim
+    - title: Powerline
+      description: improved status bar for your buffers.
+      url: https://github.com/Lokaltog/powerline
+    - title: snipmate
+      description: textual snippets compatiable with Textmate snippets.
+      url: https://github.com/garbas/vim-snipmate
+    - title: The Ultimate Vim Distribution
+      description: spf13-vim is a distribution of vim plugins and resources for Vim, GVim and MacVim.
+      url: http://vim.spf13.com/
+  - title: Sublime Text 3
+    links:
+    - title: AdvancedNewFile
+      description: File creation plugin.
+      url: https://github.com/skuroda/Sublime-AdvancedNewFile
+    - title: Emmet
+      description: ""
+      url: https://github.com/sergeche/emmet-sublime
+    - title: Git Gutter
+      description: display changed/added lines in the margin of the editor window.
+      url: https://github.com/jisaacks/GitGutter
+    - title: jsFormat
+      description: Javascript formatting.
+      url: https://github.com/jdc0589/JsFormat
+    - title: LiveReload
+      description: LiveReload plugin.
+      url: https://github.com/dz0ny/LiveReload-sublimetext2
+    - title: MarkdownEditing
+      description: Markdown syntax understanding and good color schemes.
+      url: https://github.com/SublimeText-Markdown/MarkdownEditing
+    - title: Package Control
+      description: The Sublime Text package manager.
+      url: https://sublime.wbond.net/installation
+    - title: RubyTest
+      description: Plugin for running Ruby tests.
+      url: https://github.com/maltize/sublime-text-2-ruby-tests
+    - title: Side Bar Enhancments
+      description: Enhancements to Sublime Text sidebar. Files and folders.
+      url: https://github.com/titoBouzout/SideBarEnhancements
+    - title: Sublime Git
+      description: Git Integration for Sublime.
+      url: https://github.com/kemayo/sublime-text-git
+    - title: Sublime Linter
+      description: Interactive code linting.
+      url: https://github.com/SublimeLinter/SublimeLinter3/
+    - title: TrailingSpaces
+      description: Highlight trailing spaces and delete them in a flash.
+      url: https://github.com/SublimeText/TrailingSpaces
+  - title: Intellij
+    links:
+    - title: keymap
+      description: a hybrid Vim/ReSharper/Intellij keymap
+      url: https://github.com/jondot/keymaps/
+  - title: Visual Studio Code
+    links:
+    - title: Dev Git Repo
+      description: Github code repository for VS Code
+      url: https://github.com/Microsoft/vscode
+    - title: Monaco Editor Git Repo
+      description: Github code repository for underlying browser-based editor
+      url: https://github.com/microsoft/monaco-editor
+    subcategories:
+    - title: Extensions
+      links:
+      - title: VS Code Extension Marketplace
+        description: Official website for extensions
+        url: https://marketplace.visualstudio.com/search?target=VSCode&category=All%20categories
+      - title: Python extension
+        description: Official Python extension
+        url: https://marketplace.visualstudio.com/items?itemName=ms-python.python
+      - title: Sync settings
+        description: Excellent extension for settings and extension sync of your VS code setup
+        url: https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync
+- title: Git
+  description: Tools and addons for making an awesome Git experience
+  links:
+  - title: awesome-github
+    description: Faraz Fallahi maintains a curated list of GitHub & Git resources.
+    url: https://github.com/fffaraz/awesome-github
+  - title: gh
+    description: Fast GitHub command line client (hub port to Go)
+    url: https://github.com/jingweno/gh
+  - title: git-extra-commands
+    description: collected git helper scripts
+    url: https://github.com/unixorn/git-extra-commands
+  - title: git-extras
+    description: "GIT utilities -- repo summary, repl, changelog population, author commit percentages and more"
+    url: https://github.com/visionmedia/git-extras
+  - title: git-it-on
+    description: ZSH plugin, adds a gitit command that opens the current directory on github in your current branch
+    url: https://github.com/peterhurford/git-it-on.zsh
+  - title: git-secret
+    description: A bash-tool to store your private data inside a git repository.
+    url: https://github.com/sobolevn/git-secret
+  - title: git-semver
+    description: A git plugin to make Semantic Versioning 2.0.0 and Change Log management easier.
+    url: https://github.com/markchalloner/git-semver
+  - title: git-sweep
+    description: safely removes branches that have been merged into the master
+    url: https://github.com/arc90/git-sweep
+  - title: git-up
+    description: a better 'git pull'
+    url: https://github.com/aanand/git-up
+  - title: hub
+    description: git CLI wrapper which makes working with GitHub easier
+    url: https://hub.github.com/
+  - title: scm_breeze
+    description: Streamline your git workflow
+    url: https://github.com/ndbroadbent/scm_breeze
+  - title: tig
+    description: an ncurses-based text-mode interface for git
+    url: http://jonas.nitro.dk/tig/
+- title: Misc
+  description: Useful tools that cannot find a home in other categories
+  links:
+  - title: Fenix Web Server
+    description: A multi-host local static web server with push-button sharing (desktop app).
+    url: https://fenixwebserver.com
+  - title: ML Workspace
+    description: All-in-one web-based development environment for machine learning and data science.
+    url: hhttps://github.com/ml-tooling/ml-workspace
+  - title: Mockoon
+    description: an API / HTTP REST mocking desktop application
+    url: https://mockoon.com
+  - title: HTTP Toolkit
+    description: an HTTP inspection & debugging desktop application
+    url: https://httptoolkit.tech
+- title: Notifications
+  description: Tools that notify developers about changes in their work environment
+  links:
+  - title: CatLight
+    description: status notifier for developers. Checks the status of continuous delivery builds and shows desktop notifications.
+    url: https://catlight.io
+- title: Orchestration
+  description: Tools for orchestrating awesome development environments
+  links:
+  - title: azk
+    description: a lightweight open source engine to orchestrate development environments
+    url: https://github.com/azukiapp/azk
+  - title: Nanobox
+    description: A micro-PaaS (μPaaS) for creating consistent, isolated, development environments deployable anywhere https://nanobox.io.
+    url: https://github.com/nanobox-io/nanobox
+- title: Presentation
+  description: Tools for presenting your work
+  links:
+  - title: bespoke.js
+    description: DIY Presentation Micro-Framework
+    url: https://github.com/markdalgleish/bespoke.js
+  - title: hacker-slides
+    description: Reveal.js based presentation tool
+    url: https://github.com/msoedov/hacker-slides
+  - title: impress.js
+    description: presentation framework based on the power of CSS3 transforms and transitions
+    url: https://github.com/impress/impress.js
+  - title: mithril-slides
+    description: A Keynote-inspired presentation app written with Mithril
+    url: https://github.com/wulab/mithril-slides
+  - title: remark
+    description: markdown based presentation on your browser
+    url: https://github.com/gnab/remark
+  - title: reveal.js
+    description: markdown based presentation on your browser
+    url: https://github.com/hakimel/reveal.js/
+  - title: deck.js
+    description: markdown based presentation on your browser
+    url: https://github.com/imakewebthings/deck.js
+  - title: vimdeck
+    description: present inside your Vim
+    url: https://github.com/tybenz/vimdeck
+  - title: WebSlides
+    description: Making HTML presentations easy
+    url: https://github.com/jlantunez/webslides
+- title: Shell
+  description: Tools for having an awesome shell environment
+  links:
+  - title: awesome-zsh-plugins
+    description: List of zsh plugins usable with [zgen](https://github.com/tarjoilija/zgen) and other [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/) compatible zsh frameworks
+    url: https://github.com/unixorn/awesome-zsh-plugins
+  - title: fish-shell
+    description: The user-friendly command line shell
+    url: https://github.com/fish-shell/fish-shell
+  - title: hss
+    description: Never type the annoying ssh commands again.
+    url: https://github.com/six-ddc/hss
+  - title: oh-my-fish
+    description: Framework for managing your fish shell configuration inspired by oh-my-zsh.
+    url: https://github.com/oh-my-fish/oh-my-fish
+  - title: oh-my-zsh
+    description: A community driven framework for managing zsh configuration.
+    url: https://github.com/robbyrussell/oh-my-zsh/
+  - title: zgen
+    description: Faster framework for managing your zsh configuration, backward compatible with oh-my-zsh plugins
+    url: https://github.com/tarjoilija/zgen
+  - title: zsh
+    description: A shell designed for interactive use, although it is also a powerful scripting language.
+    url: http://www.zsh.org/
+  - title: shellcheck
+    description: Lint for shell. Will find deprecated and/or dangerous usage in shell scripts
+    url: https://github.com/koalaman/shellcheck
+  - title: zsh quickstart kit
+    description: Quick intro for getting set up with zsh and zgen
+    url: https://github.com/unixorn/zsh-quickstart-kit
+- title: Text
+  description: "Tools for working with text files - search, replace, processing"
+  links:
+  - title: ack
+    description: the Perl based better-than-grep tool.
+    url: https://github.com/petdance/ack2
+  - title: ag
+    description: A C based code-searching tool similar to ack, but faster
+    url: https://github.com/ggreer/the_silver_searcher
+  - title: peco
+    description: interactive filtering, like interactive Grep
+    url: https://github.com/peco/peco
+  - title: ripgrep
+    description: Faster than grep, written in Rust
+    url: https://github.com/BurntSushi/ripgrep
+- title: Terminal
+  description: Tools and addons for terminal and terminal work
+  links:
+  - title: autojump
+    description: remembers your folders and jump to them based on partial recall (e.g. `j proj` will jump to `/home/Users/yourself/projects`.
+    url: https://github.com/joelthelion/autojump
+  - title: fasd
+    description: Command-line productivity booster, offers quick access to files and directories.
+    url: https://github.com/clvv/fasd
+  - title: freshenv
+    description: Provision, share, manage local and cloud developer environments.
+    url: https://github.com/raiyanyahya/freshenv
+  - title: homebrew
+    description: Makes it easy to install open source packages on an `OS X` system with a single command.
+    url: http://brew.sh
+  - title: hss
+    description: Never type the annoying ssh commands again.
+    url: https://github.com/six-ddc/hss
+  - title: httpie
+    description: A command line HTTP client, a user-friendly cURL replacement.
+    url: http://httpie.org/
+  - title: iTerm2
+    description: a great terminal replacement `/OSX/`
+    url: http://www.iterm2.com/
+  - title: jq
+    description: a lightweight and flexible command-line JSON processor
+    url: https://stedolan.github.io/jq/
+  - title: oh-my-zsh
+    description: the incredible ZSH addon.
+    url: https://github.com/robbyrussell/oh-my-zsh
+  - title: Pipe Viewer
+    description: a tool for monitoring the progress of data through a pipeline
+    url: http://www.ivarch.com/programs/pv.shtml
+  - title: tmux
+    description: the awesome terminal multiplexer.
+    url: https://tmux.github.io/
+  - title: zoxide
+    description: A better way to navigate your filesystem. Written in Rust, cross-shell, and much faster than other autojumpers.
+    url: https://github.com/ajeetdsouza/zoxide
+- title: Workflow
+  description: Tools and addons which improve your daily workflow with code
+  links:
+  - title: fswatch
+    description: "a watch tool which will emit FS events and you can run commands on demand with. Note - `fswatch-run` too."
+    url: https://github.com/alandipert/fswatch
+  - title: guard
+    description: FS watch tool with a huge ecosystem of plugins
+    url: https://github.com/guard/guard
+  - title: just
+    description: A task runner for conveniently saving and running project-specific commands. Similar to make, but much nicer
+    url: https://github/casey/just
+  - title: LiveReload
+    description: FS watch and preprocessor as a desktop app for `/OSX/` and `/WIN/` with complementary browser extensions
+    url: http://livereload.com/
+  - title: guard-livereload
+    description: Guard plugin compatible with LiveReload's browser extensions
+    url: https://github.com/guard/guard-livereload
+  - title: simplehttp
+    description: Fastest and simplest way to start serving a local directory over http.
+    url: https://github.com/snwfdhmp/simplehttp
+  - title: watchman
+    description: "Facebook's better `watch` - note it works as a service."
+    url: https://github.com/facebook/watchman
+  - title: Zappr
+    description: GitHub integration built to enhance your project workflow via enable/disable pull request approval checks.
+    url: https://github.com/zalando/zappr
+  - title: ergo
+    description: The management of multiple local services running over different ports made easy.
+    url: https://github.com/cristianoliveira/ergo
+  - title: Prodmodel
+    description: Build tool for data science pipelines.
+    url: https://github.com/prodmodel/prodmodel
+  - title: Gebug
+    description: A tool that makes debugging of Dockerized Go applications super easy by enabling Debugger and Hot-Reload features, seamlessly.
+    url: https://github.com/moshebe/gebug

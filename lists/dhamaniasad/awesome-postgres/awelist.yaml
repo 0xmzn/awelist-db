@@ -1,0 +1,1076 @@
+- title: High-Availability
+  links:
+  - title: autobase
+    description: Autobase for PostgreSQL® is an open-source DBaaS that automates the deployment and management of highly available PostgreSQL clusters.
+    url: https://github.com/vitabaks/autobase
+  - title: BDR
+    description: "BiDirectional Replication - a multimaster replication system for PostgreSQL"
+    url: https://github.com/2ndQuadrant/bdr
+  - title: Patroni
+    description: Template for PostgreSQL HA with ZooKeeper or etcd.
+    url: https://github.com/zalando/patroni
+  - title: Spock
+    description: 100% open-source logical multi-master PostgreSQL replication.
+    url: https://github.com/pgEdge/spock
+  - title: Stolon
+    description: PostgreSQL HA based on Consul or etcd, with Kubernetes integration.
+    url: https://github.com/sorintlab/stolon
+  - title: pglookout
+    description: Replication monitoring and failover daemon.
+    url: https://github.com/aiven/pglookout
+  - title: repmgr
+    description: Open-source tool suite to manage replication and failover in a cluster of PostgreSQL servers.
+    url: https://github.com/2ndQuadrant/repmgr
+  - title: Slony-I
+    description: "\"Master to multiple slaves\" replication system with cascading and failover."
+    url: https://slony.info/
+  - title: PAF
+    description: "PostgreSQL Automatic Failover: High-Availibility for Postgres, based on Pacemaker and Corosync."
+    url: https://github.com/ClusterLabs/PAF
+  - title: SkyTools
+    description: Replication tools, including PgQ, a queuing system, and Londiste, a replication system a bit simpler to manage than Slony.
+    url: https://github.com/pgq/skytools-legacy
+  - title: pg_auto_failover
+    description: Postgres extension and service for automated failover and high-availability.
+    url: https://github.com/citusdata/pg_auto_failover
+  - title: pgrwl
+    description: Stream write-ahead logs (WAL) from a PostgreSQL server in real time. A drop-in, container-friendly alternative to pg_receivewal.
+    url: https://github.com/hashmap-kz/pgrwl
+  - title: pg-status
+    description: A microservice that provides HTTP endpoints for instantly retrieving the current master host or a replica that meets various criteria.
+    url: https://github.com/krylosov-aa/pg-status
+- title: Backups
+  links:
+  - title: Barman
+    description: Backup and Recovery Manager for PostgreSQL by 2ndQuadrant.
+    url: https://www.pgbarman.org/index.html
+  - title: Databasus
+    description: tool for scheduled PostgreSQL backups via web UI with external storages (local, S3, FTP, Google Drive, etc.), notifications (webhook, Discord, Slack, etc.) and team management.
+    url: https://databasus.com
+  - title: OmniPITR
+    description: Advanced WAL File Management Tools for PostgreSQL.
+    url: https://github.com/omniti-labs/omnipitr
+  - title: "pg\\_probackup"
+    description: "A fork of pg\\_arman, improved by @PostgresPro, supports incremental backups, backups from replica, multithreaded backup and restore, and anonymous backup without archive command."
+    url: https://github.com/postgrespro/pg_probackup
+  - title: pgBackRest
+    description: Reliable PostgreSQL Backup & Restore.
+    url: https://pgbackrest.org/
+  - title: pgbackweb
+    description: A Complete Docker-based Postgres backup and maintenance tool with Web UI.
+    url: https://github.com/eduardolat/pgbackweb
+  - title: "pg\\_back"
+    description: "pg\\_back is a simple backup script"
+    url: https://github.com/orgrim/pg_back/
+  - title: pghoard
+    description: Backup and restore tool for cloud object stores (AWS S3, Azure, Google Cloud, OpenStack Swift).
+    url: https://github.com/aiven/pghoard
+  - title: Portabase
+    description: Agent-based platform for logical PostgreSQL backups and restores with decentralized execution and centralized orchestration. ([Source Code](https://github.com/Portabase/portabase))
+    url: https://portabase.io/
+  - title: postgres-backup-oss
+    description: A handy Docker container to periodically backup PostgreSQL to Alibaba Cloud Object Storage Service (OSS)
+    url: https://github.com/isaced/postgres-backup-oss
+  - title: wal-e
+    description: "(obsolete) - Simple Continuous Archiving for PostgreSQL to S3, Azure, or Swift by Heroku."
+    url: https://github.com/wal-e/wal-e
+  - title: wal-g
+    description: The successor of WAL-E rewritten in Go. Currently supports cloud object storage services by AWS (S3), Google Cloud (GCS), Azure, as well as OpenStack Swift, MinIO, and file system storages. Supports block-level incremental backups, offloading backup tasks to a standby server, provides parallelization and throttling options. In addition to Postgres, WAL-G can be used for MySQL and MongoDB databases.
+    url: https://github.com/wal-g/wal-g
+  - title: pitrery
+    description: pitrery is a set of Bash scripts to manage Point In Time Recovery (PITR) backups for PostgreSQL.
+    url: https://dalibo.github.io/pitrery/
+  - title: pgbackup-sidecar
+    description: "`pgbackup-sidecar` is a lightweight Docker sidecar container designed to automate regular backups of a PostgreSQL database using `pg_dump`, `cron`, and bash scripts while also sending output to a webhook."
+    url: https://github.com/Musab520/pgbackup-sidecar
+  - title: pg-backups-to-s3
+    description: Docker-first solution on top of pg_dump with support for environment-based configuration for scheduled PostgreSQL backups with optional compression, GPG encryption, webhooks, automatic upload to Amazon S3.
+    url: https://github.com/Saicheg/pg-backups-to-s3
+  - title: restoredrill
+    description: CLI that restores your PostgreSQL backup into a disposable Docker container and verifies it actually works, producing a JSON report built for SOC 2 / ISO 27001 evidence.
+    url: https://github.com/ahmadpiran/restoredrill
+- title: GUI
+  links:
+  - title: 1bench
+    description: Native cross-platform GUI with first-class Postgres support alongside Redis, Elasticsearch, ClickHouse, Qdrant, and more (Commercial Software).
+    url: https://1bench.dev/postgresql
+  - title: Adminer
+    description: Full-featured database management tool written in PHP.
+    url: https://www.adminer.org/
+  - title: AI for Database
+    description: Chat with your PostgreSQL database in natural language. No SQL needed — get instant insights, build self-refreshing dashboards, and trigger automated workflows based on database changes. (Commercial Software).
+    url: https://aifordatabase.com
+  - title: Beekeeper Studio
+    description: Free and open source SQL client with a modern UI and great Postgres support. Cross platform.
+    url: https://www.beekeeperstudio.io
+  - title: Bytebase
+    description: Database DevSecOps solution for Developer, Security, DBA, and Platform Engineering teams.
+    url: https://www.bytebase.com
+  - title: Chartbrew
+    description: Create live dashboards, charts, and client reports from PostgreSQL data. Features a query tool that works with SQL.
+    url: https://chartbrew.com
+  - title: Count
+    description: Web-based analytics platform with a notebook interface which connects to PostgreSQL (Commercial Software).
+    url: https://count.co/
+  - title: DataGrip
+    description: IDE with advanced tool sets and good cross-platform experience (Commercial Software).
+    url: https://www.jetbrains.com/datagrip/
+  - title: Dekart
+    description: Open-source platform to turn PostGIS queries into shareable interactive maps.
+    url: https://github.com/dekart-xyz/dekart
+  - title: Datazenit
+    description: Web-based PostgreSQL GUI (Commercial Software).
+    url: https://datazenit.com/
+  - title: DataRow
+    description: "Cross-platform SQL Client for Amazon Redshift: Simple, Effortless, Extensible."
+    url: https://www.datarow.com/
+  - title: DBConvert Streams
+    description: Database IDE with migration, federated SQL, and CDC replication for PostgreSQL, MySQL, files, and S3-compatible storage. (Commercial Software).
+    url: https://streams.dbconvert.com/
+  - title: DBeaver
+    description: Universal Database Manager with excellent support for PostgreSQL.
+    url: https://dbeaver.io/
+  - title: dbForge Edge
+    description: All-in-one multidatabase solution supporting PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, and a wide range of related cloud services (Commercial Software).
+    url: https://www.devart.com/dbforge/edge/
+  - title: DbVisualizer
+    description: Cross-platform database client for developers, DBAs, and analysts (Commercial Software).
+    url: http://www.dbvis.com
+  - title: Holistics
+    description: Online cross platform database management tool and SQL query reporting GUI with strong PostgreSQL support (Commercial Software).
+    url: https://www.holistics.io/
+  - title: JackDB
+    description: Web-based SQL query interface (Commercial Software).
+    url: https://www.jackdb.com/
+  - title: Luna Modeler
+    description: Cross-platform desktop data modeling tool (Commercial Software).
+    url: http://www.datensen.com
+  - title: Mathesar
+    description: Web application providing an intuitive user experience to databases.
+    url: https://mathesar.org/
+  - title: Metabase
+    description: Simple dashboards, charts and query tool for PostgreSQL.
+    url: https://www.metabase.com/
+  - title: Mongrel
+    description: Cross-platform PostgreSQL GUI with typed SQL, EXPLAIN (TEXT/JSON/XML/YAML), roles and grants, pgvector workflows, backups, and migrations (Commercial Software).
+    url: https://www.visorcraft.com/postgresql
+  - title: Numeracy
+    description: Fast SQL editor with charts and dashboards for PostgreSQL (Commercial Software).
+    url: https://numeracy.co/
+  - title: OrcaQ
+    description: A modern, open-source database editor for PostgreSQL, MySQL, Redis, and more. Features an AI assistant, ERD visualizer, schema diff, and visual role management.
+    url: https://github.com/cin12211/orca-q
+  - title: pgAdmin
+    description: PostgreSQL Administration and Management GUI.
+    url: https://www.pgadmin.org/
+  - title: pgMagic🪄
+    description: Chat to Postgres in Natural Language (Commercial Software).
+    url: https://pgmagic.app/?ref=awesomepostgres
+  - title: PgManage
+    description: A modern multi-platform Postgres-centric database client/administration tool.
+    url: https://github.com/commandprompt/pgmanage
+  - title: pgModeler
+    description: pgModeler is an open-source PostgreSQL Database Modeler.
+    url: https://pgmodeler.io/
+  - title: PgStudio
+    description: Open-source VS Code / Open VSX extension for PostgreSQL management with SQL notebooks, AI assistant, Easy to use code snippets and Full-fledged DBMS with real-time monitoring dashboard.
+    url: https://github.com/dev-asterix/PgStudio
+  - title: pgweb
+    description: Web-based PostgreSQL database browser written in Go.
+    url: https://github.com/sosedoff/pgweb
+  - title: phpPgAdmin
+    description: The Premier Web Based Administration Tool for PostgreSQL.
+    url: https://github.com/phppgadmin/phppgadmin
+  - title: Postbird
+    description: PostgreSQL Client for macOS.
+    url: https://github.com/Paxa/postbird
+  - title: PostgresCompare
+    description: Cross-platform database comparison and deployment tool (Commercial Software).
+    url: https://www.postgrescompare.com
+  - title: Postico
+    description: Modern PostgreSQL Client for macOS (Commercial Software).
+    url: https://eggerapps.at/postico/
+  - title: QueryGlow
+    description: Self-hosted, web-based database GUI with AI SQL generation, EXPLAIN visualizer, and schema-aware autocomplete (Commercial Software).
+    url: https://queryglow.com/
+  - title: PSequel
+    description: Clean and simple interface to perform common PostgreSQL tasks quickly (Commercial Software).
+    url: http://www.psequel.com/
+  - title: Redash
+    description: Connect to any data source, easily visualize and share your data.
+    url: https://github.com/getredash/redash
+  - title: SaturnSQL
+    description: Browser-based collaborative SQL editor for teams, with scheduled query delivery to Google Sheets and Slack (Commercial Software).
+    url: https://saturnsql.com
+  - title: SQL Tabs
+    description: Cross Platform Desktop Client for PostgreSQL written in JS.
+    url: http://www.sqltabs.com/
+  - title: SQLPro for Postgres
+    description: Simple, powerful PostgreSQL manager for macOS (Commercial Software).
+    url: http://macpostgresclient.com/
+  - title: Sutido
+    description: Windows desktop client covering PostgreSQL, MongoDB, SQL Server, Aerospike and ClickHouse in one window, with autocomplete from the live schema, SSH tunneling and server-side query cancellation (Commercial Software).
+    url: https://sutido.com
+  - title: temBoard
+    description: Web-based PostgreSQL GUI and monitoring.
+    url: https://github.com/dalibo/temboard
+  - title: Teable
+    description: A Super fast, Real-time, Professional, Developer friendly, No code database.
+    url: https://github.com/teableio/teable
+  - title: TablePlus
+    description: Native App which let you edit database and structure. High-end security ensured (Commercial Software).
+    url: https://tableplus.com/
+  - title: TablePro
+    description: Native macOS PostgreSQL client with explain visualization, ER diagrams, and AI assistant. Free, open-source.
+    url: https://tablepro.app/
+  - title: Valentina Studio
+    description: Cross-platform database administration tool (Free/Commercial)
+    url: https://www.valentina-db.com/en/valentina-studio-overview
+  - title: DbGate
+    description: The Smartest (no)SQL Database Client
+    url: https://dbgate.org
+  - title: WebDB
+    description: Efficient Database IDE.
+    url: https://webdb.app
+- title: Distributions
+  links:
+  - title: Postgres.app
+    description: The Easiest Way to Get Started with PostgreSQL on macOS.
+    url: https://postgresapp.com/
+  - title: Pigsty
+    description: Battery-Included Open-Source Distribution for PostgreSQL with ultimate observability & Database-as-Code toolbox for developers.
+    url: https://github.com/Vonng/pigsty
+- title: CLI
+  links:
+  - title: atlas
+    description: Atlas is a tool for managing and migrating database schemas using modern DevOps principles.
+    url: https://github.com/ariga/atlas
+  - title: pgcli
+    description: Postgres CLI with autocompletion and syntax highlighting
+    url: https://github.com/dbcli/pgcli
+  - title: pgfence
+    description: Lints Postgres SQL migrations for lock modes and risky DDL, with safe expand/contract rewrites. CLI plus LSP. Extractors for Prisma, TypeORM, and Knex.
+    url: https://pgfence.com
+  - title: pgxcli
+    description: Postgres CLI with autocompletion and syntax highlighting written in Go.
+    url: https://github.com/Balaji01-4D/pgxcli
+  - title: pgplan
+    description: compare and analyze PostgreSQL EXPLAIN plans from the CLI
+    url: https://github.com/JacobArthurs/pgplan
+  - title: pgschema
+    description: Terraform-style declarative schema migration for Postgres
+    url: https://www.pgschema.com
+  - title: pg-schema-diff
+    description: CLI (and Golang library) for diffing Postgres schemas and generating SQL migrations with minimal locking.
+    url: https://github.com/stripe/pg-schema-diff
+  - title: MigrationPilot
+    description: "PostgreSQL migration safety: 112 rules, real-parser lock analysis, auto-fix, GitHub Action, and an MCP server that gates the DDL an AI agent writes. Free, MIT."
+    url: https://github.com/mickelsamuel/migrationpilot
+  - title: pgsh
+    description: Branch your PostgreSQL Database like Git
+    url: https://github.com/sastraxi/pgsh
+  - title: psql
+    description: The built-in PostgreSQL CLI client
+    url: https://www.postgresql.org/docs/current/static/app-psql.html
+  - title: psql2csv
+    description: Run a query in psql and output the result as CSV
+    url: https://github.com/fphilipe/psql2csv
+  - title: sabiql
+    description: A fast, driver-less TUI to browse, query, and edit PostgreSQL databases.
+    url: https://github.com/riii111/sabiql
+  - title: schemaspy
+    description: SchemaSpy is a JAVA JDBC-compliant tool for generating your database to HTML documentation, including Entity Relationship diagrams
+    url: https://github.com/schemaspy/schemaspy
+  - title: pdot
+    description: Visualize and explore database structures in your shell, from high-context views of the foreign key graph to trigger cascades, role inheritance and permissions, and many more
+    url: https://gitlab.com/dmfay/pdot
+  - title: squix
+    description: SQL command-line client with query management and interactive results.
+    url: https://github.com/eduardofuncao/squix
+- title: Server
+  links:
+  - title: AgensGraph
+    description: Powerful graph database based on the PostgreSQL.
+    url: https://bitnine.net/
+  - title: Apache Cloudberry
+    description: And MPP PostgreSQL fork. Open source alternative to Greenplum Database.
+    url: https://github.com/apache/cloudberry
+  - title: FerretDB
+    description: A truly Open Source MongoDB alternative on top of PostgreSQL.
+    url: https://www.ferretdb.io
+  - title: Postgres-XL
+    description: Scalable Open Source PostgreSQL-based Database Cluster.
+    url: https://www.postgres-xl.org/
+  - title: YugabyteDB
+    description: Open Source Distributed SQL using a fork of PostgreSQL on top of distributed storage and transaction
+    url: https://yugabyte.com/
+- title: Security
+  links:
+  - title: Acra
+    description: "SQL database security suite: proxy for data protection with transparent \"on the fly\" data encryption, SQL firewall (SQL injections prevention), intrusion detection system."
+    url: https://github.com/cossacklabs/acra
+  - title: pgrls
+    description: static analyzer for row-level security policies; 36 rules across security, performance, and hygiene with 10 mechanically auto-fixable; includes a semantic policy-diff command for CI gating.
+    url: https://github.com/pgrls/pgrls
+- title: Monitoring
+  links:
+  - title: "check\\_pgactivity"
+    description: "check\\_pgactivity is designed to monitor PostgreSQL clusters from Nagios. It offers many options to measure and monitor useful performance metrics."
+    url: https://github.com/OPMDG/check_pgactivity
+  - title: "Check\\_postgres"
+    description: "Nagios check\\_postgres plugin for checking status of PostgreSQL databases."
+    url: https://github.com/bucardo/check_postgres
+  - title: coroot
+    description: Coroot is an open-source APM & Observability tool, a DataDog and NewRelic alternative. Powered by eBPF for rapid insights into system performance.
+    url: https://github.com/coroot/coroot
+  - title: Datadog
+    description: SaaS monitoring that collects and visualizes metrics, queries, and explain plans, and sends alerts when problems are encountered (Commercial Software).
+    url: https://www.datadoghq.com/product/database-monitoring/
+  - title: Instrumental
+    description: "Real-time performance monitoring, including [pre-made graphs](https://instrumentalapp.com/docs/instrumentald/postgresql#suggested-graphs) for ease of setup (Commercial Software)"
+    url: https://github.com/Instrumental/instrumentald
+  - title: libzbxpgsql
+    description: Comprehensive PostgreSQL monitoring module for Zabbix.
+    url: https://github.com/cavaliercoder/libzbxpgsql
+  - title: myDBA
+    description: PostgreSQL performance monitoring with 75+ automated health checks, cluster-aware index advisor, query analysis, and extension monitoring for TimescaleDB, pgvector, and PostGIS (Commercial Software).
+    url: https://mydba.dev
+  - title: PMM
+    description: Percona Monitoring and Management (PMM) is a Free and Open Source platform for monitoring and managing PostgreSQL, MySQL, and MongoDB.
+    url: https://github.com/percona/pmm
+  - title: Pome
+    description: Pome stands for PostgreSQL Metrics. Pome is a PostgreSQL Metrics Dashboard to keep track of the health of your database.
+    url: https://github.com/rach/pome
+  - title: pgmetrics
+    description: pgmetrics is an open-source, zero-dependency, single-binary tool that can collect a lot of information and statistics from a running PostgreSQL server and display it in easy-to-read text format or export it as JSON and CSV for scripting.
+    url: https://pgmetrics.io/
+  - title: "pg\\_view"
+    description: Open-source command-line tool that shows global system stats, per-partition information, memory stats and other information.
+    url: https://github.com/zalando/pg_view
+  - title: pgwatch
+    description: PostgreSQL metrics monitoring and dashboards.
+    url: https://github.com/cybertec-postgresql/pgwatch
+  - title: pgwd
+    description: monitors PostgreSQL connection usage and stale sessions, with threshold alerts, Prometheus metrics, and multiple notification backends.
+    url: https://github.com/hrodrig/pgwd
+  - title: pgbench
+    description: Run a benchmark test on PostgreSQL.
+    url: https://www.postgresql.org/docs/devel/static/pgbench.html
+  - title: opm.io
+    description: Open PostgreSQL Monitoring is a free software suite designed to help you manage your PostgreSQL servers. It can gather stats, display dashboards and send warnings when something goes wrong.
+    url: http://opm.io
+  - title: okmeter.io
+    description: Commercial SaaS agent-based monitoring with a very detailed PostgreSQL plugin. It automatically gathers 100s of stats, displays dashboards on every aspect and sends alerts when something goes wrong (Commercial Software).
+    url: https://okmeter.io/pg
+  - title: dexter
+    description: The automatic indexer for Postgres. Detects slow queries and creates indexes if configured to do so.
+    url: https://github.com/ankane/dexter
+  - title: pg_ash
+    description: Active Session History for PostgreSQL. Samples pg_stat_activity once per second via pg_cron, stores encoded snapshots, and provides 32 SQL functions for wait event analysis. Pure SQL, no extensions, works on managed providers (RDS, Cloud SQL, Supabase, etc.).
+    url: https://github.com/NikolayS/pg_ash
+  - title: pg_exporter
+    description: Fully customizable Prometheus exporter for PostgreSQL & Pgbouncer with fine-grained execution control.
+    url: https://github.com/Vonng/pg_exporter
+  - title: postgres_exporter
+    description: Prometheus exporter for PostgreSQL server metrics.
+    url: https://github.com/wrouesnel/postgres_exporter
+  - title: StatsMgr
+    description: An open-source PostgreSQL extension designed for efficient and organized advanced statistics management.
+    url: https://codeberg.org/data-bene/statsmgr
+  - title: pgvitals
+    description: collection of 40 read-only diagnostic queries for spotting common performance problems (slow queries, bloat, vacuum lag, lock contention, replication lag, wraparound risk) using only the standard system catalog with no extensions required, plus an optional CLI that aggregates them into a 0-100 health score.
+    url: https://github.com/pgvitals/pgvitals
+- title: Extensions
+  links:
+  - title: pgxn
+    description: "PostgreSQL Extension Network - central distribution point for many open-source PostgreSQL extensions."
+    url: https://pgxn.org/
+  - title: Extensions listing by joelonsql
+    description: 1000+ PostgreSQL extensions.
+    url: https://gist.github.com/joelonsql/e5aa27f8cc9bd22b8999b7de8aee9d47
+  - title: Pigsty extensions catalogue
+    description: 400+ PostgreSQL extensions.
+    url: https://ext.pigsty.io/list/
+  - title: AGE
+    description: Adds fully-functional graph database support including Cypher queries.
+    url: https://github.com/apache/age
+  - title: OrioleDB
+    description: The cloud-native storage engine for PostgreSQL. OrioleDB is a PostgreSQL extension that combines the advantages of both on-disk and in-memory engines.
+    url: https://www.orioledb.com/
+  - title: Citus
+    description: Scalable PostgreSQL cluster for real-time workloads.
+    url: https://github.com/citusdata/citus
+  - title: "cstore\\_fdw"
+    description: Columnar store for analytics with PostgreSQL.
+    url: https://github.com/citusdata/cstore_fdw
+  - title: cyanaudit
+    description: Cyan Audit provides in-database logging of all DML activity on a column-by-column basis.
+    url: https://pgxn.org/dist/cyanaudit/
+  - title: pg_search
+    description: pg_search is a PostgreSQL extension that enables full-text search over SQL tables using the BM25 algorithm, the state-of-the-art ranking function for full-text search.
+    url: https://github.com/paradedb/paradedb
+  - title: psql_bm25s
+    description: PostgreSQL extension for BM25-family lexical retrieval with a native index access method and SQL top-k query APIs.
+    url: https://github.com/Intelligent-Internet/psql_bm25s
+  - title: pg_cron
+    description: Run periodic jobs in PostgreSQL.
+    url: https://github.com/citusdata/pg_cron
+  - title: pglogical
+    description: Extension that provides logical streaming replication.
+    url: https://github.com/2ndQuadrant/pglogical
+  - title: pgcat
+    description: Enhanced PostgreSQL logical replication
+    url: https://github.com/kingluo/pgcat
+  - title: pgmnemo
+    description: "Memory for AI coding agents as an extension: hybrid HNSW+BM25 recall, write-time provenance gates, and an outcome loop measured against a no-memory control (dataset published in-repo)."
+    url: https://github.com/pgmnemo/pgmnemo
+  - title: "pg\\_barcode"
+    description: PostgreSQL SVG QRcode & Datamatrix generator.
+    url: https://github.com/btouchard/pg_barcode/
+  - title: "pg\\_partman"
+    description: Partition management extension for PostgreSQL.
+    url: https://github.com/pgpartman/pg_partman
+  - title: "pg\\_paxos"
+    description: Basic implementation of Paxos and Paxos-based table replication for a cluster of PostgreSQL nodes.
+    url: https://github.com/citusdata/pg_paxos/
+  - title: "pg\\_shard"
+    description: Extension to scale out real-time reads and writes.
+    url: https://github.com/citusdata/pg_shard
+  - title: "pg\\_stat\\_monitor"
+    description: Query Performance Monitoring tool for PostgreSQL.
+    url: https://github.com/percona/pg_stat_monitor
+  - title: "pg\\_squeeze"
+    description: An extension for automatic bloat cleanup with minimal locking.
+    url: https://github.com/cybertec-postgresql/pg_squeeze
+  - title: PGStrom
+    description: Extension to offload CPU intensive workloads to GPU.
+    url: https://wiki.postgresql.org/wiki/PGStrom
+  - title: PipelineDB
+    description: A PostgreSQL extension that runs SQL queries continuously on streams, incrementally storing results in tables.
+    url: https://www.confluent.io/blog/pipelinedb-team-joins-confluent/
+  - title: "plpgsql\\_check"
+    description: Extension that allows to check plpgsql source code.
+    url: https://github.com/okbob/plpgsql_check
+  - title: PostGIS
+    description: Spatial and Geographic objects for PostgreSQL.
+    url: http://postgis.net/
+  - title: "PG\\_Themis"
+    description: Postgres binding as extension for crypto library Themis, providing various security services on PgSQL's side.
+    url: https://github.com/cossacklabs/pg_themis
+  - title: zomboDB
+    description: Extension that enables efficient full-text searching via the use of indexes backed by Elasticsearch.
+    url: https://github.com/zombodb/zombodb
+  - title: pgMemento
+    description: Provides an audit trail for your data inside a PostgreSQL database using triggers and server-side functions written in PL/pgSQL.
+    url: https://github.com/pgMemento/pgMemento
+  - title: TimescaleDB
+    description: Open-source time-series database fully compatible with Postgres, distributed as extension
+    url: https://www.timescale.com/
+  - title: pgTAP
+    description: Database testing framework for Postgres
+    url: https://pgtap.org/
+  - title: HypoPG
+    description: HypoPG provides hypothetical/virtual indexes feature.
+    url: https://github.com/HypoPG/hypopg
+  - title: pgRouting
+    description: pgRouting extends the PostGIS/PostgreSQL geospatial database to provide geospatial routing and other network analysis functionality.
+    url: https://github.com/pgRouting/pgrouting
+  - title: PGroonga
+    description: PGroonga provides a new index access method that uses Groonga allowing super fast full text search feature against all languages.
+    url: https://pgroonga.github.io/
+  - title: PGAudit
+    description: The PostgreSQL Audit Extension (or pgaudit) provides detailed session and/or object audit logging via the standard logging facility provided by PostgreSQL.
+    url: https://www.pgaudit.org/
+  - title: PostgresML
+    description: Machine learning and AI inside your database, including vectors, LLMs, and classic ML. Train, predict and manage the entire lifecycle of machine learning models using only SQL.
+    url: https://postgresml.org/
+  - title: ParadeDB
+    description: Postgres for Search and Analytics
+    url: https://github.com/paradedb/paradedb
+  - title: PostgreSQL Anonymizer
+    description: An extension to mask or replace personally identifiable information (PII) or commercially sensitive data from a Postgres database, through PG Security Labels.
+    url: https://postgresql-anonymizer.readthedocs.io/en/stable/
+- title: Platforms
+  links:
+  - title: Atlas4D
+    description: Open-source 4D spatiotemporal platform combining PostGIS, TimescaleDB, pgvector, and H3 for unified geospatial and time-series intelligence.
+    url: https://github.com/crisbez/atlas4d-base
+  - title: neond
+    description: DX-focused control plane for Postgres with branching, PITR, and S3 durability. Ships as a single Docker container with a web dashboard; positions itself as a `postgres:latest` replacement for non-critical workloads.
+    url: https://github.com/matisiekpl/neond
+- title: Work Queues
+  links:
+  - title: BeanQueue
+    description: A Python work queue framework based on SKIP LOCKED, LISTEN and NOTIFY
+    url: https://github.com/LaunchPlatform/bq
+  - title: pgmq
+    description: A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.
+    url: https://github.com/pgmq/pgmq
+  - title: river
+    description: A high-performance job processing system for Go and Postgres.
+    url: https://github.com/riverqueue/river
+  - title: pgBoss
+    description: Queueing jobs in Postgres from Node.js like a boss.
+    url: https://github.com/timgit/pg-boss
+  - title: dbos
+    description: Durable workflows in Typescript and Python
+    url: https://www.dbos.dev/
+  - title: Graphile Worker
+    description: A high performance job queue for PostgreSQL, written in Node.js
+    url: https://worker.graphile.org
+  - title: "@andyrmitchell/pg-queue"
+    description: The 'No Maintenance' Postgres Queue for Node.js
+    url: https://www.npmjs.com/package/@andyrmitchell/pg-queue
+- title: Optimization
+  links:
+  - title: EverSQL
+    description: Automated query optimization tool, monitoring and analysis tool, indexing recommendation tool. (Commercial Software)
+    url: https://www.eversql.com/
+  - title: PEV2
+    description: Online Postgres Explain Visualizer.
+    url: https://github.com/dalibo/pev2
+  - title: pg_flame
+    description: A flamegraph generator for query plans.
+    url: https://github.com/mgartner/pg_flame
+  - title: PgHero
+    description: PostgreSQL insights made easy.
+    url: https://github.com/ankane/pghero
+  - title: pgMustard
+    description: A modern user interface for `EXPLAIN`, that also provides performance tips (Commercial Software).
+    url: https://www.pgmustard.com/
+  - title: pgtune
+    description: PostgreSQL configuration wizard.
+    url: https://github.com/gregs1104/pgtune/
+  - title: pgtune
+    description: Online version of PostgreSQL configuration wizard.
+    url: https://github.com/le0pard/pgtune
+  - title: pgconfig.org
+    description: PostgreSQL Online Configuration Tool (also based on pgtune).
+    url: https://github.com/sebastianwebber/pgconfig
+  - title: PoWA
+    description: PostgreSQL Workload Analyzer gathers performance stats and provides real-time charts and graphs to help monitor and tune your PostgreSQL servers.
+    url: https://powa.readthedocs.io/en/latest/
+  - title: pg_web_stats
+    description: Web UI to view pg_stat_statements.
+    url: https://github.com/kirs/pg_web_stats
+  - title: TimescaleDB Tune
+    description: a program for tuning a TimescaleDB database to perform its best based on the host's resources such as memory and number of CPUs.
+    url: https://github.com/timescale/timescaledb-tune
+  - title: Metis
+    description: Metis provides observability and performance tuning for SQL databases including PostgreSQL. (Commercial Software)
+    url: https://www.metisdata.io/product/troubleshooting
+  - title: aqo
+    description: Adaptive query optimization for PostgreSQL.
+    url: https://github.com/postgrespro/aqo
+  - title: pgassistant
+    description: A PostgreSQL tool for developers to help understand, optimize database with LLM and pgTune integration.
+    url: https://github.com/beh74/pgassistant-community
+- title: Utilities
+  links:
+  - title: apgdiff
+    description: Compares two database dump files and creates output with DDL statements that can be used to update old database schema to new one.
+    url: https://www.apgdiff.com/
+  - title: bemi
+    description: Automatic data change tracking for PostgreSQL
+    url: https://github.com/BemiHQ/bemi
+  - title: ERAlchemy
+    description: ERAlchemy generates Entity Relation (ER) diagram from databases.
+    url: https://github.com/Alexis-benoist/eralchemy
+  - title: flyway
+    description: Schema migration tool for Postgres and others.
+    url: https://flywaydb.org/
+  - title: GatewayD
+    description: Cloud-native database gateway and framework for building data-driven applications. Like API gateways, for databases.
+    url: https://github.com/gatewayd-io/gatewayd
+  - title: Greenmask
+    description: Database anonymization and synthetic data generation tool for MySQL and PostgreSQL.
+    url: https://github.com/GreenmaskIO/greenmask
+  - title: Hasura GraphQL Engine
+    description: Blazing fast, instant realtime GraphQL APIs on Postgres with fine grained access control, also trigger webhooks on database events.
+    url: https://github.com/hasura/graphql-engine
+  - title: ldap2pg
+    description: Synchronize roles and privileges from YML and LDAP.
+    url: https://github.com/dalibo/ldap2pg
+  - title: migra
+    description: Like diff but for Postgres schemas.
+    url: https://github.com/djrobstep/migra
+  - title: mysql-postgresql-converter
+    description: Lanyrd's MySQL to PostgreSQL conversion script.
+    url: https://github.com/lanyrd/mysql-postgresql-converter
+  - title: NServiceBus.Transport.PostgreSql
+    description: The NServiceBus.Transport.PostgreSql library allows .NET developers to [use a PostgreSQL database as a message broker](https://docs.particular.net/transports/postgresql). (Commerical Software)
+    url: https://github.com/Particular/NServiceBus.SqlServer
+  - title: ora2pg
+    description: Perl module to export an Oracle database schema to a PostgreSQL compatible schema.
+    url: http://ora2pg.darold.net
+  - title: "pg\\_activity"
+    description: top like application for PostgreSQL server activity monitoring.
+    url: https://github.com/dalibo/pg_activity
+  - title: pg-formatter
+    description: A PostgreSQL SQL syntax beautifier (Node.js).
+    url: https://github.com/gajus/pg-formatter
+  - title: pg-safe-migrate
+    description: Safety-first Node.js migration engine with advisory locks, SHA-256 drift detection, and 10 built-in lint rules for PostgreSQL.
+    url: https://github.com/defnotwig/pg-safe-migrate
+  - title: pganalyze
+    description: PostgreSQL Performance Monitoring (Commercial Software).
+    url: https://pganalyze.com
+  - title: pgbadger
+    description: Fast PostgreSQL Log Analyzer.
+    url: https://github.com/darold/pgbadger
+  - title: PgBouncer
+    description: Lightweight connection pooler for PostgreSQL.
+    url: http://www.pgbouncer.org/
+  - title: pgCenter
+    description: Provides convenient interface to various statistics, management task, reloading services, viewing log files and canceling or terminating database backends.
+    url: https://github.com/lesovsky/pgcenter
+  - title: pg_chameleon
+    description: Real time replica from MySQL to PostgreSQL with optional type override migration and migration capabilities.
+    url: https://github.com/the4thdoctor/pg_chameleon
+  - title: pgclimb
+    description: Export data from PostgreSQL into different data formats.
+    url: https://github.com/lukasmartinelli/pgclimb
+  - title: pg_docs_bot
+    description: Browser extension to redirect PostgreSQL docs links to the current version.
+    url: https://github.com/mchristofides/pg_docs_bot/
+  - title: pgfutter
+    description: Import CSV and JSON into PostgreSQL the easy way.
+    url: https://github.com/lukasmartinelli/pgfutter
+  - title: pgFirstAid
+    description: Easy-to-deploy, open source PostgreSQL function that provides a prioritized list of actions to improve database stability and performance. Directly inspired by Brent Ozar's FirstResponderKit for SQL Server.
+    url: https://github.com/randoneering/pgFirstAid
+  - title: PGInsight
+    description: CLI tool to easily dig deep inside your PostgreSQL database.
+    url: http://pginsight.io/
+  - title: pg_insights
+    description: Convenient SQL for monitoring Postgres database health.
+    url: https://github.com/lob/pg_insights
+  - title: pgloader
+    description: Loads data into PostgreSQL using the COPY streaming protocol, and does so with separate threads for reading and writing data.
+    url: https://github.com/dimitri/pgloader
+  - title: pgMonitor
+    description: Postgres metrics collection and visualization that can be deployed to bare metal, virtual machines, or Kubernetes.
+    url: https://github.com/CrunchyData/pgmonitor
+  - title: pgpool-II
+    description: Middleware that provides connection pooling, replication, load balancing and limiting exceeding connections.
+    url: https://www.pgpool.net/mediawiki/index.php/Main_Page
+  - title: pgrecon
+    description: Offline Oracle-to-PostgreSQL migration assessment and schema conversion; parses PL/SQL with a real grammar, reports incompatibilities, estimates effort.
+    url: https://github.com/Muzzammil242/pgrecon
+  - title: pgspot
+    description: Spot vulnerabilities in PostgreSQL extension scripts.
+    url: https://github.com/timescale/pgspot
+  - title: pg-spot-operator
+    description: A daemon to run stateful Postgres on cheap AWS Spot VMs
+    url: https://github.com/pg-spot-ops/pg-spot-operator
+  - title: pgsync
+    description: Tool to sync PostgreSQL data to your local machine.
+    url: https://github.com/ankane/pgsync
+  - title: PGXN client
+    description: Command line tool to interact with the PostgreSQL Extension Network
+    url: https://github.com/pgxn/pgxnclient
+  - title: postgresql-metrics
+    description: Tool that extracts and provides metrics for your PostgreSQL database.
+    url: https://github.com/spotify/postgresql-metrics
+  - title: PostgREST
+    description: Serves a fully RESTful API from any existing PostgreSQL database.
+    url: https://github.com/PostgREST/postgrest
+  - title: pREST
+    description: Serve a RESTful API from any PostgreSQL database (Golang)
+    url: https://github.com/prest/prest
+  - title: PostGraphile
+    description: Instant GraphQL API or GraphQL schema for your PostgreSQL database
+    url: https://github.com/graphile/postgraphile
+  - title: yoke
+    description: PostgreSQL high-availability cluster with auto-failover and automated cluster recovery.
+    url: https://github.com/nanopack/yoke
+  - title: pglistend
+    description: A lightweight PostgresSQL `LISTEN`/`NOTIFY` daemon built on top of `node-postgres`.
+    url: https://github.com/kabirbaidhya/pglistend
+  - title: ZSON
+    description: PostgreSQL extension for transparent JSONB compression
+    url: https://github.com/postgrespro/zson
+  - title: pg_bulkload
+    description: It's a high speed data loading utility for PostgreSQL.
+    url: http://ossc-db.github.io/pg_bulkload/index.html
+  - title: pg_migrate
+    description: Manage PostgreSQL codebases and make VCS simple.
+    url: https://github.com/jwdeitch/pg_migrate
+  - title: pg_timetable
+    description: Advanced job scheduler for PostgreSQL.
+    url: https://github.com/cybertec-postgresql/pg_timetable
+  - title: sqitch
+    description: Tool for managing versioned schema deployment
+    url: https://github.com/sqitchers/sqitch
+  - title: pgmigrate
+    description: CLI tool to evolve schema migrations, developed by Yandex.
+    url: https://github.com/yandex/pgmigrate
+  - title: pgcmp
+    description: Tool to compare database schemas, with capability to accept some persistent differences
+    url: https://github.com/cbbrowne/pgcmp
+  - title: pg-differ
+    description: Tool for easy initialization / updating of the structure of PostgreSQL tables, migration alternative (Node.js).
+    url: https://github.com/multum/pg-differ
+  - title: Qail
+    description: rust-first typed AST pipeline for PostgreSQL with compile-time query checks and built-in tenant scoping.
+    url: https://github.com/qail-io/qail
+  - title: sqlcheck
+    description: Automatically detects common SQL anti-patterns. Such anti-patterns often slow down queries. Addressing them will, therefore, help accelerate queries.
+    url: https://github.com/jarulraj/sqlcheck
+  - title: postgres-checkup
+    description: a new-generation diagnostics tool that allows users to collect deep analysis of the health of a Postgres database.
+    url: https://gitlab.com/postgres-ai/postgres-checkup
+  - title: Pyrseas
+    description: Postgres database schema versioning.
+    url: https://github.com/perseas/Pyrseas
+  - title: ScaffoldHub.io
+    description: Generate fullstack PostgreSQL apps with Angular, Vue or React (Commercial Software).
+    url: https://scaffoldhub.io
+  - title: planter
+    description: Generate PlantUML ER diagram textual description from PostgreSQL tables
+    url: https://github.com/achiku/planter
+  - title: pgroll
+    description: Zero-downtime, reversible, schema migrations for Postgres
+    url: https://github.com/xataio/pgroll
+  - title: RegreSQL
+    description: Tool to build, maintain and execute a regression testing suite for SQL queries.
+    url: https://github.com/dimitri/regresql
+  - title: diesel-guard
+    description: Linter for dangerous Postgres migration patterns in Diesel and SQLx.
+    url: https://github.com/ayarotsky/diesel-guard
+  - title: Syncle
+    description: Web interface for syncing rows between Postgres and MySQL, SQLite, MongoDB or Redis, by backfill, polling, or logical replication.
+    url: https://syncle.dev
+- title: Language bindings
+  links:
+  - title: Postmodern
+    description: Common Lisp
+    url: https://github.com/marijnh/Postmodern
+  - title: clj-postgresql
+    description: Clojure
+    url: https://github.com/remodoy/clj-postgresql
+  - title: postgrex
+    description: Elixir
+    url: https://github.com/elixir-ecto/postgrex
+  - title: postgresql-simple
+    description: Haskell
+    url: http://hackage.haskell.org/package/postgresql-simple
+  - title: PostgreSQL JDBC Driver
+    description: Java , [Vert.x PostgreSQL Client](https://vertx.io/docs/vertx-pg-client/java/)
+    url: https://jdbc.postgresql.org/
+  - title: luapgsql
+    description: Lua
+    url: https://github.com/arcapos/luapgsql
+  - title: Npgsql
+    description: .Net/.Net Core
+    url: https://github.com/npgsql/npgsql
+  - title: node-postgres
+    description: Node , [pg-promise](https://github.com/vitaly-t/pg-promise), [pogi](https://github.com/holdfenytolvaj/pogi), [slonik](https://github.com/gajus/slonik), [postgres](https://github.com/porsager/postgres)
+    url: https://github.com/brianc/node-postgres
+  - title: DBD-Pg
+    description: Perl
+    url: https://metacpan.org/pod/distribution/DBD-Pg/Pg.pm
+  - title: Pomm
+    description: PHP , [pecl/pq](https://github.com/m6w6/ext-pq)
+    url: http://www.pomm-project.org
+  - title: psycopg2
+    description: Python , [asyncpg](https://pypi.org/project/asyncpg/), [pg8000](https://pypi.org/project/pg8000/)
+    url: https://pypi.org/project/psycopg2/
+  - title: pg
+    description: Ruby
+    url: https://github.com/ged/ruby-pg
+  - title: rust-postgresql
+    description: Rust , [pgx](https://github.com/tcdi/pgx), [wtx](https://github.com/c410-f3r/wtx)
+    url: https://github.com/sfackler/rust-postgres
+  - title: zapatos
+    description: TypeScript
+    url: https://github.com/jawj/zapatos
+  - title: pg.zig
+    description: Zig , [qail-zig](https://github.com/qail-io/qail-zig)
+    url: https://github.com/karlseguin/pg.zig
+- title: PaaS (PostgreSQL as a Service)
+  links:
+  - title: Aiven PostgreSQL
+    description: PostgreSQL as a service in AWS, Azure, DigitalOcean, Google Cloud and UpCloud; plans range from $19/month single node instances to large highly-available setups, free trial for two weeks.
+    url: https://aiven.io/postgresql
+  - title: Amazon RDS for PostgreSQL
+    description: Amazon Relational Database Service (RDS) for PostgreSQL
+    url: https://aws.amazon.com/rds/postgresql/
+  - title: Azure Database for PostgreSQL
+    description: Azure Database for PostgreSQL provides fully managed, enterprise-ready community PostgreSQL database as a service. It provides builtin HA, elastic scaling and native integration with Azure ecosystem.
+    url: https://azure.microsoft.com/en-us/services/postgresql/
+  - title: Crunchy Bridge
+    description: "Fully managed Postgres from the Postgres experts. Available across all major cloud providers: Amazon AWS, Google GCP, Microsoft Azure. No lock-in with full super-user support."
+    url: https://www.crunchydata.com/products/crunchy-bridge/
+  - title: Database Labs
+    description: Get a production-ready cloud PostgreSQL server in minutes, from $20 a month Backups, monitoring, patches, and 24/7 tech support all included.
+    url: https://www.databaselabs.io
+  - title: DigitalOcean Managed Databases
+    description: Fully managed PostgreSQL databases. No free plan. Starting at $15/mo. Daily backups with point-in-time recovery. Standby nodes with auto-failover.
+    url: https://www.digitalocean.com/products/managed-databases/
+  - title: Google Cloud SQL for PostgreSQL
+    description: Fully-managed database service that makes it easy to set up, maintain, manage, and administer your PostgreSQL relational databases on Google Cloud Platform.
+    url: https://cloud.google.com/sql/docs/postgres/
+  - title: Heroku Postgres
+    description: Plans from free to huge, operated by PostgreSQL experts. Does not require running your app on Heroku. Free plan includes 10,000 rows, 20 connections, up to two backups, and has PostGIS support.
+    url: https://elements.heroku.com/addons/heroku-postgresql
+  - title: OVHcloud Cloud Databases
+    description: Highly available, scalable, and secured PostgreSQL. Daily backups with point-in-time recovery, no lock-in, free incoming and outgoing traffic.
+    url: https://www.ovhcloud.com/en/public-cloud/databases/
+  - title: Render Managed PostgreSQL
+    description: Secure, reliable, and completely hands-off managed PostgreSQL. Encryption at rest, automated backups, and expandable SSD storage included in all plans. Plans start at $7 per month for 256MB RAM and 1GB storage (free for first 90 days).
+    url: https://render.com/docs/databases
+  - title: Rivestack
+    description: Managed PostgreSQL with pgvector pre-installed and HNSW-tuned for vector search. Free tier (2 GB, no credit card), flat-priced dedicated instances from $15/month, EU and US regions.
+    url: https://rivestack.io
+  - title: ScaleGrid PostgreSQL DBaaS
+    description: "Fully managed PostgreSQL hosting with high availability, dedicated servers, and superuser control on the #1 multi-cloud Amazon RDS alternative."
+    url: https://scalegrid.io/postgresql.html
+  - title: Scaleway Managed Database
+    description: Fully managed PostgreSQL databases with HA, scaling, and automated backups, hosted in the EU. Starting at €10 per month.
+    url: https://www.scaleway.com/en/database/
+  - title: Supabase
+    description: Fully managed Postgres with read replicas, point-in-time-recovery, support packages, browser based GUI, and a generous free tier.
+    url: https://www.supabase.com
+  - title: Neon
+    description: Serverless Postgres that separates storage and compute. Branching, scale-to-zero, read replicas with no extra storage, instant restore (PITR), managed authentication, and a PostgREST-compatible Data API.
+    url: https://neon.com
+  - title: Nile
+    description: Fully managed PostgreSQL . Nile decouples storage from compute and virtualizes tenants to ship multi-tenant AI applications fast, safe, and with limitless scale. Free tier provides unlimited databases.
+    url: https://www.thenile.dev/
+  - title: PlanetScale
+    description: PlanetScale for Postgres provides fully-managed, high availability PostgreSQL database clusters built on modern cloud infrastructure.
+    url: https://planetscale.com/postgres
+  - title: Vela
+    description: Postgres-based backend-as-a-service built for modern AI apps. Offers instant database branches and clones, production-like test environments, and serverless scaling.
+    url: https://vela.run
+  - title: Thalassa Cloud DBaaS
+    description: Fully managed PostgreSQL database, multi-AZ, automated backups, hosted in the Netherlands.
+    url: https://thalassa.cloud/products/databases/postgresql/
+- title: Docker images
+  links:
+  - title: citusdata/citus
+    description: Citus official images with citus extensions. Based on the official Postgres container.
+    url: https://hub.docker.com/r/citusdata/citus/
+  - title: mdillon/postgis
+    description: PostGIS 2.3 on Postgres 9. Based on the official Postgres container.
+    url: https://hub.docker.com/r/mdillon/postgis/
+  - title: paradedb/paradedb
+    description: ParadeDB is Postgres for Search and Analytics. Based on the official Postgres container with pg_search extension.
+    url: https://hub.docker.com/r/paradedb/paradedb/
+  - title: pglayers
+    description: Pre-built PostgreSQL extensions as composable Docker layers. 50+ extensions, ready-to-use combined images (full, Azure-compatible).
+    url: https://github.com/pglayers/pglayers
+  - title: postgres
+    description: Official postgres container (from Docker)
+    url: https://hub.docker.com/_/postgres/
+- title: Kubernetes
+  links:
+  - title: Crunchy Operator
+    description: Production PostgreSQL for Kubernetes, from high availability Postgres clusters to full-scale database-as-a-service.
+    url: https://github.com/CrunchyData/postgres-operator
+  - title: Fujitsu Enterprise Postgres for Kubernetes
+    description: Enterprise-grade PostgreSQL on OpenShift Container Platform (Commercial Software).
+    url: https://www.postgresql.fastware.com/
+  - title: Kubegres Operator
+    description: Kubegres is a Kubernetes operator allowing to deploy one or many clusters of PostgreSql instances and manage databases replication, failover and backup.
+    url: https://github.com/reactive-tech/kubegres
+  - title: StackGres Operator
+    description: Full Stack PostgreSQL on Kubernetes.
+    url: https://github.com/ongres/stackgres/
+  - title: Zalando Operator
+    description: Creates and manages PostgreSQL clusters running in Kubernetes.
+    url: https://github.com/zalando/postgres-operator
+  - title: CloudNativePG operator
+    description: A comprehensive platform designed to seamlessly manage PostgreSQL databases within Kubernetes environments.
+    url: https://github.com/cloudnative-pg/cloudnative-pg
+  - title: KubeDB operator
+    description: Run Production-Grade Databases on Kubernetes (Commercial Software).
+    url: https://kubedb.com/
+  - title: Percona PostgreSQL Operator
+    description: Percona Operator for PostgreSQL based on Crunchy Data operator.
+    url: https://github.com/percona/percona-postgresql-operator
+  - title: Percona Everest Operator
+    description: Everest Operator is a Kubernetes Operator responsible for managing the lifecycle of MySQL, MongoDB, and PostgreSQL databases. It leverages Percona's Kubernetes Operators for MySQL, MongoDB, and PostgreSQL under the hood but provides a unified API and a single pane of glass for managing all three database types.
+    url: https://github.com/percona/everest-operator
+- title: Resources
+  subcategories:
+  - title: Tutorials
+    links:
+    - title: Backup and recover a PostgreSQL DB using wal-e
+      description: Tutorial about setting up continuous archiving in PostgreSQL using wal-e.
+      url: https://coderwall.com/p/cwe2_a/backup-and-recover-a-postgres-db-using-wal-e
+    - title: Operations cheat sheet
+      description: Operations cheat sheet from PostgreSQL Wiki.
+      url: https://wiki.postgresql.org/wiki/Operations_cheat_sheet
+    - title: PG Casts
+      description: Free weekly PostgreSQL screencasts by Hashrocket.
+      url: https://www.pgcasts.com
+    - title: Postgres Guide
+      description: Guide designed as an aid for beginners and experienced users to find specific tips and explore tools available within PostgreSQL.
+      url: http://postgresguide.com/
+    - title: PostgreSQL Access Control
+      description: "The complete mental model: roles, grants, ownership, membership, policies, and default privileges as an integrated system. PDF + video, ~60 min."
+      url: https://andersnasell.gumroad.com/l/postgresql-access-control
+    - title: PostgreSQL Exercises
+      description: Site to make it easy to learn PostgreSQL by doing exercises.
+      url: https://pgexercises.com/
+    - title: PostgreSQL Terminal Simulator
+      description: "Guided psql lessons in a simulated terminal in the browser: meta-commands, EXPLAIN, indexes and transactions. Free, no signup."
+      url: https://devops-daily.com/games/postgres-terminal-simulator
+    - title: tutorialspoint PostgreSQL tutorial
+      description: Very extensive collection of tutorials on PostgreSQL
+      url: http://www.tutorialspoint.com/postgresql/
+    - title: postgresDBSamples
+      description: A collection of sample postgres schemas
+      url: https://github.com/morenoh149/postgresDBSamples
+    - title: PostgreSQL Primer for Busy People
+      description: A collection of the most common commands used in PostgreSQL
+      url: https://zaiste.net/posts/postgresql-primer-for-busy-people/
+    - title: pg-utils
+      description: Useful DBA tools by Data Egret
+      url: https://github.com/dataegret/pg-utils
+    - title: pagila
+      description: Pagila, Postgres Sample Database
+      url: https://github.com/xzilla/pagila
+    - title: SQL Syntax Cheat Sheet
+      description: Comprehensive SQL syntax reference covering window functions, CTEs, and PostgreSQL-specific syntax (UPSERT, JSON queries, array operations).
+      url: https://github.com/mergisi/sql-syntax-cheat-sheet
+  - title: Blogs
+    links:
+    - title: Planet PostgreSQL
+      description: Blog aggregation service for PostgreSQL.
+      url: https://planet.postgresql.org/
+    - title: Andrew Dunstan's PostgreSQL and Technical blog
+      description: ""
+      url: http://adpgtech.blogspot.com/search/label/PostgreSQL/
+    - title: Bruce Momjian's PostgreSQL blog
+      description: ""
+      url: https://momjian.us/main/blogs/pgblog.html
+    - title: Craig Kerstiens PostgreSQL posts
+      description: Set of posts on PostgreSQL cool features, tips and tricks.
+      url: http://www.craigkerstiens.com/categories/postgres/
+    - title: Database Soup
+      description: Josh Berkus' blog.
+      url: http://www.databasesoup.com/search/label/postgresql/
+    - title: Michael Paquier's blog
+      description: ""
+      url: https://paquier.xyz/
+    - title: Percona's PostgreSQL blog posts
+      description: ""
+      url: https://www.percona.com/blog/category/postgresql/
+    - title: Robert Haas' blog
+      description: ""
+      url: http://rhaas.blogspot.com/search/label/postgresql/
+    - title: select * from depesz;
+      description: Hubert Lubaczewski's blog.
+      url: https://www.depesz.com/tag/postgresql/
+    - title: Metis Blog
+      description: Set of posts on PostgreSQL, SQL databases, performance, and tuning.
+      url: https://www.metisdata.io/blog
+    - title: Digoal's PostgreSQL and Technical blog(Chinese Language)
+      description: ""
+      url: https://github.com/digoal/blog/blob/master/README.md
+    - title: Pigsty blog / PostgreSQL
+      description: Blog by the author of PIGSTY with insightful articles on PostgreSQL (as well as databases and cloud infrastructure).
+      url: https://pigsty.io/blog/pg/
+    - title: BigData Boutique Blog / PostgreSQL
+      description: Blog by the BigData Boutique team, mostly with analytics focus).
+      url: https://bigdataboutique.com/blog/tagged/postgresql
+  - title: Books
+    links:
+    - title: PostgreSQL Mistakes and How to Avoid Them
+      description: ""
+      url: https://www.manning.com/books/postgresql-mistakes-and-how-to-avoid-them
+    - title: The Internals of PostgreSQL
+      description: A free e-book by Hironobu Suzuki
+      url: https://www.interdb.jp/pg/index.html
+    - title: PostgreSQL 14 Internals
+      description: A free e-book by Egor Rogov
+      url: https://postgrespro.com/community/books/internals
+    - title: Lift the Elephant
+      description: A practical guide to scaling Postgres in production, covering tuning, connection pooling, partitioning, and high availability.
+      url: https://leanpub.com/lift-the-elephant
+  - title: Documentation
+    links:
+    - title: Wiki
+      description: user documentation, how-tos, and tips 'n' tricks
+      url: https://wiki.postgresql.org/wiki/Main_Page
+    - title: pgPedia
+      description: An encyclopedia of things related to postgreSQL.
+      url: https://pgpedia.info/
+    - title: create_pg_super_document
+      description: A project that aim to generate documentation for all symbols in the PostgreSQL codebase using AI agents
+      url: https://ryogrid.github.io/create_pg_super_document/index.html
+  - title: Newsletters
+    links:
+    - title: Postgres Weekly
+      description: Weekly newsletter that contains articles, news, and repos relevant to PostgreSQL.
+      url: https://postgresweekly.com/
+    - title: pgMustard newsletter
+      description: Monthly newsletter that contains Postgres performance articles and videos.
+      url: https://www.pgmustard.com/newsletter
+    - title: pgsql-hackers Weekly Digest
+      description: Weekly digest of the pgsql-hackers mailing list that provides a list of active threads, thread summaries, and more.
+      url: https://ryogrid.net/pgsql-hackers-digest/
+  - title: Podcasts
+    links:
+    - title: PostgresFM
+      description: Weekly discussions about Postgres topics.
+      url: https://postgres.fm/
+    - title: Scaling Postgres
+      description: Weekly roundups of PostgreSQL related content.
+      url: https://www.scalingpostgres.com/
+    - title: Path to Citus Con
+      description: Monthly interviews with people in the Postgres world.
+      url: https://www.citusdata.com/podcast/path-to-citus-con/
+  - title: Videos
+    links:
+    - title: Citus Data Youtube channel
+      description: Citus related videos
+      url: https://www.youtube.com/channel/UC8jpoK1BqQhDh6HDGFnM_DA/videos
+    - title: EnterpriseDB Youtube channel
+      description: EnterpriseDB related videos
+      url: https://www.youtube.com/channel/UCkIPoYyNr1OHgTo0KwE9HJw
+    - title: Postgres Conference Youtube channel
+      description: Conference videos
+      url: https://www.youtube.com/channel/UCsJkVvxwoM7R9oRbzvUhbPQ/videos
+    - title: Scaling Postgres
+      description: Postgres video blog series by Creston Jamison
+      url: https://www.scalingpostgres.com/
+    - title: PostgresTV Youtube channel
+      description: Postgres talks, hacking sessions, interviews, and podcast episodes
+      url: https://www.youtube.com/@PostgresTV
+  - title: Community
+    links:
+    - title: Mailing lists
+      description: Official mailing lists for Postgres for support, outreach, and more. One of the primary channels of communication in the Postgres community.
+      url: https://www.postgresql.org/list/
+    - title: Reddit
+      description: A reddit community for PostgreSQL users with over 12000 users
+      url: https://www.reddit.com/r/PostgreSQL/
+    - title: Slack
+      description: Slack workspace for Postgres with over 20k members
+      url: https://pgtreats.info/slack-invite
+    - title: "#postgresql on Libera Chat"
+      description: Official PostgreSQL IRC channels for community discussion and support.
+      url: https://www.postgresql.org/community/irc/
+    - title: Discord
+      description: A Discord server for Postgres with over 6k members
+      url: https://discord.gg/bW2hsax8We
+  - title: Roadmaps
+    links:
+    - title: PostgreSQL Roadmap
+      description: A roadmap providing step wise guide to PostgreSQL.
+      url: https://roadmap.sh/postgresql-dba
+  - title: External lists
+    links:
+    - title: Wikipedia admin tools list
+      description: Comparison of database administration tools on Wikipedia
+      url: https://en.wikipedia.org/wiki/Comparison_of_database_tools
+    - title: PostgreSQL Wiki GUI tools list
+      description: Community Guide to PostgreSQL GUI Tools
+      url: https://wiki.postgresql.org/wiki/Community_Guide_to_PostgreSQL_GUI_Tools
+    - title: PostgreSQL Wiki Foreign Data Wrappers list
+      description: Foreign data wrappers
+      url: https://wiki.postgresql.org/wiki/Foreign_data_wrappers

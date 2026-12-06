@@ -1,0 +1,84 @@
+- title: Official links
+  description: Everything relevant that is directly part of the official WP-CLI team.
+  links:
+  - title: wp-cli.org
+    description: Homepage of the WP-CLI project.
+    url: https://wp-cli.org/
+  - title: WP-CLI handbook
+    description: Guides on how to use or extend WP-CLI.
+    url: https://make.wordpress.org/cli/handbook/
+  - title: WP-CLI command reference
+    description: Reference documentation for all the official WP-CLI commands.
+    url: https://developer.wordpress.org/cli/commands/
+  - title: "Make WordPress.org - CLI"
+    description: Main entry point for contributing to WP-CLI.
+    url: https://make.wordpress.org/cli/
+  - title: Contributing guide
+    description: Everything you need to know to contribute to the tool or its infrastructure.
+    url: https://make.wordpress.org/cli/handbook/contributing/
+  - title: Official MakeWP Slack
+    description: Official Slack team where all international contributions to WordPress and its teams are discussed.
+    url: https://make.wordpress.org/chat/
+  - title: "#cli channel"
+    description: The official support channel for WP-CLI and the WordPress CLI team.
+    url: http://wordpress.slack.com/messages/cli/
+  - title: Good first issues
+    description: List of issues on that are limited in scope and complexity.
+    url: https://make.wordpress.org/cli/good-first-issues/
+  - title: WP-CLI GitHub organization
+    description: Canonical home of the WP-CLI source code.
+    url: https://github.com/wp-cli
+  - title: WP-CLI framework repository
+    description: The source code for the WP-CLI framework that powers all of the commands.
+    url: https://github.com/wp-cli/wp-cli
+  - title: WP-CLI bundle repository
+    description: The source for the WP-CLI "binary" and how it is assembled.
+    url: https://github.com/wp-cli/wp-cli-bundle
+  - title: WP-CLI tests repository
+    description: The testing framework used throughout all WP-CLI repositories.
+    url: https://github.com/wp-cli/wp-cli-tests
+- title: Third-party packages
+  description: Unofficial third-party packages.
+  subcategories:
+  - title: Package discovery
+    description: Ways of searching for third-party packages you can use.
+    links:
+    - title: Packagist.org search by WP-CLI package type
+      description: Composer packages filtered by type `wp-cli-package`.
+      url: https://packagist.org/?type=wp-cli-package
+    - title: GitHub.com search for WP-CLI integrations
+      description: Heavily pre-filtered search for repositories that use `WP_CLI::add_command()`.
+      url: https://github.com/search?q=WP_CLI%3A%3Aadd_command%28+NOT+Akismet_CLI+NOT+elementor+NOT+WordCamp_CLI_Miscellaneous+NOT+W3TotalCache_Command+path%3A*.php+language%3APHP+-org%3Awp-cli+-path%3Avendor+-path%3Awp-content+-path%3Apublic+-path%3Adeployer+-path%3Aweb+-path%3Asrc%2Fvendor+-path%3Aapp+-path%3Awordpress+-path%3Aentity-command.php+-path%3Aclass-wc-cli.php+-path%3Awp-cli-bp.php+NOT+is%3Afork+-path%3Aextension-command.php+-path%3Acron-command.php+-path%3Awp-seo-main.php+-path%3Aplugins+-path%3Adata+-path%3Abackup+-path%3Ademo+-path%3Awordcamp.org+-path%3Awordpress.org+-path%3Alanguage-command.php+-path%3Aredirection-cli.php+-path%3Athemes+-path%3Alibrary+-path%3Aeval-command+-path%3Arole-command+-path%3Awidget-command+-path%3Acache-command.php+-path%3Awp-app+-path%3Apublic_html+-path%3Aqueue.php+-path%3AmyWeb+-path%3Adocroot+-path%3Awebsite&type=code
+  - title: Notable packages
+    description: Third-party packages that are commonly useful.
+    links:
+    - title: Yoast/wp-cli-faker
+      description: Generate fake WordPress and WooCommerce content for testing purposes.
+      url: https://github.com/Yoast/wp-cli-faker
+    - title: aaemnnosttv/wp-cli-login-command
+      description: Login to WordPress with secure passwordless magic links.
+      url: https://github.com/aaemnnosttv/wp-cli-login-command
+    - title: schlessera/wp-cli-psysh
+      description: Replace WP-CLI shell standard REPL with [PsySH](http://psysh.org/).
+      url: https://github.com/schlessera/wp-cli-psysh
+    - title: php-stubs/wp-cli-stubs
+      description: WP-CLI function and class declaration stubs for static analysis.
+      url: https://github.com/php-stubs/wp-cli-stubs
+- title: Tutorials & guides
+  description: Websites, ebooks, PDFs, talks and slide shows about how to make the most out of WP-CLI.
+  links:
+  - title: An Introduction to WP-CLI
+    description: Introductory article that introduces the main concepts and some popular use cases of WP-CLI.
+    url: https://pascalbirchler.com/an-introduction-to-wp-cli/
+  - title: Controlling WordPress through the Command Line
+    description: Introductory talk that covers the very basics of the command line for people who never used the console before.
+    url: https://wordpress.tv/2017/05/22/alain-schlesser-controlling-wordpress-through-the-command-line-introduction-to-wp-cli/
+  - title: WP Bullet WP-CLI Guides
+    description: Snippet-based guides that solve specific use cases.
+    url: https://guides.wp-bullet.com/category/wp-cli/
+  - title: "Siteground Webinar: Learn How WP-CLI Can Make Your Life Easier"
+    description: Practical examples on how you can improve your workflows with WP-CLI.
+    url: https://www.youtube.com/watch?v=DlxbRYpZdQg
+  - title: CaptainCore Cookbook
+    description: Collection of WP-CLI commands and bash scripts for automating WordPress maintenance.
+    url: https://captaincore.io/cookbook/

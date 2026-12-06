@@ -1,0 +1,316 @@
+- title: Books
+  links:
+  - title: Introduction to Information Retrieval
+    description: C.D. Manning, P. Raghavan, H. Schütze. Cambridge UP, 2008. (First book for getting started with Information Retrieval).
+    url: http://www-nlp.stanford.edu/IR-book/
+  - title: "Search Engines: Information Retrieval in Practice"
+    description: Bruce Croft, Don Metzler, and Trevor Strohman. 2009. (Great book for readers interested in knowing how Search Engines work. The book is very detailed).
+    url: http://ciir.cs.umass.edu/downloads/SEIRiP.pdf
+  - title: Modern Information Retrieval
+    description: R. Baeza-Yates, B. Ribeiro-Neto. Addison-Wesley, 1999.
+    url: http://people.ischool.berkeley.edu/~hearst/irbook/
+  - title: Information Retrieval in Practice
+    description: B. Croft, D. Metzler, T. Strohman. Pearson Education, 2009.
+    url: http://www.search-engines-book.com/
+  - title: "Mining the Web: Analysis of Hypertext and Semi Structured Data"
+    description: S. Chakrabarti. Morgan Kaufmann, 2002.
+    url: http://www.cse.iitb.ac.in/%7Esoumen/mining-the-web/
+  - title: Language Modeling for Information Retrieval
+    description: W.B. Croft, J. Lafferty. Springer, 2003. (Handles Language Modeling aspect of Information Retrieval. It also extensively details probabilistic perspective in this domain, which is interesting).
+    url: http://www.springer.com/prod/b/1-4020-1216-0?referer=www.wkap.nl
+  - title: "Information Retrieval: A Survey"
+    description: Ed Greengrass, 2000. (Comprehensive survey of Conventional Information Retrieval, before Deep Learning era).
+    url: http://www.csee.umbc.edu/cadip/readings/IR.report.120600.book.pdf
+  - title: Introduction to  Modern Information Retrieval
+    description: G.G. Chowdhury. Neal-Schuman, 2003. (Intended for students of library and information studies).
+    url: https://www.amazon.com/Introduction-Modern-Information-Retrieval-Third/dp/185604694X
+  - title: Text Information Retrieval Systems
+    description: C.T. Meadow, B.R. Boyce, D.H. Kraft, C.L. Barry. Academic Press, 2007 (library/information science perspective).
+    url: https://www.amazon.com/Information-Retrieval-Systems-Library-Hardcover/dp/0123694124
+- title: Courses
+  links:
+  - title: "INF384H / CS395T / INF350E: Concepts of Information Retrieval (and Web Search)"
+    description: Matthew Lease (University of Texas at Austin).
+    url: http://courses.ischool.utexas.edu/Lease_Matt/2016/Fall/INF384H/
+  - title: "CS 276 / LING 286: Information Retrieval and Web Search"
+    description: Chris Manning and Pandu Nayak (Stanford University).
+    url: http://web.stanford.edu/class/cs276/
+  - title: "CS 371R: Information Retrieval and Web Search"
+    description: Raymond J. Mooney (University of Texas at Austin).
+    url: https://www.cs.utexas.edu/~mooney/ir-course/
+  - title: "CS 172: Introduction to Information Retrieval"
+    description: "Vagelis Hristidis (University of California - Riverside)."
+    url: http://www.cs.ucr.edu/~vagelis/classes/CS172/
+  - title: "SIMS 240: Principles of Information Retrieval"
+    description: Ray R. Larson (UC berkeley).
+    url: http://www2.sims.berkeley.edu/academics/courses/is240/s06/
+  - title: "11-442 / 11-642: Search Engines"
+    description: Jamie Callan (CMU).
+    url: http://boston.lti.cs.cmu.edu/classes/11-642/
+  - title: "600.466: Information Retrieval and Web Agents"
+    description: David Yarowsky (John Hopkins University).
+    url: http://www.cs.jhu.edu/%7Eyarowsky/cs466.html
+  - title: "CS 435: Information Retrieval, Discovery, and Delivery"
+    description: Andrea LaPaugh (Princeton University).
+    url: http://www.cs.princeton.edu/courses/archive/spring06/cos435/
+  - title: Information Retrieval and Data Mining
+    description: Dr. Jilles Vreeken , Prof. Dr. Gerhard Weikum (MPI).
+    url: https://www.mpi-inf.mpg.de/departments/databases-and-information-systems/teaching/winter-semester-201516/information-retrieval-and-data-mining/
+  - title: "Coursera - Text Retrieval and Search Engines"
+    description: Prof. ChengXiang Zhai (University of Illinois at Urbana-Champaign).
+    url: https://www.coursera.org/learn/text-retrieval
+- title: Software
+  links:
+  - title: Apache Lucene
+    description: Open Source Search Engine that can be used to test Information Retrieval Algorithm. Twitter uses this core for its real-time search.
+    url: http://lucene.apache.org/core/
+  - title: The Lemur Project
+    description: The Lemur Project develops search engines, browser toolbars, text analysis tools, and data resources that support research and development of information retrieval and text mining software.
+    url: http://www.lemurproject.org
+  - title: Indri Search Engine
+    description: Another Open Source Search Engine competitor of Apache Lucene.
+    url: http://www.lemurproject.org/indri.php
+  - title: Lemur Toolkit
+    description: Open Source Toolkit for research in Language Modeling, filtering and categorization.
+    url: http://www.lemurproject.org/lemur.php
+- title: Datasets
+  subcategories:
+  - title: Standard IR Collections
+    links:
+    - title: DBPedia
+      description: Linked data web.
+      url: http://wiki.dbpedia.org/Downloads2015-10
+    - title: Cranfield Collections
+      description: This is one of the first collections in IR domain, however the dataset is too small for any statistical significance analysis, but is nevertheless suitable for pilot runs.
+      url: http://ir.dcs.gla.ac.uk/resources/test_collections/cran/
+    - title: TREC Collections
+      description: "TREC is the benchmark dataset used by most IR and Web search algorithms. It has several tracks, each of which consists of dataset to test for a specific task. The tracks along with suggested use-case are:"
+      url: http://trec.nist.gov/data.html
+    - title: Blog
+      description: Explore information seeking behavior in the blogosphere.
+      url: http://trec.nist.gov/data/blog.html
+    - title: Chemical IR
+      description: Address challenges in building large chemical testbeds for chemical IR.
+      url: http://trec.nist.gov/data/chem-ir.html
+    - title: Clinical Decision Support
+      description: Investigate techniques to link medical cases to information relevant for patient care.
+      url: http://trec.nist.gov/data/clinical.html
+    - title: Confusion
+      description: Study [Known Item Searching](http://trec.nist.gov/data/confusion/t5confusion.ps) problem.
+      url: http://trec.nist.gov/data/confusion.html
+    - title: Contextual Suggestion
+      description: Investigate search techniques for complex information needs (context and user interests based).
+      url: http://trec.nist.gov/data/context.html
+    - title: Crowdsourcing
+      description: Explore crowdsourcing methods for performing and evaluating search.
+      url: http://trec.nist.gov/data/crowd.html
+    - title: Enterprise
+      description: Study search over the organization data.
+      url: http://trec.nist.gov/data/enterprise.html
+    - title: Entity
+      description: Perform entity-related search (find entities and their properties) on Web data.
+      url: http://trec.nist.gov/data/entity.html
+    - title: Filtering
+      description: Binarily decide retrieval of new incoming documents given a stable information need.
+      url: http://trec.nist.gov/data/filtering.html
+    - title: Federated Web Search
+      description: Study merge performance for results from various search services.
+      url: http://trec.nist.gov/data/federated.html
+    - title: Genomics
+      description: Study retrieval efficiency of genomics data and corresponding documentation.
+      url: http://trec.nist.gov/data/genomics.html
+    - title: HARD
+      description: Obtain High Accuracy Retrieval from Documents by leveraging searcher's context.
+      url: http://trec.nist.gov/data/hard.html
+    - title: Interactive Track
+      description: Study user interaction with text retrieval systems.
+      url: http://trec.nist.gov/data/interactive.html
+    - title: Knowledge base acceleration
+      description: Study algorithms that improve efficiency of human Knowledge Base.
+      url: http://trec.nist.gov/data/kba.html
+    - title: Legal Track
+      description: Study retrieval systems that have high recall for legal documents use case.
+      url: http://trec.nist.gov/data/legal.html
+    - title: Medical Track
+      description: Explore unstructured search performance over patients record data.
+      url: http://trec.nist.gov/data/medical.html
+    - title: Microblog Track
+      description: Examine satisfaction of real-time information need for microblogging sites.
+      url: http://trec.nist.gov/data/microblog.html
+    - title: Million Query Track
+      description: Explore ad-hoc retrieval over large set of queries.
+      url: http://trec.nist.gov/data/million.query.html
+    - title: Novelty Track
+      description: Investigate systems' abilities to locate new (non-redundant) information.
+      url: http://trec.nist.gov/data/novelty.html
+    - title: Question Answering Track
+      description: Test systems that scale beyond document retrieval, to retrieve answers to factoid, list and definition type questions.
+      url: http://trec.nist.gov/data/qamain.html
+    - title: Relevance Feedback Track
+      description: For deep evaluation of relevance feedback processes.
+      url: http://trec.nist.gov/data/relevance.feedback.html
+    - title: Robust Track
+      description: Study individual topic's effectiveness.
+      url: http://trec.nist.gov/data/robust.html
+    - title: Session Track
+      description: Develop methods for measuring multiple-query sessions where information needs drift.
+      url: http://trec.nist.gov/data/session.html
+    - title: SPAM Track
+      description: Benchmark spam filtering approaches.
+      url: http://trec.nist.gov/data/spam.html
+    - title: Tasks Track
+      description: Test if systems can induce possible tasks, users might be trying to accomplish for the query.
+      url: http://trec.nist.gov/data/tasks.html
+    - title: Temporal Summarization Track
+      description: Develop systems that allow users to efficiently monitor the information associated with an event over time.
+      url: http://trec.nist.gov/data/tempsumm.html
+    - title: Terabyte Track
+      description: Test scalability of IR systems to large scale collection.
+      url: http://trec.nist.gov/data/terabyte.html
+    - title: Web Track
+      description: Explore information seeking behaviors common in general web search.
+      url: http://trec.nist.gov/data/webmain.html
+    - title: GOV2 Test Collection
+      description: This is one of the largest Web collection of documents obtained from crawl of government websites by Charlie Clarke and Ian Soboroff, using NIST hardware and network, then formatted by Nick Craswel.
+      url: http://ir.dcs.gla.ac.uk/test_collections/gov2-summary.htm
+    - title: NTCIR Test Collection
+      description: This is collection of wide variety of dataset ranging from Ad-hoc collection, Chinese IR collection, mobile clickthrough collections to medical collections. The focus of this collection is mostly on east asian languages and cross language information retrieval.
+      url: http://research.nii.ac.jp/ntcir/data/data-en.html
+    - title: CLIR Test Collections
+      description: "This dataset can be used for cross lingual IR between CJKE (Chinese-Japanese-Korean-English) languages. It is suitable for the following tasks:"
+      url: http://research.nii.ac.jp/ntcir/permission/ntcir-6/perm-en-CLIR.html
+    - title: Cross Language Q&A (CLQA) dataset collection
+      description: "It supports following bi-lingua and mono-lingua:"
+      url: http://research.nii.ac.jp/ntcir/permission/ntcir-6/perm-en-CLQA.html
+    - title: Advanced Cross Linugal Information Retrieval and Question Answering (ACLIA)
+      description: The dataset is used for the task of cross-lingual question answering but the complexity of the task is higher than CLQA dataset.
+      url: http://research.nii.ac.jp/ntcir/permission/ntcir-8/perm-en-ACLIA.html
+    - title: Conference and Labs of the Evaluation Forum (CLEF) dataset
+      description: "It contains a multi-lingual document collection. The test suite includes:"
+      url: http://www.clef-initiative.eu/dataset/test-collection
+    - title: Reuters Corpora
+      description: "The corpora is now available through NIST. The corpora includes following:"
+      url: http://trec.nist.gov/data/reuters/reuters.html
+    - title: 20 Newsgroup dataset
+      description: This data set consists of 20000 newsgroup messages.posts taken from 20 newsgroup topics.
+      url: https://kdd.ics.uci.edu/databases/20newsgroups/20newsgroups.html
+    - title: English Gigaword Fifth Edition
+      description: This data set is a comprehensive archive of English newswire text data including headlines, datelines and articles.
+      url: https://catalog.ldc.upenn.edu/LDC2011T07
+    - title: Document Understanding Conference (DUC) datasets
+      description: "Past newswire/paper datasets (DUC 2001 - DUC 2007) are available upon request."
+      url: http://www-nlpir.nist.gov/projects/duc/data.html
+  - title: External Curation Links
+    links:
+    - title: CMU List
+      description: ""
+      url: "http://boston.lti.cs.cmu.edu/callan/Data/#DIR"
+    - title: Stanford List
+      description: ""
+      url: http://nlp.stanford.edu/IR-book/html/htmledition/standard-test-collections-1.html
+    - title: University of Tennesse Knoxville
+      description: ""
+      url: http://web.eecs.utk.edu/research/lsi/corpa.html
+- title: Talks
+  subcategories:
+  - title: Technical Talks
+    links:
+    - title: "Extreme Classification: A New Paradigm for Ranking & Recommendation"
+      description: Manik Verma (Microsoft Research)
+      url: https://youtu.be/1X71fTx1LKA
+    - title: The next web
+      description: Tim Berners-Lee (Ted Talk) [Tim Berners-Lee invented the World Wide Web. He leads the World Wide Web Consortium (W3C), overseeing the Web's standards and development].
+      url: https://www.ted.com/talks/tim_berners_lee_on_the_next_web
+    - title: Is Pivot a turning point for web exploration?
+      description: Gary Flake, Technical Fellow at Microsoft (TED Talks).
+      url: https://www.ted.com/talks/gary_flake_is_pivot_a_turning_point_for_web_exploration?utm_source=tedcomshare&utm_medium=referral&utm_campaign=tedspread
+    - title: Challenges in Building Large-Scale Information Retrieval Systems
+      description: Jeff Dean (WSDM Conference, 2009).
+      url: http://videolectures.net/wsdm09_dean_cblirs/
+    - title: Knowledge-based Information Retrieval with Wikipedia
+      description: David Wilne (The University of Waikato, 2008).
+      url: https://youtu.be/NFCZuzA4cFc
+    - title: Music Information Retrieval Using Locality Sensitive Hashing
+      description: Steve Tjoa (RackSpace Developers) [This talk shows that IR is not just text and images].
+      url: https://www.youtube.com/watch?v=SghMq1xBJPI&list=PLdktw5AjQqP2gpQNgHRJaSgEkHiaVLfTi&index=24
+    - title: "The Functional Web -- The Future of Apps and the Web"
+      description: Liron Shapira (Box Tech Talk).
+      url: https://youtu.be/u6oqr3gMyxk
+    - title: "Information Experience - Solution to Information Overload on Web"
+      description: Doug Imbruce (Techcrunch Disrupt)[Doug Imbruce is the Founder of Qwiki, Inc, a technology startup in New York, NY, acquired by Yahoo! in 2013].
+      url: https://youtu.be/EnvtsbCfiAI
+    - title: Internet Privacy
+      description: Dr. Alma Whitten (Google Brussels Tech Talk).
+      url: https://youtu.be/tnsyhKHalGs
+  - title: Philosophical Talks
+    links:
+    - title: The moral bias behind your search results
+      description: Andreas Ekström (Swedish Author & Journalist, TED Talk).
+      url: https://www.ted.com/talks/andreas_ekstrom_the_moral_bias_behind_your_search_results
+    - title: Beware online "filter bubbles"
+      description: Eli Pariser (Author of the Filter Bubble, TED Talk).
+      url: https://www.ted.com/talks/eli_pariser_beware_online_filter_bubbles?language=en
+    - title: Think your email's private? Think again
+      description: Andy Yen (CERN, TED Talk) [This talk talks about privacy, which Search Engines intrude into, and how can people protect it].
+      url: https://www.ted.com/talks/andy_yen_think_your_email_s_private_think_again
+    - title: Do we have the right to be forgotten?
+      description: Michael Douglas [TEDx SouthBank].
+      url: https://youtu.be/YO0lbdhF30g
+    - title: The case for anonymity online
+      description: Christopher "moot" Poole" (Ted Talks) [Christopher "moot" Poole is founder of 4chan, an online imageboard whose anonymous denizens have spawned the web's most bewildering and influential subculture].
+      url: https://www.ted.com/talks/christopher_m00t_poole_the_case_for_anonymity_online?utm_source=tedcomshare&utm_medium=referral&utm_campaign=tedspread
+- title: Conferences
+  links:
+  - title: WSDM
+    description: Web Search and Data Mining Conference .
+    url: http://www.wsdm-conference.org
+  - title: SIGIR
+    description: Special Interests Group on Information Retrieval .
+    url: http://sigir.org
+  - title: TREC
+    description: Text REtrieval Conference .
+    url: http://trec.nist.gov
+  - title: ECIR
+    description: European Conference on Information Retrieval .
+    url: http://irsg.bcs.org/ecir.php
+  - title: WWW
+    description: World Wide Web Conference .
+    url: http://www.iw3c2.org
+  - title: CIKM
+    description: Conference on Information and Knowledge Management .
+    url: http://www.cikmconference.org
+  - title: FIRE
+    description: Forum for Information Retrieval Evaluation .
+    url: http://fire.irsi.res.in/fire/2016/home
+  - title: CLEF
+    description: Conference and Labs of the Evaluation Forum .
+    url: http://www.clef-initiative.eu/
+  - title: NTCIR
+    description: NII Testsbeds and Community for Information access Research .
+    url: http://research.nii.ac.jp/ntcir/index-en.html
+- title: Blogs
+  links:
+  - title: Information Retrieval and the Web
+    description: Google Research.
+    url: http://research.google.com/pubs/InformationRetrievalandtheWeb.html
+  - title: IR Thoughts
+    description: Dr. Edel Garcia.
+    url: https://irthoughts.wordpress.com
+  subcategories:
+  - title: Interesting Reads
+    links:
+    - title: Deep Neural Network Learns to Judge Books by Their Covers
+      description: Information Extraction.
+      url: https://www.technologyreview.com/s/602807/deep-neural-network-learns-to-judge-books-by-their-covers/?utm_campaign=socialflow&utm_source=facebook&utm_medium=post
+    - title: Can Deep Learning help solve Deep Learning
+      description: Information Retrieval from Lip Reading.
+      url: http://www.theverge.com/2016/11/7/13551210/ai-deep-learning-lip-reading-accuracy-oxford
+    - title: To reduce biases in machine learning start with openly discussing the problem
+      description: Bias in Relevance.
+      url: https://enterprisersproject.com/article/2016/9/reduce-biases-machine-learning-start-openly-discussing-problem?sc_cid=70160000000q8YTAAY
+    - title: Whoa, Google’s AI Is Really Good at Pictionary
+      description: Sketch-based search.
+      url: https://www.wired.com/2016/11/woah-googles-ai-really-good-pictionary/
+    - title: Neural Network Learns to Identify Criminals by Their Faces
+      description: Information Extraction.
+      url: https://www.technologyreview.com/s/602955/neural-network-learns-to-identify-criminals-by-their-faces/?utm_campaign=socialflow&utm_source=facebook&utm_medium=post

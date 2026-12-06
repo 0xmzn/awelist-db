@@ -1,0 +1,2204 @@
+- title: Projects
+  subcategories:
+  - title: AI Gateway
+    description: AI gateways apply API gateway concepts to AI workloads. They provide a unified entry point to multiple LLM providers and agent tools, handling cross-cutting concerns such as routing, failover, rate limiting, cost tracking, guardrails, and observability — increasingly including agent-oriented protocols like MCP and A2A.
+    links:
+    - title: agentgateway (⭐6.5k)
+      description: An open-source data plane for agentic AI connectivity, providing security, observability, and governance for agent-to-tool (MCP) and agent-to-agent (A2A) communication.
+      url: https://github.com/agentgateway/agentgateway
+    - title: Bifrost (⭐10k)
+      description: A high-performance AI gateway written in Go that unifies more than 20 model providers behind a single OpenAI-compatible API, with failover, load balancing, semantic caching, and governance.
+      url: https://github.com/maximhq/bifrost
+    - title: Docker MCP Gateway (⭐1.6k)
+      description: Runs MCP servers as isolated containers with restricted privileges and managed secrets, exposing them to AI clients through one gateway endpoint.
+      url: https://github.com/docker/mcp-gateway
+    - title: Envoy AI Gateway (⭐2.4k)
+      description: An open-source gateway built on Envoy Proxy to manage request traffic from application clients to GenAI services with unified API access and usage limits.
+      url: https://github.com/envoyproxy/ai-gateway
+    - title: IBM ContextForge (⭐4.9k)
+      description: An AI gateway, registry, and proxy that federates MCP, A2A, and REST services behind a single endpoint with governance and observability.
+      url: https://github.com/IBM/mcp-context-forge
+    - title: Kong AI Gateway
+      description: Multi-LLM AI gateway built on Kong Gateway, offering semantic caching, prompt security, and AI observability through dedicated plugins.
+      url: https://konghq.com/products/kong-ai-gateway
+    - title: LiteLLM (⭐64k)
+      description: An LLM gateway that exposes 100+ model providers through a unified OpenAI-compatible API, with spend tracking, fallbacks, and rate limiting.
+      url: https://github.com/BerriAI/litellm
+    - title: MCPJungle (⭐1.6k)
+      description: A self-hosted MCP gateway and registry that centralises multiple MCP servers behind one endpoint for AI agents.
+      url: https://github.com/mcpjungle/MCPJungle
+    - title: Obot (⭐1.2k)
+      description: An open-source MCP platform that combines server hosting, a registry, a gateway, and a chat client with access control and audit logging.
+      url: https://github.com/obot-platform/obot
+    - title: Portkey AI Gateway (⭐13k)
+      description: A fast AI gateway that routes to 250+ LLMs with guardrails, caching, retries, and load balancing via a single API.
+      url: https://github.com/Portkey-AI/gateway
+  - title: API Design
+    description: API design, documentation, and life-cycle automation tools streamline the process of creating, maintaining, and evolving APIs. These tools offer efficient means to design consistent and scalable APIs, generate comprehensive documentation, and automate various stages of the API life-cycle, enhancing developer experience and promoting API adoption.
+    links:
+    - title: Apicurio Studio (⭐1k)
+      description: A web-based, open-source API design tool that leverages the OpenAPI specification.
+      url: https://github.com/apicurio/apicurio-studio
+    - title: Dredd (⭐4.2k)
+      description: Validate API description docs against backend implementation using this language-agnostic CLI tool.
+      url: https://github.com/apiaryio/dredd
+    - title: Kiota (⭐3.8k)
+      description: A command-line generator from Microsoft that turns an OpenAPI description into a lightweight, strongly typed API client in many languages.
+      url: https://github.com/microsoft/kiota
+    - title: oasdiff (⭐1.4k)
+      description: Compare OpenAPI specs and detect breaking changes, with changelog generation in multiple output formats.
+      url: https://github.com/oasdiff/oasdiff
+    - title: OpenAPI Diff (⭐1.1k)
+      description: Compare OpenAPI specs with version control and visualize the differences in HTML or Markdown format.
+      url: https://github.com/OpenAPITools/openapi-diff
+    - title: OpenAPI Generator (⭐26k)
+      description: Automate the creation of API client libraries, server stubs, documentation and config files with this powerful OpenAPI Spec tool.
+      url: https://github.com/OpenAPITools/openapi-generator
+    - title: OpenAPI Style Validator (⭐237)
+      description: Ensure that your OpenAPI specs meet your organization's standards with this flexible and customizable style validator.
+      url: https://github.com/OpenAPITools/openapi-style-validator
+    - title: OpenAPI-GUI (⭐1.4k)
+      description: Create and validate OpenAPI specs with ease using this intuitive graphical user interface.
+      url: https://github.com/Mermade/openapi-gui
+    - title: Redocly CLI (⭐1.5k)
+      description: Lint, bundle, and preview OpenAPI descriptions with configurable rulesets and plugins.
+      url: https://github.com/Redocly/redocly-cli
+    - title: Spectral (⭐3.2k)
+      description: Detect and fix errors in your JSON/YAML files using this linter tool that supports OpenAPI 3.0 & 2.0 and AsyncAPI.
+      url: https://github.com/stoplightio/spectral
+    - title: Swagger Editor (⭐9.4k)
+      description: Create, describe, and document your API with ease using this open source editor built specifically for OpenAPI-based APIs.
+      url: https://github.com/swagger-api/swagger-editor
+    - title: vacuum (⭐1.1k)
+      description: An ultra-fast OpenAPI linter and quality analysis tool, compatible with Spectral rulesets.
+      url: https://github.com/daveshanley/vacuum
+    - title: Zally (⭐948)
+      description: Ensure the quality of your OpenAPI specs with this linter tool that provides extensive analysis and feedback.
+      url: https://github.com/zalando/zally
+  - title: API Documentation
+    description: Explore a collection of tools and platforms designed to create, maintain, and present clear, concise, and user-friendly documentation for APIs. These resources facilitate seamless collaboration between developers and enable effective communication of API functionalities and specifications.
+    links:
+    - title: Bump.sh
+      description: Generates hosted API documentation and changelogs from OpenAPI and AsyncAPI definitions, with automatic breaking-change detection.
+      url: https://bump.sh/
+    - title: DapperDox (⭐416)
+      description: Generates elegant, interactive API documentation from OpenAPI/Swagger specs with easy customization and automated updates.
+      url: https://github.com/DapperDox/dapperdox
+    - title: Fern (⭐3.8k)
+      description: Generates SDKs and interactive API documentation from OpenAPI or its own API definition format.
+      url: https://github.com/fern-api/fern
+    - title: OpenAPI Explorer (⭐351)
+      description: Creates intuitive, interactive user interfaces from OpenAPI specs, simplifying API exploration and testing.
+      url: https://github.com/Rhosys/openapi-explorer
+    - title: RapiDoc (⭐1.9k)
+      description: Produces highly customizable, interactive API documentation with responsive design and rich configuration options.
+      url: https://github.com/rapi-doc/RapiDoc
+    - title: ReadMe
+      description: Hosted developer hubs that turn OpenAPI definitions into interactive, personalized API documentation with usage metrics.
+      url: https://readme.com/
+    - title: Redoc (⭐26k)
+      description: Delivers clean, modern documentation with advanced theming, multi-language support, and seamless integration.
+      url: https://github.com/Redocly/redoc
+    - title: Scalar (⭐16k)
+      description: Renders modern, interactive API references from OpenAPI/Swagger documents, with an integrated API client and broad framework integrations.
+      url: https://github.com/scalar/scalar
+    - title: Slate (⭐35k)
+      description: Converts markdown into stylish, static API documentation with intuitive navigation and clear code examples.
+      url: https://github.com/slatedocs/slate
+    - title: SpectaQL (⭐1.2k)
+      description: Generates static, customizable documentation for GraphQL schemas, making complex API structures easy to understand.
+      url: https://github.com/anvilco/spectaql
+    - title: Stoplight Elements (⭐2.4k)
+      description: Provides modular, attractive UI components for building comprehensive API reference and tutorial documentation.
+      url: https://github.com/stoplightio/elements
+    - title: SwaggerHub
+      description: An integrated API design and documentation hub that enhances team collaboration, version control, and automated testing.
+      url: https://swagger.io/tools/swaggerhub/
+    - title: Swagger UI (⭐29k)
+      description: Offers an interactive, in-browser tool for visualizing and testing APIs directly from OpenAPI specifications.
+      url: https://github.com/swagger-api/swagger-ui
+    - title: Zudoku (⭐628)
+      description: A customizable framework built on OpenAPI, focused on delivering exceptional developer experiences through quality documentation.
+      url: https://github.com/zuplo/zudoku
+  - title: API Gateway
+    description: API Gateways act as intermediaries between client applications and backend services, enabling key features such as request routing, authentication, rate limiting, and caching. They simplify the process of managing, securing, and monitoring APIs by providing a unified entry point for various services.
+    links:
+    - title: Apinto (⭐1.6k)
+      description: A Golang-based gateway that offers dynamic routing, multi-tenancy, and robust API access control for modern architectures.
+      url: https://github.com/eolinker/apinto
+    - title: Ambassador Edge Stack
+      description: A Kubernetes-native API gateway designed for high-scale environments with flexible routing and advanced security features.
+      url: https://www.getambassador.io/products/edge-stack/api-gateway/
+    - title: Apache APISIX (⭐17k)
+      description: A high-performance, dynamic gateway featuring real-time traffic management and powerful plugin integrations.
+      url: https://github.com/apache/apisix
+    - title: Apache ShenYu (⭐8.9k)
+      description: A Java-native gateway excelling in protocol conversion, service proxying, and comprehensive API governance.
+      url: https://github.com/apache/shenyu
+    - title: Envoy Gateway (⭐3.1k)
+      description: CNCF Envoy-based gateway with Gateway API, mTLS, JWT, and other built-ins.
+      url: https://github.com/envoyproxy/gateway
+    - title: Higress (⭐9.8k)
+      description: A next-generation cloud-native gateway based on Envoy and Istio, offering high performance, easy-to-use, and rich plugin extensibility.
+      url: https://github.com/higress-group/higress
+    - title: kgateway (⭐5.7k)
+      description: A CNCF Envoy-based, Kubernetes-native API gateway built around the Kubernetes Gateway API, and the successor to the Gloo open-source project.
+      url: https://github.com/kgateway-dev/kgateway
+    - title: Kong API Gateway (⭐44k)
+      description: A scalable, cloud-native gateway that simplifies API management through extensive plugin support and seamless microservices integration.
+      url: https://github.com/Kong/kong
+    - title: KrakenD API Gateway (⭐2.7k)
+      description: An ultra-high performance gateway with efficient middleware configuration, robust security, and seamless scaling.
+      url: https://github.com/krakend/krakend-ce
+    - title: Ocelot (⭐8.7k)
+      description: A .NET-based gateway offering intuitive routing and easy integration for lightweight API management.
+      url: https://github.com/ThreeMammals/Ocelot
+    - title: Spring Cloud Gateway (⭐4.9k)
+      description: Leverages the Spring ecosystem to deliver robust routing, filtering, and security for microservices.
+      url: https://github.com/spring-cloud/spring-cloud-gateway
+    - title: Traefik API Gateway (⭐65k)
+      description: Combines Traefik Proxy, a fully declarative application proxy with enterprise-grade access control, distributed security, and premium integrations.
+      url: https://github.com/traefik/traefik
+    - title: Tyk API Gateway (⭐10k)
+      description: An enterprise-grade, open-source gateway supporting REST, GraphQL, TCP, and gRPC with advanced rate limiting and analytics.
+      url: https://github.com/TykTechnologies/tyk
+  - title: API Management
+    description: API Management solutions offer a comprehensive approach to handling the entire API lifecycle. They enable developers to create, publish, secure, and monitor APIs, ensuring efficient and reliable communication between systems. With features such as authentication, rate limiting, and analytics, these tools provide centralized control and enhanced security, making it easier to manage and scale APIs across different platforms and environments.
+    links:
+    - title: Akana API Management Platform
+      description: Provides comprehensive lifecycle management, enabling rapid digital transformation and robust compliance across multi-cloud environments.
+      url: https://www.akana.com/products/api-platform
+    - title: Amazon API Management
+      description: Leverages AWS scalability and security to efficiently create, monitor, and manage APIs.
+      url: https://aws.amazon.com/api-gateway/api-management/
+    - title: Amplify API Management Platform
+      description: Offers an open, agile approach to API management with robust integration and flexible deployment options.
+      url: https://www.axway.com/en/products/amplify-api-management-platform
+    - title: Anypoint Platform
+      description: Combines API design, integration, and management into one unified platform, streamlining connectivity and development.
+      url: https://www.mulesoft.com/platform/api/manager
+    - title: Apigee
+      description: Delivers powerful analytics, security, and scalability for enterprise-grade API management from Google.
+      url: https://cloud.google.com/apigee
+    - title: Azure API Management
+      description: A hybrid, multicloud solution that simplifies API lifecycle management with comprehensive security and analytics.
+      url: https://azure.microsoft.com/en-us/services/api-management/
+    - title: Boomi API Management
+      description: Cloud-native API management within the Boomi Enterprise Platform, covering the full API lifecycle with centralized control across environments.
+      url: https://boomi.com/platform/api-management/
+    - title: DigitMarket API Manager
+      description: Transforms APIs into strategic business tools through end-to-end lifecycle management and enhanced operational insights.
+      url: https://www.torryharris.com/products/digitmarket-api-manager-for-api-management
+    - title: Gravitee.io API Management (⭐474)
+      description: A lightweight, open-source platform offering flexible API governance, robust security, and straightforward configuration.
+      url: https://github.com/gravitee-io/gravitee-api-management
+    - title: IBM API Connect
+      description: Provides a scalable, secure, and intuitive environment for creating, managing, and monetizing APIs across clouds.
+      url: https://www.ibm.com/cloud/api-connect
+    - title: IBM webMethods API Management
+      description: Offers a comprehensive suite for API lifecycle management that seamlessly integrates on-premises and cloud systems.
+      url: https://www.ibm.com/products/webmethods-api-management
+    - title: Kong Enterprise
+      description: A cloud-native, enterprise-grade solution that enhances API connectivity, microservices orchestration, and security via a rich plugin architecture.
+      url: https://konghq.com/products/kong-enterprise
+    - title: Layer7 API Management
+      description: Ensures secure and efficient API development with continuous lifecycle management and advanced integration features.
+      url: https://www.broadcom.com/products/software/api-management
+    - title: Red Hat 3scale API Management
+      description: Simplifies API monetization and governance with a cloud-native approach and powerful scaling capabilities.
+      url: https://www.redhat.com/en/technologies/jboss-middleware/3scale
+    - title: Sensedia API Management
+      description: Provides a full-lifecycle API solution with advanced security, performance monitoring, and streamlined integration.
+      url: https://www.sensedia.com/api-management-platform
+    - title: Traefik API Management
+      description: Provides an API Management as Code platform to DevOps and Platform Engineering Teams who favor less ClickOps and more GitOps-driven API lifecycle workflows.
+      url: https://traefik.io/traefik-hub
+    - title: Tyk API Management
+      description: Delivers high-performance, open-source API management focused on flexibility, robust security, and scalability.
+      url: https://tyk.io/api-lifecycle-management/
+    - title: WSO2 API Manager (⭐1k)
+      description: A fully open-source API platform offering robust governance, flexible deployment, and community-driven innovation.
+      url: https://github.com/wso2/product-apim
+    - title: Zuplo API Management
+      description: A developer-centric, lightweight platform featuring GitOps integration, rapid edge deployment, extensive OpenAPI support, and seamless monetization.
+      url: https://zuplo.com
+  - title: API Testing
+    description: The API testing tools section provides a list of software tools and frameworks that developers can use to test REST APIs and message brokers. This section includes GUI clients for testing REST APIs and message brokers, contract testing tools for verifying compatibility between API consumers and providers, mocking tools for simulating API responses, as well as various testing tools and frameworks to automate testing processes.
+    links:
+    - title: Bruno (⭐48k)
+      description: A fast, offline API client designed for git-friendly workflows and seamless testing.
+      url: https://github.com/usebruno/bruno
+    - title: curl (⭐43k)
+      description: A versatile command-line tool for data transfer across multiple protocols, essential for quick API testing.
+      url: https://github.com/curl/curl
+    - title: curlie (⭐3.7k)
+      description: A modern, user-friendly frontend to curl that combines simplicity with powerful performance.
+      url: https://github.com/rs/curlie
+    - title: gRPC UI (⭐5.9k)
+      description: An interactive web-based tool for gRPC APIs, providing a browser-based interface for testing and exploring gRPC services with dynamic form generation.
+      url: https://github.com/fullstorydev/grpcui
+    - title: grpcurl (⭐12k)
+      description: A command-line tool for interacting with gRPC servers, enabling inspection and invocation of RPC methods with support for server reflection and protocol buffer files.
+      url: https://github.com/fullstorydev/grpcurl
+    - title: Hoppscotch (⭐81k)
+      description: A lightweight, web-based API development tool offering real-time testing with an intuitive interface.
+      url: https://github.com/hoppscotch/hoppscotch
+    - title: HTTPie (⭐38k)
+      description: An intuitive CLI HTTP client that simplifies crafting API requests and inspecting responses.
+      url: https://github.com/httpie/httpie
+    - title: HttpMaster
+      description: Free and lightweight desktop tool for HTTP testing and debugging.
+      url: https://www.httpmaster.net/
+    - title: Insomnia (⭐40k)
+      description: A cross-platform client that streamlines API debugging and testing for both REST and GraphQL services.
+      url: https://github.com/Kong/insomnia
+    - title: posting (⭐12k)
+      description: A modern, terminal-based API client designed for efficient and seamless API interactions.
+      url: https://github.com/darrenburns/posting
+    - title: Postman
+      description: The industry-standard tool for API development and testing, featuring automation, mock servers, and collaborative documentation.
+      url: https://www.postman.com/product/api-client/
+    - title: Requestly (⭐6.7k)
+      description: Lightweight Git-Friendly API Client Built for Modern Developers.
+      url: https://github.com/requestly/requestly
+    - title: resty (⭐2.6k)
+      description: A tiny command-line REST client implemented as shell functions around curl, handy for quick API exploration from the terminal.
+      url: https://github.com/micha/resty
+    - title: SoapUI (⭐1.7k)
+      description: A comprehensive open-source solution for testing both SOAP and REST web services with extensive automation features.
+      url: https://github.com/SmartBear/soapui
+    - title: Wombat (⭐1.4k)
+      description: A cross-platform desktop gRPC client with automatic proto parsing, TLS support, and intuitive UI for testing unary, streaming, and bidirectional gRPC requests.
+      url: https://github.com/rogchap/wombat
+    - title: xh (⭐8.2k)
+      description: A fast, friendly CLI HTTP client that reimplements HTTPie's design with improved performance, HTTP/2 support, and built-in curl translation.
+      url: https://github.com/ducaale/xh
+    - title: Yaade (⭐1.9k)
+      description: A self-hosted, collaborative API development environment designed for team sharing with multi-user support, persistent storage, and support for REST, WebSockets, and Markdown documentation.
+      url: https://github.com/EsperoTech/yaade
+    - title: Yaak (⭐19k)
+      description: A fast, privacy-first desktop API client for REST, GraphQL, WebSocket, Server-Sent Events, and gRPC with offline-first design, built with Tauri and React.
+      url: https://github.com/mountain-loop/yaak
+    - title: Pact
+      description: The de-facto standard for consumer-driven contract testing, with implementations in most major languages and a broker for sharing contracts between teams.
+      url: https://docs.pact.io/
+    - title: Specmatic (⭐403)
+      description: Turns OpenAPI, AsyncAPI, and gRPC specifications into executable contracts for contract-driven development and testing.
+      url: https://github.com/specmatic/specmatic
+    - title: Spring Cloud Contract (⭐726)
+      description: Consumer-driven contract testing for JVM applications, generating tests and stubs from Groovy or YAML contract definitions.
+      url: https://github.com/spring-cloud/spring-cloud-contract
+    - title: JMSToolBox (⭐236)
+      description: A universal JMS client offering broad compatibility and streamlined messaging testing across various brokers.
+      url: https://github.com/jmstoolbox/jmstoolbox
+    - title: kcat (⭐5.7k)
+      description: A lightweight command-line tool for Apache Kafka (formerly named kafkacat), providing efficient message production and consumption.
+      url: https://github.com/edenhill/kcat
+    - title: MQTT Explorer (⭐4.1k)
+      description: A detailed MQTT client delivering structured topic visualization and intuitive debugging.
+      url: https://github.com/thomasnordquist/MQTT-Explorer
+    - title: Offset Explorer
+      description: A comprehensive GUI for managing Apache Kafka clusters (formerly named Kafka Tool) with user-friendly monitoring and administration tools.
+      url: https://www.kafkatool.com
+    - title: Service Bus Explorer (⭐2.2k)
+      description: An advanced GUI for Azure Service Bus that enables in-depth testing and seamless management of topics, queues, and subscriptions.
+      url: https://github.com/paolosalvatori/ServiceBusExplorer
+    - title: Hoverfly (⭐2.5k)
+      description: A lightweight API simulation tool that enables rapid HTTP(S) service virtualization for efficient testing.
+      url: https://github.com/SpectoLabs/hoverfly
+    - title: Imposter (⭐414)
+      description: A flexible mock server supporting REST, OpenAPI, SOAP, and more to simulate diverse API behaviors.
+      url: https://github.com/outofcoffee/imposter
+    - title: Microcks (⭐2.1k)
+      description: A Kubernetes-native tool for API mocking and testing that supports AsyncAPI, OpenAPI, and Postman Collections.
+      url: https://github.com/microcks/microcks
+    - title: Mock Service Worker (MSW) (⭐18k)
+      description: A seamless API mocking library for browser and Node.js that intercepts requests at the network level.
+      url: https://github.com/mswjs/msw
+    - title: Mockoon (⭐8.5k)
+      description: A user-friendly tool for designing and running mock REST APIs with real-time simulation and easy setup.
+      url: https://github.com/mockoon/mockoon
+    - title: MockServer (⭐5k)
+      description: A powerful solution for mocking any HTTP/HTTPS-based service, streamlining integration testing.
+      url: https://github.com/mock-server/mockserver
+    - title: Mocky (⭐2k)
+      description: A free online service that generates custom HTTP responses for testing API endpoints.
+      url: https://github.com/MockyAbstract/Mocky
+    - title: Prism (⭐5k)
+      description: An open-source HTTP mock server that replicates API behavior for early testing and validation.
+      url: https://github.com/stoplightio/prism
+    - title: WireMock (⭐7.4k)
+      description: A robust and flexible API mocking tool delivering reliable, real-time simulation for comprehensive testing.
+      url: https://github.com/wiremock/wiremock
+    - title: Apache JMeter (⭐9.6k)
+      description: A feature-rich tool for load testing and performance analysis across diverse web applications and services.
+      url: https://github.com/apache/jmeter
+    - title: Artillery (⭐9.1k)
+      description: A complete load testing platform supporting HTTP, WebSocket, Socket.io, gRPC, and more, with cloud-native serverless scaling on AWS Lambda and Fargate.
+      url: https://github.com/artilleryio/artillery
+    - title: Gatling (⭐6.9k)
+      description: A powerful load testing framework with a developer-friendly DSL that delivers detailed performance metrics.
+      url: https://github.com/gatling/gatling
+    - title: Hurl (⭐19k)
+      description: A command-line tool for running HTTP requests with plain text syntax, excellent for both API testing and CI/CD integration with support for chaining, capturing values, and comprehensive assertions.
+      url: https://github.com/Orange-OpenSource/hurl
+    - title: Keploy (⭐20k)
+      description: A developer-centric API and integration testing tool that auto-generates tests and data-mocks from real traffic using eBPF, supporting any language without code changes.
+      url: https://github.com/keploy/keploy
+    - title: ghz (⭐3.3k)
+      description: A simple gRPC benchmarking and load testing tool with support for various load schedules, concurrency control, and detailed performance metrics.
+      url: https://github.com/bojand/ghz
+    - title: Grafana k6 (⭐32k)
+      description: Open-source, JS-scriptable load-testing tool for CI/CD.
+      url: https://github.com/grafana/k6
+    - title: Karate (⭐9k)
+      description: A unified testing framework that merges API automation, mocking, and performance testing with simple, expressive syntax.
+      url: https://github.com/karatelabs/karate
+    - title: Pyresttest (⭐1.1k)
+      description: A Python-based testing tool offering easy YAML/JSON-driven REST API testing and microbenchmarking.
+      url: https://github.com/svanoort/pyresttest
+    - title: REST Assured (⭐7.1k)
+      description: A Java DSL that simplifies REST API testing with intuitive syntax and seamless integration into CI pipelines.
+      url: https://github.com/rest-assured/rest-assured
+    - title: RESTler (⭐2.9k)
+      description: A stateful REST API fuzzing tool that automatically discovers security and reliability bugs by intelligently inferring producer-consumer dependencies from OpenAPI specifications.
+      url: https://github.com/microsoft/restler-fuzzer
+    - title: Schemathesis (⭐3.8k)
+      description: A Python library for property-based testing of API schemas, ensuring reliability through robust edge-case detection.
+      url: https://github.com/schemathesis/schemathesis
+    - title: Taurus (⭐2.1k)
+      description: An open-source automation framework that simplifies continuous testing with intuitive configuration and integration support.
+      url: https://github.com/Blazemeter/taurus
+  - title: B2B Integration
+    description: Business-to-business (B2B) integration tools enable the electronic exchange of business documents (such as orders, invoices, and shipping notices) between trading partners, typically using EDI standards like X12 and EDIFACT over transport protocols such as AS2 and AS4.
+    links:
+    - title: OpenAS2 (⭐243)
+      description: Java-based open-source implementation of the AS2 protocol for secure, signed, and encrypted document exchange over HTTP.
+      url: https://github.com/OpenAS2/OpenAs2App
+    - title: phase4 (⭐247)
+      description: Embeddable, lightweight Java library implementing the AS4 messaging protocol, including the Peppol and CEF/eDelivery profiles.
+      url: https://github.com/phax/phase4
+    - title: Smooks (⭐421)
+      description: Extensible Java framework for processing and transforming structured data such as EDI, XML, CSV, and JSON.
+      url: https://github.com/smooks/smooks
+  - title: Business Process Management
+    description: BPM solutions are software tools that help businesses streamline and automate their operational processes to improve efficiency and productivity. These solutions typically provide features such as process modeling, workflow management, task automation, and reporting. They can be used to automate a wide range of processes, from simple tasks like data entry to complex workflows involving multiple departments and stakeholders.
+    links:
+    - title: Appian BPM Suite
+      description: "Low-code BPM platform that empowers both IT and citizen developers to quickly build process- and case-centric applications."
+      url: https://appian.com/platform/complete-automation/business-process-management-bpm.html
+    - title: IBM Business Automation Workflow
+      description: Integrated platform combining workflow automation and BPM to optimize operational processes and decision-making.
+      url: https://www.ibm.com/products/business-automation-workflow
+    - title: Oracle BPM Suite
+      description: Comprehensive solution offering robust process modeling, workflow automation, and real-time analytics to drive operational excellence.
+      url: https://www.oracle.com/middleware/technologies/bpm.html
+    - title: Pega Platform
+      description: Advanced BPM and RPA platform featuring intelligent process automation and workforce analytics to streamline operations.
+      url: https://www.pega.com/products/platform
+    - title: TIBCO BPM Enterprise
+      description: Enterprise BPM solution delivering process automation, documentation, and predictive analytics to enhance performance and decision-making.
+      url: https://www.tibco.com/products/business-process-management
+  - title: Business Rules Engine
+    description: Business Rules Engines and Business Rules Management Systems (BRMS) are software systems that allow organizations to define, manage, and execute business rules. These rules are used to automate decision-making processes, enforce business policies, and ensure regulatory compliance. A BRMS provides a way for organizations to centrally manage their business rules and make changes to them quickly and easily, without requiring changes to the underlying code. It is a valuable tool for businesses that need to be agile and respond quickly to changing market conditions.
+    links:
+    - title: Drools (⭐6.3k)
+      description: Open-source engine that supports advanced Decision Model and Notation (DMN) with Eclipse IDE integration for efficient rule development.
+      url: https://github.com/apache/incubator-kie-drools
+    - title: FICO Blaze Advisor
+      description: Enterprise-grade decision engine that empowers both business and technical users with an intuitive interface for fast rule creation and management.
+      url: https://www.fico.com/en/products/fico-blaze-advisor
+    - title: IBM ODM
+      description: Scalable decision management system that streamlines rule authoring, testing, and updates while ensuring compliance and agility.
+      url: https://www.ibm.com/products/operational-decision-manager
+    - title: NxBRE (⭐134)
+      description: Specialized .NET open-source rule engine offering efficient rule processing tailored for Microsoft environments.
+      url: https://github.com/ddossot/NxBRE
+    - title: OpenL Tablets (⭐214)
+      description: Flexible open-source decision management system that simplifies defining and executing business rules and decision tables.
+      url: https://github.com/openl-tablets/openl-tablets
+    - title: Progress Corticon
+      description: Model-driven BRMS enabling rapid, no-code rule creation that delivers high-performance automated decisions with guaranteed integrity.
+      url: https://www.progress.com/corticon
+    - title: ZEN Engine (⭐2.1k)
+      description: A cross-platform, open-source Business Rules Engine written in Rust that executes JSON Decision Models through interconnected graphs of decision tables, functions, and expressions.
+      url: https://github.com/gorules/zen
+  - title: Change Data Capture
+    description: Change Data Capture (CDC) solutions enable real-time identification and capture of changes made to data in databases, data warehouses, and other data sources. These tools continuously monitor data changes and propagate them to downstream systems, enabling real-time data synchronization, event-driven architectures, and maintaining data consistency across distributed systems. CDC is essential for modern data architectures, microservices, and real-time analytics.
+    links:
+    - title: AWS Database Migration Service
+      description: Managed migration and replication service with CDC support for keeping databases, data warehouses, and data lakes in sync.
+      url: https://aws.amazon.com/dms/
+    - title: Debezium (⭐13k)
+      description: Open-source distributed platform for change data capture that turns your existing databases into event streams for real-time data integration.
+      url: https://github.com/debezium/debezium
+    - title: IBM Data Replication
+      description: Enterprise CDC solution that captures and delivers data changes with minimal impact on source systems and low latency.
+      url: https://www.ibm.com/products/data-replication
+    - title: Maxwell's daemon (⭐4.2k)
+      description: An open-source CDC tool for MySQL that reads database binlogs and streams row-level changes as JSON to systems like Kafka, Kinesis, or other destinations.
+      url: https://github.com/zendesk/maxwell
+    - title: Oracle GoldenGate
+      description: Enterprise-grade real-time data integration and replication solution that provides comprehensive CDC capabilities for heterogeneous databases and cloud platforms.
+      url: https://www.oracle.com/integration/goldengate/
+    - title: PeerDB (⭐3.3k)
+      description: Postgres-first CDC platform for fast, simple replication from PostgreSQL to data warehouses, queues, and storage.
+      url: https://github.com/PeerDB-io/peerdb
+    - title: Qlik Replicate
+      description: Universal data replication software that provides real-time CDC capabilities for modern data architecture and analytics.
+      url: https://www.qlik.com/us/products/qlik-replicate
+    - title: Sequin (⭐2.2k)
+      description: PostgreSQL change data capture platform that streams row-level changes to Kafka, SQS, Redis, NATS, RabbitMQ, HTTP endpoints, and search indexes with exactly-once processing.
+      url: https://github.com/sequinstream/sequin
+    - title: Striim
+      description: Real-time data integration and streaming platform with log-based CDC from databases to cloud analytics targets.
+      url: https://www.striim.com/
+  - title: Data Integration
+    description: ETL (Extract, Transform, Load) and ELT (Extract, Load, Transform) are processes used to integrate and consolidate data from multiple sources. This section covers a range of open source and commercial tools for performing these tasks, including data ingestion, transformation, and loading into data warehouses or other data storage systems.
+    links:
+    - title: Airbyte (⭐22k)
+      description: Flexible, open-source data integration platform that builds ELT pipelines to move data from diverse sources to modern destinations.
+      url: https://github.com/airbytehq/airbyte
+    - title: Apache InLong (⭐1.5k)
+      description: One-stop, full-scenario integration framework for massive data that supports data ingestion, synchronization, and subscription with real-time ETL capabilities.
+      url: https://github.com/apache/inlong
+    - title: Apache NiFi (⭐6.3k)
+      description: Automated data integration tool with a visual interface that seamlessly extracts, transforms, and delivers data across systems.
+      url: https://github.com/apache/nifi
+    - title: Apache SeaTunnel (⭐9.8k)
+      description: High-performance, distributed data integration platform supporting batch and streaming synchronization across hundreds of connectors.
+      url: https://github.com/apache/seatunnel
+    - title: CloverDX
+      description: Enterprise ETL suite (formerly named CloverETL) offering robust data transformation and workflow orchestration for scalable integration.
+      url: https://www.cloverdx.com/
+    - title: Conduit (⭐617)
+      description: Lightweight data integration tool written in Go that streams data between systems using built-in or standalone connectors, with Kafka Connect compatibility.
+      url: https://github.com/ConduitIO/conduit
+    - title: dlt (⭐6.1k)
+      description: Open-source Python library for building data pipelines as code, with schema evolution and incremental loading out of the box.
+      url: https://github.com/dlt-hub/dlt
+    - title: Estuary Flow (⭐998)
+      description: Versatile, scalable platform that provides both real-time and batch data integration for ETL and ELT pipelines.
+      url: https://github.com/estuary/flow
+    - title: Fivetran
+      description: Managed ELT that syncs 700 + sources to data warehouses.
+      url: https://www.fivetran.com/
+    - title: Hevo
+      description: No-code, fully automated data pipeline platform that supports extensive integrations, simplifying complex data workflows.
+      url: https://hevodata.com/
+    - title: IBM DataStage
+      description: Robust platform that cleanses, transforms, and delivers reliable data, empowering businesses with trusted insights.
+      url: https://www.ibm.com/products/datastage
+    - title: Informatica PowerCenter
+      description: Enterprise-class solution that streamlines big data and cloud analytics through comprehensive data integration management.
+      url: https://www.informatica.com/products/data-integration/powercenter.html
+    - title: Meltano (⭐2.6k)
+      description: Declarative, code-first data integration engine that runs Singer taps and targets with version-controlled pipeline configuration.
+      url: https://github.com/meltano/meltano
+    - title: Microsoft SSIS
+      description: Proven data integration solution for building scalable ETL processes within enterprise environments using SQL Server.
+      url: https://docs.microsoft.com/en-us/sql/integration-services/sql-server-integration-services
+    - title: Oracle Data Integrator
+      description: Comprehensive platform that addresses batch loads, real-time processes, and SOA-enabled services for end-to-end data management.
+      url: https://www.oracle.com/middleware/technologies/data-integrator.html
+    - title: Pentaho Data Integration (⭐8.4k)
+      description: Intuitive, visual ETL tool that simplifies data ingestion, blending, and cleansing across multiple sources without heavy coding.
+      url: https://github.com/pentaho/pentaho-kettle
+    - title: SAS Data Management
+      description: Robust solution that transforms, integrates, and secures data to enhance quality and reliability across the enterprise.
+      url: https://www.sas.com/en_us/software/data-management.html
+    - title: Singer (⭐1.3k)
+      description: Open-source standard for writing scripts that move data, defining a JSON-based protocol between extraction "taps" and loading "targets".
+      url: https://github.com/singer-io/getting-started
+    - title: Sling (⭐929)
+      description: Fast ELT command-line tool and Go library for moving data between databases, files, and cloud storage across a wide set of connectors.
+      url: https://github.com/slingdata-io/sling-cli
+    - title: Stitch
+      description: Developer-friendly SaaS ETL service that effortlessly extracts data from numerous sources into data warehouses for streamlined analytics.
+      url: https://www.stitchdata.com/
+    - title: Talend Data Integration
+      description: Versatile platform that unifies disparate data sources into actionable insights to empower informed business decisions.
+      url: https://www.talend.com/products/integrate-data/
+  - title: Data Mapping Solution
+    description: Data Mapping tools are used to define and transform data between different systems, applications, and formats. These tools allow for the mapping of data from source to target, allowing for data transformation and integration. This section covers different data mapping solutions that can be used to facilitate data mapping and transformation processes for different use cases.
+    links:
+    - title: Altova MapForce
+      description: Graphical data mapping solution that enables any-to-any conversion, reducing complexity and accelerating integration projects.
+      url: https://www.altova.com/mapforce
+    - title: AtlasMap (⭐214)
+      description: Interactive web-based tool that simplifies mapping across Java, XML, CSV, and JSON data sources with an intuitive interface.
+      url: https://github.com/atlasmap/atlasmap
+    - title: DataSonnet (⭐37)
+      description: A template-based data transformation library built on Jsonnet, tailored for system integration.
+      url: https://github.com/datasonnet/datasonnet-mapper
+    - title: JOLT (⭐1.6k)
+      description: Java-based JSON transformation library that uses a specification-driven approach for effortless JSON-to-JSON conversions.
+      url: https://github.com/bazaarvoice/jolt
+    - title: JSLT (⭐701)
+      description: Powerful JSON query and transformation language inspired by jq and XPath, designed for rapid and flexible data manipulation.
+      url: https://github.com/schibsted/jslt
+    - title: JSONata (⭐2.7k)
+      description: Lightweight query and transformation language for JSON data.
+      url: https://github.com/jsonata-js/jsonata
+    - title: Kaoto (⭐136)
+      description: Visual data mapper for Apache Camel with a drag-and-drop interface supporting XML, JSON, CSV, and XSLT transformations. Successor to AtlasMap.
+      url: https://github.com/KaotoIO/kaoto
+  - title: Enterprise Service Bus
+    description: Enterprise Service Bus (ESB) solutions facilitate the integration of disparate systems and applications by providing a communication layer that allows them to exchange information. ESBs offer a range of capabilities such as message routing, transformation, protocol conversion, and data mediation. They typically support various messaging patterns and communication protocols and provide a centralized platform for managing and monitoring message traffic.
+    links:
+    - title: Anypoint Platform
+      description: Comprehensive integration solution that leverages robust ESB capabilities to connect and orchestrate disparate systems.
+      url: https://www.mulesoft.com/platform/enterprise-integration
+    - title: CData Arc
+      description: Integration platform (formerly ArcESB) that synchronizes data across applications, streamlines partner connectivity, and automates EDI and MFT workflows.
+      url: https://www.cdata.com/arc/
+    - title: IBM App Connect
+      description: Robust integration solution that connects diverse applications and protocols, ensuring seamless data flow across the enterprise.
+      url: https://www.ibm.com/cloud/app-connect
+    - title: IBM webMethods Integration
+      description: Comprehensive platform that accelerates application integration and simplifies connectivity across heterogeneous systems.
+      url: https://www.ibm.com/products/webmethods-integration
+    - title: NServiceBus (⭐2.1k)
+      description: Developer-friendly, .NET-based service bus that simplifies messaging and orchestrates service integration efficiently.
+      url: https://github.com/Particular/NServiceBus
+    - title: Oracle Service Bus
+      description: Powerful ESB solution that virtualizes and manages service interactions to reduce integration complexity.
+      url: https://www.oracle.com/middleware/technologies/service-bus.html
+    - title: Oracle SOA Suite
+      description: Comprehensive SOA platform that orchestrates services into composite applications, driving efficient business process integration.
+      url: https://www.oracle.com/middleware/technologies/soasuite.html
+    - title: Red Hat build of Apache Camel
+      description: Red Hat's supported distribution of Apache Camel (successor to Red Hat Fuse) for building cloud-native integrations.
+      url: https://developers.redhat.com/products/redhat-build-of-apache-camel/overview
+    - title: TIBCO BusinessWorks
+      description: Enterprise-grade integration platform implementing proven hybrid integration patterns for reliable data exchange.
+      url: https://www.tibco.com/products/tibco-businessworks
+    - title: UltraESB
+      description: High-performance ESB engineered for extreme throughput with zero-copy proxying and non-blocking IO techniques.
+      url: https://www.adroitlogic.com/products/ultraesb/
+    - title: "WSO2 Integrator: MI (⭐292)"
+      description: The configuration-driven integration runtime of the WSO2 Integrator platform, supporting enterprise integration patterns in centralised and containerised deployments.
+      url: https://github.com/wso2/product-integrator-mi
+  - title: Integration Frameworks
+    description: The Integration frameworks section includes software tools and libraries that help developers implement and manage integration patterns in their applications. These frameworks are based on well-established Enterprise Integration Patterns (EIPs), which provide a standard vocabulary and architecture for designing and implementing integration solutions. The frameworks in this section can help simplify the process of integrating different systems, applications, and data sources by providing pre-built connectors, message routing, and transformation capabilities.
+    links:
+    - title: Apache Camel (⭐6.4k)
+      description: Integration framework with 300+ connectors for databases, messaging, APIs, cloud services, and enterprise systems. Supports both Spring Boot and Quarkus runtimes, and includes AI agent interoperability via the A2A and MCP protocols.
+      url: https://github.com/apache/camel
+    - title: Ballerina (⭐3.8k)
+      description: Innovative programming language designed for effortless creation and integration of network services and APIs.
+      url: https://github.com/ballerina-platform/ballerina-lang
+    - title: Frank!Framework (⭐168)
+      description: Low-code Java messaging framework that simplifies system connectivity and data integration through configurable XML setups.
+      url: https://github.com/frankframework/frankframework
+    - title: MassTransit (⭐7.8k)
+      description: Distributed application framework for .NET that provides a consistent messaging abstraction on top of transports such as RabbitMQ, Azure Service Bus, and Amazon SQS.
+      url: https://github.com/MassTransit/MassTransit
+    - title: Spring Cloud Stream (⭐1k)
+      description: Framework for building event-driven microservices connected to shared messaging systems through binder abstractions for Kafka, RabbitMQ, and more.
+      url: https://github.com/spring-cloud/spring-cloud-stream
+    - title: Spring Integration (⭐1.6k)
+      description: Extension of the Spring ecosystem that provides out-of-the-box integration capabilities using proven Enterprise Integration Patterns.
+      url: https://github.com/spring-projects/spring-integration
+    - title: Wolverine (⭐2.4k)
+      description: Low-ceremony messaging and command-bus framework for .NET with built-in durable messaging and transports like RabbitMQ and Kafka.
+      url: https://github.com/JasperFx/wolverine
+  - title: Integration Platform as a Service
+    description: Integration Platform as a Service (iPaaS) is a cloud-based platform that enables businesses to integrate different systems, applications, and data sources with ease. It provides a unified platform for managing data flows between various systems, simplifying the process of integrating different systems and automating workflows. iPaaS tools typically provide a visual interface for designing, deploying, and managing integrations, as well as pre-built connectors and APIs for integrating with popular systems and services.
+    links:
+    - title: Anypoint Platform
+      description: Combines API management and integration into one platform, enabling seamless connectivity across diverse applications.
+      url: https://www.mulesoft.com/platform/saas/cloudhub-ipaas-cloud-based-integration
+    - title: Azure Logic Apps
+      description: Microsoft's iPaaS for building automated workflows with hundreds of prebuilt connectors for cloud and on-premises systems.
+      url: https://azure.microsoft.com/en-us/products/logic-apps
+    - title: Boomi Enterprise Platform
+      description: Cloud-native, intelligent platform that connects systems effortlessly while automating integration processes.
+      url: https://boomi.com/platform
+    - title: Camel K (⭐938)
+      description: Lightweight Kubernetes-native integration platform built on Apache Camel that runs integration routes directly on Kubernetes and OpenShift as cloud-native serverless services.
+      url: https://github.com/apache/camel-k
+    - title: Celigo Integration Platform
+      description: User-friendly iPaaS with prebuilt templates for rapid SaaS-to-SaaS integrations and intuitive drag-and-drop design.
+      url: https://www.celigo.com/platform/
+    - title: Jitterbit Harmony
+      description: Comprehensive integration solution offering prebuilt workflows and automation templates to accelerate business processes.
+      url: https://www.jitterbit.com/platform/ipaas
+    - title: IBM Cloud Integration
+      description: Next-generation platform leveraging AI to streamline integration, increase scalability, and speed up deployment.
+      url: https://www.ibm.com/cloud/integration
+    - title: IBM webMethods
+      description: All-in-one integration platform that unifies applications, simplifies processes, and boosts overall efficiency.
+      url: https://www.ibm.com/products/webmethods
+    - title: Informatica Intelligent Cloud Services
+      description: Suite of cloud data management tools that accelerates productivity and simplifies application and data integration.
+      url: https://www.informatica.com/products/cloud-integration.html
+    - title: Oracle Integration Cloud Service
+      description: Robust platform with prebuilt connectivity for both SaaS and on-premises apps, streamlining integration processes.
+      url: https://www.oracle.com/integration/application-integration/
+    - title: SAP Integration Suite
+      description: Cloud-native solution offering prebuilt adapters, API management, and event brokering for end-to-end connectivity.
+      url: https://www.sap.com/products/technology-platform/integration-suite.html
+    - title: SnapLogic Intelligent Integration Platform
+      description: AI-driven platform that connects applications and data rapidly, ensuring efficient and scalable integrations.
+      url: https://www.snaplogic.com/products/intelligent-integration-platform
+    - title: TIBCO Cloud Integration
+      description: Flexible, API-led and event-driven platform that empowers you to integrate virtually any system quickly.
+      url: https://docs.tibco.com/products/tibco-cloud-integration-ipaas
+    - title: Tray.ai
+      description: Low-code automation platform with a drag-and-drop interface, making it simple to build scalable integrations and workflows.
+      url: https://tray.ai/
+    - title: Workato
+      description: Unified integration and workflow automation solution that simplifies complex processes and enhances operational efficiency.
+      url: https://www.workato.com/
+  - title: Managed File Transfer
+    description: Managed File Transfer (MFT) solutions provide secure and reliable file transfer capabilities that help organizations meet regulatory compliance requirements, improve operational efficiency, and reduce the risk of data breaches. MFT software typically includes features such as encryption, digital signatures, user access controls, and detailed audit logs to ensure that data is transmitted securely and can be tracked throughout the transfer process.
+    links:
+    - title: Axway Managed File Transfer
+      description: Robust platform offering advanced security and efficient, reliable data transfer across enterprise systems.
+      url: https://www.axway.com/en/products/managed-file-transfer
+    - title: CData Arc MFT
+      description: Enterprise-grade MFT solution (formerly ArcESB) with an intuitive interface and powerful automation for streamlined file exchanges.
+      url: https://www.cdata.com/arc/mft/
+    - title: GlobalSCAPE EFT
+      description: Hardened file transfer server that ensures end-to-end encryption, automation, and compliance for mission-critical data.
+      url: https://www.globalscape.com/eft
+    - title: GoAnywhere MFT
+      description: Comprehensive solution delivering centralized, secure file transfers with automation and complete audit logging.
+      url: https://www.goanywhere.com/products/goanywhere-mft
+    - title: IBM Sterling Secure File Transfer
+      description: Scalable and high-performance MFT platform designed for secure, fast, and reliable file exchange.
+      url: https://www.ibm.com/products/secure-file-transfer
+    - title: IBM webMethods MFT
+      description: Integrated managed file transfer solution that supports flexible deployment across hybrid environments.
+      url: https://www.ibm.com/products/webmethods-mft
+    - title: JSCAPE MFT Server
+      description: Secure, protocol-agnostic platform with automation and compliance.
+      url: https://www.jscape.com/products/file-transfer-servers/jscape-mft-server
+    - title: Oracle Managed File Transfer
+      description: Comprehensive platform that simplifies secure file exchange and management for enterprise operations.
+      url: https://www.oracle.com/middleware/technologies/mft/managed-file-transfer.html
+    - title: Progress MOVEit
+      description: Secure, automated file transfer solution with guaranteed delivery, encryption, and compliance tools for regulated industries.
+      url: https://www.progress.com/moveit
+    - title: TIBCO Managed File Transfer
+      description: Centralized MFT platform with robust automation and security features designed to support diverse file transfer scenarios.
+      url: https://www.tibco.com/products/tibco-managed-file-transfer
+    - title: Titan MFT Server
+      description: Enterprise-level MFT server offering high availability, failover capabilities, and efficient large-scale file automation.
+      url: https://southrivertech.com/titan-mft-server
+  - title: Master Data Management
+    description: Master Data Management (MDM) solutions help organizations create a single, authoritative source of accurate and consistent data across different systems, applications, and departments. These tools provide capabilities for data profiling, cleansing, enrichment, and governance, enabling organizations to improve data quality, reduce errors, and increase operational efficiency.
+    links:
+    - title: IBM InfoSphere Master Data Management
+      description: Comprehensive platform that centralizes data governance, ensuring consistency and accuracy across your enterprise.
+      url: https://www.ibm.com/products/ibm-infosphere-master-data-management
+    - title: Informatica Multidomain MDM
+      description: Integrated solution for managing and governing master data across all domains, enhancing overall data quality.
+      url: https://www.informatica.com/products/master-data-management/multidomain-mdm.html
+    - title: Oracle Enterprise Data Management
+      description: Robust tool that centralizes master data to support faster, more effective decision-making and operational agility.
+      url: https://www.oracle.com/performance-management/enterprise-data-management/
+    - title: Reltio
+      description: Cloud-native, multi-domain MDM platform combining data quality, governance, and real-time analytics for a 360° view.
+      url: https://www.reltio.com/products/multidomain-mdm
+    - title: SAP Master Data Governance
+      description: Centralized solution that consolidates and governs master data to ensure consistency and high quality.
+      url: https://www.sap.com/products/master-data-governance.html
+    - title: SAS MDM
+      description: Unified platform that integrates data from diverse sources into accurate master records for improved efficiency.
+      url: https://support.sas.com/en/software/mdm-support.html
+    - title: Stibo MDM
+      description: Proven multi-domain MDM solution focusing on data transparency and governance to provide a single source of truth.
+      url: https://www.stibosystems.com/platform
+    - title: Teradata MDM
+      description: Establishes a consistent analytical foundation by maintaining accurate reference data for enhanced ROI.
+      url: https://www.teradata.co.uk/Products/Applications/Master-Data-Management
+    - title: TIBCO EBX
+      description: Comprehensive platform for governing and managing shared data assets, ensuring consistency and enabling smarter decisions.
+      url: https://www.tibco.com/products/ebx
+  - title: Message Broker
+    description: Message brokers are a type of middleware that allows communication between different applications or systems by facilitating the exchange of messages. They can handle different messaging patterns, such as point-to-point, publish-subscribe, and request-reply, and provide features such as message transformation, routing, and filtering.
+    links:
+    - title: Apache ActiveMQ (⭐2.4k)
+      description: Open-source broker that implements JMS, enabling seamless conversion between synchronous and asynchronous messaging.
+      url: https://github.com/apache/activemq
+    - title: Apache ActiveMQ Artemis (⭐1k)
+      description: A multi-protocol message broker, supporting various industry standard protocols such as AMQP 1.0, MQTT 3.1.1, MQTT 5, and STOMP.
+      url: https://github.com/apache/activemq-artemis
+    - title: Apache EventMesh (⭐1.7k)
+      description: A dynamic event-driven application runtime that acts as a serverless event middleware for decoupling applications and backend brokers.
+      url: https://github.com/apache/eventmesh
+    - title: Apache Iggy (⭐5.3k)
+      description: Persistent message streaming platform written in Rust, supporting QUIC, TCP, and HTTP transports with high throughput and low latency.
+      url: https://github.com/apache/iggy
+    - title: Apache Kafka (⭐34k)
+      description: Distributed, high-throughput system designed for real-time data streaming and fault-tolerant processing.
+      url: https://github.com/apache/kafka
+    - title: Apache Pulsar (⭐15k)
+      description: Versatile pub/sub and streaming platform offering scalable, low-latency messaging for modern applications.
+      url: https://github.com/apache/pulsar
+    - title: Apache Qpid (⭐71)
+      description: AMQP-compliant messaging tool with multi-language support for enterprise-grade message delivery.
+      url: https://github.com/apache/qpid-broker-j
+    - title: Apache RocketMQ (⭐22k)
+      description: High-performance distributed messaging platform engineered for low latency and high throughput.
+      url: https://github.com/apache/rocketmq
+    - title: AutoMQ (⭐10k)
+      description: Stateless, Kafka-compatible broker that runs on S3-class object storage for elastic scaling and reduced cost.
+      url: https://github.com/AutoMQ/automq
+    - title: BlazingMQ (⭐3.2k)
+      description: Distributed message queuing system focused on efficiency and reliability for modern workflow needs.
+      url: https://github.com/bloomberg/blazingmq
+    - title: Centrifugo (⭐11k)
+      description: Scalable real-time messaging server that minimizes delay in delivering events to online users.
+      url: https://github.com/centrifugal/centrifugo
+    - title: Eclipse Mosquitto (⭐11k)
+      description: Lightweight MQTT broker optimized for low-power devices with robust encryption and authentication.
+      url: https://github.com/eclipse-mosquitto/mosquitto
+    - title: ElasticMQ (⭐2.9k)
+      description: In-memory message queue with an Amazon SQS-compatible interface, offering stand-alone or embedded deployment with optional UI and queue persistence.
+      url: https://github.com/softwaremill/elasticmq
+    - title: EMQX (⭐16k)
+      description: High-performance MQTT broker built for IoT and industrial applications, ensuring scalable message delivery.
+      url: https://github.com/emqx/emqx
+    - title: HiveMQ (⭐1.2k)
+      description: MQTT broker built for reliable IoT messaging at scale, with an open-source community edition and a rich extension system.
+      url: https://github.com/hivemq/hivemq-community-edition
+    - title: IBM MQ
+      description: Enterprise-grade messaging solution providing robust features, high availability, and multi-protocol support.
+      url: https://www.ibm.com/products/mq
+    - title: KubeMQ
+      description: Kubernetes-native message broker and queue system designed for scalability, high availability, and seamless cloud integration.
+      url: https://kubemq.io/
+    - title: LavinMQ (⭐1k)
+      description: High-performance message queue server implementing AMQP 0-9-1 and MQTT protocols, built with Crystal for exceptional throughput and minimal resource usage.
+      url: https://github.com/cloudamqp/lavinmq
+    - title: Magistrala (⭐2.6k)
+      description: Distributed, event-driven infrastructure for messaging supporting multiple protocols (HTTP, MQTT, WebSocket, CoAP) with strong security and IoT capabilities.
+      url: https://github.com/absmach/magistrala
+    - title: NATS (⭐21k)
+      description: Lightweight, high-performance messaging system ideal for microservices and cloud-native architectures.
+      url: https://github.com/nats-io/nats-server
+    - title: NSQ (⭐25k)
+      description: Realtime distributed messaging platform designed to operate at scale, handling billions of messages per day with decentralized topology.
+      url: https://github.com/nsqio/nsq
+    - title: Oracle AQ
+      description: Integrated messaging solution within Oracle databases, offering reliable and efficient message delivery.
+      url: https://www.oracle.com/database/technologies/advanced-queuing.html
+    - title: RabbitMQ (⭐13k)
+      description: Popular open-source broker implementing AMQP, known for reliability, clustering, and ease-of-use.
+      url: https://github.com/rabbitmq/rabbitmq-server
+    - title: Red Hat AMQ
+      description: Enterprise messaging platform based on open-source technologies, offering scalable and reliable message delivery.
+      url: https://www.redhat.com/en/technologies/jboss-middleware/amq
+    - title: Redpanda (⭐12k)
+      description: Kafka-compatible streaming platform that eliminates Zookeeper, delivering high performance and low latency.
+      url: https://github.com/redpanda-data/redpanda
+    - title: RMQ (⭐1.6k)
+      description: Redis-backed message queue written in Go, providing flexible queue management, batch consumers, and efficient delivery patterns.
+      url: https://github.com/wellle/rmq
+    - title: TIBCO Enterprise Message Service
+      description: Standards-based JMS implementation that enables efficient and robust exchange of messages between applications.
+      url: https://www.tibco.com/products/tibco-enterprise-message-service
+    - title: VerneMQ (⭐3.6k)
+      description: High-performance distributed MQTT broker designed for scalable and efficient message delivery in modern environments.
+      url: https://github.com/vernemq/vernemq
+    - title: ZeroMQ (⭐11k)
+      description: High-performance asynchronous messaging library providing broker-less, socket-based messaging patterns for distributed applications.
+      url: https://github.com/zeromq/libzmq
+  - title: Messaging as a Service
+    description: Cloud Messaging as a Service (MaaS) refers to cloud-based messaging platforms that enable reliable, secure, and scalable communication between distributed applications and services. These platforms provide various messaging patterns such as publish-subscribe, request-reply, and streaming. They also offer features such as message routing, filtering, transformation, and persistence, and support various protocols and APIs for integration with different systems.
+    links:
+    - title: Amazon MQ
+      description: Fully managed message broker supporting Apache ActiveMQ and RabbitMQ, ensuring reliable and secure messaging.
+      url: https://aws.amazon.com/amazon-mq
+    - title: Amazon MSK
+      description: Managed Apache Kafka service that simplifies cluster setup, scaling, and real-time data streaming.
+      url: https://aws.amazon.com/msk
+    - title: Amazon SQS
+      description: Reliable, fully managed queuing service to decouple microservices and scale distributed applications seamlessly.
+      url: https://aws.amazon.com/sqs
+    - title: Amazon SNS
+      description: Managed pub/sub messaging service that flexibly notifies subscribers and supports various delivery protocols.
+      url: https://aws.amazon.com/sns
+    - title: Alibaba Cloud Message Queue for Apache Kafka
+      description: High-throughput Kafka service with seamless Alibaba Cloud integration for real-time data processing.
+      url: https://www.alibabacloud.com/product/kafka
+    - title: Alibaba Cloud Message Queue for RabbitMQ
+      description: Scalable RabbitMQ solution offering low latency and high throughput for distributed messaging.
+      url: https://www.alibabacloud.com/product/rabbitmq
+    - title: Alibaba Cloud Message Service
+      description: Distributed messaging service that ensures reliable data transfer between decoupled systems.
+      url: https://www.alibabacloud.com/product/message-service
+    - title: AlibabaMQ for Apache RocketMQ
+      description: Robust message queue service supporting asynchronous communication with high availability and durability.
+      url: https://www.alibabacloud.com/product/mq
+    - title: Anypoint MQ
+      description: Enterprise-class messaging service integrated with Anypoint Platform for flexible and reliable message orchestration.
+      url: https://www.mulesoft.com/platform/anypoint-mq-message-queue
+    - title: Azure Event Hubs
+      description: A high-throughput, fully managed event-ingestion (publish-subscribe) service, supports the Kafka protocol natively.
+      url: https://azure.microsoft.com/en-us/products/event-hubs/
+    - title: Azure Service Bus
+      description: Cloud messaging solution that supports multiple patterns and protocols for robust enterprise integration.
+      url: https://azure.microsoft.com/en-us/services/service-bus/
+    - title: CloudAMQP
+      description: Managed RabbitMQ service featuring an intuitive web console, advanced analytics, and seamless scalability.
+      url: https://www.cloudamqp.com/
+    - title: Confluent Cloud
+      description: Fully managed Kafka service offering enterprise features like schema registry, connectors, and governance.
+      url: https://www.confluent.io/confluent-cloud/
+    - title: Google Cloud Managed Service for Apache Kafka
+      description: Simplifies Kafka deployment and management on Google Cloud for real-time streaming applications.
+      url: https://cloud.google.com/products/managed-service-for-apache-kafka
+    - title: Google Cloud Pub/Sub
+      description: High-throughput messaging service that supports event-driven architectures with flexible delivery models.
+      url: https://cloud.google.com/pubsub
+    - title: Huawei Cloud Distributed Message Service
+      description: Fully managed messaging service that ensures secure, scalable, and reliable communication between applications.
+      url: https://www.huaweicloud.com/intl/en-us/product/dms.html
+    - title: Huawei Cloud Distributed Message Service for Kafka
+      description: Managed Kafka solution that simplifies scaling and management while delivering high performance and security.
+      url: https://www.huaweicloud.com/intl/en-us/product/dmskafka.html
+    - title: IBM MQ on Cloud
+      description: Enterprise messaging service that offers secure, reliable data transfer across applications in a cloud environment.
+      url: https://www.ibm.com/cloud/mq
+    - title: IronMQ
+      description: Elastic, cloud-native message queue designed for scalable and reliable processing of high-volume messages.
+      url: https://www.iron.io/mq
+    - title: Oracle Cloud Streaming
+      description: Serverless, real-time event streaming platform with Apache Kafka compatibility for efficient data processing.
+      url: https://www.oracle.com/cloud/streaming/
+    - title: Solace PubSub+ Cloud
+      description: Integrated event streaming platform providing full visibility and control over your data pipelines.
+      url: https://solace.com/products/platform/cloud/
+    - title: Yandex Message Queue
+      description: Cloud messaging service compatible with Amazon SQS API for easy integration with existing systems.
+      url: https://cloud.yandex.com/en/services/message-queue
+    - title: Yandex Managed Service for Apache Kafka
+      description: Fully managed Kafka service with automated scaling, monitoring, and maintenance for hassle-free streaming.
+      url: https://cloud.yandex.com/en/services/managed-kafka
+  - title: Robotic Process Automation
+    description: Robotic Process Automation (RPA) solutions are software tools that automate repetitive, rule-based tasks within business processes. RPA bots can perform tasks such as data entry, data extraction, and data processing with accuracy and speed, freeing up human workers to focus on more complex tasks.
+    links:
+    - title: Automation Anywhere
+      description: Intelligent automation ecosystem that streamlines business processes and reduces errors through advanced RPA capabilities.
+      url: https://www.automationanywhere.com/
+    - title: Blue Prism
+      description: No-code platform delivering robust, scalable automation to minimize manual tasks and boost productivity.
+      url: https://www.blueprism.com/products/intelligent-rpa-automation/
+    - title: OpenRPA (⭐3.1k)
+      description: Enterprise-grade, open-source robotic process automation suite.
+      url: https://github.com/open-rpa/openrpa
+    - title: Robot Framework (⭐12k)
+      description: An open-source automation framework with human-friendly keyword syntax that enables both technical and non-technical users to create test scripts and automate business processes cost-effectively, supporting web, API, mobile, and database automation through extensive libraries and integrations.
+      url: https://github.com/robotframework/robotframework
+    - title: TagUI (⭐6.3k)
+      description: An open-source RPA tool that democratizes automation through natural language scripting in 20+ human languages, enabling non-programmers to automate web, desktop, and data tasks while integrating AI/ML capabilities via Python and R for intelligent process automation.
+      url: https://github.com/aisingapore/TagUI
+    - title: Tungsten RPA
+      description: AI-powered, no-code automation solution that enhances accuracy, efficiency, and compliance across workflows.
+      url: https://www.tungstenautomation.com/products/rpa
+    - title: UiPath
+      description: Comprehensive RPA platform that automates routine tasks, enabling scalable digital transformation across enterprises.
+      url: https://www.uipath.com/product
+    - title: WorkFusion
+      description: Enterprise automation solution that combines RPA with intelligent automation to streamline complex workflows.
+      url: https://www.workfusion.com/platform/
+  - title: Schema Registry
+    description: Schema registries provide a central repository for managing and validating schemas for message and event data (such as Avro, JSON Schema, and Protobuf). They enforce compatibility rules as schemas evolve, enabling producers and consumers to exchange data safely in event-driven architectures.
+    links:
+    - title: Apicurio Registry (⭐967)
+      description: Open-source registry for API designs and schemas, supporting Avro, Protobuf, JSON Schema, OpenAPI, and AsyncAPI artifacts with configurable compatibility rules.
+      url: https://github.com/Apicurio/apicurio-registry
+    - title: AWS Glue Schema Registry
+      description: Managed registry to validate and control the evolution of streaming data schemas, integrated with MSK, Kinesis, and Flink.
+      url: https://docs.aws.amazon.com/glue/latest/dg/schema-registry.html
+    - title: Azure Schema Registry
+      description: Schema registry hosted in Azure Event Hubs that centralizes schema management and governance for event-driven applications.
+      url: https://learn.microsoft.com/en-us/azure/event-hubs/schema-registry-overview
+    - title: Confluent Schema Registry (⭐2.4k)
+      description: Widely used registry for Kafka, providing a RESTful interface and compatibility checks for Avro, JSON Schema, and Protobuf schemas.
+      url: https://github.com/confluentinc/schema-registry
+    - title: Karapace (⭐642)
+      description: Open-source, drop-in replacement for Confluent Schema Registry and the Kafka REST API.
+      url: https://github.com/Aiven-Open/karapace
+  - title: Self-Service Integration
+    description: Self-service and citizen integrator tools are designed to enable non-technical users to build integrations without the need for extensive programming knowledge. These tools typically feature drag-and-drop interfaces and pre-built connectors for popular applications and services.
+    links:
+    - title: Activepieces (⭐25k)
+      description: Open-source, self-hostable automation platform with a no-code visual builder and hundreds of connectors ("pieces"), positioned as a Zapier alternative.
+      url: https://github.com/activepieces/activepieces
+    - title: Automatisch (⭐14k)
+      description: Open-source business automation tool that connects popular services without sharing your data with third parties.
+      url: https://github.com/automatisch/automatisch
+    - title: Huginn (⭐50k)
+      description: Self-hosted system for building agents that monitor services and act on your behalf, like a hackable version of IFTTT.
+      url: https://github.com/huginn/huginn
+    - title: IFTTT
+      description: Easy-to-use platform that connects web services with simple conditional statements, empowering custom workflow creation.
+      url: https://ifttt.com/
+    - title: Make (Integromat)
+      description: Low-code automation tool with a visual interface, advanced data transformation, and modular workflow execution.
+      url: https://www.make.com
+    - title: Microsoft Power Automate
+      description: Cloud-based service with an intuitive interface for creating automated workflows that seamlessly integrate diverse apps.
+      url: https://powerautomate.microsoft.com
+    - title: n8n (⭐212k)
+      description: Open-source workflow automation tool with 400+ connectors, giving you full control over your data and integrations.
+      url: https://github.com/n8n-io/n8n
+    - title: Node-RED (⭐23k)
+      description: Low-code, flow-based programming tool for wiring together hardware devices, APIs, and online services through a browser-based visual editor.
+      url: https://github.com/node-red/node-red
+    - title: Pipedream (⭐11k)
+      description: Developer-centric integration platform that combines thousands of prebuilt triggers and actions with code-level control in Node.js, Python, Go, and Bash.
+      url: https://github.com/PipedreamHQ/pipedream
+    - title: Zapier
+      description: Intuitive platform that connects hundreds of web services to create efficient, code-free automations.
+      url: https://zapier.com/
+  - title: Stream Processing
+    description: Stream processing frameworks and engines transform, enrich, join, and aggregate continuous streams of events in real time. They complement message brokers by adding stateful computation — windowing, exactly-once processing, and event-time semantics — on top of data in motion.
+    links:
+    - title: Apache Beam (⭐8.7k)
+      description: Unified programming model for batch and streaming pipelines, portable across runners such as Flink, Spark, and Google Cloud Dataflow.
+      url: https://github.com/apache/beam
+    - title: Apache Flink (⭐26k)
+      description: Distributed stream processing framework with stateful computations, exactly-once semantics, and event-time processing at scale.
+      url: https://github.com/apache/flink
+    - title: Apache Spark (⭐44k)
+      description: Unified analytics engine whose Structured Streaming API provides scalable, fault-tolerant stream processing on the Spark SQL engine.
+      url: https://github.com/apache/spark
+    - title: Arroyo (⭐5k)
+      description: Rust-native stream processing engine that lets users build real-time pipelines with SQL, designed for serverless operation.
+      url: https://github.com/ArroyoSystems/arroyo
+    - title: Bytewax (⭐2k)
+      description: Python stream processing framework built on Timely Dataflow, combining Python's ecosystem with Rust performance.
+      url: https://github.com/bytewax/bytewax
+    - title: Kafka Streams
+      description: Client library for building streaming applications and microservices directly on top of Apache Kafka.
+      url: https://kafka.apache.org/documentation/streams/
+    - title: ksqlDB (⭐320)
+      description: Database purpose-built for stream processing applications on Kafka, queried with SQL.
+      url: https://github.com/confluentinc/ksql
+    - title: Numaflow (⭐2.8k)
+      description: Kubernetes-native, serverless platform for massively parallel stream and data processing, with exactly-once semantics and language-agnostic user code.
+      url: https://github.com/numaproj/numaflow
+    - title: Redpanda Connect (⭐8.8k)
+      description: Declarative stream processor and connector toolkit (formerly Benthos) for transforming and routing data between systems.
+      url: https://github.com/redpanda-data/connect
+    - title: RisingWave (⭐9.4k)
+      description: Postgres-compatible streaming database for incremental, real-time materialized views over event streams.
+      url: https://github.com/risingwavelabs/risingwave
+  - title: Webhook Infrastructure
+    description: Tools for sending, receiving, and operating webhooks reliably at scale — covering delivery retries, signing and verification, fan-out, event logs, and replay.
+    links:
+    - title: Convoy (⭐2.8k)
+      description: Open-source webhooks gateway for sending and receiving webhooks with retries, rate limiting, and a management dashboard.
+      url: https://github.com/frain-dev/convoy
+    - title: Hookdeck
+      description: Managed event gateway for receiving, queuing, transforming, and replaying webhooks and other event traffic.
+      url: https://hookdeck.com/
+    - title: Svix (⭐3.5k)
+      description: Webhook sending service with an open-source server, handling signing, retries, and endpoint management for webhook providers.
+      url: https://github.com/svix/svix-webhooks
+  - title: Workflow Engine
+    description: Software tools that enable the design, execution, and monitoring of complex workflows or business processes. Workflow engines provide a way to automate and streamline business processes, while orchestration engines help to manage the interactions between different systems or services.
+    links:
+    - title: Activiti (⭐10k)
+      description: Lightweight, Java-centric BPMN engine that efficiently executes business workflows with a focus on simplicity.
+      url: https://github.com/Activiti/Activiti
+    - title: Apache Airflow (⭐47k)
+      description: Platform for programmatically creating, scheduling, and monitoring workflows, ideal for managing complex data pipelines.
+      url: https://github.com/apache/airflow
+    - title: Argo Workflows (⭐17k)
+      description: Container-native workflow engine designed for orchestrating parallel jobs in Kubernetes-based, cloud-native environments.
+      url: https://github.com/argoproj/argo-workflows
+    - title: AWS Step Functions
+      description: Serverless orchestration service for composing AWS services and custom logic into visual state-machine workflows.
+      url: https://aws.amazon.com/step-functions/
+    - title: Azkaban (⭐4.5k)
+      description: Distributed scheduler that simplifies managing job dependencies in large-scale data processing environments.
+      url: https://github.com/azkaban/azkaban
+    - title: Bonita (⭐178)
+      description: Open-source BPMN engine with a designer interface to build and automate complex business processes.
+      url: https://github.com/bonitasoft/bonita-engine
+    - title: Cadence (⭐9.5k)
+      description: Fault-tolerant, stateful platform that reliably orchestrates long-running workflows and complex applications.
+      url: https://github.com/uber/cadence
+    - title: Camunda (⭐4.3k)
+      description: Process orchestration platform built on the horizontally scalable Zeebe engine, with full BPMN and DMN support.
+      url: https://github.com/camunda/camunda
+    - title: Conductor (⭐32k)
+      description: Durable workflow orchestration engine originally built at Netflix, now maintained by the community after the original repository was archived.
+      url: https://github.com/conductor-oss/conductor
+    - title: Dagster (⭐16k)
+      description: Data orchestrator with a declarative, asset-based programming model for building and observing data pipelines.
+      url: https://github.com/dagster-io/dagster
+    - title: Elsa Core (⭐7.9k)
+      description: .NET Core library that integrates seamlessly into any application to execute and manage workflows.
+      url: https://github.com/elsa-workflows/elsa-core
+    - title: Flowable (⭐9.6k)
+      description: Compact, efficient set of open-source engines for automating and scaling enterprise workflows.
+      url: https://github.com/flowable/flowable-engine
+    - title: Google Cloud Workflows
+      description: Serverless orchestration to combine Google Cloud services and HTTP-based APIs into reliable, stateful workflows.
+      url: https://cloud.google.com/workflows
+    - title: Inngest (⭐6k)
+      description: Event-driven durable execution platform that runs reliable step functions inside your existing services.
+      url: https://github.com/inngest/inngest
+    - title: jBPM (⭐1.7k)
+      description: Comprehensive toolkit for automating business processes and decisions with robust workflow management capabilities.
+      url: https://github.com/kiegroup/jbpm
+    - title: Kestra (⭐30k)
+      description: Event-driven declarative orchestrator with workflows defined in YAML and hundreds of plugins for data and infrastructure automation.
+      url: https://github.com/kestra-io/kestra
+    - title: LittleHorse (⭐402)
+      description: High-throughput, low-latency microservice orchestration engine built on Kafka Streams, with SDKs in multiple languages.
+      url: https://github.com/littlehorse-enterprises/littlehorse
+    - title: Prefect (⭐24k)
+      description: Modern, developer-friendly orchestration tool optimized for data pipelines and complex workflows.
+      url: https://github.com/PrefectHQ/prefect
+    - title: Restate (⭐4.7k)
+      description: Durable execution engine for building resilient workflows, event-driven services, and stateful handlers as plain code.
+      url: https://github.com/restatedev/restate
+    - title: StackStorm (⭐6.5k)
+      description: Robust automation engine that combines sensors, triggers, and workflows to orchestrate complex IT processes.
+      url: https://github.com/StackStorm/st2
+    - title: Temporal (⭐24k)
+      description: Open-source workflow-as-code platform designed for building reliable, scalable, and fault-tolerant applications.
+      url: https://github.com/temporalio/temporal
+    - title: Windmill (⭐18k)
+      description: Open-source developer platform that turns scripts in Python, TypeScript, Go, and more into workflows, internal UIs, and scheduled jobs.
+      url: https://github.com/windmill-labs/windmill
+- title: Integration Patterns
+  description: Integration patterns provide standardized solutions for common integration problems within an enterprise. Enterprise Integration Patterns (EIP) provide a common language for describing integration problems and solutions, while Integration Architecture Patterns address high-level concerns of enterprise architects. Service-Oriented Architecture (SOA) patterns provide guidance for designing and implementing service-oriented architectures, ensuring that services are scalable, reusable, and loosely coupled.
+  subcategories:
+  - title: Enterprise Integration Patterns
+    description: Patterns from a book by Gregor Hohpe and Bobby Woolf.
+    links:
+    - title: Aggregator
+      description: How do we combine the results of individual, but related messages so that they can be processed as a whole?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/Aggregator.html
+    - title: Canonical Data Model
+      description: How can you minimize dependencies when integrating applications that use different data formats?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/CanonicalDataModel.html
+    - title: Channel Adapter
+      description: How can you connect an application to the messaging system so that it can send and receive messages?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/ChannelAdapter.html
+    - title: Channel Purger
+      description: How can you keep 'left-over' messages on a channel from disturbing tests or running systems?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/ChannelPurger.html
+    - title: Claim Check
+      description: How can we reduce the data volume of message sent across the system without sacrificing information content?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/StoreInLibrary.html
+    - title: Command Message
+      description: How can messaging be used to invoke a procedure in another application?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/CommandMessage.html
+    - title: Competing Consumers
+      description: How can a messaging client process multiple messages concurrently?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/CompetingConsumers.html
+    - title: Composed Message Processor
+      description: How can you maintain the overall message flow when processing a message consisting of multiple elements, each of which may require different processing?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/DistributionAggregate.html
+    - title: Content Enricher
+      description: How do we communicate with another system if the message originator does not have all the required data items available?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/DataEnricher.html
+    - title: Content Filter
+      description: How do you simplify dealing with a large message, when you are interested only in a few data items?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/ContentFilter.html
+    - title: Content-Based Router
+      description: How do we handle a situation where the implementation of a single logical function (e.g., inventory check) is spread across multiple physical systems?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/ContentBasedRouter.html
+    - title: Control Bus
+      description: How can we effectively administer a messaging system that is distributed across multiple platforms and a wide geographic area?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/ControlBus.html
+    - title: Correlation Identifier
+      description: How does a requestor that has received a reply know which request this is the reply for?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/CorrelationIdentifier.html
+    - title: Datatype Channel
+      description: How can the application send a data item such that the receiver will know how to process it?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/DatatypeChannel.html
+    - title: Dead Letter Channel
+      description: What will the messaging system do with a message it cannot deliver?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/DeadLetterChannel.html
+    - title: Detour
+      description: How can you route a message through intermediate steps to perform validation, testing or debugging functions?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/Detour.html
+    - title: Document Message
+      description: How can messaging be used to transfer data between applications?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/DocumentMessage.html
+    - title: Durable Subscriber
+      description: How can a subscriber avoid missing messages while it is not listening for them?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/DurableSubscription.html
+    - title: Dynamic Router
+      description: How can you avoid the dependency of the router on all possible destinations while maintaining its efficiency?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/DynamicRouter.html
+    - title: Envelope Wrapper
+      description: How can existing systems participate in a messaging exchange that places specific requirements on the message format, such as message header fields or encryption?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/EnvelopeWrapper.html
+    - title: Event Message
+      description: How can messaging be used to transmit events from one application to another?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/EventMessage.html
+    - title: Event-Driven Consumer
+      description: How can an application automatically consume messages as they become available?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/EventDrivenConsumer.html
+    - title: Format Indicator
+      description: How can a message`s data format be designed to allow for possible future changes?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/FormatIndicator.html
+    - title: Guaranteed Delivery
+      description: How can the sender make sure that a message will be delivered, even if the messaging system fails?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/GuaranteedMessaging.html
+    - title: Idempotent Receiver
+      description: How can a message receiver deal with duplicate messages?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/IdempotentReceiver.html
+    - title: Invalid Message Channel
+      description: How can a messaging receiver gracefully handle receiving a message that makes no sense?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/InvalidMessageChannel.html
+    - title: Message
+      description: How can two applications connected by a message channel exchange a piece of information?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/Message.html
+    - title: Message Dispatcher
+      description: How can multiple consumers on a single channel coordinate their message processing?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageDispatcher.html
+    - title: Message Expiration
+      description: How can a sender indicate when a message should be considered stale and thus shouldn`t be processed?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageExpiration.html
+    - title: Message Translator
+      description: How can systems using different data formats communicate with each other using messaging?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageTranslator.html
+    - title: Message Broker
+      description: How can you decouple the destination of a message from the sender and maintain central control over the flow of messages?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageBroker.html
+    - title: Message Bus
+      description: What is an architecture that enables separate applications to work together, but in a decoupled fashion such that applications can be easily added or removed without affecting the others?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageBus.html
+    - title: Message Channel
+      description: How does one application communicate with another using messaging?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageChannel.html
+    - title: Message Endpoint
+      description: How does an application connect to a messaging channel to send and receive messages?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageEndpoint.html
+    - title: Message Filter
+      description: How can a component avoid receiving uninteresting messages?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/Filter.html
+    - title: Message History
+      description: How can we effectively analyze and debug the flow of messages in a loosely coupled system?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageHistory.html
+    - title: Message Router
+      description: How can you decouple individual processing steps so that messages can be passed to different filters depending on a set of conditions?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageRouter.html
+    - title: Message Sequence
+      description: How can messaging transmit an arbitrarily large amount of data?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageSequence.html
+    - title: Message Store
+      description: How can we report against message information without disturbing the loosely coupled and transient nature of a messaging system?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageStore.html
+    - title: Messaging Bridge
+      description: How can multiple messaging systems be connected so that messages available on one are also available on the others?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessagingBridge.html
+    - title: Messaging Gateway
+      description: How do you encapsulate access to the messaging system from the rest of the application?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessagingGateway.html
+    - title: Messaging Mapper
+      description: How do you move data between domain objects and the messaging infrastructure while keeping the two independent of each other?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessagingMapper.html
+    - title: Normalizer
+      description: How do you process messages that are semantically equivalent, but arrive in a different format?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/Normalizer.html
+    - title: Pipes and Filters
+      description: How can we perform complex processing on a message while maintaining independence and flexibility?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/PipesAndFilters.html
+    - title: Point-to-Point Channel
+      description: How can the caller be sure that exactly one receiver will receive the document or perform the call?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/PointToPointChannel.html
+    - title: Polling Consumer
+      description: How can an application consume a message when the application is ready?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/PollingConsumer.html
+    - title: Process Manager
+      description: How do we route a message through multiple processing steps when the required steps may not be known at design-time and may not be sequential?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/ProcessManager.html
+    - title: Publish-Subscribe Channel
+      description: How can the sender broadcast an event to all interested receivers?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/PublishSubscribeChannel.html
+    - title: Recipient List
+      description: How do we route a message to a list of dynamically specified recipients?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/RecipientList.html
+    - title: Request-Reply
+      description: When an application sends a message, how can it get a response from the receiver?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/RequestReply.html
+    - title: Resequencer
+      description: How can we get a stream of related but out-of-sequence messages back into the correct order?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/Resequencer.html
+    - title: Return Address
+      description: How does a replier know where to send the reply?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/ReturnAddress.html
+    - title: Routing Slip
+      description: How do we route a message consecutively through a series of processing steps when the sequence of steps is not known at design-time and may vary for each message?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/RoutingTable.html
+    - title: Scatter-Gather
+      description: How do you maintain the overall message flow when a message needs to be sent to multiple recipients, each of which may send a reply?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/BroadcastAggregate.html
+    - title: Selective Consumer
+      description: How can a message consumer select which messages it wishes to receive?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageSelector.html
+    - title: Service Activator
+      description: How can an application design a service to be invoked both via various messaging technologies and via non-messaging techniques?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessagingAdapter.html
+    - title: Smart Proxy
+      description: How can you track messages on a service that publishes reply messages to the Return Address specified by the requestor?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/SmartProxy.html
+    - title: Splitter
+      description: How can we process a message if it contains multiple elements, each of which may have to be processed in a different way?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/Sequencer.html
+    - title: Test Message
+      description: What happens, though, if a component is actively processing messages, but garbles outgoing messages due to an internal fault?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/TestMessage.html
+    - title: Transactional Client
+      description: How can a client control its transactions with the messaging system?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/TransactionalClient.html
+    - title: Wire Tap
+      description: How do you inspect messages that travel on a point-to-point channel?
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/WireTap.html
+  - title: Integration Architecture Patterns
+    description: Design patterns used to connect systems and applications in an efficient and seamless manner.
+    links:
+    - title: API-led Connectivity pattern
+      description: Use APIs to connect different systems and applications.
+      url: https://github.com/chanakaudaya/solution-architecture-patterns/blob/master/vendor-neutral/API-led-Connectivity-Pattern.md
+    - title: Anti Corruption Layer Pattern
+      description: Add a layer to isolate and transform data between systems.
+      url: https://github.com/chanakaudaya/solution-architecture-patterns/blob/master/vendor-neutral/Anti-Corruption-Layer-Pattern.md
+    - title: Change Data Capture Pattern
+      description: Capture and propagate changes made to a database or data source in real-time.
+      url: https://github.com/chanakaudaya/solution-architecture-patterns/blob/master/vendor-neutral/Introduction-to-Change-Data-Capture.md
+    - title: Hybrid API Management pattern
+      description: Manage APIs that span both cloud and on-premises environments using a central control plane.
+      url: https://github.com/chanakaudaya/solution-architecture-patterns/blob/master/vendor-neutral/Hybrid-API-Management-Pattern.md
+    - title: Hybrid Integration pattern
+      description: Integrate systems and applications that are deployed both on-premises and in the cloud using a combination of integration technologies.
+      url: https://github.com/chanakaudaya/solution-architecture-patterns/blob/master/vendor-neutral/Hybrid-Integration-Pattern.md
+  - title: Microservice API Patterns
+    description: MAP (Microservice API Patterns) is a set of proven solutions to common problems encountered when designing, implementing, and maintaining message-based APIs. It focuses on the message representations or payloads exchanged during API calls and their impact on the design and runtime qualities of an API. Proper governance of API specifications and implementations is essential for their long-term maintenance.
+    links:
+    - title: Frontend Integration
+      description: How can client-side end-user interfaces that are physically separated from server-side business logic and data storage be populated and updated with computing results, result sets from searches in data sources, and detailed information about data entities? How can application frontends invoke activities in a backend or upload data to it?
+      url: https://microservice-api-patterns.org/patterns/foundation/FrontendIntegration
+    - title: Backend Integration
+      description: How can distributed applications and their parts, which have been built independently and are deployed separately, exchange data and trigger mutual activity while preserving system-internal conceptual integrity without introducing undesired coupling?
+      url: https://microservice-api-patterns.org/patterns/foundation/BackendIntegration
+    - title: Public API
+      description: How can an API be made available to an unlimited and/or unknown number of API clients outside the organization that are globally, nationally, and/or regionally distributed?
+      url: https://microservice-api-patterns.org/patterns/foundation/PublicAPI
+    - title: Community API
+      description: How can the visibility of and the access to an API be restricted to a closed user group that does not work for a single organizational unit but for multiple legal entities (such as companies, nonprofit/nongovernment organizations, and governments)?
+      url: https://microservice-api-patterns.org/patterns/foundation/CommunityAPI
+    - title: Solution-Internal API
+      description: How can access to and usage of an API be limited to an application, for instance, components in the same or another logical layer and/or physical tier?
+      url: https://microservice-api-patterns.org/patterns/foundation/SolutionInternalAPI
+    - title: API Description
+      description: Which knowledge should be shared between an API provider and its clients? How should this knowledge be documented?
+      url: https://microservice-api-patterns.org/patterns/foundation/APIDescription
+    - title: Processing Resource
+      description: How can an API provider allow its clients to trigger an action in it?
+      url: https://microservice-api-patterns.org/patterns/responsibility/endpointRoles/ProcessingResource
+    - title: Information Holder Resource
+      description: How can domain data be exposed in an API, but its implementation still be hidden? How can an API expose data entities so that API clients can access and/or modify these entities concurrently without compromising data integrity and quality?
+      url: https://microservice-api-patterns.org/patterns/responsibility/endpointRoles/InformationHolderResource
+    - title: State Creation Operation
+      description: How can an API provider allow its clients to report that something has happened that the provider needs to know about, for instance, to trigger instant or later processing?
+      url: https://microservice-api-patterns.org/patterns/responsibility/operationResponsibilities/StateCreationOperation
+    - title: Retrieval Operation
+      description: How can information available from a remote party (the API provider, that is) be retrieved to satisfy an information need of an end user or to allow further client-side processing?
+      url: https://microservice-api-patterns.org/patterns/responsibility/operationResponsibilities/RetrievalOperation
+    - title: State Transition Operation
+      description: How can a client initiate a processing action that causes the provider-side application state to change? How can API clients and API providers share the responsibilities required to execute and control business processes and their activities?
+      url: https://microservice-api-patterns.org/patterns/responsibility/operationResponsibilities/StateTransitionOperation
+    - title: Computation Function
+      description: How can a client invoke side-effect-free remote processing on the provider side to have a result calculated from its input?
+      url: https://microservice-api-patterns.org/patterns/responsibility/operationResponsibilities/ComputationFunction
+    - title: Operational Data Holder
+      description: "How can an API support clients that want to create, read, update, and/or delete instances of domain entities that represent operational data: data that is rather short-lived, changes often during daily business operations, and has many outgoing relations?"
+      url: https://microservice-api-patterns.org/patterns/responsibility/informationHolderEndpointTypes/OperationalDataHolder
+    - title: Master Data Holder
+      description: How can I design an API that provides access to master data that lives for a long time, does not change frequently, and will be referenced from many clients?
+      url: https://microservice-api-patterns.org/patterns/responsibility/informationHolderEndpointTypes/MasterDataHolder
+    - title: Reference Data Holder
+      description: How should data that is referenced in many places, lives long, and is immutable for clients be treated in API endpoints? How can such reference data be used in requests to and responses from Processing Resources or Information Holder Resources?
+      url: https://microservice-api-patterns.org/patterns/responsibility/informationHolderEndpointTypes/ReferenceDataHolder
+    - title: Link Lookup Resource
+      description: How can message representations refer to other, possibly many and frequently changing, API endpoints and operations without binding the message recipient to the actual addresses of these endpoints?
+      url: https://microservice-api-patterns.org/patterns/responsibility/informationHolderEndpointTypes/LinkLookupResource
+    - title: Data Transfer Resource
+      description: How can two or more communication participants exchange data without knowing each other, without being available at the same time, and even if the data has already been sent before its recipients became known?
+      url: https://microservice-api-patterns.org/patterns/responsibility/informationHolderEndpointTypes/DataTransferResource
+    - title: Atomic Parameter
+      description: How can simple, unstructured data (such as a number, a string, a Boolean value, or a block of binary data) be exchanged between API client and API provider?
+      url: https://microservice-api-patterns.org/patterns/structure/representationElements/AtomicParameter
+    - title: Atomic Parameter List
+      description: How can multiple related Atomic Parameters be combined in a representation element so that each of them stays simple, but their relatedness becomes explicit in the API Description and the runtime message exchanges?
+      url: https://microservice-api-patterns.org/patterns/structure/representationElements/AtomicParameterList
+    - title: Parameter Tree
+      description: How can containment relationships be expressed when defining complex representation elements and exchanging such related elements at runtime?
+      url: https://microservice-api-patterns.org/patterns/structure/representationElements/ParameterTree
+    - title: Parameter Forest
+      description: How can multiple Parameter Trees be exposed as request or response payload of an API operation?
+      url: https://microservice-api-patterns.org/patterns/structure/representationElements/ParameterForest
+    - title: Data Element
+      description: How can domain/application-level information be exchanged between API clients and API providers without exposing provider-internal data definitions in the API? How can API client and API provider be decoupled from a data management point of view?
+      url: https://microservice-api-patterns.org/patterns/structure/elementStereotypes/DataElement
+    - title: Metadata Element
+      description: How can messages be enriched with additional information so that receivers can interpret the message content correctly, without having to hardcode assumptions about the data semantics?
+      url: https://microservice-api-patterns.org/patterns/structure/elementStereotypes/MetadataElement
+    - title: Id Element
+      description: How can API elements be distinguished from each other at design time and at runtime? When applying domain-driven design, how can elements of the Published Language be identified?
+      url: https://microservice-api-patterns.org/patterns/structure/elementStereotypes/IdElement
+    - title: Link Element
+      description: How can API endpoints and operations be referenced in request and response message payloads so that they can be called remotely?
+      url: https://microservice-api-patterns.org/patterns/structure/elementStereotypes/LinkElement
+    - title: API Key
+      description: How can an API provider identify and authenticate clients and their requests?
+      url: https://microservice-api-patterns.org/patterns/structure/specialPurposeRepresentations/APIKey
+    - title: Error Report
+      description: How can an API provider inform its clients about communication and processing faults? How can this information be made independent of the underlying communication technologies and platforms (for example, protocol-level headers representing status codes)?
+      url: https://microservice-api-patterns.org/patterns/structure/specialPurposeRepresentations/ErrorReport
+    - title: Context Representation
+      description: How can API consumers and providers exchange context information without relying on any particular remoting protocols? How can identity information and quality properties in a request be made visible to related subsequent ones in conversations?
+      url: https://microservice-api-patterns.org/patterns/structure/specialPurposeRepresentations/ContextRepresentation
+    - title: Embedded Entity
+      description: How can one avoid sending multiple messages when their receivers require insights about multiple related information elements?
+      url: https://microservice-api-patterns.org/patterns/quality/referenceManagement/EmbeddedEntity
+    - title: Linked Information Holder
+      description: How can messages be kept small even when an API deals with multiple information elements that reference each other?
+      url: https://microservice-api-patterns.org/patterns/quality/referenceManagement/LinkedInformationHolder
+    - title: Pagination
+      description: How can an API provider deliver large sequences of structured data without overwhelming clients?
+      url: https://microservice-api-patterns.org/patterns/quality/dataTransferParsimony/Pagination
+    - title: Wish List
+      description: How can an API client inform the API provider at runtime about the data it is interested in?
+      url: https://microservice-api-patterns.org/patterns/quality/dataTransferParsimony/WishList
+    - title: Wish Template
+      description: How can an API client inform the API provider about nested data that it is interested in? How can such preferences be expressed flexibly and dynamically?
+      url: https://microservice-api-patterns.org/patterns/quality/dataTransferParsimony/WishTemplate
+    - title: Conditional Request
+      description: How can unnecessary server-side processing and bandwidth usage be avoided when frequently invoking API operations that return rarely changing data?
+      url: https://microservice-api-patterns.org/patterns/quality/dataTransferParsimony/ConditionalRequest
+    - title: Request Bundle
+      description: How can the number of requests and responses be reduced to increase communication efficiency?
+      url: https://microservice-api-patterns.org/patterns/quality/dataTransferParsimony/RequestBundle
+    - title: Pricing Plan
+      description: How can the API provider meter API service consumption and charge for it?
+      url: https://microservice-api-patterns.org/patterns/quality/qualityManagementAndGovernance/PricingPlan
+    - title: Rate Limit
+      description: How can the API provider prevent API clients from excessive API usage?
+      url: https://microservice-api-patterns.org/patterns/quality/qualityManagementAndGovernance/RateLimit
+    - title: Service Level Agreement
+      description: How can an API client learn about the specific quality-of-service characteristics of an API and its endpoint operations? How can these characteristics, and the consequences of not meeting them, be defined and communicated in a measurable way?
+      url: https://microservice-api-patterns.org/patterns/quality/qualityManagementAndGovernance/ServiceLevelAgreement
+    - title: Version Identifier
+      description: How can an API provider indicate its current capabilities as well as the existence of possibly incompatible changes to clients in order to prevent malfunctioning of clients due to undiscovered interpretation errors?
+      url: https://microservice-api-patterns.org/patterns/evolution/VersionIdentifier
+    - title: Semantic Versioning
+      description: How can stakeholders compare API versions to detect immediately whether they are compatible?
+      url: https://microservice-api-patterns.org/patterns/evolution/SemanticVersioning
+    - title: Two In Production
+      description: How can a provider gradually update an API without breaking existing clients but also without having to maintain a large number of API versions in production?
+      url: https://microservice-api-patterns.org/patterns/evolution/TwoInProduction
+    - title: Aggressive Obsolescence
+      description: How can API providers reduce the effort for maintaining an entire API or its parts (such as endpoints, operations, or message representations) with guaranteed service quality levels?
+      url: https://microservice-api-patterns.org/patterns/evolution/AggressiveObsolescence
+    - title: Experimental Preview
+      description: How can providers make the introduction of a new API, or new API version, less risky for their clients and obtain early adopter feedback without having to freeze the API design prematurely?
+      url: https://microservice-api-patterns.org/patterns/evolution/ExperimentalPreview
+    - title: Limited Lifetime Guarantee
+      description: How can a provider let clients know for how long they can rely on the published version of an API?
+      url: https://microservice-api-patterns.org/patterns/evolution/LimitedLifetimeGuarantee
+    - title: Eternal Lifetime Guarantee
+      description: How can a provider support clients that are unable or unwilling to migrate to newer API versions at all?
+      url: https://microservice-api-patterns.org/patterns/evolution/EternalLifetimeGuarantee
+  - title: SOA Patterns
+    description: SOA patterns are design solutions that provide guidelines and best practices for developing flexible and reusable service-oriented applications. These patterns address various aspects of service-oriented application design, including service identification, interaction, composition, and granularity.
+    links:
+    - title: Canonical Protocol
+      description: Defines a common communication protocol between services to enable interoperability and decoupling.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/canonical_protocol
+    - title: Canonical Schema
+      description: Defines a standard data model and format for exchanging data between services.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/canonical_schema
+    - title: Domain Inventory
+      description: Identifies and categorizes the types of services within a particular domain.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/domain_inventory
+    - title: Enterprise Inventory
+      description: Establishes a single, enterprise-wide inventory of services to maximize reuse and recomposition.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/enterprise_inventory
+    - title: Logic Centralization
+      description: Centralizes business logic within a service layer to reduce redundancy and promote consistency.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/logic_centralization
+    - title: Service Layers
+      description: Organizes services into logical layers based on the type of logic they encapsulate.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_layers
+    - title: Service Normalization
+      description: Ensures service boundaries within an inventory do not overlap, avoiding redundant functionality.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_normalization
+    - title: Entity Abstraction
+      description: Abstracts data entities to simplify data access and reduce coupling.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/entity_abstraction
+    - title: Process Abstraction
+      description: Abstracts processes to improve reusability and maintainability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/process_abstraction
+    - title: Utility Abstraction
+      description: Abstracts common utilities to reduce duplication and promote consistency.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/utility_abstraction
+    - title: Micro Task Abstraction
+      description: Breaks down tasks into smaller, more granular tasks for easier management.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/micro_task_abstraction
+    - title: Policy Centralization
+      description: Centralizes policies to reduce duplication and improve consistency.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/policy_centralization
+    - title: Process Centralization
+      description: Centralizes processes to improve reusability and maintainability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/process_centralization
+    - title: Rules Centralization
+      description: Centralizes business rules to reduce duplication and promote consistency.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/rules_centralization
+    - title: Schema Centralization
+      description: Centralizes data schemas to reduce duplication and improve consistency.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/schema_centralization
+    - title: Canonical Resources
+      description: Defines a standard set of resources for common functionality across services.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/canonical_resources
+    - title: Cross-Domain Utility Layer
+      description: Establishes a common utility services layer shared across multiple domain inventories.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/cross_domain_utility_layer
+    - title: Dual Protocols
+      description: Allows the service inventory to support two communication protocols to balance interoperability and performance.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/dual_protocols
+    - title: Inventory Endpoint
+      description: Defines a standard endpoint for accessing inventory resources.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/inventory_endpoint
+    - title: Service Grid
+      description: Provides a framework for managing and scaling services.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_grid
+    - title: State Repository
+      description: Stores and manages service state information.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/state_repository
+    - title: Stateful Services
+      description: Maintains state information across service invocations.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/stateful_services
+    - title: Augmented Protocols
+      description: Enhances protocols with additional features.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/augmented_protocols
+    - title: Canonical Expression
+      description: Defines a standard expression language for inventory data.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/canonical_expression
+    - title: Canonical Versioning
+      description: Defines a standard versioning scheme for inventory resources.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/canonical_versioning
+    - title: Metadata Centralization
+      description: Centralizes metadata to reduce duplication and improve consistency.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/metadata_centralization
+    - title: Agnostic Capability
+      description: Abstracts service capabilities for improved flexibility.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/agnostic_capability
+    - title: Agnostic Context
+      description: Abstracts service context for improved flexibility.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/agnostic_context
+    - title: Functional Decomposition
+      description: Breaks down services into smaller, more manageable components.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/functional_decomposition
+    - title: Non-Agnostic Context
+      description: Encapsulates single-purpose, non-reusable logic in a dedicated service so it can still be governed within the inventory.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/non_agnostic_context
+    - title: Service Encapsulation
+      description: Encapsulates service functionality for improved maintainability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_encapsulation
+    - title: Partial State Deferral
+      description: Temporarily defers a portion of service state data to optimize memory and resource consumption.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/partial_state_deferral
+    - title: Partial Validation
+      description: Validates only relevant data for improved performance.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/partial_validation
+    - title: Redundant Implementation
+      description: Implements multiple versions of a service for improved flexibility.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/redundant_implementation
+    - title: Service Data Replication
+      description: Replicates data across multiple services for improved performance.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_data_replication
+    - title: Service Façade
+      description: Provides a simplified interface to a complex service for improved usability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_facade
+    - title: UI Mediator
+      description: Mediates between the user interface and underlying services for improved usability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/ui_mediator
+    - title: Reference Data Centralization
+      description: Centralizes reference data to reduce duplication and improve consistency.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/reference_data_centralization
+    - title: Microservice Deployment
+      description: Deploys services as independent, autonomous units for improved scalability and resilience.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/microservice_deployment
+    - title: Containerization
+      description: How can an environment be provided with maximum support for services with high-performance recovery and scalability requirements?
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/containerization
+    - title: Exception Shielding
+      description: Protects against security vulnerabilities through proper handling of exceptions.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/exception_shielding
+    - title: Message Screening
+      description: Screens messages for malicious content.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/message_screening
+    - title: Service Perimeter Guard
+      description: Guards the service perimeter to prevent unauthorized access.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_perimeter_guard
+    - title: Trusted Subsystem
+      description: Establishes trust between subsystems for improved security.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/trusted_subsystem
+    - title: Concurrent Contracts
+      description: Allows multiple versions of a service contract to coexist simultaneously.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/concurrent_contracts
+    - title: Contract Centralization
+      description: Centralizes service contracts to improve consistency and reduce duplication.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/contract_centralization
+    - title: Contract Denormalization
+      description: Allows a service contract to include redundant capabilities to accommodate consumers with different data exchange requirements.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/contract_denormalization
+    - title: Decoupled Contract
+      description: Decouples service contracts from their implementation for improved flexibility.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/decoupled_contract
+    - title: Validation Abstraction
+      description: Abstracts validation logic to improve reusability and maintainability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/validation_abstraction
+    - title: File Gateway
+      description: Provides a gateway to access legacy file-based systems.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/file_gateway
+    - title: Legacy Wrapper
+      description: Wraps legacy systems to expose them as services.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/legacy_wrapper
+    - title: Multi-Channel Endpoint
+      description: Provides multiple communication channels to access legacy systems.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/multi_channel_endpoint
+    - title: Compatible Change
+      description: Enables changes to a service without breaking existing clients.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/compatible_change
+    - title: Decomposed Capability
+      description: Breaks down a service capability into smaller, more manageable pieces.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/decomposed_capability
+    - title: Distributed Capability
+      description: Breaks down a service capability into smaller, more manageable pieces.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/distributed_capability
+    - title: Proxy Capability
+      description: Provides a proxy to a remote service capability to improve performance and reduce network overhead.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/proxy_capability
+    - title: Service Decomposition
+      description: Breaks down a monolithic service into smaller, more manageable pieces.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_decomposition
+    - title: Service Refactoring
+      description: Refactors a service to improve its design and performance.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_refactoring
+    - title: Termination Notification
+      description: Notifies clients of a service's termination.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/termination_notification
+    - title: Version Identification
+      description: Identifies the version of a service.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/version_identification
+    - title: Capability Composition
+      description: Combines multiple service capabilities to create a new capability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/capability_composition
+    - title: Capability Recomposition
+      description: Recombines existing service capabilities to create a new capability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/capability_recomposition
+    - title: Asynchronous Queuing
+      description: Uses a message queue to decouple services and improve scalability and reliability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/asynchronous_queuing
+    - title: Event-Driven Messaging
+      description: Uses events to trigger service invocations and reduce coupling.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/event_driven_messaging
+    - title: Intermediate Routing
+      description: Uses intermediate routing nodes to improve performance and flexibility.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/intermediate_routing
+    - title: Messaging Metadata
+      description: Uses metadata to describe and manage service messages.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/messaging_metadata
+    - title: Reliable Messaging
+      description: Ensures message delivery and reliability in a distributed environment.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/reliable_messaging
+    - title: Service Agent
+      description: Acts as a proxy for a remote service to improve performance and reduce network overhead.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_agent
+    - title: Service Callback
+      description: Uses callbacks to communicate between services.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_callback
+    - title: Service Instance Routing
+      description: Routes messages based on the service instance to improve performance and scalability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_instance_routing
+    - title: Service Messaging
+      description: Describes the communication between services.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/service_messaging
+    - title: State Messaging
+      description: Uses messages to manage state information in a distributed environment.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/state_messaging
+    - title: Agnostic Sub-Controller
+      description: Separates sub-controllers from the main controller to improve reusability and maintainability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/agnostic_sub_controller
+    - title: Atomic Service Transaction
+      description: Uses transactions to ensure atomicity and consistency across multiple service invocations.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/atomic_service_transaction
+    - title: Compensating Service Transaction
+      description: Reverses the effects of a failed transaction.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/compensating_service_transaction
+    - title: Composition Autonomy
+      description: Enables services to act autonomously within a composition.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/composition_autonomy
+    - title: Brokered Authentication
+      description: Authenticates clients through a broker.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/brokered_authentication
+    - title: Data Confidentiality
+      description: Ensures data confidentiality in a distributed environment.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/data_confidentiality
+    - title: Data Origin Authentication
+      description: Authenticates the origin of a message.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/data_origin_authentication
+    - title: Direct Authentication
+      description: Authenticates clients directly.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/direct_authentication
+    - title: Data Format Transformation
+      description: Transforms data formats to enable interoperability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/data_format_transformation
+    - title: Data Model Transformation
+      description: Transforms data models to enable interoperability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/data_model_transformation
+    - title: Protocol Bridging
+      description: Bridges between different protocols to enable interoperability.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/protocol_bridging
+    - title: Entity Linking
+      description: Links related resources to enable navigation and discovery.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/entity_linking
+    - title: Lightweight Endpoint
+      description: Provides a lightweight endpoint for resource access.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/lightweight_endpoint
+    - title: Reusable Contract
+      description: Reuses common contracts to improve consistency and reduce duplication.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/reusable_contract
+    - title: Content Negotiation
+      description: Negotiates the content format between clients and servers.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/content_negotiation
+    - title: Endpoint Redirection
+      description: Redirects clients to alternative endpoints.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/endpoint_redirection
+    - title: Idempotent Capability
+      description: Ensures that the same action can be performed multiple times without changing the system state.
+      url: https://patterns.arcitura.com/soa-patterns/design_patterns/idempotent_capability
+- title: Resources
+  description: Some useful specifications, standards, articles and documentation.
+  subcategories:
+  - title: API Specification
+    links:
+    - title: API Blueprint (⭐8.6k)
+      description: A powerful high-level language for designing and documenting APIs that allows software engineers to easily collaborate and create efficient APIs.
+      url: https://github.com/apiaryio/api-blueprint
+    - title: Arazzo Specification (⭐497)
+      description: A standard, programming language-agnostic representation for describing sequences of API calls (workflows) and their dependencies.
+      url: https://github.com/OAI/Arazzo-Specification
+    - title: AsyncAPI (⭐5.3k)
+      description: An essential tool for developing Event-Driven Architectures (EDA) and enables engineers to build a better tooling ecosystem.
+      url: https://github.com/asyncapi/spec
+    - title: CloudEvents (⭐5.9k)
+      description: A specification for describing event data in common formats to provide interoperability across services, platforms and systems.
+      url: https://github.com/cloudevents/spec
+    - title: GraphQL (⭐14k)
+      description: A sophisticated query language and runtime for building efficient APIs that empowers engineers to retrieve data from existing systems with ease.
+      url: https://github.com/graphql/graphql-spec
+    - title: JSON:API (⭐7.7k)
+      description: A standardized specification for building APIs that simplifies the representation of resources, relationships, and metadata, making it easier for software engineers to create efficient APIs.
+      url: https://github.com/json-api/json-api
+    - title: OpenAPI (ex.Swagger) (⭐31k)
+      description: A language-agnostic specification for creating RESTful APIs that enables both humans and machines to understand the capabilities of a service without the need for source code or documentation.
+      url: https://github.com/OAI/OpenAPI-Specification
+    - title: RAML (⭐3.8k)
+      description: A RESTful API Modeling Language that allows software engineers to design and create efficient APIs by modeling resources, endpoints, and interactions.
+      url: https://github.com/raml-org/raml-spec
+    - title: Standard Webhooks (⭐1.8k)
+      description: Open source tools and guidelines for sending webhooks easily, securely, and reliably.
+      url: https://github.com/standard-webhooks/standard-webhooks
+    - title: TypeSpec (⭐5.9k)
+      description: A highly extensible language for describing API data shapes and protocols, capable of compiling to OpenAPI, JSON Schema, Protobuf, and other formats.
+      url: https://github.com/microsoft/typespec
+    - title: WSDL
+      description: A powerful XML-based interface description language for SOAP-based services that enables software engineers to describe the functionality of a web service and automate the creation of client code.
+      url: http://www.w3.org/TR/wsdl20
+  - title: API Style Guides
+    links:
+    - title: API Stylebook
+      description: Collection of publicly available API design guidelines from companies such as Atlassian, Cisco, and Zalando, curated by Arnaud Lauret.
+      url: https://apistylebook.com/
+    - title: Google API Improvement Proposals
+      description: Design documents that codify Google's API design decisions, providing numbered, citable guidance for resource-oriented APIs.
+      url: https://google.aip.dev/
+    - title: Google Cloud API Design Guide
+      description: General design guide for networked APIs, used inside Google for both gRPC and REST APIs.
+      url: https://cloud.google.com/apis/design
+    - title: Microsoft REST API Guidelines (⭐23k)
+      description: Microsoft's company-wide guidelines for designing consistent REST APIs, including a Microsoft Graph-specific addendum.
+      url: https://github.com/microsoft/api-guidelines
+    - title: Zalando RESTful API and Event Guidelines
+      description: Comprehensive, opinionated guidelines for designing RESTful APIs and event schemas, widely reused by other organizations.
+      url: https://opensource.zalando.com/restful-api-guidelines/
+  - title: Articles
+    links:
+    - title: API-Security-Checklist (⭐23k)
+      description: Best practices about REST API security.
+      url: https://github.com/shieldfy/API-Security-Checklist
+    - title: Architectural Styles and the Design of Network-based Software Architectures
+      description: Roy Fielding's dissertation defining REST.
+      url: https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm
+    - title: Enterprise Integration Using REST
+      description: Discusses the constraints and flexibility that you have with nonpublic APIs, and lessons learned from doing large scale RESTful integration across multiple teams.
+      url: http://martinfowler.com/articles/enterpriseREST.html
+    - title: Richardson Maturity Model
+      description: Explained by Martin Fowler, originally presented by Leonard Richardson.
+      url: http://martinfowler.com/articles/richardsonMaturityModel.html
+    - title: "Web API Design: The Missing Link"
+      description: Creating Web APIs that are consistent, intuitive, and user-friendly for developers.
+      url: https://cloud.google.com/files/apigee/apigee-web-api-design-the-missing-link-ebook.pdf
+  - title: Books
+    links:
+    - title: API Design Patterns
+      description: JJ Geewax's catalog of design patterns for resource-oriented APIs, covering naming, pagination, versioning, and more.
+      url: https://www.manning.com/books/api-design-patterns
+    - title: Building Event-Driven Microservices
+      description: Adam Bellemare's guide to leveraging organizational data at scale with event-driven architectures.
+      url: https://www.oreilly.com/library/view/building-event-driven-microservices/9781492057888/
+    - title: Designing Data-Intensive Applications
+      description: Martin Kleppmann's deep dive into the ideas behind reliable, scalable, and maintainable data systems, including replication, partitioning, and stream processing.
+      url: https://dataintensive.net/
+    - title: Enterprise Integration Patterns
+      description: Gregor Hohpe and Bobby Woolf's catalog of 65 messaging patterns; the foundational book for asynchronous integration.
+      url: https://www.enterpriseintegrationpatterns.com/
+    - title: Flow Architectures
+      description: James Urquhart on the future of streaming, event-driven integration, and its impact on business.
+      url: https://www.oreilly.com/library/view/flow-architectures/9781492075882/
+    - title: Patterns for API Design
+      description: The book companion to the Microservice API Patterns language by Olaf Zimmermann and co-authors, on simplifying integration with loosely coupled message exchanges.
+      url: https://api-patterns.org/book/
+    - title: Principles of Web API Design
+      description: James Higginbotham's process-driven approach to designing web APIs that deliver value, from requirements to documentation.
+      url: https://www.informit.com/store/principles-of-web-api-design-delivering-value-with-9780137355631
+  - title: Certifications
+    links:
+    - title: API Designer
+      description: Validate your understanding of API design basics and best practices.
+      url: https://apiacademy.learnupon.com/lpaths/4147453/courses/262369/details
+    - title: API Product Manager
+      description: Demonstrate your proficiency in managing APIs as products.
+      url: https://apiacademy.learnupon.com/lpaths/4147453/courses/262371/details
+    - title: API Security Architect
+      description: Validate your expertise in securing APIs using modern architectures.
+      url: https://apiacademy.learnupon.com/lpaths/4147453/courses/262370/details
+    - title: API Documentation Best Practices
+      description: The 2-hour course covers everything you need to know to create, automate, and publish API documentation your developers, partners and users will love. You wll also learn why API documentation is the foundation for strong governance, effective API security, and achieving your API business goals.
+      url: https://www.apisecuniversity.com/courses/api-documentation-best-practices
+    - title: API Penetration Testing
+      description: The API Penetration Testing course covers all the key topics to become an APIsec professional. This hands-on course includes over 12 hours of live instruction and provides detailed labs on API hacking techniques and how to uncover vulnerabilities.
+      url: https://www.apisecuniversity.com/courses/api-penetration-testing
+    - title: API Security for PCI Compliance
+      description: "This 60-minute course examines the new PCI DSS 4.0 requirements and details the API security obligations for compliance. DSS 4.0 introduces API security concerns for the time ever - enroll to understand what the implications are for your organization."
+      url: https://www.apisecuniversity.com/courses/api-security-for-pci-compliance
+    - title: API Security Fundamentals
+      description: The 90-minute course covers the core threats to APIs and how to prevent breaches. Learn the OWASP API Security Top 10, examine real-world API attacks, and understand the 3 Pillars of API Security.
+      url: https://www.apisecuniversity.com/courses/api-security-fundamentals
+    - title: Certified API Security Analyst
+      description: The CASA exam is designed to test your expertise in API security threats, risks, and best practices. Students are expected to have completed the OWASP API Security and Beyond! course before attempting to earn the CASA certification.
+      url: https://www.apisecuniversity.com/courses/certified-api-security-analyst-exam
+    - title: OWASP API Security Top 10
+      description: "The 90-minute course provides a deep-dive into the 2023 edition of the OWASP API Security Top 10 - and covers key concepts that didn't make it into the Top 10."
+      url: https://www.apisecuniversity.com/courses/owasp-api-security-top-10-and-beyond
+    - title: Securing API Servers
+      description: "Learn key concepts for keeping API servers secure - from CORS to error handling to rate limiting and more."
+      url: https://www.apisecuniversity.com/courses/securing-api-servers
+    - title: "Apollo Graph Developer - Associate Certification"
+      description: Developers who obtain this certification possess a solid foundational knowledge of GraphQL and the Apollo tool suite to design a schema, run an Apollo Server 4, and perform queries with Apollo Client 3 on the frontend.
+      url: https://www.apollographql.com/tutorials/exams/apollo-graph-associate
+    - title: "Apollo Graph Developer - Professional Certification"
+      description: Developers who obtain this certification demonstrate strong familiarity with Apollo Federation concepts. They can apply those concepts to build a federated supergraph or move an existing monolithic graph to federation.
+      url: https://www.apollographql.com/tutorials/certifications/apollo-graph-professional
+    - title: Associate Administrator Certification
+      description: Validates an individual's foundational knowledge and skills in managing and administering the Boomi platform, focusing on platform monitoring, troubleshooting, and security.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OIKWA2&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Associate Developer Certification
+      description: Demonstrates a candidate's basic understanding of building and deploying integration processes using the Boomi platform, including design patterns, deployment, and error handling.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OIeWAM&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Associate EDI for X12 Certification
+      description: Validates an individual's proficiency in using Boomi to design, develop, and manage Electronic Data Interchange (EDI) integrations with the X12 standard, covering essential concepts like EDI document structure and trading partner management.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OIFWA2&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Associate Flow Essentials Certification
+      description: Showcases a candidate's knowledge of creating and managing business applications using Boomi Flow, with emphasis on workflow design, user interfaces, and data integration.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OIZWA2&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Associate Master Data Hub Certification
+      description: Highlights a candidate's understanding of using the Boomi Master Data Hub to ensure data quality and consistency across systems, focusing on data modeling, governance, and synchronization.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OIPWA2&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Development and Application Architecture Certification
+      description: Confirms an individual's expertise in designing and implementing complex integration solutions and application architectures on the Boomi platform, including best practices and performance optimization.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OJOWA2&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Professional API Design Certification
+      description: Demonstrates a candidate's ability to design, develop, and manage APIs using Boomi, including RESTful API principles, API security, and versioning.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OKzWAM&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Professional API Management Certification
+      description: Validates an individual's expertise in managing the full lifecycle of APIs using the Boomi platform, including API deployment, monitoring, and analytics.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OIyWAM&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Professional Developer Certification
+      description: Recognizes a candidate's in-depth knowledge and skills in developing, deploying, and managing integration processes using Boomi, with emphasis on advanced data transformation and error handling techniques.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OJrWAM&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Professional Flow Developer Certification
+      description: Showcases an individual's advanced capabilities in designing, developing, and managing business applications using Boomi Flow, including complex workflow design, custom UI components, and integration with external systems.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OIUWA2&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Professional Linux Operational Administrator Certification
+      description: Confirms a candidate's proficiency in managing and administering Boomi on Linux systems, covering topics such as system installation, configuration, security, and performance optimization.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OI5WAM&ltui__urlRedirect=learning-plan-detail-standard
+    - title: Professional Windows Operational Administrator Certification
+      description: Validates an individual's expertise in managing and administering Boomi on Windows systems, focusing on system installation, configuration, security, and performance optimization.
+      url: https://community.boomi.com/s/learning-plan-detail-standard?ltui__urlRecordId=aOM6S0000008OIAWA2&ltui__urlRedirect=learning-plan-detail-standard
+    - title: IBM Certified Solution Developer – App Connect Enterprise V11
+      description: Validate your intermediate-level knowledge and experience to develop, deploy, tune, and support platform-independent message flow applications using IBM App Connect V11.0.
+      url: "https://www.ibm.com/training/certification/C0003107#exam"
+    - title: IBM Certified Solution Implementer – API Connect v10.0.3
+      description: Demonstrate your intermediate-level knowledge and skills to develop, publish, configure, and manage APIs using IBM API Connect v10.0.3.
+      url: "https://www.ibm.com/training/certification/C0002604#exam"
+    - title: Event-native API Management Foundations
+      description: Basics of Event-native API Management.
+      url: https://gravitee.getlearnworlds.com/course/gravitee-event-native-api-management-foundations
+    - title: Event-native API Management Professional
+      description: Focuses on some more advanced API Management concepts, plus foundational knowledge around how to use Gravitee API Management.
+      url: https://gravitee.getlearnworlds.com/course/gravitee-enap-certification
+    - title: Kong Gateway Certified Associate
+      description: Validate your entry-level knowledge and skills on Kong Gateway for developers, DevOps, and architects.
+      url: https://konghq.com/academy/exam-preparation
+    - title: "MuleSoft Certified Developer - Level 1"
+      description: Validate your knowledge and skills to design, build, test and debug, deploy, and manage basic APIs and integrations using MuleSoft.
+      url: https://training.mulesoft.com/certification/developer-mule4-level1
+    - title: "MuleSoft Certified Developer - Level 2"
+      description: Validate your ability to work on production-ready Mule applications that address and balance critical non-functional requirements including monitoring, performance, maintainability, reliability, and security.
+      url: https://training.mulesoft.com/certification/developer-mule4-level2
+    - title: "MuleSoft Certified Integration Architect - Level 1"
+      description: Validate your knowledge and skills to translate functional and non-functional requirements into integration interfaces and implementations.
+      url: https://training.mulesoft.com/certification/architect-integration-level1
+    - title: "MuleSoft Certified Platform Architect - Level 1"
+      description: Validate your knowledge and skills to direct the emergence of an effective application network out of individual integration solutions following API-led connectivity across an organization using Anypoint Platform.
+      url: https://training.mulesoft.com/certification/architect-platform-level1
+    - title: Oracle Business Process Management Suite 12c Certified Implementation Specialist
+      description: Validate your expertise in implementing Oracle BPM Suite 12c solution.
+      url: https://education.oracle.com/oracle-business-process-management-suite-12c-essentials/pexam_1Z0-435
+    - title: Oracle Cloud Platform Application Integration 2025 Certified Professional
+      description: Validate your understanding of Oracle Application Integration to implement these Cloud services.
+      url: https://education.oracle.com/oracle-cloud-infrastructure-2024-application-integration-professional/pexam_1Z0-1042-25
+    - title: Oracle Data Integrator 12c Certified Implementation Specialist
+      description: Validate your expertise in selling or implementing Oracle Data Integration 12c solutions.
+      url: https://mylearn.oracle.com/ou/exam/oracle-data-integrator-12c-essentials-1z0-448/105037/110652/170365
+    - title: Oracle SOA Suite 12c Certified Implementation Specialist
+      description: Validate your expertise in implementing solutions based on Oracle SOA Suite 12c.
+      url: https://mylearn.oracle.com/ou/exam/oracle-soa-suite-12c-essentials-1z0-434/105037/110646/170366
+    - title: Red Hat Certified Specialist in API Management
+      description: Validates the ability to create and maintain enterprise APIs using the Red Hat 3scale API Management platform.
+      url: https://www.redhat.com/en/services/certification/red-hat-certified-specialist-api-management
+    - title: Red Hat Certified Specialist in Business Rules
+      description: Checks the knowledge, skills, and abilities needed to perform tasks involving the implementation and management of business logic using the Red Hat JBoss BRMS.
+      url: https://www.redhat.com/en/services/certification/rhcs-business-rules
+    - title: Red Hat Certified Specialist in Cloud-native Integration
+      description: Validates the ability to create and maintain enterprise integration services based on Red Hat Fuse, Camel, and APIs.
+      url: https://www.redhat.com/en/services/certification/rhcs-cloud-native-integration
+    - title: Red Hat Certified Specialist in Event-Driven Development with Kafka
+      description: Validates the ability to develop applications using Apache Kafka and Apache Kafka Streams.
+      url: https://www.redhat.com/en/services/certification/red-hat-certified-specialist-event-driven-development-kafka
+    - title: "SAP Certified Associate - Integration Developer"
+      description: Validates that the candidate possesses the fundamental and core knowledge required of the SAP Integration Suite profile.
+      url: https://learning.sap.com/certifications/sap-certified-associate-integration-developer
+    - title: SnapLogic Administrator Certification
+      description: Assesses your ability to handle administrative tasks for SnapLogic instances.
+      url: https://learn.snaplogic.com/snaplogic-administrator-certification
+    - title: SnapLogic Architect Certification
+      description: Evaluates your knowledge of integration reference architectures and key strategies for the SnapLogic platform, covering topics like SnapLogic Architecture, Snaplex Requirements, Pipeline Lifecycle Management, Advanced Data Transformations, API Management, Resumable Pipelines, and Best Practices.
+      url: https://learn.snaplogic.com/snaplogic-architect-certification-1
+    - title: SnapLogic Developer Certification
+      description: Testing your expertise in using the SnapLogic SDK, implementing different parts of Snap functionality, and building custom Snaps.
+      url: https://learn.snaplogic.com/snaplogic-developer-certification
+    - title: SnapLogic Integrator Accreditation
+      description: It's designed for those who want to enhance their expertise on all core SnapLogic concepts for various integration needs across industries and lines of business.
+      url: https://learn.snaplogic.com/snaplogic-accreditation
+    - title: SnapLogic Integrator Certification
+      description: Focuses on topics such as beginner training, ultra tasks, pipeline migration, and user assistance videos covering various integration endpoints.
+      url: https://learn.snaplogic.com/snaplogic-integrator-certification-1
+    - title: TIBCO BusinessWorks Associate
+      description: Checks the understanding of Business Studio and TIBCO Cloud Integration, designing application components (modules, WSDL, REST API), developing integration applications, and testing, deploying, and managing applications.
+      url: https://www.credly.com/org/citrix/badge/tca-tibco-businessworks
+    - title: TIBCO BusinessWorks Certified Professional
+      description: Validates the ability to design, develop, deploy, monitor, and manage TIBCO BusinessWorks applications of average complexity with minimal supervision.
+      url: https://www.credly.com/org/citrix/badge/tcp-tibco-businessworks
+    - title: TIBCO BusinessWorks Container Edition Certified Professional
+      description: Validates the ability to develop, deploy, and manage TIBCO BusinessWorks Container Edition applications of average complexity with minimal supervision.
+      url: https://www.credly.com/org/citrix/badge/tcp-tibco-businessworks-container-edition
+    - title: TIBCO BPM Enterprise Associate
+      description: Checks the understanding of TIBCO BPM's features and capabilities, developing and managing business processes, and deploying and testing process applications.
+      url: https://www.credly.com/org/citrix/badge/tca-tibco-bpm-enterprise
+    - title: TIBCO BPM Enterprise Certified Professional
+      description: Validates the ability to design, develop, deploy, and manage business processes using TIBCO BPM Enterprise Suite.
+      url: https://www.credly.com/org/citrix/badge/tcp-tibco-bpm-enterprise
+    - title: TIBCO Cloud Associate Certification
+      description: Validates the skills and knowledge required to work with TIBCO Cloud, including its key components and features.
+      url: https://www.credly.com/org/citrix/badge/tca-tibco-cloud
+    - title: TIBCO Cloud API Management Associate
+      description: Covers topics such as API definition creation and testing, API key authentication, and using the Developer Portal and I/O docs.
+      url: https://www.credly.com/org/citrix/badge/tca-tibco-cloud-api-management
+    - title: TIBCO Cloud API Management Certified Professional
+      description: Validates the ability to implement TIBCO Cloud Mesh, OAuth-based security, and manage SOAP services.
+      url: https://www.credly.com/org/citrix/badge/tcp-tibco-cloud-api-management
+    - title: TIBCO Cloud Integration Associate
+      description: Validates the skills and knowledge required to work with TIBCO Cloud Integration, including its Connect, Develop, and Integrate capabilities.
+      url: https://www.credly.com/org/citrix/badge/tca-tibco-cloud-integration
+    - title: "TIBCO Cloud Integration - Connect Associate"
+      description: Checks the usage of Connect capability of TIBCO Cloud Integration, installing On-Premise Agent, creating connections and integration apps, and configuring flows.
+      url: https://www.credly.com/org/citrix/badge/tca-tibco-cloud-integration-connect
+    - title: "TIBCO Cloud Integration - Connect Certified Professional"
+      description: Checks the creation and management of connections, ensuring connection security, and troubleshooting issues related to connections in TIBCO Cloud Integration.
+      url: https://www.credly.com/org/citrix/badge/tcp-tibco-cloud-integration-connect
+    - title: TIBCO Cloud Integration Certified Professional
+      description: Checks the knowledge about capabilities and benefits, integrating, developing, and connecting applications, creating APIs using the API Modeler and Mock functionality, and more.
+      url: https://www.credly.com/org/citrix/badge/tcp-tibco-cloud-integration
+    - title: TIBCO Messaging Associate
+      description: Covers topics such as TIBCO Enterprise Message Service (EMS), TIBCO FTL, TIBCO eFTL, as well as other messaging technologies such as Apache Kafka, Apache Pulsar, and Eclipse Mosquitto.
+      url: https://www.credly.com/org/citrix/badge/tca-tibco-messaging
+    - title: TIBCO Messaging Certified Professional
+      description: Validates the skills and knowledge required to work with TIBCO Messaging and its components, including TIBCO Enterprise Message Service (EMS), TIBCO FTL, and TIBCO eFTL.
+      url: https://www.credly.com/org/citrix/badge/tcp-tibco-messaging
+    - title: Workato Automation Pro I
+      description: Fundamentals of business automation processes.
+      url: https://academy.workato.com/enterprise-automation-i-exam
+    - title: Workato Automation Pro II
+      description: Advanced and practical approaches to automation.
+      url: https://academy.workato.com/enterprise-automation-ii-exam
+    - title: Workato Automation Pro III
+      description: In-depth series of badged modules for maximizing Workato's potential.
+      url: https://academy.workato.com/automation-pro-iii-exam
+    - title: "WSO2 Certified API Manager Developer - V3"
+      description: Assesses your expertise in designing, developing, and publishing APIs using WSO2 API Manager V3, including API lifecycle management, access control, and API documentation.
+      url: https://wso2.com/training/certification/certified-api-manager-developer/
+    - title: "WSO2 Certified API Manager Developer - V4 - Micro Integrator Profile"
+      description: Validates your expertise in designing, developing, and publishing APIs using the Micro Integrator profile of WSO2 API Manager V4. It covers API lifecycle management, access control, and API documentation within the Micro Integrator context.
+      url: https://wso2.com/training/certification/certified-api-manager-developer-v4-micro-integrator-profile/
+    - title: "WSO2 Certified API Manager Expert - V3"
+      description: Confirms your advanced skills and knowledge in using WSO2 API Manager V3 for API management, including API creation, publishing, security, policy implementation, and analytics.
+      url: https://wso2.com/training/certification/certified-api-manager-expert/
+    - title: "WSO2 Certified API Manager Expert - V4 - API Management Profile"
+      description: Demonstrates your proficiency in using WSO2 API Manager V4 for API management tasks, such as creating, publishing, and securing APIs, as well as implementing policies and analytics.
+      url: https://wso2.com/training/certification/api-manager-expert-v4-api-management-profile/
+    - title: "WSO2 Certified Enterprise Integrator Developer - V7 - Micro Integrator"
+      description: Validates your knowledge and skills in using the Micro Integrator profile of WSO2 Enterprise Integrator V7 to develop, deploy, and manage integration solutions.
+      url: https://wso2.com/training/certification/certified-enterprise-integrator-developer-micro-integrator/
+    - title: "WSO2 Certified Enterprise Integrator Developer - V7 - Streaming Integrator"
+      description: Demonstrates your expertise in using the Streaming Integrator profile of WSO2 Enterprise Integrator V7 to develop, deploy, and manage real-time data integration and streaming analytics solutions.
+      url: https://wso2.com/training/certification/certified-enterprise-integrator-developer-streaming-integrator/
+    - title: "WSO2 Certified Enterprise Integrator Expert - V6"
+      description: Tests your in-depth knowledge and skills in using WSO2 Enterprise Integrator V6 for complex integration scenarios, including best practices, troubleshooting, and performance tuning.
+      url: https://wso2.com/training/certification/certified-enterprise-integrator6-expert/
+    - title: WSO2 Certified Solutions Architect Associate
+      description: Assesses your understanding of the fundamental concepts and principles of WSO2 product architecture, as well as your ability to design and implement solutions using WSO2 technologies.
+      url: https://wso2.com/training/certification/certified-solutions-architect-associate/
+  - title: Connectors
+    links:
+    - title: JCA
+      description: Defines a standard architecture for Jakarta EE application components to connect to Enterprise Information Systems. Formerly Java EE Connector Architecture and J2EE Connector Architecture.
+      url: https://projects.eclipse.org/projects/ee4j.jca
+    - title: Kafka Connect
+      description: A tool for scalably and reliably streaming data between Apache Kafka and other systems.
+      url: "https://kafka.apache.org/documentation/#connect"
+  - title: Data Formats
+    links:
+    - title: Apache Arrow (⭐17k)
+      description: Language-agnostic columnar in-memory format for fast data interchange, including the Arrow IPC format and Flight RPC for moving data between systems.
+      url: https://github.com/apache/arrow
+    - title: Apache Avro (⭐3.3k)
+      description: Data serialization system that provides compact, fast, and efficient serialization of structured data. It supports schema evolution, allows for efficient data compression, and is designed to work well with big data processing frameworks.
+      url: https://github.com/apache/avro
+    - title: Apache Fory (⭐4.5k)
+      description: Fast multi-language serialization framework that uses just-in-time compilation and zero-copy techniques, with a cache-friendly row format. Formerly named Apache Fury.
+      url: https://github.com/apache/fory
+    - title: Apache Thrift (⭐10k)
+      description: A serialization and RPC framework originally developed at Facebook that generates cross-language bindings from a single interface definition file.
+      url: https://github.com/apache/thrift
+    - title: BSON
+      description: Binary-encoded serialization format for JSON-like documents that is designed to be lightweight and efficient. It supports rich data types and is widely used in NoSQL databases, such as MongoDB.
+      url: https://bsonspec.org/
+    - title: Cap'n Proto (⭐13k)
+      description: An extremely fast data interchange format and RPC system whose zero-copy encoding doubles as both wire format and in-memory representation.
+      url: https://github.com/capnproto/capnproto
+    - title: CBOR
+      description: Concise Binary Object Representation (RFC 8949), a binary data format with a JSON-like data model designed for small message sizes and constrained devices.
+      url: https://cbor.io/
+    - title: CSV
+      description: A simple and widely used data format that stores tabular data in plain text. It is easy to read and write, and can be processed by most programming languages.
+      url: https://datatracker.ietf.org/doc/html/rfc4180
+    - title: UN/EDIFACT
+      description: The United Nations EDI standard for administration, commerce, and transport, dominant outside North America.
+      url: https://unece.org/trade/uncefact/introducing-unedifact
+    - title: X12
+      description: The ANSI-accredited EDI standard widely used in North America for transactions such as orders, invoices, and healthcare claims.
+      url: https://x12.org/
+    - title: FlatBuffers (⭐26k)
+      description: An efficient cross-platform serialization library from Google that allows direct access to serialized data without parsing or unpacking.
+      url: https://github.com/google/flatbuffers
+    - title: JSON
+      description: A lightweight and easy-to-read data format that is widely used for data exchange. It supports a wide range of data types and is compatible with many programming languages.
+      url: https://datatracker.ietf.org/doc/html/rfc8259
+    - title: NDJSON (⭐855)
+      description: A standard for delimiting JSON objects in stream protocols. It allows for efficient processing of large JSON datasets and is widely used in big data processing.
+      url: https://github.com/ndjson/ndjson-spec
+    - title: JSON Lines
+      description: A text format for storing structured data one record per line.
+      url: https://jsonlines.org/
+    - title: JSON Text Sequence
+      description: Defined in RFC 7464, describe a specific format for transmitting or storing a sequence of individual JSON texts.
+      url: https://datatracker.ietf.org/doc/html/rfc7464
+    - title: MessagePack (⭐7.5k)
+      description: An efficient binary serialization format that lets you exchange data among multiple languages like JSON, but smaller and faster.
+      url: https://github.com/msgpack/msgpack
+    - title: Protocol Buffers (⭐72k)
+      description: A language-neutral and platform-neutral serialization mechanism that is designed to be highly efficient and extensible. It supports rich data types and is widely used in distributed systems, such as gRPC and Apache Kafka.
+      url: https://github.com/protocolbuffers/protobuf
+    - title: XML
+      description: A flexible and widely used markup language that is used for storing and exchanging structured data. It supports rich data types and is compatible with many programming languages.
+      url: https://www.w3.org/TR/xml11/
+    - title: YAML (⭐512)
+      description: A human-friendly and easy-to-read data serialization format that is widely used for configuration files and data exchange. It supports rich data types and is compatible with most programming languages.
+      url: https://github.com/yaml/yaml-spec
+  - title: Integration Styles
+    links:
+    - title: File Transfer
+      description: Data is exchanged through file exchange between applications.
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/FileTransferIntegration.html
+    - title: Messaging
+      description: Applications exchange messages using a messaging infrastructure.
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/Messaging.html
+    - title: Remote Procedure Invocation
+      description: Applications call functions or procedures on a remote server over a network.
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/EncapsulatedSynchronousIntegration.html
+    - title: Shared Database
+      description: Multiple applications access and manipulate the same data through a common database.
+      url: https://www.enterpriseintegrationpatterns.com/patterns/messaging/SharedDataBaseIntegration.html
+  - title: Market Analysis
+    links:
+    - title: Gartner Critical Capabilities for Full Life Cycle API Management
+      description: ""
+      url: https://www.gartner.com/doc/code/468184
+    - title: Gartner Magic Quadrant for Full Life Cycle API Management
+      description: ""
+      url: https://www.gartner.com/doc/code/464116
+    - title: "The Forrester Wave: API Management Solutions"
+      description: ""
+      url: https://www.forrester.com/go?objectid=RES159081
+    - title: Gartner Critical Capabilities for Intelligent Business Process Management Suites
+      description: ""
+      url: https://www.gartner.com/doc/code/292486
+    - title: Gartner Magic Quadrant for Intelligent Business Process Management Suites
+      description: ""
+      url: https://www.gartner.com/doc/code/345694
+    - title: Gartner Critical Capabilities for Data Integration Tools
+      description: ""
+      url: https://www.gartner.com/doc/code/464068
+    - title: Gartner Magic Quadrant for Data Integration Tools
+      description: ""
+      url: https://www.gartner.com/doc/code/450251
+    - title: Gartner Critical Capabilities for Enterprise Integration Platform as a Service
+      description: ""
+      url: https://www.gartner.com/doc/code/434187
+    - title: Gartner Magic Quadrant for Enterprise Integration Platform as a Service
+      description: ""
+      url: https://www.gartner.com/doc/code/397953
+    - title: "The Forrester Wave: Enterprise iPaaS"
+      description: ""
+      url: https://www.forrester.com/report/the-forrester-wave-tm-enterprise-ipaas-q4-2021/RES176201
+    - title: Gartner Critical Capabilities for Robotic Process Automation
+      description: ""
+      url: https://www.gartner.com/doc/code/465756
+    - title: Gartner Magic Quadrant for Robotic Process Automation
+      description: ""
+      url: https://www.gartner.com/doc/code/441474
+    - title: "The Forrester Wave: Robotic Process Automation"
+      description: ""
+      url: https://www.forrester.com/go?objectid=RES161538
+  - title: Protocols
+    links:
+    - title: A2A
+      description: Agent-to-Agent protocol for AI agent interoperability. Enables agents to discover each other via agent cards, exchange messages, and delegate tasks across frameworks and vendors. Created by Google, governed by the Linux Foundation.
+      url: https://a2a-protocol.org/latest/
+    - title: AMQP 0-9-1
+      description: A message queuing protocol that enables the exchange of messages between applications or systems. AMQP 0-9-1 provides reliability, security, and flexibility to handle complex messaging scenarios.
+      url: https://www.rabbitmq.com/resources/specs/amqp0-9-1.pdf
+    - title: AMQP 1.0
+      description: A widely accepted message queuing protocol that provides reliable, interoperable, and efficient messaging between systems. AMQP 1.0 supports a broad range of messaging scenarios and is ideal for complex enterprise-level applications.
+      url: http://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-overview-v1.0-os.html
+    - title: AS2
+      description: A protocol for secure and reliable transport of EDI and other business documents over HTTP/S, using S/MIME for signing and encryption.
+      url: https://datatracker.ietf.org/doc/html/rfc4130
+    - title: AS4
+      description: An OASIS profile of ebMS 3.0 for secure, web-services-based B2B document exchange, widely mandated in e-government networks such as Peppol.
+      url: https://docs.oasis-open.org/ebxml-msg/ebms/v3.0/profiles/AS4-profile/v1.0/AS4-profile-v1.0.html
+    - title: CoAP
+      description: A specialized application protocol designed for constrained devices in the Internet of Things (IoT) ecosystem. CoAP offers a lightweight, low-overhead communication mechanism to support resource-constrained devices.
+      url: https://coap.space/
+    - title: gRPC
+      description: A high-performance, open-source RPC framework that uses HTTP/2 and Protocol Buffers, with support for streaming, pluggable load balancing, and authentication.
+      url: https://grpc.io/
+    - title: HTTP
+      description: A widely used protocol that facilitates communication between web servers and clients. HTTP enables the transfer of data over the internet, making it possible for web applications to function seamlessly.
+      url: https://httpwg.org/specs/
+    - title: JSON-RPC
+      description: A simple and lightweight remote procedure call protocol that enables communication between systems using JSON data. JSON-RPC offers stateless communication and is suitable for resource-constrained devices.
+      url: https://www.jsonrpc.org/specification
+    - title: MCP
+      description: Model Context Protocol for AI agent-to-tool connectivity. Standardizes how AI agents discover and interact with external tools, data sources, and APIs. Created by Anthropic, governed by the Linux Foundation.
+      url: https://modelcontextprotocol.io/
+    - title: MQTT
+      description: A lightweight and efficient publish-subscribe protocol that supports messaging between devices. MQTT enables low-overhead communication and is ideal for IoT and mobile applications.
+      url: https://mqtt.org/mqtt-specification/
+    - title: OpenMessaging (⭐287)
+      description: A cloud native, vendor-neutral open specification for distributed messaging.
+      url: https://github.com/openmessaging/specification
+    - title: Server-Sent Events
+      description: A WHATWG standard for pushing text-based event streams from servers to clients over plain HTTP.
+      url: https://html.spec.whatwg.org/multipage/server-sent-events.html
+    - title: SOAP
+      description: A messaging protocol that uses XML to enable communication between systems. SOAP supports a wide range of messaging scenarios, including distributed computing and enterprise applications.
+      url: https://www.w3.org/TR/soap/
+    - title: STOMP
+      description: A messaging protocol that offers simple, text-oriented communication between systems. STOMP is ideal for low-latency, high-performance messaging scenarios.
+      url: https://stomp.github.io/
+    - title: WebSocket
+      description: A protocol providing full-duplex, bidirectional communication channels over a single TCP connection, ideal for real-time applications.
+      url: https://datatracker.ietf.org/doc/html/rfc6455
+  - title: Standard APIs
+    links:
+    - title: FHIR
+      description: HL7's Fast Healthcare Interoperability Resources standard, defining RESTful APIs and resource formats for exchanging healthcare data.
+      url: https://www.hl7.org/fhir/
+    - title: JDBC
+      description: A Java-based API that provides universal data access to relational databases. JDBC offers a consistent and efficient way to access and manipulate data, making it a popular choice among developers.
+      url: https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/
+    - title: JMS
+      description: A messaging API that enables Java applications to send and receive messages. JMS supports reliable messaging and is widely used in enterprise-level applications.
+      url: https://javaee.github.io/jms-spec/
+    - title: ODBC
+      description: A widely accepted API that provides a standardized way to access data from various database management systems. ODBC offers a consistent interface to access data, making it easy to develop database applications.
+      url: https://docs.microsoft.com/en-us/sql/odbc/reference/odbc-overview
+    - title: OData
+      description: An open protocol that enables the creation and consumption of queryable and interoperable REST APIs. OData simplifies the development of REST APIs and offers a standardized way to access data.
+      url: https://www.odata.org/
+    - title: Open Banking
+      description: UK standard defining secure APIs that enable banks to share account and payment data with authorized third-party providers.
+      url: https://www.openbanking.org.uk/
+  - title: Structure and Validation
+    links:
+    - title: JSON Schema (⭐5.2k)
+      description: A powerful tool for validating the structure of JSON data. JSON Schema enables developers to ensure that JSON data conforms to a specific structure, making it easier to process and manipulate.
+      url: https://github.com/json-schema-org/json-schema-spec
+    - title: Schematron
+      description: A rule-based validation language that enables developers to define and validate business rules, data reporting, quality control, and other validation scenarios. Schematron offers a flexible way to validate XML documents.
+      url: https://www.schematron.com
+    - title: XML Schema
+      description: A schema language that offers facilities for describing the structure and constraining the contents of XML documents. XML Schema enables developers to ensure that XML data conforms to a specific structure, making it easier to process and manipulate.
+      url: https://www.w3.org/TR/xmlschema11-1/

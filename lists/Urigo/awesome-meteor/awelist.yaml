@@ -1,0 +1,654 @@
+- title: Getting Started
+  description: Where to start
+  links:
+  - title: Official Meteor tutorial
+    description: ""
+    url: https://www.meteor.com/tutorials/react/creating-an-app
+  - title: Official Guide
+    description: ""
+    url: http://guide.meteor.com/
+- title: Collections
+  description: Helpers and expensions for collections
+  links:
+  - title: simple-schema
+    description: A JavaScript schema validation package that supports direct validation of MongoDB update modifier objects.
+    url: https://github.com/aldeed/simple-schema-js
+  - title: aldeed:collection2
+    description: Automatic validation of insert and update operations on the client and server.
+    url: https://github.com/aldeed/meteor-collection2/
+  - title: dburles:collection-helpers
+    description: Transform your collections with helpers that you define.
+    url: https://github.com/dburles/meteor-collection-helpers/
+  - title: matb33:collection-hooks
+    description: Extends Mongo.Collection with before/after hooks for insert/update/remove/find/findOne.
+    url: https://github.com/Meteor-Community-Packages/meteor-collection-hooks
+  - title: reywood:publish-composite
+    description: publish a set of related documents from various collections using a reactive join.
+    url: https://github.com/Meteor-Community-Packages/meteor-publish-composite
+  - title: jagi:astronomy
+    description: The Model layer for Meteor.
+    url: https://github.com/jagi/meteor-astronomy/
+  - title: cultofcoders:grapher
+    description: "Grapher: Meteor Collection Joins + Reactive GraphQL like queries."
+    url: https://github.com/cult-of-coders/grapher
+  - title: sakulstra:aggregate
+    description: Add proper aggregation support for Meteor.
+    url: https://github.com/sakulstra/meteor-aggregate
+  - title: quave:collections
+    description: Create collections in a standard way.
+    url: https://github.com/quavedev/collections
+- title: REST
+  description: REST support for Meteor
+  links:
+  - title: maka:rest
+    description: automatically make your Meteor app accessible over HTTP and DDP alike.
+    url: https://atmospherejs.com/maka/rest
+  - title: vatfree:restivus
+    description: Make REST endpoints for your Meteor app with incredible ease.
+    url: https://github.com/vatfree/meteor-restivus
+- title: Forms and Templates
+  description: Helpers for templates
+  links:
+  - title: uniforms
+    description: Bunch of React components and helpers to easily generate and validate forms. [Seamlessly integrate with `simpl-schema`](https://uniforms.tools/docs/installation).
+    url: https://github.com/vazco/uniforms
+  - title: aldeed:autoform
+    description: UI components and helpers to easily create basic forms with automatic insert and update events, and automatic reactive validation.
+    url: https://github.com/aldeed/meteor-autoform
+  - title: ostrio:templatehelpers
+    description: Utility helpers for your Blaze templates.
+    url: https://github.com/VeliovGroup/Meteor-Template-helpers
+  - title: aldeed:template-extension
+    description: "A Meteor package: Replace already defined templates, inherit helpers and events from other templates."
+    url: https://github.com/aldeed/meteor-template-extension
+  - title: kadira:blaze-layout
+    description: Layout Manager for Blaze (works well with Meteor FlowRouter)
+    url: https://github.com/TeamGrid/blaze-layout
+- title: Users and Authentication
+  description: Tools for handling users and authentication
+  links:
+  - title: accounts-js
+    description: A suite of packages aims to provide all the tools you need to build a flexible authentication and accounts management solution for your application.
+    url: https://github.com/accounts-js/accounts
+  - title: alanning:roles
+    description: Roles support for the built-in accounts packages.
+    url: https://github.com/Meteor-Community-Packages/meteor-roles
+  - title: meteor-user-status
+    description: Keeps track of users and their meta data.
+    url: https://github.com/Meteor-Community-Packages/meteor-user-status
+  - title: accounts-ui
+    description: Accounts UI for React in Meteor 1.3+.
+    url: https://github.com/e-Potek/accounts-ui/
+- title: Administration
+  description: Tools for administrating your Meteor apps
+  links:
+  - title: Meteor Candy
+    description: Fastest and easier way to add an admin panel to your app.
+    url: https://www.meteorcandy.com/
+  - title: yogiben:admin
+    description: A complete admin dashboard solution.
+    url: https://github.com/yogiben/meteor-admin
+  - title: houston:admin
+    description: A zero-config, Django Admin-like admin for Meteor.
+    url: https://github.com/gterrono/houston
+  - title: zodern:pure-admin
+    description: An isolated, customizable admin panel for Meteor.
+    url: https://github.com/zodern/meteor-pure-admin
+- title: Monitoring
+  description: Tools for monitoring your Meteor apps
+  links:
+  - title: kschingiz:meteor-elastic-apm
+    description: Perfomance Monitoring for Meteor based on Elastic APM
+    url: https://github.com/kschingiz/meteor-elastic-apm
+  - title: monti-apm-agent
+    description: Performance Monitoring for Meteor
+    url: https://github.com/monti-apm/monti-apm-agent
+  - title: lmachens:kadira
+    description: Performance Monitoring for Meteor
+    url: https://github.com/lmachens/kadira
+- title: Performance
+  description: Tools for speeding up your Meteor apps
+  links:
+  - title: cultofcoders:redis-oplog
+    description: Redis Oplog implementation to fully replace MongoDB Oplog in Meteor
+    url: https://github.com/cult-of-coders/redis-oplog
+  - title: staringatlights:fast-render
+    description: An active fork of fast-render
+    url: https://github.com/abecks/meteor-fast-render
+  - title: epotek:method-cache
+    description: Meteor method caching using DataLoader
+    url: https://github.com/e-Potek/method-cache
+  - title: maestroqadev:pub-sub-lite
+    description: Transform publications to be non-reactive.
+    url: https://github.com/adtribute/pub-sub-lite
+  - title: artillery-engine-meteor
+    description: Artillery load testing for MeteorJS applications.
+    url: https://github.com/kschingiz/artillery-engine-meteor
+- title: Deployment
+  description: Tools for deploying and maintaining Meteor apps
+  links:
+  - title: meteor-up
+    description: Meteor Deployments.
+    url: https://github.com/zodern/meteor-up
+  - title: meteor-google-cloud
+    description: Automate Meteor deployments on Google Cloud App Engine Flexible
+    url: https://github.com/EducationLink/meteor-google-cloud
+  - title: mup-aws-beanstalk
+    description: Deploy Meteor apps to AWS Elastic Beanstalk using Meteor Up
+    url: https://github.com/zodern/mup-aws-beanstalk
+  - title: meteor-azure
+    description: Automate Meteor deployments on Azure App Service
+    url: https://github.com/fractal-code/meteor-azure
+  - title: pm2-meteor
+    description: Simplest way to deploy, scale and run Meteor Apps with PM2.
+    url: https://github.com/andruschka/pm2-meteor
+  - title: meteor-hero
+    description: Deploy MeteorJS applications for free with one command utilizing Heroku's service.
+    url: https://github.com/jkrup/meteor-hero
+  - title: meteor-kubernetes-guide
+    description: Deploy a Meteor app with Kubernetes.
+    url: https://github.com/Gregivy/meteor-kubernetes-guide
+  - title: meteorhacks:cluster
+    description: Clustering solution for Meteor with load balancing and service discovery
+    url: https://github.com/lmachens/cluster
+  - title: demeteorizer
+    description: Converts a Meteor app into a "standard" Node.js application
+    url: https://github.com/onmodulus/demeteorizer
+  - title: percolate:migrations
+    description: Simple migration system for Meteor
+    url: https://github.com/percolatestudio/meteor-migrations
+  - title: yamup
+    description: Deploy Meteor apps to your own Ubuntu server (EC2, ...) without dockers
+    url: https://github.com/bordalix/yamup
+  - title: waveshosting
+    description: Web application to manage meteor deployments.
+    url: https://github.com/nicolaslopezj/waveshosting
+- title: Docker Images
+  links:
+  - title: meteor-docker
+    description: ""
+    url: https://github.com/zodern/meteor-docker
+  - title: meteor-base
+    description: ""
+    url: https://github.com/disney/meteor-base
+  - title: docker-meteor
+    description: ""
+    url: https://github.com/tozd/docker-meteor
+- title: Routers
+  description: Routers for Blaze
+  links:
+  - title: ostrio:flow-router-extra
+    description: Carefully extended `flow-router` package. Up-to-date version with support of latest Meteor's releases.
+    url: https://github.com/VeliovGroup/flow-router
+  - title: msavin:parrot
+    description: Web router specially designed for building SPAs using Meteor
+    url: https://github.com/msavin/Parrot
+  - title: meteorhacks:picker
+    description: Server Side Router for Meteor.
+    url: https://github.com/meteorhacks/picker
+  - title: iron:router
+    description: A router that works on the server and the browser, designed specifically for Meteor.
+    url: https://github.com/iron-meteor/iron-router
+- title: Offline
+  description: Tools for Meteor offline support
+  links:
+  - title: ground:db
+    description: GroundDB is a thin layer providing Meteor offline database and methods.
+    url: https://github.com/GroundMeteor/db
+  - title: npdev:collections
+    description: An easy way to create offline collections with SSR for Meteor
+    url: https://github.com/CaptainN/npdev-collections
+  - title: meteor-service-worker
+    description: Meteor specific service worker implementaion.
+    url: https://github.com/NitroBAY/meteor-service-worker
+  - title: quave:pwa
+    description: A Meteor package that allows you to configure your PWA.
+    url: https://github.com/quavedev/pwa
+- title: Testing
+  description: Testing tools
+  links:
+  - title: meteortesting:mocha
+    description: Mocha test driver package for Meteor.
+    url: https://github.com/meteortesting/meteor-mocha
+  - title: lmieulet:meteor-coverage
+    description: Test coverage for Meteor.
+    url: https://github.com/serut/meteor-coverage
+  - title: hubroedu:mocha
+    description: Decaffed cultofcoders:mocha fork.
+    url: https://github.com/hubroedu/meteor-mocha/
+  - title: antwaremx:meteorman
+    description: "Meteorman: A DDP Client with GUI to test Meteor methods and publications (like Postman)."
+    url: https://github.com/antwaremx/meteorman
+- title: SEO
+  description: Search Engine Optimization tools
+  links:
+  - title: ostrio:spiderable-middleware
+    description: "Prerendering (_a.k.a. Spiderable_) with support of ES6 (ECMAScript2015) - Meteor app crawled perfectly by search engines."
+    url: https://github.com/VeliovGroup/spiderable-middleware/
+- title: Files
+  description: Handling files in Meteor
+  links:
+  - title: ostrio:files
+    description: Upload files via DDP, HTTP and WebRTC/DC. To Meteor server FS, AWS, GridFS, DropBox or Google Drive. Fast, secure and robust.
+    url: https://github.com/VeliovGroup/Meteor-Files
+  - title: "@reactioncommerce/file-collections"
+    description: Reaction FileCollections is a set of NPM packages that provide the ability to support file uploads, storage, and downloads in Node and Meteor apps, and in browser JavaScript.
+    url: https://github.com/reactioncommerce/reaction-file-collections
+  - title: netanelgilad:excel
+    description: Parsing and generating excel files (xlsx, xls).
+    url: https://github.com/netanelgilad/meteor-excel
+  - title: mikkelking:slingshot
+    description: Upload files directly to AWS S3, Google Cloud Storage and others in meteor.
+    url: https://github.com/Back2bikes/meteor-slingshot
+- title: Search, sort and paginate
+  description: Search, sort and paginate related tools
+  links:
+  - title: percolate:find-from-publication
+    description: Enable finding all documents that have been published by a given publication.
+    url: https://github.com/versolearning/find-from-publication
+  - title: meteor-publish-join
+    description: A performant NPM package for publishing non-reactive or aggregated values.
+    url: "https://github.com/nlhuykhang/meteor-publish-join#readme"
+  - title: tmeasday:publish-counts
+    description: Publish the count of a cursor, in real time.
+    url: https://github.com/percolatestudio/publish-counts
+  - title: meteorhacks:search-source
+    description: Reactive Data Source for Search.
+    url: https://github.com/meteorhacks/search-source
+  - title: matteodem:easy-search
+    description: Easy-to-use search with Blaze Components (+ Elastic Search Support)
+    url: https://github.com/matteodem/meteor-easy-search
+  - title: alethes:pages
+    description: Out of the box Meteor pagination.
+    url: https://github.com/alethes/meteor-pages
+- title: Mobile
+  description: Mobile Development
+  links:
+  - title: meteor-react-native
+    description: Meteor client for React Native matching Meteor Spec.
+    url: https://github.com/TheRealNate/meteor-react-native
+  - title: meteor-push
+    description: Push notifications for cordova (ios, android) browser (Chrome, Safari, Firefox).
+    url: https://github.com/activitree/meteor-push
+  - title: quave:universal-links
+    description: A Meteor package that allows you to expose your native iOS settings to enable Universal Links.
+    url: https://github.com/quavedev/universal-links
+  - title: meteoric:ionic
+    description: Ionic components for Meteor.
+    url: https://github.com/meteoric/meteor-ionic
+  - title: driftyco:ionic
+    description: Official Ionic support for Meteor.
+    url: https://github.com/driftyco/ionic
+  - title: martijnwalraven:meteor-ios
+    description: Integrates native iOS apps with the Meteor platform through DDP.
+    url: https://github.com/martijnwalraven/meteor-ios
+  - title: delight-im/Android-DDP
+    description: DDP for clients on Android.
+    url: https://github.com/delight-im/Android-DDP
+  - title: okland:accounts-phone
+    description: A login service based on mobile phone number for Meteor.
+    url: https://github.com/okland/accounts-phone
+  - title: okland:camera-ui
+    description: Meteor package for taking photos with user interface, one function call on desktop and mobile. Allows to choose between camera to photoLibrary on mobile.
+    url: https://github.com/okland/camera-ui
+  - title: percolatestudio/cordova-plugin-safe-reload
+    description: Cordova plugin to watch and recover after a broken Meteor Hot Code Push.
+    url: https://github.com/percolatestudio/cordova-plugin-safe-reload
+- title: Data Visualization
+  description: "Data Visualization in Meteor: charts, maps, tables, etc."
+  links:
+  - title: aldeed:tabular
+    description: Reactive datatables for large or small datasets.
+    url: https://github.com/aldeed/meteor-tabular
+  - title: aslagle:reactive-table
+    description: Reactive table for Meteor, using Blaze.
+    url: https://github.com/aslagle/reactive-table/
+  - title: luixal:blaze-paginated-custom-list
+    description: Reactive and paginated item list.
+    url: https://github.com/luixal/meteor-blaze-paginated-custom-list
+  - title: luixal:meteor-apexcharts
+    description: Reactive ApexCharts library packaged for Meteor.
+    url: https://github.com/luixal/meteor-apexcharts
+- title: Analytics
+  description: Analytics
+  links:
+  - title: okgrow:analytics
+    description: Google Analytics, Mixpanel, KISSmetrics (and more) integration for meteor.
+    url: https://github.com/okgrow/analytics/
+  - title: quave:analytics
+    description: A Meteor package that allows you to send your page views and more to Google Analytics.
+    url: https://github.com/quavedev/analytics
+- title: Cron Jobs
+  description: Cron Jobs in Meteor
+  links:
+  - title: msavin:sjobs
+    description: A Meteor-first jobs queue / task scheduler.
+    url: https://github.com/msavin/stevejobs/
+  - title: percolate:synced-cron
+    description: Cron system for Meteor. It supports syncronizing jobs between multiple processes.
+    url: https://github.com/percolatestudio/meteor-synced-cron
+  - title: ostrio:cron-jobs
+    description: Package with similar API to native `setTimeout` and `setInterval` methods, but synced between all running Meteor (NodeJS) instances.
+    url: https://github.com/VeliovGroup/Meteor-CRON-jobs
+- title: Debugging Tools
+  description: Debugging Tools
+  links:
+  - title: meteor-devtools-evolved
+    description: A chrome extension.
+    url: https://github.com/leonardoventurini/meteor-devtools-evolved
+  - title: msavin:mongol
+    description: Visual Editing Tool for Meteor for MongoDB Collections.
+    url: https://github.com/msavin/Mongol/
+  - title: msavin:jetsetter
+    description: Visual Get/Set Tool for Meteor Session Variables.
+    url: https://github.com/msavin/JetSetter
+  - title: babrahams:constellation
+    description: An extensible dev console for Meteor.
+    url: https://github.com/JackAdams/constellation-distro/
+- title: Editor Plugins
+  links:
+  - title: meteor-api
+    description: Meteor addons for Atom.
+    url: https://atom.io/packages/meteor-api
+  - title: meteor-zsh
+    description: Completion for the meteor command.
+    url: "https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#meteor"
+- title: Scaffolding
+  description: Scaffolding
+  links:
+  - title: Meteor Kitchen
+    description: Code generator for Meteor.
+    url: http://www.meteorkitchen.com/
+  - title: iron-cli
+    description: A scaffolding command line tool for Meteor applications.
+    url: https://github.com/iron-meteor/iron-cli
+  - title: maka-cli
+    description: Maka-CLI is a command line tool, which organizes a web application's file structure and automates everyday package installation tasks for various application frameworks.
+    url: https://github.com/maka-io/maka-cli
+- title: Tooling
+  links:
+  - title: ESLint-plugin-Meteor
+    description: ESLint plugin for Meteor.
+    url: https://github.com/dferber90/eslint-plugin-meteor/
+- title: Boilerplate
+  links:
+  - title: "CaptainN - meteor-react-starter"
+    description: A starter project on Meteor with React.
+    url: https://github.com/CaptainN/meteor-react-starter
+  - title: Pup
+    description: ""
+    url: https://github.com/cleverbeagle/pup
+  - title: "matteodem - meteor-boilerplate"
+    description: ""
+    url: https://github.com/matteodem/meteor-boilerplate
+  - title: React with Webpack + Meteor as a backend
+    description: ""
+    url: http://julian.io/react-with-webpack-meteor-as-a-backend/
+- title: Open source apps
+  links:
+  - title: Rocket.Chat
+    description: Realtime chat application built with Meteor.
+    url: https://rocket.chat/
+  - title: Wekan
+    description: Open source Trello-like kanban.
+    url: https://github.com/wekan/wekan
+  - title: Unchained Shop
+    description: Open source Commerce platform developed with Meteor.
+    url: https://github.com/unchainedshop/unchained
+  - title: VulcanJS
+    description: A toolkit to quickly build apps with React, GraphQL & Meteor.
+    url: https://github.com/VulcanJS/Vulcan
+  - title: Nosqlclient
+    description: MongoDB management tool.
+    url: https://github.com/nosqlclient/nosqlclient
+  - title: radgrad2
+    description: Meteor based education management system.
+    url: https://github.com/radgrad/radgrad2
+  - title: coauthor
+    description: Coauthor supercollaboration/discussion forum.
+    url: https://github.com/edemaine/coauthor
+- title: Internationalization
+  links:
+  - title: Meteor-Internationalization
+    description: Super-Lightweight and fast i18n isomorphic driver for Meteor with support of placeholders.
+    url: https://github.com/veliovgroup/Meteor-Internationalization
+  - title: meteor-accounts-t9n
+    description: Translations for meteor account's error messages.
+    url: https://github.com/softwarerero/meteor-accounts-t9n/
+  - title: meteor-universe-i18n
+    description: Internationalization package for React and Meteor.
+    url: https://github.com/vazco/meteor-universe-i18n
+- title: Front End Frameworks
+  description: Alternative Front End Frameworks to Blaze
+  links:
+  - title: React
+    description: Working with React and Meteor.
+    url: http://react-in-meteor.readthedocs.org/en/latest/
+  - title: Vue
+    description: Working with Vue and Meteor (plus single-file components & apollo support).
+    url: https://github.com/meteor-vue
+  - title: Svelte
+    description: Build cybernetically enhanced web apps with Meteor and Svelte.
+    url: https://github.com/zodern/melte
+  - title: Angular 2
+    description: Working with Angular 2 and Meteor.
+    url: https://github.com/Urigo/angular2-meteor
+  - title: Angular
+    description: Working with Angular and Meteor.
+    url: https://github.com/Urigo/angular-meteor
+  - title: Famo.us
+    description: Famo.us and Meteor.
+    url: https://github.com/gadicc/meteor-famous-views/
+  - title: frozeman:build-client
+    description: A tool to bundle the client part of a Meteor app.
+    url: https://github.com/frozeman/meteor-build-client
+  - title: Asteroid
+    description: An alternative client for a Meteor backend.
+    url: https://github.com/mondora/asteroid
+  - title: ddp.js
+    description: Isomorphic JavaScript DDP client.
+    url: https://github.com/mondora/ddp.js
+  - title: elm
+    description: elm as the view layer for a meteor based project.
+    url: https://github.com/ni-ko-o-kin/meteor-elm-example
+- title: Alternative Databases
+  description: Alternative Databases for MongoDB
+  links:
+  - title: vlasky:mysql
+    description: Reactive MySQL for Meteor
+    url: https://github.com/vlasky/meteor-mysql
+  - title: meteor-pg
+    description: New and improved PostgreSQL support for Meteor
+    url: https://github.com/Richie765/meteor-pg
+  - title: ostrio:neo4jdriver
+    description: Neo4j Driver for Meteor, with support of GrapheneDB
+    url: https://github.com/VeliovGroup/ostrio-neo4jdriver/
+  - title: numtel:pg
+    description: Reactive PostgreSQL for Meteor
+    url: https://github.com/numtel/meteor-pg
+  - title: simple:rethink
+    description: RethinkDB integration for Meteor
+    url: https://github.com/Slava/meteor-rethinkdb
+- title: Resources
+  description: Where to discover new Meteor things
+  subcategories:
+  - title: Books
+    links:
+    - title: Meteor Explained
+      description: ""
+      url: https://gumroad.com/l/meteor-explained
+    - title: Secure Meteor
+      description: ""
+      url: https://www.securemeteor.com/
+    - title: meteor-tuts
+      description: Free
+      url: https://www.meteor-tuts.com/
+    - title: Meteor Tips
+      description: Free
+      url: http://meteortips.com/
+    - title: Pro Meteor
+      description: Free
+      url: https://pdfslide.net/documents/pro-meteor-book.html
+    - title: Meteor Cookbook
+      description: ""
+      url: https://github.com/awatson1978/meteor-cookbook
+  - title: Courses
+    links:
+    - title: How to Create an App
+      description: Most updated.
+      url: https://www.youtube.com/c/Howtocreateanappdev/videos
+    - title: EventedMind
+      description: It's old but goes into detail regarding how Meteor internals.
+      url: https://learn-meteor.netlify.app/
+    - title: "Udemy - Learn React and Meteor in 2021: Build a multiplayer game"
+      description: ""
+      url: https://www.udemy.com/course/modern-web-development-with-react-and-meteor-2021/
+    - title: "Udemy - Realtime Applications with Meteor and Vue"
+      description: Course in Spanish.
+      url: https://www.udemy.com/course/meteor-vue
+    - title: leveluptutorials
+      description: Contains some free tutorials but mostly on 1.x.
+      url: https://www.leveluptutorials.com/
+  - title: Tutorials
+    links:
+    - title: "Phusion Passenger: Meteor tutorial"
+      description: ""
+      url: https://github.com/phusion/passenger/wiki/Phusion-Passenger:-Meteor-tutorial
+    - title: When a Meteor finally hits production
+      description: Blog post about deploying Meteor apps
+      url: https://medium.com/@davidyahalomi/when-a-meteor-finally-hits-production-6c37b81f795b
+    - title: Transform any Meteor App into a PWA
+      description: ""
+      url: https://dev.to/jankapunkt/transform-any-meteor-app-into-a-pwa-4k44
+  - title: Blogs
+    links:
+    - title: Official Meteor blog
+      description: ""
+      url: http://blog.meteor.com
+    - title: The Meteor podcast
+      description: ""
+      url: http://podcast.crater.io
+  - title: Websites
+    links:
+    - title: Official website
+      description: ""
+      url: https://www.meteor.com/
+    - title: Official Documentation
+      description: ""
+      url: http://docs.meteor.com/
+    - title: Official Guide
+      description: ""
+      url: http://guide.meteor.com/
+    - title: Atmosphere
+      description: The catalog of Meteor packages, resources and tools.
+      url: https://atmospherejs.com/
+    - title: Packosphere
+      description: Alternative front-end for Meteor package system, built by [Kelly Copley ](https://github.com/copleykj)
+      url: https://packosphere.com/
+    - title: Discover Meteor
+      description: ""
+      url: https://book.discovermeteor.com/
+    - title: Meteorpedia
+      description: ([infrequently](http://www.meteorpedia.com/special/RecentChanges/) updated)
+      url: http://www.meteorpedia.com
+    - title: Meetups
+      description: ""
+      url: http://meteor.meetup.com/
+    - title: Reddit
+      description: ""
+      url: https://www.reddit.com/r/meteor
+    - title: YouTube
+      description: videos from meetups around the world
+      url: https://www.youtube.com/channel/UC3fBiJrFFMhKlsWM46AsAYw
+    - title: Unofficial Meteor FAQ
+      description: ""
+      url: https://github.com/oortcloud/unofficial-meteor-faq
+    - title: The Meteor Chef
+      description: ""
+      url: https://themeteorchef.com
+    subcategories:
+    - title: Q&A
+      links:
+      - title: Stack Overflow
+        description: ""
+        url: http://stackoverflow.com/questions/tagged/meteor?sort=newest&pagesize=15
+      - title: Meteor forums
+        description: ""
+        url: https://forums.meteor.com/
+    - title: Community Newsletters
+      links:
+      - title: zodern
+        description: ""
+        url: https://zodern.me/newsletter.html
+      - title: StorytellerCZ
+        description: ""
+        url: https://forums.meteor.com/t/meteor-community-newsletter/50598
+  - title: Social
+    links:
+    - title: Official Twitter Account
+      description: ""
+      url: https://twitter.com/meteorjs
+    - title: Meteor Community Organization Slack Channel
+      description: ""
+      url: "https://github.com/Meteor-Community-Packages/organization#slack"
+  - title: Work Opportunities
+    links:
+    - title: Awesome Meteor Jobs
+      description: ""
+      url: https://github.com/harryadel/awesome-meteor-jobs
+    - title: We work Meteor
+      description: ""
+      url: https://www.weworkmeteor.com/
+    - title: Official Job Board
+      description: ""
+      url: https://jobs.meteor.com/
+  - title: Related
+    links:
+    - title: Awesome Meteor Developers
+      description: ""
+      url: https://github.com/harryadelb/awesome-meteor-developers
+    - title: Awesome Blaze
+      description: ""
+      url: https://github.com/arggh/awesome-blaze
+  - title: Built With Meteor
+    description: Commercial Grade Applications Built With Meteor
+    links:
+    - title: Qualia
+      description: Real Estate Startup
+      url: https://www.qualia.com/
+    - title: Code Signal
+      description: Skills-based assessment platform
+      url: https://codesignal.com/
+    - title: Pathable
+      description: Events managment suite
+      url: Pathable
+    - title: MaestroQA
+      description: Quality assurance software
+      url: https://www.maestroqa.com/
+  - title: Deprecated
+    description: This section is desginated for resources which are no longer compatible with the current version of Meteor
+    links:
+    - title: Meteor 1.4 + React For Everyone Tutorials
+      description: ""
+      url: https://www.leveluptutorials.com/tutorials/meteor-1-4-react-for-everyone-tutorials
+    - title: Meteor 1.4 For Everyone
+      description: ""
+      url: https://www.leveluptutorials.com/tutorials/meteor-1-4-for-everyone
+    - title: Intermediate Meteor
+      description: ""
+      url: https://www.leveluptutorials.com/tutorials/intermediate-meteor
+    - title: Meteor For Everyone Tutorials
+      description: ""
+      url: https://www.leveluptutorials.com/tutorials/meteor-for-everyone-tutorials
+    - title: "tuts+ - Single Page Web Apps with Meteor"
+      description: ""
+      url: http://code.tutsplus.com/courses/single-page-web-apps-with-meteor
+    - title: Building a CMS-powered blog in Meteor
+      description: ""
+      url: https://buttercms.com/blog/meteor-cms-blog-tutorial
+    - title: "scotch.io - Building a Slack Clone in Meteor"
+      description: ""
+      url: https://scotch.io/tutorials/building-a-slack-clone-in-meteor-js-getting-started
+    - title: Contributing
+      description: Your contributions are always welcome!
+      url: https://github.com/urigo/awesome-meteor/blob/master/CONTRIBUTING.md

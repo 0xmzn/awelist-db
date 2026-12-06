@@ -1,0 +1,697 @@
+- title: Main Language-Related Repositories
+  links:
+  - title: "F# main repository"
+    description: ""
+    url: https://github.com/dotnet/fsharp
+  - title: "F# projects"
+    description: ""
+    url: https://github.com/fsprojects
+  - title: "F# suggestions"
+    description: ""
+    url: https://github.com/fsharp/fslang-suggestions
+  - title: "F# RFCs"
+    description: ""
+    url: https://github.com/fsharp/fslang-design
+- title: Actor Frameworks
+  links:
+  - title: Akka.NET
+    description: Community-driven port of the popular Java/Scala framework Akka to .NET.
+    url: https://github.com/akkadotnet/akka.net
+  - title: Akkling
+    description: "F# typed API for Akka.NET."
+    url: https://github.com/Horusiath/Akkling
+  - title: Orleankka
+    description: Functional extension for Microsoft Orleans framework.
+    url: https://github.com/OrleansContrib/Orleankka
+  - title: Orleans
+    description: Distributed virtual actor model.
+    url: https://github.com/dotnet/orleans
+  - title: Proto.actor
+    description: Cross-platform actor framework for .NET, Go, Java and Kotlin.
+    url: https://github.com/AsynkronIT/protoactor-dotnet
+- title: Build Tools
+  links:
+  - title: FAKE
+    description: "\"F# Make\" is a cross platform build automation system."
+    url: https://github.com/fsharp/FAKE
+  - title: Xake
+    description: "Another Make utility implementation on F#, fully declarative with no-brain parallelism, inspired by Shake."
+    url: https://github.com/OlegZee/Xake
+- title: Cloud
+  links:
+  - title: Chia
+    description: "An F# library which contains HelperFunctions for reporting, logging and Azure cloud operations."
+    url: https://github.com/DanpowerGruppe/Chia
+  - title: Farmer
+    description: Repeatable Azure deployments with ARM templates made easy.
+    url: https://github.com/CompositionalIT/farmer
+  - title: FsFirestore
+    description: "Functional F# library to access Firestore database hosted on Google Cloud Platform (GCP) or Firebase."
+    url: https://github.com/mrbandler/FsFirestore
+  - title: Pulumi.FSharp.Extensions
+    description: "F# computational expressions to reduce boilerplate in Pulumi code."
+    url: https://github.com/UnoSD/Pulumi.FSharp.Extensions
+- title: Code Analysis
+  links:
+  - title: Ionide FSharp.Analyzers.SDK
+    description: "Library for building custom analyzers for F# / FSharp.Analyzers.Cli."
+    url: https://github.com/ionide/FSharp.Analyzers.SDK
+- title: Code Generation
+  links:
+  - title: Hawaii
+    description: "A dotnet CLI tool to generate type-safe F# clients from OpenAPI/Swagger services."
+    url: https://github.com/Zaid-Ajaj/Hawaii
+  - title: Myriad
+    description: A pre-compilation code generator.
+    url: https://github.com/MoiraeSoftware/myriad
+- title: Compilers for Other Platforms
+  links:
+  - title: Fable
+    description: "F# to JavaScript compiler."
+    url: https://github.com/fable-compiler/Fable
+  - title: Fez
+    description: "F# to Erlang compiler."
+    url: https://github.com/kjnilsson/fez
+  - title: FunScript
+    description: "F# to JavaScript compiler with JQuery etc. mappings through a TypeScript type provider."
+    url: https://github.com/ZachBray/FunScript
+  - title: Juniper
+    description: Functional Reactive Programming for the Arduino and other microcontrollers.
+    url: https://github.com/calebh/Juniper
+- title: Concurrent, Asynchronous, and Parallel Programming
+  links:
+  - title: FIO
+    description: "A type-safe, highly concurrent and asynchronous library for F# based on pure functional programming."
+    url: https://github.com/iyyel/fio
+  - title: FSharp.Control.AsyncSeq
+    description: Asynchronous sequence support, integration with `IAsyncEnumerable`.
+    url: https://github.com/fsprojects/FSharp.Control.AsyncSeq
+  - title: FSharp.Control.FusionTasks
+    description: "F# Async workflow <--> .NET Task/ValueTask easy seamless interoperability library."
+    url: https://github.com/kekyo/FSharp.Control.FusionTasks
+  - title: FSharpx.Async
+    description: "Collection of asynchronous programming utilities for F#."
+    url: https://github.com/fsprojects/FSharpx.Async
+  - title: Hopac
+    description: "Concurrent ML style concurrent programming library for F#."
+    url: https://github.com/Hopac/Hopac
+  - title: IcedTasks
+    description: Cold tasks, cancellable tasks, and extensions for the `async` workflow.
+    url: https://github.com/TheAngryByrd/IcedTasks
+  - title: Ply
+    description: "High performance System.Threading.(Value)Task computation expressions for F#."
+    url: https://github.com/crowded/ply
+  - title: Reaction.AsyncRx
+    description: "An implementation of Async Observables in F# for .NET and Fable."
+    url: https://github.com/dbrattli/Reaction
+  - title: TaskBuilder.fs
+    description: "F# computation expression builder for System.Threading.Tasks."
+    url: https://github.com/rspeele/TaskBuilder.fs
+- title: Configuration
+  links:
+  - title: Argu
+    description: "Declarative CLI argument/XML configuration parser for F# applications."
+    url: https://github.com/fsprojects/Argu
+  - title: FsConfig
+    description: "F# library for reading configuration data from environment variables and AppSettings with type safety."
+    url: https://github.com/demystifyfp/FsConfig
+  - title: Skid
+    description: Simple, single-file portable CLI utility for configuration templating.
+    url: https://github.com/Meyhem/Skid
+  - title: docopt.fs
+    description: "Command line arguments parser, F# port of [docopt](https://github.com/docopt/docopt)."
+    url: https://github.com/docopt/docopt.fs/
+- title: Data Science
+  links:
+  - title: Deedle
+    description: Exploratory data library for .NET.
+    url: https://github.com/BlueMountainCapital/Deedle
+  - title: DiffSharp
+    description: Functional automatic differentiation (AD) library.
+    url: https://github.com/DiffSharp/DiffSharp
+  - title: FsLab
+    description: A collection of libraries for data-science. It provides a rapid development environment that lets you write advanced analysis with few lines of production-quality code.
+    url: https://github.com/fslaborg/FsLab
+  - title: IfSharp
+    description: "F# for Jupyter Notebooks."
+    url: https://github.com/fsprojects/IfSharp
+  - title: Math.NET Numerics
+    description: "Methods and algorithms for numerical computations in science, engineering and every day use. F# specific bindings available."
+    url: https://github.com/mathnet/mathnet-numerics
+  - title: Math.NET Symbolics
+    description: "A basic open source computer algebra library for .NET, Silverlight and Mono written entirely in F#."
+    url: https://github.com/mathnet/mathnet-symbolics/
+  - title: SIMDArray
+    description: SIMD enhanced Array extensions for faster computation.
+    url: https://github.com/jackmott/SIMDArray
+  - title: Synapses
+    description: "Neural network library in F#."
+    url: https://github.com/mrdimosthenis/Synapses
+  - title: m2cgen
+    description: "A CLI tool to transpile trained classic ML models into a native F# code with zero dependencies."
+    url: https://github.com/BayesWitnesses/m2cgen
+- title: Development Tools
+  subcategories:
+  - title: IDE
+    links:
+    - title: "F# Playground"
+      description: "Minimal playground for F#."
+      url: https://github.com/Seng-Jik/FSharpPlayground
+    - title: JetBrains Rider
+      description: "Cross-platform .NET IDE with F# support (Proprietary, free for non-commercial use)."
+      url: https://www.jetbrains.com/rider
+    - title: MonoDevelop
+      description: Cross-platform IDE mostly aimed at Mono/.NET developers.
+      url: http://www.monodevelop.com/
+    - title: Visual Studio
+      description: "IDE from Microsoft with first class F# support (Windows only, Proprietary)."
+      url: https://www.visualstudio.com/
+  - title: Editor Plugins
+    links:
+    - title: "Emacs F# mode"
+      description: "F# support in Emacs (including Intellisense and Interactive mode)."
+      url: https://github.com/fsharp/emacs-fsharp-mode
+    - title: FSharpFar
+      description: "F# support for Far Manager."
+      url: https://github.com/nightroman/FarNet
+    - title: FSharpLint
+      description: "F# code linter."
+      url: https://github.com/fsprojects/FSharpLint
+    - title: Fantomas
+      description: "F# code formatter."
+      url: https://github.com/fsprojects/fantomas
+    - title: Ionide
+      description: "Atom Editor and Visual Studio Code package suite for cross platform F# development."
+      url: http://ionide.io/
+    - title: "Vim F#"
+      description: "F# support for Vim."
+      url: https://github.com/fsharp/vim-fsharp
+    - title: VimSpeak
+      description: A tool to control Vim with your voice using speech recognition.
+      url: https://github.com/AshleyF/VimSpeak
+    - title: fsharp-notebook
+      description: "Data science notebook for F# Interactive."
+      url: https://github.com/pablofrommars/fsharp-notebook
+    - title: neofsharp.vim
+      description: "Basic F# support for (Neo)Vim."
+      url: https://github.com/adelarsq/neofsharp.vim
+  - title: Performance Analysis
+    links:
+    - title: fasm
+      description: "F# JIT disassembler, as a dotnet tool."
+      url: https://github.com/d-edge/fasm
+- title: General Purpose Libraries
+  links:
+  - title: Aether
+    description: "Optics library for F#, similar to the Haskell Data.Lens package."
+    url: https://github.com/xyncro/aether
+  - title: Chessie
+    description: Railway-oriented programming.
+    url: https://github.com/fsprojects/Chessie
+  - title: Donald
+    description: "A simple F# interface for ADO.NET."
+    url: https://github.com/pimbrouwers/Donald
+  - title: DustyTables
+    description: "Thin F# API for SqlClient for easy data access to ms sql server with functional seasoning on top."
+    url: https://github.com/Zaid-Ajaj/DustyTables
+  - title: ExtCore
+    description: "Extended core library for F#."
+    url: https://github.com/jack-pappas/ExtCore
+  - title: FSharp.CosmosDb
+    description: "An F# wrapper around the CosmosDB SDK, making it more functional-friendly."
+    url: https://github.com/aaronpowell/fsharp.cosmosdb
+  - title: FSharp.HashCollections
+    description: Fast hash-based immutable map and set.
+    url: https://github.com/mvkara/fsharp-hashcollections
+  - title: FSharpLu
+    description: Lightweight utilities for string manipulations, logging, collection data structures, file operations, text processing, security, async, parsing, diagnostics, configuration files and Json serialization.
+    url: https://github.com/Microsoft/fsharplu
+  - title: FSharpPlus
+    description: "Extensions for F#."
+    url: https://github.com/gmpl/FSharpPlus
+  - title: FSharpx.Extras
+    description: "A collection of libraries and tools for use with F#."
+    url: https://github.com/fsprojects/FSharpx.Extras
+  - title: Fli
+    description: Computational expression to run system processes and manage their output.
+    url: https://github.com/CaptnCodr/Fli
+  - title: Fling
+    description: Significantly reduces boilerplate needed to efficiently save/load complex domain entities to/from multiple tables.
+    url: https://github.com/cmeeren/Fling
+  - title: FsToolkit.ErrorHandling
+    description: Clear, simple and powerful error handling with railway-oriented programming. Inspired by Chessie.
+    url: https://github.com/demystifyfp/FsToolkit.ErrorHandling
+  - title: Fumble
+    description: "Thin F# API for SQLite for easy data access to SQLite database with functional seasoning on top."
+    url: https://github.com/tforkmann/Fumble
+  - title: Linq.Expression.Optimizer
+    description: "Optimizer for System.Linq.Expression trees: boolean algebra, constant and anonymous-type elimination."
+    url: https://github.com/Thorium/Linq.Expression.Optimizer
+  - title: LiteDB.FSharp
+    description: "F# Support for [LiteDB](https://github.com/mbdavid/LiteDB), an embedded single file database for .NET."
+    url: https://github.com/Zaid-Ajaj/LiteDB.FSharp
+  - title: Npgsql.FSharp
+    description: "Thin F# wrapper around [Npgsql](https://github.com/npgsql/npgsql), the PostgreSQL database driver."
+    url: https://github.com/Zaid-Ajaj/Npgsql.FSharp
+  - title: SqlHydra
+    description: "Suite of NuGet packages for working with databases in F# including query expressions and code generation tools (for generating strongly typed F# DTO record types based on your database tables). Supports MySQL, PostgreSQL, Oracle, SQL Server, and SQLite."
+    url: https://github.com/JordanMarr/SqlHydra
+  - title: TypeShape
+    description: "Small, extensible F# library for practical generic programming."
+    url: https://github.com/eiriktsarpalis/TypeShape
+  - title: Validus
+    description: "A composable validation library for F#, with built-in validators for most primitive types and easily extended through custom validators."
+    url: https://github.com/pimbrouwers/Validus
+  - title: Vp.FSharp.Sql
+    description: "Generic F# ADO provider wrapper (SqlServer, PostgreSQL, SQLite)."
+    url: https://github.com/veepee-oss/Vp.FSharp.Sql
+- title: Game Development
+  links:
+  - title: FsUnity
+    description: "F# libraries, tools, and plugins for the Unity game engine."
+    url: https://github.com/FsUnity
+  - title: Garnet
+    description: "Lightweight game composition library for F# with entity-component-system (ECS) and actor-like messaging features."
+    url: https://github.com/bcarruthers/garnet
+  - title: Godot
+    description: "Tutorial how to use F# with Godot."
+    url: https://www.lkokemohr.de/fsharp_godot.html
+  - title: Nu Game Engine
+    description: "Functional 2D and 3D cross-platform game engine built in F#."
+    url: https://github.com/bryanedds/Nu
+- title: GUI
+  links:
+  - title: Avalonia.FuncUI
+    description: "Develop cross-platform MVU GUI Applications using F# and Avalonia."
+    url: https://github.com/fsprojects/Avalonia.FuncUI
+  - title: Elmish.WPF
+    description: Elmish (or MVU) approach to WPF programming.
+    url: https://github.com/elmish/Elmish.WPF
+  - title: Epoxy
+    description: An independent flexible XAML MVVM library for .NET.
+    url: https://github.com/kekyo/epoxy
+  - title: Fabulous
+    description: "F# functional app development, using declarative dynamic UI."
+    url: https://github.com/fabulous-dev/Fabulous
+- title: HTTP Clients
+  links:
+  - title: FsHttp
+    description: "A convenient library for consuming HTTP/REST endpoints via F#."
+    url: https://github.com/ronaldschlenker/FsHttp
+  - title: Http.fs
+    description: "A simple, functional HTTP client library for F#."
+    url: https://github.com/haf/Http.fs
+  - title: Oryx
+    description: A high performance .NET cross-platform functional HTTP request handler library for writing HTTP clients and orchestrating web requests.
+    url: https://github.com/cognitedata/oryx
+- title: Logging
+  links:
+  - title: FsLibLog
+    description: "A single file you can copy and paste or add through Paket GitHub dependencies to provide your F# library with a logging abstraction."
+    url: https://github.com/TheAngryByrd/FsLibLog
+  - title: Logary
+    description: High performance, multi-target logging, metric, tracing and health-check library for mono and .NET.
+    url: https://github.com/logary/logary/
+- title: Package Management
+  links:
+  - title: NuGet
+    description: The package manager for the Microsoft development platform including .NET.
+    url: https://www.nuget.org/
+  - title: Paket
+    description: Dependency manager for .NET with support for NuGet packages and Git repositories.
+    url: https://github.com/fsprojects/Paket
+- title: Parsing
+  links:
+  - title: FParsec
+    description: "The parser combinator library for F#."
+    url: https://github.com/stephan-tolksdorf/fparsec
+  - title: FsAttoparsec
+    description: "Port of Bryan O'Sullivan's attoparsec from Haskell to F#."
+    url: https://github.com/haf/FsAttoparsec
+  - title: XParsec
+    description: "Extensible, type-and-source-polymorphic, non-linear applicative parser combinator library for F# 3.0 and 4.0."
+    url: https://github.com/corsis/XParsec
+- title: Serialization
+  links:
+  - title: FSharp.Json
+    description: Reflection-based serialization library.
+    url: https://github.com/vsapronov/FSharp.Json
+  - title: FSharp.SystemTextJson
+    description: "System.Text.Json extensions for F# types."
+    url: https://github.com/Tarmil/FSharp.SystemTextJson
+  - title: Fleece
+    description: "JSON mapper for F#. It simplifies mapping from a Json library's JsonValue onto your types, and mapping from your types onto JsonValue."
+    url: https://github.com/mausch/Fleece
+  - title: FsCodec
+    description: "F# Event-Union Contract Encoding with versioning tolerant converters."
+    url: https://github.com/jet/FsCodec
+  - title: FsPickler
+    description: Fast, multi-format messaging serializer for .NET.
+    url: https://github.com/mbraceproject/FsPickler
+  - title: Legivel
+    description: "F# Yaml 1.2 parser."
+    url: https://github.com/fjoppe/Legivel
+  - title: Thoth.Json
+    description: JSON encoder/decoder library inspired by Elm.
+    url: https://thoth-org.github.io/Thoth.Json/
+- title: Simulation
+  links:
+  - title: "F# RISC-V Instruction Set formal specification"
+    description: RISC-V CPU formal ISA Specification. RISC-V CPU simulator with ELF files execution.
+    url: https://github.com/mrLSD/riscv-fs
+- title: Static Site Generators
+  links:
+  - title: SkunkHTML
+    description: Markdown blog with GitHub Pages.
+    url: https://github.com/mg0x7BE/skunk-html
+- title: Testing
+  links:
+  - title: Expecto
+    description: "Smooth testing framework for F# with tests-as-values and parallelism by default."
+    url: https://github.com/haf/expecto
+  - title: Faqt
+    description: "Fantastic fluent assertions for your F# tests and domain code."
+    url: https://github.com/cmeeren/Faqt
+  - title: FsCheck
+    description: Random testing for .NET.
+    url: https://github.com/fscheck/FsCheck
+  - title: FsUnit
+    description: "Makes unit-testing with F# more enjoyable. It adds a special syntax to your favorite .NET testing framework."
+    url: https://github.com/fsprojects/FsUnit
+  - title: NBomber
+    description: Simple load testing framework for Pull and Push scenarios.
+    url: https://github.com/PragmaticFlow/NBomber
+  - title: Persimmon
+    description: "Unit test framework for F# using computation expressions."
+    url: https://github.com/persimmon-projects/Persimmon
+  - title: altcover
+    description: Cross-platform coverage gathering and processing tool set for .NET/.NET core and Mono.
+    url: https://github.com/SteveGilham/altcover
+  - title: canopy
+    description: "F# web automation and testing framework."
+    url: https://github.com/lefthandedgoat/canopy
+  - title: fsharp-hedgehog
+    description: "Property-based testing system for F#."
+    url: https://github.com/hedgehogqa/fsharp-hedgehog
+  - title: unquote
+    description: "Write F# unit test assertions as quoted expressions."
+    url: https://github.com/swensensoftware/unquote
+  - title: xUnit.net
+    description: Free, open source, community-focused unit testing tool for the .NET Framework.
+    url: https://xunit.net/
+- title: Type Providers
+  links:
+  - title: AzureStorageTypeProvider
+    description: "F# Azure type provider which can be used to explore Blob, Table and Queue Azure Storage assets and easily apply CRUD operations on them."
+    url: https://github.com/fsprojects/AzureStorageTypeProvider
+  - title: DynamicsCRMProvider
+    description: Type provider for Microsoft Dynamics CRM 2011.
+    url: https://github.com/fsprojects/DynamicsCRMProvider
+  - title: EasyBuild.FileSystemProvider
+    description: Type provider to provide a typed representation of files and directories based on your project structure or a virtual file system.
+    url: https://github.com/easybuild-org/EasyBuild.FileSystemProvider
+  - title: ExcelProvider
+    description: Excel type provider.
+    url: https://github.com/fsprojects/ExcelProvider
+  - title: FSharp.Configuration
+    description: The project contains type providers for the configuration of .NET projects. Handles AppSettings, ResX, Yaml and Ini files.
+    url: https://github.com/fsprojects/FSharp.Configuration
+  - title: FSharp.Data.Npgsql
+    description: "F# type providers library on a top of well-known Npgsql ADO.NET client library."
+    url: https://github.com/demetrixbio/FSharp.Data.Npgsql
+  - title: FSharp.Data.SqlClient
+    description: "F# type provider for statically typed access to T-SQL command parameters and result set."
+    url: https://github.com/fsprojects/FSharp.Data.SqlClient
+  - title: FSharp.Data.Tdms
+    description: "TDMS support for F#."
+    url: https://github.com/mettekou/FSharp.Data.Tdms
+  - title: FSharp.Data.Toolbox
+    description: Library for various data access APIs based on FSharp.Data. The library currently includes the Twitter type provider for access to Twitter users and feeds, and SAS type provider to read SAS dataset files.
+    url: https://github.com/fsprojects/FSharp.Data.Toolbox
+  - title: FSharp.Data.TypeProviders
+    description: Library that contains type providers for `.edmx` files, `.dbml` files, WSDL services, OData services, and SQL databases.
+    url: https://github.com/fsprojects/FSharp.Data.TypeProviders
+  - title: FSharp.Data
+    description: Data science library that contains type providers for CSV, HTML, JSON, XML, and WorldBank data.
+    url: https://github.com/fsharp/FSharp.Data
+  - title: FSharp.Management
+    description: The project contains various type providers for the management of the machine. Handles file system, registry, Windows Management Instrumentation, PowerShell and SystemTimeZones.
+    url: https://github.com/fsprojects/FSharp.Management
+  - title: FSharp.Text.RegexProvider
+    description: Type provider for regular expressions.
+    url: https://github.com/fsprojects/FSharp.Text.RegexProvider
+  - title: Facil
+    description: "Generates F# data access source code from SQL queries and stored procedures."
+    url: https://github.com/cmeeren/Facil
+  - title: FsXaml
+    description: "F# Tools for working with XAML Projects."
+    url: https://github.com/fsprojects/FsXaml
+  - title: FsYaml
+    description: "Typed Yaml library for F#."
+    url: https://github.com/bleis-tift/FsYaml
+  - title: GraphProvider
+    description: "`.dgml` state machine type provider."
+    url: https://github.com/fsprojects/GraphProvider
+  - title: MatDataProvider
+    description: Erased type provider for `.mat` files (binary MATLAB format files).
+    url: https://github.com/fsprojects/matprovider
+  - title: R Type Provider
+    description: Type provider to interop with R.
+    url: https://github.com/BlueMountainCapital/FSharpRProvider
+  - title: Rezoom.SQL
+    description: "Statically typed SQL for F#."
+    url: https://github.com/rspeele/Rezoom.SQL
+  - title: S3Provider
+    description: Experimental type provider for Amazon S3.
+    url: https://github.com/fsprojects/S3Provider
+  - title: SQLProvider
+    description: "General F# SQL database erasing type provider, supporting LINQ queries, schema exploration, individuals, CRUD operations and much more besides."
+    url: https://github.com/fsprojects/SQLProvider
+  - title: SwaggerProvider
+    description: Generative type provider for Swagger.
+    url: https://github.com/fsprojects/SwaggerProvider
+  subcategories:
+  - title: Creating Type Providers
+    links:
+    - title: FSharp.TypeProviders.StarterPack
+      description: "The ProvidedTypes SDK for creating F# type providers."
+      url: https://github.com/fsprojects/FSharp.TypeProviders.StarterPack
+- title: Visualization
+  links:
+  - title: FSharp.Charting
+    description: "Charting library suitable for interactive F# scripting."
+    url: https://github.com/fslaborg/FSharp.Charting
+  - title: GG.Net
+    description: Visualization library for data scientists.
+    url: https://github.com/pablofrommars/GGNet
+  - title: Plotly.NET
+    description: "A Plotly-based general purpose plotting library for F#."
+    url: https://github.com/plotly/Plotly.NET
+  - title: SharpVG
+    description: "Create SVG vector graphics in F#."
+    url: https://github.com/ChrisNikkel/SharpVG
+  - title: XPlot
+    description: "A plotting library for the F# programming language."
+    url: https://github.com/fslaborg/XPlot
+- title: Web Frameworks
+  links:
+  - title: Bolero
+    description: "F# in WebAssembly, develop SPAs with the full power of F# and .NET Blazor."
+    url: https://github.com/fsbolero/Bolero/
+  - title: Falco
+    description: "A functional-first toolkit for building brilliant ASP.NET Core applications using F#."
+    url: https://github.com/pimbrouwers/Falco/
+  - title: Felicity
+    description: "Boilerplate-free, idiomatic JSON:API for your beautiful, idiomatic F# domain model."
+    url: https://github.com/cmeeren/Felicity
+  - title: Feliz
+    description: "A fresh retake of the React API in Fable and a collection of high-quality components to build React applications in F#."
+    url: https://github.com/Zaid-Ajaj/Feliz
+  - title: Genit
+    description: "Cross-platform website generator and server using F#, Suave and PostgreSQL or MS SQL Server."
+    url: https://github.com/lefthandedgoat/genit
+  - title: Giraffe
+    description: "Native functional ASP.NET Core web framework for F# developers."
+    url: https://github.com/giraffe-fsharp/Giraffe
+  - title: Oxpecker
+    description: "ASP.NET Core based F# framework + supporting tools (ViewEngine, Htmx, OpenApi)."
+    url: https://github.com/Lanayx/Oxpecker
+  - title: Saturn
+    description: "Opinionated, web development framework for F# which implements the server-side, functional MVC pattern."
+    url: https://github.com/SaturnFramework/Saturn
+  - title: Suave
+    description: "A simple web development F# library providing a lightweight web server and a set of combinators to manipulate route flow and task composition."
+    url: https://github.com/SuaveIO/suave
+  - title: WebSharper
+    description: "F#-based web programming platform including a compiler from F# code to JavaScript."
+    url: https://github.com/intellifactory/websharper
+- title: .NET Core Templates
+  links:
+  - title: "ASP.NET Core WebAPI F# Template"
+    description: "`dotnet new -i WebAPI.FSharp.Template::*`"
+    url: https://github.com/MNie/FSharpNetCoreWebApiTemplate
+  - title: Expecto Template
+    description: "`dotnet new -i Expecto.Template::*`"
+    url: https://github.com/MNie/Expecto.Template
+  - title: "Fable, F# |> Babel"
+    description: "`dotnet new -i Fable.Template::*`"
+    url: http://fable.io
+  - title: Fable-elmish
+    description: "`dotnet new -i Fable.Template.Elmish.React::*`"
+    url: https://github.com/fable-compiler/fable-elmish
+  - title: Giraffe Template
+    description: "`dotnet new -i \"giraffe-template::*\"`"
+    url: https://github.com/giraffe-fsharp/giraffe-template
+  - title: MiniScaffold
+    description: "F# Template for creating and publishing libraries targeting .NET Full (net45) and Core (netstandard1.6), `dotnet new -i MiniScaffold::*`"
+    url: https://github.com/TheAngryByrd/MiniScaffold
+  - title: NancyFx Template
+    description: "`dotnet new -i NancyFx.Core.Template::*`"
+    url: https://github.com/MNie/NancyFxCore
+  - title: SAFE Stack Template
+    description: "`dotnet new -i SAFE.Template::*`"
+    url: https://github.com/SAFE-Stack/SAFE-template
+- title: Resources
+  subcategories:
+  - title: Blogs
+    links:
+    - title: ".NET Blog (F# tag)"
+      description: "News and discussions about F# from the .NET team."
+      url: https://devblogs.microsoft.com/dotnet/tag/f/
+    - title: Codesuji
+      description: "A community member blog, focusing on functional aspects on F#."
+      url: https://codesuji.com
+    - title: Krzysztof Cieslak
+      description: A blog of the Ionide maintainer.
+      url: https://kcieslak.io/
+    - title: Mark Seemann
+      description: A blog discussing various aspects of software design.
+      url: https://blog.ploeh.dk/
+    - title: "Sergey Tihon (F# Weekly)"
+      description: Weekly newsletter collected across the ecosystem.
+      url: https://sergeytihon.com/
+    - title: Tomas Petricek
+      description: A well-known community member working on a diverse set of topics.
+      url: http://tomasp.net/blog/
+  - title: Books
+    links:
+    - title: Domain Modeling Made Functional by Scott Wlaschin
+      description: "Tackle software complexity with domain-driven design and F#."
+      url: https://pragprog.com/titles/swdddf/domain-modeling-made-functional/
+    - title: "F# in Action by Isaac Abraham"
+      description: "A practical guide in software development in F#."
+      url: https://www.manning.com/books/f-sharp-in-action
+  - title: Cheatsheets
+    links:
+    - title: "F# Snips"
+      description: "Share your snippets of F# code."
+      url: https://fssnip.net/
+    - title: "F# cheatsheet"
+      description: Quick reference for the main language features.
+      url: https://fsprojects.github.io/fsharp-cheatsheet/
+    - title: "F# tour"
+      description: Official language tour from Microsoft.
+      url: https://docs.microsoft.com/en-us/dotnet/articles/fsharp/tour
+    - title: "Guide for C# devs to learn F#"
+      description: "A 30-minute F# tutorial for C# programmers, with back-to-back code snippets."
+      url: https://github.com/knocte/2fsharp/blob/master/csharp2fsharp.md
+    - title: "Guide for Python devs to learn F#"
+      description: "A 30-minute F# tutorial for Python programmers, with back-to-back code snippets."
+      url: https://github.com/knocte/2fsharp/blob/master/python2fsharp.md
+    - title: "Guide for Rust devs to learn F#"
+      description: "Informal manual for users of Rust and F# to read through to learn about the other language."
+      url: https://github.com/Dhghomon/rust-fsharp
+    - title: "Learn F# in Y minutes"
+      description: "A guide recommended to quickly start programming in F#."
+      url: https://learnxinyminutes.com/docs/fsharp
+  - title: Community
+    links:
+    - title: "Amplifying F#"
+      description: ""
+      url: https://amplifyingfsharp.io
+    - title: "F# on BlueSky"
+      description: ""
+      url: https://bsky.app/hashtag/fsharp
+    - title: "F# on Discord"
+      description: ""
+      url: https://discord.com/invite/fsharp-196693847965696000
+    - title: "F# on Discourse"
+      description: ""
+      url: https://forums.fsharp.org/
+    - title: "F# on Reddit"
+      description: ""
+      url: https://www.reddit.com/r/fsharp/
+    - title: "F# on Telegram"
+      description: ""
+      url: https://t.me/fsharp_chat
+    - title: "F# on Twitter"
+      description: ""
+      url: https://x.com/hashtag/fsharp
+  - title: Other Lists
+    links:
+    - title: Awesome .NET!
+      description: Collection of awesome .NET libraries, tools, frameworks and software.
+      url: https://github.com/quozd/awesome-dotnet
+    - title: "Companies using F#"
+      description: "Community curated list of companies that use F# (maybe useful if you're looking for a job?)"
+      url: https://github.com/fsprojects/fsharp-companies
+    - title: "F# Community Projects"
+      description: "Everything produced by the F# community."
+      url: http://fsharp.org/community/projects/
+    - title: Fable Resources
+      description: A curated list of useful Fable-related tutorials, libraries and software.
+      url: https://fable.io/resources.html
+  - title: Websites
+    links:
+    - title: Decompiler.com
+      description: "Online C#/VB/F# decompiler."
+      url: https://www.decompiler.com/
+    - title: DotNetFiddle
+      description: Online REPL.
+      url: https://dotnetfiddle.net/
+    - title: "F# Software Foundation"
+      description: Main website.
+      url: http://fsharp.org/
+    - title: "F# for Fun and Profit"
+      description: Reference tutorials.
+      url: https://fsharpforfunandprofit.com/
+    - title: SharpLab
+      description: "C#/VB/F# compiler playground."
+      url: https://sharplab.io/
+    - title: "Try F#"
+      description: Online tutorials, currently without execution of code due to Silverlight dependency.
+      url: https://try.fsharp.org/
+    - title: cs2fs
+      description: "Transform C# code to F# code."
+      url: https://jindraivanek.gitlab.io/cs2fs-online
+    - title: fantomas-tools
+      description: A set of Fantomas related tools like AST viewer and online bug reporter.
+      url: https://fsprojects.github.io/fantomas-tools
+  - title: Videos
+    links:
+    - title: "Amplifying F# YouTube Channel"
+      description: ""
+      url: https://www.youtube.com/@amplifyingfsharp
+    - title: "F# Online YouTube Channel"
+      description: ""
+      url: https://www.youtube.com/@fonline6018
+    - title: "Austin F# Meetup Group Recorded Presentations"
+      description: ""
+      url: http://usergroup.tv/videos/category/group/austin-f-meetup
+    - title: "F# Chats on performance"
+      description: ""
+      url: https://www.youtube.com/watch?v=EIBRoNEpg6c&list=PLqWncHdBPoD4O1sr2Q3W9gAuJ30s09U2r
+    - title: "Fast Dictionary in F#"
+      description: ""
+      url: https://www.youtube.com/watch?v=KMR2y1vcO-s&list=PLqWncHdBPoD4-d_VSZ0MB0IBKQY0rwYLd
+    - title: "Intro to F#"
+      description: ""
+      url: https://www.youtube.com/watch?v=1ioGr701c5Q&list=PLqWncHdBPoD4YEWoXQlRj1tiTc96HZxH8
+    - title: Topological Sort
+      description: ""
+      url: https://www.youtube.com/playlist?list=PLqWncHdBPoD5hEK31CcfmTHP-7icw2Xd0
+  - title: Courses
+    links:
+    - title: "Write yourself a scheme in 48 hours using F#"
+      description: ""
+      url: https://write-yourself-a-scheme.pangwa.com/

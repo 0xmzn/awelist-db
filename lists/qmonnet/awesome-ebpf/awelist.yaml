@@ -1,0 +1,847 @@
+- title: Reference Documentation
+  subcategories:
+  - title: eBPF Essentials
+    links:
+    - title: ebpf.io
+      description: A gateway to discover all the basics of eBPF, including a listing of the main related projects and of community resources.
+      url: https://ebpf.io/
+    - title: Cilium's BPF and XDP Reference Guide
+      description: In-depth documentation about most features and aspects of eBPF.
+      url: http://docs.cilium.io/en/latest/bpf/
+    - title: docs.ebpf.io
+      description: Providing technical documentation for eBPF.
+      url: https://docs.ebpf.io/
+  - title: Kernel Documentation
+    links:
+    - title: BPF Documentation
+      description: Index for BPF-related documentation coming with the Linux kernel.
+      url: https://www.kernel.org/doc/html/latest/bpf/index.html
+    - title: linux/Documentation/networking/filter.rst
+      description: eBPF specification (somewhat outdated; information should still be valid, but not exhaustive).
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/Documentation/networking/filter.rst
+    - title: BPF Design Q&A
+      description: Frequently Asked Questions on the decisions behind the BPF infrastructure.
+      url: https://www.kernel.org/doc/html/latest/bpf/bpf_design_QA.html
+    - title: HOWTO interact with BPF subsystem
+      description: Frequently Asked Questions about contributing to eBPF development.
+      url: https://www.kernel.org/doc/html/latest/bpf/bpf_devel_QA.html
+  - title: Manual Pages
+    links:
+    - title: "`bpf(2)`"
+      description: Manual page about the `bpf()` system call, used to manage BPF programs and maps from userspace.
+      url: http://man7.org/linux/man-pages/man2/bpf.2.html
+    - title: "`tc-bpf(8)`"
+      description: Manual page about using BPF with tc, including example commands and samples of code.
+      url: http://man7.org/linux/man-pages/man8/tc-bpf.8.html
+    - title: "`bpf-helpers(7)` man page"
+      description: Description of the in-kernel helper functions forming the BPF standard library.
+      url: http://man7.org/linux/man-pages/man7/bpf-helpers.7.html
+  - title: Other
+    links:
+    - title: RFC 9669 BPF Instruction Set Architecture
+      description: IETF specification for eBPF
+      url: https://www.rfc-editor.org/rfc/rfc9669.html
+    - title: Jesper Dangaard Brouer's documentation
+      description: Work in progress, contributions welcome.
+      url: https://prototype-kernel.readthedocs.io/en/latest/bpf/index.html
+    - title: bpf.h and you...
+      description: ""
+      url: https://www.spinics.net/lists/xdp-newbies/msg00179.html
+    - title: Contextually speaking...
+      description: ""
+      url: https://www.spinics.net/lists/xdp-newbies/msg00181.html
+    - title: BPF Verifier Overview
+      description: ""
+      url: https://www.spinics.net/lists/xdp-newbies/msg00185.html
+    - title: List of BPF features per kernel version
+      description: ""
+      url: https://github.com/iovisor/bcc/blob/master/docs/kernel-versions.md
+    - title: A List of Research Papers
+      description: ""
+      url: https://pchaigno.github.io/bpf/2025/01/07/research-papers-bpf.html
+- title: Articles and Presentations
+  subcategories:
+  - title: Generic eBPF Presentations and Articles
+    description: If you are new to eBPF, you may want to try the links described as "introductions" in this section.
+    links:
+    - title: A brief introduction to XDP and eBPF
+      description: An accessible introduction providing context, history, and details about the functioning of eBPF.
+      url: https://blogs.igalia.com/dpino/2019/01/07/introduction-to-xdp-and-ebpf/
+    - title: "Part 1: Introduction"
+      description: ""
+      url: https://www.collabora.com/news-and-blog/blog/2019/04/05/an-ebpf-overview-part-1-introduction/
+    - title: "Part 2: Machine & Bytecode"
+      description: ""
+      url: https://www.collabora.com/news-and-blog/blog/2019/04/15/an-ebpf-overview-part-2-machine-and-bytecode/
+    - title: Ferris Ellis's blog posts about eBPF
+      description: "They have a few posts about eBPF:"
+      url: https://ferrisellis.com/tags/ebpf/
+    - title: "Part 1: Past, Present, and Future"
+      description: ""
+      url: https://ferrisellis.com/content/ebpf_past_present_future/
+    - title: "Part 2: Syscall and Map Types"
+      description: ""
+      url: https://ferrisellis.com/content/ebpf_syscall_and_maps/
+    - title: A BPF reference guide
+      description: About BPF C and bcc Python helpers, from bcc repository.
+      url: https://github.com/iovisor/bcc/blob/master/docs/reference_guide.md
+    - title: The BSD Packet Filter
+      description: An introduction mostly covering the tracing aspects.
+      url: https://speakerdeck.com/tuxology/the-bsd-packet-filter
+    - title: "BPF: tracing and more"
+      description: An introduction mostly covering the tracing aspects.
+      url: https://www.slideshare.net/slideshow/bpf-tracing-and-more/71128334
+    - title: Linux BPF Superpowers
+      description: An introduction mostly covering the tracing aspects, first part with flame graphs.
+      url: https://www.slideshare.net/slideshow/linux-bpf-superpowers/58986111
+    - title: IO Visor
+      description: Also introduces [IO Visor project](https://www.iovisor.org/).
+      url: https://www.socallinuxexpo.org/sites/default/files/presentations/Room%20211%20-%20IOVisor%20-%20SCaLE%2014x.pdf
+    - title: "BPF -- in-kernel virtual machine"
+      description: Presentation by the author of eBPF.
+      url: http://vger.kernel.org/netconf2015Starovoitov-bpf_collabsummit_2015feb20.pdf
+    - title: Extending extended BPF
+      description: A blog post from 2014 on the development of BPF and demonstrating what can be done with it, using an example of stateful socket filtering by attaching an eBPF program to a socket.
+      url: https://lwn.net/Articles/603983/
+    - title: A Tour of Program Types
+      description: A description of all existing hooks for BPF program types, and of their interest.
+      url: https://blogs.oracle.com/linux/post/bpf-a-tour-of-program-types
+    - title: BPF helper functions
+      description: A review of the kernel functions that can be called from within eBPF programs.
+      url: https://blogs.oracle.com/linux/post/bpf-in-depth-bpf-helper-functions
+    - title: Communicating with Userspace
+      description: "How BPF communicates with userspace - BPF maps, perf events, bpf_trace_printk."
+      url: https://blogs.oracle.com/linux/post/bpf-in-depth-communicating-with-userspace
+    - title: Building BPF Programs
+      description: Setting up your environment to build BPF programs.
+      url: https://blogs.oracle.com/linux/post/bpf-in-depth-building-bpf-programs
+    - title: The BPF Bytecode and the BPF Verifier
+      description: How does BPF ensure that programs are safe?
+      url: https://blogs.oracle.com/linux/post/bpf-in-depth-the-bpf-bytecode-and-the-bpf-verifier
+    - title: Using BPF to do Packet Transformation
+      description: One eBPF usage about packet transformation.
+      url: https://blogs.oracle.com/linux/post/bpf-using-bpf-to-do-packet-transformation
+    - title: Linux Kernel Observability through eBPF
+      description: A blog post covering the basics of eBPF as well as code samples in Go on how to build and load a minimal eBPF program into the kernel.
+      url: https://sematext.com/blog/linux-kernel-observability-ebpf/
+    - title: "eBPF - From a Programmer's Perspective"
+      description: A short paper describing the fundamentals of eBPF and how to get started with writing eBPF programs.
+      url: https://www.researchgate.net/publication/349173667_eBPF_-_From_a_Programmer%27s_Perspective
+    - title: Cloudflare's blog posts on eBPF
+      description: Different blog posts about networking use cases and low-level aspects of eBPF.
+      url: https://blog.cloudflare.com/tag/ebpf/
+    - title: Linux Extended BPF (eBPF) Tracing Tools
+      description: An in-depth collection of information around examples of performance analysis tools using eBPF. Contains also a section at the end of the page about other resources.
+      url: https://www.brendangregg.com/ebpf.html
+    - title: Beginner's guide to eBPF
+      description: A set of live-coding talks and the accompanying code examples, introducing eBPF programming using a variety of libraries and program types.
+      url: https://github.com/lizrice/ebpf-beginners
+    - title: ebpf.io blog
+      description: Links to many community blogs posts.
+      url: https://ebpf.io/blog/
+  - title: BPF Internals
+    links:
+    - title: eBPF and XDP walkthrough and recent (2017) updates
+      description: ""
+      url: https://fosdem.org/2017/schedule/event/ebpf_xdp/
+    - title: Advanced programmability and recent updates with tc's cls_bpf
+      description: Details on eBPF, its use for tunneling and encapsulation, direct packet access, and more.
+      url: http://netdevconf.org/1.2/session.html?daniel-borkmann
+    - title: cls_bpf/eBPF updates since netdev 1.1
+      description: Part of [this tc workshop](http://netdevconf.org/1.2/session.html?jamal-tc-workshop).
+      url: http://netdevconf.org/1.2/slides/oct5/07_tcws_daniel_borkmann_2016_tcws.pdf
+    - title: On getting tc classifier fully programmable with cls_bpf
+      description: Introduction to eBPF, including several features (map management, tail calls, verifier). The full paper [is also available here](http://www.netdevconf.org/1.1/proceedings/papers/On-getting-tc-classifier-fully-programmable-with-cls-bpf.pdf).
+      url: http://www.netdevconf.org/1.1/proceedings/slides/borkmann-tc-classifier-cls-bpf.pdf
+    - title: Linux tc and eBPF
+      description: ""
+      url: https://archive.fosdem.org/2016/schedule/event/ebpf/attachments/slides/1159/export/events/attachments/ebpf/slides/1159/ebpf.pdf
+    - title: Linux Networking Explained
+      description: Linux networking internals, with a part about eBPF.
+      url: https://www.slideshare.net/slideshow/linux-networking-explained/65287988
+  - title: Kernel Tracing
+    links:
+    - title: Full-system dynamic tracing on Linux using eBPF and bpftrace
+      description: A detailed introduction to tracing with eBPF, from listing the available trace points to running bpftrace programs.
+      url: https://www.joyfulbikeshedding.com/blog/2019-01-31-full-system-dynamic-tracing-on-linux-using-ebpf-and-bpftrace.html
+    - title: Meet-cute between eBPF and Kernel Tracing
+      description: Kprobes, uprobes, ftrace.
+      url: https://www.slideshare.net/slideshow/meet-cutebetweenebpfandtracing/62446985
+    - title: Linux Kernel Tracing
+      description: Systemtap, Kernelshark, trace-cmd, LTTng, perf-tool, ftrace, hist-trigger, perf, function tracer, tracepoint, kprobe/uprobe, and more.
+      url: https://www.slideshare.net/slideshow/linux-kernel-tracing/65201573
+  - title: XDP
+    links:
+    - title: The eXpress Data Path
+      description: A very accessible introduction to XDP, providing sample code to show how to process packets.
+      url: https://blogs.igalia.com/dpino/2019/01/10/the-express-data-path/
+    - title: Work-in-progress documentation for XDP
+      description: ""
+      url: https://prototype-kernel.readthedocs.io/en/latest/networking/XDP/index.html
+    - title: BPF and XDP Reference Guide
+      description: Guide from the Cilium project.
+      url: http://docs.cilium.io/en/latest/bpf/
+    - title: XDP Project overview
+      description: ""
+      url: https://www.iovisor.org/technology/xdp
+    - title: eXpress Data Path (XDP)
+      description: The first presentation about XDP.
+      url: https://github.com/iovisor/bpf-docs/raw/master/Express_Data_Path.pdf
+    - title: eXpress Data Path
+      description: Contains some benchmark results obtained with the mlx4 driver.
+      url: https://www.slideshare.net/slideshow/express-data-path-linux-meetup-santa-clara-july-2016/64525115
+    - title: XDP − eXpress Data Path, Intro and future use-cases
+      description: Linux Kernel's fight against DPDK. Future plans (as of this writing) for XDP and comparison with DPDK.
+      url: http://people.netfilter.org/hawk/presentations/xdp2016/xdp_intro_and_use_cases_sep2016.pdf
+    - title: Network Performance Workshop
+      description: Additional hints about XDP internals and expected evolution.
+      url: http://netdevconf.org/1.2/session.html?jesper-performance-workshop
+    - title: XDP – eXpress Data Path, Used for DDoS protection
+      description: Details and use cases about XDP, with benchmark results, and code snippets for benchmarking as well as for basic DDoS protection with eBPF/XDP (based on an IP blacklisting scheme).
+      url: http://people.netfilter.org/hawk/presentations/OpenSourceDays2017/XDP_DDoS_protecting_osd2017.pdf
+    - title: Memory vs. Networking, Provoking and fixing memory bottlenecks
+      description: Advanced details about current memory issues faced by XDP developers.
+      url: http://people.netfilter.org/hawk/presentations/MM-summit2017/MM-summit2017-JesperBrouer.pdf
+    - title: XDP for the Rest of Us
+      description: How to get started with eBPF and XDP for normal humans. Also summarized by Julia Evans on [her blog](http://jvns.ca/blog/2017/04/07/xdp-bpf-tutorial/).
+      url: http://netdevconf.org/2.1/session.html?gospodarek
+    - title: XDP now with REDIRECT
+      description: Update on XDP, and in particular on the redirect actions.
+      url: http://people.netfilter.org/hawk/presentations/LLC2018/XDP_LLC2018_redirect.pdf
+    - title: "XDP workshop -- Introduction, experience, and future development (Video)"
+      description: ""
+      url: http://netdevconf.org/1.2/session.html?herbert-xdp-workshop
+    - title: High Speed Packet Filtering on Linux
+      description: About packet filtering on Linux, DDoS protection, packet processing in the kernel, kernel bypass, XDP and eBPF.
+      url: https://cdn.shopify.com/s/files/1/0177/9886/files/phv2017-gbertin.pdf
+    - title: How to drop 10 million packets per second
+      description: Cloudflare's blog post talking about their move to using XDP for packet filtering.
+      url: https://blog.cloudflare.com/how-to-drop-10-million-packets/
+  - title: AF_XDP
+    links:
+    - title: AF_XDP
+      description: Kernel documentation on the AF_XDP address family.
+      url: https://www.kernel.org/doc/html/latest/networking/af_xdp.html
+    - title: Fast Packet Processing in Linux with AF_XDP
+      description: ""
+      url: https://archive.fosdem.org/2018/schedule/event/af_xdp/
+  - title: bpfilter
+    links:
+    - title: Why is the kernel community replacing iptables with BPF?
+      description: A blog post by Cilium on the motivations behind eBPF and bpfilter, with a couple examples and links to other projects using eBPF and bpfilter.
+      url: https://cilium.io/blog/2018/04/17/why-is-the-kernel-community-replacing-iptables/
+    - title: "bpfilter: Linux firewall with eBPF sauce"
+      description: Slides from a talk by Quentin Monnet with a background on eBPF and comparing bpfilter to iptables.
+      url: https://qmo.fr/docs/talk_20180316_frnog_bpfilter.pdf
+  - title: BTF
+    links:
+    - title: BPF Type Format (BTF)
+      description: Kernel documentation about BTF, explaining how to use it.
+      url: https://www.kernel.org/doc/html/latest/bpf/btf.html
+    - title: Enhancing the Linux kernel with BTF type information
+      description: A description of the work done with BTF to provide debugging information for BPF programs.
+      url: https://facebookmicrosites.github.io/bpf/blog/2018/11/14/btf-enhancement.html
+    - title: What is BTF (BPF Type Format)
+      description: A community-authored newsletter enriched with useful code illustrations and hands-on examples.
+      url: https://cloudchirp.substack.com/p/what-is-btf-bpf-type-format
+  - title: cBPF
+    links:
+    - title: "The BSD Packet Filter: A New Architecture for User-level Packet Capture"
+      description: The original paper about (classic) BPF.
+      url: http://www.tcpdump.org/papers/bpf-usenix93.pdf
+    - title: The FreeBSD manual page about BPF
+      description: ""
+      url: https://www.freebsd.org/cgi/man.cgi?query=bpf&sektion=4
+    - title: Linux' packet mmap(2), BPF, and Netsniff-NG
+      description: ""
+      url: http://borkmann.ch/talks/2013_devconf.pdf
+    - title: "tc and cls bpf: lightweight packet classifying with BPF"
+      description: ""
+      url: http://borkmann.ch/talks/2014_devconf.pdf
+    - title: Introducing Cloudflare's BPF Tools
+      description: Usage of BPF bytecode with the `xt_bpf` module for iptables.
+      url: https://blog.cloudflare.com/introducing-the-bpf-tools/
+    - title: Libpcap filters syntax
+      description: ""
+      url: http://biot.com/capstats/bpf.html
+  - title: Hardware Offload
+    links:
+    - title: eBPF/XDP hardware offload to SmartNICs
+      description: Hardware offload for eBPF with TC or XDP (Linux kernel 4.9+), introduced by Netronome.
+      url: http://netdevconf.org/1.2/session.html?jakub-kicinski
+    - title: Comprehensive XDP offload---Handling the edge cases
+      description: An update on the topic above.
+      url: https://www.netdevconf.org/2.2/session.html?viljoen-xdpoffload-talk
+    - title: "hBPF - eBPF in hardware"
+      description: An eBPF CPU written for FPGAs.
+      url: https://github.com/rprinz08/hBPF
+    - title: OpenCSD eBPF SSD offloading
+      description: Computational Storage simulation (QEMU) platform with FUSE LFS filesystem for Zoned Namespaces NVMe SSDs using uBPF for compute kernel offloading, all in userspace.
+      url: https://github.com/Dantali0n/qemu-csd
+    - title: "Delilah: eBPF-offload on Computational Storage"
+      description: Delilah is a Computational Storage Processor (CSP) built for eBPF offload to storage devices.
+      url: https://dl.acm.org/doi/pdf/10.1145/3592980.3595319
+- title: Tutorials
+  links:
+  - title: eBPF Party
+    description: Browser-based playground to learn, write, compile, and run eBPF programs.
+    url: https://ebpf.party/
+  - title: bcc Reference Guide
+    description: Many incremental steps to start using bcc and eBPF, mostly centered on tracing and monitoring.
+    url: https://github.com/iovisor/bcc/blob/master/docs/reference_guide.md
+  - title: bcc Python Developer Tutorial
+    description: Comes with bcc, but targets the Python bits across seventeen "lessons".
+    url: https://github.com/iovisor/bcc/blob/master/docs/tutorial_bcc_python_developer.md
+  - title: Building BPF applications with libbpf-bootstrap
+    description: Helps generate minimal or advanced templates to bootstrap your own applications (kernel side and user space management for maps and programs) with features like CO-RE, global variables, and ring buffer.
+    url: https://nakryiko.com/posts/libbpf-bootstrap/
+  - title: How I ended up writing opensnoop in pure C using eBPF
+    description: A thorough walk-through of how to write eBPF programs, first using only bpf() syscall, and then libbpf library, with reproducible code examples.
+    url: https://bolinfest.github.io/opensnoop-native/
+  - title: Linux Tracing Workshops Materials
+    description: Involves the use of several BPF tools for tracing.
+    url: https://github.com/goldshtn/linux-tracing-workshop
+  - title: Tracing a packet journey using Linux tracepoints, perf and eBPF
+    description: Troubleshooting ping requests and replies with perf and bcc programs.
+    url: https://blog.yadutaf.fr/2017/07/28/tracing-a-packet-journey-using-linux-tracepoints-perf-ebpf/
+  - title: Open NFP platform
+    description: "Operated by Netronome: some tutorials for network-related eBPF use cases, including an eBPF Offload Starting Guide."
+    url: https://open-nfp.org/dataplanes-ebpf/technical-papers/
+  - title: XDP for the Rest of Us
+    description: First edition of a workshop to get started with XDP.
+    url: http://netdevconf.org/2.1/session.html?gospodarek
+  - title: XDP for the Rest of Us
+    description: Second edition, with new contents.
+    url: https://www.netdevconf.org/2.2/session.html?gospodarek-xdp-workshop
+  - title: XDP Hands-On Tutorial
+    description: A progressive (three levels of difficulty) tutorial to learn how to process packets with XDP.
+    url: https://github.com/xdp-project/xdp-tutorial
+  - title: All your tracing are belong to BPF
+    description: A step-by-step walkthrough to integrate tracing capabilities in your C++ applications with the LLVM libraries.
+    url: https://blog.trailofbits.com/2021/11/09/all-your-tracing-are-belong-to-bpf/
+  - title: "Firewalling with BPF/XDP: Examples and Deep Dive"
+    description: A simple guide to build basic firewalls with TC and XDP.
+    url: https://arthurchiao.art/blog/firewalling-with-bpf-xdp/
+  - title: "A Deep Dive into eBPF: Writing an Efficient DNS Monitoring."
+    description: A detailed explanation of methods used to capture DNS requests at the socket filter layer.
+    url: https://medium.com/@nurkholish.halim/a-deep-dive-into-ebpf-writing-an-efficient-dns-monitoring-2c9dea92abdf
+  - title: "eBPF Developer Tutorial - Learn eBPF by examples"
+    description: Start with eBPF basics and progress to advanced topics using 20+ hands-on tutorials and examples. Covers performance, networking, and security with libbpf and CO-RE. Available in Chinese and English.
+    url: https://eunomia.dev/tutorials/
+  - title: Catch Performance Regressions in eBPF
+    description: A step-by-step guide to benchmarking both the client and kernel eBPF code written in Rust.
+    url: "https://bencher.dev/docs/explanation/talks/#linuxcon-2023-12-may-23"
+  - title: Loops and Iterators in eBPF
+    description: Newsletter about all the ways to loop and iterate in eBPF.
+    url: https://cloudchirp.substack.com/p/loops-and-iterators-in-ebpf
+  - title: What Insights Can eBPF Provide into Real-Time SSL/TLS Encrypted Traffic and How?
+    description: A step-by-step guide how eBPF can observe encrypted network traffic.
+    url: https://cloudchirp.substack.com/p/what-insights-can-ebpf-provide-into
+  - title: Can eBPF Detect Redis Message Patterns Before They Become Problems?
+    description: A step-by-step guide how eBPF can observe Redis communication between client and server.
+    url: https://cloudchirp.substack.com/p/can-ebpf-detect-redis-message-patterns
+  - title: Transparent Proxy Implementation using eBPF and Go
+    description: A step-by-step guide on how to implement a transparent proxy using eBPF.
+    url: https://cloudchirp.substack.com/p/transparent-proxy-implementation
+  - title: eBPF-Powered Load Balancing
+    description: Learn how eBPF can infer custom load-balancing for services listening on the same port, through the SO_REUSEPORT TCP option.
+    url: https://cloudchirp.substack.com/p/ebpf-powered-load-balancing-for-so_reuseport
+  - title: Unit Testing eBPF Programs
+    description: Learn how you can unit test your eBPF programs using libbpf.
+    url: https://ebpfchirp.substack.com/p/unit-testing-ebpf-programs
+  - title: Accelerating Local Socket Communication using eBPF
+    description: Learn how eBPF can speed-up local socket communication up to 30%.
+    url: https://cloudchirp.substack.com/p/optimizing-local-socket-communication
+  - title: Writing a basic continuous profiler
+    description: A step-by-step guide to write an appliation continuous profiler leveraging the eBPF instrumentation, with a complete project as a reference.
+    url: https://blog.maxgio.me/posts/unleashing-power-frame-pointers-writing-simple-continuous-profiler/
+  - title: "Inspektor Gadget - Hello world gadget"
+    description: An introductory guide to writing image-based eBPF gadgets and sharing them via OCI registries.
+    url: https://inspektor-gadget.io/docs/latest/gadget-devel/hello-world-gadget
+  - title: "Inspektor Gadget - Hello world gadget with Wasm"
+    description: An introductory guide to writing image-based eBPF gadgets and performing post-processing with WASM.
+    url: https://inspektor-gadget.io/docs/latest/gadget-devel/hello-world-gadget-wasm
+  - title: ebpf.io labs
+    description: List of community developed labs.
+    url: https://ebpf.io/labs/
+- title: Examples
+  links:
+  - title: linux/samples/bpf/
+    description: "In the kernel tree: some sample eBPF programs."
+    url: https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/samples/bpf
+  - title: linux/tools/testing/selftests/bpf
+    description: "In the kernel tree: Linux BPF selftests, with many eBPF programs."
+    url: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/tools/testing/selftests/bpf
+  - title: prototype-kernel/kernel/samples/bpf
+    description: Jesper Dangaard Brouer's prototype-kernel repository contains some additional examples that can be compiled outside of kernel infrastructure.
+    url: https://github.com/netoptimizer/prototype-kernel/tree/master/kernel/samples/bpf
+  - title: iproute2/examples/bpf/
+    description: Some networking programs to attach to the TC interface.
+    url: https://git.kernel.org/pub/scm/network/iproute2/iproute2-next.git/tree/examples/bpf
+  - title: Netronome sample network applications
+    description: Provides basic but complete examples of eBPF applications also compatible with hardware offload.
+    url: https://github.com/Netronome/bpf-samples/
+  - title: bcc/examples
+    description: Examples coming along with the bcc tools, mostly about tracing.
+    url: https://github.com/iovisor/bcc/tree/master/examples
+  - title: bcc/tools
+    description: These tools themselves can be seen as example use cases for BPF programs, mostly for tracing and monitoring. bcc tools have been packaged for some Linux distributions.
+    url: https://github.com/iovisor/bcc/tree/master/tools
+  - title: MPLSinIP sample
+    description: A heavily commented sample demonstrating how to encapsulate and decapsulate MPLS within IP. The code is commented for those new to BPF development.
+    url: https://github.com/fzakaria/eBPF-mpls-encap-decap
+  - title: ebpf-samples
+    description: A collection of compiled (as ELF object files) samples gathered from several projects, primarily intended to serve as test cases for user space verifiers.
+    url: https://github.com/vbpf/ebpf-samples
+  - title: ebpf-kill-example
+    description: A fully documented and tested example of an eBPF probe that logs all force-kills and prints them out in user-space.
+    url: https://github.com/niclashedam/ebpf-kill-example
+  - title: redbpf examples
+    description: Example programs for using RedBPF to write eBPF programs in Rust.
+    url: https://github.com/foniod/redbpf/tree/main/examples
+  - title: XDP/TC-eBPF example
+    description: Program that uses XDP/TC-eBPF to provide statefull firewalling and socket redirection.
+    url: https://github.com/netfoundry/zfw
+- title: "eBPF Workflow: Tools and Utilities"
+  subcategories:
+  - title: bcc
+    links:
+    - title: bcc
+      description: "Framework and set of tools - One way to handle BPF programs, in particular for tracing and monitoring. Also includes some utilities that may help inspect maps or programs on the system."
+      url: https://github.com/iovisor/bcc/
+    - title: Lua front-end for BCC
+      description: Another alternative to C, and even to most of the Python code used in bcc.
+      url: https://github.com/iovisor/bcc/tree/master/src/lua
+  - title: iproute2
+    links:
+    - title: iproute2
+      description: Package containing tools for network management on Linux. In particular, it contains `tc`, used to manage eBPF filters and actions, and `ip`, used to manage XDP programs. Most of the code related to BPF is in lib/bpf.c.
+      url: https://git.kernel.org/pub/scm/network/iproute2/iproute2.git
+    - title: iproute2-next
+      description: The development tree, synchronised with net-next.
+      url: https://git.kernel.org/pub/scm/network/iproute2/iproute2-next.git
+  - title: LLVM
+    links:
+    - title: LLVM
+      description: Contains several tools used in eBPF workflows. Snapshots of the latest versions for Ubuntu/Debian can be retrieved from [here](http://apt.llvm.org/).
+      url: https://llvm.org/
+  - title: libbpf
+    links:
+    - title: libbpf
+      description: A C library used for handling BPF objects (programs and maps), and manipulating ELF object files containing them. It is shipped with the kernel and [mirrored on GitHub](https://github.com/libbpf/libbpf).
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/davem/net-next.git/tree/tools/lib/bpf
+    - title: libbpf-bootstrap
+      description: Scaffolding for BPF application development with libbpf and BPF CO-RE.
+      url: https://github.com/libbpf/libbpf-bootstrap
+  - title: Go libraries
+    links:
+    - title: cilium/ebpf
+      description: Pure-Go library to read, modify and load eBPF programs and attach them to various hooks in the Linux kernel.
+      url: https://github.com/cilium/ebpf
+    - title: libbpfgo
+      description: eBPF library for Go, powered by libbpf.
+      url: https://github.com/aquasecurity/libbpfgo
+  - title: Aya
+    links:
+    - title: aya
+      description: A pure Rust library for writing, loading, and managing eBPF objects, with a focus on developer experience and operability. It supports writing eBPF programs in Rust and distributing library code over crates.io to share it between eBPF programs. Aya does not depend on libbpf.
+      url: https://github.com/aya-rs/aya
+    - title: aya-template
+      description: Templates for writing BPF applications in Aya that can be used with [`cargo generate`](https://github.com/cargo-generate/cargo-generate).
+      url: https://github.com/aya-rs/aya-template
+  - title: zbpf
+    links:
+    - title: zbpf
+      description: A pure Zig framework for writing cross platform eBPF programs, powered by libbpf and Zig toolchain.
+      url: https://github.com/tw4452852/zbpf
+  - title: eunomia-bpf
+    links:
+    - title: eunomia-bpf
+      description: A compilation framework and runtime library to build, distribute, dynamically load, and run CO-RE eBPF applications in multiple languages and WebAssembly. It supports writing eBPF kernel code only (to build simple CO-RE libbpf eBPF applications), writing the kernel part in both BCC and libbpf styles, and writing userspace in multiple languages in a WASM module and distributing it with simple JSON data or WASM OCI images. The runtime is based on libbpf only and provides CO-RE to BCC-style eBPF programs without depending on the LLVM library.
+      url: https://github.com/eunomia-bpf/eunomia-bpf
+  - title: bpftool and Other Tools from the Kernel Tree
+    links:
+    - title: bpftool
+      description: "Also some other tools in the kernel tree, under [linux/tools/net/](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/tools/net?h=v4.14) for versions earlier than 4.15, or [linux/tools/bpf/](https://git.kernel.org/pub/scm/linux/kernel/git/davem/net-next.git/tree/tools/bpf) after that:"
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf-next.git/tree/tools/bpf/bpftool
+    - title: "`bpftool`"
+      description: A generic utility that can be used to interact with eBPF programs and maps from userspace, for example to show, dump, load, disassemble, pin programs, or to show, create, pin, update, delete maps, or to attach and detach programs to cgroups.
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf-next.git/tree/tools/bpf/bpftool
+    - title: "`bpf_asm`"
+      description: A minimal cBPF assembler.
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf-next.git/tree/tools/bpf/bpf_asm.c
+    - title: "`bpf_dbg`"
+      description: A small debugger for cBPF programs.
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf-next.git/tree/tools/bpf/bpf_dbg.c
+    - title: "`bpf_jit_disasm`"
+      description: A disassembler for both BPF flavors and could be highly useful for JIT debugging.
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf-next.git/tree/tools/bpf/bpf_jit_disasm.c
+  - title: User Space eBPF
+    links:
+    - title: uBPF
+      description: Written in C. Contains an interpreter, a JIT compiler for x86_64 architecture, an assembler and a disassembler.
+      url: https://github.com/iovisor/ubpf/
+    - title: A generic implementation
+      description: With support for FreeBSD kernel, FreeBSD user space, Linux kernel, Linux user space and macOS user space. Used for the [VALE software switch](https://www.unix.com/man-page/freebsd/4/vale/)'s [BPF extension module](https://github.com/YutaroHayakawa/vale-bpf).
+      url: https://github.com/YutaroHayakawa/generic-ebpf
+    - title: rbpf
+      description: Written in Rust. Interpreter for Linux, macOS and Windows, and JIT-compiler for x86_64 under Linux.
+      url: https://github.com/qmonnet/rbpf
+    - title: PREVAIL
+      description: A user space verifier for eBPF [using an abstract interpretation layer](https://elazarg.github.io/pldi19main-final.pdf), with support for loops.
+      url: https://github.com/vbpf/ebpf-verifier
+    - title: wachy
+      description: A tracing profiler that aims to make eBPF uprobe-based debugging easier to use. This is done by displaying traces in a UI next to the source code and allowing interactive drilldown analysis.
+      url: https://rubrikinc.github.io/wachy/
+  - title: eBPF on Other Platforms
+    links:
+    - title: eBPF for Windows
+      description: This project is a work-in-progress that allows using existing eBPF toolchains and APIs familiar in the Linux ecosystem to be used on top of Windows.
+      url: https://github.com/microsoft/ebpf-for-windows
+  - title: Testing in Virtual Environments
+    links:
+    - title: bcc in a Docker container
+      description: ""
+      url: https://github.com/zlim/bcc-docker
+    - title: bpfcompat
+      description: "Boots real Linux kernels in disposable QEMU/KVM VMs to load- and attach-validate compiled eBPF objects across a multi-distro, multi-architecture kernel matrix, classifying failures (missing BTF, unsupported map/program type, CO-RE relocations); runs as a CI gate and GitHub Action."
+      url: https://github.com/Kernel-Guard/bpfcompat
+- title: Projects Related to eBPF
+  subcategories:
+  - title: Networking
+    links:
+    - title: "OvS Orbit episode (#11), called P4 on the Edge"
+      description: Related to the former item. Audio interview of John Fastabend by Ben Pfaff, one of the core maintainers of Open vSwitch.
+      url: "https://ovsorbit.org/#e11"
+    - title: P4_16 backend for eBPF
+      description: ""
+      url: https://github.com/p4lang/p4c/blob/master/backends/ebpf/README.md
+    - title: Cilium
+      description: "project ([GitHub repository](https://github.com/cilium/cilium)) is a technology relying on eBPF and XDP to provide \"fast in-kernel networking and security policy enforcement for containers based on eBPF programs generated on the fly\". Many presentations available (with overlap):"
+      url: https://cilium.io/
+    - title: "Cilium: Networking & Security for Containers with BPF & XDP"
+      description: Also featuring a load balancer use case
+      url: https://www.slideshare.net/slideshow/clium-container-networking-with-bpf-xdp/68194576
+    - title: "Cilium: Networking & Security for Containers with BPF & XDP"
+      description: "[video](https://www.youtube.com/watch?v=TnJF7ht3ZYc&list=PLkA60AVN3hh8oPas3cq2VA9xB7WazcIgs)"
+      url: https://www.slideshare.net/slideshow/cilium-bpf-xdp-for-containers-66969823/66969823
+    - title: "Cilium: Fast IPv6 container Networking with BPF and XDP"
+      description: ""
+      url: https://www.slideshare.net/slideshow/cilium-fast-ipv6-container-networking-with-bpf-and-xdp/65332240
+    - title: "Cilium: BPF & XDP for containers"
+      description: ""
+      url: https://fosdem.org/2017/schedule/event/cilium/
+    - title: "OvS Orbit episode (#4)"
+      description: Interview of Thomas Graf by Ben Pfaff.
+      url: https://ovsorbit.benpfaff.org/
+    - title: A generic introduction to Cilium
+      description: ""
+      url: https://opensource.googleblog.com/2016/11/cilium-networking-and-security.html
+    - title: A podcast interviewing Thomas Graf
+      description: Ivan Pepelnjak interviewing Thomas, October 2016, on eBPF, P4, XDP and Cilium.
+      url: https://blog.ipspace.net/2016/10/fast-linux-packet-forwarding-with/
+    - title: Katran
+      description: A layer 4 load-balancer based on XDP, open-sourced by Facebook.
+      url: https://code.fb.com/open-source/open-sourcing-katran-a-scalable-network-load-balancer/
+    - title: "XDP in practice: integrating XDP in our DDoS mitigation pipeline"
+      description: Protection against DDoS with XDP at Cloudflare.
+      url: http://netdevconf.org/2.1/session.html?bertin
+    - title: "Droplet: DDoS countermeasures powered by BPF + XDP"
+      description: Protection against DDoS with XDP at Facebook.
+      url: http://netdevconf.org/2.1/session.html?zhou
+    - title: DPDK has a poll-mode driver (PMD) based on AF_XDP
+      description: ""
+      url: https://dpdkuserspace2018.sched.com/event/G45Z/dpdk-pmd-for-afxdp
+    - title: CETH for XDP
+      description: Common Ethernet Driver Framework for faster network I/O, a technology initiated by Mellanox.
+      url: http://www.slideshare.net/IOVisor/ceth-for-xdp-linux-meetup-santa-clara-july-2016
+    - title: "\"eBPF and XDP\" section of Suricata documentation"
+      description: ""
+      url: "http://suricata.readthedocs.io/en/latest/capture-hardware/ebpf-xdp.html?highlight=XDP#ebpf-and-xdp"
+    - title: SEPTun-Mark-II
+      description: "Extreme Performance Tuning guide - Mark II."
+      url: https://github.com/pevma/SEPTun-Mark-II
+    - title: A blog post introducing the "capture bypass" feature
+      description: ""
+      url: https://www.stamus-networks.com/blog/2016/09/28/suricata-bypass-feature
+    - title: The adventures of a Suricate in eBPF land
+      description: ""
+      url: http://netdevconf.org/1.2/slides/oct6/10_suricata_ebpf.pdf
+    - title: eBPF and XDP seen from the eyes of a meerkat
+      description: ""
+      url: https://www.slideshare.net/ennael/kernel-recipes-2017-ebpf-and-xdp-eric-leblond
+    - title: Project Calico
+      description: Calico is an open source networking and network security solution for containers, virtual machines, and native host-based workloads. Calico's eBPF data plane delivers a low latency, high throughput data plane with a rich network security policy model.
+      url: https://projectcalico.docs.tigera.io/about/about-calico
+    - title: Enabling eBPF data plane with Calico
+      description: ""
+      url: https://projectcalico.docs.tigera.io/maintenance/ebpf/enabling-bpf
+    - title: merbridge
+      description: Use eBPF to speed up your Service Mesh. Merbridge replaces iptables rules with eBPF to intercept traffic. It also combines msg_redirect to reduce latency with a shortened datapath between sidecars and services.
+      url: https://github.com/merbridge/merbridge/
+    - title: PcapPlusPlus
+      description: "An open-source C++ library for capturing, parsing and crafting network packets. It features a C++ interface for creating AF_XDP sockets, making it easy to [send and receive packets through them](https://pcapplusplus.github.io/docs/next/features#af_xdp-support-beta)."
+      url: https://pcapplusplus.github.io/
+    - title: ApFree WiFiDog
+      description: A high performance and lightweight captive portal solution for wireless networks. It leverages eBPF for traffic control and deep packet inspection capabilities, with plans to gradually replace nftables firewall functionality with eBPF-based solutions.
+      url: https://github.com/liudf0716/apfree-wifidog
+    - title: ipx_wrap
+      description: A proof-of-concept IPX implementation for Linux using eBPF.
+      url: https://github.com/twisted-pear/ipx_wrap
+  - title: Observability
+    links:
+    - title: "InKeV: In-Kernel Distributed Network Virtualization for DCN"
+      description: ""
+      url: https://github.com/iovisor/bpf-docs/blob/master/university/sigcomm-ccr-InKev-2016.pdf
+    - title: DEEP-mon
+      description: Helps with measuring power consumption for servers and uses eBPF programs for in-kernel aggregation of data.
+      url: https://www.slideshare.net/slideshow/deepmon-dynamic-and-energy-efficient-power-monitoring-for-containerbased-infrastructures/97832653
+    - title: pixie
+      description: Observability for Kubernetes using eBPF. Features include protocol tracing, application profiling, and support for distributed bpftrace deployments.
+      url: https://github.com/pixie-io/pixie
+    - title: SkyWalking Rover
+      description: "[Apache SkyWalking](https://skywalking.apache.org/) is an open-source Application Performance Monitoring (APM) platform specially designed for distributed systems with microservices, cloud-native and container-based (Kubernetes) architectures. SkyWalking Rover is an eBPF-based profiler and metrics collector for C, C++, Golang, and Rust applications."
+      url: https://github.com/apache/skywalking-rover
+    - title: parca-agent
+      description: eBPF based always-on continuous profiler for analysis of CPU and memory usage, down to the line number and throughout time.
+      url: https://github.com/parca-dev/parca-agent
+    - title: rbperf
+      description: Sampling profiler and tracer for Ruby.
+      url: https://github.com/javierhonduco/rbperf
+    - title: rstat
+      description: Sub-millisecond system monitoring using eBPF tracepoints on sched_switch, sched_process_exit, and sched_process_free, with zero heap allocations in steady state.
+      url: https://github.com/overyonder/rstat
+    - title: Hubble
+      description: Network, service and security observability for Kubernetes using eBPF.
+      url: https://github.com/cilium/hubble
+    - title: Ingero
+      description: eBPF-based GPU causal observability agent. Traces CUDA Runtime and Driver APIs via uprobes and host kernel events via tracepoints to build causal chains explaining GPU latency, with <2% overhead.
+      url: https://github.com/ingero-io/ingero
+    - title: Caretta
+      description: Instant Kubernetes service dependency map generated by eBPF, right to a Grafana instance.
+      url: https://github.com/groundcover-com/caretta
+    - title: kpod-metrics
+      description: eBPF-based pod-level kernel metrics collector for Kubernetes. Exports per-pod CPU, network, memory, syscall, disk I/O, and L7 protocol metrics to Prometheus. BPF programs are defined using a [Kotlin DSL](https://github.com/pjs7678/kotlin-ebpf-dsl) instead of C.
+      url: https://github.com/pjs7678/kpod-metrics
+    - title: DeepFlow
+      description: Instant observability for cloud-native and AI applications based on eBPF.
+      url: https://github.com/deepflowio/deepflow
+    - title: Coroot
+      description: Coroot is an open-source APM and observability tool, a DataDog and NewRelic alternative.
+      url: https://github.com/coroot/coroot
+    - title: kyanos
+      description: Kyanos is an eBPF-based network issue analysis tool that enables you to capture network requests, such as HTTP, Redis, and MySQL requests.
+      url: https://github.com/hengyoush/kyanos
+    - title: eTraceGen
+      description: eTraceGen is a Linux telemetry engine built with eBPF and Modern C++ that captures kernel-level events for processes, files, system calls, and network with a modular pipeline for decoding, enrichment, filtering, and JSON output.
+      url: https://github.com/bhanuprakasheagala/eTraceGen-eBPFEventTelemetryEngine
+    - title: sip-exporter
+      description: Uses an eBPF socket filter with AF_PACKET on a privileged Linux host to select host-observed IPv4/UDP SIP and SDP-correlated RTP/RTCP, with export of Prometheus metrics, and Grafana dashboards.
+      url: https://github.com/aibudaevv/sip-exporter
+  - title: Security
+    links:
+    - title: Falco
+      description: A cloud-native runtime security project used as a Kubernetes threat detection engine.
+      url: https://falco.org/
+    - title: Sysmon for Linux
+      description: A security monitoring tool. It depends on [SysinternalsEBPF](https://github.com/Sysinternals/SysinternalsEBPF).
+      url: https://github.com/Sysinternals/SysmonForLinux
+    - title: Red Canary Linux Agent
+      description: Red Canary has started to incorporate eBPF to their Linux security sensor.
+      url: https://redcanary.com/blog/ebpf-for-security
+    - title: Tracee
+      description: A runtime security and forensics tool for Linux which uses eBPF technology to trace the system and applications at runtime, and analyze collected events to detect suspicious behavioral patterns.
+      url: https://github.com/aquasecurity/tracee
+    - title: redcanary-ebpf-sensor
+      description: A set of BPF programs that gather security relevant event data from the Linux kernel. The BPF programs are combined into a single ELF file from which individual probes can be selectively loaded, depending on the running operating system and kernel version.
+      url: https://github.com/redcanaryco/redcanary-ebpf-sensor
+    - title: "bpflock - Lock Linux machines"
+      description: An eBPF driven security tool for locking and auditing Linux machines.
+      url: https://github.com/linux-lock/bpflock
+    - title: Tetragon
+      description: Kubernetes-aware, eBPF-based security observability and runtime enforcement.
+      url: https://github.com/cilium/tetragon
+    - title: harpoon
+      description: Trace syscalls from user-space functions, by using eBPF.
+      url: https://github.com/alegrey91/harpoon
+    - title: Synapse
+      description: Extended detection and response (XDR) with eBPF-powered firewall and proxy, to protect your Linux servers.
+      url: https://github.com/gen0sec/synapse
+    - title: BPFJailer
+      description: BpfJailer is an eBPF-based process jailing system that provides mandatory access control (MAC) for Linux.
+      url: https://github.com/gen0sec/bpfjailer
+    - title: Bombini
+      description: An eBPF-based security agent written entirely in Rust using the [Aya](https://github.com/aya-rs/aya) library and built on LSM (Linux Security Module) BPF hooks.
+      url: https://github.com/bombinisecurity/bombini
+    - title: owLSM
+      description: Open source agent that implements a stateful Sigma rules engine focused on monitoring and prevention using eBPF LSM.
+      url: https://github.com/Cybereason-Public/owLSM
+    - title: Inner Warden
+      description: A self-defending security agent for Linux and macOS that uses eBPF with 22 kernel hooks (tracepoints, kprobes, LSM, XDP) via the Aya library for real-time threat detection, automated response, and AI-powered triage.
+      url: https://github.com/InnerWarden/innerwarden
+    - title: Rustinel
+      description: Open-source endpoint detection engine using eBPF on Linux and ETW on Windows, with Sigma, YARA, and IOC detections.
+      url: https://github.com/Karib0u/rustinel
+    - title: kguardian
+      description: A Kubernetes tool leveraging eBPF for advanced Kubernetes security, auto-generating Network Policies, Seccomp profiles, and more.
+      url: https://github.com/kguardian-dev/kguardian
+  - title: Linux Scheduler
+    links:
+    - title: scx
+      description: sched_ext schedulers and tools.
+      url: https://github.com/sched-ext/scx
+    - title: Gthulhu
+      description: Gthulhu optimizes cloud-native workloads using the Linux Scheduler Extension for different application scenarios.
+      url: https://github.com/Gthulhu/Gthulhu
+  - title: Tools
+    links:
+    - title: ply
+      description: A small but flexible open source dynamic tracer for Linux, with features similar to the bcc tools, but with a simpler language inspired by awk and DTrace.
+      url: https://wkz.github.io/ply/
+    - title: bpftrace
+      description: A tool for tracing with its own high-level tracing language. It is flexible enough to be envisioned as a Linux replacement for DTrace and SystemTap.
+      url: https://bpftrace.org/
+    - title: bpftrace Cheat Sheet
+      description: Summary and cheat sheet for programming in bpftrace. Contains information about syntax, probe types, variables and functions.
+      url: https://www.brendangregg.com/BPF/bpftrace-cheat-sheet.html
+    - title: kubectl trace
+      description: A kubectl plug-in for executing bpftrace programs in a Kubernetes cluster.
+      url: https://github.com/iovisor/kubectl-trace
+    - title: inspektor-gadget
+      description: A collection tools and framework for data collection and system inspection on Kubernetes clusters and Linux hosts using eBPF.
+      url: https://inspektor-gadget.io
+    - title: bpfd
+      description: Framework for running BPF programs with rules on Linux as a daemon. Container aware.
+      url: https://github.com/genuinetools/bpfd
+    - title: BPFd
+      description: A distinct BPF daemon, trying to leverage the flexibility of the bcc tools to trace and debug remote targets, and in particular devices running with Android.
+      url: https://github.com/joelagnel/bpfd
+    - title: adeb
+      description: A Linux shell environment for using tracing tools on Android with BPFd.
+      url: https://github.com/joelagnel/adeb
+    - title: greggd
+      description: System daemon to compile and load eBPF programs into the kernel, and forward program output to socket for metric aggregation.
+      url: https://github.com/olcf/greggd
+    - title: FUSE
+      description: Considers using eBPF.
+      url: https://events.linuxfoundation.org/wp-content/uploads/2017/11/When-eBPF-Meets-FUSE-Improving-Performance-of-User-File-Systems-Ashish-Bijlani-Georgia-Tech.pdf
+    - title: upf-bpf
+      description: An in-kernel solution based on XDP for 5G UPF.
+      url: https://github.com/navarrothiago/upf-bpf
+    - title: redbpf
+      description: Tooling and framework to write eBPF code in Rust efficiently.
+      url: https://github.com/foniod/redbpf
+    - title: ebpf-explorer
+      description: A web interface to explore system's maps and programs.
+      url: https://github.com/ebpfdev/explorer
+    - title: ebpfmon
+      description: A TUI (terminal user interface) application for real time monitoring of eBPF programs.
+      url: https://github.com/redcanaryco/ebpfmon
+    - title: bpfman
+      description: An eBPF Manager for Linux and Kubernetes. Includes a built-in program loader that supports program cooperation for XDP and TC programs, as well as deployment of eBPF programs from OCI images.
+      url: https://github.com/bpfman/bpfman
+    - title: ptcpdump
+      description: A process-aware, eBPF-based tcpdump-like tool.
+      url: https://github.com/mozillazg/ptcpdump
+    - title: oryx
+      description: A TUI for sniffing network traffic using eBPF on Linux.
+      url: https://github.com/pythops/oryx
+    - title: GhostScope
+      description: A DWARF-aware eBPF tracer for source-level userspace tracing, with an interactive TUI and a scriptable CLI.
+      url: https://github.com/swananan/ghostscope
+    - title: AgentSight
+      description: Zero-instrumentation eBPF observability for LLM and coding agents, capturing syscall-level traces (file, network, process) without modifying the agent.
+      url: https://github.com/eunomia-bpf/AgentSight
+    - title: ActPlane
+      description: OS-level agent harness that compiles a policy DSL to an in-kernel eBPF engine for labeled information-flow control at the syscall boundary, enforcing constraints across any tool or subprocess.
+      url: https://github.com/eunomia-bpf/ActPlane
+    - title: Keploy
+      description: Open-source platform that uses eBPF to capture API and dependency traffic and replay it as tests and mocks in isolated sandboxes, with no code changes.
+      url: https://keploy.io
+- title: eBPF in Security
+  links:
+  - title: "Embrace The Red: Offensive BPF!"
+    description: A series of posts around the introduction into BPF with a focus to an offensive setting, and also how its misuse can be detected. Posts include discussions on the rootkit capabilities of eBPF, or on which tracing type is needed for different use cases.
+    url: https://embracethered.com/blog/tags/ebpf
+  - title: "eBPF: Block Linux Fileless Payload \"Malware\" Execution with BPF LSM"
+    description: Blog post about how BPF can help detection and blocking fileless malware.
+    url: https://djalal.opendz.org/post/ebpf-block-linux-fileless-payload-execution-with-bpf-lsm/
+  - title: "Blackhat 2021: With Friends Like eBPF, Who Needs Enemies?"
+    description: "Talk about an eBPF rootkit and how the capabilities of eBPF could be abused. The rootkit was also the object of a talk at Defcon, [eBPF, I thought we were friends !](https://defcon.org/html/defcon-29/dc-29-speakers.html#fournier)."
+    url: "https://www.blackhat.com/us-21/briefings/schedule/#with-friends-like-ebpf-who-needs-enemies-23619"
+  - title: ebpfkit
+    description: A rootkit that leverages multiple eBPF features to implement offensive security techniques.
+    url: https://github.com/Gui774ume/ebpfkit
+  - title: ebpfkit-monitor
+    description: An utility to statically analyze eBPF bytecode or monitor suspicious eBPF activity at runtime. It was specifically designed to detect ebpfkit.
+    url: https://github.com/Gui774ume/ebpfkit-monitor
+  - title: Bad BPF
+    description: A collection of malicious eBPF programs that make use of eBPF's ability to read and write user data in between the usermode program and the kernel.
+    url: https://github.com/pathtofile/bad-bpf
+  - title: TripleCross
+    description: A Linux eBPF rootkit with a backdoor, C2, library injection, execution hijacking, persistence and stealth capabilities.
+    url: https://github.com/h3xduck/TripleCross
+  subcategories:
+  - title: The Code
+    links:
+    - title: linux/include/linux/bpf.h
+      description: "with [linux/include/uapi/bpf.h](https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/bpf.h): definitions related to eBPF, to be used respectively in the kernel and to interface with userspace programs."
+      url: https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/include/linux/bpf.h
+    - title: linux/include/linux/filter.h
+      description: "with [linux/include/uapi/filter.h](https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/filter.h): information used to run the BPF programs themselves."
+      url: https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/include/linux/filter.h
+    - title: linux/kernel/bpf/
+      description: "This directory contains most of BPF-related code. In particular, those files are worth of interest:"
+      url: https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/kernel/bpf
+    - title: "`syscall.c`"
+      description: Different operations permitted by the system call, such as program loading or map management.
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/kernel/bpf/syscall.c
+    - title: "`core.c`"
+      description: BPF interpreter.
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/kernel/bpf/core.c
+    - title: "`verifier.c`"
+      description: BPF verifier.
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/kernel/bpf/verifier.c
+    - title: linux/net/core/filter.c
+      description: Functions and eBPF helpers related to networking (TC, XDP etc.); also contains the code to migrate cBPF bytecode to eBPF (all cBPF programs are translated to eBPF in recent kernels).
+      url: https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/net/core/filter.c
+    - title: linux/kernel/trace/bpf_trace.c
+      description: Functions and eBPF helpers related to tracing and monitoring (kprobes, tracepoints, etc.).
+      url: https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/kernel/trace/bpf_trace.c
+    - title: linux/net/sched/
+      description: "and in particular in files `act_bpf.c` (action) and `cls_bpf.c` (filter): code related to BPF actions and filters with TC."
+      url: https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/net/sched
+    - title: linux/kernel/seccomp.c
+      description: ""
+      url: https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/kernel/seccomp.c
+    - title: linux/net/core/dev.c
+      description: contains the function `dev_change_xdp_fd()` that is called through a Netlink command to hook a XDP program to a device, after is has been loaded into the kernel from user space. This function in turns uses a callback from the relevant driver.
+      url: https://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/net/core/dev.c
+  - title: Development and Community
+    links:
+    - title: The bpf-next tree
+      description: BPF patches land in this tree. It is regularly merged into [net-next](https://git.kernel.org/pub/scm/linux/kernel/git/davem/net-next.git), which is itself merged for each release to Linus' tree.
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/bpf/bpf-next.git/
+    - title: Kernel documentation
+      description: About contributions to BPF.
+      url: https://git.kernel.org/pub/scm/linux/kernel/git/davem/net-next.git/tree/Documentation/bpf/bpf_devel_QA.rst
+    - title: The netdev mailing list
+      description: Mailing list for Linux kernel networking stack development. All patches are sent there for review and inclusion.
+      url: http://lists.openwall.net/netdev/
+    - title: XDP-newbies
+      description: A mailing list specially dedicated to XDP programming (both for architecture or for asking for help).
+      url: "http://vger.kernel.org/vger-lists.html#xdp-newbies"
+    - title: The XDP Collaboration Project
+      description: A GitHub repository with notes and ideas regarding the future evolutions of XDP.
+      url: https://github.com/xdp-project/xdp-project
+  - title: Other Lists of Resources on eBPF
+    links:
+    - title: IO Visor's bcc documentation
+      description: ""
+      url: https://github.com/iovisor/bcc/tree/master/docs
+    - title: IO Visor's bpf-docs repository
+      description: ""
+      url: https://github.com/iovisor/bpf-docs/
+    - title: "Dive into BPF: A List of Reading Material"
+      description: ""
+      url: https://qmonnet.github.io/whirl-offload/2016/09/01/dive-into-bpf/

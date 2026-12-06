@@ -1,0 +1,328 @@
+- title: ":sparkles: Tutorials"
+  description: "Please help us to fill out this section! :smiley:"
+  links:
+  - title: Ruby neural networks
+    description: ""
+    url: https://www.honeybadger.io/blog/ruby-neural-networks/
+  - title: How to implement linear regression in Ruby
+    description: <sup>[[code](https://github.com/daugaard/example-linear-regression)]</sup>
+    url: https://www.practicalai.io/implementing-linear-regression-using-ruby/
+  - title: How to implement classification using logistic regression in Ruby
+    description: ""
+    url: https://www.practicalai.io/implementing-classification-using-logistic-regression-in-ruby/
+  - title: How to implement simple binary classification using a Neural Network in Ruby
+    description: <sup>[[code](https://github.com/daugaard/example-neural-network)]</sup>
+    url: https://www.practicalai.io/implementing-simple-classification-using-neural-network-in-ruby/
+  - title: How to implement classification using a SVM in Ruby
+    description: <sup>[[code](https://github.com/daugaard/example-svm)]</sup>
+    url: https://www.practicalai.io/implementing-classification-using-a-svm-in-ruby/
+  - title: Unsupervised learning using k-means clustering in Ruby
+    description: <sup>[[code](https://github.com/daugaard/example-kmeans-clustering)]</sup>
+    url: https://www.practicalai.io/unsupervised-learning-using-k-means-clustering-in-ruby/
+  - title: Teaching an AI to play a simple game using Q-Learning in Ruby
+    description: <sup>[[code](https://github.com/daugaard/q-learning-simple-game)]</sup>
+    url: https://www.practicalai.io/teaching-ai-play-simple-game-using-q-learning/
+  - title: Teaching a Neural Network to play a game using Q-Learning in Ruby
+    description: <sup>[[code](https://github.com/daugaard/q-learning-simple-game/tree/neuralnetwork)]</sup>
+    url: https://www.practicalai.io/teaching-a-neural-network-to-play-a-game-with-q-learning/
+  - title: Using the Python scikit-learn machine learning library in Ruby using PyCall
+    description: <sup>[[code](https://github.com/daugaard/scikit-learn-from-ruby)]</sup>
+    url: https://www.practicalai.io/using-scikit-learn-machine-learning-library-in-ruby-using-pycall/
+  - title: How to evolve neural networks in Ruby using the Machine Learning Workbench
+    description: ""
+    url: https://github.com/giuse/machine_learning_workbench/blob/master/examples/neuroevolution.rb
+- title: Machine Learning Libraries
+  description: "[Machine Learning][ml] algorithms in pure Ruby or written in other programming languages with appropriate bindings for Ruby."
+  subcategories:
+  - title: Frameworks
+    links:
+    - title: LangChain.rb
+      description: Build ML/AI-supercharged applications with Ruby's LangChain.
+      url: https://github.com/andreibondarev/langchainrb
+    - title: weka
+      description: JRuby bindings for Weka, different ML algorithms implemented through Weka.
+      url: https://github.com/paulgoetze/weka-jruby
+    - title: ai4r
+      description: Artificial Intelligence for Ruby.
+      url: https://github.com/SergioFierens/ai4r
+    - title: classifier-reborn
+      description: "General classifier module to allow Bayesian and other types of classifications. <sup>[[dep: GLS](#gls)]</sup>"
+      url: https://github.com/jekyll/classifier-reborn
+    - title: scoruby
+      description: Ruby scoring API for [PMML](http://dmg.org/pmml/v4-3/GeneralStructure.html) (Predictive Model Markup Language).
+      url: https://github.com/asafschers/scoruby
+    - title: rblearn
+      description: Feature Extraction and Crossvalidation library.
+      url: https://github.com/himkt/rblearn
+    - title: data_modeler
+      description: Model your data with machine learning. Ample test coverage, examples to start fast, complete documentation. Production ready since 1.0.0.
+      url: https://github.com/giuse/data_modeler
+    - title: shogun
+      description: Polyfunctional and mature machine learning toolbox with [Ruby bindings](https://github.com/shogun-toolbox/shogun/tree/develop/src/interfaces/ruby).
+      url: https://github.com/shogun-toolbox/shogun
+    - title: aws-sdk-machinelearning
+      description: Machine Learning API of the Amazon Web Services.
+      url: https://github.com/aws/aws-sdk-ruby
+    - title: azure_mgmt_machine_learning
+      description: Machine Learning API of the Microsoft Azure.
+      url: https://github.com/Azure/azure-sdk-for-ruby
+    - title: machine_learning_workbench
+      description: Growing machine learning framework written in pure Ruby, high performance computing using [Numo](https://github.com/ruby-numo/), CUDA bindings through [Cumo](https://github.com/sonots/cumo). Currently implementating neural networks, evolutionary strategies, vector quantization, and plenty of examples and utilities.
+      url: https://github.com/giuse/machine_learning_workbench
+    - title: Deep NeuroEvolution
+      description: Experimental setup based on the [machine_learning_workbench](https://github.com/giuse/machine_learning_workbench) towards searching for deep neural networks (rather than training) using evolutionary algorithms. Applications to the [OpenAI Gym](https://github.com/openai/gym) using [PyCall](https://github.com/mrkn/pycall.rb).
+      url: https://github.com/giuse/DNE
+    - title: rumale
+      description: Machine Learninig toolkit in Ruby with wide range of implemented algorithms (SVM, Logistic Regression, Linear Regression, Random Forest etc.) and interfaces similar to [Scikit-Learn][scikit] in Python.
+      url: https://github.com/yoshoku/rumale
+    - title: eps
+      description: Bayesian Classification and Linear Regression with exports using [PMML](http://dmg.org/pmml/v4-3/GeneralStructure.html) and an alternative backend using [GSL][gsl].
+      url: https://github.com/ankane/eps
+    - title: ruby-openai
+      description: OpenAI API wrapper
+      url: https://github.com/alexrudall/ruby-openai
+    - title: Instruct
+      description: Inspired by Guidance; weave code, prompts and completions together to instruct LLMs to do what you want.
+      url: https://github.com/instruct-rb/instruct
+  - title: Neural networks
+    links:
+    - title: neural-net-ruby
+      description: Neural network written in Ruby.
+      url: https://github.com/gbuesing/neural-net-ruby
+    - title: ruby-fann
+      description: Ruby bindings to the [Fast Artificial Neural Network Library (FANN)](http://leenissen.dk/fann/wp/).
+      url: https://github.com/tangledpath/ruby-fann
+    - title: cerebrum
+      description: Experimental implementation for Artificial Neural Networks in Ruby.
+      url: https://github.com/irfansharif/cerebrum
+    - title: tlearn-rb
+      description: Recurrent Neural Network library for Ruby.
+      url: https://github.com/josephwilk/tlearn-rb
+    - title: brains
+      description: Feed-forward neural networks for JRuby based on [brains](https://github.com/jedld/brains).
+      url: https://github.com/jedld/brains-jruby
+    - title: machine_learning_workbench
+      description: Framework including pure-Ruby implementation of both feed-forward and recurrent neural networks (fully connected). Training available using neuroevolution (Natural Evolution Strategies algorithms).
+      url: https://github.com/giuse/machine_learning_workbench/tree/master/lib/machine_learning_workbench/neural_network
+    - title: rann
+      description: Flexible Ruby ANN implementation with backprop (through-time, for recurrent nets), gradient checking, adagrad, and parallel batch execution.
+      url: https://github.com/mikecmpbll/rann
+  - title: Deep learning
+    links:
+    - title: tensor_stream
+      description: Ground-up and standalone reimplementation of TensorFlow for Ruby.
+      url: https://github.com/jedld/tensor_stream
+    - title: red-chainer
+      description: Deep learning framework for Ruby.
+      url: https://github.com/red-data-tools/red-chainer
+    - title: tensorflow
+      description: Ruby bindings for [TensorFlow](https://www.tensorflow.org/).
+      url: https://github.com/somaticio/tensorflow.rb
+    - title: ruby-dnn
+      description: Simple deep learning for Ruby.
+      url: https://github.com/unagiootoro/ruby-dnn
+    - title: torch-rb
+      description: Ruby bindings for [LibTorch](https://github.com/pytorch/pytorch) using [rice](https://github.com/jasonroelofs/rice).
+      url: https://github.com/ankane/torch-rb
+    - title: mxnet
+      description: Ruby bindings for [mxnet](https://mxnet.apache.org/).
+      url: https://github.com/mrkn/mxnet.rb
+  - title: Kernel methods
+    links:
+    - title: rb-libsvm
+      description: "Support Vector Machines with Ruby and the [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvm/) library. <sup>[[dep: bundled](#bundled)]</sup>"
+      url: https://github.com/febeling/rb-libsvm
+  - title: Evolutionary algorithms
+    links:
+    - title: machine_learning_workbench
+      description: Framework including pure-Ruby implementations of Natural Evolution Strategy algorithms (black-box optimization), specifically Exponential NES (XNES), Separable NES (sNES), Block-Diagonal NES (BDNES) and more. Applications include neural network search/training (neuroevolution).
+      url: https://github.com/giuse/machine_learning_workbench/tree/master/lib/machine_learning_workbench/optimizer/natural_evolution_strategies
+    - title: simple_ga
+      description: Simplest Genetic Algorithms implementation in Ruby.
+      url: https://github.com/giuse/simple_ga
+  - title: Bayesian methods
+    links:
+    - title: linnaeus
+      description: Redis-backed Bayesian classifier.
+      url: https://github.com/djcp/linnaeus
+    - title: naive_bayes
+      description: Simple Naive Bayes classifier.
+      url: https://github.com/reddavis/Naive-Bayes
+    - title: nbayes
+      description: Full-featured, Ruby implementation of Naive Bayes.
+      url: https://github.com/oasic/nbayes
+  - title: Decision trees
+    links:
+    - title: decisiontree
+      description: "Decision Tree ID3 Algorithm in pure Ruby. <sup>[[dep: GraphViz](#graphviz) | [post](https://www.igvita.com/2007/04/16/decision-tree-learning-in-ruby/)]</sup>."
+      url: https://github.com/igrigorik/decisiontree
+  - title: Clustering
+    links:
+    - title: kmeans-clusterer
+      description: k-means clustering in Ruby.
+      url: https://github.com/gbuesing/kmeans-clusterer
+    - title: k_means
+      description: Attempting to build a fast, memory efficient K-Means program.
+      url: https://github.com/reddavis/K-Means
+    - title: knn
+      description: Simple K Nearest Neighbour Algorithm.
+      url: https://github.com/reddavis/knn
+  - title: Linear classifiers
+    links:
+    - title: liblinear-ruby-swig
+      description: Ruby interface to LIBLINEAR (much more efficient than LIBSVM for text classification).
+      url: https://github.com/tomz/liblinear-ruby-swig
+    - title: liblinear-ruby
+      description: Ruby interface to LIBLINEAR using SWIG.
+      url: https://github.com/kei500/liblinear-ruby
+  - title: Statistical models
+    links:
+    - title: rtimbl
+      description: Memory based learners from the Timbl framework.
+      url: https://github.com/maspwr/rtimbl
+    - title: lda-ruby
+      description: Ruby implementation of the [LDA](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) (Latent Dirichlet Allocation) for automatic Topic Modelling and Document Clustering.
+      url: https://github.com/ealdent/lda-ruby
+    - title: maxent_string_classifier
+      description: JRuby maximum entropy classifier for string data, based on the OpenNLP Maxent framework.
+      url: https://github.com/mccraigmccraig/maxent_string_classifier
+    - title: omnicat
+      description: Generalized rack framework for text classifications.
+      url: https://github.com/mustafaturan/omnicat
+    - title: omnicat-bayes
+      description: "Naive Bayes text classification implementation as an OmniCat classifier strategy. <sup>[[dep: bundled](#bundled)]</sup>"
+      url: https://github.com/mustafaturan/omnicat-bayes
+  - title: Gradient boosting
+    links:
+    - title: xgboost
+      description: "&mdash; Ruby bindings for XGBoost. <sup>[[dep: XGBoost](#xgboost)]</sup>"
+      url: https://github.com/PairOnAir/xgboost-ruby
+    - title: xgb
+      description: "&mdash; Ruby bindings for XGBoost. <sup>[[dep: XGBoost](#xgboost)]</sup>"
+      url: https://github.com/ankane/xgb
+    - title: lightgbm
+      description: "&mdash; Ruby bindings for LightGBM. <sup>[[dep: LightGBM](#lightgbm)]</sup>"
+      url: https://github.com/ankane/lightgbm
+  - title: Vector search
+    links:
+    - title: flann
+      description: "Ruby bindings for the [FLANN](https://github.com/flann-lib/flann) (Fast Library for Approximate Nearest Neighbors). <sup>[[flann](#flann)]</sup>"
+      url: https://github.com/mariusmuja/flann
+    - title: annoy-rb
+      description: Ruby bindings for the [Annoy](https://github.com/spotify/annoy) (Approximate Nearest Neighbors Oh Yeah).
+      url: https://github.com/yoshoku/annoy.rb
+    - title: hnswlib.rb
+      description: Ruby bindings for the [Hnswlib](https://github.com/nmslib/hnswlib) that implements approximate nearest neighbor search with Hierarchical Navigable Small World graphs.
+      url: https://github.com/yoshoku/hnswlib.rb
+    - title: ngt-ruby
+      description: Ruby bindings for the [NGT](https://github.com/yahoojapan/NGT) (Neighborhood Graph and Tree for Indexing High-dimensional data).
+      url: https://github.com/ankane/ngt-ruby
+    - title: milvus
+      description: "&mdash; Ruby client for Milvus Vector DB."
+      url: https://github.com/andreibondarev/milvus
+    - title: pinecone
+      description: "&mdash; Ruby client for Pinecone Vector DB."
+      url: https://github.com/ScotterC/pinecone
+    - title: qdrant-ruby
+      description: "&mdash; Ruby wrapper for the Qdrant vector search database API."
+      url: https://github.com/andreibondarev/qdrant-ruby
+    - title: weaviate-ruby
+      description: "&mdash; Ruby wrapper for the Weaviate vector search database API."
+      url: https://github.com/andreibondarev/weaviate-ruby
+- title: Projects and Code Examples
+  links:
+  - title: Wine Clustering
+    description: Wine quality estimations clustered with different algorithms.
+    url: https://github.com/hexgnu/wine_clustering
+  - title: simple_ga
+    description: Basic (working) demo of Genetic Algorithms in Ruby.
+    url: https://github.com/giuse/simple_ga
+  - title: Handwritten Digits Recognition
+    description: Handwritten digits recognition using Neural Networks and Ruby.
+    url: https://github.com/jdrzj/handwritten-digits-recognition
+- title: Heroku buildpacks
+  links:
+  - title: GSL and Ruby buildpack
+    description: ""
+    url: https://github.com/tomwolfe/heroku-buildpack-gsl-ruby
+  - title: OpenCV and Ruby buildpack
+    description: ""
+    url: https://github.com/lilibethdlc/heroku-buildpack-ruby-opencv
+  - title: ImageMagick buildpack
+    description: ""
+    url: https://github.com/mcollina/heroku-buildpack-imagemagick
+- title: Books, Blogs, Channels
+  links:
+  - title: Kirk, Matthew
+    description: ". _Thoughtful Machine Learning: A Test-Driven Approach_. O'Reilly, 2014. <sup>[[Amazon](https://www.amazon.com/Thoughtful-Machine-Learning-Test-Driven-Approach/dp/1449374069) | [code](https://github.com/thoughtfulml/examples)]</sup>"
+    url: https://twitter.com/mjkirk
+  - title: Practical Artificial Intelligence
+    description: Blog about Artificial Intelligence and Machine Learning with tutorials and code samples in Ruby.
+    url: https://www.practicalai.io/
+- title: Community
+  links:
+  - title: SciRuby Mailing List
+    description: ""
+    url: "https://groups.google.com/forum/#!forum/sciruby-dev"
+  - title: SciRuby Slack
+    description: ""
+    url: https://sciruby.slack.com/
+  - title: Red Data Gitter
+    description: ""
+    url: https://gitter.im/red-data-tools/
+  - title: Reddit
+    description: ""
+    url: https://www.reddit.com/r/MachineLearning/search?q=Ruby&restrict_sr=on
+  - title: Stack Overflow
+    description: ""
+    url: https://stackoverflow.com/search?q=machine+learning+ruby
+  - title: Twitter
+    description: ""
+    url: https://twitter.com/search?q=Machine%20Learning%20Ruby&src=typd
+  - title: NonWebRuby
+    description: ""
+    url: https://twitter.com/NonWebRuby
+  - title: Ruby AI Builders Discord
+    description: ""
+    url: https://discord.gg/zDyFJFBTGB
+  - title: X Ruby AI group
+    description: ""
+    url: https://twitter.com/i/communities/1709211359039078677
+  - title: Mastodon Ruby AI and Data group
+    description: ""
+    url: https://ruby.social/@Ruby_AI_and_Data@chirp.social
+- title: Related Resources
+  links:
+  - title: scikit-learn algorithm cheatsheet
+    description: ""
+    url: https://scikit-learn.org/stable/tutorial/machine_learning_map/
+  - title: Awesome Ruby
+    description: Among other awesome items a short list of NLP related projects.
+    url: "https://github.com/markets/awesome-ruby#natural-language-processing"
+  - title: Ruby NLP
+    description: State-of-Art collection of Ruby libraries for NLP.
+    url: https://github.com/diasks2/ruby-nlp
+  - title: Speech and Natural Language Processing
+    description: General List of NLP related resources (mostly not for Ruby programmers).
+    url: https://github.com/edobashira/speech-language-processing
+  - title: Scientific Ruby
+    description: Linear Algebra, Visualization and Scientific Computing for Ruby.
+    url: http://sciruby.com/
+  - title: iRuby
+    description: IRuby kernel for Jupyter (formerly IPython).
+    url: https://github.com/SciRuby/iruby
+  - title: Kiba
+    description: Lightweight [ETL](https://en.wikipedia.org/wiki/Extract,_transform,_load) (Extract, Transform, Load) pipeline.
+    url: https://github.com/thbar/kiba
+  - title: Awesome OCR
+    description: Multitude of OCR (Optical Character Recognition) resources.
+    url: https://github.com/kba/awesome-ocr
+  - title: Awesome TensorFlow
+    description: Machine Learning with TensorFlow libraries.
+    url: https://github.com/jtoy/awesome-tensorflow
+  - title: rb-gsl
+    description: Ruby interface to the [GNU Scientific Library](https://www.gnu.org/software/gsl/).
+    url: https://github.com/SciRuby/rb-gsl
+  - title: The Definitive Guide to Ruby's C API
+    description: Modern Reference and Tutorial on Embedding and Extending Ruby using C programming language.
+    url: https://silverhammermba.github.io/emberb/

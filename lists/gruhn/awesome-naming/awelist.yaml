@@ -1,0 +1,319 @@
+- title: Computer Graphics
+  links:
+  - title: Gift wrapping algorithm
+    description: An algorithm for constructing the smallest shape that wraps a collection of points.
+    url: https://en.wikipedia.org/wiki/Gift_wrapping_algorithm
+- title: Data Structures and Algorithms
+  links:
+  - title: Backtracking
+    description: When you explore a search space and you reach a dead end, you follow your _tracks_ back to the last crossroad and try the other way.
+    url: https://de.wikipedia.org/wiki/Backtracking
+  - title: Brute force
+    description: Violence is actually almost always a solution, but not a very clever one.
+    url: https://en.m.wikipedia.org/wiki/Brute-force_search
+  - title: Greedy algorithm
+    description: An algorithm that finds a solution by always picking the currently best-looking option without thinking too much about past and future decisions.
+    url: https://en.wikipedia.org/wiki/Greedy_algorithm
+  - title: Hill climbing
+    description: Starting somewhere in the hilly "landscape" of solutions, you go in the direction of steepest ascent until reaching the top of a hill. You might miss higher hills, though.
+    url: https://en.wikipedia.org/wiki/Hill_climbing
+  - title: Israeli Queue
+    description: A type of priority queue and a reference to the infamously unorganized queues in Israel. Here items can _cut in line_ when they _already have waiting friends_.
+    url: https://rapidapi.com/blog/israeli-queues-exploring-a-bizarre-data-structure/
+  - title: Queue
+    description: In this data structure, items are always added at the end and removed at the front as if the items were waiting in line.
+    url: https://en.wikipedia.org/wiki/Queue_(abstract_data_type)
+  - title: Sieve of Eratosthenes
+    description: An ancient algorithm for finding all prime numbers up to a given limit. Non-primes are methodically sifted out, like unwanted material filtered through a sieve.
+    url: https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes
+  - title: Simulated annealing
+    description: An optimization algorithm inspired by the metallurgical process of annealing, where slowly cooling a heated material allows it to settle into a low-energy, globally optimal state.
+    url: https://en.wikipedia.org/wiki/Simulated_annealing
+  - title: Stack
+    description: Like with a stack of pancakes, you can only add and remove items from the top of this data structure.
+    url: https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
+  - title: Tree
+    description: A hierarchically organized data structure. From the _root_ item, the other items _branch out_ into _nodes_ and _leaves_. A collection of trees is often called a _forest_.
+    url: https://en.wikipedia.org/wiki/Tree_(data_structure)
+- title: Design Patterns and Anti-Patterns
+  links:
+  - title: Adapter
+    description: Allows classes with incompatible interfaces to work together by wrapping its own interface around that of an already existing class.
+    url: https://en.wikipedia.org/wiki/Adapter_pattern
+  - title: Decorator
+    description: Adds new responsibilities to an object by wrapping it in a layer of additional behavior, just as you can decorate a room without changing its walls.
+    url: https://en.wikipedia.org/wiki/Decorator_pattern
+  - title: Facade
+    description: Analogous to a facade in architecture, a facade is an object that serves as a front-facing interface masking more complex underlying structure.
+    url: https://en.wikipedia.org/wiki/Facade_pattern
+  - title: God object
+    description: An anti-pattern where a single object knows too much or does too much. Like a god, it is omniscient and omnipotent.
+    url: https://en.wikipedia.org/wiki/God_object
+  - title: Promise
+    description: A representation of a result that is available in the future, unless there are errors. Like in reality, promises are broken sometimes.
+    url: https://en.wikipedia.org/wiki/Futures_and_promises
+  - title: Shotgun surgery
+    description: A programming antipattern where, in a single change, you wildly add code everywhere in your codebase.
+    url: https://en.wikipedia.org/wiki/Shotgun_surgery
+  - title: Spaghetti Code
+    description: A program with a tangled and hard-to-follow structure.
+    url: https://en.wikipedia.org/wiki/Spaghetti_code
+- title: Functions
+  links:
+  - title: fold
+    description: Like a blanket being folded up, this function iterates a collection and in each step combines the current item with everything that has already been folded.
+    url: https://en.wikipedia.org/wiki/Fold_(higher-order_function)
+  - title: floor/ceiling
+    description: Functions for rounding down and up.
+    url: https://en.wikipedia.org/wiki/Floor_and_ceiling_functions
+  - title: munch
+    description: Parser function that greedily consumes an input stream until it's satisfied.
+    url: "https://hackage.haskell.org/package/base-4.19.0.0/docs/Text-ParserCombinators-ReadP.html#v:munch"
+  - title: trampoline
+    description: Continuously runs functions that themselves return functions. Like a child on a trampoline that _returns_ and bounces back up.
+    url: https://clojuredocs.org/clojure.core/trampoline
+  - title: zip
+    description: Merges two lists into one list of pairs like the interlocking teeth of a zipper.
+    url: "https://hackage.haskell.org/package/base-4.12.0.0/docs/Prelude.html#v:zip"
+- title: IT Security
+  links:
+  - title: Backdoor
+    description: A method of bypassing normal authentication in a computer system.
+    url: https://en.wikipedia.org/wiki/Backdoor_(computing)
+  - title: Canary
+    description: A secret value placed on the stack to detect buffer overflow attacks. If it has been altered, danger is near — just like a canary in a coal mine that warns miners of toxic gas.
+    url: https://en.wikipedia.org/wiki/Stack_canary
+  - title: Computer virus
+    description: A computer program that self-replicates by _infecting_ other computer programs, similar to the behavior of biological viruses.
+    url: https://en.wikipedia.org/wiki/Computer_virus
+  - title: Cyber hygiene
+    description: Steps and practices that users should take to maintain system health and improve online security.
+    url: https://digitalguardian.com/blog/what-cyber-hygiene-definition-cyber-hygiene-benefits-best-practices-and-more
+  - title: Honeypot
+    description: Part of a system meant to look like an attractive target but actually helps detect and deflect attackers.
+    url: https://en.wikipedia.org/wiki/Honeypot_(computing)
+  - title: Phishing
+    description: Refers to the use of lures to "fish" for sensitive information.
+    url: https://en.wikipedia.org/wiki/Phishing
+  - title: Phoning home
+    description: When a system (e.g. stolen computer) secretly reports back to a third party other than the current possessor. The name is a reference to the movie E.T.
+    url: https://en.wikipedia.org/wiki/Phoning_home
+  - title: Sandbox
+    description: A safe and isolated environment to test unverified programs that may contain malicious code.
+    url: https://en.wikipedia.org/wiki/Sandbox_(computer_security)
+  - title: Spear phishing
+    description: A targeted, personal phishing attack to trick a specific individual or organization into believing that they are legitimate.
+    url: "https://en.wikipedia.org/wiki/Phishing#Spear_phishing"
+  - title: Trojan horse
+    description: Malware which misleads users of its true intent. The term is derived from the Ancient Greek story of the deceptive Trojan Horse.
+    url: https://en.wikipedia.org/wiki/Trojan_horse_(computing)
+- title: Machine Learning and Artificial Intelligence
+  links:
+  - title: Attention
+    description: A mechanism allowing models to selectively focus on the most relevant parts of their input, just as humans direct their attention to what matters most.
+    url: https://en.wikipedia.org/wiki/Attention_(machine_learning)
+  - title: Confusion matrix
+    description: A tabular summary of a classifier's "confusion", i.e., how often it thought to make correct predictions when it actually didn't.
+    url: https://en.wikipedia.org/wiki/Confusion_matrix
+  - title: Decision boundary
+    description: A boundary dividing the space of possible data points. Here you decide, everything on this side is SPAM, everything on that side is not.
+    url: https://en.wikipedia.org/wiki/Decision_boundary
+  - title: Dropout
+    description: Randomly disabling neurons during training to prevent overfitting. Like a sports team that improves by practicing with random members absent.
+    url: https://en.wikipedia.org/wiki/Dropout_(neural_networks)
+  - title: Gradient descent
+    description: Minimizing a cost function by iteratively computing the gradient and moving in the direction of steepest descent.
+    url: https://en.wikipedia.org/wiki/Gradient_descent
+  - title: Hallucination
+    description: A confident response by an AI that does not seem to be justified by its training data.
+    url: https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)
+  - title: Training
+    description: The process of showing the machine a bunch of examples, until it learns what we want from it.
+    url: https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets
+- title: Programming Languages and Programming Language Theory
+  links:
+  - title: Choreographic programming
+    description: A programming paradigm where programs are compositions of interactions among multiple concurrent participants.
+    url: https://en.wikipedia.org/wiki/Choreographic_programming
+  - title: Clojure
+    description: A functional language making extensive use of **closures** but with a **j** because it's running on the Java virtual machine.
+    url: https://clojure.org/
+  - title: C++
+    description: Although C was certainly a bad name, C++ was quite clever. The iconic increment operator **++** indicates that **C++** is the successor.
+    url: "https://en.wikipedia.org/wiki/C%2B%2B#External_links"
+  - title: Garbage Collector
+    description: Part of a program that attempts to find and reclaim garbage pieces of memory not used anymore.
+    url: https://en.m.wikipedia.org/wiki/Garbage_collection_(computer_science)
+  - title: Lazy evaluation
+    description: An evaluation strategy which suspends evaluation until it's absolutely necessary and then never does it again.
+    url: https://en.wikipedia.org/wiki/Lazy_evaluation
+  - title: Syntactic sugar
+    description: Syntax that makes the language "sweeter" for human use. Usually a shorthand for common operations that can also be expressed in a more verbose form.
+    url: https://en.wikipedia.org/wiki/Syntactic_sugar
+- title: Theoretical Computer Science
+  links:
+  - title: Busy Beaver
+    description: Turing machines that produce numbers so insanely large, no other algorithm can keep up with them.
+    url: https://en.wikipedia.org/wiki/Busy_beaver
+  - title: Clique problem
+    description: The problem of finding groups of mutual friends in a network of people with friendship relations. Or more generally, finding complete subgraphs.
+    url: https://en.wikipedia.org/wiki/Clique_problem
+  - title: Game of Life
+    description: A game world that showcases how astonishing complexity can arise from very simple ingredients.
+    url: https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life
+  - title: Oracle
+    description: A black box that magically gives answers even to undecidable questions like the halting problem.
+    url: https://en.wikipedia.org/wiki/Oracle_machine
+  - title: Pumping lemma
+    description: The fact that in some formal languages any sufficiently long string can be _pumped_ with repetitions of its substring and the result stays in the same formal language.
+    url: https://en.wikipedia.org/wiki/Pumping_lemma
+- title: Tools, Applications, Libraries, Frameworks
+  links:
+  - title: bubblewrap
+    description: Sandboxing tool forming a protective layer for your system.
+    url: https://github.com/containers/bubblewrap
+  - title: caffeinate
+    description: Terminal app to keep macOS from "sleeping".
+    url: https://www.theapplegeek.co.uk/blog/caffeinate
+  - title: clooney
+    description: A JavaScript library implementing the actor model for concurrent computation. The term is a reference to George Clooney, who is also an actor.
+    url: https://github.com/GoogleChromeLabs/clooney
+  - title: CockroachDB
+    description: Database application, that is marketed as being so fault-tolerant and resilient as a cockroach.
+    url: https://web.archive.org/web/20150514123425/http://www.wired.co.uk/news/archive/2014-07/22/cockroachdb
+  - title: corrosion
+    description: The process that turns metal into rust (literally), but also a tool that "turns" C++ into Rust.
+    url: https://github.com/corrosion-rs/corrosion
+  - title: git bayesect
+    description: Like `git bisect` but can cope with flaky tests using Bayesian inference.
+    url: https://hauntsaninja.github.io/git_bayesect.html
+  - title: go-brrr
+    description: Pure Go implementation of the _br_otli compression algorithm. Also a reference to the [go brrr meme](https://en.wiktionary.org/wiki/go_brrr).
+    url: https://github.com/molecule-man/go-brrr
+  - title: horcrux
+    description: Splits a file into encrypted fragments that only together can be decrypted again. In the Harry Potter universe, Horcruxes are fragments of a person's soul. To kill the person, all fragments must be destroyed.
+    url: https://github.com/jesseduffield/horcrux
+  - title: Puppeteer
+    description: A browser automation library. If the browser is the puppet, this is the puppeteer.
+    url: https://github.com/puppeteer/puppeteer
+  - title: ratatui
+    description: A framework for creating TUIs. Also a pun on the movie Ratatouille about a chef rat, which is itself a pun on the french vegetable dish Ratatouille.
+    url: https://ratatui.rs/
+  - title: Safari
+    description: Web browser developed by Apple.
+    url: https://en.wikipedia.org/wiki/Safari_(web_browser)
+  - title: tldr
+    description: Simplified man pages with practical examples.
+    url: https://tldr.sh/
+  - title: Uglify
+    description: A JavaScript minifier. Removes everything that makes the code readable and pretty to make it smaller.
+    url: https://github.com/mishoo/UglifyJS
+  - title: uppy
+    description: A dog-themed uploader component. The name is a blend of _upload_ and _puppy_. It even comes with a crash recovery plugin called _Golden Retriever_.
+    url: https://github.com/transloadit/uppy
+  - title: Webpack
+    description: A bundler for JavaScript and other _web_ assets with a short and descriptive name that also somewhat rhymes.
+    url: https://webpack.js.org/
+  - title: yarn
+    description: Node.js dependency manager.
+    url: https://yarnpkg.com/
+- title: User Interface Design
+  links:
+  - title: Bento layout
+    description: A grid-based layout resembling the compartmentation of bento boxes.
+    url: https://www.saasframe.io/blog/the-bento-layout-trend
+  - title: Breadcrumb
+    description: Navigational aid allowing users to keep track of their location within programs, documents, or websites. The term is a reference to the fairy tale _Hansel and Gretel_.
+    url: https://en.wikipedia.org/wiki/Breadcrumb_(navigation)
+  - title: Carousel
+    description: A kind of animated slideshow looping back on itself.
+    url: https://www.nngroup.com/articles/designing-effective-carousels/
+  - title: Clipboard
+    description: Where you temporarily put _files_ you are working with (i.e. the copy & paste buffer).
+    url: https://en.wikipedia.org/wiki/Clipboard_(computing)
+  - title: Desktop
+    description: The metaphorical top of the user's desk, upon which objects such as documents and folders of documents can be placed.
+    url: https://en.wikipedia.org/wiki/Desktop_metaphor
+  - title: Hamburger button
+    description: A button to toggle a menu. The associated icon resembles a hamburger.
+    url: https://en.wikipedia.org/wiki/Hamburger_button
+  - title: Optimistic UI
+    description: User interfaces that assume expensive operations will complete successfully, thereby improving the perceived performance.
+    url: https://uxplanet.org/optimistic-1000-34d9eefe4c05
+  - title: Scrolling
+    description: Screen content is often less like a book with discrete pages and more like a continuous roll of parchment, i.e., a scroll.
+    url: https://en.wikipedia.org/wiki/Scrolling
+  - title: Toast notification
+    description: A small message that briefly pops up at the edge of the screen and then disappears on its own, just like toast from a toaster.
+    url: https://en.wikipedia.org/wiki/Pop-up_notification
+- title: Other
+  links:
+  - title: a11y, i18n, k8s, ...
+    description: Abbreviating long words by keeping the first and last letter and writing the number of omitted letters in between.
+    url: https://en.wikipedia.org/wiki/Numeronym
+  - title: ACID vs. BASE
+    description: Acronyms describing competing database ideologies (aka. SQL vs. NoSQL). Note that acid and base are also opposites in chemistry.
+    url: https://www.johndcook.com/blog/2009/07/06/brewer-cap-theorem-base/
+  - title: Bottleneck
+    description: A central part of a network/application that significantly limits throughput/performance and should ideally be eliminated.
+    url: "https://en.wikipedia.org/wiki/Bottleneck#Computing"
+  - title: Brick
+    description: When your device is so corrupted, it virtually turns into a brick.
+    url: https://en.m.wikipedia.org/wiki/Brick_(electronics)
+  - title: camelCase, snake_case, kebab-case
+    description: Different case styles where the name illustrates its appearance.
+    url: "https://en.wikipedia.org/wiki/Letter_case#Use_within_programming_languages"
+  - title: Code golf
+    description: Writing a program in as few characters as possible. Just like how Golf players try to win in the fewest club strokes.
+    url: https://en.wikipedia.org/wiki/Code_golf
+  - title: Cookie licking
+    description: E.g., claiming a GitHub issue, then not working on it.
+    url: https://devblogs.microsoft.com/oldnewthing/20091201-00/?p=15843
+  - title: Easter egg
+    description: A hidden feature, especially in video games, in reference to the Easter egg hunt.
+    url: https://en.wikipedia.org/wiki/Easter_egg_(media)
+  - title: Firmware
+    description: The _ware_ between _software_ and _hardware_.
+    url: https://en.wikipedia.org/wiki/Firmware
+  - title: Floating point number
+    description: This representation can encode numbers at very different magnitudes with a limited amount of digits by letting the radix point _float_ instead of being fixed in place.
+    url: https://floating-point-gui.de/formats/fp/
+  - title: Framework
+    description: In software architecture (like in actual architecture), frameworks provide a basic structure to build upon, guiding and constraining further development.
+    url: https://en.wikipedia.org/wiki/Software_framework
+  - title: Glue Code
+    description: Jenga and LEGO bricks don't share the same interface, but you can always glue them together.
+    url: https://en.wikipedia.org/wiki/Glue_code
+  - title: Great Firewall of China
+    description: Chinas controversial internet censorship system and a reference to the Great Wall of China.
+    url: https://en.wikipedia.org/wiki/Great_Firewall
+  - title: Heartbeat
+    description: A periodic signal a system sends to confirm it is still alive and functioning, just like a pulse.
+    url: https://en.wikipedia.org/wiki/Heartbeat_(computing)
+  - title: Heisenbug
+    description: A bug that seems to disappear or change when one tries to study it. It's a pun on Werner Heisenberg, who discovered that the act of observing quantum systems inevitably alters their state.
+    url: https://en.wikipedia.org/wiki/Heisenbug
+  - title: Hydra
+    description: A bug that, when an attempt to fix it is made, introduces multiple new bugs. It's a bug that cannot be fixed.
+    url: https://computer-dictionary-online.org/definitions-h/hydra-code
+  - title: Magic
+    description: A magic program/piece of code is doing its job, but nobody knows how. Like in reality, magic doesn't actually exist. Once you understand it, it's not magic anymore.
+    url: https://en.wikipedia.org/wiki/Magic_(programming)
+  - title: Process starvation
+    description: A problem where a process is perpetually denied resources to do its work.
+    url: https://en.wikipedia.org/wiki/Starvation_(computer_science)
+  - title: Technical debt
+    description: The implied future cost of shortcuts taken today, which accumulates like financial debt and must eventually be paid back — often with interest.
+    url: https://en.wikipedia.org/wiki/Technical_debt
+  - title: Time travel debugging
+    description: Stepping back in time through source code to understand execution and sometimes even to change history.
+    url: https://en.wikipedia.org/wiki/Time_travel_debugging
+  - title: Tree shaking
+    description: Shake the dependency tree until all the dead parts are falling off and you end up with a nice lean tree.
+    url: https://en.wikipedia.org/wiki/Tree_shaking
+  - title: Unfair enumeration
+    description: A program that outputs all even numbers and then all odd numbers generates an unfair enumeration of the natural numbers because some numbers are never reached.
+    url: https://www.youtube.com/watch?v=CvLsVfq6cks&t=835s
+  - title: Yoda condition
+    description: When you write `if ("red" === color) {` instead of `if (color === "red") {` because it reads as, “if red equals the color”, similar to the way the Star Wars character Yoda speaks.
+    url: https://eslint.org/docs/latest/rules/yoda

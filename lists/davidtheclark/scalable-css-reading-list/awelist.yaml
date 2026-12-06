@@ -1,0 +1,155 @@
+- title: Articles
+  description: "Newest on top, oldest on bottom. (A note for you outside the US: my dates are month/day/year format.)"
+  links:
+  - title: 8 rules for a robust, scalable CSS architecture
+    description: ", by Jarno Rantanen (10/16/2016)"
+    url: https://github.com/jareware/css-architecture/blob/master/README.md
+  - title: More Meaningful CSS
+    description: ", by Jonathan Snook (5/17/16)"
+    url: http://snook.ca/archives/html_and_css/more-meaningful-css
+  - title: CSS and Scalability
+    description: ", by Adam Morse (3/24/16)"
+    url: http://mrmrs.io/writing/2016/03/24/scalable-css/
+  - title: Can CSS Be Too Modular?
+    description: ", by Harry Roberts (3/8/15)"
+    url: http://csswizardry.com/2015/03/can-css-be-too-modular/
+  - title: Side Effects in CSS
+    description: ", by Philip Walton (3/3/15)"
+    url: http://philipwalton.com/articles/side-effects-in-css/
+  - title: "Used and Abused -- CSS Inheritance and Our Misuse of the Cascade"
+    description: ", by Micah Godbolt (8/25/14)"
+    url: http://www.phase2technology.com/blog/used-and-abused-css-inheritance-and-our-misuse-of-the-cascade/?utm_source=CSS-Weekly&utm_campaign=Issue-127&utm_medium=RSS
+  - title: "Enduring CSS: writing style sheets for rapidly changing, long-lived projects"
+    description: ", by Ben Frain (8/7/14)"
+    url: http://benfrain.com/enduring-css-writing-style-sheets-rapidly-changing-long-lived-projects
+  - title: Challenging CSS Best Practices
+    description: "- suggesting a unique approach (all utility classes) the author calls Atomic CSS -- by Thierry Koblentz (10/21/13)"
+    url: http://www.smashingmagazine.com/2013/10/21/challenging-css-best-practices-atomic-approach/
+  - title: Atomic Design
+    description: ", by Brad Frost (6/10/13) -- which isn't really about *CSS code*, exactly; but so many people have found it a valuable way to think about frontend component architecture that it fits in well with this list."
+    url: http://bradfrostweb.com/blog/post/atomic-web-design/
+  - title: "MindBEMding - getting your head around BEM syntax"
+    description: ", by Harry Roberts (1/25/13)"
+    url: http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
+  - title: CSS Architecture
+    description: ", by Philip Walton (11/16/12)"
+    url: http://philipwalton.com/articles/css-architecture/
+  - title: SOLID CSS
+    description: ", by Miller Medeiros (9/10/12)"
+    url: http://blog.millermedeiros.com/solid-css/
+  - title: "Shoot to kill: CSS selector intent"
+    description: ", by Harry Roberts (7/17/12)"
+    url: http://csswizardry.com/2012/07/shoot-to-kill-css-selector-intent/
+  - title: The open/closed principle applied to CSS
+    description: ", by Harry Roberts (6/21/12)"
+    url: http://csswizardry.com/2012/06/the-open-closed-principle-applied-to-css/
+  - title: Keep your CSS selectors short
+    description: ", by Harry Roberts (5/15/12)"
+    url: http://csswizardry.com/2012/05/keep-your-css-selectors-short/
+  - title: The single responsibility principle applied to CSS
+    description: ", by Harry Roberts (4/28/12)"
+    url: http://csswizardry.com/2012/04/the-single-responsibility-principle-applied-to-css/
+  - title: About HTML semantics and frontend architecture
+    description: ", by Nicolas Gallagher (3/15/12)"
+    url: http://nicolasgallagher.com/about-html-semantics-front-end-architecture/
+  - title: An Introduction to Object Oriented CSS (OOCSS)
+    description: ", by Louis Lazaris (12/12/11)"
+    url: http://www.smashingmagazine.com/2011/12/12/an-introduction-to-object-oriented-css-oocss/
+- title: Authoring Frameworks & Longer Readings
+  links:
+  - title: Atomic CSS
+    description: ", Yahoo! Inc."
+    url: http://acss.io/
+  - title: CSS Modules
+    description: ", by Glen Maddern"
+    url: http://glenmaddern.com/articles/css-modules
+  - title: CSS Guidelines
+    description: ", by Harry Roberts"
+    url: http://cssguidelin.es/
+  - title: Scalable and Modular Architecture for CSS
+    description: ", by Jonathan Snook"
+    url: https://smacss.com/
+  - title: SUIT CSS Documentation
+    description: ", by Nicolas Gallagher"
+    url: https://github.com/suitcss/suit/blob/master/doc/README.md
+  - title: Multilayer CSS
+    description: ", by Robert Haritonov"
+    url: http://operatino.github.io/MCSS/en/
+  - title: Object Oriented CSS Wiki
+    description: by Nicole Sullivan
+    url: https://github.com/stubbornella/oocss/wiki
+- title: CSS Styleguides
+  description: These styleguides articulate conventions and guidelines for authoring scalable CSS.
+  links:
+  - title: Trello
+    description: ""
+    url: https://gist.github.com/bobbygrace/9e961e8982f42eb91b80
+  - title: Bootstrap
+    description: ""
+    url: "http://mdo.github.io/code-guide/#css"
+  - title: SUIT
+    description: ""
+    url: "https://github.com/suitcss/suit/blob/master/doc/STYLE.md#4-css"
+  - title: Github
+    description: ""
+    url: https://github.com/styleguide/css
+  - title: Medium
+    description: ""
+    url: https://gist.github.com/fat/a47b882eb5f84293c4ed
+  - title: Google
+    description: ""
+    url: "https://google.github.io/styleguide/htmlcssguide.xml#CSS_Style_Rules"
+- title: Workflow Overviews
+  description: Articles providing overviews of real-life CSS methodologies for production sites and apps of significant scale. Although these articles generally don't include principles that are not better explained in the articles and longer reads above, they are so pragmatic and concrete that they are important reads in their own right. Newest first.
+  links:
+  - title: Refining the Way We Structure Our CSS at Trello
+    description: ", by Bobby Grace (11/11/14)"
+    url: http://blog.trello.com/refining-the-way-we-structure-our-css-at-trello/
+  - title: How we do CSS at Ghost
+    description: ", by Paul Davis (11/4/14)"
+    url: http://dev.ghost.org/css-at-ghost
+  - title: "Medium's CSS is actually pretty f\\*\\*\\*ing good"
+    description: ", by Jacob Thornton (8/28/14)"
+    url: https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06
+  - title: Codepen's CSS
+    description: ", by Chris Coyier (7/30/14)"
+    url: http://codepen.io/chriscoyier/blog/codepens-css
+  - title: CSS at Lonely Planet
+    description: ", by Ian Feather (7/24/14)"
+    url: http://ianfeather.co.uk/css-at-lonely-planet/
+  - title: Github's CSS
+    description: ", by Mark Otto (7/23/14)"
+    url: http://markdotto.com/2014/07/23/githubs-css/
+- title: Talks
+  description: Newest first, I think.
+  links:
+  - title: Atomic CSS
+    description: ([Slides](https://www.haikudeck.com/atomic-css-science-and-technology-presentation-dJ0xlFjhBQ)), Thierry Koblentz (2015)
+    url: https://www.youtube.com/watch?v=bokjM0ZaizQ
+  - title: Managing CSS Projects with ITCSS
+    description: ", Harry Roberts (2014)"
+    url: https://speakerdeck.com/dafed/managing-css-projects-with-itcss
+  - title: "React: CSS in JS"
+    description: ", Christopher Chedeau, a.k.a. Vjeux (2014)"
+    url: http://blog.vjeux.com/2014/javascript/react-css-in-js-nationjs.html
+  - title: Thinking Beyond "Scalable CSS"
+    description: ", Nicolas Gallagher (2014)"
+    url: http://www.thedotpost.com/2014/11/nicolas-gallagher-thinking-beyond-scalable-css
+  - title: Adaptation and Components
+    description: ([slides](https://speakerdeck.com/necolas/adaptation-and-components)), Nicolas Gallagher (2014)
+    url: https://www.youtube.com/watch?v=m0oMHG6ZXvo
+  - title: CSS is a Mess
+    description: ", Jonathan Snook (2013)"
+    url: https://www.youtube.com/watch?v=C4z_9F6nfS8
+  - title: Architecting Scalable CSS
+    description: ([slides](https://speakerdeck.com/csswizardry/architecting-scalable-css)), Harry Roberts (2013)
+    url: http://vimeo.com/67544231
+  - title: CSS for Grownups
+    description: ([slides](https://speakerdeck.com/andyhume/css-for-grown-ups-maturing-best-practises-sxsw-2012)), Andy Hume (2013)
+    url: https://www.youtube.com/watch?v=ZpFdyfs03Ug
+  - title: CSS module system in Google+
+    description: "([slides](https://docs.google.com/presentation/d/1_LpRI2_grOgTKyqodgg8yWGDhStgZHxnvjFOTJ6Jb3g/edit#slide=id.p)), Shubhie Panicker (2013)"
+    url: https://github.com/davidtheclark/scalable-css-reading-list/issues/3
+  - title: Object-Oriented CSS
+    description: ([slides](http://www.slideshare.net/stubbornella/object-oriented-css)), Nicole Sullivan (2009)
+    url: https://www.youtube.com/watch?v=BjAdHyA9nIY

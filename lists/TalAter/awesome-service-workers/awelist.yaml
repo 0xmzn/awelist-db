@@ -1,0 +1,109 @@
+- title: Must Reads
+  links:
+  - title: "Building Progressive Web Apps - O'Reilly"
+    description: A hands-on guide and reference for service workers, caching strategies, push notifications, and more. Everything you need to build a modern progressive web app.
+    url: https://pwabook.com/oreillyasw
+  - title: Introduction to Service Worker
+    description: A gentle introduction to service workers.
+    url: http://www.html5rocks.com/en/tutorials/service-worker/introduction/
+  - title: Offline Web Applications Using IndexedDB & Service Worker
+    description: A great Udacity course introducing service workers and IndexedDB.
+    url: https://www.udacity.com/course/offline-web-applications--ud899
+  - title: Service Workers Explained
+    description: Service workers explained by [Alex Russell](https://github.com/slightlyoff).
+    url: https://github.com/slightlyoff/ServiceWorker/blob/master/explainer.md
+- title: Learning Resources
+  links:
+  - title: Building Offline Sites with ServiceWorkers and UpUp
+    description: A general introduction to service workers and using UpUp to provide offline functionality in minutes.
+    url: https://dev.opera.com/articles/offline-with-upup-service-workers/
+  - title: Introduction to Service Worker
+    description: ""
+    url: http://www.html5rocks.com/en/tutorials/service-worker/introduction/
+  - title: Service Workers 101
+    description: An infographic summarizing the most important parts of service workers API.
+    url: https://github.com/delapuente/service-workers-101
+  - title: ServiceWorker Cookbook by Mozilla
+    description: A collection of recipes for different use cases.
+    url: https://serviceworke.rs/
+  - title: The copy & paste guide to your first Service Worker
+    description: Shortest available introduction, by [Remy Sharp](https://github.com/remy).
+    url: https://remysharp.com/2016/03/22/the-copy--paste-guide-to-your-first-service-worker
+  - title: The offline cookbook
+    description: The bible of service worker Patterns by Jake Archibald.
+    url: https://jakearchibald.com/2014/offline-cookbook/
+  - title: Designing Offline-First Web Apps
+    description: A fascinating look at design and UX considerations for dealing with various states of connectivity.
+    url: http://alistapart.com/article/offline-first
+- title: Reference
+  links:
+  - title: Background Sync Spec
+    description: The WIP spec for Background Sync.
+    url: https://wicg.github.io/BackgroundSync/spec/
+  - title: "Service Workers - W3C Specification"
+    description: The official service workers spec.
+    url: https://www.w3.org/TR/service-workers/
+- title: Browser Support
+  links:
+  - title: "Can I Use - Service Workers"
+    description: Up-to-date browser support table of ServiceWorker API.
+    url: "http://caniuse.com/#feat=serviceworkers"
+  - title: "Jake Archibald - Is Service Worker ready?"
+    description: Current status of ServiceWorker support in different browsers.
+    url: https://jakearchibald.github.io/isserviceworkerready/
+- title: Libraries and Tools
+  links:
+  - title: UpUp
+    description: A popular service worker library providing complete offline functionality for your site in 1 line of code.
+    url: http://upup.rocks/
+  - title: sw-toolbox
+    description: A collection of simple helpers to simplify implementing common runtime caching patterns.
+    url: https://github.com/GoogleChrome/sw-toolbox/
+  - title: Manifest Generator
+    description: Generate a web app manifest, required for push notifications and installable web apps.
+    url: https://brucelawson.github.io/manifest/
+  - title: sw-precache
+    description: Generates a service worker to cache your local App Shell resources.
+    url: https://github.com/GoogleChrome/sw-precache/
+  - title: sw-offline-google-analytics
+    description: A service worker helper library to retry offline Google Analytics requests when a connection is available.
+    url: https://developers.google.com/web/updates/2016/07/offline-google-analytics
+  - title: Workbox
+    description: a set of libraries and Node modules that make it easy to cache assets and take full advantage of features used to build progressive web apps.
+    url: https://developers.google.com/web/tools/workbox/
+- title: Videos
+  links:
+  - title: "Instant Loading: Building offline-first Progressive Web Apps - Google I/O 2016"
+    description: A quick dive into the most common technologies and techniques for building progressive web apps.
+    url: https://youtu.be/cmGr0RszHc8
+  - title: Offline Web Applications Using IndexedDB & Service Worker
+    description: This free Udacity course is a must if you're planning to dive deep into service workers.
+    url: https://www.udacity.com/course/offline-web-applications--ud899
+  - title: Instant Loading with Service Workers (Chrome Dev Summit 2015)
+    description: Explains how to structure your web app to optimize load time for initial and return visitors, and cover helpful service worker libraries that minimize the amount of boilerplate code you'll have to write.
+    url: https://www.youtube.com/watch?v=jCKZDTtUA2A
+- title: Case Studies
+  links:
+  - title: Service Workers in Production
+    description: A case-study about how Google I/O 2015 web app was built.
+    url: https://developers.google.com/web/showcase/case-study/service-workers-iowa
+  - title: Measuring the Real-world Performance Impact of Service Workers
+    description: One of the most significant benefits of service workers (from a performance perspective, at least) is their ability to proactively control the caching of assets. A web application that can cache all of its necessary resources should load substantially faster for returning visitors. But what do these gains actually look like to real users? And how do you even measure this?
+    url: https://developers.google.com/web/showcase/2016/service-worker-perf
+- title: Related Technologies
+  links:
+  - title: App Install Banners
+    description: ""
+    url: "https://github.com/TalAter/awesome-progressive-web-apps#installable-web-apps"
+  - title: Background Sync
+    description: ""
+    url: "https://github.com/TalAter/awesome-progressive-web-apps#background-sync"
+  - title: CacheStorage API
+    description: ""
+    url: "https://github.com/TalAter/awesome-progressive-web-apps#cachestorage-api"
+  - title: IndexedDB
+    description: ""
+    url: "https://github.com/TalAter/awesome-progressive-web-apps#indexeddb"
+  - title: Push Notifications
+    description: ""
+    url: "https://github.com/TalAter/awesome-progressive-web-apps#push-notifications"

@@ -1,0 +1,1078 @@
+- title: Network
+  subcategories:
+  - title: Network architecture
+    links:
+    - title: Network-segmentation-cheat-sheet
+      description: This project was created to publish the best practices for segmentation of the corporate network of any company. In general, the schemes in this project are suitable for any company.
+      url: https://github.com/sergiomarotco/Network-segmentation-cheat-sheet
+  - title: Scanning / Pentesting
+    links:
+    - title: OpenVAS
+      description: OpenVAS is a framework of several services and tools offering a comprehensive and powerful vulnerability scanning and vulnerability management solution.
+      url: http://www.openvas.org/
+    - title: Metasploit Framework
+      description: A tool for developing and executing exploit code against a remote target machine. Other important sub-projects include the Opcode Database, shellcode archive and related research.
+      url: https://github.com/rapid7/metasploit-framework
+    - title: Kali
+      description: Kali Linux is a Debian-derived Linux distribution designed for digital forensics and penetration testing. Kali Linux is preinstalled with numerous penetration-testing programs, including nmap (a port scanner), Wireshark (a packet analyzer), John the Ripper (a password cracker), and Aircrack-ng (a software suite for penetration-testing wireless LANs).
+      url: https://www.kali.org/
+    - title: tsurugi
+      description: heavily customized Linux distribution that designed to support DFIR investigations, malware analysis and OSINT activities. It is based on Ubuntu 20.04(64-bit with a 5.15.12 custom kernel)
+      url: https://tsurugi-linux.org/
+    - title: pig
+      description: A Linux packet crafting tool.
+      url: https://github.com/rafael-santiago/pig
+    - title: scapy
+      description: "Scapy: the python-based interactive packet manipulation program & library."
+      url: https://github.com/gpotter2/awesome-scapy
+    - title: Pompem
+      description: "Pompem is an open source tool, which is designed to automate the search for exploits in major databases. Developed in Python, has a system of advanced search, thus facilitating the work of pentesters and ethical hackers. In its current version, performs searches in databases: Exploit-db, 1337day, Packetstorm Security..."
+      url: https://github.com/rfunix/Pompem
+    - title: Nmap
+      description: Nmap is a free and open source utility for network discovery and security auditing.
+      url: https://nmap.org
+    - title: Amass
+      description: Amass performs DNS subdomain enumeration by scraping the largest number of disparate data sources, recursive brute forcing, crawling of web archives, permuting and altering names, reverse DNS sweeping and other techniques.
+      url: https://github.com/owasp-amass/amass
+    - title: Anevicon
+      description: The most powerful UDP-based load generator, written in Rust.
+      url: https://github.com/rozgo/anevicon
+    - title: Finshir
+      description: A coroutines-driven Low & Slow traffic generator, written in Rust.
+      url: https://github.com/isgasho/finshir
+    - title: Legion
+      description: Open source semi-automated discovery and reconnaissance network penetration testing framework.
+      url: https://github.com/GoVanguard/legion
+    - title: Lonkero
+      description: Enterprise-grade web vulnerability scanner with 60+ attack modules, built in Rust for penetration testing and security assessments.
+      url: https://github.com/bountyyfi/lonkero
+    - title: Sublist3r
+      description: Fast subdomains enumeration tool for penetration testers
+      url: https://github.com/aboul3la/Sublist3r
+    - title: RustScan
+      description: Faster Nmap scanning with Rust. Take a 17 minute Nmap scan down to 19 seconds.
+      url: https://github.com/RustScan/RustScan
+    - title: Boofuzz
+      description: Fuzzing engine and fuzz testing framework.
+      url: https://github.com/jtpereyda/boofuzz
+    - title: monsoon
+      description: Very flexible and fast interactive HTTP enumeration/fuzzing.
+      url: https://github.com/RedTeamPentesting/monsoon
+    - title: Netz
+      description: Discover internet-wide misconfigurations, using zgrab2 and others.
+      url: https://github.com/spectralops/netz
+    - title: Deepfence ThreatMapper
+      description: Apache v2, powerful runtime vulnerability scanner for kubernetes, virtual machines and serverless.
+      url: https://github.com/deepfence/ThreatMapper
+    - title: Deepfence SecretScanner
+      description: Find secrets and passwords in container images and file systems.
+      url: https://github.com/deepfence/SecretScanner
+    - title: Cognito Scanner
+      description: "CLI tool to pentest Cognito AWS instance. It implements three attacks: unwanted account creation, account oracle and identity pool escalation"
+      url: https://github.com/padok-team/cognito-scanner
+  - title: Monitoring / Logging
+    links:
+    - title: BoxyHQ
+      description: Open source API for security and compliance audit logging.
+      url: https://github.com/retracedhq/retraced
+    - title: justniffer
+      description: Justniffer is a network protocol analyzer that captures network traffic and produces logs in a customized way, can emulate Apache web server log files, track response times and extract all "intercepted" files from the HTTP traffic.
+      url: http://justniffer.sourceforge.net/
+    - title: httpry
+      description: httpry is a specialized packet sniffer designed for displaying and logging HTTP traffic. It is not intended to perform analysis itself, but to capture, parse, and log the traffic for later analysis. It can be run in real-time displaying the traffic as it is parsed, or as a daemon process that logs to an output file. It is written to be as lightweight and flexible as possible, so that it can be easily adaptable to different applications.
+      url: http://dumpsterventures.com/jason/httpry/
+    - title: ngrep
+      description: ngrep strives to provide most of GNU grep's common features, applying them to the network layer. ngrep is a pcap-aware tool that will allow you to specify extended regular or hexadecimal expressions to match against data payloads of packets. It currently recognizes IPv4/6, TCP, UDP, ICMPv4/6, IGMP and Raw across Ethernet, PPP, SLIP, FDDI, Token Ring and null interfaces, and understands BPF filter logic in the same fashion as more common packet sniffing tools, such as tcpdump and snoop.
+      url: http://ngrep.sourceforge.net/
+    - title: passivedns
+      description: A tool to collect DNS records passively to aid Incident handling, Network Security Monitoring (NSM) and general digital forensics. PassiveDNS sniffs traffic from an interface or reads a pcap-file and outputs the DNS-server answers to a log file. PassiveDNS can cache/aggregate duplicate DNS answers in-memory, limiting the amount of data in the logfile without loosing the essens in the DNS answer.
+      url: https://github.com/gamelinux/passivedns
+    - title: sagan
+      description: Sagan uses a 'Snort like' engine and rules to analyze logs (syslog/event log/snmptrap/netflow/etc).
+      url: http://sagan.quadrantsec.com/
+    - title: ntopng
+      description: Ntopng is a network traffic probe that shows the network usage, similar to what the popular top Unix command does.
+      url: http://www.ntop.org/products/traffic-analysis/ntop/
+    - title: Fibratus
+      description: "Fibratus is a tool for exploration and tracing of the Windows kernel. It is able to capture the most of the Windows kernel activity - process/thread creation and termination, file system I/O, registry, network activity, DLL loading/unloading and much more. Fibratus has a very simple CLI which encapsulates the machinery to start the kernel event stream collector, set kernel event filters or run the lightweight Python modules called filaments."
+      url: https://github.com/rabbitstack/fibratus
+    - title: opensnitch
+      description: OpenSnitch is a GNU/Linux port of the Little Snitch application firewall
+      url: https://github.com/evilsocket/opensnitch
+    - title: wazuh
+      description: Wazuh is a free and open source platform used for threat prevention, detection, and response. It is capable of monitoring file system changes, system calls and inventory changes.
+      url: https://github.com/wazuh/wazuh
+    - title: Matano
+      description: Open source serverless security lake platform on AWS that lets you ingest, store, and analyze petabytes of security data into an Apache Iceberg data lake and run realtime Python detections as code.
+      url: https://github.com/matanolabs/matano
+    - title: Falco
+      description: The cloud-native runtime security project and de facto Kubernetes threat detection engine now part of the CNCF.
+      url: https://falco.org/
+    - title: VAST
+      description: Open source security data pipeline engine for structured event data, supporting high-volume telemetry ingestion, compaction, and retrieval; purpose-built for security content execution, guided threat hunting, and large-scale investigation.
+      url: https://github.com/tenzir/vast
+    - title: Substation
+      description: Substation is a cloud native data pipeline and transformation toolkit written in Go.
+      url: https://github.com/brexhq/substation
+    - title: Sigma2KQL
+      description: A repository of all SIGMA rules converted to KQL that runs on a weekly schedule to update the repository and align with the up to date version of the SIGMA rules repository.
+      url: https://github.com/Khadinxc/Sigma2KQL
+    - title: Sigma2SPL
+      description: A repository of all SIGMA rules converted to SPL that runs on a weekly schedule to update the repository and align with the up to date version of the SIGMA rules repository.
+      url: https://github.com/Khadinxc/Sigma2SPL
+    - title: TerraSigma
+      description: A repository of all SIGMA rules converted to Microsoft Sentinel Terraform Scheduled analytic resources. The repository runs on a weekly schedule to update the repository and align with the up to date version of the SIGMA rules repository. Proper entity mapping is completed for the rules to ensure the repo is plug-and-play.
+      url: https://github.com/Khadinxc/TerraSigma
+  - title: IDS / IPS / Host IDS / Host IPS
+    links:
+    - title: Snort
+      description: Snort is a free and open source network intrusion prevention system (NIPS) and network intrusion detection system (NIDS)created by Martin Roesch in 1998. Snort is now developed by Sourcefire, of which Roesch is the founder and CTO. In 2009, Snort entered InfoWorld's Open Source Hall of Fame as one of the "greatest [pieces of] open source software of all time".
+      url: https://www.snort.org/
+    - title: Zeek
+      description: Zeek is a powerful network analysis framework that is much different from the typical IDS you may know.
+      url: https://zeek.org/
+    - title: zeek2es
+      description: An open source tool to convert Zeek logs to Elastic/OpenSearch. You can also output pure JSON from Zeek's TSV logs!
+      url: https://github.com/corelight/zeek2es
+    - title: DrKeithJones.com
+      description: A blog on cyber security and network security monitoring.
+      url: https://drkeithjones.com
+    - title: OSSEC
+      description: Comprehensive Open Source HIDS. Not for the faint of heart. Takes a bit to get your head around how it works. Performs log analysis, file integrity checking, policy monitoring, rootkit detection, real-time alerting and active response. It runs on most operating systems, including Linux, MacOS, Solaris, HP-UX, AIX and Windows. Plenty of reasonable documentation. Sweet spot is medium to large deployments.
+      url: https://ossec.github.io/
+    - title: Suricata
+      description: Suricata is a high performance Network IDS, IPS and Network Security Monitoring engine. Open Source and owned by a community run non-profit foundation, the Open Information Security Foundation (OISF). Suricata is developed by the OISF and its supporting vendors.
+      url: http://suricata-ids.org/
+    - title: Security Onion
+      description: Security Onion is a Linux distro for intrusion detection, network security monitoring, and log management. It's based on Ubuntu and contains Snort, Suricata, Zeek, OSSEC, Sguil, Squert, Snorby, ELSA, Xplico, NetworkMiner, and many other security tools. The easy-to-use Setup wizard allows you to build an army of distributed sensors for your enterprise in minutes!
+      url: http://blog.securityonion.net/
+    - title: sshwatch
+      description: IPS for SSH similar to DenyHosts written in Python. It also can gather information about attacker during the attack in a log.
+      url: https://github.com/marshyski/sshwatch
+    - title: Stealth
+      description: File integrity checker that leaves virtually no sediment. Controller runs from another machine, which makes it hard for an attacker to know that the file system is being checked at defined pseudo random intervals over SSH. Highly recommended for small to medium deployments.
+      url: https://fbb-git.gitlab.io/stealth/
+    - title: AIEngine
+      description: AIEngine is a next generation interactive/programmable Python/Ruby/Java/Lua packet inspection engine with capabilities of learning without any human intervention, NIDS(Network Intrusion Detection System) functionality, DNS domain classification, network collector, network forensics and many others.
+      url: https://bitbucket.org/camp0/aiengine
+    - title: Denyhosts
+      description: Thwart SSH dictionary based attacks and brute force attacks.
+      url: http://denyhosts.sourceforge.net/
+    - title: Fail2Ban
+      description: Scans log files and takes action on IPs that show malicious behavior.
+      url: http://www.fail2ban.org/wiki/index.php/Main_Page
+    - title: SSHGuard
+      description: A software to protect services in addition to SSH, written in C
+      url: http://www.sshguard.net/
+    - title: Lynis
+      description: an open source security auditing tool for Linux/Unix.
+      url: https://cisofy.com/lynis/
+    - title: CrowdSec
+      description: CrowdSec is a free, modern & collaborative behavior detection engine, coupled with a global IP reputation network. It stacks on Fail2Ban's philosophy but is IPV6 compatible and 60x faster (Go vs Python), uses Grok patterns to parse logs and YAML scenario to identify behaviors. CrowdSec is engineered for modern Cloud / Containers / VM based infrastructures (by decoupling detection and remediation). Once detected, you can remedy threats with various bouncers (firewall block, nginx http 403, Captchas, etc.) while the aggressive IPs can be sent to CrowdSec for curation before being shared among all users to further strengthen the community
+      url: https://github.com/crowdsecurity/crowdsec
+    - title: wazuh
+      description: Wazuh is a free and open source XDR platform used for threat prevention, detection, and response. It is capable of protecting workloads across on-premises, virtualized, containerized, and cloud-based environments. Great tool foor all kind of deployments, it includes SIEM capabitilies (indexing + searching + WUI).
+      url: https://github.com/wazuh/wazuh
+  - title: Honey Pot / Honey Net
+    links:
+    - title: awesome-honeypots
+      description: The canonical awesome honeypot list.
+      url: https://github.com/paralax/awesome-honeypots
+    - title: HoneyPy
+      description: "HoneyPy is a low to medium interaction honeypot. It is intended to be easy to: deploy, extend functionality with plugins, and apply custom configurations."
+      url: https://github.com/foospidy/HoneyPy
+    - title: Conpot
+      description: ICS/SCADA Honeypot. Conpot is a low interactive server side Industrial Control Systems honeypot designed to be easy to deploy, modify and extend. By providing a range of common industrial control protocols we created the basics to build your own system, capable to emulate complex infrastructures to convince an adversary that he just found a huge industrial complex. To improve the deceptive capabilities, we also provided the possibility to server a custom human machine interface to increase the honeypots attack surface. The response times of the services can be artificially delayed to mimic the behaviour of a system under constant load. Because we are providing complete stacks of the protocols, Conpot can be accessed with productive HMI's or extended with real hardware. Conpot is developed under the umbrella of the Honeynet Project and on the shoulders of a couple of very big giants.
+      url: http://conpot.org/
+    - title: Amun
+      description: Amun Python-based low-interaction Honeypot.
+      url: https://github.com/zeroq/amun
+    - title: Glastopf
+      description: "Glastopf is a Honeypot which emulates thousands of vulnerabilities to gather data from attacks targeting web applications. The principle behind it is very simple: Reply the correct response to the attacker exploiting the web application."
+      url: http://glastopf.org/
+    - title: Kippo
+      description: Kippo is a medium interaction SSH honeypot designed to log brute force attacks and, most importantly, the entire shell interaction performed by the attacker.
+      url: https://github.com/desaster/kippo
+    - title: Kojoney
+      description: Kojoney is a low level interaction honeypot that emulates an SSH server. The daemon is written in Python using the Twisted Conch libraries.
+      url: http://kojoney.sourceforge.net/
+    - title: HonSSH
+      description: HonSSH is a high-interaction Honey Pot solution. HonSSH will sit between an attacker and a honey pot, creating two separate SSH connections between them.
+      url: https://github.com/tnich/honssh
+    - title: Bifrozt
+      description: Bifrozt is a NAT device with a DHCP server that is usually deployed with one NIC connected directly to the Internet and one NIC connected to the internal network. What differentiates Bifrozt from other standard NAT devices is its ability to work as a transparent SSHv2 proxy between an attacker and your honeypot. If you deployed an SSH server on Bifrozt’s internal network it would log all the interaction to a TTY file in plain text that could be viewed later and capture a copy of any files that were downloaded. You would not have to install any additional software, compile any kernel modules or use a specific version or type of operating system on the internal SSH server for this to work. It will limit outbound traffic to a set number of ports and will start to drop outbound packets on these ports when certain limits are exceeded.
+      url: http://sourceforge.net/projects/bifrozt/
+    - title: HoneyDrive
+      description: HoneyDrive is the premier honeypot Linux distro. It is a virtual appliance (OVA) with Xubuntu Desktop 12.04.4 LTS edition installed. It contains over 10 pre-installed and pre-configured honeypot software packages such as Kippo SSH honeypot, Dionaea and Amun malware honeypots, Honeyd low-interaction honeypot, Glastopf web honeypot and Wordpot, Conpot SCADA/ICS honeypot, Thug and PhoneyC honeyclients and more. Additionally it includes many useful pre-configured scripts and utilities to analyze, visualize and process the data it can capture, such as Kippo-Graph, Honeyd-Viz, DionaeaFR, an ELK stack and much more. Lastly, almost 90 well-known malware analysis, forensics and network monitoring related tools are also present in the distribution.
+      url: http://bruteforce.gr/honeydrive
+    - title: Cuckoo Sandbox
+      description: Cuckoo Sandbox is an Open Source software for automating analysis of suspicious files. To do so it makes use of custom components that monitor the behavior of the malicious processes while running in an isolated environment.
+      url: http://www.cuckoosandbox.org/
+    - title: T-Pot Honeypot Distro
+      description: "T-Pot is based on the network installer of Ubuntu Server 16/17.x LTS. The honeypot daemons as well as other support components being used have been containerized using docker. This allows us to run multiple honeypot daemons on the same network interface while maintaining a small footprint and constrain each honeypot within its own environment. Installation over vanilla Ubuntu - [T-Pot Autoinstall](https://github.com/dtag-dev-sec/t-pot-autoinstall) - This script will install T-Pot 16.04/17.10 on a fresh Ubuntu 16.04.x LTS (64bit). It is intended to be used on hosted servers, where an Ubuntu base image is given and there is no ability to install custom ISO images. Successfully tested on vanilla Ubuntu 16.04.3 in VMware."
+      url: http://dtag-dev-sec.github.io/mediator/feature/2017/11/07/t-pot-17.10.html
+  - title: Full Packet Capture / Forensic
+    links:
+    - title: tcpflow
+      description: tcpflow is a program that captures data transmitted as part of TCP connections (flows), and stores the data in a way that is convenient for protocol analysis and debugging. Each TCP flow is stored in its own file. Thus, the typical TCP flow will be stored in two files, one for each direction. tcpflow can also process stored 'tcpdump' packet flows.
+      url: https://github.com/simsong/tcpflow
+    - title: Deepfence PacketStreamer
+      description: High-performance remote packet capture and collection tool, distributed tcpdump for cloud native environments.
+      url: https://github.com/deepfence/PacketStreamer
+    - title: Xplico
+      description: The goal of Xplico is extract from an internet traffic capture the applications data contained. For example, from a pcap file Xplico extracts each email (POP, IMAP, and SMTP protocols), all HTTP contents, each VoIP call (SIP), FTP, TFTP, and so on. Xplico isn’t a network protocol analyzer. Xplico is an open source Network Forensic Analysis Tool (NFAT).
+      url: http://www.xplico.org/
+    - title: Moloch
+      description: Moloch is an open source, large scale IPv4 packet capturing (PCAP), indexing and database system. A simple web interface is provided for PCAP browsing, searching, and exporting. APIs are exposed that allow PCAP data and JSON-formatted session data to be downloaded directly. Simple security is implemented by using HTTPS and HTTP digest password support or by using apache in front. Moloch is not meant to replace IDS engines but instead work along side them to store and index all the network traffic in standard PCAP format, providing fast access. Moloch is built to be deployed across many systems and can scale to handle multiple gigabits/sec of traffic.
+      url: https://github.com/aol/moloch
+    - title: OpenFPC
+      description: OpenFPC is a set of tools that combine to provide a lightweight full-packet network traffic recorder & buffering system. It's design goal is to allow non-expert users to deploy a distributed network traffic recorder on COTS hardware while integrating into existing alert and log management tools.
+      url: http://www.openfpc.org
+    - title: Dshell
+      description: Dshell is a network forensic analysis framework. Enables rapid development of plugins to support the dissection of network packet captures.
+      url: https://github.com/USArmyResearchLab/Dshell
+    - title: stenographer
+      description: Stenographer is a packet capture solution which aims to quickly spool all packets to disk, then provide simple, fast access to subsets of those packets.
+      url: https://github.com/google/stenographer
+  - title: Sniffer
+    links:
+    - title: wireshark
+      description: Wireshark is a free and open-source packet analyzer. It is used for network troubleshooting, analysis, software and communications protocol development, and education. Wireshark is very similar to tcpdump, but has a graphical front-end, plus some integrated sorting and filtering options.
+      url: https://www.wireshark.org
+    - title: netsniff-ng
+      description: netsniff-ng is a free Linux networking toolkit, a Swiss army knife for your daily Linux network plumbing if you will. Its gain of performance is reached by zero-copy mechanisms, so that on packet reception and transmission the kernel does not need to copy packets from kernel space to user space and vice versa.
+      url: http://netsniff-ng.org/
+    - title: Live HTTP headers
+      description: Live HTTP headers is a free firefox addon to see your browser requests in real time. It shows the entire headers of the requests and can be used to find the security loopholes in implementations.
+      url: https://addons.mozilla.org/en-US/firefox/addon/http-header-live/
+  - title: Security Information & Event Management
+    links:
+    - title: Prelude
+      description: Prelude is a Universal "Security Information & Event Management" (SIEM) system. Prelude collects, normalizes, sorts, aggregates, correlates and reports all security-related events independently of the product brand or license giving rise to such events; Prelude is "agentless".
+      url: https://www.prelude-siem.org/
+    - title: OSSIM
+      description: OSSIM provides all of the features that a security professional needs from a SIEM offering – event collection, normalization, and correlation.
+      url: https://www.alienvault.com/open-threat-exchange/projects
+    - title: FIR
+      description: Fast Incident Response, a cybersecurity incident management platform.
+      url: https://github.com/certsocietegenerale/FIR
+    - title: LogESP
+      description: Open Source SIEM (Security Information and Event Management system).
+      url: https://github.com/dogoncouch/LogESP
+    - title: wazuh
+      description: Wazuh is a free, open source and enterprise-ready security monitoring solution for threat detection, integrity monitoring, incident response and compliance. It works with tons of data supported by an OpenSearch fork and custom WUI.
+      url: https://github.com/wazuh/wazuh
+    - title: VAST
+      description: Open source security data pipeline engine for structured event data, supporting high-volume telemetry ingestion, compaction, and retrieval; purpose-built for security content execution, guided threat hunting, and large-scale investigation.
+      url: https://github.com/tenzir/vast
+    - title: Matano
+      description: Open source serverless security lake platform on AWS that lets you ingest, store, and analyze petabytes of security data into an Apache Iceberg data lake and run realtime Python detections as code.
+      url: https://github.com/matanolabs/matano
+  - title: VPN
+    links:
+    - title: OpenVPN
+      description: OpenVPN is an open source software application that implements virtual private network (VPN) techniques for creating secure point-to-point or site-to-site connections in routed or bridged configurations and remote access facilities. It uses a custom security protocol that utilizes SSL/TLS for key exchange.
+      url: https://openvpn.net/
+    - title: Firezone
+      description: Open-source VPN server and egress firewall for Linux built on WireGuard that makes it simple to manage secure remote access to your company’s private networks. Firezone is easy to set up (all dependencies are bundled thanks to Chef Omnibus), secure, performant, and self hostable.
+      url: https://github.com/firezone/firezone
+    - title: TorForge
+      description: Advanced transparent Tor proxy with kernel-level iptables routing, post-quantum encryption (Kyber768), kill switch, steganography mode, and AI-powered circuit selection.
+      url: https://github.com/jery0843/torforge
+  - title: Fast Packet Processing
+    links:
+    - title: DPDK
+      description: DPDK is a set of libraries and drivers for fast packet processing.
+      url: http://dpdk.org/
+    - title: PFQ
+      description: PFQ is a functional networking framework designed for the Linux operating system that allows efficient packets capture/transmission (10G and beyond), in-kernel functional processing and packets steering across sockets/end-points.
+      url: https://github.com/pfq/PFQ
+    - title: PF_RING
+      description: PF_RING is a new type of network socket that dramatically improves the packet capture speed.
+      url: http://www.ntop.org/products/packet-capture/pf_ring/
+    - title: PF_RING ZC (Zero Copy)
+      description: PF_RING ZC (Zero Copy) is a flexible packet processing framework that allows you to achieve 1/10 Gbit line rate packet processing (both RX and TX) at any packet size. It implements zero copy operations including patterns for inter-process and inter-VM (KVM) communications.
+      url: http://www.ntop.org/products/packet-capture/pf_ring/pf_ring-zc-zero-copy/
+    - title: PACKET_MMAP/TPACKET/AF_PACKET
+      description: It's fine to use PACKET_MMAP to improve the performance of the capture and transmission process in Linux.
+      url: https://elixir.bootlin.com/linux/latest/source/Documentation/networking/packet_mmap.rst
+    - title: netmap
+      description: netmap is a framework for high speed packet I/O. Together with its companion VALE software switch, it is implemented as a single kernel module and available for FreeBSD, Linux and now also Windows.
+      url: http://info.iet.unipi.it/~luigi/netmap/
+  - title: Firewall
+    links:
+    - title: pfSense
+      description: Firewall and Router FreeBSD distribution.
+      url: https://www.pfsense.org/
+    - title: OPNsense
+      description: is an open source, easy-to-use and easy-to-build FreeBSD based firewall and routing platform. OPNsense includes most of the features available in expensive commercial firewalls, and more in many cases. It brings the rich feature set of commercial offerings with the benefits of open and verifiable sources.
+      url: https://opnsense.org/
+    - title: fwknop
+      description: Protects ports via Single Packet Authorization in your firewall.
+      url: https://www.cipherdyne.org/fwknop/
+  - title: Anti-Spam
+    links:
+    - title: Spam Scanner
+      description: Anti-Spam Scanning Service and Anti-Spam API by [@niftylettuce](https://github.com/niftylettuce).
+      url: https://github.com/spamscanner
+    - title: rspamd
+      description: Fast, free and open-source spam filtering system.
+      url: https://github.com/rspamd/rspamd
+    - title: SpamAssassin
+      description: A powerful and popular email spam filter employing a variety of detection technique.
+      url: https://spamassassin.apache.org/
+    - title: Scammer-List
+      description: A free open source AI based Scam and Spam Finder with a free API
+      url: https://scammerlist.now.sh/
+  - title: Docker Images for Penetration Testing & Security
+    links:
+    - title: official OWASP ZAP
+      description: "`docker pull owasp/zap2docker-stable`"
+      url: https://github.com/zaproxy/zaproxy
+    - title: official WPScan
+      description: "`docker pull wpscanteam/wpscan`"
+      url: https://hub.docker.com/r/wpscanteam/wpscan/
+    - title: docker-metasploit
+      description: "`docker pull remnux/metasploit`"
+      url: https://hub.docker.com/r/remnux/metasploit/
+    - title: Damn Vulnerable Web Application (DVWA)
+      description: "`docker pull citizenstig/dvwa`"
+      url: https://hub.docker.com/r/citizenstig/dvwa/
+    - title: Vulnerable WordPress Installation
+      description: "`docker pull wpscanteam/vulnerablewordpress`"
+      url: https://hub.docker.com/r/wpscanteam/vulnerablewordpress/
+    - title: "Vulnerability as a service: Shellshock"
+      description: "`docker pull hmlio/vaas-cve-2014-6271`"
+      url: https://hub.docker.com/r/hmlio/vaas-cve-2014-6271/
+    - title: "Vulnerability as a service: Heartbleed"
+      description: "`docker pull hmlio/vaas-cve-2014-0160`"
+      url: https://hub.docker.com/r/hmlio/vaas-cve-2014-0160/
+    - title: Security Ninjas
+      description: "`docker pull opendns/security-ninjas`"
+      url: https://hub.docker.com/r/opendns/security-ninjas/
+    - title: Docker Bench for Security
+      description: "`docker pull diogomonica/docker-bench-security`"
+      url: https://hub.docker.com/r/diogomonica/docker-bench-security/
+    - title: OWASP Security Shepherd
+      description: "`docker pull ismisepaul/securityshepherd`"
+      url: https://hub.docker.com/r/ismisepaul/securityshepherd/
+    - title: OWASP WebGoat Project docker image
+      description: "`docker pull danmx/docker-owasp-webgoat`"
+      url: https://hub.docker.com/r/danmx/docker-owasp-webgoat/
+    - title: OWASP NodeGoat
+      description: "`docker-compose build && docker-compose up`"
+      url: "https://github.com/owasp/nodegoat#option-3---run-nodegoat-on-docker"
+    - title: OWASP Mutillidae II Web Pen-Test Practice Application
+      description: "`docker pull citizenstig/nowasp`"
+      url: https://hub.docker.com/r/citizenstig/nowasp/
+    - title: OWASP Juice Shop
+      description: "`docker pull bkimminich/juice-shop`"
+      url: https://hub.docker.com/r/bkimminich/juice-shop
+    - title: "`docker run"
+      description: "dit --name trd -p 8081:80 cylabs/cy-threat-response` - [Cyware Threat Response Docker](https://hub.docker.com/r/cylabs/cy-threat-response)"
+      url: https://hub.docker.com/r/cylabs/cy-threat-response
+    - title: "`docker-compose"
+      description: "d up` - [cicd-goat](https://github.com/cider-security-research/cicd-goat)"
+      url: https://github.com/cider-security-research/cicd-goat
+- title: Endpoint
+  subcategories:
+  - title: Anti-Virus / Anti-Malware
+    links:
+    - title: Fastfinder
+      description: Fast customisable cross-platform suspicious file finder. Supports md5/sha1/sha256 hashs, litteral/wildcard strings, regular expressions and YARA rules. Can easily be packed to be deployed on any windows / linux host.
+      url: https://github.com/codeyourweb/fastfinder
+    - title: Linux Malware Detect
+      description: A malware scanner for Linux designed around the threats faced in shared hosted environments.
+      url: https://www.rfxn.com/projects/linux-malware-detect/
+    - title: LOKI
+      description: Simple Indicators of Compromise and Incident Response Scanner
+      url: https://github.com/Neo23x0/Loki
+    - title: rkhunter
+      description: A Rootkit Hunter for Linux
+      url: http://rkhunter.sourceforge.net/
+    - title: ClamAv
+      description: ClamAV® is an open-source antivirus engine for detecting trojans, viruses, malware & other malicious threats.
+      url: http://www.clamav.net/
+  - title: Content Disarm & Reconstruct
+    links:
+    - title: DocBleach
+      description: An open-source Content Disarm & Reconstruct software sanitizing Office, PDF and RTF Documents.
+      url: https://github.com/docbleach/DocBleach
+  - title: Configuration Management
+    links:
+    - title: Fleet device management
+      description: Fleet is the lightweight, programmable telemetry platform for servers and workstations. Get comprehensive, customizable data from all your devices and operating systems.
+      url: https://github.com/fleetdm/fleet
+    - title: Rudder
+      description: Rudder is an easy to use, web-driven, role-based solution for IT Infrastructure Automation & Compliance. Automate common system administration tasks (installation, configuration); Enforce configuration over time (configuring once is good, ensuring that configuration is valid and automatically fixing it is better); Inventory of all managed nodes; Web interface to configure and manage nodes and their configuration; Compliance reporting, by configuration and/or by node.
+      url: http://www.rudder-project.org/
+  - title: Authentication
+    links:
+    - title: google-authenticator
+      description: "The Google Authenticator project includes implementations of one-time passcode generators for several mobile platforms, as well as a pluggable authentication module (PAM). One-time passcodes are generated using open standards developed by the Initiative for Open Authentication (OATH) (which is unrelated to OAuth). These implementations support the HMAC-Based One-time Password (HOTP) algorithm specified in RFC 4226 and the Time-based One-time Password (TOTP) algorithm specified in RFC 6238. [Tutorials: How to set up two-factor authentication for SSH login on Linux](http://xmodulo.com/two-factor-authentication-ssh-login-linux.html)"
+      url: https://github.com/google/google-authenticator
+    - title: Stegcloak
+      description: Securely assign Digital Authenticity to any written text
+      url: https://github.com/kurolabs/stegcloak
+  - title: Mobile / Android / iOS
+    links:
+    - title: android-security-awesome
+      description: A collection of android security related resources. A lot of work is happening in academia and industry on tools to perform dynamic analysis, static analysis and reverse engineering of android apps.
+      url: https://github.com/ashishb/android-security-awesome
+    - title: SecMobi Wiki
+      description: A collection of mobile security resources which including articles, blogs, books, groups, projects, tools and conferences. *
+      url: http://wiki.secmobi.com/
+    - title: OWASP Mobile Security Testing Guide
+      description: A comprehensive manual for mobile app security testing and reverse engineering.
+      url: https://github.com/OWASP/owasp-mstg
+    - title: OSX Security Awesome
+      description: A collection of OSX and iOS security resources
+      url: https://github.com/kai5263499/osx-security-awesome
+    - title: Themis
+      description: "High-level multi-platform cryptographic framework for protecting sensitive data: secure messaging with forward secrecy and secure data storage (AES256GCM), suits for building end-to-end encrypted applications."
+      url: https://github.com/cossacklabs/themis
+    - title: Mobile Security Wiki
+      description: A collection of mobile security resources.
+      url: https://mobilesecuritywiki.com/
+    - title: Apktool
+      description: A tool for reverse engineering Android apk files.
+      url: https://github.com/iBotPeaches/Apktool
+    - title: jadx
+      description: Command line and GUI tools for produce Java source code from Android Dex and Apk files.
+      url: https://github.com/skylot/jadx
+    - title: enjarify
+      description: A tool for translating Dalvik bytecode to equivalent Java bytecode.
+      url: https://github.com/Storyyeller/enjarify
+    - title: Android Storage Extractor
+      description: A tool to extract local data storage of an Android application in one click.
+      url: https://github.com/51j0/Android-Storage-Extractor
+    - title: Quark-Engine
+      description: An Obfuscation-Neglect Android Malware Scoring System.
+      url: https://github.com/quark-engine/quark-engine
+    - title: dotPeek
+      description: Free-of-charge standalone tool based on ReSharper's bundled decompiler.
+      url: https://www.jetbrains.com/decompiler/
+    - title: hardened_malloc
+      description: Hardened allocator designed for modern systems. It has integration into Android's Bionic libc and can be used externally with musl and glibc as a dynamic library for use on other Linux-based platforms. It will gain more portability / integration over time.
+      url: https://github.com/GrapheneOS/hardened_malloc
+    - title: AMExtractor
+      description: AMExtractor can dump out the physical content of your Android device even without kernel source code.
+      url: https://github.com/ir193/AMExtractor
+    - title: frida
+      description: Dynamic instrumentation toolkit for developers, reverse-engineers, and security researchers.
+      url: https://github.com/frida/frida
+    - title: UDcide
+      description: Android Malware Behavior Editor.
+      url: https://github.com/UDcide/udcide
+    - title: reFlutter
+      description: Flutter Reverse Engineering Framework
+      url: https://github.com/ptswarm/reFlutter
+  - title: Forensics
+    links:
+    - title: grr
+      description: GRR Rapid Response is an incident response framework focused on remote live forensics.
+      url: https://github.com/google/grr
+    - title: Volatility
+      description: Python based memory extraction and analysis framework.
+      url: https://github.com/volatilityfoundation/volatility
+    - title: mig
+      description: MIG is a platform to perform investigative surgery on remote endpoints. It enables investigators to obtain information from large numbers of systems in parallel, thus accelerating investigation of incidents and day-to-day operations security.
+      url: http://mig.mozilla.org/
+    - title: ir-rescue
+      description: "*ir-rescue* is a Windows Batch script and a Unix Bash script to comprehensively collect host forensic data during incident response."
+      url: https://github.com/diogo-fernan/ir-rescue
+    - title: Logdissect
+      description: CLI utility and Python API for analyzing log files and other data.
+      url: https://github.com/dogoncouch/logdissect
+    - title: Meerkat
+      description: PowerShell-based Windows artifact collection for threat hunting and incident response.
+      url: https://github.com/TonyPhipps/Meerkat
+    - title: Rekall
+      description: The Rekall Framework is a completely open collection of tools, implemented in Python under the Apache and GNU General Public License, for the extraction and analysis of digital artifacts computer systems.
+      url: https://github.com/google/rekall
+    - title: LiME
+      description: Linux Memory Extractor
+      url: https://github.com/504ensicsLabs/LiME.git
+    - title: Maigret
+      description: Maigret collect a dossier on a person by username only, checking for accounts on a huge number of sites and gathering all the available information from web pages.
+      url: https://github.com/soxoj/maigret
+- title: Threat Intelligence
+  links:
+  - title: abuse.ch
+    description: "ZeuS Tracker / SpyEye Tracker / Palevo Tracker / Feodo Tracker tracks Command&Control servers (hosts) around the world and provides you a domain- and an IP-blocklist."
+    url: https://www.abuse.ch/
+  - title: Cyware Threat Intelligence Feeds
+    description: Cyware’s Threat Intelligence feeds brings to you the valuable threat data from a wide range of open and trusted sources to deliver a consolidated stream of valuable and actionable threat intelligence. Our threat intel feeds are fully compatible with STIX 1.x and 2.0, giving you the latest information on malicious malware hashes, IPs and domains uncovered across the globe in real-time.
+    url: https://cyware.com/community/ctix-feeds
+  - title: "Emerging Threats - Open Source"
+    description: Emerging Threats began 10 years ago as an open source community for collecting Suricata and SNORT® rules, firewall rules, and other IDS rulesets. The open source community still plays an active role in Internet security, with more than 200,000 active users downloading the ruleset daily. The ETOpen Ruleset is open to any user or organization, as long as you follow some basic guidelines. Our ETOpen Ruleset is available for download any time.
+    url: http://doc.emergingthreats.net/bin/view/Main/EmergingFAQ
+  - title: PhishTank
+    description: PhishTank is a collaborative clearing house for data and information about phishing on the Internet. Also, PhishTank provides an open API for developers and researchers to integrate anti-phishing data into their applications at no charge.
+    url: http://www.phishtank.com/
+  - title: SBL / XBL / PBL / DBL / DROP / ROKSO
+    description: The Spamhaus Project is an international nonprofit organization whose mission is to track the Internet's spam operations and sources, to provide dependable realtime anti-spam protection for Internet networks, to work with Law Enforcement Agencies to identify and pursue spam and malware gangs worldwide, and to lobby governments for effective anti-spam legislation.
+    url: http://www.spamhaus.org/
+  - title: Internet Storm Center
+    description: The ISC was created in 2001 following the successful detection, analysis, and widespread warning of the Li0n worm. Today, the ISC provides a free analysis and warning service to thousands of Internet users and organizations, and is actively working with Internet Service Providers to fight back against the most malicious attackers.
+    url: https://www.dshield.org/reports.html
+  - title: AutoShun
+    description: AutoShun is a Snort plugin that allows you to send your Snort IDS logs to a centralized server that will correlate attacks from your sensor logs with other snort sensors, honeypots, and mail filters from around the world.
+    url: https://www.autoshun.org/
+  - title: DNS-BH
+    description: The DNS-BH project creates and maintains a listing of domains that are known to be used to propagate malware and spyware. This project creates the Bind and Windows zone files required to serve fake replies to localhost for any requests to these, thus preventing many spyware installs and reporting.
+    url: http://www.malwaredomains.com/
+  - title: AlienVault Open Threat Exchange
+    description: AlienVault Open Threat Exchange (OTX), to help you secure your networks from data loss, service disruption and system compromise caused by malicious IP addresses.
+    url: http://www.alienvault.com/open-threat-exchange/dashboard
+  - title: Tor Bulk Exit List
+    description: CollecTor, your friendly data-collecting service in the Tor network. CollecTor fetches data from various nodes and services in the public Tor network and makes it available to the world. If you're doing research on the Tor network, or if you're developing an application that uses Tor network data, this is your place to start. [TOR Node List](https://www.dan.me.uk/tornodes) / [DNS Blacklists](https://www.dan.me.uk/dnsbl) / [Tor Node List](http://torstatus.blutmagie.de/)
+    url: https://metrics.torproject.org/collector.html
+  - title: leakedin.com
+    description: The primary purpose of leakedin.com is to make visitors aware about the risks of loosing data. This blog just compiles samples of data lost or disclosed on sites like pastebin.com.
+    url: http://www.leakedin.com/
+  - title: FireEye OpenIOCs
+    description: FireEye Publicly Shared Indicators of Compromise (IOCs)
+    url: https://github.com/fireeye/iocs
+  - title: OpenVAS NVT Feed
+    description: The public feed of Network Vulnerability Tests (NVTs). It contains more than 35,000 NVTs (as of April 2014), growing on a daily basis. This feed is configured as the default for OpenVAS.
+    url: http://www.openvas.org/openvas-nvt-feed.html
+  - title: Project Honey Pot
+    description: Project Honey Pot is the first and only distributed system for identifying spammers and the spambots they use to scrape addresses from your website. Using the Project Honey Pot system you can install addresses that are custom-tagged to the time and IP address of a visitor to your site. If one of these addresses begins receiving email we not only can tell that the messages are spam, but also the exact moment when the address was harvested and the IP address that gathered it.
+    url: http://www.projecthoneypot.org/
+  - title: virustotal
+    description: VirusTotal, a subsidiary of Google, is a free online service that analyzes files and URLs enabling the identification of viruses, worms, trojans and other kinds of malicious content detected by antivirus engines and website scanners. At the same time, it may be used as a means to detect false positives, i.e. innocuous resources detected as malicious by one or more scanners.
+    url: https://www.virustotal.com/
+  - title: IntelMQ
+    description: IntelMQ is a solution for CERTs for collecting and processing security feeds, pastebins, tweets using a message queue protocol. It's a community driven initiative called IHAP (Incident Handling Automation Project) which was conceptually designed by European CERTs during several InfoSec events. Its main goal is to give to incident responders an easy way to collect & process threat intelligence thus improving the incident handling processes of CERTs. [ENSIA Homepage](https://www.enisa.europa.eu/activities/cert/support/incident-handling-automation).
+    url: https://github.com/certtools/intelmq/
+  - title: CIFv2
+    description: CIF is a cyber threat intelligence management system. CIF allows you to combine known malicious threat information from many sources and use that information for identification (incident response), detection (IDS) and mitigation (null route).
+    url: https://github.com/csirtgadgets/massive-octo-spice
+  - title: "MISP - Open Source Threat Intelligence Platform"
+    description: MISP threat sharing platform is a free and open source software helping information sharing of threat intelligence including cyber security indicators. A threat intelligence platform for gathering, sharing, storing and correlating Indicators of Compromise of targeted attacks, threat intelligence, financial fraud information, vulnerability information or even counter-terrorism information. The MISP project includes software, common libraries ([taxonomies](https://www.misp-project.org/taxonomies.html), [threat-actors and various malware](https://www.misp-project.org/galaxy.html)), an extensive data model to share new information using [objects](https://www.misp-project.org/objects.html) and default [feeds](https://www.misp-project.org/feeds/).
+    url: https://www.misp-project.org/
+  - title: PhishStats
+    description: Phishing Statistics with search for IP, domain and website title.
+    url: https://phishstats.info/
+  - title: Threat Jammer
+    description: REST API service that allows developers, security engineers, and other IT professionals to access curated threat intelligence data from a variety of sources.
+    url: https://threatjammer.com
+  - title: Cyberowl
+    description: A daily updated summary of the most frequent types of security incidents currently being reported from different sources.
+    url: https://github.com/karimhabush/cyberowl
+- title: Social Engineering
+  links:
+  - title: Gophish
+    description: An Open-Source Phishing Framework.
+    url: https://getgophish.com/
+- title: Web
+  subcategories:
+  - title: Organization
+    links:
+    - title: OWASP
+      description: The Open Web Application Security Project (OWASP) is a 501(c)(3) worldwide not-for-profit charitable organization focused on improving the security of software.
+      url: http://www.owasp.org
+    - title: Portswigger
+      description: PortSwigger offers tools for web application security, testing & scanning. Choose from a wide range of security tools & identify the very latest vulnerabilities.
+      url: https://portswigger.net
+  - title: Web Application Firewall
+    links:
+    - title: ModSecurity
+      description: ModSecurity is a toolkit for real-time web application monitoring, logging, and access control.
+      url: http://www.modsecurity.org/
+    - title: BunkerWeb
+      description: BunkerWeb is a full-featured open-source web server with ModeSecurity WAF, HTTPS with transparent Let's Encrypt renewal, automatic ban of strange behaviors based on HTTP codes, bot and bad IPs block, connection limits, state-of-the-art security presets, Web UI and much more.
+      url: https://github.com/bunkerity/bunkerweb
+    - title: NAXSI
+      description: NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX, NAXSI means Nginx Anti Xss & Sql Injection.
+      url: https://github.com/nbs-system/naxsi
+    - title: sql_firewall
+      description: SQL Firewall Extension for PostgreSQL
+      url: https://github.com/uptimejp/sql_firewall
+    - title: ironbee
+      description: "IronBee is an open source project to build a universal web application security sensor. IronBee as a framework for developing a system for securing web applications - a framework for building a web application firewall (WAF)."
+      url: https://github.com/ironbee/ironbee
+    - title: Curiefense
+      description: Curiefense adds a broad set of automated web security tools, including a WAF to Envoy Proxy.
+      url: https://github.com/curiefense/curiefense
+    - title: open-appsec
+      description: open-appsec is an open source machine-learning security engine that preemptively and automatically prevents threats against Web Application & APIs.
+      url: https://github.com/openappsec/openappsec
+  - title: Scanning / Pentesting
+    links:
+    - title: Spyse
+      description: "Spyse is an OSINT search engine that provides fresh data about the entire web. All the data is stored in its own DB for instant access and interconnected with each other for flexible search. Provided data: IPv4 hosts, sub/domains/whois, ports/banners/protocols, technologies, OS, AS, wide SSL/TLS DB and more."
+      url: https://spyse.com/
+    - title: sqlmap
+      description: sqlmap is an open source penetration testing tool that automates the process of detecting and exploiting SQL injection flaws and taking over of database servers. It comes with a powerful detection engine, many niche features for the ultimate penetration tester and a broad range of switches lasting from database fingerprinting, over data fetching from the database, to accessing the underlying file system and executing commands on the operating system via out-of-band connections.
+      url: http://sqlmap.org/
+    - title: ZAP
+      description: The Zed Attack Proxy (ZAP) is an easy to use integrated penetration testing tool for finding vulnerabilities in web applications. It is designed to be used by people with a wide range of security experience and as such is ideal for developers and functional testers who are new to penetration testing. ZAP provides automated scanners as well as a set of tools that allow you to find security vulnerabilities manually.
+      url: https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
+    - title: OWASP Testing Checklist v4
+      description: List of some controls to test during a web vulnerability assessment. Markdown version may be found [here](https://github.com/amocrenco/owasp-testing-checklist-v4-markdown/blob/master/README.md).
+      url: https://www.owasp.org/index.php/Testing_Checklist
+    - title: w3af
+      description: w3af is a Web Application Attack and Audit Framework. The project’s goal is to create a framework to help you secure your web applications by finding and exploiting all web application vulnerabilities.
+      url: http://w3af.org/
+    - title: Recon-ng
+      description: Recon-ng is a full-featured Web Reconnaissance framework written in Python. Recon-ng has a look and feel similar to the Metasploit Framework.
+      url: https://github.com/lanmaster53/recon-ng
+    - title: PTF
+      description: The Penetration Testers Framework (PTF) is a way for modular support for up-to-date tools.
+      url: https://github.com/trustedsec/ptf
+    - title: Infection Monkey
+      description: A semi automatic pen testing tool for mapping/pen-testing networks. Simulates a human attacker.
+      url: https://github.com/guardicore/monkey
+    - title: ACSTIS
+      description: ACSTIS helps you to scan certain web applications for AngularJS Client-Side Template Injection (sometimes referred to as CSTI, sandbox escape or sandbox bypass). It supports scanning a single request but also crawling the entire web application for the AngularJS CSTI vulnerability.
+      url: https://github.com/tijme/angularjs-csti-scanner
+    - title: padding-oracle-attacker
+      description: padding-oracle-attacker is a CLI tool and library to execute padding oracle attacks (which decrypts data encrypted in CBC mode) easily, with support for concurrent network requests and an elegant UI.
+      url: https://github.com/KishanBagaria/padding-oracle-attacker
+    - title: is-website-vulnerable
+      description: finds publicly known security vulnerabilities in a website's frontend JavaScript libraries.
+      url: https://github.com/lirantal/is-website-vulnerable
+    - title: PhpSploit
+      description: Full-featured C2 framework which silently persists on webserver via evil PHP oneliner. Built for stealth persistence, with many privilege-escalation & post-exploitation features.
+      url: https://github.com/nil0x42/phpsploit
+    - title: Keyscope
+      description: Keyscope is an extensible key and secret validation for checking active secrets against multiple SaaS vendors built in Rust
+      url: https://github.com/SpectralOps/keyscope
+    - title: Cyclops
+      description: The Cyclops is a web browser with XSS detection feature, it is chromium-based xss detection that used to find the flows from a source to a sink.
+      url: https://github.com/v8blink/Chromium-based-XSS-Taint-Tracking
+    - title: Scanmycode CE (Community Edition)
+      description: "Code Scanning/SAST/Static Analysis/Linting using many tools/Scanners with One Report. Currently supports: PHP, Java, Scala, Python, Ruby, Javascript, GO, Secret Scanning, Dependency Confusion, Trojan Source, Open Source and Proprietary Checks (total ca. 1000 checks)"
+      url: https://github.com/marcinguy/scanmycode-ce
+    - title: recon
+      description: a fast Rust based CLI that uses SQL to query over files, code, or malware with content classification and processing for security experts
+      url: https://github.com/rusty-ferris-club/recon
+    - title: CakeFuzzer
+      description: The ultimate web application security testing tool for CakePHP-based web applications. CakeFuzzer employs a predefined set of attacks that are randomly modified before execution. Leveraging its deep understanding of the Cake PHP framework, Cake Fuzzer launches attacks on all potential application entry points.
+      url: https://github.com/Zigrin-Security/CakeFuzzer
+    - title: Artemis
+      description: A modular vulnerability scanner with automatic report generation capabilities.
+      url: https://github.com/CERT-Polska/Artemis/
+    - title: Trust Scan
+      description: URL security scanner with WHOIS, SSL, threat intelligence (URLhaus, PhishTank, Spamhaus), and 40+ scam/phishing pattern detection. Includes optional AI analysis via Ollama. ([Demo](https://aibuilds.net))
+      url: https://github.com/undeadlist/trust-scan
+    - title: react2shell-scanner
+      description: Detect CVE-2025-55182 (React2Shell) RCE vulnerability in React Server Components. Scans React 19.x and Next.js projects for critical remote code execution flaws.
+      url: https://github.com/nxgn-kd01/react2shell-scanner
+    - title: shai-hulud-scanner
+      description: Detect indicators of compromise from the Shai Hulud 2.0 npm supply chain attack that compromised 796+ packages. Performs comprehensive security checks for malicious files, hashes, and patterns.
+      url: https://github.com/nxgn-kd01/shai-hulud-scanner
+  - title: Runtime Application Self-Protection
+    links:
+    - title: Sqreen
+      description: Sqreen is a Runtime Application Self-Protection (RASP) solution for software teams. An in-app agent instruments and monitors the app. Suspicious user activities are reported and attacks are blocked at runtime without code modification or traffic redirection.
+      url: https://www.sqreen.io/
+    - title: OpenRASP
+      description: An open source RASP solution actively maintained by Baidu Inc. With context-aware detection algorithm the project achieved nearly no false positives. And less than 3% performance reduction is observed under heavy server load.
+      url: https://github.com/baidu/openrasp
+  - title: Development
+    links:
+    - title: API Security in Action
+      description: Book covering API security including secure development, token-based authentication, JSON Web Tokens, OAuth 2, and Macaroons. (early access, published continuously, final release summer 2020)
+      url: https://www.manning.com/books/api-security-in-action
+    - title: Secure by Design
+      description: Book that identifies design patterns and coding styles that make lots of security vulnerabilities less likely. (early access, published continuously, final release fall 2017)
+      url: https://www.manning.com/books/secure-by-design?a_aid=danbjson&a_bid=0b3fac80
+    - title: Understanding API Security
+      description: Free eBook sampler that gives some context for how API security works in the real world by showing how APIs are put together and how the OAuth protocol can be used to protect them.
+      url: https://www.manning.com/books/understanding-api-security
+    - title: OAuth 2 in Action
+      description: Book that teaches you practical use and deployment of OAuth 2 from the perspectives of a client, an authorization server, and a resource server.
+      url: https://www.manning.com/books/oauth-2-in-action
+    - title: OWASP ZAP Node API
+      description: Leverage the OWASP Zed Attack Proxy (ZAP) within your NodeJS applications with this official API.
+      url: https://github.com/zaproxy/zap-api-nodejs
+    - title: GuardRails
+      description: A GitHub App that provides security feedback in Pull Requests.
+      url: https://github.com/apps/guardrails
+    - title: Bearer
+      description: Scan code for security risks and vulnerabilities leading to sensitive data exposures.
+      url: https://github.com/Bearer/bearer
+    - title: Checkov
+      description: A static analysis tool for infrastucture as code (Terraform).
+      url: https://github.com/bridgecrewio/checkov/
+    - title: TFSec
+      description: A static analysis tool for infrastucture as code (Terraform).
+      url: https://github.com/tfsec/tfsec/
+    - title: KICS
+      description: Scans IaC projects for security vulnerabilities, compliance issues, and infrastructure misconfiguration. Currently working with Terraform projects, Kubernetes manifests, Dockerfiles, AWS CloudFormation Templates, and Ansible playbooks.
+      url: https://github.com/Checkmarx/kics
+    - title: Insider CLI
+      description: "A open source Static Application Security Testing tool (SAST) written in GoLang for Java (Maven and Android), Kotlin (Android), Swift (iOS), .NET Full Framework, C# and Javascript (Node.js)."
+      url: https://github.com/insidersec/insider
+    - title: Full Stack Python Security
+      description: A comprehensive look at cybersecurity for Python developers
+      url: https://www.manning.com/books/full-stack-python-security
+    - title: Making Sense of Cyber Security
+      description: A jargon-free, practical guide to the key concepts, terminology, and technologies of cybersecurity perfect for anyone planning or implementing a security strategy. (early access, published continuously, final release early 2022)
+      url: https://www.manning.com/books/making-sense-of-cyber-security
+    - title: Security Checklist by OWASP
+      description: A checklist by OWASP for testing web applications based on assurance level. Covers multiple topics like Architecture, IAM, Sanitization, Cryptography and Secure Configuration.
+      url: https://owasp.org/www-project-application-security-verification-standard/
+    - title: Pompelmi
+      description: Node.js file-upload malware scanner with MIME sniffing, ZIP-bomb protection and optional YARA rules.
+      url: https://github.com/pompelmi/pompelmi
+- title: Exploits & Payloads
+  links:
+  - title: PayloadsAllTheThings
+    description: A list of useful payloads and bypass for Web Application Security and Pentest/CTF
+    url: https://github.com/swisskyrepo/PayloadsAllTheThings
+- title: Red Team Infrastructure Deployment
+  links:
+  - title: Redcloud
+    description: A automated Red Team Infrastructure deployement using Docker.
+    url: https://github.com/khast3x/Redcloud
+  - title: Axiom
+    description: Axiom is a dynamic infrastructure framework to efficiently work with multi-cloud environments, build and deploy repeatable infrastructure focussed on offensive and defensive security.
+    url: https://github.com/pry0cc/axiom
+- title: Blue Team Infrastructure Deployment
+  links:
+  - title: MutableSecurity
+    description: CLI program for automating the setup, configuration, and use of cybersecurity solutions.
+    url: https://github.com/MutableSecurity/mutablesecurity
+- title: Usability
+  links:
+  - title: Usable Security Course
+    description: Usable Security course at coursera. Quite good for those looking for how security and usability intersects.
+    url: https://pt.coursera.org/learn/usable-security
+- title: Big Data
+  links:
+  - title: data_hacking
+    description: Examples of using IPython, Pandas, and Scikit Learn to get the most out of your security data.
+    url: https://github.com/ClickSecurity/data_hacking
+  - title: hadoop-pcap
+    description: Hadoop library to read packet capture (PCAP) files.
+    url: https://github.com/RIPE-NCC/hadoop-pcap
+  - title: Workbench
+    description: A scalable python framework for security research and development teams.
+    url: http://workbench.readthedocs.org/
+  - title: OpenSOC
+    description: OpenSOC integrates a variety of open source big data technologies in order to offer a centralized tool for security monitoring and analysis.
+    url: https://github.com/OpenSOC/opensoc
+  - title: Apache Metron (incubating)
+    description: Metron integrates a variety of open source big data technologies in order to offer a centralized tool for security monitoring and analysis.
+    url: https://github.com/apache/incubator-metron
+  - title: Apache Spot (incubating)
+    description: Apache Spot is open source software for leveraging insights from flow and packet analysis.
+    url: https://github.com/apache/incubator-spot
+  - title: binarypig
+    description: Scalable Binary Data Extraction in Hadoop. Malware Processing and Analytics over Pig, Exploration through Django, Twitter Bootstrap, and Elasticsearch.
+    url: https://github.com/endgameinc/binarypig
+  - title: Matano
+    description: Open source serverless security lake platform on AWS that lets you ingest, store, and analyze petabytes of security data into an Apache Iceberg data lake and run realtime Python detections as code.
+    url: https://github.com/matanolabs/matano
+  - title: VAST
+    description: Open source security data pipeline engine for structured event data, supporting high-volume telemetry ingestion, compaction, and retrieval; purpose-built for security content execution, guided threat hunting, and large-scale investigation.
+    url: https://github.com/tenzir/vast
+- title: DevOps
+  links:
+  - title: Securing DevOps
+    description: A book on Security techniques for DevOps that reviews state of the art practices used in securing web applications and their infrastructure.
+    url: https://manning.com/books/securing-devops
+  - title: ansible-os-hardening
+    description: Ansible role for OS hardening
+    url: https://github.com/dev-sec/ansible-os-hardening
+  - title: Trivy
+    description: A simple and comprehensive vulnerability scanner for containers and other artifacts, suitable for CI.
+    url: https://github.com/aquasecurity/trivy
+  - title: Preflight
+    description: helps you verify scripts and executables to mitigate supply chain attacks in your CI and other systems.
+    url: https://github.com/spectralops/preflight
+  - title: Teller
+    description: "a secrets management tool for devops and developers - manage secrets across multiple vaults and keystores from a single place."
+    url: https://github.com/spectralops/teller
+  - title: cve-ape
+    description: A non-intrusive CVE scanner for embedding in test and CI environments that can scan package lists and individual packages for existing CVEs via locally stored CVE database. Can also be used as an offline CVE scanner for e.g. OT/ICS.
+    url: https://github.com/baalmor/cve-ape
+  - title: Selefra
+    description: An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.
+    url: https://github.com/selefra/selefra
+- title: Terminal
+  links:
+  - title: shellfirm
+    description: It is a handy utility to help avoid running dangerous commands with an extra approval step. You will immediately get a small prompt challenge that will double verify your action when risky patterns are detected.
+    url: https://github.com/kaplanelad/shellfirm
+  - title: shellclear
+    description: It helps you to Secure your shell history commands by finding sensitive commands in your all history commands and allowing you to clean them.
+    url: https://github.com/rusty-ferris-club/shellclear
+- title: Operating Systems
+  subcategories:
+  - title: Privacy & Security
+    links:
+    - title: Qubes OS
+      description: Qubes OS is a free and open-source security-oriented operating system meant for single-user desktop computing.
+      url: https://www.qubes-os.org/
+    - title: Whonix
+      description: Operating System designed for anonymity.
+      url: https://www.whonix.org
+    - title: Tails OS
+      description: Tails is a portable operating system that protects against surveillance and censorship.
+      url: https://tails.boum.org/
+  - title: Online resources
+    links:
+    - title: Security related Operating Systems @ Rawsec
+      description: Complete list of security related operating systems
+      url: https://inventory.raw.pm/operating_systems.html
+    - title: Best Linux Penetration Testing Distributions @ CyberPunk
+      description: Description of main penetration testing distributions
+      url: https://www.cyberpunk.rs/category/pentest-linux-distros
+    - title: Security @ Distrowatch
+      description: Website dedicated to talking about, reviewing and keeping up to date with open source operating systems
+      url: http://distrowatch.com/search.php?category=Security
+    - title: Hardening Windows 10
+      description: Guide for hardening Windows 10
+      url: https://www.hardenwindows10forsecurity.com/
+- title: Datastores
+  links:
+  - title: databunker
+    description: Databunker is an address book on steroids for storing personal data. GDPR and encryption are out of the box.
+    url: https://databunker.org/
+  - title: acra
+    description: "Database security suite: proxy for data protection with transparent \"on the fly\" data encryption, data masking and tokenization, SQL firewall (SQL injections prevention), intrusion detection system."
+    url: https://github.com/cossacklabs/acra
+  - title: blackbox
+    description: Safely store secrets in a VCS repo using GPG
+    url: https://github.com/StackExchange/blackbox
+  - title: confidant
+    description: Stores secrets in AWS DynamoDB, encrypted at rest and integrates with IAM
+    url: https://github.com/lyft/confidant
+  - title: dotgpg
+    description: A tool for backing up and versioning your production secrets or shared passwords securely and easily.
+    url: https://github.com/ConradIrwin/dotgpg
+  - title: redoctober
+    description: Server for two-man rule style file encryption and decryption.
+    url: https://github.com/cloudflare/redoctober
+  - title: aws-vault
+    description: Store AWS credentials in the OSX Keychain or an encrypted file
+    url: https://github.com/99designs/aws-vault
+  - title: credstash
+    description: Store secrets using AWS KMS and DynamoDB
+    url: https://github.com/fugue/credstash
+  - title: chamber
+    description: Store secrets using AWS KMS and SSM Parameter Store
+    url: https://github.com/segmentio/chamber
+  - title: Safe
+    description: A Vault CLI that makes reading from and writing to the Vault easier to do.
+    url: https://github.com/starkandwayne/safe
+  - title: Sops
+    description: An editor of encrypted files that supports YAML, JSON and BINARY formats and encrypts with AWS KMS and PGP.
+    url: https://github.com/mozilla/sops
+  - title: passbolt
+    description: The password manager your team was waiting for. Free, open source, extensible, based on OpenPGP.
+    url: https://www.passbolt.com/
+  - title: passpie
+    description: Multiplatform command-line password manager
+    url: https://github.com/marcwebbie/passpie
+  - title: Vault
+    description: An encrypted datastore secure enough to hold environment and application secrets.
+    url: https://www.vaultproject.io/
+  - title: LunaSec
+    description: Database for PII with automatic encryption/tokenization, sandboxed components for handling data, and centralized authorization controls.
+    url: https://github.com/lunasec-io/lunasec
+- title: Fraud prevention
+  links:
+  - title: FingerprintJS
+    description: Identifies browser and hybrid mobile application users even when they purge data storage. Allows you to detect account takeovers, account sharing and repeated malicious activity.
+    url: https://github.com/fingerprintjs/fingerprintjs
+  - title: FingerprintJS Android
+    description: Identifies Android application users even when they purge data storage. Allows you to detect account takeovers, account sharing and repeated malicious activity.
+    url: https://github.com/fingerprintjs/fingerprint-android
+- title: EBooks
+  links:
+  - title: Holistic Info-Sec for Web Developers
+    description: Free and downloadable book series with very broad and deep coverage of what Web Developers and DevOps Engineers need to know in order to create robust, reliable, maintainable and secure software, networks and other, that are delivered continuously, on time, with no nasty surprises
+    url: https://holisticinfosecforwebdevelopers.com/
+  - title: "Docker Security - Quick Reference: For DevOps Engineers"
+    description: A book on understanding the Docker security defaults, how to improve them (theory and practical), along with many tools and techniques.
+    url: https://binarymist.io/publication/docker-security/
+  - title: How to Hack Like a Pornstar
+    description: A step by step process for breaking into a BANK, Sparc Flow, 2017
+    url: https://books2read.com/u/bWzdBx
+  - title: How to Hack Like a Legend
+    description: A hacker’s tale breaking into a secretive offshore company, Sparc Flow, 2018
+    url: https://amzn.to/2uWh1Up
+  - title: How to Investigate Like a Rockstar
+    description: Live a real crisis to master the secrets of forensic analysis, Sparc Flow, 2017
+    url: https://books2read.com/u/4jDWoZ
+  - title: Real World Cryptography
+    description: This early-access book teaches you applied cryptographic techniques to understand and apply security at every level of your systems and applications.
+    url: https://www.manning.com/books/real-world-cryptography
+  - title: AWS Security
+    description: This early-access book covers commong AWS security issues and best practices for access policies, data protection, auditing, continuous monitoring, and incident response.
+    url: https://www.manning.com/books/aws-security?utm_source=github&utm_medium=organic&utm_campaign=book_shields_aws_1_31_20
+  - title: The Art of Network Penetration Testing
+    description: Book that is a hands-on guide to running your own penetration test on an enterprise network. (early access, published continuously, final release December 2020)
+    url: https://www.manning.com/books/the-art-of-network-penetration-testing
+  - title: Spring Boot in Practice
+    description: Book that is a practical guide which presents dozens of relevant scenarios in a convenient problem-solution-discussion format.. (early access, published continuously, final release fall 2021)
+    url: https://www.manning.com/books/spring-boot-in-practice
+  - title: Self-Sovereign Identity
+    description: A book about how SSI empowers us to receive digitally-signed credentials, store them in private wallets, and securely prove our online identities. (early access, published continuously, final release fall 2021)
+    url: https://www.manning.com/books/self-sovereign-identity
+  - title: Data Privacy
+    description: A book that teaches you to implement technical privacy solutions and tools at scale. (early access, published continuously, final release January 2022)
+    url: https://www.manning.com/books/data-privacy
+  - title: Cyber Security Career Guide
+    description: Kickstart a career in cyber security by learning how to adapt your existing technical and non-technical skills. (early access, published continuously, final release Summer 2022)
+    url: https://www.manning.com/books/cyber-security-career-guide
+  - title: Secret Key Cryptography
+    description: A book about cryptographic techniques and Secret Key methods. (early access, published continuously, final release Summer 2022)
+    url: https://www.manning.com/books/secret-key-cryptography
+  - title: The Security Engineer Handbook
+    description: A short read that discusses the dos and dont's of working in a security team, and the many tricks and tips that can help you in your day-to-day as a security engineer.
+    url: https://securityhandbook.io/
+  - title: Cyber Threat Hunting
+    description: Practical guide to cyber threat hunting.
+    url: https://www.manning.com/books/cyber-threat-hunting
+  - title: Edge Computing Technology and Applications
+    description: A book about the business and technical foundation you need to create your edge computing strategy.
+    url: https://www.manning.com/books/edge-computing-technology-and-applications
+  - title: Spring Security in Action, Second Edition
+    description: A book about designing and developing Spring applications that are secure right from the start.
+    url: https://www.manning.com/books/spring-security-in-action-second-edition
+  - title: Azure Security
+    description: A practical guide to the native security services of Microsoft Azure.
+    url: https://www.manning.com/books/azure-security-2
+  - title: "Node.js Secure Coding: Defending Against Command Injection Vulnerabilities"
+    description: Learn secure coding conventions in Node.js by executing command injection attacks on real-world npm packages and analyzing vulnerable code.
+    url: https://www.nodejs-security.com
+  - title: "Node.js Secure Coding: Prevention and Exploitation of Path Traversal Vulnerabilities"
+    description: Master secure coding in Node.js with real-world vulnerable dependencies and experience firsthand secure coding techniques against Path Traversal vulnerabilities.
+    url: https://www.nodejs-security.com/book/path-traversal
+  - title: Grokking Web Application Security
+    description: A book about building web apps that are ready for and resilient to any attack.
+    url: https://www.manning.com/books/grokking-web-application-security
+- title: Other Awesome Lists
+  subcategories:
+  - title: Other Security Awesome Lists
+    links:
+    - title: Android Security Awesome
+      description: A collection of android security related resources.
+      url: https://github.com/ashishb/android-security-awesome
+    - title: Awesome ARM Exploitation
+      description: A curated list of ARM exploitation resources.
+      url: https://github.com/HenryHoggard/awesome-arm-exploitation
+    - title: Awesome CTF
+      description: A curated list of CTF frameworks, libraries, resources and software.
+      url: https://github.com/apsdehal/awesome-ctf
+    - title: Awesome Cyber Skills
+      description: A curated list of hacking environments where you can train your cyber skills legally and safely.
+      url: https://github.com/joe-shenouda/awesome-cyber-skills
+    - title: Awesome Personal Security
+      description: A curated list of digital security and privacy tips, with links to further resources.
+      url: https://github.com/Lissy93/personal-security-checklist
+    - title: Awesome Hacking
+      description: A curated list of awesome Hacking tutorials, tools and resources.
+      url: https://github.com/carpedm20/awesome-hacking
+    - title: Awesome Honeypots
+      description: An awesome list of honeypot resources.
+      url: https://github.com/paralax/awesome-honeypots
+    - title: Awesome Malware Analysis
+      description: A curated list of awesome malware analysis tools and resources.
+      url: https://github.com/rshipp/awesome-malware-analysis
+    - title: Awesome Security Newsletters
+      description: A curated list of awesome newsletters to keep up to date on security news via e-mail.
+      url: https://github.com/TalEliyahu/awesome-security-newsletters
+    - title: Awesome PCAP Tools
+      description: A collection of tools developed by other researchers in the Computer Science area to process network traces.
+      url: https://github.com/caesar0301/awesome-pcaptools
+    - title: Awesome Pentest
+      description: A collection of awesome penetration testing resources, tools and other shiny things.
+      url: https://github.com/enaqx/awesome-pentest
+    - title: Awesome Privacy
+      description: A curated list of privacy-respecting software and services.
+      url: https://github.com/lissy93/awesome-privacy
+    - title: Awesome Linux Containers
+      description: A curated list of awesome Linux Containers frameworks, libraries and software.
+      url: https://github.com/Friz-zy/awesome-linux-containers
+    - title: Awesome Incident Response
+      description: A curated list of resources for incident response.
+      url: https://github.com/meirwah/awesome-incident-response
+    - title: Awesome Web Hacking
+      description: This list is for anyone wishing to learn about web application security but do not have a starting point.
+      url: https://github.com/infoslack/awesome-web-hacking
+    - title: Awesome Electron.js Hacking
+      description: A curated list of awesome resources about Electron.js (in)security
+      url: https://github.com/doyensec/awesome-electronjs-hacking
+    - title: Awesome Threat Intelligence
+      description: A curated list of threat intelligence resources.
+      url: https://github.com/hslatman/awesome-threat-intelligence
+    - title: Awesome Threat Modeling
+      description: A curated list of Threat Modeling resources.
+      url: https://github.com/redshiftzero/awesome-threat-modeling
+    - title: Awesome Pentest Cheat Sheets
+      description: Collection of the cheat sheets useful for pentesting
+      url: https://github.com/coreb1t/awesome-pentest-cheat-sheets
+    - title: Awesome Industrial Control System Security
+      description: A curated list of resources related to Industrial Control System (ICS) security.
+      url: https://github.com/mpesen/awesome-industrial-control-system-security
+    - title: Awesome YARA
+      description: A curated list of awesome YARA rules, tools, and people.
+      url: https://github.com/InQuest/awesome-yara
+    - title: Awesome Threat Detection and Hunting
+      description: A curated list of awesome threat detection and hunting resources.
+      url: https://github.com/0x4D31/awesome-threat-detection
+    - title: Awesome Container Security
+      description: A curated list of awesome resources related to container building and runtime security
+      url: https://github.com/kai5263499/container-security-awesome
+    - title: Awesome Crypto Papers
+      description: A curated list of cryptography papers, articles, tutorials and howtos.
+      url: https://github.com/pFarb/awesome-crypto-papers
+    - title: Awesome Shodan Search Queries
+      description: A collection of interesting, funny, and depressing search queries to plug into Shodan.io.
+      url: https://github.com/jakejarvis/awesome-shodan-queries
+    - title: Awesome Censys Queries
+      description: A collection of fascinating and bizarre Censys Search Queries.
+      url: https://github.com/thehappydinoa/awesome-censys-queries
+    - title: Awesome Anti Forensics
+      description: A collection of awesome tools used to counter forensics activities.
+      url: https://github.com/remiflavien1/awesome-anti-forensic
+    - title: Awesome Security Talks & Videos
+      description: A curated list of awesome security talks, organized by year and then conference.
+      url: https://github.com/PaulSec/awesome-sec-talks
+    - title: Awesome Bluetooth Security
+      description: A curated list of Bluetooth security resources.
+      url: https://github.com/engn33r/awesome-bluetooth-security
+    - title: Awesome WebSocket Security
+      description: A curated list of WebSocket security resources.
+      url: https://github.com/PalindromeLabs/awesome-websocket-security
+    - title: Security Acronyms
+      description: A curated list of security related acronyms and concepts
+      url: https://github.com/cloudsecurelab/security-acronyms
+    - title: Awesome SOAR
+      description: A curated Cyber "Security Orchestration, Automation and Response (SOAR)" resources list.
+      url: https://github.com/correlatedsecurity/Awesome-SOAR
+    - title: Awesome Security Hardening
+      description: A collection of awesome security hardening guides, best practices, checklists, benchmarks, tools and other resources.
+      url: https://github.com/decalage2/awesome-security-hardening
+  - title: Other Common Awesome Lists
+    description: "Other amazingly awesome lists:"
+    links:
+    - title: awesome-awesomeness
+      description: awesome-* or *-awesome lists.
+      url: https://github.com/bayandin/awesome-awesomeness
+    - title: lists
+      description: The definitive list of (awesome) lists curated on GitHub.
+      url: https://github.com/jnv/lists
+    - title: Movies For Hacker
+      description: A curated list of movies every hacker & cyberpunk must watch.
+      url: https://github.com/k4m4/movies-for-hackers
+    - title: Awesome Self-Hosted
+      description: ""
+      url: https://github.com/awesome-selfhosted/awesome-selfhosted
+    - title: Awesome Analytics
+      description: ""
+      url: https://github.com/0xnr/awesome-analytics
+    - title: Awesome Sysadmin
+      description: ""
+      url: https://github.com/awesome-foss/awesome-sysadmin
+    - title: Contributing
+      description: Your contributions are always welcome!
+      url: contributing.md

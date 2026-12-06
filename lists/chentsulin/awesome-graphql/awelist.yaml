@@ -1,0 +1,1680 @@
+- title: Specifications
+  links:
+  - title: GraphQL
+    description: Working draft of the specification for GraphQL.
+    url: https://github.com/graphql/graphql-spec
+  - title: GraphQL over HTTP
+    description: Working draft of "GraphQL over HTTP" specification.
+    url: https://github.com/graphql/graphql-over-http
+  - title: GraphQL Relay
+    description: Relay-compliant GraphQL server specification.
+    url: https://relay.dev/docs/guides/graphql-server-specification/
+  - title: OpenCRUD
+    description: CRUD API specification for GraphQL databases.
+    url: https://github.com/opencrud/opencrud
+  - title: GraphQXL
+    description: Extension of the GraphQL language for creating large, scalable server-side schemas.
+    url: https://gabotechs.github.io/graphqxl/
+  - title: GraphQL Scalars
+    description: Hosts community-defined custom scalar specifications for use with `@specifiedBy`.
+    url: https://www.graphql-scalars.com/
+  - title: Apollo Technical Specifications
+    description: Registry of Apollo's versioned GraphQL schema and protocol specifications.
+    url: https://specs.apollo.dev/
+  - title: Apollo Link
+    description: Draft specification for linking a GraphQL schema to external schemas and importing their definitions.
+    url: https://specs.apollo.dev/link/v1.0/
+  - title: Apollo Incremental Delivery
+    description: Specification for the response format and client behavior used with `@defer` and `@stream`.
+    url: https://specs.apollo.dev/incremental/v0.2/
+- title: Federation & Schema Composition
+  subcategories:
+  - title: Specification
+    links:
+    - title: GraphQL Federation
+      description: Prerelease working draft for composing independently developed GraphQL schemas into a unified graph.
+      url: https://graphql.github.io/graphql-federation-spec/
+    - title: Apollo Federation
+      description: Apollo's specification for composing subgraphs into a federated supergraph.
+      url: https://specs.apollo.dev/federation/v2.9/
+    - title: Apollo Join
+      description: Specification for describing subgraphs and field resolution in a supergraph schema.
+      url: https://specs.apollo.dev/join/v0.3/
+  - title: Implementations & Platforms
+    links:
+    - title: federation-jvm
+      description: Apollo Federation on the JVM.
+      url: https://github.com/apollographql/federation-jvm
+    - title: WunderGraph Cosmo
+      description: Open source GraphQL federation solution with schema registry, composition checks, analytics, metrics, tracing, and routing.
+      url: https://github.com/wundergraph/cosmo
+    - title: graphql-mesh
+      description: A GraphQL federation framework for unifying GraphQL, REST, OpenAPI, SOAP, gRPC, and other API services.
+      url: https://github.com/ardatan/graphql-mesh
+    - title: graphql-orchestrator-java
+      description: Orchestrator and gateway library that combines schemas from multiple GraphQL microservices using schema stitching and Apollo Federation directives.
+      url: https://github.com/graph-quilt/graphql-orchestrator-java
+  - title: Examples
+    links:
+    - title: "Mocked Managed Federation - Apollo Server 3"
+      description: Example of mocking a managed federation subgraph using Apollo Server 3.x.
+      url: https://github.com/setchy/apollo-server-3-mocked-federation
+    - title: "Mocked Managed Federation - Apollo Server 4"
+      description: Example of mocking a managed federation subgraph using Apollo Server 4.x.
+      url: https://github.com/setchy/apollo-server-4-mocked-federation
+    - title: graphql-java-kickstart-federation-example
+      description: A GraphQL Java Kickstart federation example.
+      url: https://github.com/setchy/graphql-java-kickstart-federation-example
+    - title: dgs-federation-example
+      description: A Netflix DGS federation example.
+      url: https://github.com/Netflix/dgs-federation-example
+  - title: Posts
+    links:
+    - title: GraphQL federation example with Apollo Federation and Apollo GraphOS
+      description: Tutorial for federating services with Apollo Federation, GraphOS, and Cube.
+      url: https://cube.dev/blog/graphql-federation-example-with-apollo-federation-and-apollo-graphos
+    - title: GraphQL federation with Hasura GraphQL Engine and Cube
+      description: Tutorial for federating Hasura and Cube GraphQL APIs.
+      url: https://cube.dev/blog/graphql-federation-with-hasura-graphql-engine
+- title: Foundations
+  links:
+  - title: GraphQL Foundation
+    description: Organization supporting GraphQL under the Linux Foundation.
+    url: https://graphql.org/foundation/
+- title: Communities
+  links:
+  - title: "Discord - GraphQL"
+    description: Official GraphQL.org Discord channel.
+    url: https://discord.graphql.org/
+  - title: GraphQL Weekly
+    description: A weekly newsletter highlighting resources and news from the GraphQL community.
+    url: https://www.graphqlweekly.com/
+  - title: Apollo GraphQL Community
+    description: Connect with other developers and share knowledge about every part of the Apollo GraphQL platform.
+    url: https://community.apollographql.com/
+  - title: "Discord - Reactiflux"
+    description: "Join `#help-graphql` on the Reactiflux Discord server."
+    url: http://join.reactiflux.com/
+  - title: Facebook
+    description: Group for discussions, articles and knowledge sharing.
+    url: https://www.facebook.com/groups/795330550572866/
+  - title: Stack Overflow
+    description: Questions and answers using the tag `graphql`.
+    url: https://stackoverflow.com/questions/tagged/graphql
+  - title: GraphQL APIs
+    description: A collective list of public GraphQL APIs.
+    url: https://github.com/APIs-guru/graphql-apis
+  - title: /r/GraphQL
+    description: A subreddit for GraphQL news, resources, and discussions.
+    url: https://www.reddit.com/r/graphql/
+- title: Meetups
+  links:
+  - title: Relay Meetup
+    description: A global, online meetup on Relay, the GraphQL client.
+    url: https://relaymeetup.com/
+  - title: Amsterdam
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/Amsterdam-GraphQL-Meetup/
+  - title: Bangalore
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/graphql-bangalore/
+  - title: Berlin
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/graphql-berlin/
+  - title: Buenos Aires
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/es-ES/GraphQL-BA/
+  - title: Copenhagen
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/Copenhagen-GraphQL-Meetup-Group/
+  - title: Dallas-Fort Worth
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/DFW-GraphQL-Meetup/
+  - title: Hamburg
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-Hamburg/
+  - title: London
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-London/
+  - title: Melbourne
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-Melbourne/
+  - title: Munich
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-Munich/
+  - title: New York City
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-NYC/
+  - title: San Francisco
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-SF/
+  - title: Seattle
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/Seattle-GraphQL/
+  - title: Sydney
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-Sydney/
+  - title: Tel Aviv
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-TLV/
+  - title: Wrocław
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-Wroclaw/
+  - title: Singapore
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-SG/
+  - title: Zurich
+    description: Local GraphQL meetup community.
+    url: https://www.meetup.com/GraphQL-Zurich/
+- title: Implementations
+  subcategories:
+  - title: JavaScript/TypeScript
+    links:
+    - title: graphql-js
+      description: A reference implementation of GraphQL for JavaScript.
+      url: https://github.com/graphql/graphql-js
+    - title: graphql-jit
+      description: GraphQL execution using a JIT compiler.
+      url: https://github.com/zalando-incubator/graphql-jit
+    - title: Grafast
+      description: A cutting edge planning and execution engine for GraphQL.
+      url: https://grafast.org
+    subcategories:
+    - title: Clients
+      links:
+      - title: apollo-client
+        description: A production-ready GraphQL client for TypeScript and JavaScript with caching, framework integrations, and developer tools.
+        url: https://github.com/apollographql/apollo-client
+      - title: Graffle
+        description: A minimal, extensible, type-safe GraphQL client for JavaScript and TypeScript runtimes.
+        url: https://github.com/graffle-js/graffle
+      - title: typescript-graphql-request
+        description: Use GraphQL Request as a fully typed SDK.
+        url: https://graphql-code-generator.com/docs/plugins/typescript-graphql-request
+      - title: graphql-zeus
+        description: Generates type-safe JavaScript and TypeScript GraphQL clients with autocomplete.
+        url: https://github.com/graphql-editor/graphql-zeus
+      - title: graphqurl
+        description: Curl for GraphQL with autocomplete, subscriptions, and GraphiQL, plus a universal JavaScript GraphQL client.
+        url: https://github.com/hasura/graphqurl
+      - title: aws-amplify
+        description: A JavaScript library for building applications with AWS cloud services, including GraphQL APIs through AWS AppSync.
+        url: https://github.com/aws-amplify/amplify-js
+      - title: gqty
+        description: No-query-language GraphQL client for TypeScript.
+        url: https://github.com/gqty-dev/gqty
+      - title: genql
+        description: Type safe TypeScript client for any GraphQL API.
+        url: https://github.com/remorses/genql
+      - title: zodql
+        description: Type-safe GraphQL client that uses Zod schemas as the single source of truth to build queries, infer response types, and validate responses at runtime.
+        url: https://github.com/mattiasahlsen/zodql
+      - title: HyperFetch
+        description: Type-safe data fetching framework whose GraphQL adapter sends typed queries and mutations over HTTP and subscriptions over WebSocket, with caching, retries, and React hooks.
+        url: https://github.com/BetterTyped/hyper-fetch
+      subcategories:
+      - title: Frontend Framework Integrations
+        links:
+        - title: vue-apollo
+          description: Apollo Client integration for Vue.js.
+          url: https://github.com/vuejs/apollo
+        - title: apollo-angular
+          description: Apollo Client integration for Angular with declarative data fetching and caching.
+          url: https://github.com/the-guild-org/apollo-angular
+        - title: svelte-apollo
+          description: Svelte integration for Apollo GraphQL.
+          url: https://github.com/timhall/svelte-apollo
+        - title: ember-apollo-client
+          description: An ember-cli addon for Apollo Client and GraphQL.
+          url: https://github.com/ember-graphql/ember-apollo-client
+        - title: apollo-elements
+          description: GraphQL web components that work in any frontend framework.
+          url: https://github.com/apollo-elements/apollo-elements
+        - title: sveltekit-kitql
+          description: A collection of tools for building SvelteKit applications with GraphQL.
+          url: https://github.com/jycouet/kitql
+        subcategories:
+        - title: React
+          links:
+          - title: react-apollo
+            description: The core @apollo/client library provides built-in integration with React.
+            url: https://www.apollographql.com/docs/react/
+          - title: relay
+            description: JavaScript framework for building data-driven React applications.
+            url: https://github.com/facebook/relay
+          - title: urql
+            description: A customizable GraphQL client with framework bindings and extensible caching.
+            url: https://github.com/urql-graphql/urql
+          - title: graphql-hooks
+            description: Minimal hooks-first GraphQL client with caching and server-side rendering support.
+            url: https://github.com/nearform/graphql-hooks
+          - title: mst-gql
+            description: Bindings for mobx-state-tree and GraphQL.
+            url: https://github.com/mobxjs/mst-gql
+          - title: micro-graphql-react
+            description: A lightweight React GraphQL client with simple caching and support for service-worker caching through GET requests.
+            url: https://github.com/arackaf/micro-graphql-react
+    - title: Servers
+      links:
+      - title: apollo-server
+        description: A spec-compliant, production-ready JavaScript GraphQL server for schema-first development with standalone and web framework integrations.
+        url: https://github.com/apollographql/apollo-server
+      - title: hapi-graphql
+        description: Create a GraphQL HTTP server with Hapi.
+        url: https://github.com/SimonDegraeve/hapi-graphql
+      - title: hapi-plugin-graphiql
+        description: HAPI plugin for GraphiQL integration.
+        url: https://github.com/rse/hapi-plugin-graphiql
+      - title: graphql-api-koa
+        description: GraphQL Koa middleware that implements GraphQL.js from scratch and supports native ESM.
+        url: https://github.com/jaydenseric/graphql-api-koa
+      - title: koa-graphql
+        description: GraphQL Koa Middleware.
+        url: https://github.com/graphql-community/koa-graphql
+      - title: graphql-koa-scripts
+        description: GraphQL Koa 1 file simplified. Useful for quick test.
+        url: https://github.com/ryanhs/graphql-koa-scripts
+      - title: gql
+        description: Universal GraphQL HTTP middleware for Deno.
+        url: https://github.com/deno-libs/gql
+      - title: mercurius
+        description: GraphQL plugin for Fastify.
+        url: https://github.com/mercurius-js/mercurius
+      - title: graphql-yoga
+        description: A fully featured GraphQL server built on the WHATWG Fetch API for deployment in any JavaScript environment.
+        url: https://github.com/graphql-hive/graphql-yoga
+      - title: graphitejs
+        description: Node.js framework for GraphQL.
+        url: https://github.com/graphitejs/server
+      - title: graphql-helix
+        description: A highly evolved GraphQL HTTP Server.
+        url: https://github.com/contra/graphql-helix
+      - title: pylon
+        description: Write full-feature APIs with just functions. No more boilerplate code, no more setup. Just write functions and deploy.
+        url: https://github.com/getcronit/pylon
+      - title: Booster framework
+        description: Open-source serverless framework that generates GraphQL queries, mutations, and subscriptions from application models.
+        url: https://booster.cloud/
+      subcategories:
+      - title: Databases & ORMs
+        links:
+        - title: graphql-sequelize
+          description: Sequelize helpers for GraphQL.
+          url: https://github.com/mickhansen/graphql-sequelize
+        - title: graphql-bookshelf
+          description: Some help defining GraphQL schema around BookshelfJS models.
+          url: https://github.com/brysgo/graphql-bookshelf
+        - title: join-monster
+          description: A GraphQL-to-SQL query execution layer for batch data fetching.
+          url: https://github.com/join-monster/join-monster
+        - title: Simfinity.js
+          description: Generates GraphQL queries, mutations, relationships, and MongoDB or PostgreSQL storage from GraphQL object types.
+          url: https://github.com/simtlix/simfinity.js
+      - title: PubSub
+        links:
+        - title: graphql-ably-pubsub
+          description: Ably PubSub implementation for GraphQL to publish mutation updates and subscribe to the result through a subscription query.
+          url: https://github.com/ably-labs/graphql-ably-pubsub
+    - title: Custom Scalars
+      links:
+      - title: graphql-scalars
+        description: A library of custom GraphQL Scalars for creating precise type-safe GraphQL schemas.
+        url: https://github.com/graphql-hive/graphql-scalars
+    - title: Schema Builders
+      links:
+      - title: type-graphql
+        description: Creates GraphQL schemas and resolvers with TypeScript classes and decorators.
+        url: https://github.com/MichalLytek/type-graphql
+      - title: graphql-nexus
+        description: Code-First, Type-Safe, GraphQL Schema Construction.
+        url: https://github.com/graphql-nexus/nexus
+      - title: pothos
+        description: Plugin-based GraphQL schema builder for TypeScript.
+        url: https://github.com/hayes/pothos
+      - title: garph
+        description: Full-stack framework for building type-safe GraphQL APIs in TypeScript.
+        url: https://github.com/stepci/garph
+      - title: gqloom
+        description: GraphQL weaver for TypeScript/JavaScript that weaves GraphQL schema and resolvers using Valibot, Zod, or Yup.
+        url: https://github.com/modevol-com/gqloom
+      - title: fast-graphql
+        description: GraphQL tools to structure and combine resolvers and merge schema definitions for Node.js, Next.js, and Apollo Server.
+        url: https://github.com/salahlalami/fast-graphql
+    - title: Code Generation & Typed Documents
+      links:
+      - title: graphql-code-generator
+        description: GraphQL code generator with flexible support for custom plugins and templates such as TypeScript, React Hooks, and resolver signatures.
+        url: https://github.com/dotansimha/graphql-code-generator
+      - title: graphql-to-type
+        description: GraphQL query parser written entirely in TypeScript's type system for creating interfaces from a provided query.
+        url: https://github.com/lkster/graphql-to-type
+      - title: gql.tada
+        description: GraphQL document authoring library, inferring the result and variables types of GraphQL queries and fragments in the TypeScript type system.
+        url: https://github.com/0no-co/gql.tada
+    - title: Miscellaneous
+      links:
+      - title: graphql-tools
+        description: Utilities for building, mocking, and stitching GraphQL schemas.
+        url: https://github.com/ardatan/graphql-tools
+      - title: graphql-tag
+        description: A JavaScript template literal tag that parses GraphQL queries.
+        url: https://github.com/apollographql/graphql-tag
+      - title: load-gql
+        description: A tiny, zero dependency GraphQL schema loader from files and folders.
+        url: https://github.com/KunalSin9h/load-gql
+      - title: graphql-compose
+        description: Tool for constructing flexible GraphQL schemas from different data sources via plugins.
+        url: https://github.com/graphql-compose/graphql-compose
+      - title: graphql-modules
+        description: Modularizes GraphQL schemas and resolvers into reusable, testable feature units.
+        url: https://github.com/graphql-hive/graphql-modules
+      - title: graphql-shield
+        description: Library for creating a permission layer for a GraphQL API.
+        url: https://github.com/maticzav/graphql-shield
+      - title: graphql-shield-generator
+        description: Emits a GraphQL Shield from your GraphQL schema.
+        url: https://github.com/omar-dulaimi/graphql-shield-generator
+      - title: graphqlgate
+        description: GraphQL rate-limiting library with query complexity analysis for Node.js.
+        url: https://github.com/oslabs-beta/GraphQL-Gate
+      - title: graphql-let
+        description: Webpack loader for importing type-protected code generation results directly from GraphQL documents.
+        url: https://github.com/piglovesyou/graphql-let
+      - title: graphql-config
+        description: Provides shared configuration for GraphQL tools, editors, and IDEs.
+        url: https://github.com/graphql-hive/graphql-config
+      - title: graphql-cli
+        description: A command line tool for common GraphQL development workflows.
+        url: https://github.com/urigo/graphql-cli
+      - title: graphql-toolkit
+        description: A set of utils for faster development of GraphQL tools (Schema and documents loading, Schema merging and more).
+        url: https://github.com/ardatan/graphql-toolkit
+      - title: sofa
+        description: Generates RESTful APIs from a GraphQL server.
+        url: https://github.com/graphql-hive/SOFA
+      - title: graphback
+        description: Framework and CLI to add a GraphQLCRUD API layer to a GraphQL server using data models.
+        url: https://github.com/aerogear/graphback
+      - title: graphql-middleware
+        description: Split up your GraphQL resolvers in middleware functions.
+        url: https://github.com/maticzav/graphql-middleware
+      - title: graphql-relay-js
+        description: A library to help construct a graphql-js server supporting react-relay.
+        url: https://github.com/graphql/graphql-relay-js
+      - title: graphql-normalizr
+        description: Normalize GraphQL responses for persisting in the client cache/state.
+        url: https://github.com/monojack/graphql-normalizr
+      - title: babel-plugin-graphql
+        description: Babel plugin that compiles GraphQL tagged template strings.
+        url: https://github.com/ooflorent/babel-plugin-graphql
+      - title: eslint-plugin-graphql
+        description: An ESLint plugin that checks your GraphQL strings against a schema.
+        url: https://github.com/apollographql/eslint-plugin-graphql
+      - title: graphql-ws
+        description: Coherent, zero-dependency, lazy, simple, GraphQL over WebSocket Protocol compliant server and client.
+        url: https://github.com/enisdenjo/graphql-ws
+      - title: graphql-live-query
+        description: Realtime GraphQL Live Queries with JavaScript.
+        url: https://github.com/n1ru4l/graphql-live-query
+      - title: microfiber
+        description: Query and manipulate GraphQL introspection query results in useful ways.
+        url: https://github.com/anvilco/graphql-introspection-tools
+      - title: GraphQL Constraint Directive
+        description: Allows `@constraint` directives to validate input data, inspired by the Constraints Directives RFC and OpenAPI.
+        url: https://github.com/confuser/graphql-constraint-directive
+      - title: Validator.js Wrapper Directive
+        description: Wraps Validator.js functionality in validation directives.
+        url: https://github.com/ktutnik/graphql-directive/tree/master/packages/validator
+      - title: graphql-sunset
+        description: Quickly and easily add support for the `Sunset` header to your GraphQL server, to better communicate upcoming breaking changes.
+        url: https://github.com/sophiabits/graphql-sunset
+    - title: JavaScript Examples
+      links:
+      - title: React Starter Kit
+        description: Frontend starter kit using React, Relay, GraphQL, and JAMstack architecture.
+        url: https://github.com/kriasoft/react-starter-kit
+      - title: SWAPI GraphQL Wrapper
+        description: A GraphQL schema and server wrapping SWAPI.
+        url: https://github.com/graphql/swapi-graphql
+      - title: Relay TodoMVC
+        description: TodoMVC example with Relay and routing.
+        url: https://github.com/taion/relay-todomvc
+      - title: Apollo Server tools documentation
+        description: Documentation, tutorial and examples for building GraphQL server and connecting to SQL, MongoDB and REST endpoints.
+        url: https://www.apollographql.com/docs/apollo-server/
+      - title: F8 App 2017
+        description: Source code for the official 2017 F8 app, built with React Native, Relay, and GraphQL.
+        url: https://github.com/fbsamples/f8app
+      - title: Apollo React example for GitHub GraphQL API
+        description: Example using Apollo React with the GitHub GraphQL API and Create React App.
+        url: https://github.com/katopz/react-apollo-graphql-github-example
+      - title: Next.js TypeScript and GraphQL Example
+        description: Type-protected GraphQL example on Next.js running graphql-codegen under the hood.
+        url: https://github.com/vercel/next.js/tree/canary/examples/with-typescript-graphql
+      - title: VulcanJS
+        description: Full-stack React and GraphQL framework.
+        url: http://vulcanjs.org
+      - title: RAN Toolkit
+        description: Production-ready toolkit/boilerplate with support for GraphQL, SSR, Hot-reload, CSS-in-JS, caching, and more.
+        url: https://github.com/sly777/ran
+    - title: TypeScript Examples
+      links:
+      - title: Node.js API Starter
+        description: Monorepo starter with a code-first GraphQL API, PostgreSQL, React, and Joy UI.
+        url: https://github.com/kriasoft/graphql-starter-kit
+      - title: Next.js Apollo TypeScript Starter
+        description: Next.js starter project focused on developer experience.
+        url: https://github.com/nikitowsky/next-advanced-apollo-starter
+      - title: GraphQL Starter
+        description: A boilerplate for TypeScript + Node Express + Apollo GraphQL APIs.
+        url: https://github.com/cerinoligutom/GraphQL-Starter
+      - title: Next.js Advanced GraphQL CRUD MongoDB Starter
+        description: Generic CRUD starter with an advanced Apollo GraphQL server, Next.js, MongoDB, and TypeScript.
+        url: https://github.com/salahlalami/starter-graphql-next-js
+  - title: Ruby
+    links:
+    - title: graphql-ruby
+      description: Ruby implementation of GraphQL with tools for defining schemas, executing queries, and serving subscriptions.
+      url: https://github.com/rmosolgo/graphql-ruby
+    - title: graphql-batch
+      description: Query batching executor for the GraphQL Ruby gem.
+      url: https://github.com/Shopify/graphql-batch
+    - title: graphql-auth
+      description: A JWT auth wrapper working with devise.
+      url: https://github.com/o2web/graphql-auth
+    - title: agoo
+      description: High-performance Ruby web server with GraphQL support.
+      url: https://github.com/ohler55/agoo
+    - title: GQLi
+      description: A GraphQL client and DSL for writing queries in native Ruby.
+      url: https://github.com/contentful-labs/gqli.rb
+    subcategories:
+    - title: Ruby Examples
+      links:
+      - title: graphql-ruby-demo
+        description: Use graphql-ruby to expose a Rails app.
+        url: https://github.com/rmosolgo/graphql-ruby-demo
+      - title: github-graphql-rails-example
+        description: Example Rails app using GitHub's GraphQL API.
+        url: https://github.com/github/github-graphql-rails-example
+      - title: relay-on-rails
+        description: Barebones starter kit for Relay application with Rails GraphQL server.
+        url: https://github.com/nethsix/relay-on-rails
+      - title: relay-rails-blog
+        description: Demo weblog powered by GraphQL, Relay, and a standard Rails application.
+        url: https://github.com/gauravtiwari/relay-rails-blog
+      - title: to_eat_app
+        description: Sample GraphQL, Rails, and Relay application with a related three-part article series.
+        url: https://github.com/jcdavison/to_eat_app
+      - title: agoo-demo
+        description: Use of the Agoo server to demonstrate a simple GraphQL application.
+        url: https://github.com/ohler55/agoo/tree/develop/example/graphql
+      - title: rails-devise-graphql
+        description: Rails 6 boilerplate with Devise, GraphQL, and JWT authentication.
+        url: https://github.com/zauberware/rails-devise-graphql
+  - title: PHP
+    links:
+    - title: graphql-php
+      description: A PHP port of GraphQL reference implementation.
+      url: https://github.com/webonyx/graphql-php
+    - title: graphql-relay-php
+      description: Relay helpers for webonyx/graphql-php implementation of GraphQL.
+      url: https://github.com/ivome/graphql-relay-php
+    - title: lighthouse
+      description: A PHP package that allows to serve a GraphQL endpoint from your Laravel application.
+      url: https://github.com/nuwave/lighthouse
+    - title: graphql-laravel
+      description: Laravel package for building GraphQL APIs with webonyx/graphql-php.
+      url: https://github.com/rebing/graphql-laravel
+    - title: overblog/graphql-bundle
+      description: This bundle provides tools to build a complete GraphQL server in your Symfony App. Supports react-relay.
+      url: https://github.com/overblog/GraphQLBundle
+    - title: wp-graphql
+      description: GraphQL API for WordPress.
+      url: https://github.com/wp-graphql/wp-graphql
+    - title: graphqlite
+      description: Framework agnostic library that allows you to write GraphQL server by annotating your PHP classes.
+      url: https://github.com/thecodingmachine/graphqlite
+    - title: siler
+      description: Plain-old functions providing a declarative API for GraphQL servers with Subscriptions support.
+      url: https://github.com/leocavalcante/siler
+    - title: graphql-request-builder
+      description: Builds request payload in GraphQL structure.
+      url: https://github.com/panvid/php-graphql-request-builder
+    - title: Drupal GraphQL
+      description: Drupal module for crafting and exposing GraphQL schemas.
+      url: https://www.drupal.org/project/graphql
+    - title: jerowork/graphql-schema-builder
+      description: Easily build your GraphQL schema for webonyx/graphql-php using PHP attributes instead of large configuration arrays.
+      url: https://github.com/jerowork/graphql-attribute-schema
+    subcategories:
+    - title: PHP Examples
+      links:
+      - title: siler-graphql
+        description: An example GraphQL server written with Siler.
+        url: https://github.com/leocavalcante/siler/tree/main/examples/graphql
+  - title: Python
+    links:
+    - title: graphql-parser
+      description: GraphQL parser for Python.
+      url: https://github.com/tryolabs/graphql-parser
+    - title: graphql-core
+      description: Python port of the GraphQL.js reference implementation.
+      url: https://github.com/graphql-python/graphql-core
+    - title: graphql-relay-py
+      description: A library for building GraphQL servers that support the Relay server specification.
+      url: https://github.com/graphql-python/graphql-relay-py
+    - title: graphql-parser-python
+      description: A python wrapper around libgraphqlparser.
+      url: https://github.com/tallstreet/graphql-parser-python
+    - title: graphene
+      description: A package for creating GraphQL schemas/types in a Pythonic easy way.
+      url: https://github.com/graphql-python/graphene
+    - title: graphene-gae
+      description: Adds GraphQL support to Google AppEngine (GAE).
+      url: https://github.com/graphql-python/graphene-gae
+    - title: django-graphiql
+      description: Integrate GraphiQL easily into your Django project.
+      url: https://github.com/GraphQL-python-archive/django-graphiql
+    - title: flask-graphql
+      description: Adds GraphQL support to your Flask application.
+      url: https://github.com/graphql-python/flask-graphql
+    - title: python-graphql-client
+      description: Simple GraphQL client for Python 2.7+.
+      url: https://github.com/prisma-labs/python-graphql-client
+    - title: python-graphjoiner
+      description: Create GraphQL APIs using joins, SQL or otherwise.
+      url: https://github.com/healx/python-graphjoiner
+    - title: graphene-django
+      description: A Django integration for Graphene.
+      url: https://github.com/graphql-python/graphene-django
+    - title: Flask-GraphQL-Auth
+      description: An authentication library for Flask inspired from flask-jwt-extended.
+      url: https://github.com/rscarrera27/Flask-GraphQL-Auth
+    - title: tartiflette
+      description: Schema-first asynchronous GraphQL engine for Python.
+      url: https://github.com/dailymotion/tartiflette
+    - title: tartiflette-aiohttp
+      description: Wrapper for exposing Tartiflette GraphQL APIs over HTTP with aiohttp.
+      url: https://github.com/tartiflette/tartiflette-aiohttp
+    - title: Ariadne
+      description: Library for implementing GraphQL servers using a schema-first approach. Asynchronous query execution, batteries included for ASGI, WSGI and popular web frameworks with comprehensive documentation.
+      url: https://github.com/mirumee/ariadne
+    - title: django-graphql-auth
+      description: Django registration and authentication with GraphQL.
+      url: https://github.com/PedroBern/django-graphql-auth
+    - title: strawberry
+      description: Python GraphQL library that uses type annotations to define schemas.
+      url: https://github.com/strawberry-graphql/strawberry
+    - title: turms
+      description: Pythonic GraphQL code generator built around graphql-core and Pydantic.
+      url: https://github.com/jhnnsrs/turms
+    - title: rath
+      description: Apollo-like GraphQL client with asynchronous and synchronous interfaces.
+      url: https://github.com/jhnnsrs/rath
+    - title: sgqlc
+      description: Simple GraphQL Client makes working with GraphQL API responses easier in Python.
+      url: https://github.com/profusion/sgqlc
+    subcategories:
+    - title: Python Examples
+      links:
+      - title: swapi-graphene
+        description: GraphQL schema and server using Graphene.
+        url: https://github.com/graphql-python/swapi-graphene
+      - title: Python Backend Tutorial
+        description: Tutorial on creating a GraphQL server with Strawberry and a client with Qlient.
+        url: https://hasura.io/learn/graphql/backend-stack/languages/python/
+  - title: Java
+    links:
+    - title: graphql-java
+      description: GraphQL Java implementation.
+      url: https://github.com/graphql-java/graphql-java
+    - title: java-dataloader
+      description: DataLoader implementation that provides batching and caching to avoid N+1 data-fetching problems.
+      url: https://github.com/graphql-java/java-dataloader
+    - title: DGS Framework
+      description: A GraphQL server framework for Spring Boot, developed by Netflix.
+      url: https://github.com/Netflix/dgs-framework
+    - title: Spring for GraphQL
+      description: Official Spring integration for applications built on GraphQL Java.
+      url: https://spring.io/projects/spring-graphql
+    - title: MicroProfile GraphQL
+      description: Specification for developing portable, code-first GraphQL services with Enterprise Java.
+      url: https://github.com/microprofile/microprofile-graphql
+    - title: SmallRye GraphQL
+      description: Implementation of MicroProfile GraphQL with server, client, and tooling support.
+      url: https://github.com/smallrye/smallrye-graphql
+    - title: Micronaut GraphQL
+      description: Official Micronaut integration for building GraphQL Java servers.
+      url: https://github.com/micronaut-projects/micronaut-graphql
+    - title: Vert.x Web GraphQL
+      description: Official GraphQL Java integration for Vert.x Web.
+      url: https://vertx.io/docs/vertx-web-graphql/java/
+    - title: graphql-java-generator
+      description: Maven and Gradle plugins that generate both the **client** and the **server** (POJOs and utility classes). The server part is based on graphql-java and hides its boilerplate code.
+      url: https://github.com/graphql-java-generator
+    - title: gaphql-java-type-generator
+      description: Automatically generates types for use with GraphQL Java.
+      url: https://github.com/graphql-java/graphql-java-type-generator
+    - title: schemagen-graphql
+      description: Schema generation and execution package that turns POJO's into a GraphQL Java queryable set of objects. Enables exposing any service as a GraphQL service using Annotations.
+      url: https://github.com/bpatters/schemagen-graphql
+    - title: graphql-java-annotations
+      description: Provides annotations-based syntax for schema definition with GraphQL Java.
+      url: https://github.com/Enigmatis/graphql-java-annotations
+    - title: graphql-java-tools
+      description: Schema-first graphql-java convenience library that makes it easy to bring your own implementations as data resolvers, inspired by graphql-tools for JS.
+      url: https://github.com/graphql-java-kickstart/graphql-java-tools
+    - title: graphql-java-codegen-maven-plugin
+      description: Schema-first Maven plugin for generating Java types and resolver interfaces. Works with graphql-java-tools and was inspired by swagger-codegen-maven-plugin.
+      url: https://github.com/kobylynskyi/graphql-java-codegen-maven-plugin
+    - title: graphql-java-codegen-gradle-plugin
+      description: Schema-first Gradle plugin for generating Java types and resolver interfaces. Works with graphql-java-tools and was inspired by gradle-swagger-generator-plugin.
+      url: https://github.com/kobylynskyi/graphql-java-codegen-gradle-plugin
+    - title: graphql-java-servlet
+      description: A framework-agnostic java servlet for exposing graphql-java query endpoints with GET, POST, and multipart uploads.
+      url: https://github.com/graphql-java-kickstart/graphql-java-servlet
+    - title: manifold-graphql
+      description: "Comprehensive schema-first GraphQL client with type-safe types, queries, and results, no code generators, no POJOs, and no annotations. Includes IDE support for IntelliJ IDEA and Android Studio. See the [Java example](#java-examples) below."
+      url: https://github.com/manifold-systems/manifold/tree/master/manifold-deps-parent/manifold-graphql
+    - title: spring-graphql-common
+      description: Spring Framework GraphQL Library.
+      url: https://github.com/yandooo/spring-graphql-common
+    - title: graphql-spring-boot
+      description: GraphQL and GraphiQL Spring Framework Boot Starters.
+      url: https://github.com/graphql-java-kickstart/graphql-spring-boot
+    - title: vertx-graphql-service-discovery
+      description: Asynchronous GraphQL service discovery and querying for your microservices.
+      url: https://github.com/engagingspaces/vertx-graphql-service-discovery
+    - title: vertx-dataloader
+      description: Port of Facebook DataLoader for efficient, asynchronous batching and caching in clustered GraphQL environments.
+      url: https://github.com/engagingspaces/vertx-dataloader
+    - title: graphql-spqr
+      description: Java 8+ API for rapid development of GraphQL services.
+      url: https://github.com/leangen/GraphQL-SPQR
+    - title: Light Java GraphQL
+      description: Lightweight, fast microservices framework with cross-cutting concerns addressed and support for GraphQL schemas.
+      url: https://github.com/networknt/light-graphql-4j
+    - title: Elide
+      description: Java library that exposes a JPA-annotated data model as a GraphQL service over a relational database.
+      url: https://elide.io
+    - title: GraphQL JPA Query
+      description: Generates GraphQL query APIs from JPA entity models.
+      url: https://github.com/introproventures/graphql-jpa-query
+    - title: graphql-java-extended-validation
+      description: Provides extended validation of fields and field arguments for graphql-java.
+      url: https://github.com/graphql-java/graphql-java-extended-validation
+    - title: dgs-extended-formatters
+      description: An experimental set of DGS Directives for common formatting use-cases.
+      url: https://github.com/setchy/dgs-extended-formatters
+    - title: RESTHeart
+      description: Java framework for backends that serves GraphQL APIs on MongoDB declared without code, with fields mapped to queries and aggregations, and runs your own services as plugins.
+      url: https://github.com/SoftInstigate/restheart
+    subcategories:
+    - title: Custom Scalars
+      links:
+      - title: graphql-java-datetime
+        description: GraphQL ISO Date is a set of RFC 3339 compliant date/time scalar types to be used with graphql-java.
+        url: https://github.com/tailrocks/graphql-java-datetime
+      - title: graphql-java-extended-scalars
+        description: Extended scalars for graphql-java.
+        url: https://github.com/graphql-java/graphql-java-extended-scalars
+    - title: Java Examples
+      links:
+      - title: graphql-spqr-samples
+        description: An example GraphQL server written with Spring MVC and GraphQL-SPQR.
+        url: https://github.com/leangen/graphql-spqr-samples
+      - title: manifold-graphql sample
+        description: A simple application, both client and server, demonstrating the Manifold GraphQL library.
+        url: https://github.com/manifold-systems/manifold-sample-graphql-app
+      - title: graphql-java-kickstart_samples
+        description: Samples for using the GraphQL Java Kickstart projects.
+        url: https://github.com/graphql-java-kickstart/samples
+      - title: Spring for GraphQL reference
+        description: Official reference documentation for building GraphQL services with Spring.
+        url: https://docs.spring.io/spring-graphql/reference/
+      - title: Spring Boot backend tutorial
+        description: A tutorial creating a GraphQL server and client using Spring Boot and Netflix DGS.
+        url: https://hasura.io/learn/graphql/backend-stack/languages/java/
+  - title: Kotlin
+    links:
+    - title: graphql-kotlin
+      description: GraphQL Kotlin implementation.
+      url: https://github.com/ExpediaGroup/graphql-kotlin
+    - title: KGraphQL
+      description: Pure Kotlin implementation for setting up a GraphQL server.
+      url: https://github.com/aPureBase/KGraphQL
+    - title: Kobby
+      description: Codegen plugin of Kotlin DSL Client by GraphQL schema. The generated DSL supports execution of complex GraphQL queries, mutation and subscriptions in Kotlin with syntax similar to native GraphQL syntax.
+      url: https://github.com/ermadmi78/kobby
+    - title: Graphkt
+      description: DSL-based GraphQL server library for Kotlin, backed by graphql-java.
+      url: https://github.com/cufyorg/graphkt
+    subcategories:
+    - title: Kotlin Examples
+      links:
+      - title: manifold-graphql sample
+        description: A simple GraphQL application, both client and server, demonstrating the Manifold GraphQL library with Kotlin.
+        url: https://github.com/manifold-systems/manifold-sample-kotlin-app
+  - title: C/C++
+    links:
+    - title: libgraphqlparser
+      description: A GraphQL query parser in C++ with C and C++ APIs.
+      url: https://github.com/graphql/libgraphqlparser
+    - title: agoo-c
+      description: High-performance GraphQL server written in C with published benchmarks.
+      url: https://github.com/ohler55/agoo-c
+    - title: cppgraphqlgen
+      description: C++ GraphQL schema service generator.
+      url: https://github.com/Microsoft/cppgraphqlgen
+    - title: CaffQL
+      description: Generates C++ client types and request/response serialization from a GraphQL introspection query.
+      url: https://github.com/caffeinetv/CaffQL
+  - title: Go
+    links:
+    - title: GraphQL
+      description: Implementation of GraphQL for Go that follows graphql-js.
+      url: https://github.com/graphql-go/graphql
+    - title: graphql-go
+      description: GraphQL server with a focus on ease of use.
+      url: https://github.com/graph-gophers/graphql-go
+    - title: gql
+      description: Code-first schema builder based on the reference Go implementation.
+      url: https://github.com/kadirpekel/gql
+    - title: gqlgen
+      description: Go generate-based GraphQL server library.
+      url: https://github.com/99designs/gqlgen
+    - title: graphql-relay-go
+      description: A Go/Golang library to help construct a server supporting react-relay.
+      url: https://github.com/graphql-go/relay
+    - title: graphjin
+      description: Instant GraphQL-to-SQL compiler for building APIs quickly.
+      url: https://github.com/dosco/graphjin
+    - title: graphql-go-tools
+      description: GraphQL router and API gateway framework written in Go, focused on correctness, extensibility, and performance.
+      url: https://github.com/wundergraph/graphql-go-tools
+    - title: Thunder
+      description: Scalable microservices framework powered by Go, gRPC-Gateway, Prisma, and Kubernetes that exposes REST, gRPC, and GraphQL.
+      url: https://github.com/Protocol-Lattice/thunder
+    - title: grpc-graphql-gateway
+      description: Protoc plugin that generates GraphQL execution code from Protocol Buffers.
+      url: https://github.com/ysugimoto/grpc-graphql-gateway
+    - title: gql-go
+      description: Code-first implementation of GraphQL for Go, the community-maintained continuation of graphql-go/graphql. <a name="go-example" />
+      url: https://github.com/gql-go/graphql
+    subcategories:
+    - title: Go Examples
+      links:
+      - title: golang-relay-starter-kit
+        description: Barebones starting point for a Relay application with Golang GraphQL server.
+        url: https://github.com/sogko/golang-relay-starter-kit
+      - title: todomvc-relay-go
+        description: Port of the React/Relay TodoMVC app, driven by a Golang GraphQL backend.
+        url: https://github.com/sogko/todomvc-relay-go
+      - title: go-graphql-subscription-example
+        description: A GraphQL schema and server that demonstrates GraphQL [subscriptions](https://github.com/apollographql/subscriptions-transport-ws/blob/v0.9.4/PROTOCOL.md) over WebSocket to consume [Apache Kafka](https://kafka.apache.org/) messages.
+        url: https://github.com/ccamel/go-graphql-subscription-example
+      - title: Go Backend Tutorial
+        description: A tutorial showing how to make a Go GraphQL server and client using code generation.
+        url: https://hasura.io/learn/graphql/backend-stack/languages/go/
+  - title: Scala
+    links:
+    - title: sangria
+      description: Scala GraphQL server implementation.
+      url: https://github.com/sangria-graphql/sangria
+    - title: sangria-relay
+      description: Sangria Relay Support.
+      url: https://github.com/sangria-graphql/sangria-relay
+    - title: caliban
+      description: Purely functional library for creating GraphQL backends in Scala.
+      url: https://github.com/ghostdogpr/caliban
+    subcategories:
+    - title: Scala Examples
+      links:
+      - title: sangria-akka-http-example
+        description: An example GraphQL server written with akka-http and [sangria](https://sangria-graphql.github.io/).
+        url: https://github.com/sangria-graphql/sangria-akka-http-example
+      - title: sangria-playground
+        description: An example of GraphQL server written with Play and sangria.
+        url: https://github.com/sangria-graphql/sangria-playground
+  - title: .NET
+    links:
+    - title: graphql-dotnet
+      description: GraphQL for .NET.
+      url: https://github.com/graphql-dotnet/graphql-dotnet
+    - title: graphql-net
+      description: GraphQL to IQueryable for .NET.
+      url: https://github.com/chkimes/graphql-net
+    - title: Hot Chocolate
+      description: .NET GraphQL platform containing the Hot Chocolate server, Strawberry Shake client, and Nitro IDE.
+      url: https://github.com/ChilliCream/graphql-platform
+    - title: Snowflaqe
+      description: "Type-safe GraphQL code generator for F# and Fable."
+      url: https://github.com/Zaid-Ajaj/Snowflaqe
+    - title: EntityGraphQL
+      description: Library for building a GraphQL API on top of a data model with support for multiple data sources.
+      url: https://github.com/EntityGraphQL/EntityGraphQL
+    - title: ZeroQL
+      description: "Type-safe GraphQL client with a LINQ-like interface for C#."
+      url: https://github.com/byme8/ZeroQL
+    subcategories:
+    - title: .NET Examples
+      links:
+      - title: .NET backend tutorial
+        description: A tutorial creating a GraphQL server and client with .NET.
+        url: https://hasura.io/learn/graphql/backend-stack/languages/dotnet/
+  - title: Elixir
+    links:
+    - title: absinthe-graphql
+      description: Fully Featured Elixir GraphQL Library.
+      url: https://github.com/absinthe-graphql/absinthe
+    - title: graphql-elixir
+      description: GraphQL Elixir. (No longer maintained)
+      url: https://github.com/graphql-elixir/graphql
+    - title: plug_graphql
+      description: Plug integration for GraphQL Elixir.
+      url: https://github.com/graphql-elixir/plug_graphql
+    - title: graphql_relay
+      description: Relay helpers for GraphQL Elixir.
+      url: https://github.com/graphql-elixir/graphql_relay
+    - title: graphql_parser
+      description: Elixir bindings for libgraphqlparser.
+      url: https://github.com/graphql-elixir/graphql_parser
+    - title: GraphQL
+      description: Elixir GraphQL parser.
+      url: https://github.com/asonge/graphql
+    - title: plot
+      description: GraphQL parser and resolver for Elixir.
+      url: https://github.com/peburrows/plot
+    subcategories:
+    - title: Elixir Examples
+      links:
+      - title: hello_graphql_phoenix
+        description: Examples of GraphQL Elixir Plug endpoints mounted in Phoenix.
+        url: https://github.com/graphql-elixir/hello_graphql_phoenix
+  - title: Haskell
+    links:
+    - title: graphql-haskell
+      description: GraphQL AST and parser for Haskell.
+      url: https://github.com/jdnavarro/graphql-haskell
+    - title: morpheus-graphql
+      description: Haskell GraphQL Api, Client and Tools.
+      url: https://github.com/morpheusgraphql/morpheus-graphql
+  - title: SQL
+    links:
+    - title: GraphpostgresQL
+      description: GraphQL for Postgres.
+      url: https://github.com/solidsnack/GraphpostgresQL
+    - title: sql-to-graphql
+      description: Generate a GraphQL API based on your SQL database structure.
+      url: https://github.com/rexxars/sql-to-graphql
+    - title: PostGraphile
+      description: Extensible, plugin-based tooling for building high-performance GraphQL APIs from PostgreSQL schemas.
+      url: https://github.com/graphile/crystal
+    - title: Hasura
+      description: Provides instant real-time GraphQL APIs over new or existing PostgreSQL databases.
+      url: https://github.com/hasura/graphql-engine
+  - title: Lua
+    links:
+    - title: graphql-lua
+      description: GraphQL for Lua.
+      url: https://github.com/bjornbytes/graphql-lua
+  - title: Elm
+    links:
+    - title: elm-graphql
+      description: GraphQL for Elm.
+      url: https://github.com/dillonkearns/elm-graphql
+  - title: Clojure
+    links:
+    - title: graphql-clj
+      description: A Clojure library designed to provide GraphQL implementation.
+      url: https://github.com/tendant/graphql-clj
+    - title: Lacinia
+      description: GraphQL implementation in pure Clojure.
+      url: https://github.com/walmartlabs/lacinia
+    - title: graphql-query
+      description: Clojure(Script) GraphQL query generation.
+      url: https://github.com/district0x/graphql-query
+    subcategories:
+    - title: Clojure Examples
+      links:
+      - title: Clojure Game Geek
+        description: Example code for the Lacinia GraphQL framework tutorial.
+        url: https://github.com/walmartlabs/clojure-game-geek
+  - title: Swift
+    links:
+    - title: GraphQL
+      description: The Swift implementation for GraphQL.
+      url: https://github.com/GraphQLSwift/GraphQL
+  - title: OCaml
+    links:
+    - title: ocaml-graphql-server
+      description: GraphQL servers in OCaml.
+      url: https://github.com/andreas/ocaml-graphql-server
+  - title: Android
+    links:
+    - title: apollo-kotlin
+      description: A strongly typed, caching GraphQL client for the JVM, Android, and Kotlin Multiplatform.
+      url: https://github.com/apollographql/apollo-kotlin
+    subcategories:
+    - title: Android Examples
+      links:
+      - title: apollo-frontpage-android-app
+        description: 📄 Apollo "hello world" app, for Android.
+        url: https://github.com/rnitame/apollo-frontpage-android-app
+  - title: iOS
+    links:
+    - title: apollo-ios
+      description: 📱 A strongly-typed, caching GraphQL client for iOS, written in Swift.
+      url: https://github.com/apollographql/apollo-ios
+    - title: ApolloDeveloperKit
+      description: Apollo Client developer tools bridge for Apollo iOS.
+      url: https://github.com/manicmaniac/ApolloDeveloperKit
+    - title: Graphaello
+      description: Type Safe GraphQL directly from SwiftUI.
+      url: https://github.com/nerdsupremacist/Graphaello
+    - title: Baton
+      description: Relay-style GraphQL client for SwiftUI and Jetpack Compose, with a fragment beside each view and a normalized store the UI observes.
+      url: https://github.com/shergin/baton
+    subcategories:
+    - title: iOS Examples
+      links:
+      - title: frontpage-ios-app
+        description: 📄 Apollo "hello world" app, for iOS.
+        url: https://github.com/apollographql/frontpage-ios-app
+  - title: ClojureScript
+    links:
+    - title: re-graph
+      description: A GraphQL client for ClojureScript with bindings for re-frame applications.
+      url: https://github.com/oliyh/re-graph
+  - title: ReasonML
+    links:
+    - title: reason-apollo
+      description: ReasonML binding for Apollo Client.
+      url: https://github.com/apollographql/reason-apollo
+    - title: ReasonQL
+      description: Type-safe and simple GraphQL Client for ReasonML developers.
+      url: https://github.com/sainthkh/reasonql
+    - title: reason-urql
+      description: ReasonML binding for urql Client.
+      url: https://github.com/teamwalnut/rescript-urql
+  - title: Dart
+    links:
+    - title: graphql-flutter
+      description: A GraphQL client for Flutter.
+      url: https://github.com/zino-hofmann/graphql-flutter
+    - title: Artemis
+      description: A GraphQL type and query generator for Dart/Flutter.
+      url: https://github.com/comigor/artemis
+  - title: Rust
+    links:
+    - title: async-graphql
+      description: High-performance server-side library that supports all GraphQL specifications.
+      url: https://github.com/async-graphql/async-graphql
+    - title: juniper
+      description: GraphQL server library for Rust.
+      url: https://github.com/graphql-rust/juniper
+    - title: graphql-client
+      description: GraphQL client library for Rust with WebAssembly support.
+      url: https://github.com/graphql-rust/graphql-client
+    - title: graphql-parser
+      description: A parser, formatter and AST for the GraphQL query and schema definition language for Rust.
+      url: https://github.com/graphql-rust/graphql-parser
+    subcategories:
+    - title: Rust Examples
+      links:
+      - title: Warp GraphQL Juniper
+        description: Warp web framework integration example with a Juniper GraphQL server.
+        url: https://graphql-rust.github.io/
+  - title: D (dlang)
+    links:
+    - title: graphqld
+      description: GraphQL server library for D.
+      url: https://github.com/burner/graphqld
+  - title: R (Rstat)
+    links:
+    - title: ghql
+      description: General purpose GraphQL R client.
+      url: https://github.com/ropensci/ghql
+    - title: GraphQL
+      description: Bindings to the 'libgraphqlparser' C++ library. Parses GraphQL syntax and exports the AST in JSON format.
+      url: https://github.com/ropensci/graphql
+    - title: gqlr
+      description: R GraphQL Implementation.
+      url: https://github.com/schloerke/gqlr
+  - title: Julia
+    links:
+    - title: Diana.jl
+      description: A Julia GraphQL client/server implementation.
+      url: https://github.com/neomatrixcode/Diana.jl
+    - title: GraphQLClient.jl
+      description: A Julia GraphQL client for seamless integration with a server.
+      url: https://github.com/DeloitteOptimalReality/GraphQLClient.jl
+  - title: Crystal
+    links:
+    - title: GraphQL
+      description: Server library for Crystal.
+      url: https://github.com/graphql-crystal/graphql
+    - title: graphql-crystal
+      description: Library inspired by graphql-ruby, go-graphql, and graphql-parser.
+      url: https://github.com/ziprandom/graphql-crystal
+    - title: crystal-gql
+      description: GraphQL client shard inspired by Apollo client.
+      url: https://github.com/itsezc/crystal-gql
+    - title: graphql.cr
+      description: GraphQL shard.
+      url: https://github.com/garymardell/oxide
+  - title: Ballerina
+    links:
+    - title: GraphQL
+      description: Standard Ballerina library providing GraphQL client and server implementations with built-in subscription support.
+      url: https://github.com/ballerina-platform/module-ballerina-graphql
+    - title: GraphQL CLI
+      description: A CLI tool to generate Ballerina code from GraphQL schema and GraphQL schema from Ballerina code. It also provides functionality to generate usage-specific GraphQL clients using GraphQL schemas and documents.
+      url: https://github.com/ballerina-platform/graphql-tools
+    subcategories:
+    - title: Ballerina Samples
+      links:
+      - title: Ballerina GraphQL Examples
+        description: Sample implementations of GraphQL services in Ballerina.
+        url: https://github.com/ballerina-platform/module-ballerina-graphql/tree/master/examples
+      - title: Convert Weather REST API to GraphQL API
+        description: Example demonstrating REST API conversion to GraphQL.
+        url: https://github.com/ThisaruGuruge/weather-rest-api-to-graphql
+- title: Tools
+  subcategories:
+  - title: "Tools - IDEs & Schema Explorers"
+    links:
+    - title: GraphiQL
+      description: Reference ecosystem for building browser and IDE tools around GraphQL and the GraphQL language server.
+      url: https://github.com/graphql/graphiql
+    - title: GraphQL Editor
+      description: Visual Editor & GraphQL IDE.
+      url: https://github.com/graphql-editor/graphql-editor
+    - title: GraphQL Voyager
+      description: Represent any GraphQL API as an interactive graph.
+      url: https://github.com/APIs-guru/graphql-voyager
+    - title: Brangr
+      description: A unique, user-friendly data browser/viewer for any GraphQL service, with attractive result layouts.
+      url: https://github.com/networkimprov/brangr
+    - title: GraphQL Birdseye
+      description: View any GraphQL schema as a dynamic and interactive graph.
+      url: https://github.com/Novvum/graphql-birdseye
+    - title: AST Explorer
+      description: Select "GraphQL" at the top, explore the GraphQL AST and highlight different parts by clicking in the query.
+      url: https://astexplorer.net/
+    - title: CraftQL
+      description: A CLI tool to visualize GraphQL schemas and to output a graph data structure as a graphviz .dot format.
+      url: https://github.com/yamafaktory/craftql
+    - title: Hackolade
+      description: Visual GraphQL schema editor that generates Schema Definition Language files and documents existing endpoints with introspection.
+      url: https://studio.hackolade.com/
+    - title: "Smart Formatter - GraphQL Query Formatter"
+      description: A client-side, browser-only tool to format, beautify, and validate GraphQL queries and schemas instantly.
+      url: https://smartformatter.com/tools/graphql-query-formatter
+    - title: GraphVinci
+      description: An interactive schema visualizer for GraphQL APIs.
+      url: https://github.com/Comcast/graphvinci
+  - title: "Tools - API Clients & Workbenches"
+    links:
+    - title: Altair GraphQL Client
+      description: A beautiful feature-rich GraphQL Client for all platforms.
+      url: https://github.com/altair-graphql/altair
+    - title: Insomnia
+      description: A full-featured API client with first-party GraphQL query editor.
+      url: https://insomnia.rest/
+    - title: Postman
+      description: An HTTP Client that supports editing GraphQL queries.
+      url: https://learning.postman.com/docs/sending-requests/supported-api-frameworks/graphql/
+    - title: Bruno
+      description: Fast, open source API client, which stores collections offline-only in a Git-friendly plain text markup language.
+      url: https://github.com/usebruno/bruno
+    - title: Escape GraphMan
+      description: Generate a complete Postman collection from a GraphQL endpoint.
+      url: https://github.com/Escape-Technologies/graphman
+    - title: Apollo Sandbox
+      description: The quickest way to navigate and test your GraphQL endpoints.
+      url: https://sandbox.apollo.dev/
+    - title: "Firecamp - GraphQL Playground"
+      description: The fastest collaborative GraphQL playground.
+      url: https://firecamp.io/graphql
+    - title: gqt
+      description: Build and execute GraphQL queries in the terminal.
+      url: https://github.com/eerimoq/gqt
+    - title: Mongrel
+      description: Desktop workbench with a GraphQL client, plus HTTP, WebSocket, and gRPC, inside a multi-database GUI.
+      url: https://www.visorcraft.com/
+    - title: GalleonQL
+      description: A desktop API client built specifically for GraphQL (macOS, Windows, Linux), pairing an introspected schema browser with an incremental query builder and switchable endpoint profiles.
+      url: https://galleonql.com/
+    - title: Gostman
+      description: Open source desktop and web API client with a schema browser, query validation, file uploads and subscriptions over WebSocket or server-sent events, plus REST, gRPC and more.
+      url: https://github.com/kunalgoesbyken/gostman
+  - title: "Tools - Testing, Prototyping & Mocking"
+    links:
+    - title: Beeceptor
+      description: A no-code platform for creating AI-powered **GraphQL Mock Servers** from your schema (SDL) with rules, stateful mocking, mutation/subscription, to speed up development and integration testing.
+      url: https://beeceptor.com/graphql-mock-server/
+    - title: graphql-to-karate
+      description: "**Generate Karate API tests** from your GraphQL schemas."
+      url: https://github.com/wbaldoumas/graphql-to-karate
+    - title: GraphQL Faker
+      description: 🎲 Mock or extend your GraphQL API with faked data. No coding required.
+      url: https://github.com/APIs-guru/graphql-faker
+    - title: GraphQL Inspector
+      description: A tool to **validate schemas**, compare schema changes, find breaking changes, and check document coverage against a schema.
+      url: https://the-guild.dev/graphql/inspector
+    - title: Microcks
+      description: Open source, cloud native tool for API mocking and testing with GraphQL support.
+      url: https://microcks.io/
+    - title: mockd
+      description: Multi-protocol mock server with GraphQL schema mocking, resolver configuration, and query validation. Also supports HTTP, gRPC, WebSocket, MQTT, and SOAP.
+      url: https://github.com/getmockd/mockd
+    - title: Keploy
+      description: Open-source AI Powered API testing tool that generates test cases and **data mocks automatically by recording real API traffic**. Supports GraphQL, REST, and gRPC.
+      url: https://keploy.io/
+    - title: Step CI
+      description: Open source API **testing and monitoring** with GraphQL support.
+      url: https://stepci.com
+    - title: MockBase
+      description: Hosted mock server for REST, GraphQL, and SOAP with fault injection, stateful mocks, and OpenAPI import.
+      url: https://mockbase.org
+    - title: json-graphql-server
+      description: Get a full fake GraphQL API with zero coding in less than 30 seconds, based on a JSON data file.
+      url: https://github.com/marmelab/json-graphql-server
+    - title: supertest-graphql
+      description: Extends supertest to easily test a GraphQL endpoint.
+      url: https://github.com/alexstrat/supertest-graphql
+    - title: schemathesis
+      description: Runs arbitrary queries matching a GraphQL schema to find server errors.
+      url: https://github.com/schemathesis/schemathesis
+    - title: fieldtwin
+      description: Local, stateful twin of the Jobber GraphQL API, with its documented query costs, throttling, and webhooks, for testing integrations and AI agents.
+      url: https://nickgeorgeai.com/fieldtwin
+    - title: MockForge
+      description: Open-source mock server that serves a GraphQL API from an SDL schema with generated data, alongside REST, gRPC, WebSocket, and Kafka mocks.
+      url: https://github.com/SaaSy-Solutions/mockforge
+  - title: "Tools - Security"
+    links:
+    - title: "GraphCrawler - The all-in-one GraphQL Security toolkit"
+      description: Automated penetration testing toolkit for GraphQL, written in Python.
+      url: https://github.com/gsmith257-cyber/GraphCrawler
+    - title: "Escape - The GraphQL Security Scanner"
+      description: One-click security scan of your GraphQL endpoints. Free, no login required.
+      url: https://graphql.security/
+    - title: "Escape Graphinder - GraphQL Subdomain Enumeration"
+      description: Blazing fast GraphQL endpoint finder using subdomain enumeration, script analysis, and brute force.
+      url: https://github.com/Escape-Technologies/graphinder
+    - title: "StackHawk - GraphQL Vulnerability Scanner"
+      description: Automated GraphQL security scanning and vulnerability detection.
+      url: https://www.stackhawk.com/blog/automated-graphql-security-testing
+    - title: InQL Scanner
+      description: Burp extension for GraphQL security testing.
+      url: https://github.com/doyensec/inql
+    - title: GraphQL Raider
+      description: Burp Suite extension for GraphQL security testing.
+      url: https://portswigger.net/bappstore/4841f0d78a554ca381c65b26d48207e6
+    - title: GraphQL Intruder
+      description: Plugin-based Python script for performing GraphQL vulnerability assessments.
+      url: https://github.com/davinerd/gql_intruder
+    - title: GraphQL Cop
+      description: Security audit utility for GraphQL.
+      url: https://github.com/dolevf/graphql-cop
+    - title: GraphQLer
+      description: Dependency-aware dynamic GraphQL testing tool.
+      url: https://github.com/omar2535/GraphQLer
+    - title: Vulert
+      description: Detects vulnerabilities in open source dependencies without accessing code, with support for JavaScript, PHP, Java, Python, and more.
+      url: https://vulert.com
+    - title: hasura-security
+      description: Active-probe security auditor for self-hosted Hasura GraphQL Engine that detects open introspection, public-role data leaks, and unauthenticated endpoints.
+      url: https://github.com/Perufitlife/hasura-security
+    - title: graphql-armor
+      description: An instant security layer for production GraphQL Endpoints.
+      url: https://github.com/Escape-Technologies/graphql-armor
+    - title: goctopus
+      description: Fast GraphQL discovery and fingerprinting toolbox.
+      url: https://github.com/Escape-Technologies/goctopus
+  - title: "Tools - Developer Extensions"
+    links:
+    - title: Apollo Client Developer Tools
+      description: GraphQL debugging tools for Apollo Client in the Chrome developer console.
+      url: https://github.com/apollographql/apollo-client-devtools
+    - title: GraphQL Network Inspector
+      description: A simple and clean chrome dev-tools extension for GraphQL network inspection.
+      url: https://chromewebstore.google.com/detail/graphql-network-inspector/ndlbedplllcgconngcnfmkadhokfaaln
+    - title: Apollo GraphQL VSCode Extension
+      description: Rich editor support for GraphQL client and server development that integrates with the Apollo platform.
+      url: https://marketplace.visualstudio.com/items?itemName=apollographql.vscode-apollo
+    - title: js-graphql-intellij-plugin
+      description: GraphQL language support for IntelliJ IDEA and WebStorm, including Relay.QL tagged templates in JavaScript and TypeScript.
+      url: https://github.com/JetBrains/js-graphql-intellij-plugin
+    - title: vim-graphql
+      description: A Vim plugin that provides GraphQL file detection and syntax highlighting.
+      url: https://github.com/jparise/vim-graphql
+    - title: graphql-autocomplete
+      description: Autocomplete and lint from a GraphQL endpoint in Atom.
+      url: https://github.com/nicolaslopezj/atom-graphql-autocomplete
+    - title: ts-graphql-plugin
+      description: A language service plugin complete and validate GraphQL query in TypeScript template strings.
+      url: https://github.com/Quramy/ts-graphql-plugin
+    - title: Apollo APQ Debugger
+      description: Reveal full GraphQL queries behind Apollo APQ hashes. Inspect fallback flow and debug Automatic Persisted Queries in DevTools.
+      url: https://github.com/rookieInTraining/apq-debugger
+  - title: "Tools - Docs"
+    links:
+    - title: graphdoc
+      description: Static page generator for documenting GraphQL Schema.
+      url: https://github.com/2fd/graphdoc
+    - title: gqldoc
+      description: The easiest way to make API documents for GraphQL.
+      url: https://github.com/Code-Hex/gqldoc
+    - title: spectaql
+      description: Autogenerate static GraphQL API documentation.
+      url: https://github.com/anvilco/spectaql
+    - title: graphql-markdown
+      description: Flexible documentation for GraphQL powered with Docusaurus.
+      url: https://graphql-markdown.dev/
+    - title: xyd
+      description: Generate GraphQL API docs.
+      url: https://xyd.dev
+    - title: Cortex
+      description: Generates interactive API documentation and typed SDKs from GraphQL schemas.
+      url: https://github.com/cortex-docs/cortex
+  - title: "Tools - API Integration & Transformation"
+    links:
+    - title: swagger-to-graphql
+      description: GraphQL types builder based on a REST API described in Swagger that supports migrating from REST to GraphQL in five minutes.
+      url: https://github.com/yarax/swagger-to-graphql
+    - title: openapi-to-graphql
+      description: Convert OpenAPI Specification or Swagger definitions to GraphQL interfaces.
+      url: https://github.com/ibm/openapi-to-graphql
+    - title: Blendbase
+      description: Single open source GraphQL API for connecting CRMs to SaaS applications.
+      url: https://github.com/blendbase/blendbase
+    - title: Schemato
+      description: Browser-only GraphQL SDL converter for generating TypeScript, Zod, Pydantic, Go, Rust, and other typed models.
+      url: https://www.schemato.top/graphql-to-typescript
+  - title: "Tools - Data Access & ORMs"
+    links:
+    - title: Prisma
+      description: Type-safe ORM for Node.js and TypeScript that can serve as the data layer for GraphQL APIs.
+      url: https://github.com/prisma/orm
+    - title: Typetta
+      description: Node.js ORM written in TypeScript for type lovers and the GraphQL, Node.js, and TypeScript stack.
+      url: https://github.com/twinlogix/typetta
+    - title: tuql
+      description: Automatically create a GraphQL server from any SQLite database.
+      url: https://github.com/bradleyboy/tuql
+    - title: dataloader-codegen
+      description: An opinionated JavaScript library for automatically generating predictable, type safe DataLoaders over a set of resources (e.g. HTTP endpoints).
+      url: https://github.com/Yelp/dataloader-codegen
+  - title: "Tools - Low-Code & App Builders"
+    links:
+    - title: Retool
+      description: Internal tools builder on top of GraphQL APIs with a GraphQL IDE and schema explorer.
+      url: https://retool.com/
+    - title: amplication
+      description: Platform for defining golden paths and generating standardized backend services, including GraphQL APIs through plugins.
+      url: https://github.com/amplication/amplication
+    - title: DronaHQ
+      description: Build internal tools, dashboards, and admin panels on top of GraphQL data in minutes.
+      url: https://www.dronahq.com/
+    - title: Dynaboard
+      description: Generate low-code web apps from any GraphQL API using AI.
+      url: https://dynaboard.com
+  - title: "Tools - Performance & Query Utilities"
+    links:
+    - title: apollo-tracing
+      description: GraphQL extension that enables you to easily get resolver-level performance information as part of a GraphQL response.
+      url: https://github.com/apollographql/apollo-tracing
+    - title: gqlhash
+      description: Lightning fast query hasher that ignores formatting diffs and comments and supports multiple hashing functions. <a name="databases--data-platforms" />
+      url: https://github.com/romshark/gqlhash
+- title: Databases & Data Platforms
+  links:
+  - title: Cube
+    description: Open-source semantic layer for AI, BI, and embedded analytics with GraphQL, SQL, and REST APIs.
+    url: https://github.com/cube-js/cube
+  - title: Dgraph
+    description: Scalable, distributed, low-latency, high-throughput graph database with GraphQL as the query language.
+    url: https://dgraph.io/
+  - title: ArangoDB
+    description: Native multi-model database with GraphQL support through Foxx microservices.
+    url: https://arangodb.com/
+  - title: Weaviate
+    description: Open-source vector database combining vector search, structured filtering, and a GraphQL interface.
+    url: https://github.com/weaviate/weaviate
+  - title: TerminusDB
+    description: Open-source knowledge graph database with git-like version control and a built-in GraphQL API.
+    url: https://github.com/terminusdb/terminusdb
+- title: Services
+  subcategories:
+  - title: GraphQL Platforms & Backends
+    links:
+    - title: AWS AppSync
+      description: Scalable managed GraphQL service with subscriptions for building real-time and offline-first apps.
+      url: https://aws.amazon.com/appsync/
+    - title: Nhost
+      description: Open source backend with a GraphQL API over PostgreSQL, plus auth, storage and functions.
+      url: https://nhost.io/
+    - title: Grafbase
+      description: Instant GraphQL APIs for any data source.
+      url: https://grafbase.com
+    - title: Graphweaver
+      description: Turn multiple datasources into a single GraphQL API.
+      url: https://graphweaver.com/
+  - title: API Management, Delivery & Observability
+    links:
+    - title: Moesif API Analytics
+      description: GraphQL analytics and monitoring service for identifying functional and performance issues.
+      url: https://www.moesif.com/features/graphql-analytics
+    - title: Stellate
+      description: GraphQL edge platform for caching, observability, and API security, formerly known as GraphCDN.
+      url: https://stellate.co/
+    - title: GraphPilot
+      description: Managed GraphQL edge cache on Fastly's network that derives caching and invalidation from the schema and purges cached responses when a mutation returns a changed object.
+      url: https://graphpilot.io/
+  - title: Data APIs & Gateways
+    links:
+    - title: Stargate
+      description: Open-source data gateway that generates GraphQL APIs for Apache Cassandra and DataStax Enterprise tables.
+      url: https://stargate.io/docs/latest/quickstart/qs-graphql-cql-first.html
+    - title: Vedika
+      description: Vedic astrology AI API with GraphQL support for horoscopes, birth charts, kundali matching, and 108+ endpoints.
+      url: https://vedika.io
+    - title: Codex
+      description: GraphQL API for real-time and historical on-chain data, including token prices, charts, and holders across 90+ networks.
+      url: https://www.codex.io
+  - title: Commerce
+    links:
+    - title: Saleor
+      description: High-performance, composable headless commerce API built with GraphQL.
+      url: https://github.com/saleor/saleor/
+    - title: Unchained Engine
+      description: GraphQL-first open-source headless e-commerce framework for Node.js.
+      url: https://github.com/unchainedshop/unchained
+  - title: CMS
+    links:
+    - title: DatoCMS
+      description: Headless content management system with a CDN-backed GraphQL Content Delivery API.
+      url: https://www.datocms.com/
+    - title: Apito
+      description: Cloud-based headless CMS with GraphQL APIs, a CDN, webhooks, collaboration, revisions, and cloud functions.
+      url: https://apito.io/
+    - title: Hygraph
+      description: Federated content platform for composing and delivering content through GraphQL APIs.
+      url: https://hygraph.com/
+    - title: Cosmic
+      description: GraphQL-powered Headless CMS and API toolkit.
+      url: https://www.cosmicjs.com/
+- title: Tutorials
+  links:
+  - title: How to GraphQL
+    description: Fullstack Tutorial Website with Tracks for all Major Frameworks & Languages including React, Apollo, Relay, JavaScript, Ruby, Java, Elixir and many more.
+    url: https://www.howtographql.com
+  - title: Apollo Tutorials
+    description: Apollo's free interactive learning platform.
+    url: https://www.apollographql.com/tutorials/
+  - title: learning-graphql
+    description: An attempt to learn GraphQL.
+    url: https://github.com/mugli/learning-graphql
+  - title: GraphQL Roadmap
+    description: Step by step guide to learn GraphQL.
+    url: https://roadmap.sh/graphql
+  - title: OWASP GraphQL Security Cheat Sheet
+    description: Comprehensive guide for securing GraphQL endpoints and preventing vulnerabilities.
+    url: https://cheatsheetseries.owasp.org/cheatsheets/GraphQL_Cheat_Sheet.html
+- title: Books
+  links:
+  - title: The GraphQL Guide
+    description: Comprehensive GraphQL learning guide.
+    url: https://graphql.guide
+  - title: Craft GraphQL APIs in Elixir with Absinthe
+    description: Guide to building GraphQL APIs in Elixir.
+    url: https://pragprog.com/book/wwgraphql/craft-graphql-apis-in-elixir-with-absinthe
+  - title: The Road to GraphQL
+    description: Full-stack GraphQL tutorial and learning resource.
+    url: https://www.roadtographql.com/
+  - title: Practical GraphQL
+    description: Practical guide to implementing GraphQL applications.
+    url: https://leanpub.com/book-graphql
+  - title: Production Ready GraphQL
+    description: Best practices for production GraphQL systems.
+    url: https://book.productionreadygraphql.com
+  - title: Full Stack GraphQL Applications
+    description: Complete guide to full-stack GraphQL development.
+    url: https://www.manning.com/books/fullstack-graphql-applications
+- title: Videos
+  links:
+  - title: "GraphQL: The Documentary"
+    description: Documentary on the history and development of GraphQL.
+    url: https://www.youtube.com/watch?v=783ccP__No8
+  - title: Zero to GraphQL in 30 Minutes
+    description: Quick introduction to GraphQL fundamentals.
+    url: https://www.youtube.com/embed/UBGzsb2UkeY
+  - title: Data fetching for React applications at Facebook
+    description: Talk on data fetching patterns for React.
+    url: https://www.youtube.com/watch?v=9sc8Pyc51uU
+  - title: "React Native & Relay: Bringing Modern Web Techniques to Mobile"
+    description: Presentation on React Native and Relay integration.
+    url: https://www.youtube.com/watch?v=X6YbAKiLCLU
+  - title: Exploring GraphQL
+    description: Overview of GraphQL concepts and capabilities.
+    url: https://www.youtube.com/watch?v=WQLzZf34FJ8
+  - title: Creating a GraphQL Server
+    description: Tutorial on building a GraphQL server.
+    url: https://www.youtube.com/watch?v=gY48GW87Feo
+  - title: GraphQL at The Financial Times
+    description: Case study of GraphQL adoption at the Financial Times.
+    url: https://www.youtube.com/watch?v=S0s935RKKB4
+  - title: "Relay: An Application Framework For React"
+    description: Introduction to the Relay framework for React applications.
+    url: https://www.youtube.com/watch?v=IrgHurBjQbg
+  - title: Building and Deploying Relay with Facebook
+    description: Guide to building and deploying Relay applications.
+    url: https://www.youtube.com/watch?t=643&v=Pxdgu2XIAAg
+  - title: Introduction to GraphQL
+    description: Introductory talk on GraphQL.
+    url: https://vimeo.com/144817545
+  - title: Exploring GraphQL@Scale
+    description: Strategies for scaling GraphQL APIs.
+    url: https://www.youtube.com/watch?v=_9RgHXqH8J0
+  - title: What's Next for Phoenix by Chris McCord
+    description: Future directions of the Phoenix web framework.
+    url: https://www.youtube.com/watch?v=IMUpYOc9z3c&feature=youtu.be
+  - title: GraphQL with Nick Schrock
+    description: Discussion about GraphQL development.
+    url: https://www.youtube.com/watch?v=Ed6oJXKt3-M
+  - title: Build a GraphQL server for Node.js using PostgreSQL/MySQL
+    description: Tutorial on building GraphQL servers with Node.js.
+    url: https://www.youtube.com/watch?v=DNPVqK_woRQ
+  - title: GraphQL server tutorial for Node.js with SQL, MongoDB and REST
+    description: Comprehensive GraphQL server tutorial.
+    url: https://www.youtube.com/watch?v=PHabPhgRUuU
+  - title: "JavaScript Air Episode 023: Transitioning from REST to GraphQL"
+    description: Podcast episode on REST to GraphQL migration.
+    url: https://www.youtube.com/watch?v=ENqDNIp1Nd8
+  - title: GraphQL Future at react-europe 2016
+    description: Conference talk on the future of GraphQL.
+    url: https://www.youtube.com/watch?v=ViXL0YQnioU
+  - title: GraphQL at Facebook at react-europe 2016
+    description: Facebook's perspective on GraphQL usage.
+    url: https://www.youtube.com/watch?v=etax3aEe2dA
+  - title: Building native mobile apps with GraphQL at react-europe 2016
+    description: Mobile development with GraphQL.
+    url: https://www.youtube.com/watch?v=z5rz3saDPJ8
+  - title: Build a GraphQL Server
+    description: Video series on GraphQL server development.
+    url: https://www.youtube.com/watch?v=PEcJxkylcRM&list=PLillGF-RfqbYZty73_PHBqKRDnv7ikh68
+  - title: GraphQL Tutorial
+    description: Complete GraphQL tutorial series.
+    url: https://www.youtube.com/watch?v=Y0lDGjwRYKw&list=PL4cUxeGkcC9iK6Qhn-QLcXCXPQUov1U7f
+  - title: Five years of GraphQL
+    description: Retrospective on five years of GraphQL.
+    url: https://www.youtube.com/watch?v=s8meG38iZAM
+  - title: GraphQL is for Everyone by Moon Highway
+    description: Beginner-friendly GraphQL course.
+    url: https://moonhighway.teachable.com/p/graphql-is-for-everyone
+- title: Podcasts
+  links:
+  - title: GraphQL.FM
+    description: Podcast series on GraphQL development and best practices.
+    url: https://podcasters.spotify.com/pod/show/graphqlfm
+- title: Style Guides
+  links:
+  - title: Shopify GraphQL Design Tutorial
+    description: This tutorial was originally created by Shopify for internal purposes. It's based on lessons learned from creating and evolving production schemas at Shopify over almost 3 years.
+    url: https://github.com/Shopify/graphql-design-tutorial
+  - title: GitLab GraphQL API Style Guide
+    description: This document outlines the style guide for the GitLab GraphQL API.
+    url: https://docs.gitlab.com/ee/development/api_graphql_styleguide.html
+  - title: Yelp GraphQL Guidelines
+    description: This repo contains documentation and guidelines for a standardized and mostly reasonable approach to GraphQL (at Yelp).
+    url: https://yelp.github.io/graphql-guidelines/
+  - title: Principled GraphQL
+    description: Apollo's 10 GraphQL Principles, broken out into three categories, in a format inspired by the Twelve Factor App.
+    url: https://principledgraphql.com/
+- title: Blogs
+  links:
+  - title: Official GraphQL blog
+    description: News and technical articles from the GraphQL project.
+    url: https://graphql.org/blog/
+  - title: Building Apollo
+    description: Product updates and engineering articles from Apollo GraphQL.
+    url: https://www.apollographql.com/blog/
+  - title: The Guild blog
+    description: Articles from The Guild about GraphQL tools and practices.
+    url: https://medium.com/the-guild
+  - title: Production Ready GraphQL blog
+    description: Guidance for designing and operating production GraphQL systems.
+    url: https://productionreadygraphql.com
+  subcategories:
+  - title: "Blogs - Security"
+    links:
+    - title: "Escape - The GraphQL Security Blog"
+      description: Learn about GraphQL security, performance, testing and building production-ready APIs with the latest tools and best practices of the GraphQL ecosystem.
+      url: https://escape.tech/blog/
+- title: Posts
+  subcategories:
+  - title: "Posts - General"
+    links:
+    - title: Using DataLoader to batch GraphQL requests
+      description: Guide to batching and caching data access with DataLoader.
+      url: https://medium.com/@gajus/using-dataloader-to-batch-requests-c345f4b23433
+    - title: Introducing Relay and GraphQL
+      description: Original announcement introducing Relay and GraphQL.
+      url: https://legacy.reactjs.org/blog/2015/02/20/introducing-relay-and-graphql.html
+    - title: GraphQL Introduction
+      description: Early overview of GraphQL's design and query model.
+      url: https://legacy.reactjs.org/blog/2015/05/01/graphql-introduction.html
+    - title: Unofficial Relay FAQ
+      description: Community answers to common questions about Relay.
+      url: https://gist.github.com/wincent/598fa75e22bdfa44cf47
+    - title: Your First GraphQL Server
+      description: Tutorial for creating a basic GraphQL server.
+      url: https://medium.com/the-graphqlhub/your-first-graphql-server-3c766ab4f0a2
+    - title: "GraphQL Overview - Getting Started with GraphQL and Node.js"
+      description: Introduction to building GraphQL APIs with Node.js.
+      url: https://blog.risingstack.com/graphql-overview-getting-started-with-graphql-and-nodejs/
+    - title: 4 Reasons you should try out GraphQL
+      description: Introduction to GraphQL and its benefits over REST APIs.
+      url: https://www.freecodecamp.org/news/introduction-to-graphql-1d8011b80159
+    - title: Moving from REST to GraphQL
+      description: Account of migrating an API from REST to GraphQL.
+      url: https://medium.com/@frikille/moving-from-rest-to-graphql-e3650b6f5247
+    - title: Writing a Basic API with GraphQL
+      description: Tutorial for implementing a basic GraphQL API.
+      url: http://davidandsuzi.com/writing-a-basic-api-with-graphql/
+    - title: Building a GraphQL Server with Node.js and SQL
+      description: Tutorial for connecting a Node.js GraphQL server to SQL.
+      url: https://www.reindex.io/blog/building-a-graphql-server-with-node-js-and-sql/
+    - title: GraphQL at The Financial Times
+      description: Presentation about GraphQL adoption at the Financial Times.
+      url: https://www.slideshare.net/LondonReact/graph-ql
+    - title: From REST to GraphQL
+      description: Comparison of GraphQL's data model with REST APIs.
+      url: https://jacobwgillespie.com/2015-10-09-from-rest-to-graphql
+    - title: "GraphQL: A data query language"
+      description: Original announcement explaining GraphQL's purpose and design.
+      url: https://graphql.org/blog/graphql-a-query-language/
+    - title: Subscriptions in GraphQL and Relay
+      description: Introduction to real-time GraphQL subscriptions with Relay.
+      url: https://graphql.org/blog/subscriptions-in-graphql-and-relay/
+    - title: "Relay 101: Building A Hacker News Client"
+      description: Tutorial for building a Hacker News client with Relay.
+      url: https://medium.com/@clayallsopp/relay-101-building-a-hacker-news-client-bb8b2bdc76e6
+    - title: GraphQL Schema Reference
+      description: Official documentation explaining GraphQL schema definition language and shorthand notation.
+      url: https://graphql.org/learn/schema/
+    - title: The GitHub GraphQL API
+      description: Introduction to the design of GitHub's GraphQL API.
+      url: https://githubengineering.com/the-github-graphql-api/
+    - title: GitHub GraphQL API React Example
+      description: Tutorial for consuming GitHub's GraphQL API from React.
+      url: https://medium.com/@katopz/github-graphql-api-react-example-eace824d7b61
+    - title: Testing a GraphQL Server using Jest
+      description: Guide to testing GraphQL queries and mutations with Jest.
+      url: https://medium.com/entria/testing-a-graphql-server-using-jest-4e00d0e4980e
+    - title: Mock your GraphQL server realistically with faker.js
+      description: Tutorial for generating realistic mock GraphQL data with Faker.
+      url: https://dev.to/yvonnickfrin/mock-your-graphql-server-realistically-with-faker-js-25oo
+    - title: Create an infinite loading list with React and GraphQL
+      description: Tutorial for cursor-based pagination with React and GraphQL.
+      url: https://dev.to/yvonnickfrin/create-an-infinite-loading-list-with-react-and-graphql-19hh
+    - title: REST vs GraphQL
+      description: Comparison of REST and GraphQL API tradeoffs.
+      url: https://www.moesif.com/blog/technical/graphql/REST-vs-GraphQL-APIs-the-good-the-bad-the-ugly/
+    - title: Build a GraphQL API with Siler on top of Swoole
+      description: Tutorial for building a PHP GraphQL API with Siler and Swoole.
+      url: https://openswoole.com/article/Build-a-GraphQL-API-on-top-of-Swoole
+    - title: "Fluent GraphQL clients: how to write queries like a boss"
+      description: Survey of fluent GraphQL client libraries across several languages.
+      url: https://hasura.io/blog/fluent-graphql-clients-how-to-write-queries-like-a-boss/
+    - title: Level up your serverless game with a GraphQL data-as-a-service layer
+      description: Guide to using GraphQL as a data layer for serverless applications.
+      url: https://hasura.io/blog/level-up-your-serverless-game-with-a-graphql-data-as-a-service-layer/
+    - title: A deep-dive into Relay, the friendly & opinionated GraphQL client
+      description: Detailed introduction to Relay's architecture and data-fetching model.
+      url: https://hasura.io/blog/deep-dive-into-relay-graphql-client/
+    - title: Make Your GraphQL API Easier to Adopt Through Components
+      description: Guide to packaging GraphQL schemas and resolvers as reusable components.
+      url: https://hackernoon.com/make-your-graphql-api-easier-to-adopt-through-components-74b022f195c1
+    - title: GraphQL Subscriptions with Apache Kafka in Ballerina
+      description: Tutorial for streaming Kafka messages through Ballerina GraphQL subscriptions.
+      url: https://medium.com/ballerina-techblog/graphql-subscriptions-with-apache-kafka-in-ballerina-b3c296d333cd
+  - title: "Posts - Security"
+    links:
+    - title: 9 GraphQL Security Best Practices
+      description: Practical measures for protecting GraphQL APIs from common attacks.
+      url: https://escape.tech/blog/9-graphql-security-best-practices/
+    - title: Discovering GraphQL Endpoints and SQLi Vulnerabilities
+      description: Walkthrough of GraphQL endpoint discovery and SQL injection testing.
+      url: https://medium.com/@localh0t/discovering-graphql-endpoints-and-sqli-vulnerabilities-5d39f26cea2e
+    - title: Securing GraphQL API
+      description: Overview of common GraphQL security risks and mitigations.
+      url: https://lab.wallarm.com/securing-graphql-api/
+    - title: Security Points to Consider Before Implementing GraphQL
+      description: Security considerations for teams adopting GraphQL.
+      url: https://nordicapis.com/security-points-to-consider-before-implementing-graphql/
+    - title: Authorization Patterns in GraphQL
+      description: Comparison of authorization patterns for GraphQL APIs.
+      url: https://www.osohq.com/post/graphql-authorization
+    - title: "Implementing GraphQL RBAC Authorization: A Practical Guide"
+      description: Guide to implementing role-based access control in GraphQL APIs.
+      url: https://www.permit.io/blog/implementing-graphql-authorization
+    - title: How to implement viewerCanSee in GraphQL
+      description: Guide to exposing field visibility through a GraphQL schema.
+      url: https://medium.com/entria/how-to-implement-viewercansee-in-graphql-78cc48de7464
+    - title: Preventing traversal attacks on your GraphQL API
+      description: Techniques for limiting maliciously deep GraphQL queries.
+      url: https://blog.morethancode.dev/preventing-traversal-attacks-in-your-graphql-api/
+    - title: Authentication and Authorization for GraphQL APIs
+      description: Guide to authentication and authorization patterns for GraphQL APIs.
+      url: https://www.moesif.com/blog/technical/api-design/Steps-to-Building-Authentication-and-Authorization-For-GraphQL-APIs/
+    - title: "Undocumented: keeping parts of your GraphQL schema hidden from introspection"
+      description: Guide to hiding selected schema elements from GraphQL introspection.
+      url: https://www.useanvil.com/blog/engineering/undocumented-directive/
+    - title: How to Test your GraphQL Endpoints
+      description: Overview of common GraphQL vulnerabilities and how to test for them.
+      url: https://escape.tech/blog/8-most-common-graphql-vulnerabilities/

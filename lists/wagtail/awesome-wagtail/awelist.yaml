@@ -1,0 +1,560 @@
+- title: General resources
+  links:
+  - title: Official site
+    description: ""
+    url: https://wagtail.org/
+  - title: Code repository
+    description: ""
+    url: https://github.com/wagtail/wagtail
+  - title: Official demo
+    description: ""
+    url: https://github.com/wagtail/bakerydemo
+  - title: User guide
+    description: ""
+    url: https://guide.wagtail.org/
+  - title: Developer docs
+    description: ""
+    url: https://docs.wagtail.org/
+  - title: Project roadmap
+    description: ""
+    url: https://wagtail.org/roadmap/
+- title: Apps
+  subcategories:
+  - title: Blogging/news
+    links:
+    - title: Wagtail CRX (CodeRed Extensions)
+      description: Wagtail + CodeRed Extensions enabling rapid development of marketing-focused websites.
+      url: https://github.com/coderedcorp/coderedcms
+    - title: Puput
+      description: A Django blog app implemented in Wagtail.
+      url: https://github.com/APSL/puput
+    - title: Commentail
+      description: Self-hosted comments for Wagtail CMS with built-in moderation, email-verified guests, threaded replies and email notifications. No external comments service required.
+      url: https://github.com/hardcodd/Commentail
+  - title: Rich text editor extensions
+    links:
+    - title: Wagtail EditorJS
+      description: "EditorJS Wagtail widget with page, document and image- chooser functionality. Use Wagtail blocks in your richtext."
+      url: https://github.com/Nigel2392/wagtail_editorjs
+    - title: Wagtail Terms
+      description: A Wagtail plugin to add support for glossary terms entity to Draftail.
+      url: https://github.com/smark-1/wagtailterms
+  - title: Widgets
+    links:
+    - title: wagtailgmaps
+      description: Simple Google Maps address formatter for Wagtail fields.
+      url: https://github.com/springload/wagtailgmaps
+    - title: Wagtail-Geo-Widget
+      description: Wagtail-Geo-Widget is the complete map solution for your Wagtail site.
+      url: https://github.com/Frojd/wagtail-geo-widget
+    - title: wagtail-markdown
+      description: Markdown support for Wagtail.
+      url: https://github.com/torchbox/wagtail-markdown
+    - title: wagtail-autocomplete
+      description: An Autocomplete edit handler for selecting Pages, Snippets, and more.
+      url: https://github.com/wagtail/wagtail-autocomplete
+    - title: wagtail-instance-selector
+      description: A widget for Wagtail's admin that allows you to create and select related items.
+      url: https://github.com/ixc/wagtail-instance-selector
+    - title: wagtail-generic-chooser
+      description: A toolkit for custom chooser popups in Wagtail.
+      url: https://github.com/wagtail/wagtail-generic-chooser
+    - title: Wagtail-Color-Panel
+      description: A package that adds new panels for selecting colors, works both on regular page fields and stream field.
+      url: https://github.com/marteinn/wagtail-color-panel
+    - title: wagtail-html-editor
+      description: Enhanced HTML editor block for Wagtail CMS with CodeMirror 6, syntax highlighting, Emmet support, and fullscreen mode.
+      url: https://github.com/kkm-horikawa/wagtail-html-editor
+  - title: StreamField
+    links:
+    - title: wagtail-inventory
+      description: Search Wagtail pages by the StreamField blocks they contain.
+      url: https://github.com/cfpb/wagtail-inventory
+    - title: Wagtail Code Block
+      description: StreamField code blocks for the Wagtail CMS with real-time PrismJS Syntax Highlighting.
+      url: https://github.com/wagtail-nest/wagtailcodeblock
+  - title: Static site generation
+    links:
+    - title: Wagtail-bakery
+      description: A set of helpers for baking your Django Wagtail site out as flat files.
+      url: https://github.com/wagtail-nest/wagtail-bakery
+  - title: Settings management
+    links:
+    - title: Wagtail-Flags
+      description: Feature flags for Wagtail sites.
+      url: https://github.com/cfpb/wagtail-flags
+  - title: E-commerce
+    links:
+    - title: django-salesman
+      description: Headless e-commerce framework for Django and Wagtail.
+      url: https://github.com/dinoperovic/django-salesman
+  - title: SEO and SMO
+    links:
+    - title: wagtail-meta-preview
+      description: Wagtail Meta Preview provides panels for previewing Facebook sharing, Twitter sharing and Google search results in the Wagtail admin.
+      url: https://github.com/Frojd/wagtail-meta-preview
+    - title: Wagtail Yoast
+      description: Wagtail + Yoast.
+      url: https://github.com/Aleksi44/wagtailyoast
+    - title: Wagtail SEO
+      description: Search engine and social media optimization for Wagtail.
+      url: https://github.com/coderedcorp/wagtail-seo
+  - title: Customer experience
+    links:
+    - title: Wagtail Experiments
+      description: A/B testing for Wagtail.
+      url: https://github.com/torchbox/wagtail-experiments
+    - title: Wagtail Personalisation
+      description: Rule-based personalisation for Wagtail CMS.
+      url: https://github.com/wagtail-nest/wagtail-personalisation
+  - title: Security
+    links:
+    - title: wagtail-2fa
+      description: 2 Factor Authentication for Wagtail.
+      url: https://github.com/labd/wagtail-2fa
+  - title: Media
+    links:
+    - title: wagtailmedia
+      description: A Wagtail module for managing video and audio files within the admin.
+      url: https://github.com/torchbox/wagtailmedia
+    - title: Wagtail Transcription
+      description: Provides a field to automatically create transcriptions from YouTube videos.
+      url: https://github.com/j-bodek/wagtail-transcription
+  - title: Translations
+    links:
+    - title: Wagtail Localize
+      description: Translation plugin for Wagtail CMS.
+      url: https://github.com/wagtail/wagtail-localize
+    - title: Wagtail Modeltranslation
+      description: Simple app to patch modeltranslation (https://github.com/deschler/django-modeltranslation) into Wagtail CMS.
+      url: https://github.com/infoportugal/wagtail-modeltranslation
+  - title: Forms
+    links:
+    - title: Wagtail's built in Form Builder
+      description: for general use cases.
+      url: https://docs.wagtail.org/en/stable/reference/contrib/forms/
+    - title: Wagtail ReCaptcha
+      description: A simple recaptcha field for Wagtail Form Pages.
+      url: https://github.com/wagtail-nest/wagtail-django-recaptcha
+    - title: Wagtail Jotform
+      description: A plugin for using jotforms in wagtail.
+      url: https://github.com/torchbox/wagtail-jotform
+    - title: Wagtail Model Forms
+      description: The Wagtail Form Builder functionalities available for your models/snippets.
+      url: https://github.com/vicktornl/wagtail-model-forms
+    - title: Wagtail Formation
+      description: Dynamic forms in wagtail.
+      url: https://github.com/mwesterhof/wagtail_formation
+  - title: Testing
+    links:
+    - title: Wagtail Accessibility
+      description: ✅ Accessibility content checks for Wagtail websites.
+      url: https://github.com/wagtail-nest/wagtail-accessibility
+    - title: Wagtail Factories
+      description: Factory boy classes for wagtail.
+      url: https://github.com/wagtail/wagtail-factories
+  - title: Modeladmin
+    links:
+    - title: wagtail-admin-list-controls
+      description: A UI toolkit that extends Wagtail's admin list views and allows you to build custom filters, buttons, panels and more.
+      url: https://github.com/ixc/wagtail-admin-list-controls
+    - title: Wagtail Rangefilter
+      description: Integrates django-admin-rangefilter into Wagtail's ModelAdmin.
+      url: https://github.com/wunderweiss/wagtail-rangefilter
+    - title: Wagtail-TreeModelAdmin
+      description: An extension for Wagtail's ModelAdmin for a page explorer-like navigation of Django model relationships.
+      url: https://github.com/cfpb/wagtail-treemodeladmin
+  - title: Content Management
+    links:
+    - title: Wagtail Sharing
+      description: Easier sharing of Wagtail drafts.
+      url: https://github.com/cfpb/wagtail-sharing
+    - title: Wagtail Transfer
+      description: Content transfer for Wagtail.
+      url: https://github.com/wagtail/wagtail-transfer
+    - title: Wagtail Content Import
+      description: "A module for importing page content into Wagtail from third-party sources. Docs: ..."
+      url: https://github.com/torchbox/wagtail-content-import
+    - title: Wagtail Headless Preview
+      description: Previews for headless Wagtail setups.
+      url: https://github.com/torchbox/wagtail-headless-preview
+    - title: Wagtail-FEdit
+      description: Frontend editing on your Wagtail site.
+      url: https://github.com/Nigel2392/wagtail_fedit
+  - title: Misc
+    links:
+    - title: wagtailmenus
+      description: An app to help you manage and render menus in your Wagtail projects more effectively.
+      url: https://github.com/wagtail-nest/wagtailmenus
+    - title: Wagtail Gridder
+      description: Wagtail Gridder is a Bootstrap 4 enabled layout for the Wagtail CMS. Grid Items are created within categories, and displayed on a Grid Index Page. The JavaScript libraries Gridder and MixItUp are included.
+      url: https://github.com/wharton/wagtailgridder
+    - title: Wagtail App Pages
+      description: Full MVC support for wagtail pages.
+      url: https://github.com/mwesterhof/wagtail_app_pages
+    - title: Wagtail Cache
+      description: A simple page cache for Wagtail based on the Django cache middleware.
+      url: https://github.com/coderedcorp/wagtail-cache
+    - title: Wagtail Resume
+      description: A Wagtail project made to simplify creation of resumes for developers.
+      url: https://github.com/adinhodovic/wagtail-resume
+    - title: Wagtail Trash
+      description: Instead of deleting pages when pressing delete, pages will get thrown into the "Trash Can".
+      url: https://github.com/Frojd/wagtail-trash
+    - title: wagtail-pdf-view
+      description: PDF rendering views for the Wagtail CMS.
+      url: https://github.com/donhauser/wagtail-pdf
+    - title: Wagtail Grapple
+      description: A Wagtail app that makes building GraphQL endpoints a breeze.
+      url: https://github.com/torchbox/wagtail-grapple
+    - title: wagtail-subscriptions
+      description: A comprehensive subscription management system for Wagtail CMS that provides everything you need to build a SaaS application with subscription billing.
+      url: https://github.com/mojnomiya/wagtail_subscriptions
+- title: Tools
+  subcategories:
+  - title: Templates & Starter Kits
+    links:
+    - title: Pipit
+      description: Pipit is a Wagtail CMS boilerplate which aims to provide an easy and modern developer workflow with a React-rendered frontend.
+      url: https://github.com/Frojd/Wagtail-Pipit
+    - title: cookiecutter-wagtail-package
+      description: A cookiecutter template for building Wagtail add-on packages.
+      url: https://github.com/wagtail/cookiecutter-wagtail-package
+    - title: Wagtail for Platform.sh
+      description: Wagtail template for Platform.sh.
+      url: https://github.com/platformsh-templates/wagtail
+    - title: cookiecutter-wagtail-vix
+      description: a minimal, batteries-included, reusable project skeleton to serve as a starting point for a Wagtail project.
+      url: https://github.com/engineervix/cookiecutter-wagtail-vix
+    - title: Sites Conformes
+      description: Gestionnaire de contenu permettant de créer et gérer un site internet basé sur le Système de design de l'État, accessible et sécurisé. Basé sur Wagtail CMS.
+      url: https://github.com/numerique-gouv/sites-conformes
+  - title: Templates (start command)
+    links:
+    - title: Wagtail News Template
+      description: A Wagtail template for a news site.
+      url: https://github.com/wagtail/news-template
+- title: Resources
+  subcategories:
+  - title: Articles
+    links:
+    - title: Multi-tenancy with Wagtail
+      description: "Multiple part guide on robust multi-tenancy support in Wagtail. - `2023-11-01`."
+      url: https://cynthiakiser.com/blog/2023/11/01/multitenancy-with-wagtail.html
+    - title: "Wagtail Tutorials: Build Blog Step by Step"
+      description: "The tutorials teach you how to create a standard blog from scratch step by step. - `2023-06-21`."
+      url: https://saashammer.com/blog/wagtail-tutorials/
+    - title: How to Create and Manage Menus of Wagtail application
+      description: "`2023-06-15`."
+      url: https://saashammer.com/blog/how-to-create-and-manage-menus-in-wagtail/
+  - title: Presentations
+    links:
+    - title: "AI in Wagtail: responsible innovation for content editors - Wagtail Space 2025"
+      description: "by Sage Abdullah and Tom Usher. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=n2fIFJLSH5E&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=16
+    - title: "Automated Data Loader: Wagtail for Weather Data Integration - Wagtail Space 2025"
+      description: "by Erick Otenyo and Grace Amondi. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=iTxcq__Gcr4&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=9
+    - title: "Bird Meets Bot: Using AI Tools to Make Wagtail Smarter - Wagtail Space 2025"
+      description: "by Alex Tomkins. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=SsjXnpuLnL0&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=25
+    - title: "Building Better Wagtail Sites: Traits of a Good CMS - Wagtail Space 2025"
+      description: "by Michael Trythall. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=n5KHTLS22YE&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=5
+    - title: "Building Flexible Wagtail CMS Experiences for Editors - Wagtail Space 2025"
+      description: "by Annette Lewis and Eric Sherman. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=-azqKJdEivk&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=10
+    - title: "Building a little YouTube on Wagtail - Wagtail Space 2025"
+      description: "by Tom Dyson. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=hLw3FWb2LfQ&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=11
+    - title: "Code that creates content - Wagtail Space 2025"
+      description: "by Alex Morega. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=XkSX195ssjY&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=23
+    - title: "Creating connections between stories and objects using AI - Wagtail Space 2025"
+      description: "by Trish Thomas. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=Wkjm8xdV_6c&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=12
+    - title: "Fact checking with Wagtail - Wagtail Space 2025"
+      description: "by Jon Chittenden and Craig Dawson. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=Spdt-W5XotM&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=21
+    - title: "Implement the French Government Design System in Wagtail - Wagtail Space 2025"
+      description: "by Sylvain Boissel and Lucie Laporte. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=8_CBltGuv0g&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=7
+    - title: "One URL to Rule Them All: Dynamic Landing Pages in Wagtail - Wagtail Space 2025"
+      description: "by Chrissy Wainwright and Doug Harris. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=UOEvu4Lyj8w&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=20
+    - title: "REX: Building a SaaS from Wagtail - Wagtail Space 2025"
+      description: "by Sébastien Corbin. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=3T-ITKTByH4&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=6
+    - title: "Redesigning and refactoring Wagtail components - Wagtail Space 2025"
+      description: "by Mariana. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=8h0fxe7b8s8&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=4
+    - title: "State of Wagtail 2025 - Wagtail Space 2025"
+      description: "by Thibaud Colas. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=9Kduqs6NH7Q&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=2
+    - title: "Sympa newsletters with Wagtail - Wagtail Space 2025"
+      description: "by Agnès Haasser. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=n7bM54MAc24&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=22
+    - title: "The Bogotá Digital Library: A Wagtail Success Story - Wagtail Space 2025"
+      description: "by Juan Aguayo. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=cbANVWkDIs0&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=17
+    - title: "The Impact of A Contribution to Wagtail - Wagtail Space 2025"
+      description: "by Chiemezuo Akujobi. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=sW8k4F1DY18&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=19
+    - title: "Wagtail Nest: Maintaining Community Packages Together - Wagtail Space 2025"
+      description: "by Coen van der Kamp. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=h0kKy4R5kNY&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=8
+    - title: "Wagtail and AI Agentic Coding - Wagtail Space 2025"
+      description: "by Maciej Baron. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=pukU8F3ciEM&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=18
+    - title: "Wagtail in industry: from farming to finance - Wagtail Space 2025"
+      description: "by Vince Salvino. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=DH87OzXzj28&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=3
+    - title: "Where next for Wagtail Search? - Wagtail Space 2025"
+      description: "by Matt Westcott. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=LglWFsqIu3E&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=26
+    - title: "Who's that code snippet? A screen reader guessing game - Wagtail Space 2025"
+      description: "by Laura Wissiak and Pawel Masarczyk. - `2025-11-19`."
+      url: https://www.youtube.com/watch?v=VkPOe_JixTI&list=PLfwZ-fob20cPI9_fnG_ULYIdOS5TKP1IZ&index=24
+    - title: "Lightning Talks June 20 - Wagtail Space US 2024"
+      description: "lightning talks. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=UuE3Y15To8Q&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQ
+    - title: "Lightning Talks June 21 - Wagtail Space US 2024"
+      description: "lightning talks. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=vazMp9jTlEU&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQ
+    - title: "Packages! Packages! Packages! - Wagtail Space US 2024"
+      description: "panel. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=r5ovJPWvxL4&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQ
+    - title: "3D Files with Wagtail - Wagtail Space US 2024"
+      description: "by Dawn Wages and Mira Gibson. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=ccBrb50xRCM&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQ
+    - title: "Accessibility for Complex Components and Interfaces - Wagtail Space US 2024"
+      description: "by Kara Gaulrapp. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=AC1gy9R2Z6c&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQ
+    - title: "Auditing Wagtail Content - Wagtail Space US 2024"
+      description: "by Will Barton & Chuck Sebian-Lander. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=a1O3hKib8Ns&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQB&index=2&pp=i
+    - title: "Improving the Editor Experience through Validation - Wagtail Space US 2024"
+      description: "by Scott Cranfill. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=UVBHciwpgKM&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQ
+    - title: "PudlStack - Building Wagtail Affinity Group Communities That Offer Bot Helpers - Wagtail Space US 2024"
+      description: "by Anthony Garcia. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=SNEeo_ABQ7g&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQB
+    - title: "What Editors Really Want - Wagtail Space US 2024"
+      description: "by Meagen Voss. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=1qF5wC4rCY4&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQ
+    - title: "sditail: Extending Wagtail CMS as a Spatial Data Infrastructure - Wagtail Space US 2024"
+      description: "by César Benjamin. - `2024-07-19`."
+      url: https://www.youtube.com/watch?v=XxdJpYNT4EM&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQ
+    - title: "LLMs and Wagtail - Wagtail Space US 2024"
+      description: "by Emily Topp-Mugglestone. - `2024-07-18`."
+      url: https://www.youtube.com/watch?v=b-luIDn80bc&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQB
+    - title: "One Thousand and One Wagtail Sites - Wagtail Space US 2024"
+      description: "by Vince Salvino. - `2024-07-18`."
+      url: https://www.youtube.com/watch?v=yciVqzSGWTw&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQB
+    - title: "Pleasant Publishing Patterns - Wagtail Space US 2024"
+      description: "by Michael Trythall. - `2024-07-18`."
+      url: https://www.youtube.com/watch?v=ZXGcqY-OeYk&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQB
+    - title: "State of Wagtail - Wagtail Space US 2024"
+      description: "by Tom Dyson. - `2024-07-18`."
+      url: https://www.youtube.com/watch?v=TKLYeKpFbno&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQB
+    - title: "Wagtail, Reactivated - Headless Without the Headache - Wagtail Space US 2024"
+      description: "by Josh Marantz. - `2024-07-18`."
+      url: https://www.youtube.com/watch?v=mQsI8Ji3_LY&list=PLfwZ-fob20cMduvPwjstgycu-Z_1QwJQB
+    - title: "Bringing modern authentication to Wagtail: WebAuthn and Passkeys - Wagtail Space NL 2024"
+      description: "by Storm Heg. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=qJwg2kFtFW4&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=7
+    - title: "Faster Thumbnails for a Faster Web - Wagtail Space NL 2024"
+      description: "by Alex Tomkins. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=0kHhGBxwzeM&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=5
+    - title: "Headless Wagtail Strategies - Wagtail Space NL 2024"
+      description: "by Rémy Sanchez. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=nweVHX5DgWU&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=2
+    - title: "How to abuse Wagtail's StreamFields as much as you want - Wagtail Space NL 2024"
+      description: "by Rémy Sanchez. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=tOBGJ0riDRw&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=8
+    - title: "Multi-lingual websites in Wagtail - Wagtail Space NL 2024"
+      description: "by Paul Stevens. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=5rPvOsVeRhA&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=15
+    - title: "Recovering deleted Django models - Wagtail Space NL 2024"
+      description: "by Jake Howard. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=TB64DtQZeB0&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=13
+    - title: "The State of Wagtail - Wagtail Space NL 2024"
+      description: "by Tom Dyson. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=P9Ftbu5NVUI&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=1
+    - title: "The impossible art of making everyone happy - Wagtail Space NL 2024"
+      description: "by Matthew Westcott. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=v3KEaMTfKg0&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=6
+    - title: "Universal Listings - Wagtail Space NL 2024"
+      description: "by Sage Abdullah. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=aNto27_lfJ4&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=12
+    - title: "Wagging HubSpot's Tail - Wagtail Space NL 2024"
+      description: "by Simon Blanchard and Joost Meijerink. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=VUoOoRxlWrU&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=3
+    - title: "Wagtail AI and Wagtail Vector Index - Wagtail Space NL 2024"
+      description: "by Dan Braghiș. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=jHuhX_SNF1s&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=9
+    - title: "Wagtail Dashboards - Wagtail Space NL 2024"
+      description: "by Judith van Leersum and Emmelien Schiet. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=0msxKe0RoNw&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=14
+    - title: "Wagtail Translate - Wagtail Space NL 2024"
+      description: "by Coen van der Kamp. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=QxnC70Bwj0k&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=10
+    - title: "Wagtail and Caching - Wagtail Space NL 2024"
+      description: "by Jake Howard. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=vBdG2GfAZAo&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=4
+    - title: "You've been caching your content website wrong - Wagtail Space NL 2024"
+      description: "by Rémy Sanchez. - `2024-06-27`."
+      url: https://www.youtube.com/watch?v=bWF06aCjbUM&list=PLEyaio0l1qoGj7XTEuNXT2o3tYpuSmlbP&index=11
+    - title: "Choosers - Wagtail Space NL 2022"
+      description: "by Matthew Westcott. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=nSjVAISLr4M
+    - title: "Digital Nomad - Wagtail Space NL 2022"
+      description: "by Maikel Martens. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=9Evrwzpg-dw
+    - title: "Dockerising wagtail projects in 5 minutes - Wagtail Space NL 2022"
+      description: "by Sævar Öfjörð Magnússon. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=PgkpBMoN4UY
+    - title: "Moving Wagtail pages - Wagtail Space NL 2022"
+      description: "by Viggo de Vries. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=OFqPKffSVWI
+    - title: "The state of Wagtail 2022 - Wagtail Space NL 2022"
+      description: "by Tom Dyson. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=4D49RENHfoM
+    - title: "Things I learned - Wagtail Space NL 2022"
+      description: "by Dan Braghis. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=xG5-s48TZt8
+    - title: "Unobtrusive internationalisation - Wagtail Space NL 2022"
+      description: "by Lars van de Kerkhof. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=_dhScxTdtjA
+    - title: "Wagtail Roadrunner Beep Beep - Wagtail Space NL 2022"
+      description: "by Lars van de Kerkhof. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=ynlFUcutSWQ
+    - title: "Wagtail architecture options, or should I go headless - Wagtail Space NL 2022"
+      description: "by Dan Braghis. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=JMULuz6RzjQ
+    - title: "Wagtail headless and NextJS frontend - Wagtail Space NL 2022"
+      description: "by Lucas Moeskops. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=s8cJhFtjqZA
+    - title: "Wagtail in the News Room - Wagtail Space NL 2022"
+      description: "by Sævar Öfjörð Magnússon & Arnar Tumi Þorsteinsson. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=B85HwmX5uaw
+    - title: "Working with Image Filters - Wagtail Space NL 2022"
+      description: "by Arnar Tumi Þorsteinsson. - `2022-06-30`."
+      url: https://www.youtube.com/watch?v=gCGT51BcTdM
+    - title: "Wagtail Guide - Getting started - Wagtail Space US 2022"
+      description: "by Coen van der Kamp. - `2022-03-31`."
+      url: https://www.youtube.com/watch?v=E3-kFY6jPPY
+    - title: "5 Things I Learned About Wagtail the Hard Way - Wagtail Space US 2022"
+      description: "by Meagen Voss. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=LNqVzLkZkig
+    - title: "A New Approach to Multitenant Wagtail - Wagtail Space US 2022"
+      description: "by Stephanie C. Smith and Addison Hardy. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=WN0L4YNrWes
+    - title: "Adding a GraphQL API to Wagtail - Wagtail Space US 2022"
+      description: "by Patrick Arminio. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=_O5isU354vg
+    - title: "Bringing JSONField into Wagtail Core - Wagtail Space US 2022"
+      description: "by Sage Abdullah. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=XtazMDNdlK8
+    - title: "Designing the new page editor - Wagtail Space US 2022"
+      description: "by Phil Dexter and Ben Enright. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=t2xiPJ91UCE
+    - title: "The Wagtail Ecosystem - Wagtail Space US 2022"
+      description: "by Vince Salvino. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=4Qd43nsxmoc
+    - title: "The Wagtail Marketplace for Games-based Courses - Wagtail Space 2022"
+      description: "by Sarah Toms. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=ueou6CxiR3Y
+    - title: "Tips for Maintaining Wagtail Packages - Wagtail Space US 2022"
+      description: "by Tim Allen. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=Zh608nVBrEw
+    - title: "Wagtail Guide - Wagtail Space US 2022"
+      description: "by Coen van der Kamp. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=W0tL-5V5BWA
+    - title: "Wagtail as a headless CMS for JavaScript frontends - Wagtail Space US 2022"
+      description: "by Tommaso Amici. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=bYRQ492BED0
+    - title: "Wagtail charts and graphs - Wagtail Space US 2022"
+      description: "by Sævar Öfjörð Magnússon & Arnar Tumi Þorsteinsson. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=QK-Vhlpos3Q
+    - title: "Wagtail vs. WordPress - Wagtail Space US 2022"
+      description: "by Kalob Taulien. - `2022-03-30`."
+      url: https://www.youtube.com/watch?v=Vl2g7H3aodw
+  - title: Podcasts
+    links:
+    - title: "Django Chat E9: Wagtail CMS - Tom Dyson"
+      description: "An interview with Tom Dyson on Wagtail, the leading Django-based CMS used by tens of thousands of organizations including Google, NASA, and the British NHS. - `2019-04-24`."
+      url: https://djangochat.com/episodes/wagtail-cms-tom-dyson
+    - title: "Django Chat E84: Dawn Wages"
+      description: "An interview with Dawn Wages, a core Wagtail team member. Discussion about Wagtail, React and Gatsby. - `2021-02-03`."
+      url: https://djangochat.com/episodes/wagtail-react-gatsby-dawn-wages-RaD8k37m
+    - title: "Django Chat E168: Thibaud Colas"
+      description: "An interview with a core team member of Wagtail, discussing the current status of Django, upcoming DSF Board elections, Wagtail roadmap & community opportunities. - `2024-10-16`."
+      url: https://djangochat.com/episodes/thibaud-colas-2025-dsf-board-nominations
+  - title: Showcases
+    links:
+    - title: Made with Wagtail
+      description: "A showcase of sites and apps made with Wagtail CMS. - `2015-04`."
+      url: https://madewithwagtail.org/
+    - title: "Official showcase - Projects made with Wagtail"
+      description: "Curated list of websites and apps that gives you a taste of the very best projects built with Wagtail. - `2024-04`."
+      url: https://wagtail.org/showcase/
+  - title: Package lists
+    links:
+    - title: Wagtail third-party packages
+      description: "Official list based on PyPI data. - `2020-10`."
+      url: https://wagtail.org/packages/
+    - title: "Framework: Wagtail on PyPI"
+      description: "Packages tagged as `Framework: Wagtail`. - `2026-06`."
+      url: https://pypi.org/search/?c=Framework+%3A%3A+Wagtail
+    - title: "GitHub: Wagtail topic"
+      description: "Repositories on GitHub tagged with the `wagtail` topic. - `2026-11`."
+      url: https://github.com/topics/wagtail
+    - title: "Wagtail grid - Django Packages"
+      description: "Wagtail projects and packages on Django Packages. - `2017-10`."
+      url: https://djangopackages.org/grids/g/wagtail-cms/
+- title: Documentation for editors
+  links:
+  - title: "Mozilla Foundation: How Do I Wagtail?"
+    description: Mozilla's editor facing guide for how to use Wagtail's admin interface.
+    url: https://www.mozillafoundation.org/en/docs/how-do-i-wagtail/
+  - title: CCA Wagtail Editor Portal
+    description: User facing documentation for Wagtail by California College of the Arts
+    url: https://portal.cca.edu/help/wagtail-documentation/
+  - title: Caltech Wagtail Editor Portal
+    description: User facing documentation for Wagtail by Caltech
+    url: https://sites.caltech.edu/
+- title: Community
+  links:
+  - title: Wagtail Space
+    description: Wagtail training sessions, Wagtail (lightning) talks and a Wagtail sprint. From March 13th until 15th 2019, Wagtail Space takes place in Arnhem, The Netherlands.
+    url: https://www.wagtail.space/
+- title: Open-source sites
+  links:
+  - title: Torchbox.com on Wagtail
+    description: Torchbox digital agency website.
+    url: https://github.com/torchbox/torchbox.com
+  - title: Federal Election Commission
+    description: The content management system (CMS) for the new Federal Election Commission website.
+    url: https://github.com/fecgov/fec-cms
+  - title: Bow Valley SPCA Website
+    description: Wagtail/Django based website of the Bow Valley SPCA.
+    url: https://github.com/nfletton/bvspca
+  - title: SecureDrop
+    description: Code for the SecureDrop project website.
+    url: https://github.com/freedomofpress/securedrop.org
+  - title: consumerfinance.gov
+    description: Django project protecting American consumers.
+    url: https://github.com/cfpb/consumerfinance.gov
+  - title: Western Friend website
+    description: A website for Western Friend (westernfriend.org), a Quaker publication that provides resources and support for Quaker communities and individuals seeking to live out their faith in the world. Western Friend is part of the Religious Society of Friends.
+    url: https://github.com/WesternFriend/westernfriend.org
+  - title: Outreachy website
+    description: Code for the Outreachy website, based on Python, Django, and Bootstrap.
+    url: https://github.com/outreachy/website
+  - title: Wagtail user guide
+    description: A website to teach Wagtail CMS to content editors, moderators and administrators.
+    url: https://github.com/wagtail/guide
+  - title: Penticon Public Library
+    description: This is an example public library website using wagtail CMS.
+    url: https://github.com/danlerche/public-library-wagtailCMS

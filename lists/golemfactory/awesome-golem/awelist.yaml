@@ -1,0 +1,349 @@
+- title: Golem
+  links:
+  - title: Golem Network Platform
+    description: Learn the Golem platform on the official Golem Network website.
+    url: https://www.golem.network/platform
+  - title: Golem Network Discord
+    description: Join the Golem Network community on Discord and chat directly with the team.
+    url: https://chat.golem.network/
+  - title: Reddit
+    description: Golem Network discussion on the Reddit platform.
+    url: https://reddit.com/r/GolemProject
+  - title: Twitter
+    description: The Golem Project Twitter.
+    url: https://twitter.com/golemproject
+  - title: Blog
+    description: The official blog where you can find the most reliable information on announcements, summaries and updates.
+    url: http://blog.golemproject.net/
+- title: Network Statistics
+  links:
+  - title: Golem Network Stats
+    description: Statistics tracking tasks and provider resource utilization in the Golem Network.
+    url: https://stats.golem.network
+  - title: Golem Stats backend
+    description: Backend of the Golem Network Statistics page including API endpoint URLs.
+    url: https://github.com/cryptobench/golem-stats-backend
+  - title: Stats API Documentation
+    description: API endpoints that the Golem Network Stats page uses to display its data.
+    url: https://docs.stats.golem.network/
+- title: Developer and Requestor Resources
+  links:
+  - title: Golem Docs
+    description: A manual for Golem (both for Requestors and Providers).
+    url: https://docs.golem.network/
+  - title: Python API Reference
+    description: Yapapi API Reference.
+    url: https://yapapi.readthedocs.io/
+  - title: Releases List
+    description: GitHub releases of Yagna.
+    url: https://github.com/golemfactory/yagna/releases
+  - title: JS Requestor Quickstart
+    description: Get started quickly and create your first tasks/request on Golem.
+    url: https://docs.golem.network/docs/quickstarts/js-quickstart
+  - title: Yagna tag on Stack Overflow
+    description: Use the Yagna tag if you have an interesting question you'd like answered.
+    url: https://stackoverflow.com/questions/tagged/yagna
+- title: Provider Resources
+  links:
+  - title: Provider Tutorial
+    description: Get started as a Provider on Golem Network using the handbook.
+    url: https://docs.golem.network/docs/providers/provider-installation
+  - title: Yagna-binaries for aarch64
+    description: Build for 64 bit arm architecture to be able to run as a provider on a system such as a Raspberry Pi.
+    url: https://github.com/MarijnStevens/yagna-binaries
+  - title: Automatically update provider node prices
+    description: Script that checks the median of the prices on stats.golem.network and updates all 3 values on the provider node related to price.
+    url: https://gist.github.com/sv3t0sl4v/28f896752edc9e20347ffc6d8cefe74c
+  - title: Golem Price Updater
+    description: Automatically adjust the price for your Golem node based on the current price of GLM.
+    url: https://github.com/jedbrooke/golem-price-updater
+  subcategories:
+  - title: Monitoring
+    links:
+    - title: Golem Provider dashboard
+      description: ReactJS dashboard made to quickly gather status from your provider nodes without having to SSH into them.
+      url: https://github.com/vciancio/golem-dashboard
+    - title: Golem Provider dashboard backend / GolemBar
+      description: Flask backend that collects the data from the provider that's then used with the dashboard project above.
+      url: https://github.com/vciancio/golem-node-server
+  - title: Provisioning
+    links:
+    - title: Ansible ya_provider
+      description: Ansible role that deploys a Golem provider automatically with minimal configuration required.
+      url: https://galaxy.ansible.com/golemfactory/ya_provider
+    - title: Golem Provider Terraform
+      description: Terraform script to automatically deploy a Golem Provider on a cloud provider and setup monitoring using prometheus.
+      url: https://github.com/nemani/golem-provider-terraform
+    - title: Automatic Golem
+      description: Setup a Golem Provider with simple instructions and logs guiding you through the process.
+      url: https://github.com/r34x/Automatic-Golem
+    - title: Golem Provider Node
+      description: Docker version of a node to help you get started running as a provider in a Docker container quick.
+      url: https://github.com/alexandre-abrioux/golem-node
+    - title: Golem Provider node
+      description: Fork of Alxexandre-abrioux project above that allows to dynamically generate config files from ENV variables and specify how many replicas you'd like to spawn.
+      url: https://github.com/blue-notes-robot/golem-node
+- title: Learning Resources
+  subcategories:
+  - title: Presentations and Workshop Material
+    links:
+    - title: "Golem: Distributed parallel computing with JavaScript"
+      description: Presentation from Grzegorz Godlewski on Distributed Parallel Computing with JavaScript, based on Golem Network (meet.js Summit 2023).
+      url: https://www.youtube.com/watch?v=2iUhqOJUsoI
+    - title: "Golem: Architecture, SDKs and tips with Jakub Mazurek at 0xHack"
+      description: Live workshop diving into how any developer with Python or JS coding experience can start build applications running on Golem.
+      url: https://youtu.be/1UoZWC9XI2g
+  - title: Unraveling Golem's The Next Milestone Blog Series
+    links:
+    - title: Unraveling Golem's The Next Milestone
+      description: Introduction to the Yagna implementation of Golem.
+      url: https://blog.golemproject.net/next-milestone
+    - title: Unraveling Golem's The Next Milestone, Part II
+      description: Fundamental architectural concepts which constitute the foundations of the new implemenation of Golem, Yagna.
+      url: https://blog.golemproject.net/next-milestone-part-ii/
+    - title: Unraveling Golem's The Next Milestone, Part III
+      description: The elements of Golem's reference architecture, and illustrates how they interact to form a working ecosystem, being the Golem Network.
+      url: https://blog.golemproject.net/next-milestone-part-iii/
+  - title: GitHub Digest Blog Series
+    links:
+    - title: "Golem GitHub Digest #1"
+      description: Understanding the Golem Repositories.
+      url: https://blog.golemproject.net/golem-github-digest-1/
+    - title: "Golem GitHub Digest #2"
+      description: Diving into the Golem Repositories.
+      url: https://blog.golemproject.net/golem-github-digest-2/
+    - title: "Golem GitHub Digest #3"
+      description: Diving into Pull Requests of the Golem repositories.
+      url: https://blog.golemproject.net/golem-github-digest-3/
+    - title: "Golem GitHub Digest #4"
+      description: Diving into latest releases in the Golem repositories.
+      url: https://blog.golemproject.net/golem-github-digest-4/
+    - title: "Golem GitHub Digest #5"
+      description: Diving into the Golem alpha testnet.
+      url: https://blog.golemproject.net/golem-github-digest-5/
+    - title: "Golem GitHub Digest #6"
+      description: SGX proof-of-concept for Golem.
+      url: https://blog.golemproject.net/golem-github-digest-6/
+    - title: "Golem GitHub Digest #7"
+      description: Decentralization of the Golem marketplace.
+      url: https://blog.golemproject.net/golem-github-digest-7/
+    - title: "Golem GitHub Digest #8"
+      description: Awesome Golem and next steps to Alpha 3.
+      url: https://blog.golemproject.net/golem-github-digest-8/
+    - title: "Golem GitHub Digest #9"
+      description: AMD provider support, network metrics and improved proposal handling.
+      url: https://blog.golemproject.net/golem-github-digest-9/
+    - title: "Golem GitHub Digest #10"
+      description: Improvements from community feedback.
+      url: https://blog.golemproject.net/golem-github-digest-10/
+    - title: "Golem GitHub Digest #11"
+      description: Easy log collection.
+      url: https://blog.golemproject.net/golem-github-digest-11/
+    - title: "Golem GitHub Digest #12"
+      description: We are on MAINNET and gathering feedback.
+      url: https://blog.golemproject.net/golem-github-digest-12/
+    - title: "Golem GitHub Digest #13"
+      description: Progressing faster with the help of the Golem community.
+      url: https://blog.golemproject.net/golem-github-digest-13/
+    - title: "Golem GitHub Digest #14"
+      description: Towards the next major release.
+      url: https://blog.golemproject.net/golem-github-digest-14/
+    - title: "Golem GitHub Digest #15"
+      description: Awesome, Goth improvements and towards Beta 3.
+      url: https://blog.golemproject.net/golem-github-digest-15/
+    - title: "Golem GitHub Digest #16"
+      description: VPN, ARM binaries for requestors, and custom usage counters.
+      url: https://blog.golemproject.net/golem-github-digest-16/
+- title: Archive
+  subcategories:
+  - title: Apps
+    links:
+    - title: Chess On Golem
+      description: Hosted Chess app to play against the providers of the network utilizing the Stockfish open source Chess engine.
+      url: https://chessongolem.app/
+    - title: Go le' Machin
+      description: Web based bulk image editor that allows users to upload multiple images and apply bulk actions to them.
+      url: https://github.com/DEUTSCHKLUB/go-le-m
+    subcategories:
+    - title: Docker
+      links:
+      - title: Golem Requestor Node
+        description: Dockerized requestor environment. Pass in the py script, it sets up the daemon and runs it.
+        url: https://github.com/DerekJarvis/general-golem
+    - title: Testing
+      links:
+      - title: Golem Test Harness (Goth)
+        description: Tool with the purpose of speeding up your development process and making it more enjoyable for application creators.
+        url: https://github.com/golemfactory/goth
+      - title: Golem-afl
+        description: An experimental test-fuzzing framework. Assists in finding security holes.
+        url: https://github.com/sladecek/golem-afl
+      - title: Golem Cargo Test
+        description: An adaptive distributed test executor for Rust projects.
+        url: https://github.com/sladecek/golem_cargo_test
+      - title: Golem CI
+        description: Decentralized task pipeline.
+        url: https://github.com/hhio618/golem-ci
+      - title: Golem SLATE
+        description: Open source repository for Golem SLATE described in the above Apps section.
+        url: https://github.com/deutschklub/golem-slate
+      - title: ThorgPress
+        description: A tool to benchmark providers and unveil their true capabilities beyond what can be seen through the marketplace.
+        url: https://github.com/figurestudios/thorgpress
+    - title: VPN
+      links:
+      - title: Yagna httpx client
+        description: VPN usage on Yagna demonstrating communication with a provider-based HTTP server the way you communicate with any other HTTP server.
+        url: https://github.com/golemfactory/ya-httpx-client/tree/johny-b/vpn
+      - title: Golem Provider with network access
+        description: A requstor that acts as a http proxy for running providers, allowing them to access the wider internet.
+        url: https://github.com/jedbrooke/golem-network-requestor
+    - title: Games
+      links:
+      - title: Golem Sudoku
+        description: Game of Sudoku with size variants.
+        url: https://github.com/Dodecane/golem-sudoku
+      - title: HSOG-requester
+        description: Helps the HearthStone community in the design and building of decks by running a large number of simulated games.
+        url: https://github.com/ChrisHelmsC/hsog-requestor
+      - title: ChessOnGolem
+        description: Open source repository for Chess described in first Apps section. Includes React frontend for the 2 AI's playing against each other through the Golem backend.
+        url: https://github.com/broadcastmonkey/ChessOnGolem
+      - title: Golem Fleet Battle Simulator
+        description: System for calculating the results of a battle between two opposing starship fleets. Used in the iOS game Rock Paper Frigate to determine the result of PvP fleet battles.
+        url: https://github.com/UnfortuN8/Golem-Fleet-Battle-Simulator
+    - title: CLI Tools
+      links:
+      - title: Golem Completion Engine
+        description: Enhanced bash completion engine that extends built-in completions by providing contextual help for golemsp and yagna.
+        url: https://github.com/krunch3r76/gc__enhanced_completion
+      - title: Golocity
+        description: Build and deploy your dockerized applications on the Golem Network in just two commands.
+        url: https://github.com/davidstyers/golocity
+      - title: gc__push_image
+        description: A CLI tool that publishes the GVMI image to Skynet, making users able to change the image_url without self-hosting/giving up control.
+        url: https://github.com/figurestudios/gc__push_image
+    - title: Video Transcoding and Editing
+      links:
+      - title: Golem Network Video Transcoder
+        description: Sample app to transcode videos. Select your transcoding profile and then upload your videos.
+        url: https://github.com/Doc-Saintly/golem-video
+      - title: Golem Transcoding requestor
+        description: React + Spring based webapp accepting video files as input and transcoding these files into different formats.
+        url: https://github.com/Edhendil/golem-transcoding
+      - title: Golem Auto Editor
+        description: Run Auto-Editor to automatically perform some video editing functions, offload the video processing to Golem.
+        url: https://github.com/jedbrooke/golem-auto-editor
+    - title: Data Analysis
+      links:
+      - title: Coacervate
+        description: Coacervate is a free and open-source public good that lets you easily run genomic analyses on an extremely low-cost global supercomputer; democratizing access to the knowledge and infrastructure required to carry out groundbreaking research.
+        url: https://github.com/pryce-turner/coacervate/
+      - title: Flan
+        description: Tool for entrepreneurs that provide customized analysis of millions of worldwide trade value records giving them a bold guideline about what sectors they would need to take more attention to.
+        url: https://github.com/nestorbonilla/flan
+      - title: Golem Lorenz-attractor
+        description: A system of three coupled, first-order, nonlinear differential equations which describe the trajectory of a particle through time.
+        url: https://github.com/hhio618/golem-lorenz-attractor
+      - title: Golem Geomandel
+        description: Python script for generating sequences of Mandelbrot images centered on a single point and with zoom increasing in each image.
+        url: https://github.com/Edhendil/golem-geomandel
+      - title: Golem COVID
+        description: Creates images of new deaths per million related to COVID. After all images generated, it will gather them and create a gif.
+        url: https://github.com/iRhonin/golem-covid
+      - title: Golem Parallel Matplotlib
+        description: Various statistical analyses are performed on circadian rhythm measurements in human test subjects.
+        url: https://github.com/CoeJoder/golem-parallel-matplotlib
+      - title: Full-Text Search Engine
+        description: A search engine service that goes through text files.
+        url: https://github.com/niklr/golem-fulltext-search
+    - title: Data Simulation
+      links:
+      - title: cadCAD Golem
+        description: Package wrapper for cadCAD to dispatch the simulation workload to multiple Golem nodes. Supports Jupyter Notebook.
+        url: https://github.com/rogervs/cadcadgolem
+      - title: Golem Array
+        description: Antenna array design and simulation.
+        url: https://github.com/johngrantuk/golem-array
+      - title: Limit visualization
+        description: Plots graphs with various limits. Supports discontinous graphs.
+        url: https://github.com/vporton/limit-visualization
+      - title: GolemGraphWavePair
+        description: Generates graph frames, then combine them into an animation.
+        url: https://github.com/smiley1983/golemGraphWavePair
+      - title: Golemized strong-gravitational-lense
+        description: Simple distributed computing hack that simulates a physical phenomena called gravitional lensing.
+        url: https://github.com/rezahsnz/golemized-strong-gravitational-lense
+    - title: Data Optimization
+      links:
+      - title: Golem or-tools
+        description: Uses the or-tools Constraint Programming library to solve problems.
+        url: https://github.com/Doc-Saintly/golem-ortools
+      - title: No more COFUD
+        description: Calculates how to fit the most people into a space while keeping 2 meters distance between each other.
+        url: https://github.com/DEUTSCHKLUB/no-more-COFUD
+      - title: Mutta Puffs
+        description: Sports league scheduler that solves the Travelling Tournament Problem for a given set of teams using Population-based Simulated Annealing.
+        url: https://github.com/DeveloperInProgress/Mutta-Puffs
+    - title: Machine Learning
+      links:
+      - title: DeML-Golem
+        description: Decentralised Machine Learning using Federated Learning to combine the sub-step models, it trains on different provider nodes into a full fleged model.
+        url: https://github.com/anshuman73/DeML-Golem
+      - title: Golem Image Classifier
+        description: Train and classify images through an active service.
+        url: https://github.com/ControlCplusControlV/Golem-Image-Classifier
+    - title: Deep Learning
+      links:
+      - title: Mlg
+        description: CNN predict services, a deep learning application that distributes popular CNNs pre-trained with ImageNet datasets.
+        url: https://github.com/rezahsnz/mlg
+      - title: Deepart Golem
+        description: Makes art using distributed computing by running a tensorflow app, uploading your content and style picture.
+        url: https://github.com/echinocacti/deepart_golem
+    - title: RNG
+      links:
+      - title: Gandom
+        description: Extract random streams from providers. Supports two PRNGs, one based on Chaos machines and the other that makes use of Sodium.
+        url: https://github.com/rezahsnz/gandom
+      - title: Entropythief
+        description: Get random entropy at a steal of a rate from multiple providers utilizing the linux entropy source or Intel's RDRAND cpu instruction (inspired by Gandom).
+        url: https://github.com/krunch3r76/entropythief
+    - title: Password Recovery
+      links:
+      - title: Golem-JTR
+        description: Run John The Ripper to recover a password.
+        url: https://github.com/hhio618/golem-jtr
+      - title: Yacat
+        description: Hashcat password-recovery step-by-step.
+        url: https://docs.golem.network/docs/creators/python/tutorials/task-example-2-hashcat
+    - title: DeFi
+      links:
+      - title: Golem Staking Pool incentivize system for GLM holders
+        description: A smart contract in order to provide the opportunity of yield farming for GLM token holders.
+        url: https://github.com/masaun/GLM-stake-pool
+      - title: Magic-doll
+        description: Sumer is a DeFi application that people may delegate their Splinterland card to earn passive income. Its core is `Kyle`, a Golem app that does all the computation to pick the best team to play for each match.
+        url: https://github.com/bakaoh/magic-doll
+    - title: User Interfaces
+      links:
+      - title: Golem UI
+        description: Electron user interface for Yagna.
+        url: https://github.com/shri4net/golem-hackathon-2020
+    - title: Miscellaneous
+      links:
+      - title: Gc__ListOffers
+        description: List offers by providers on the Golem Network with a GUI.
+        url: https://github.com/krunch3r76/gc__listoffers
+      - title: gvm-vim
+        description: Golemized docker image for compiling the VIM editor.
+        url: https://github.com/canokaue/gvm-vim
+      - title: Golem Image Sharpening
+        description: A tool to sharpen images.
+        url: https://github.com/visualNext/golem
+      - title: Filterms
+        description: Market-strategy for whitelisting or blacklisting as a Golem requestor (yapapi).
+        url: https://github.com/krunch3r76/filterms
+      - title: golem-bulk-image-handler
+        description: Takes an input image and processes it in many different ways using the Pillow library.
+        url: https://github.com/figurestudios/golem-bulk-image-handler

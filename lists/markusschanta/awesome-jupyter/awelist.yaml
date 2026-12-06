@@ -1,0 +1,671 @@
+- title: Runtimes/Frontends
+  links:
+  - title: Beaker
+    description: Development environment with seamless data transmission from one language to another.
+    url: http://beakerx.com/
+  - title: docker-stacks
+    description: Hierarchical stacks of ready-to-run Jupyter applications in Docker.
+    url: https://github.com/jupyter/docker-stacks
+  - title: Guild AI
+    description: Execute notebooks as experiments to capture and compare results over time.
+    url: https://my.guild.ai/docs/jupyter-notebook-experiments/
+  - title: Hydrogen
+    description: Run code inline in Atom using Jupyter kernels.
+    url: https://github.com/nteract/hydrogen
+  - title: Jupyter Notebook
+    description: Main Jupyter notebook runtime.
+    url: https://github.com/jupyter/notebook
+  - title: JupyterHub
+    description: Multi-user server for Jupyter.
+    url: https://github.com/jupyterhub/jupyterhub
+  - title: JupyterLab
+    description: JupyterLab is the next generation user interface for Jupyter.
+    url: https://github.com/jupyterlab/jupyterlab
+  - title: JupyterLab Desktop
+    description: A desktop application for JupyterLab, based on Electron.
+    url: https://github.com/jupyterlab/jupyterlab-desktop
+  - title: JupyterLite
+    description: Jupyter distribution that runs entirely in the browser.
+    url: https://github.com/jupyterlite/jupyterlite
+  - title: JupyterWith
+    description: Nix-based framework for the definition of declarative and reproducible Jupyter environments.
+    url: https://github.com/tweag/jupyterWith
+  - title: kaggle/docker-python
+    description: Kaggle Python Docker image that includes datasets and packages.
+    url: https://github.com/kaggle/docker-python
+  - title: ML Workspace
+    description: Docker image that includes Jupyter(Lab) and various packages for data science/machine learning.
+    url: https://github.com/ml-tooling/ml-workspace
+  - title: nteract
+    description: Native desktop notebook frontend. <!--lint disable double-link-->
+    url: https://github.com/nteract/nteract
+  - title: OpenFiles
+    description: Desktop file workspace for editing/running local Jupyter notebooks and 350+ other file formats.
+    url: https://openfiles.pansysoft.app/
+  - title: Panel
+    description: Notebooks as static files or interactive and standalone server-/client-side (via pyodide) apps.
+    url: https://github.com/holoviz/panel
+  - title: PaneLite
+    description: A distribution of [JupyterLite](https://jupyterlite.readthedocs.io/en/latest/) that works with [Panel](https://panel.holoviz.org) and the [HoloViz](https://holoviz.org) ecosystem. <!--lint enable double-link-->
+    url: https://panelite.holoviz.org
+  - title: Stencila
+    description: Native desktop notebook frontend.
+    url: https://github.com/stencila/stencila
+  - title: Visual Studio Code
+    description: Native desktop notebook frontend.
+    url: https://code.visualstudio.com/docs/python/jupyter-support
+  - title: voila
+    description: Notebooks as interactive standalone web applications.
+    url: https://github.com/voila-dashboards/voila
+- title: Collaboration/Education
+  links:
+  - title: callgraph
+    description: Magic to display a function call graph.
+    url: https://github.com/osteele/callgraph
+  - title: IllumiDesk
+    description: Docker-based JupyterHub + LTI + nbgrader distribution for education.
+    url: https://github.com/IllumiDesk/illumidesk
+  - title: ipygame
+    description: A pygame-compatible reimplementation for Jupyter notebooks.
+    url: https://github.com/Kamuyin/ipygame
+  - title: IPythonBlocks
+    description: Practice Python with colored grids in Jupyter.
+    url: https://github.com/jiffyclub/ipythonblocks
+  - title: jupyter-drive
+    description: Google Drive for Jupyter.
+    url: https://github.com/jupyter/jupyter-drive
+  - title: jupyter-edx-grader-xblock
+    description: Auto-grade a student assignment created as a Jupyter notebook and write the score in the Open edX gradebook.
+    url: https://github.com/ibleducation/jupyter-edx-grader-xblock
+  - title: jupyter-viewer-xblock
+    description: Fetch and display part of, or an entire Jupyter Notebook in an Open edX XBlock.
+    url: https://github.com/ibleducation/jupyter-viewer-xblock
+  - title: jupyterquiz
+    description: An interactive quiz generator for Jupyter notebooks and Jupyter Book.
+    url: https://github.com/jmshea/jupyterquiz
+  - title: LTI Launch JupyterHub Authenticator
+    description: Authentication via Edx.
+    url: https://github.com/jupyterhub/ltiauthenticator
+  - title: nbautoeval
+    description: Create auto-evaluated exercises.
+    url: https://github.com/parmentelat/nbautoeval
+  - title: nbgitpuller
+    description: Sync a Git repository one-way to a local path.
+    url: https://github.com/jupyterhub/nbgitpuller
+  - title: nbgrader
+    description: Assigning and grading of Jupyter notebooks.
+    url: https://github.com/jupyter/nbgrader
+  - title: nbtutor
+    description: Visualize Python code execution (line-by-line).
+    url: https://github.com/lgpage/nbtutor
+- title: Visualization
+  links:
+  - title: Altair
+    description: Declarative visualization library for Python, based on [Vega](http://vega.github.io/vega) and [Vega-Lite](https://github.com/vega/vega-lite).
+    url: https://github.com/altair-viz/altair
+  - title: anywidget
+    description: A Python library that simplifies creating and publishing custom Jupyter widgets.
+    url: https://anywidget.dev
+  - title: Bokeh
+    description: Interactive visualization library that targets modern web browsers for presentation.
+    url: https://bokeh.pydata.org/en/latest/
+  - title: bqplot
+    description: Grammar of Graphics-based interactive plotting framework for Jupyter.
+    url: https://github.com/bloomberg/bqplot
+  - title: Evidently
+    description: Interactive reports to analyze machine learning models during validation or production monitoring.
+    url: https://github.com/evidentlyai/evidently
+  - title: FlexViz
+    description: Interactive cross-filter dashboards for datasets that are too large for the browser.
+    url: https://github.com/flex-analytics/flexviz
+  - title: hvplot
+    description: A familiar and high-level API for data exploration and visualization in Jupyter.
+    url: https://hvplot.holoviz.org/
+  - title: ipychart
+    description: Interactive Chart.js plots in Jupyter.
+    url: https://github.com/nicohlr/ipychart
+  - title: ipycytoscape
+    description: Widget for interactive graph visualization in Jupyter using cytoscape.js. <!--lint disable double-link-->
+    url: https://github.com/cytoscape/ipycytoscape
+  - title: ipydagred3
+    description: "[ipywidgets](https://github.com/jupyter-widgets/ipywidgets) library for drawing directed acyclic graphs in jupyterlab using dagre-d3. <!--lint enable double-link-->"
+    url: https://github.com/timkpaine/ipydagred3
+  - title: ipyleaflet
+    description: Interactive visualization library for Leaflet.js maps in Jupyter notebooks.
+    url: https://github.com/jupyter-widgets/ipyleaflet
+  - title: IPySigma
+    description: Prototype network visualization frontend for Jupyter notebooks.
+    url: https://github.com/bsnacks000/IPySigma-Demo
+  - title: ipytree
+    description: Tree UI element for Jupyter.
+    url: https://github.com/QuantStack/ipytree/
+  - title: ipyvizzu
+    description: Animated data storytelling tool.
+    url: https://github.com/vizzuhq/ipyvizzu
+  - title: ipyvolume
+    description: 3D plotting for Python in Jupyter based on widgets and WebGL.
+    url: https://github.com/maartenbreddels/ipyvolume
+  - title: ipywebrtc
+    description: Video/Audio streaming in Jupyter. <!--lint disable double-link-->
+    url: https://github.com/maartenbreddels/ipywebrtc
+  - title: ipywidgets
+    description: UI widgets for Jupyter. <!--lint enable double-link-->
+    url: https://github.com/jupyter-widgets/ipywidgets
+  - title: itk-jupyter-widgets
+    description: Interactive widgets to visualize images in 2D and 3D.
+    url: https://github.com/InsightSoftwareConsortium/itk-jupyter-widgets
+  - title: jp_doodle
+    description: Infrastructure for building special purpose interactive diagrams in 2D and 3D.
+    url: https://github.com/AaronWatters/jp_doodle
+  - title: jupyter-gmaps
+    description: Interactive visualization library for Google Maps in Jupyter notebooks.
+    url: https://github.com/pbugnion/gmaps
+  - title: jupyter-manim
+    description: Display [manim](https://github.com/3b1b/manim) (Mathematical Animation Engine) videos or GIFs in Jupyter notebooks.
+    url: https://github.com/krassowski/jupyter-manim
+  - title: K3D-jupyter
+    description: "WebGL 3D plotting: meshes, isosurfaces, volumes, voxels and point clouds from NumPy arrays."
+    url: https://github.com/K3D-tools/K3D-jupyter
+  - title: lux
+    description: Recommends a set of visualizations whenever a dataframe is printed in a notebook.
+    url: https://github.com/lux-org/lux
+  - title: mpld3
+    description: Combining Matplotlib and D3js for interactive data visualizations.
+    url: http://mpld3.github.io
+  - title: pd-replicator
+    description: Copy a Pandas DataFrame to the clipboard with one click.
+    url: https://github.com/scwilkinson/pd-replicator
+  - title: Perspective
+    description: Data visualization and analytics component, especially for large/streaming datasets.
+    url: https://github.com/finos/perspective
+  - title: pyecharts
+    description: Python interface for the [ECharts](https://github.com/apache/incubator-echarts) visualization library.
+    url: https://github.com/pyecharts/pyecharts
+  - title: pythreejs
+    description: Python / ThreeJS bridge utilizing the Jupyter widget infrastructure.
+    url: https://github.com/jovyan/pythreejs
+  - title: torchvista
+    description: Interactive tool to visualize the forward pass of PyTorch models as a graph in notebooks.
+    url: https://github.com/sachinhosmani/torchvista
+  - title: tqdm
+    description: Fast, extensible progress bar for loops and iterables.
+    url: https://github.com/tqdm/tqdm
+  - title: tributary
+    description: Python data streams with Jupyter support.
+    url: https://github.com/timkpaine/tributary
+  - title: xleaflet
+    description: C++ Backend for ipyleaflet.
+    url: https://github.com/QuantStack/xleaflet
+  - title: xwebrtc
+    description: C++ Backend for ipywebrtc.
+    url: https://github.com/QuantStack/xwebrtc
+  - title: xwidgets
+    description: C++ Backend for ipywidgets.
+    url: https://github.com/QuantStack/xwidgets
+- title: Tables
+  links:
+  - title: buckaroo
+    description: GUI Data Wrangling tool for Jupyter and pandas.
+    url: https://github.com/buckaroo-data/buckaroo
+  - title: ipyaggrid
+    description: The power of ag-Grid in Jupyter.
+    url: https://github.com/widgetti/ipyaggrid
+  - title: ipydatagrid
+    description: Fast datagrid widget for Jupyter.
+    url: https://github.com/bloomberg/ipydatagrid
+  - title: ipyregulartable
+    description: High performance, editable, stylable datagrids in Jupyter.
+    url: https://github.com/jpmorganchase/ipyregulartable
+  - title: ipysheet
+    description: Interactive spreadsheets in Jupyter.
+    url: https://github.com/QuantStack/ipysheet/
+  - title: ITables
+    description: Pandas and Polars DataFrames rendered as interactive [datatables-net](https://datatables.net/) tables.
+    url: https://github.com/mwouts/itables
+  - title: Qgrid
+    description: Interactive grid for sorting, filtering, and editing DataFrames in Jupyter.
+    url: https://github.com/quantopian/qgrid
+- title: Rendering/Publishing/Conversion
+  links:
+  - title: Binder
+    description: Turn a GitHub repo into a collection of interactive notebooks.
+    url: http://mybinder.org
+  - title: Bookbook
+    description: Bookbook converts a set of notebooks in a directory to HTML or PDF, preserving cross references within and between notebooks.
+    url: https://github.com/takluyver/bookbook
+  - title: ContainDS Dashboards
+    description: JupyterHub extension to host authenticated scripts or notebooks in any framework (Voilà, Streamlit, Plotly Dash etc).
+    url: https://github.com/ideonate/cdsdashboards
+  - title: Ganimede
+    description: Store, version, edit and execute notebooks in sandboxes and integrate them directly via REST interfaces.
+    url: https://github.com/manugraj/ganimede
+  - title: ipynbtopdf
+    description: Browser-only Jupyter notebook to PDF converter; no upload or LaTeX toolchain.
+    url: https://ipynbtopdf.xyz/
+  - title: Jupyter Book
+    description: Build publication-quality books and documents from computational material.
+    url: https://github.com/executablebooks/jupyter-book
+  - title: jupyterlab_nbconvert_nocode
+    description: NBConvert exporters for PDF/HTML export without code cells.
+    url: https://github.com/timkpaine/jupyterlab_nbconvert_nocode
+  - title: Jupytext
+    description: Convert and synchronize notebooks with text formats (e.g. Python or Markdown files) that work well under version control.
+    url: https://github.com/mwouts/jupytext
+  - title: jut
+    description: CLI to nicely display notebooks in the terminal.
+    url: https://github.com/kracekumar/jut
+  - title: Kapitsa
+    description: CLI to search local Jupyter notebooks.
+    url: https://github.com/gitjeff05/kapitsa
+  - title: Mercury
+    description: Convert notebooks into web applications.
+    url: https://github.com/mljar/mercury
+  - title: nbconvert
+    description: Convert notebooks to other formats.
+    url: https://nbconvert.readthedocs.io
+  - title: nbdev
+    description: Develop, package and distribute Python packages to PyPI using Jupyter as a [Literate Programing](https://en.wikipedia.org/wiki/Literate_programming) environment.
+    url: https://github.com/fastai/nbdev
+  - title: nbflow
+    description: One-button reproducible workflows with Jupyter and Scons.
+    url: https://github.com/jhamrick/nbflow
+  - title: nbinteract
+    description: Create interactive webpages from Jupyter notebooks.
+    url: https://www.nbinteract.com
+  - title: nbscan
+    description: Search for and print cells contents of Jupyter notebooks.
+    url: https://github.com/conery/nbscan
+  - title: Nikola
+    description: Static Site Generator that converts notebooks into websites.
+    url: https://getnikola.com
+  - title: Notebook Lens
+    description: View .ipynb notebooks with outputs inside JetBrains IDEs without running a kernel.
+    url: https://plugins.jetbrains.com/plugin/33811-notebook-lens-jupyter-ipynb-viewer
+  - title: notedown
+    description: Convert Jupyter notebooks to markdown (and back).
+    url: https://github.com/aaren/notedown/
+  - title: Papermill
+    description: Tool for parameterizing, executing, and analyzing Jupyter notebooks.
+    url: https://github.com/nteract/papermill
+  - title: Ploomber
+    description: Run a collection of notebooks and scripts in a reproducible manner using a `pipeline.yaml` file.
+    url: https://github.com/ploomber/ploomber
+  - title: pynb
+    description: Jupyter Notebooks as plain Python code with embedded Markdown text.
+    url: https://github.com/minodes/pynb
+  - title: RISE
+    description: Reveal.js Jupyter/IPython Slideshow.
+    url: https://github.com/damianavila/RISE
+  - title: rst2ipynb
+    description: Convert standalone reStructuredText files to Jupyter notebook file.
+    url: https://github.com/nthiery/rst-to-ipynb
+  - title: Voila
+    description: Rendering of live Jupyter Notebooks with interactive widgets, allowing dashboarding based on Jupyter Notebooks.
+    url: https://github.com/QuantStack/voila
+- title: Version Control
+  links:
+  - title: databooks
+    description: A command-line utility that eases versioning and sharing of notebooks.
+    url: https://github.com/datarootsio/databooks
+  - title: jupyter-nbrequirements
+    description: Dependency management and optimization in Jupyter Notebooks.
+    url: https://github.com/thoth-station/jupyter-nbrequirements/
+  - title: jupyterlab-git
+    description: Extension for Git integration.
+    url: https://github.com/jupyterlab/jupyterlab-git
+  - title: nbdime
+    description: Tools for diffing and merging of Jupyter notebooks.
+    url: https://github.com/jupyter/nbdime
+  - title: nbQA
+    description: Run any standard Python code quality tool on a Jupyter Notebook, from the command-line or via pre-commit.
+    url: https://github.com/nbQA-dev/nbQA
+  - title: Neptune
+    description: Version, manage and share notebook checkpoints in your projects.
+    url: https://docs.neptune.ai/integrations-and-supported-tools/ide-and-notebooks/jupyter-lab-and-jupyter-notebook
+  - title: ReviewNB
+    description: Code reviews for Jupyter Notebooks.
+    url: https://www.reviewnb.com/
+- title: JupyterLab Extensions
+  links:
+  - title: amphi-etl
+    description: Low-code ETL extension for Jupyterlab.
+    url: https://github.com/amphi-ai/amphi-etl
+  - title: celltags
+    description: Extension to organise and execute notebooks using cell tags.
+    url: https://github.com/jupyterlab/jupyterlab-celltags
+  - title: code_formatter
+    description: A universal code formatter.
+    url: https://github.com/ryantam626/jupyterlab_code_formatter
+  - title: debugger
+    description: A visual debugger for Jupyter notebooks, consoles, and source files.
+    url: https://github.com/jupyterlab/debugger
+  - title: devscholar
+    description: Hover metadata, PDF preview and BibTeX export for paper references (arXiv, DOI) in notebook cells.
+    url: https://github.com/pallaprolus/devscholar-jupyter
+  - title: drawio
+    description: Extension that displays drawio/mxgraph diagrams.
+    url: https://github.com/QuantStack/jupyterlab-drawio
+  - title: elyra
+    description: A visual editor for creating and running notebook (or Python script) pipelines locally or remotely.
+    url: https://github.com/elyra-ai/elyra
+  - title: genv
+    description: Extension for managing GPU environments in JupyterLab.
+    url: https://github.com/run-ai/jupyterlab_genv
+  - title: go-to-definition
+    description: Extension for navigating to the definition of a variable or function in JupyterLab.
+    url: https://github.com/krassowski/jupyterlab-go-to-definition
+  - title: google-drive
+    description: Extension for Google Drive integration.
+    url: https://github.com/jupyterlab/jupyterlab-google-drive
+  - title: jupyter-ai
+    description: Work with generative AIs (wide range of models supported) as a conversational assistant in JupyterLab.
+    url: https://github.com/jupyterlab/jupyter-ai
+  - title: jupyter-fs
+    description: A filesystem-like content manager for multiple backends in Jupyter.
+    url: https://github.com/jpmorganchase/jupyter-fs
+  - title: jupyter-notify
+    description: Cell magic for browser notification of cell completion. <!--lint disable double-link-->
+    url: https://github.com/ShopRunner/jupyter-notify
+  - title: jupyter-panel-proxy
+    description: Automatically serve notebooks as [Panel](https://panel.holoviz.org) data apps at the `/panel` endpoint of your Jupyter server. <!--lint enable double-link-->
+    url: https://github.com/holoviz/jupyter-panel-proxy
+  - title: jupyter-resource-usage
+    description: Extension to display system metrics.
+    url: https://github.com/jupyter-server/jupyter-resource-usage
+  - title: jupyter-stack-trace
+    description: Click on the stack trace to open the respective file or a Google search.
+    url: https://github.com/teticio/jupyter-stack-trace
+  - title: jupyterlab-executor
+    description: Extension to execute scripts from the Jupyterlab file browser. <!--lint disable double-link-->
+    url: https://github.com/gavincyi/jupyterlab-executor
+  - title: jupyterlab-kyso
+    description: Extension to publish notebooks to the [Kyso](https://kyso.io) platform from Jupyterlab. <!--lint enable double-link-->
+    url: https://github.com/kyso-io/jupyterlab-extension
+  - title: jupyterlab-notifications
+    description: Customizable notebook cell completion browser notifications for JupyterLab.
+    url: https://github.com/mwakaba2/jupyterlab-notifications
+  - title: jupyterlab-tensorboard-pro
+    description: TensorBoard support for JupyterLab.
+    url: https://github.com/HFAiLab/jupyterlab_tensorboard_pro
+  - title: jupyterlab_autoversion
+    description: Automatically version notebooks in JupyterLab.
+    url: https://github.com/timkpaine/jupyterlab_autoversion
+  - title: jupyterlab_commands
+    description: Add arbitrary python commands to the JupyterLab command palette.
+    url: https://github.com/timkpaine/jupyterlab_commands
+  - title: jupyterlab_email
+    description: Email notebooks and their content from within JupyterLab.
+    url: https://github.com/timkpaine/jupyterlab_email
+  - title: jupyterlab_iframe
+    description: View HTML as an embedded iframe in JupyterLab.
+    url: https://github.com/timkpaine/jupyterlab_iframe
+  - title: jupyterlab_miami_nights
+    description: Combination of VS Code's SynthWave '84 and JupyterLab's Neon Night themes.
+    url: https://github.com/timkpaine/jupyterlab_miami_nights
+  - title: jupyterlab_templates
+    description: Notebook templates in JupyterLab.
+    url: https://github.com/jpmorganchase/jupyterlab_templates
+  - title: latex
+    description: Extension for live editing of LaTeX documents.
+    url: https://github.com/jupyterlab/jupyterlab-latex
+  - title: lineapy
+    description: Extension for transforming messy Jupyter notebooks to production-ready pipelines with two lines of code.
+    url: https://github.com/LineaLabs/lineapy
+  - title: lsp
+    description: IDE-like features (code navigation, hover suggestions, linters, diagnostics, kernel-less autocompletion etc.)
+    url: https://github.com/krassowski/jupyterlab-lsp
+  - title: nb_black
+    description: Extension to keep Python code automatically formatted using [black](https://github.com/psf/black).
+    url: https://github.com/dnanhkhoa/nb_black
+  - title: python-bytecode
+    description: Explore CPython Bytecode in JupyterLab.
+    url: https://github.com/jtpio/jupyterlab-python-bytecode
+  - title: quickopen
+    description: Quickly open a file in JupyterLab by typing part of its name.
+    url: https://github.com/parente/jupyterlab-quickopen
+  - title: shortcutui
+    description: An extension for managing keyboard shortcuts.
+    url: https://github.com/jupyterlab/jupyterlab-shortcutui
+  - title: sidecar
+    description: A sidecar output widget for JupyterLab.
+    url: https://github.com/jupyter-widgets/jupyterlab-sidecar
+  - title: sql
+    description: SQL GUI for JupyterLab.
+    url: https://github.com/pbugnion/jupyterlab-sql
+  - title: stickyland
+    description: Break the linear presentation of notebooks with sticky cells.
+    url: https://github.com/xiaohk/stickyland
+  - title: tabnine
+    description: Tabnine AI auto completer extension.
+    url: https://github.com/codota/tabnine-jupyterlab
+  - title: theme-darcula
+    description: A handsome Darcula theme for Jupyterlab.
+    url: https://github.com/telamonian/theme-darcula
+  - title: toc
+    description: Extension that provides a table of contents for notebooks.
+    url: https://github.com/jupyterlab/jupyterlab-toc
+  - title: topbar
+    description: Top Bar extension for JupyterLab.
+    url: https://github.com/jtpio/jupyterlab-topbar
+  - title: variableinspector
+    description: Variable inspector extension that shows variables and their values.
+    url: https://github.com/lckr/jupyterlab-variableInspector
+  - title: vim
+    description: Vim notebook cell bindings.
+    url: https://github.com/jwkvam/jupyterlab-vim
+  - title: voyager
+    description: Extension to view CSV and JSON data in [Voyager](http://vega.github.io/voyager/).
+    url: https://github.com/altair-viz/jupyterlab_voyager
+- title: Testing
+  links:
+  - title: ipytest
+    description: Test runner for running unit tests from within a notebook.
+    url: https://github.com/chmp/ipytest
+  - title: Jupyter Notebook Validator Operator
+    description: Kubernetes operator for validation against golden baselines and model endpoints.
+    url: https://github.com/tosin2013/jupyter-notebook-validator-operator
+  - title: nbcelltests
+    description: Cell-by-cell testing for notebooks in Jupyter.
+    url: https://github.com/jpmorganchase/nbcelltests
+  - title: nbval
+    description: Py.test plugin for validating Jupyter notebooks.
+    url: https://github.com/computationalmodelling/nbval
+  - title: nosebook
+    description: Nose plugin for finding and running IPython notebooks as nose tests.
+    url: https://github.com/bollwyvl/nosebook
+  - title: pointblank
+    description: Notebook-friendly testing of DataFrames and database tables for data quality purposes.
+    url: https://github.com/posit-dev/pointblank
+  - title: sphinxcontrib-jupyter
+    description: Sphinx extension for generating Jupyter notebooks.
+    url: https://github.com/QuantEcon/sphinxcontrib-jupyter
+  - title: treebeard
+    description: GitHub Action for testing/scheduling Jupyter notebooks.
+    url: https://github.com/treebeardtech/treebeard
+  - title: treon
+    description: Easy-to-use test framework for Jupyter Notebooks.
+    url: https://github.com/ReviewNB/treon
+- title: Domain-Specific Projects
+  links:
+  - title: ArcGIS
+    description: Library for working with maps and geospatial data, powered by web GIS.
+    url: https://developers.arcgis.com/python/
+  - title: GenePattern Notebook
+    description: Integrating Genomic Analysis with Interactive Notebooks.
+    url: http://genepattern-notebook.org
+  - title: GeoNotebook
+    description: Extension for exploratory geospatial analysis.
+    url: https://github.com/OpenGeoscience/geonotebook
+  - title: Jupylet
+    description: Create 2D and 3D games, graphics, live music and sound interactively in a Jupyter notebook.
+    url: https://github.com/nir/jupylet
+  - title: jupyter-shopsavvy
+    description: Magic commands for product search, price comparison/history charts using the ShopSavvy API.
+    url: https://github.com/shopsavvy/jupyter-shopsavvy
+  - title: keplergl
+    description: Jupyter extension for visual exploration of large-scale geolocation data sets.
+    url: https://docs.kepler.gl/docs/keplergl-jupyter
+  - title: lolviz
+    description: Data-structure visualization tool for lists of lists, lists, dictionaries.
+    url: https://github.com/parrt/lolviz
+  - title: Quantopian Notebooks
+    description: Jupyter-based platform for financial research.
+    url: https://www.quantopian.com/notebooks/survey
+  - title: vpython-jupyter
+    description: VPython 3D engine running in a Jupyter notebook.
+    url: https://github.com/BruceSherwood/vpython-jupyter
+  - title: xontrib-jupyter
+    description: Jupyter kernel for xonsh, a Python-powered, cross-platform, Unix-gazing shell language.
+    url: https://github.com/xonsh/xontrib-jupyter
+- title: Hosted Notebook Solutions
+  links:
+  - title: Anaconda Enterprise
+    description: Multi-user collaboration and one-click deployment of models, notebooks, and dashboards.
+    url: https://www.anaconda.com/enterprise/
+  - title: Azure Notebooks
+    description: Jupyter notebooks running in the cloud on Microsoft Azure.
+    url: https://notebooks.azure.com
+  - title: CoCalc
+    description: Notebooks with 17 supported kernel types, course management, LaTeX document authoring, simultaneous document editing and integration with the SageMath computer algebra system.
+    url: https://cocalc.com
+  - title: DataBlogs
+    description: DataBlogs is an open-source data journalism platform that converts Jupyter notebooks into published articles on the web.
+    url: https://www.datablogs.co/
+  - title: DataCamp Workspace
+    description: Jupyter-backed data science notebooks with built-in collaboration and publishing functionality.
+    url: https://www.datacamp.com/workspace
+  - title: Datalore
+    description: Jupyter-compatible data science and analytics notebook solution for team collaboration by JetBrains.
+    url: https://www.jetbrains.com/datalore
+  - title: Deepnote
+    description: Jupyter-compatible data science notebook with real-time collaboration, versioning and easy deployment.
+    url: https://www.deepnote.com
+  - title: Domino Data Lab
+    description: Data science platform with integrated collaboration tools, environment management and compute grid.
+    url: https://www.dominodatalab.com
+  - title: Google Cloud AI Platform Notebooks
+    description: Managed JupyterLab notebook instances configured with GPU-enabled machine learning frameworks on Google Cloud Platform.
+    url: https://cloud.google.com/ai-platform-notebooks
+  - title: Google Cloud Dataproc Jupyter component
+    description: Jupyter and JupyterLab for Apache Spark using Google Cloud Dataproc.
+    url: https://cloud.google.com/dataproc/docs/concepts/components/jupyter
+  - title: Google Colaboratory
+    description: Cloud-based Jupyter environment aimed at machine learning education and research. <!--lint disable double-link-->
+    url: https://colab.research.google.com
+  - title: Kyso
+    description: Data science platform to publish and share Jupyter notebooks as data blogs and web applications. <!--lint enable double-link-->
+    url: https://kyso.io
+  - title: Mineo.app
+    description: Data Ops platform with Jupyter-compatible notebooks, no code blocks, and support for creating dashboards.
+    url: https://mineo.app
+  - title: Naas
+    description: JupyterLab environment with magic scheduling/notification functionality and assets/dependency/secrets management.
+    url: https://naas.ai
+  - title: Noteable
+    description: Noteable is a collaborative notebook to combine code (SQL, Python & R) and interactive visualizations.
+    url: https://noteable.io/
+  - title: Paperspace Gradient
+    description: A Jupyter-backed data science IDE with accelerated hardware (GPUs) and MLOps functionality.
+    url: https://gradient.run/
+  - title: PAWS
+    description: Jupyter notebook deployment customized for interacting with Wikimedia wikis.
+    url: https://wikitech.wikimedia.org/wiki/PAWS
+  - title: Pinggy
+    description: Create a tunnel to your Jupyter instance even if it is behind a firewall or NAT.
+    url: https://pinggy.io
+  - title: qBraid Lab
+    description: JupyterLab deployment providing curated software tools and integrations for quantum computing.
+    url: https://docs.qbraid.com/en/latest/lab/getting_started.html
+  - title: Saturn Cloud
+    description: Move your data science team into the cloud without having to switch tools.
+    url: https://saturncloud.io/
+- title: Official Resources and Documentation
+  links:
+  - title: Jupyter documentation
+    description: ""
+    url: https://docs.jupyter.org/en/latest/index.html
+  - title: Jupyter kernels
+    description: List of all programming languages available as Jupyter kernels.
+    url: https://github.com/jupyter/jupyter/wiki/Jupyter-kernels
+  - title: JupyterLab documentation
+    description: ""
+    url: http://jupyterlab.readthedocs.io/en/stable/index.html
+  - title: Making kernels for Jupyter
+    description: ""
+    url: https://jupyter-client.readthedocs.io/en/latest/kernels.html
+  - title: Try Jupyter
+    description: Try Jupyter in your browser.
+    url: https://try.jupyter.org
+- title: Community Resources
+  links:
+  - title: GitHub
+    description: "Search: [Jupyter](https://github.com/search?type=Repositories&q=jupyter)"
+    url: https://github.com/search?type=Repositories&q=jupyter
+  - title: GitHub
+    description: "Topics: [Jupyter](https://github.com/topics/jupyter), [jupyter-kernels](https://github.com/topics/jupyter-kernels), [jupyter-notebook](https://github.com/topics/jupyter-notebook), [jupyterhub](https://github.com/topics/jupyterhub), [jupyterlab](https://github.com/topics/jupyterlab), [jupyterlab-extension](https://github.com/topics/jupyterlab-extension)"
+    url: https://github.com/topics/jupyter
+  - title: jupyter-map
+    description: Map of university institutions that use Jupyter.
+    url: https://elc.github.io/jupyter-map/
+  - title: kandi Kits Topic
+    description: Discover popular Jupyter libraries, top authors, trending project kits, discussions, tutorials & learning resources. <!--lint disable double-link-->
+    url: https://kandi.openweaver.com/explore/jupyter
+  - title: Reddit
+    description: "Subreddits: [r/IPython](https://www.reddit.com/r/IPython/), [r/Jupyter/](https://www.reddit.com/r/Jupyter/)"
+    url: https://www.reddit.com/r/IPython/
+  - title: Stack Overflow
+    description: "Tags: [Jupyter](https://stackoverflow.com/questions/tagged/jupyter), [jupyter-notebook](https://stackoverflow.com/questions/tagged/jupyter-notebook)"
+    url: https://stackoverflow.com/questions/tagged/jupyter
+- title: Articles/Guides/Tutorials
+  links:
+  - title: Accessibility for Screen Readers
+    description: Guide for converting Jupyter Notebooks to a screen-reader-compatible format.
+    url: https://hack5.dev/accessibility/jupyter/terminal/2026/02/19/accessible-jupyer.html
+  - title: Exploratory computing with Python
+    description: Collection of notebooks covering scientific computing.
+    url: http://mbakker7.github.io/exploratory_computing_with_python/
+  - title: How to Grow Neat Software Architecture out of Jupyter Notebooks
+    description: Article and [video](https://www.youtube.com/watch?v=K4QN27IKr0g) about growing a neat software architecture from notebooks.
+    url: https://github.com/guillaume-chevalier/How-to-Grow-Neat-Software-Architecture-out-of-Jupyter-Notebooks
+  - title: Install and run a Jupyter notebook in a Google Cloud Dataproc cluster
+    description: ""
+    url: https://cloud.google.com/dataproc/docs/tutorials/jupyter-notebook
+  - title: Interactive Web Plotting with Bokeh
+    description: ""
+    url: https://github.com/bokeh/bokeh-notebooks
+  - title: Jupyter Notebook Extensions
+    description: ""
+    url: http://jupyter-contrib-nbextensions.readthedocs.io
+  - title: Jupyter Notebook Themes
+    description: ""
+    url: https://github.com/dunovank/jupyter-themes
+  - title: Jupyter tips, tricks and shortcuts
+    description: ""
+    url: https://www.dataquest.io/blog/jupyter-notebook-tips-tricks-shortcuts/
+  - title: "JupyterLab - Your Personal Data Science Workbench"
+    description: Talk about JupyterLab at Full Stack Quants London.
+    url: https://github.com/markusschanta/talks/tree/master/2018-03%20-%20JupyterLab%20-%20Full%20Stack%20Quants
+  - title: Lectures on scientific computing with Python
+    description: ""
+    url: https://github.com/jrjohansson/scientific-python-lectures
+  - title: List of Jupyter notebooks
+    description: ""
+    url: https://github.com/jupyter/jupyter/wiki/A-gallery-of-interesting-Jupyter-Notebooks
+  - title: List of Jupyter notebooks II
+    description: ""
+    url: https://github.com/jupyter-naas/awesome-notebooks
+  - title: pytudes
+    description: List of Jupyter Notebooks by Peter Norvig.
+    url: https://github.com/norvig/pytudes
+  - title: "ResGuides: research with Jupyter"
+    description: ""
+    url: https://www.gitbook.com/book/dansand/resguides-research-with-jupyter/details
+  - title: Sharing Jupyter Notebooks from localhost
+    description: Sharing Jupyter Notebooks from localhost.
+    url: https://pinggy.io/blog/share_jupyter_notebook_from_localhost/
+  - title: The Littlest JupyterHub
+    description: JupyterHub distribution for 1-50 users on a single server; more lightweight than the Zero to JupyterHub setup.
+    url: https://the-littlest-jupyterhub.readthedocs.io/en/latest/
+  - title: Zero to JupyterHub
+    description: Tutorial to help install and manage JupyterHub.
+    url: http://zero-to-jupyterhub.readthedocs.io/en/latest/

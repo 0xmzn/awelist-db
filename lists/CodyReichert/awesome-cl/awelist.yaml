@@ -1,0 +1,3156 @@
+- title: Artificial Intelligence (AI, LLMs)
+  subcategories:
+  - title: Agents
+    links:
+    - title: Autolith
+      description: a live, self-modifying Common Lisp agent.
+      url: https://github.com/lambda-symbolics/autolith
+    - title: https://autolith.rocks/
+      description: ""
+      url: https://autolith.rocks/
+    - title: nodecode
+      description: a living agent organism in Lisp. It becomes yours and evolves over time. MIT.
+      url: https://github.com/nodecode-ai/nodecode
+    - title: https://nodecode.ai/
+      description: ""
+      url: https://nodecode.ai/
+  - title: Around the OpenAI API
+    links:
+    - title: openai-openapi-client
+      description: semi-automatically generated Openapi client updated frequently from the [official Openapi specification](https://github.com/openai/openai-openapi/blob/master/openapi.yaml). AGPL-3.
+      url: https://codeberg.org/kilianmh/openai-openapi-client
+    - title: cl-completions
+      description: LLM completions.
+      url: https://github.com/atgreen/cl-completions
+    - title: cl-embeddings
+      description: LLM embeddings.
+      url: https://github.com/atgreen/cl-embeddings
+    - title: cl-chroma
+      description: the vector DB interface.
+      url: https://github.com/atgreen/cl-chroma
+    - title: Caten
+      description: Deep Learning Compiler based on Polyhedral Compiler and Light-weight IRs, and Optimizing Pattern Matcher, written in Common Lisp
+      url: https://github.com/hikettei/Caten
+  - title: MCP servers
+    links:
+    - title: cl-MCP
+      description: MCP for Common Lisp.
+      url: https://github.com/cl-ai-project/cl-mcp
+    - title: 40ants-MCP
+      description: a framework for building Model Context Protocol servers in Common Lisp.
+      url: https://github.com/40ants/mcp
+    - title: mcp-lisp
+      description: Common Lisp SDK for MCP (2025-11-25) with full conformance (44/44 checks) and limited A2A support. Supports stdio and SSE transports, tools, resources, prompts, structured errors, and access logging. [MIT][200].
+      url: https://github.com/jsulmont/mcp-lisp
+    - title: Lisply MCP
+      description: a generic Node.js wrapper meant to work with pretty much any language backend which can support "eval" and http .
+      url: https://github.com/gornskew/lisply-mcp
+    - title: cl-tron-mcp
+      description: MCP wrap around the Slime Swank library. Provides discoverable access to Swank commands, including control of the Swank debugging sessions and code hot-reload. Currently 90+ tools. Tested on SBCL and ECL.
+      url: https://github.com/Alba-Intelligence/cl-tron-mcp
+  - title: Machine Learning
+    links:
+    - title: MGL
+      description: a machine learning library for backpropagation neural networks, boltzmann machines, gaussian processes and more. [MIT][200].
+      url: https://github.com/melisgl/mgl
+    - title: clml
+      description: originally developed by Mathematicl Systems Inc., a Japanese company. With a [tutorial](https://mmaul.github.io/clml.tutorials//2015/08/08/CLML-Time-Series-Part-1.html). [LLGPL][8].
+      url: https://github.com/mmaul/clml
+    - title: antik
+      description: a foundation for scientific and engineering computation in Common Lisp. GPL. Also [mgl-mat](https://github.com/melisgl/mgl-mat) and [LLA](https://github.com/tpapp/lla).
+      url: https://www.common-lisp.net/project/antik/
+    - title: llama.cl
+      description: implementation of Llama inference operations. MIT.
+      url: https://github.com/snunez1/llama.cl
+  - title: Natural Language Processing
+    links:
+    - title: sparser
+      description: A natural language understanding system for English. [Eclipse][209].
+      url: https://github.com/ddmcdonald/sparser
+    - title: cl-nlp
+      description: Natural language processing toolset. [Apache2.0][89].
+      url: https://github.com/vseloved/cl-nlp
+    - title: babel2
+      description: A Fluid Construction Grammar implementation, computational framework, and unification-based grammar formalism [Apache2.0][89].
+      url: https://github.com/lucas8/Babel2/
+  - title: Expert Systems
+    links:
+    - title: Lisa
+      description: a production-quality, forward-chaining expert system shell featuring an optimized implementation of Charles Forgy's Rete algorithm, a highly efficient solution to the difficult many-to-many pattern matching problem. MIT.
+      url: https://github.com/youngde811/Lisa
+    - title: Lisa 4.0.0
+      description: hybrid Symbolic/LLM Support that integrates Anthropic's Claude with Lisa's symbolic reasoning engine.
+      url: https://github.com/youngde811/Lisa/releases/tag/v4.0.0
+    - title: WouldWork
+      description: solve classical planning and constraint satisfaction problems without extensive programming experience. BSD_3Clause.
+      url: https://github.com/davypough/wouldwork
+  - title: Educational
+    links:
+    - title: PAIP-lisp
+      description: "Lisp code for the textbook [\"Paradigms of Artificial Intelligence Programming\"](https://norvig.github.io/paip-lisp/#/)."
+      url: https://github.com/norvig/paip-lisp
+    - title: AIMA-lisp
+      description: "Common Lisp implementation of algorithms from Russell and Norvig's \"Artificial Intelligence - A Modern Approach\"."
+      url: https://github.com/aimacode/aima-lisp
+    - title: microgpt
+      description: A Common Lisp port of @karpathy microgpt.py — the most atomicimplementation of a GPT with a hand-written scalar autograd engine.
+      url: https://github.com/40ants/microgpt
+- title: Audio
+  description: "Music composition:"
+  links:
+  - title: OpenMusic
+    description: visual programming / computer-aided composition environment. [GPL3][2]. Developped at [IRCAM](https://www.stms-lab.fr/team/representations-musicales/), France.
+    url: https://github.com/openmusic-project/openmusic/
+  - title: OM7
+    description: a new implementation of the OpenMusic visual programming and computer-aided composition environment including a number of improvements on graphical interface, computational mode, and connection to external software libraries. [GPL3][2].
+    url: https://github.com/openmusic-project/om7
+  - title: Incudine
+    description: Music/DSP programming environment for Common Lisp. Useful to design software synthesizers or sound plugins from scratch. It is also a compositional tool that allows to produce high quality sounds controllable at the sample level, defining and redefining the digital signal processors and the musical structures on-the-fly.
+    url: http://incudine.sourceforge.net/
+  - title: CLM
+    description: Common Lisp Music is a music synthesis and signal processing package in the Music V family. It provides much the same functionality as Stk, Csound, SuperCollider, PD, CMix, cmusic, and Arctic — a collection of functions that create and manipulate sounds, aimed primarily at composers (in CLM's case anyway).
+    url: https://ccrma.stanford.edu/software/clm/
+  - title: common-tones
+    description: a fork of CLM5 with modern Lisp (ASDF, cffi…). [BSD_3Clause][15].
+    url: https://github.com/theraphonics/common-tones
+  - title: Slippery Chicken
+    description: Algorithmic composition library which outputs Midi, Common Music Notation, pdf-score via Lilypond and sound via Common Lisp Music. [GPL3][2].
+    url: https://github.com/mdedwards/slippery-chicken/
+  - title: with documentation
+    description: ""
+    url: https://michael-edwards.org/sc/
+  - title: Common Music
+    description: the repository of an ancient version of Common Music (version 2.12.0), the presumably last version which ran on Common Lisp dating from around 2007-09, before work on Common Music shifted to (scheme-based) cm3.
+    url: https://github.com/ormf/cm
+  - title: cm-incudine
+    description: extends Common Music 2 with realtime capabilities. GPL2.
+    url: https://github.com/ormf/cm-incudine
+  - title: cl-patterns
+    description: a system for composing music via Lisp code, heavily inspired by SuperCollider’s patterns system, with aims to implement much of it, but in a more robust, expressive, consistent, reflective, and lispy way. Audio output through SuperCollider, with preliminary support for Incudine, and MIDI through ALSA.
+    url: https://github.com/defaultxr/cl-patterns
+  - title: Music
+    description: A framework for musical expression in Lisp with a focus on music theory (built from scratch, unrelated to Common Music).
+    url: https://github.com/MegaLoler/Music
+  - title: Harmony
+    description: A real-time sound processing and playback system. [zlib][33].
+    url: https://shirakumo.github.io/harmony
+  - title: easy-audio
+    description: a collection of audio decoders and metadata readers.
+    url: https://github.com/shamazmazum/easy-audio
+  - title: scheduler
+    description: The time based musical event scheduler for Common Lisp. [Apache2.0][89].
+    url: https://github.com/byulparan/scheduler
+  - title: Common Music Notation
+    description: Common Music Notation (CMN) provides a package of functions to hierarchically describe a musical score. Public domain.
+    url: https://ccrma.stanford.edu/software/cmn/
+  - title: osc
+    description: an implementation of the Open Sound Protocol. [LGPL2.1][11].
+    url: https://github.com/zzkt/osc
+  - title: cl-mpg123
+    description: ", [cl-opus](https://github.com/Shirakumo/cl-opus) (OGG/Opus), [cl-vorbis](https://github.com/Shirakumo/cl-vorbis) (OGG/Vorbis), [cl-SoLoud](https://github.com/Shirakumo/cl-soloud), [cl-out123](https://github.com/Shirakumo/cl-out123) (libout123), [cl-flac](https://github.com/Shirakumo/cl-flac)"
+    url: https://github.com/Shirakumo/cl-mpg123
+  - title: csound
+    description: A sound and music computing system. Includes CFFI and FFI interfaces for Common Lisp.
+    url: https://github.com/csound/csound
+  - title: cl-collider
+    description: A [SuperCollider](http://supercollider.github.io/) client for CommonLisp. With a [tutorial](https://github.com/defaultxr/cl-collider-tutorial) and [live coding demos](https://www.youtube.com/watch?v=xzTH_ZqaFKI). Public domain.
+    url: https://github.com/byulparan/cl-collider
+  - title: cl-openal
+    description: bindings for the OpenAL audio library. Public domain.
+    url: https://github.com/zkat/cl-openal
+- title: Build Systems
+  links:
+  - title: ASDF
+    description: "Another System Definition Facility; a build system for Common Lisp. [Expat][14]. Quicklisp (see [library manager](#library-manager)) uses ASDF under the hood."
+    url: https://common-lisp.net/project/asdf/
+  - title: known ASDF extensions
+    description: ", such as `asdf-system-connections`, that lets you specify systems that are automatically loaded when two other systems are loaded, to connect them."
+    url: "https://common-lisp.net/project/asdf/#extensions"
+  - title: asdf-viz
+    description: a tool to visualize the library dependencies of ASDF systems, the call graph of a function and the class inheritances. [LLGPL][8].
+    url: https://github.com/guicho271828/asdf-viz
+  - title: modularize
+    description: A modularization framework for Common Lisp. [zlib][33].
+    url: https://codeberg.org/shinmera/modularize
+  - title: asdf-linguist
+    description: Extensions for ASDF for compiling various languages and running various preprocessing tools on files in your project. [Expat][14].
+    url: https://github.com/eudoxia0/asdf-linguist
+  - title: asdf-dependency-traverser
+    description: a small utility for traversing the dependency tree of an ASDF system. Zlib.
+    url: https://codeberg.org/johnlorentzson/asdf-dependency-traverser/
+- title: Compilers, code generators
+  subcategories:
+  - title: APL
+    links:
+    - title: April
+      description: The APL programming language (a subset thereof) compiling to Common Lisp. Replace hundreds of lines of number-crunching code with a single line of APL. [Apache2][89].
+      url: https://github.com/phantomics/april
+  - title: C, C++
+    links:
+    - title: C-mera
+      description: a source-to-source compiler that utilizes Lisp's macro system for meta programming of C-like languages. [GPL3][2].
+      url: https://github.com/kiselgra/c-mera
+    - title: lispc
+      description: a powerful "lispsy" macrolanguage for C. [MIT][200].
+      url: https://github.com/eratosthenesia/lispc
+    - title: with-c-syntax
+      description: a fun package which introduces the C language syntax into Common Lisp. (Yes, this package is not for practical coding, I think.) WTFPL Licence.
+      url: https://github.com/y2q-actionman/with-c-syntax
+    - title: ecrepl
+      description: an interactive REPL for the C language. [BSD_2Clause][17].
+      url: https://gitlab.common-lisp.net/ecl/ecrepl
+    - title: Software-Evolution-Library
+      description: The SEL enables the programmatic modification and evaluation of software (C/C++ support using Clang, compiled assembler, and linked ELF binaries). [GPL3][2].
+      url: https://github.com/GrammaTech/sel
+    - title: vacietis
+      description: C to Common Lisp compiler. [LGPL3][9].
+      url: https://github.com/vsedach/Vacietis
+    - title: Cicili
+      description: C generator macro-driven language. GPL3.0.
+      url: https://github.com/saman-pasha/cicili/
+- title: Cryptography
+  links:
+  - title: Ironclad
+    description: A library of crypto functions for Common Lisp. Not considered secure, but is still useful for the message digest functions. [Expat][14].
+    url: https://github.com/sharplispers/ironclad
+  - title: crypto-shortcuts
+    description: Collection of common crypto shortcuts. [zlib][33].
+    url: https://codeberg.org/shinmera/crypto-shortcuts
+  - title: cl-ssh-keys
+    description: Common Lisp system for generating and parsing of OpenSSH keys. [BSD_3Clause][15].
+    url: https://github.com/dnaeon/cl-ssh-keys
+  - title: cl-bcrypt
+    description: Common Lisp system for parsing and generating bcrypt password hashes. [BSD_3Clause][15].
+    url: https://github.com/dnaeon/cl-bcrypt
+  - title: gpgme
+    description: (GnuPG Made Easy) is the standard library to access GnuPG functions from programming languages. It provides an official Common Lisp system.
+    url: "https://www.gnupg.org/download/index.en.html#gpgme"
+  - title: gpgme lisp sources
+    description: (not in Quicklisp). GPL2.
+    url: https://git.gnupg.org/cgi-bin/gitweb.cgi?p=gpgme.git;a=tree;f=lang/cl;h=05151bdf839e513f534a1b423d59332a2e46fd5d;hb=HEAD
+  - title: cl-frugal-uuid
+    description: Common Lisp UUID library with zero dependencies. [MIT][200].
+    url: https://github.com/ak-coram/cl-frugal-uuid/
+- title: Cryptocurrencies
+  links:
+  - title: bitcoin-core-rpc
+    description: a (hopefully) complete Bitcoin Core RPC client. [AGPL-3.0+][agpl3]
+    url: https://codeberg.org/kilianmh/bitcoin-core-rpc/
+  - title: bp
+    description: Bitcoin Protocol components in Common Lisp. [MIT][200].
+    url: https://github.com/rodentrabies/bp
+  - title: peercoin-blockchain-parser
+    description: parse the blockchain contained in a file and export some of its data to a text file, a SQL script or a database. It can also create a database using the RPC of a Peercoin daemon as source of data instead of a blockchain file. LGPL3. Not in Quicklisp.
+    url: https://github.com/glv2/peercoin-blockchain-parser
+  - title: peercoin-calculator
+    description: This program gives you the probability of generating a POS or POW block within 10 minutes, 24 hours, 31 days, 90 days and 1 year, as well as the reward that can be expected. GUI in Qt. [GPL3][2]. Not in Quicklisp.
+    url: https://github.com/glv2/peercoin-calculator
+  - title: peercoin-vote
+    description: A voting system based on data from the blockchain (addresses and balances). [GPL3][2]. Not in Quicklisp.
+    url: https://github.com/glv2/peercoin-vote
+  - title: stacks-api
+    description: a Stacks API client. [AGPL-3.0][89]
+    url: https://github.com/kilianmh/stacks-api
+- title: Database
+  links:
+  - title: postmodern
+    description: A library for interacting with PostgreSQL. [zlib][33].
+    url: http://marijnhaverbeke.nl/postmodern/
+  - title: cl-dbi
+    description: A database-independent interface for Common Lisp. [LLGPL][8].
+    url: https://github.com/fukamachi/cl-dbi
+  - title: sxql
+    description: A DSL for generating SQL. [3-clause BSD][15].
+    url: https://github.com/fukamachi/sxql
+  - title: cl-sqlite
+    description: Bindings for SQLite. Public domain.
+    url: https://github.com/dmitryvk/cl-sqlite
+  - title: cl-yesql
+    description: SQL statements live in their own files, in SQL syntax, and are imported into Lisp as functions. You are not limited to the features a DSL supports. Based on Clojure's Yesql. [MIT][200].
+    url: https://github.com/ruricolist/cl-yesql
+  - title: endatabas
+    description: Schemaless SQL document database with full history. [AGPL-3.0][89].
+    url: https://github.com/endatabas/endb
+  subcategories:
+  - title: ORMs
+    links:
+    - title: mito
+      description: An ORM for Common Lisp with migrations, relationships and PostgreSQL support [BSD_3Clause][15].
+      url: https://github.com/fukamachi/mito
+    - title: mitho-auth
+      description: ", a mixin class for use authorization"
+      url: https://github.com/fukamachi/mito-auth
+    - title: mito-attachment
+      description: ", a mixin class for file management outside of RDBMS."
+      url: https://github.com/fukamachi/mito-attachment
+    - title: clsql
+      description: An SQL database with a Common Lisp interface. [LLGPL][8].
+      url: http://www.cliki.net/CLSQL
+    - title: dbd-oracle
+      description: an Oracle database driver for CL-DBI. [LLGPL][8].
+      url: https://github.com/sergadin/dbd-oracle
+    - title: datafly
+      description: A lightweight database library. [3-clause BSD][15].
+      url: https://github.com/fukamachi/datafly
+  - title: Persistent object databases
+    links:
+    - title: tdrhk/bknr-datastore
+      description: active and significant fork
+      url: https://github.com/tdrhq/bknr-datastore
+    - title: original repository
+      description: ""
+      url: https://github.com/hanshuebner/bknr-datastore
+    - title: good introductory blog post
+      description: see also this
+      url: https://ashok-khanna.medium.com/persistent-in-memory-data-storage-in-common-lisp-b-k-n-r-37f8ae76042f
+    - title: screenshotbot-oss
+      description: an example web application using bknr.datastore .
+      url: https://github.com/screenshotbot/screenshotbot-oss
+    - title: bknr.cluster
+      description: See also , if you want a highly-available replicated version of bknr.datastore. [blog post](https://screenshotbot.io/blog/building-a-highly-available-web-service-without-a-database).
+      url: https://github.com/tdrhq/bknr.cluster
+    - title: ubiquitous
+      description: A library providing easy-to-use persistent configuration storage. [zlib][33].
+      url: https://codeberg.org/shinmera/ubiquitous
+    - title: cl-prevalence
+      description: in-memory database system. Implementation of Object Prevalence, in which business objects are kept live in memory and transactions are journaled for system recovery. [github fork](https://github.com/40ants/cl-prevalence). [LLGPL][8].
+      url: https://common-lisp.net/project/cl-prevalence/
+    - title: cl-prevalence-multimaster
+      description: See also , to syncronize multiple cl-prevalence systems state.
+      url: https://github.com/40ants/cl-prevalence-multimaster
+  - title: Graph databases
+    links:
+    - title: AllegroGraph
+      description: a high-performance, multi-model (document and graph), entity-event knowledge graph technology.
+      url: https://allegrograph.com/
+    - title: cl-agraph
+      description: ", a minimal client for AllegroGraph."
+      url: https://github.com/vseloved/cl-agraph
+    - title: neo4cl
+      description: a library for interacting with Neo4J. Sends Cypher queries to a Neo4J server, and decodes the responses into something useful for processing in CL. [Apache2][89].
+      url: https://codeberg.org/Equill/neo4cl
+    - title: vivace-graph
+      description: graph database & Prolog implementation. Takes design inspiration from CouchDB, neo4j and AllegroGraph. It implements an ACID-compliant object graph model with user-defined indexes and map-reduce views. It also implements a master / slave replication scheme for redundancy and horizontal read scaling. Querying the graph is accomplished via a number of Lisp methods or via a Prolog-like query language. [MIT][200].
+      url: https://github.com/kraison/vivace-graph-v3
+    - title: Ariadne
+      description: A graph database in Common Lisp with full W3C SPARQL 1.1 and SHACL conformance, Gremlin-style traversal, RDF import/export, property graph support, inference rules, graph analytics, and Graphviz visualization.
+      url: https://github.com/hajovonta/ariadne
+    - title: restagraph
+      description: an app that dynamically generates REST APIs for a Neo4j database, using a schema defined within the database. [GPL3][2].
+      url: https://github.com/JermellB/restagraph
+  - title: Key-value databases
+    links:
+    - title: scalaxy
+      description: Multi-purpose cloud ready distributed database. MIT.
+      url: https://github.com/scalaxy/scalaxy
+    - title: https://scalaxy.org/
+      description: ""
+      url: https://scalaxy.org/
+    - title: lmdb
+      description: Bindings to [LMDB](http://www.lmdb.tech/doc/), the Lightning Memory-mapped Database, an ACID key-value database with MultiVersion Concurrency Control.
+      url: https://github.com/melisgl/lmdb
+    - title: cl-redis
+      description: Redis client. [Expat][14].
+      url: https://github.com/vseloved/cl-redis
+    - title: cl-ndbapi
+      description: bindings to the C++ NDB API of [RonDB](https://www.rondb.com/), "the world's fastest key value store", by [Dydra](https://dydra.com/home). GPLv2.
+      url: https://github.com/datagraph/cl-ndbapi
+  - title: Other DB wrappers
+    links:
+    - title: cl-memcached
+      description: Fast, thread-safe interface to the Memcached object caching system. [Expat][14].
+      url: https://github.com/quasi/cl-memcached
+    - title: cl-disque
+      description: Disque client. [3-clause BSD][15].
+      url: https://github.com/CodyReichert/cl-disque
+    - title: cl-rethinkdb
+      description: RethinkDB client. [Expat][14].
+      url: https://github.com/orthecreedence/cl-rethinkdb
+    - title: cl-mango
+      description: A minimalist CouchDB 2.x database client. BSD_3Clause.
+      url: https://github.com/cmoore/cl-mango/
+    - title: cl-duckdb
+      description: Common Lisp CFFI wrapper around the DuckDB C API. [MIT][200].
+      url: https://github.com/ak-coram/cl-duckdb
+    - title: cl-bunny
+      description: Common Lisp RabbitMQ client based on IOLib. MIT.
+      url: https://github.com/cl-rabbit/cl-bunny
+  - title: Migration tools
+    description: (recall that Mito handles migrations)
+    links:
+    - title: cl-migratum
+      description: a system which provides facilities for performing database schema migrations, designed to work with various databases. [BSD_3Clause][15].
+      url: https://github.com/dnaeon/cl-migratum
+    - title: postmodern-passenger-pigeon
+      description: a migration manager for postmodern. No licence specified.
+      url: https://github.com/fisxoj/postmodern-passenger-pigeon/
+  - title: To third parties
+    links:
+    - title: dyna
+      description: an AWS DynamoDB ORM. [MIT][200].
+      url: https://github.com/Rudolph-Miller/dyna
+    - title: cl-influxdb
+      description: an interface to the Time Series Database InfluxDB. [MIT][200].
+      url: https://github.com/mmaul/cl-influxdb/
+    - title: cl-remizmq
+      description: ZeroMQ sockets, messages, timers, atomics, and proxies.
+      url: https://fossil.cyberia9.org/cl-remizmq/index
+    - title: coalton-zmq
+      description: ZeroMQ interface for Coalton.
+      url: https://github.com/coalton-lang/coalton-zmq
+  - title: Tools
+    links:
+    - title: pgloader
+      description: a data loading tool for PostgreSQL. [PostgreSQL Licence][205].
+      url: https://github.com/dimitri/pgloader
+- title: Data Formats
+  subcategories:
+  - title: CSV
+    links:
+    - title: cl-csv
+      description: A library for parsing CSV files. [3-clause BSD][15].
+      url: https://github.com/AccelerationNet/cl-csv
+    - title: documentation
+      description: ""
+      url: https://github.com/AccelerationNet/cl-csv/blob/master/DOCUMENTATION.md
+    - title: example blog post
+      description: .
+      url: https://dev.to/vindarel/read-csv-files-in-common-lisp-cl-csv-data-table-3c9n
+    - title: cl-decimals
+      description: Decimal number parser and formatter. Public domain.
+      url: https://github.com/tlikonen/cl-decimals
+    - title: auto-text
+      description: automatic (encoding, end of line, column width, csv delimiter etc) detection for text files. [MIT][200]. See also [inquisitor](https://github.com/t-sin/inquisitor) for detection of asian and far eastern languages.
+      url: https://github.com/defunkydrummer/auto-text
+    - title: csv-validator
+      description: Validates tabular CSV data using predefined validations, inspired from its Python homologue "Great Expectations". [BSD_3Clause][15].
+      url: https://github.com/KoenvdBerg/csv-validator
+  - title: JSON
+    links:
+    - title: jzon
+      description: a correct, safe and fast JSON parser. [MIT][200].
+      url: https://github.com/Zulu-Inuoe/jzon/
+    - title: shasht
+      description: Common Lisp JSON reading and writing for the Kzinti. [MIT][14].
+      url: https://github.com/yitzchak/shasht
+    - title: cl-json
+      description: A highly customizable JSON encoder and decoder. [MIT][14].
+      url: https://github.com/sharplispers/cl-json
+    - title: parcom/json
+      description: An extension to `parcom` for simple, fast, no-dependency JSON parsing.
+      url: https://github.com/fosskers/parcom
+    - title: NJSON
+      description: Parser-agnostic JSON indexing (with JSON Pointer support), destructuring, and validation framework. [BSD][15].
+      url: https://github.com/atlas-engineer/njson
+    - title: json-mop
+      description: A metaclass for bridging CLOS and JSON objects. [MIT][200].
+      url: https://github.com/gschjetne/json-mop
+    - title: cl-json-pointer
+      description: A JSON Pointer implementation. [MIT][200].
+      url: https://github.com/y2q-actionman/cl-json-pointer
+    - title: cl-jwk
+      description: Common Lisp system for decoding public JSON Web Keys (JWK). BSD License.
+      url: https://github.com/dnaeon/cl-jwk
+    - title: JOSE
+      description: A JSON Object Signing and Encryption (JOSE) implementation for Common Lisp. BSD_2Clause.
+      url: https://github.com/fukamachi/jose
+    - title: cl-jsonpath
+      description: A JSONPath implementation for Common Lisp with 99% test compliance and complete real-world compatibility. MIT. With AI inside.
+      url: https://git.sr.ht/~hajovonta/cl-jsonpath
+    - title: cl-json-utils
+      description: querying JSON, inspired by JSONPath by lisp-ier.
+      url: https://git.sr.ht/~q3cpma/cl-json-utils
+    - title: pantry
+      description: client library for the [Pantry JSON storage service](https://getpantry.cloud/). BSD.
+      url: https://github.com/dotemacs/pantry
+  - title: TOML
+    links:
+    - title: clop
+      description: A 1.0-compliant TOML parser.
+      url: https://github.com/sheepduke/clop
+    - title: tomlet
+      description: A TOML v1.0.0 parser for Common Lisp.
+      url: https://github.com/fukamachi/tomlet/
+    - title: parcom/toml
+      description: An extension to `parcom` for simple, no-dependency TOML parsing.
+      url: https://github.com/fosskers/parcom
+  - title: XML
+    links:
+    - title: CXML
+      description: XML parser and serializer, with a range of extension libraries. [LLGPL][8].
+      url: https://common-lisp.net/project/cxml/
+    - title: Plump
+      description: A lenient XML parser. [zlib][33].
+      url: https://codeberg.org/shinmera/plump
+    - title: parcom/xml
+      description: An extension to `parcom` for simple, fast XML parsing.
+      url: https://github.com/fosskers/parcom
+    - title: xpath
+      description: "([homepage](https://common-lisp.net/project/plexippus-xpath/atdoc/index.html) - Implementation of the XML Path Language (XPath) Version 1.0. [BSD_2Clause][17]."
+      url: https://github.com/sharplispers/xpath
+    - title: s-xml
+      description: A basic parser. [LLGPL][8].
+      url: http://cliki.net/S-XML
+    - title: xmls
+      description: A small, simple, non-validating XML parser. [3-clause BSD][15].
+      url: https://github.com/rpgoldman/xmls
+    - title: cl-feedparser
+      description: A Common Lisp (RSS, Atom) feed parser. [LLGPL][8]
+      url: https://github.com/TBRSS/cl-feedparser
+    - title: Buildnode
+      description: A common lisp library to ease interaction with CXML-dom, such as building Excel spreadsheets. [BSD][15].
+      url: https://github.com/AccelerationNet/buildnode
+    - title: cl-excel
+      description: a modern and powerful Common Lisp library for reading and writing Microsoft Excel .xlsx and LibreOffice .ods files. MIT.
+      url: https://github.com/gwangjinkim/cl-excel
+    - title: cl-docx
+      description: Simple Reader and Writer for docx files written in Common Lisp. Gpl3.0, 2026.
+      url: https://github.com/kagetora66/cl-docx/
+  - title: YAML
+    links:
+    - title: cl-yaml
+      description: a YAML parser and emitter built on top of libyaml. [MIT][200].
+      url: https://github.com/eudoxia0/cl-yaml.git
+    - title: yamson
+      description: Fast YAML and JSON parsers for Common Lisp (not yet emitters). Apache2.0.
+      url: https://github.com/bohonghuang/yamson
+- title: Data Structures
+  description: "strings:"
+  links:
+  - title: str
+    description: a modern, simple and consistent string manipulation library. [MIT][200].
+    url: https://github.com/vindarel/cl-str
+  - title: rope
+    description: Immutable Ropes for Common Lisp. MIT.
+    url: https://github.com/garlic0x1/rope
+  - title: trivial-extensible-sequences
+    description: "Portability library for the extensible sequences protocol ([SBCL documentation](http://www.sbcl.org/manual/#Extensible-Sequences)). [zlib][33]."
+    url: https://codeberg.org/shinmera/trivial-extensible-sequences
+  - title: listopia
+    description: a list manipulation library inspired by Haskell's Data.List. [LLGPL][8].
+    url: https://github.com/Dimercel/listopia
+  - title: nonempty
+    description: Non-empty collections for Common Lisp. [LGPL3][9].
+    url: https://github.com/fosskers/cl-nonempty
+  - title: FSet
+    description: A functional, set-theoretic collections data structure library. [LLGPL][8].
+    url: https://common-lisp.net/project/fset
+  - title: sycamore
+    description: a fast, purely functional data structure library. [BSD_3Clause][15].
+    url: https://github.com/ndantam/sycamore
+  - title: modf
+    description: a setf-like macro for functional programming.
+    url: https://github.com/smithzvk/modf
+  - title: cl-hash-util
+    description: Hash-table creation, access, and manipulation utilities. [MIT][200].
+    url: https://github.com/orthecreedence/cl-hash-util
+  - title: hash-set
+    description: a convenience library implementing hash sets on top of CL hash tables [The Unlicense][5]
+    url: https://github.com/samebchase/hash-set/
+  - title: cl-competitive
+    description: Common Lisp algorithms collection for competitive programming. Public domain, CCO or MIT.
+    url: https://github.com/privet-kitty/cl-competitive
+  - title: cl-permutation
+    description: Permutations and permutation groups in Common Lisp. [BSD_3Clause][15].
+    url: https://github.com/stylewarning/cl-permutation
+  - title: bst
+    description: Binary Search Tree. [GPL3][2].
+    url: https://codeberg.org/glv/bst
+  - title: pileup
+    description: a portable, performant, and thread-safe binary heap for Common Lisp. [MIT][200].
+    url: http://nikodemus.github.io/pileup/
+  - title: cl-freelock
+    description: thread-safe, lock-free queues optimized for different use cases and hardware. The library offers three queue types, each designed for specific concurrency patterns and performance requirements.
+    url: https://github.com/ItsMeForLua/cl-freelock
+  - title: cl-data-structures
+    description: a portable collection of data structures (mutable and immutable) and streaming algorithms (aggregations, group-by and so on, mainly dicts and sequences, with some statistical functions). [BSD][15].
+    url: https://github.com/sirherrbatka/cl-data-structures
+  - title: cl-containers
+    description: "an extensive library of data structures and utilities - queues, trees, heaps, doubly-linked lists, sets, bags,... [MIT][200]"
+    url: https://github.com/hraban/cl-containers
+  - title: cl-ctrie
+    description: lock-free, concurrent, key/value index with efficient memory-mapped persistence and fast transient storage models. [MIT][200].
+    url: https://github.com/danlentz/cl-ctrie
+  - title: bitfield
+    description: Efficiently represent several finite sets or small integers as a single non-negative integer. [MIT][200].
+    url: https://github.com/marcoheisig/bitfield
+  - title: bit-smasher
+    description: Common Lisp library for handling bit vectors, bit vector arithmetic, and type conversions. [MIT][200].
+    url: https://github.com/thephoeron/bit-smasher
+  - title: access
+    description: Consistent and nested access to most common data structures. [BSD_3Clause][15].
+    url: https://github.com/AccelerationNet/access/
+  - title: Pretty printing tree data structures in Common Lisp
+    description: (as a Jupyter notebook)
+    url: https://gist.github.com/WetHat/9682b8f70f0241c37cd5d732784d1577
+- title: Docker images
+  links:
+  - title: cl-docker-images
+    description: Docker images for ABCL, CCL, ECL, and SBCL on Windows (amd64) and Alpine and Debian (amd64, arm64, arm/v7) [BSD_2Clause][17].
+    url: https://common-lisp.net/project/cl-docker-images/
+  - title: base-lisp-image
+    description: base Docker image for Common Lisp projects with SBCL or CCL and the latest ASDF, Qlot and Roswell.
+    url: https://github.com/40ants/base-lisp-image
+  - title: 40ants/setup-lisp
+    description: GitHub Action to Setup Common Lisp tools.
+    url: https://github.com/40ants/setup-lisp
+  - title: fukamachi/dockerfiles
+    description: Dockerfiles for Common Lisp programming. Roswell, SBCL, CCL.
+    url: https://github.com/fukamachi/dockerfiles
+  - title: archlinux-cl
+    description: Docker Arch Linux image with Common Lisp implementations (7 to this day). MIT.
+    url: https://github.com/yitzchak/archlinux-cl
+  - title: docker-lisp-gamedev
+    description: A Docker image containing tools necessary for Common Lisp game development and deployment. Comes in Linux and Windows variety. Thoroughly tested via CI.
+    url: https://gitlab.com/lockie/docker-lisp-gamedev
+- title: Foreign Function Interface, languages interop
+  subcategories:
+  - title: C
+    links:
+    - title: CFFI
+      description: Portable, easy-to-use C foreign function interface. [Expat][14].
+      url: https://github.com/cffi/cffi
+    - title: cffi-ops
+      description: helps write concise CFFI-related code.
+      url: https://github.com/bohonghuang/cffi-ops
+    - title: cffi-objects
+      description: enables fast and convenient interoperation with foreign objects.
+      url: https://github.com/bohonghuang/cffi-object
+    - title: cl-autowrap
+      description: Automatically parses header files into CFFI definitions. [FreeBSD][39].
+      url: https://github.com/rpav/cl-autowrap
+    - title: cl-bindgen
+      description: A command line tool and library for creating Common Lisp language bindings from C header files. [MIT][200].
+      url: https://github.com/sdilts/cl-bindgen
+    - title: cl-gobject-introspection
+      description: "[Gobject Introspection](https://gi.readthedocs.io/en/latest/) FFI. Automatic bindings to call into the C library. [BSD][15]. Generate a lisp interface with [gir2cl](https://github.com/kat-co/gir2cl). [LGPL3][9]."
+      url: https://github.com/andy128k/cl-gobject-introspection
+    - title: cl-cxx-jit
+      description: Common Lisp and C++ interoperation with JIT. [MIT][200].
+      url: https://github.com/Islam0mar/CL-CXX-JIT
+  - title: Clojure
+    links:
+    - title: ABCLJ
+      description: dead easy Clojure to Common lisp interop. EPL-2.0.
+      url: https://github.com/lsevero/abclj
+    - title: Cloture
+      description: Clojure in Common Lisp.
+      url: https://github.com/ruricolist/cloture
+    - title: clj-con
+      description: Clojure-style concurrency operations in Common Lisp. [MIT][200].
+      url: https://github.com/dtenny/clj-con
+    - title: clj-re
+      description: Clojure-style regular expression functions.
+      url: https://github.com/dtenny/clj-re/
+    - title: clj-arrows
+      description: Clojure-compatible threading/transformation/arrow macros for Common Lisp.
+      url: https://github.com/dtenny/clj-arrows
+    - title: with-redefs
+      description: enables rebinding of global functions, inspired by Clojure's with-redefs.
+      url: https://github.com/dtenny/with-redefs
+    - title: cl-oju
+      description: a few idioms, mostly relating to sequences, that I miss when writing Common Lisp. [MIT][200].
+      url: https://github.com/eigenhombre/cl-oju/
+  - title: Erlang
+    links:
+    - title: CLERIC
+      description: a Common Lisp Erlang Interface. An implementation of the Erlang distribution protocol, comparable with erl_interface and jinterface. [MIT][200].
+      url: https://github.com/flambard/CLERIC
+  - title: Java
+    description: (see also LispWorks and ABCL)
+    links:
+    - title: open-ldk
+      description: A Java JIT Compiler and Runtime in Common Lisp. [GPL3.0][89]. (Work In Progress)
+      url: https://github.com/atgreen/openldk
+    - title: FOIL
+      description: Rich Hickey's Foreign Object Interface for Lisp to access the JVM and the CLI/CLR.
+      url: https://github.com/jasom/foil/blob/master/docs/foil.md
+  - title: Objective-C
+    links:
+    - title: cl-nextstep
+      description: Cocoa binding for Common Lisp on macOS.
+      url: https://github.com/byulparan/cl-nextstep
+    - title: objc-lisp-bridge
+      description: A portable reader and bridge for interacting with Objective-C and Cocoa. [MIT][200].
+      url: https://github.com/fiddlerwoaroof/objc-lisp-bridge
+    - title: cocoas
+      description: A toolkit library to help deal with CoreFoundation, Cocoa, and objc. zlib.
+      url: https://codeberg.org/shinmera/cocoas
+  - title: Python
+    links:
+    - title: burgled-batteries
+      description: A bridge between Python and Common Lisp. The goal is that Lisp programs can use Python libraries. Not available on Quicklisp. [MIT][200].
+      url: https://github.com/pinterface/burgled-batteries
+    - title: cl4py
+      description: The library cl4py (pronounce as clappy) allows Python programs to call Common Lisp libraries. [MIT][200].
+      url: https://github.com/marcoheisig/cl4py
+    - title: py4cl
+      description: A library that allows Common Lisp code to access Python libraries. It is basically the inverse of cl4py. [MIT][200].
+      url: https://github.com/bendudson/py4cl
+    - title: py4cl2-cffi
+      description: CFFI based alternative to py4cl2.
+      url: https://github.com/digikar99/py4cl2-cffi
+    - title: cl-python
+      description: an implementation of Python in Common Lisp. [LLGPL][8], not under active development.
+      url: https://github.com/metawilm/cl-python
+  - title: .Net Core
+    links:
+    - title: Bike
+      description: a cross-platform .Net Core interface. [MIT][200].
+      url: https://github.com/Lovesan/bike
+  - title: Emacs Lisp
+    links:
+    - title: CEDAR
+      description: an advance interactive development environment aiming to be Emacs compatible with all the features that come with it. Stalled.
+      url: https://gitlab.com/sasanidas/cedar
+    - title: CLOCC's elisp.lisp
+      description: Emacs Lisp in Common Lisp.
+      url: https://sourceforge.net/p/clocc/hg/ci/default/tree/src/cllib/elisp.lisp
+- title: Game Development
+  links:
+  - title: Trial
+    description: "Trial is an OpenGL game engine with a heavy focus on modularity. It is supposed to provide a large toolkit of useful bits and pieces from which you can create a game. Custom: [zlib][33] with a political clause added."
+    url: https://codeberg.org/shirakumo/trial
+  - title: claw-raylib
+    description: Fully auto-generated Common Lisp bindings to Raylib and Raygui using claw and cffi-object. Apache 2.0.
+    url: https://github.com/bohonghuang/claw-raylib
+  - title: raylib
+    description: "(2025) - Hand-written bindings to Raylib for improved performance and smaller dependency footprint. [MPL-2.0][211]."
+    url: https://github.com/fosskers/raylib/
+  - title: trivial-gamekit
+    description: "With this small framework you would be able to make simple 2D games: draw basic geometric forms, images and text, play sounds and listen to mouse and keyboard input. [MIT][200]."
+    url: https://github.com/borodust/trivial-gamekit
+  - title: Xelf
+    description: Extensible game library. Not available on Quicklisp. [GNU LGPL2.1][11].
+    url: https://gitlab.com/dto/xelf/
+  - title: eon
+    description: An easy-to-use but flexible game framework based on Raylib for Common Lisp. Apache2.0.
+    url: https://github.com/bohonghuang/eon
+  - title: cl-gamepad
+    description: Access to gamepads and joysticks on Windows, Mac OS, and Linux. [zlib][33].
+    url: https://shirakumo.github.io/cl-gamepad
+  - title: cl-mpg123
+    description: and [cl-out123](https://shirakumo.github.io/cl-out123), bindings libraries for libmpg123 and libout123 respectively, giving you fast and easy to use mp3 decoding and cross-platform audio output. [zlib][33].
+    url: https://shirakumo.github.io/cl-mpg123
+  - title: Queen.lisp
+    description: Chess Utilities For Common Lisp. MIT.
+    url: https://github.com/mishoo/queen.lisp
+- title: Graphics
+  description: These are libraries for working with graphics, rather than making GUIs (i.e. widget toolkits), which have their own section.
+  links:
+  - title: Sketch
+    description: A CL framework for the creation of electronic art, graphics, and lots more. [MIT][200].
+    url: https://github.com/vydd/sketch
+  - title: Vecto
+    description: Simple vector drawing library. [FreeBSD][39].
+    url: http://www.xach.com/lisp/vecto/
+  - title: cl-svg
+    description: A basic library for producing SVG files. [Expat][14].
+    url: https://github.com/wmannis/cl-svg
+  - title: trivial-svg
+    description: render SVG images to PNG using Vecto and zpb-ttf. 0BSD.
+    url: https://github.com/calsys456/trivial-svg
+  - title: dufy
+    description: exact color manipulation and conversion in various color models. [MIT][200].
+    url: https://github.com/privet-kitty/dufy
+  - title: opticl
+    description: a library for representing and processing images. [BSD_2Clause][17].
+    url: https://github.com/slyrus/opticl
+  - title: Varjo
+    description: Lisp to GLSL translator. [BSD_2Clause][17].
+    url: https://github.com/cbaggers/varjo
+  - title: zpng
+    description: A library for creating PNG files. [FreeBSD][39].
+    url: http://www.xach.com/lisp/zpng/
+  - title: pngload-fast
+    description: A PNG (Portable Network Graphics) image format decoder in portable Common Lisp with an emphasis on speed. [MIT][200].
+    url: https://github.com/lisp-mirror/pngload
+  - title: imago
+    description: image manipulation library for Common Lisp.
+    url: https://github.com/tokenrove/imago
+  - title: glfw
+    description: An up-to-date Common Lisp bindings library to the most recent GLFW OpenGL context management library.
+    url: https://github.com/shirakumo/glfw
+  - title: cl-cairo2
+    description: Cairo bindings. [Boost 1.0][54]
+    url: https://github.com/rpav/cl-cairo2
+  - title: cl-gd
+    description: A library providing an interface to the GD graphics library. [FreeBSD][39].
+    url: http://weitz.de/cl-gd/
+  - title: cl-horde3d
+    description: FFI bindings to the Horde3D graphics library. Not available on Quicklisp. [EPL 1.0][59]
+    url: https://github.com/anwyn/cl-horde3d/
+  - title: cl-jpeg
+    description: Baseline JPEG encoder and decoder library. [3-clause BSD][15].
+    url: https://github.com/sharplispers/cl-jpeg
+  - title: cl-liballegro
+    description: Interface and bindings to the Allegro 5 game programming library. [zlib][33].
+    url: https://github.com/resttime/cl-liballegro
+  - title: cl-opengl
+    description: CFFI bindings to OpenGL, GLU and GLUT APIs. [3-clause BSD][15].
+    url: https://github.com/3b/cl-opengl
+  - title: cl-sdl2
+    description: Bindings for SDL2 using C2FFI. [Expat][14].
+    url: https://github.com/lispgames/cl-sdl2
+  - title: CLinch
+    description: Common Lisp 2D/3D graphics engine for OpenGL. [FreeBSD][39].
+    url: https://github.com/BradWBeer/CLinch
+  - title: donuts
+    description: Graphviz interface for Common Lisp. [Expat][14].
+    url: https://github.com/tkych/donuts
+  - title: lispbuilder-sdl
+    description: A set of bindings for SDL. [Expat][14].
+    url: https://github.com/lispbuilder/lispbuilder
+  - title: lisp-magick-wand
+    description: ImageMagick bindings. [BSD][15]. Not in Quicklisp.
+    url: https://github.com/ruricolist/lisp-magick-wand
+  - title: okra
+    description: CFFI bindings to Ogre. Not available on Quicklisp. [3-clause BSD][15].
+    url: https://www.common-lisp.net/project/okra/manual.html
+  - title: cl-cuda
+    description: A library to use NVIDIA CUDA in Common Lisp programs. [LLGPL][8].
+    url: https://github.com/takagi/cl-cuda
+- title: GUI
+  description: For an overview and a tutorial on GUI toolkits, see [the Cookbook/GUI](https://lispcookbook.github.io/cl-cookbook/gui.html).
+  links:
+  - title: LispWork's CAPI
+    description: A portable GUI toolkit, with mobile runtime. Proprietary, but comes with a free version.
+    url: http://www.lispworks.com/products/capi.html
+  - title: Allegro's Common Graphics
+    description: a library of functions for writing windowized GUIs for Windows, Mac and Linux. Proprietary with a free version.
+    url: https://franz.com/products/allegro-common-lisp/acl_gui_tools.lhtml
+  - title: cl-gtk4
+    description: GTK4/Libadwaita/WebKit binding for Common Lisp. [LGPL3][9].
+    url: https://github.com/bohonghuang/cl-gtk4
+  - title: cl-cffi-gtk
+    description: Binding for GTK+3. [GNU LGPL2.1][11].
+    url: https://github.com/crategus/cl-cffi-gtk
+  - title: Qtools
+    description: A Qt toolkit, based on CommonQt. [zlib][33] Also [Qtools-ui](https://codeberg.org/shinmera/qtools-ui) (premade UI components), with [videos](https://www.youtube.com/watch?v=KwASFOhYta4&index=7&list=PLkDl6Irujx9Mh3BWdBmt4JtIrwYgihTWp).
+    url: https://codeberg.org/shinmera/qtools/
+  - title: CommonQt
+    description: A Common Lisp binding for Qt4 via QtSmoke. [FreeBSD][39].
+    url: https://github.com/commonqt/commonqt
+  - title: CommonQt5
+    description: bindings for Qt5.
+    url: https://github.com/commonqt/commonqt5/
+  - title: ltk
+    description: A binding for the Tk toolkit. [LLGPL][8] or [GNU LGPL2.1][11].
+    url: http://www.peter-herth.de/ltk/
+  - title: LTk Examples
+    description: Provides LTk examples for the tkdocs tutorial.
+    url: https://peterlane.codeberg.page/ltk-examples/
+  - title: LTk Plotchart
+    description: A wrapper around the tklib/plotchart library to work with LTk. This includes over 20 different chart types (xy-plots, gantt charts, 3d-bar charts etc...).
+    url: https://peterlane.codeberg.page/ltk-plotchart/
+  - title: nodgui
+    description: Bindings for the Tk toolkit, based on Ltk, with syntax sugar and additional widgets. [LLGPL][8].
+    url: https://codeberg.org/cage/nodgui
+  - title: IUP
+    description: CFFI bindings to the [IUP](https://www.tecgraf.puc-rio.br/iup/) Portable User Interface library (pre-ALPHA).
+    url: https://github.com/lispnik/iup/
+  - title: Barium
+    description: an X widget toolkit, directly accessing the X client library and other platform libraries (OpenGL, Cairo). [MIT][200].
+    url: https://tomscii.sig7.se/barium/
+  - title: CocoaInterface
+    description: Cocoa interface for Clozure Common Lisp. Build Cocoa user interface windows dynamically using Lisp code and bypass the typical Xcode processes. It has [good documentation and a tutorial](https://github.com/plkrueger/CocoaInterface/blob/master/Documentation/UserInterfaceTutorial.pdf).
+    url: https://github.com/plkrueger/CocoaInterface/
+  - title: McCLIM
+    description: An implementation of the Common Lisp Interface Manager, version II. [GNU LGPL2.1][11].
+    url: https://common-lisp.net/project/mcclim/
+  - title: example project
+    description: "a Lem editor CLIM interface: [discussion](https://github.com/lem-project/lem/discussions/1311#discussioncomment-10203860), [screenshot](https://framapiaf.org/@frescosecco@mastodon.social/112909105163460836)."
+    url: "https://github.com/lem-project/lem/discussions/1311#discussioncomment-10203860"
+  - title: Anathema
+    description: ", a theme library for McCLIM applications. Unlicense."
+    url: https://codeberg.org/contrapunctus/anathema
+  - title: clim-modern
+    description: A theming library for McCLIM that replaces stock '90s Motif-style widgets with flat, modern-looking equivalents. Fully customizable via themes and per-widget style overrides. MIT. *Built with LLMs*.
+    url: https://git.sr.ht/~hajovonta/clim-modern
+  - title: cl-webkit
+    description: A binding to WebKitGTK+. Also adds web browsing capabilities to an application, leveraging the full power of the WebKit browsing engine. [MIT][200].
+    url: https://github.com/joachifm/cl-webkit
+  - title: ftw
+    description: A Win32 GUI library. [MIT][200].
+    url: https://github.com/fjames86/ftw
+  - title: eql, eql5, eql5-android
+    description: Embedded Qt4 and Qt5 Lisp, embedded in ECL, embeddable in Qt. Port of EQL5 to the Android platform. [MIT][200].
+    url: https://gitlab.com/eql
+  - title: EQL5 on the Android store
+    description: ""
+    url: https://play.google.com/store/apps/details?id=org.eql5.android.repl&pcampaignid=web_share
+  - title: bodge-nuklear
+    description: Wrapper over the [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) immediate mode GUI library. [MIT][200].
+    url: https://github.com/borodust/bodge-nuklear
+  - title: vk
+    description: Common Lisp/CFFI bindings for the Vulkan API. [MIT][200].
+    url: https://github.com/JolifantoBambla/vk
+  - title: file-select
+    description: A library to invoke the native system file dialog to select or create files. Zlib.
+    url: https://codeberg.org/shinmera/file-select
+  subcategories:
+  - title: Web views
+    description: "For Electron, see:"
+    links:
+    - title: Electron-lisp-boilerplate
+      description: a rudimentary boilerplate for building Electron apps that start a Lisp process.
+      url: https://github.com/mikelevins/electron-lisp-boilerplate
+    - title: ceramic
+      description: a wrapper around simpler tools to create and build an Electron app for Common Lisp. It is currently broken and unmaintained, but some tools are workth having a look at.
+      url: https://ceramic.github.io/
+    - title: cl-webui
+      description: bindings for [webui](https://webui.me/), that allows to use any web browser or WebView as GUI.
+      url: https://github.com/garlic0x1/cl-webui/
+    - title: clogframe
+      description: an executable wrapper for webview.h, allowing to display any web application served by a Common Lisp server.
+      url: https://github.com/rabbibotton/clog/tree/main/clogframe
+  - title: Mobile
+    links:
+    - title: LispWork's mobile runtime
+      description: Android and iOs. Proprietary.
+      url: http://www.lispworks.com/products/lw4mr.html
+    - title: LQML
+      description: a lightweight ECL binding to QML (both Qt5 and Qt6) derived from EQL5. LGPL and public domain.
+      url: https://gitlab.com/eql/lqml
+    - title: sbcl-termux-build
+      description: Prebuilt SBCL binary for Android (Termux).
+      url: https://github.com/bohonghuang/sbcl-termux-build/
+    - title: Evergreen-Compose
+      description: Build native Android apps in Evergreen Common Lisp, using Jetpack Compose and Material 3. GPL-3.0-or-later WITH Classpath-exception-2.0.
+      url: https://github.com/atgreen/evergreen-compose
+- title: Implementations
+  subcategories:
+  - title: Open-source and active
+    links:
+    - title: SBCL
+      description: Steel Bank Common Lisp. A fork of CMUCL; compiles to efficient machine code. [Standard compliance][13]. Public domain, with some parts under [Expat][14] and [3-clause BSD][15].
+      url: http://www.sbcl.org/index.html
+    - title: SBCL-GOODIES
+      description: "Distributing binaries with Common Lisp and foreign libraries: libssl, libcrypto and libfixposix are statically baked in. [MIT][200]."
+      url: https://github.com/sionescu/sbcl-goodies
+    - title: Nightly Windows builds of SBCL
+      description: Nightly builds of SBCL using MSYS2 UCRT64. See also [Roswell's SBCL MSI builds](https://github.com/roswell/sbcl_bin/releases/).
+      url: https://github.com/olnw/sbcl-builds
+    - title: SBCL on Chocolatey for Windows
+      description: (unofficial)
+      url: https://community.chocolatey.org/packages/sbcl
+    - title: SBCL Windows builds supporting Windows 7+
+      description: ", packaged into NSIS installer and updated monthly (unofficial)"
+      url: https://github.com/lockie/sbcl-w7
+    - title: CCL
+      description: Clozure Common Lisp; compiler-only implementation, generates native code. [LLGPL][8].
+      url: https://ccl.clozure.com/
+    - title: ECL
+      description: Embeddable Common Lisp; compiles to C. [GNU LGPL2.1][11].
+      url: https://common-lisp.net/project/ecl/
+    - title: cross compilation
+      description: ""
+      url: "https://ecl.common-lisp.dev/static/files/manual/current-manual/System-building.html#Cross-compilation"
+    - title: "blog report: porting Maxima to iOS"
+      description: .
+      url: https://li-yiyang.github.io/lisp/imaxima/
+    - title: eclweb
+      description: is [a proof-of-concept REPL inside a browser](https://repl.chee.party/) using Web Assembly (WASM).
+      url: https://github.com/chee/eclweb
+    - title: ABCL
+      description: Armed Bear Common Lisp; targets the JVM, compiles to bytecode. [Standard conformance][4]. [GNU GPL3][2] with [Classpath exception][3].
+      url: https://common-lisp.net/project/armedbear/
+    - title: abcl-memory-compiler
+      description: a way to compile Java source code to create Java classes at runtime with ABCL. [Apache2][89].
+      url: https://gitlab.com/cl-projects/abcl-memory-compiler
+    - title: py4abcl
+      description: communicate with Python in ABCL.
+      url: https://gitlab.com/cl-projects/py4abcl
+    - title: CLASP
+      description: a new Common Lisp implementation that seamlessly interoperates with C++ libraries and programs using LLVM for compilation to native code. This allows Clasp to take advantage of a vast array of preexisting libraries and programs, such as out of the scientific computing ecosystem. [LGPL2.1][11] (and others).
+      url: https://github.com/drmeister/clasp
+  - title: Proprietary
+    links:
+    - title: LispWorks
+      description: an integrated cross-platform development tool for Common Lisp.
+      url: http://www.lispworks.com/
+    - title: Allegro CL
+      description: provides the full ANSI Common Lisp standard with many extensions.
+      url: https://franz.com/products/allegro-common-lisp/
+  - title: Work in progress
+    links:
+    - title: "LCL - Lua Common Lisp"
+      description: Lua Common Lisp is an implementation of Common Lisp targeting the Lua language. The goal of this project is to provide an implementation of Common Lisp that can be used wherever an unmodified Lua VM is running.
+      url: https://codeberg.org/gsou/LCL
+    - title: Native Android applications with Slime-style development
+      description: see [evergreen-compose](https://github.com/atgreen/evergreen-compose)
+      url: https://github.com/atgreen/evergreen-compose
+  - title: Other implementations
+    links:
+    - title: AmiLisp
+      description: "a compact, portable Common Lisp with native binaries for **macOS, Linux and Windows** as well as the Amiga family: AmigaOS 3+ (68020+) and MorphOS (PPC). A bytecode VM written in portable C, with an optional native JIT (arm64, m68k). [Apache2][89]."
+      url: https://github.com/mdbergmann/amilisp
+    - title: CMUCL
+      description: An implementation from Carnegie Mellon University. Public domain. SBCL is a fork of CMUCL.
+      url: http://www.cons.org/cmucl/
+    - title: GNU CLISP
+      description: A GNU implementation; contains a compiler and an interpreter. [Standard conformance][6]. [GNU GPL3][2]. They develop [on Gitlab](https://gitlab.com/gnu-clisp/clisp).
+      url: http://www.clisp.org/
+    - title: Corman Lisp
+      description: a Common Lisp development environment for Microsoft Windows running on Intel platforms. [MIT][200].
+      url: https://github.com/sharplispers/cormanlisp
+  - title: Tools to work with different implementations
+    description: "You can check the implementations' compatibility to common extensions here: [portability.cl](https://portability.cl)."
+    links:
+    - title: cl-all
+      description: A script to run Lisp snippets in multiple implementations. This allows you to quickly compare implementation behaviour and differences. [zlib][33].
+      url: https://codeberg.org/shinmera/cl-all
+- title: Language libraries
+  subcategories:
+  - title: Lisp parsers
+    links:
+    - title: Eclector
+      description: A portable Common Lisp reader that is highly customizable, can recover from errors and can return concrete syntax trees.
+      url: https://github.com/s-expressionists/Eclector/
+    - title: rewrite-cl
+      description: Read, modify, and write Common Lisp source code while preserving whitespace and comments. MIT. *Built with LLMs*.
+      url: https://github.com/atgreen/rewrite-cl
+    - title: cl-sourcery
+      description: Intercepts all standard CL definition forms (defun, defmacro, defclass, defstruct, etc.) to capture and store the exact source as written — including whitespace, comments, and formatting. MIT. *Built with LLMs*.
+      url: https://github.com/hajovonta/cl-sourcery
+    - title: breeze
+      description: experiments on workflows for Common Lisp. WIP.
+      url: https://github.com/fstamour/breeze/
+  - title: Tree-sitter grammars
+    links:
+    - title: tree-sitter-commonlisp
+      description: Common Lisp grammar for tree-sitter. MIT.
+      url: https://github.com/tree-sitter-grammars/tree-sitter-commonlisp
+    - title: tree-sitter-cl-syntax
+      description: another WIP grammar, ocused specifically on the syntax of the language.
+      url: https://codeberg.org/zshaftel/tree-sitter-cl-syntax
+- title: Language extensions
+  links:
+  - title: alexandria
+    description: A general-purpose utility library. Public domain.
+    url: https://common-lisp.net/project/alexandria/
+  - title: serapeum
+    description: Another general-purpose utility library. [Expat][14].
+    url: https://github.com/ruricolist/serapeum/
+  - title: rutils
+    description: radical yet reasonable syntactic utilities for Common Lisp. [MIT][200].
+    url: https://github.com/vseloved/rutils
+  - title: generic-cl
+    description: Generic function interface to standard Common Lisp functions (equality, comparison, arithmetic, objects, iterator, sequences,…). [MIT][200].
+    url: https://github.com/alex-gutev/generic-cl/
+  - title: anaphora
+    description: A collection of anaphoric macros. Public domain.
+    url: https://common-lisp.net/project/anaphora/
+  - title: arrow-macros
+    description: Clojure-like threading macros. [MIT][200].
+    url: https://github.com/hipeta/arrow-macros
+  - title: hu.dwim.walker
+    description: a code walker and unwalker (aka AST parser and unparser). [BSD][15]. See also [this blog post](http://40ants.com/lisp-project-of-the-day/2020/04/0044-hu.dwim.walker.html).
+    url: https://github.com/hu-dwim/hu.dwim.walker
+  subcategories:
+  - title: Pattern matching
+    links:
+    - title: trivia
+      description: Optimized pattern-matching library. [LLGPL][8].
+      url: https://github.com/guicho271828/trivia/
+  - title: Portability layers
+    description: "A large list of portability layers is collected here: [portability.cl/](https://portability.cl/). Here are some of them:"
+    links:
+    - title: trivial-arguments
+      description: A portable library to retrieve the arguments list and argument types of a function. [zlib][33].
+      url: https://codeberg.org/shinmera/trivial-arguments
+    - title: definitions
+      description: a general definitions introspection library. It gives you the ability to retrieve definitions or bindings associated with designators such as symbols, packages, and names in general. [zlib][33].
+      url: https://codeberg.org/shinmera/definitions
+    - title: DRef
+      description: Another definition introspection library with extensive documentation, tests and an emphasis on extensibility. [MIT][200].
+      url: https://github.com/melisgl/dref
+    - title: dissect
+      description: when a lot of projects use the “trivial-backtrace” system that just gives them a string with a backtrace, Dissect allows you to capture, step, and completely inspect the stack trace on a variety of Lisp implementations. Also very useful for logging and other situations where execution is automatically continued, but the information of the current stack is still useful to store somewhere. [zlib][33].
+      url: https://shinmera.github.io/dissect
+  - title: Changing the syntax
+    links:
+    - title: cl-annot
+      description: Python-like annotations for Common Lisp. [LLGPL][8].
+      url: https://github.com/m2ym/cl-annot
+    - title: cl-annot-revisit
+      description: re-implementation of cl-annot. WTFPL.
+      url: https://github.com/y2q-actionman/cl-annot-revisit/
+    - title: cl-reader
+      description: A utility library intended at providing reader macros for lambdas, mapping, accessors, hash-tables and hash-sets. [MIT][200].
+      url: https://github.com/digikar99/reader
+    - title: clamp
+      description: Arc language's brevity and conciseness to Common Lisp. [Artistic License 2.0][51].
+      url: https://github.com/malisper/Clamp
+    - title: cl-interpol
+      description: A set of reader modifications to allow string interpolation. [BSD][15].
+      url: https://github.com/edicl/cl-interpol/
+    - title: mstrings
+      description: a reader macro to provide visually appealing multiline blocks. An M-string trims leading whitespace, concatenates lines together, etc. [BSD_3Clause][15].
+      url: https://git.sr.ht/~shunter/mstrings
+    - title: pythonic-string-reader
+      description: A simple and unobtrusive read table modification inspired by Python's three quote strings. [BSD_3Clause][15].
+      url: https://github.com/smithzvk/pythonic-string-reader
+    - title: cl-heredoc
+      description: "a [\"heredocs\"](https://github.com/outergod/cl-heredoc) dispatcher. [GPL3][2]. Allows to write: `#>eof>Write whatever (you) \"want\", no matter what characters, until the magic end sequence has been reached.eof`"
+      url: https://github.com/outergod/cl-heredoc
+    - title: Moonli
+      description: a Julia/Python-ish syntax layer that transpiles to Common Lisp.
+      url: https://gitlab.com/digikar/moonli
+  - title: CLOS extensions
+    links:
+    - title: closer-mop
+      description: A compatibility layer that rectifies many absent or incorrect MOP features. [Expat][14].
+      url: https://codeberg.org/pcostanza/closer-mop
+    - title: specialization-store
+      description: generic functions based on types. Simplified BSD License variant.
+      url: https://github.com/markcox80/specialization-store/
+    - title: filtered-functions
+      description: enable the use of arbitrary predicates for selecting and applying methods. [MIT][200].
+      url: https://github.com/pcostanza/filtered-functions
+    - title: inlined-generic-function
+      description: Bringing the speed of Static Dispatch to CLOS. [LLGPL][8].
+      url: https://github.com/guicho271828/inlined-generic-function
+    - title: static-dispatch
+      description: allows standard generic function dispatch to be performed statically (at compile time) rather than dynamically (runtime). This is similar to what is known as "overloading" in languages such as C++ and Java. [MIT][200].
+      url: https://github.com/alex-gutev/static-dispatch
+    - title: dynamic-mixins
+      description: simple, dynamic class combination. [BSD_2Clause][17].
+      url: https://github.com/rpav/dynamic-mixins
+    - title: fast-generic-functions
+      description: Seal your generic functions for an extra boost in performance. [MIT][200].
+      url: https://github.com/marcoheisig/fast-generic-functions
+    - title: polymorphic functions
+      description: A function type to dispatch on types instead of classes with partial support for dispatching on optional and keyword argument types. Still experimental (May, 2021). [MIT][200].
+      url: https://github.com/digikar99/polymorphic-functions
+    - title: defclass-std
+      description: a shortcut macro to write DEFCLASS and PRINT-OBJECT forms quickly. [LLGPL][8].
+      url: https://github.com/lisp-maintainers/defclass-std
+    - title: nclasses
+      description: Syntactic sugar for class and generic function declarations. Features type inference, automatic accessors, inline initform syntax, automatic exports, and other conveniences. [BSD][15].
+      url: https://github.com/atlas-engineer/nclasses
+    - title: slot-extra-options
+      description: lets you build a metaclass which in turn lets you specify extra slot options in its classes. [LGPL3][9].
+      url: https://github.com/some-mthfka/slot-extra-options
+  - title: Function extensions
+    links:
+    - title: cl-hooks
+      description: Hooks extension point mechanism (as known, e.g., from GNU Emacs). LGPL.
+      url: https://github.com/scymtym/architecture.hooks/
+    - title: method-hooks
+      description: When CLOS method combination allow only one hook per method, this library allows an arbitrary number of them. Mozilla Public Licence.
+      url: https://gitlab.com/Gnuxie/method-hooks
+    - title: cl-advice
+      description: an attempt of portable layer advice library for SBCL, CCL, LispWorks and Allegro. Not in Quicklisp.
+      url: https://github.com/lisp-mirror/budden-tools/blob/213ab2b52a1b0c0b496efd30c3b5143f5c8e1ff2/cl-advice/README.md
+    - title: nhooks
+      description: an enhanced implementation of hooks (extension points) with crucial improvements.
+      url: https://github.com/atlas-engineer/nhooks
+  - title: Iteration
+    links:
+    - title: iterate
+      description: An iteration construct for Common Lisp which is extensible and Lispier. [MIT][200].
+      url: https://common-lisp.net/project/iterate/
+    - title: for
+      description: A concise, lispy and extensible iteration macro. It is extensible and sensible, and unlike iterate it does not require code-walking and is easier to extend. [zlib][33].
+      url: https://shinmera.github.io/for/
+    - title: series
+      description: Functional style without any runtime penalty at all. [MIT][200].
+      url: https://series.sourceforge.net/
+    - title: trivial-do
+      description: Additional dolist style macros for Common Lisp. [MIT][200].
+      url: https://github.com/yitzchak/trivial-do/
+    - title: doplus
+      description: another extensible iteration library, similar to :for.
+      url: https://github.com/alessiostalla/doplus
+    - title: transducers
+      description: Ergonomic, efficient data processing. [MPL-2.0][211].
+      url: https://github.com/fosskers/transducers/
+    - title: snakes
+      description: Python style generators for Common Lisp. Includes a port of itertools. [Apache2][89].
+      url: https://github.com/BnMcGn/snakes
+    - title: picl
+      description: An (almost) complete port of Python's itertools package, complete with laziness where applicable, and not relying on cl-cont. [MIT][200].
+      url: https://github.com/anlsh/picl
+    - title: gtwiwtg
+      description: A lazy sequences library. Similar to 'series' but not as complete. However it has a 'modern' API with stuff like `take`, `filter`, `for`, `fold`, etc. that is easy to use.
+      url: https://cicadas.surf/cgit/colin/gtwiwtg.git/about/
+    - title: gmap
+      description: A concise and extensible iteration facility that has the advantage of integrating well with FSet (see the Data Structures section), as it was written by the same author. In Quicklisp as part of `misc-extensions`. Public domain.
+      url: https://github.com/slburson/misc-extensions
+    - title: Khazern
+      description: An implementation of CL:LOOP that can be used in any CL implementation without replacing the core CL:LOOP, is extensible and has a "batteries included" extension system with many useful iteration constructs.
+      url: https://github.com/s-expressionists/Khazern
+    - title: loop-continue
+      description: the well known "continue" keyword for loop, as well as `tag` and `go`. Supports multiple implementations. Apache2.0.
+      url: https://github.com/Gleefre/loop-continue
+  - title: Lambda shorthands
+    links:
+    - title: fn
+      description: a couple of lambda shorthand macros. `(fn* (+ _ _)) --> (lambda (_) (+ _ _))`. Public domain.
+      url: https://github.com/cbaggers/fn
+    - title: f-underscore
+      description: a tiny library of functional programming utils. `(f_ (+ _ _)) -> (lambda (_) (+ _ _))`. Public domain.
+      url: https://gitlab.common-lisp.net/bpm/f-underscore
+    - title: cl-punch
+      description: Scala-like anonymous lambda literals. `(mapcar ^(* 2 _) '(1 2 3 4 5))`. [MIT][200].
+      url: https://github.com/windymelt/cl-punch/
+  - title: Non-deterministic, logic programming
+    links:
+    - title: cl-prolog2
+      description: Common Interface to ISO Prolog implementations from Common Lisp. [MIT][200].
+      url: https://github.com/guicho271828/cl-prolog2
+    - title: Screamer
+      description: augment Common Lisp with practically all of the functionality of both Prolog and constraint logic programming languages. [Blog post](https://chriskohlhepp.wordpress.com/reasoning-systems/specification-driven-programming-in-common-lisp/) solving Project Euler puzzles. [MIT][200].
+      url: https://github.com/nikodemus/screamer
+    - title: Screamer+
+      description: increasing the expressiveness of SCREAMER. [MIT][200].
+      url: https://github.com/yakovzaytsev/screamer-plus
+    - title: AP5
+      description: allows users to program in a model of first order logic or a relational database. 1989, updated 2024. Public domain.
+      url: https://ap5.com/
+    - title: Temperance
+      description: logic programming. [MIT][200]. A focus on performance, with General Game Playing in mind.
+      url: https://github.com/sjl/temperance
+  - title: Reactive programming
+    links:
+    - title: Cells
+      description: an implementation of the dataflow programming paradigm, reactive spreadsheet-like expressiveness for CLOS. Used to build an [algebra learning system](http://tiltontec.com/). With [documentation](https://github.com/stefano/cells-doc/). Lisp LGPL.
+      url: https://github.com/kennytilton/cells
+    - title: lwcells
+      description: Light Weight Cells.
+      url: https://github.com/kchanqvq/lwcells
+  - title: Contract programming
+    links:
+    - title: quid-pro-quo
+      description: a contract programming library in the style of Eiffel’s Design by Contract ™. Public domain.
+      url: https://github.com/sellout/quid-pro-quo
+  - title: Typing
+    links:
+    - title: Coalton
+      description: an efficient, statically typed functional programming language that supercharges Common Lisp. [MIT][200].
+      url: https://github.com/coalton-lang/coalton/
+    - title: flime
+      description: Real-time, project-wide Coalton compilation with isolated processes for LSP integration. [MIT][200].
+      url: https://github.com/fukamachi/flime
+    - title: tokyo-tojo-json
+      description: a JSON parser implemented in Coalton.
+      url: https://github.com/tojoqk/tokyo.tojo.json
+    - title: coalton-threads
+      description: primitive thread and concurrency operations for Coalton.
+      url: https://github.com/garlic0x1/coalton-threads
+    - title: coalton-io
+      description: Functional IO interfaces. Includes terminal IO, file system IO, random variables, mutable variables, multithreading, and safely sharing state between threads.
+      url: https://github.com/Jason94/coalton-io
+    - title: mine editor
+      description: an integrated development environment for Coalton and Common Lisp for Windows, macOS, and Linux.
+      url: https://coalton-lang.github.io/mine/
+    - title: Lem editor mode for Coalton
+      description: syntax highlighting, code completion, autodoc, interactive compilation commands (`coalton-compile-defun`, `C-c C-c`).
+      url: https://lem-project.github.io/modes/coalton-lang/
+    - title: Slime contrib for Coalton
+      description: shows type signatures. With a short demo video.
+      url: https://github.com/slime/slime/pull/919
+    - title: Coalton.app playground
+      description: a web-based REPL for Coalton. [blog post announce](https://abacusnoir.com/2025/08/12/coalton-playground-type-safe-lisp-in-your-browser/).
+      url: https://coalton.app/
+    - title: smelter
+      description: a zero setup Coalton (and CL) scripts runner, with some batteries (JSON, HTTP, filesystem, process utilities).
+      url: https://smelter.app/
+    - title: trivial-types
+      description: provides missing but important type definitions such as `proper-list`, `association-list`, `property-list` and `tuple`. [LLGPL][8].
+      url: https://github.com/m2ym/trivial-types
+    - title: defstar
+      description: a collection of macros for easy inclusion of type declarations for arguments in lambda lists. [GNU GPL3][2]
+      url: https://bitbucket.org/eeeickythump/defstar/src/master/
+    - title: algebraic-data-types
+      description: defining algebraic data types in a similar spirit to Haskell or Standard ML, as well as for operating on them. [BSD_3Clause][15].
+      url: https://github.com/stylewarning/cl-algebraic-data-type
+    - title: typo
+      description: A portable type inference library for Common Lisp. [MIT][200].
+      url: https://github.com/marcoheisig/Typo/
+  - title: Theorem provers
+    links:
+    - title: ACL2
+      description: a logic and programming language in which you can model computer systems, together with a tool to help you prove properties of those models.
+      url: https://www.cs.utexas.edu/users/moore/acl2/
+    - title: Proofpad
+      description: ", an online IDE for ACL2."
+      url: https://github.com/calebegg/proof-pad/
+    - title: ACL2-kernel
+      description: ", a Jupyter Kernel for ACL2."
+      url: https://github.com/tani/acl2-kernel
+    - title: Proceedings of the 19th International Workshop on the ACL2 theorem prover and its applications, 2025 (PDF)
+      description: ""
+      url: https://cgi.cse.unsw.edu.au/~eptcs/Published/ACL2in2025/Proceedings.pdf
+- title: Learning and Tutorials
+  subcategories:
+  - title: Beginner
+    links:
+    - title: "Learn X in Y minutes - Where X = Common Lisp"
+      description: Small Common Lisp tutorial covering the essentials.
+      url: https://learnxinyminutes.com/docs/common-lisp/
+    - title: Lisp Koans
+      description: The project guides the learner progressively through many Common Lisp language features.
+      url: https://github.com/google/lisp-koans
+    - title: Practical Common Lisp
+      description: A good introductory text to Common Lisp, with practical examples.
+      url: http://www.gigamonkeys.com/book/
+    - title: "Common LISP: A Gentle Introduction to Symbolic Computation"
+      description: A nice introduction into the language.
+      url: http://www.cs.cmu.edu/afs/cs.cmu.edu/user/dst/www/LispBook/index.html
+    - title: Successful Lisp
+      description: A good book for beginners with some programming background.
+      url: http://successful-lisp.blogspot.com/
+    - title: Lisp Quickstart
+      description: A good tutorial to get up and code Common Lisp quickly.
+      url: https://cs.gmu.edu/~sean/lisp/LispTutorial.html
+    - title: Casting SPELs in LISP
+      description: A fun way to learn LISP while reading a comic book.
+      url: http://www.lisperati.com/casting.html
+    - title: "Common Lisp Programming: from novice to effective developer"
+      description: A learning video series on the Udemy platform (*full content under paid access*). By an active lisper and community contributor (@vindarel). [Github home](https://github.com/vindarel/common-lisp-course-in-videos/).
+      url: https://www.udemy.com/course/common-lisp-programming/?referralCode=2F3D698BBC4326F94358
+  - title: Intermediate
+    links:
+    - title: The Common Lisp Cookbook
+      description: ""
+      url: https://lispcookbook.github.io/cl-cookbook/
+    - title: Lisp Tips
+      description: A blog with useful tips and tricks.
+      url: https://github.com/lisp-tips/lisp-tips/issues/
+    - title: Lisp project of the day
+      description: A blog showcasing many Lisp libraries.
+      url: http://40ants.com/lisp-project-of-the-day/
+    - title: Static type checking in the programmable programming language
+      description: ""
+      url: https://medium.com/@MartinCracauer/static-type-checking-in-the-programmable-programming-language-lisp-79bb79eb068a
+    - title: Loving Common Lisp, or the Savvy Programmer's Secret Weapon
+      description: Quick introduction to Common Lisp with many examples. A particular focus is on how to use Large Language Models (LLMs).
+      url: https://leanpub.com/lovinglisp
+  - title: Advanced
+    links:
+    - title: Let Over Lambda
+      description: A book on advanced macro techniques. The first six chapters are available online.
+      url: http://letoverlambda.com/
+    - title: On Lisp
+      description: Paul Graham's amazing book on Lisp macros (and other interesting things).
+      url: http://www.paulgraham.com/onlisp.html
+    - title: Programming Algorithms in Lisp
+      description: Updated version of "[Programming Algorithms](https://leanpub.com/progalgs)"; A comprehensive guide to writing efficient programs with data structures and algorithms in Lisp.
+      url: https://link.springer.com/book/10.1007/978-1-4842-6428-7
+    - title: SBCL internals
+      description: ""
+      url: https://simonsafar.com/2020/sbcl/
+    - title: sbcl-wiki
+      description: an open wiki to document SBCL's internals.
+      url: https://github.com/guicho271828/sbcl-wiki/wiki
+  - title: Coding platforms
+    links:
+    - title: Codewars
+      description: a code training platform, with Common Lisp support (SBCL).
+      url: https://docs.codewars.com/languages/commonlisp/
+  - title: Web Development
+    links:
+    - title: Section on Web Development in The Common Lisp Cookbook
+      description: An introductory tutorial covering web server setup, routing, weblocks, templating, error handling, packaging, hot reloading, database connection, and deployment, amongst other topics in the current lisp web development ecosystem.
+      url: https://lispcookbook.github.io/cl-cookbook/web.html
+  - title: Reference
+    links:
+    - title: Common Lisp Quick Reference
+      description: A distilled, pocket-size version of the ANSI CL spec. Available for download as a PDF.
+      url: http://clqr.boundp.org/index.html
+    - title: CLHS
+      description: The Common Lisp HyperSpec; the ANSI CL standard, in hypertext form.
+      url: http://www.lispworks.com/documentation/lw50/CLHS/Front/index.htm
+    - title: CLOS MOP specification
+      description: A modern public domain online version of chapters 5 and 6 of The Art of the Metaobject Protocol
+      url: https://clos-mop.hexstreamsoft.com/
+    - title: Common Lisp Standard Draft (pdf)
+      description: The standard draft of the Common Lisp specifications, in a well formatted PDF with a sidebar.
+      url: https://franz.com/support/documentation/cl-ansi-standard-draft-w-sidebar.pdf
+    - title: which can be read online
+      description: ""
+      url: https://mmontone.github.io/dpans2texi/
+    - title: Common Lisp the Language
+      description: The original standard for Common Lisp before the ANSI spec.
+      url: http://www.cs.cmu.edu/Groups/AI/html/cltl/cltl2.html
+    - title: CLtL2, in PDF format
+      description: ""
+      url: https://github.com/mmontone/cltl2-doc
+    - title: Minispec
+      description: A friendlier, but less-complete, version of CLHS. Also contains documentation for some commonly-used CL libraries (such as Alexandria).
+      url: https://lamberta.github.io/minispec/
+    - title: Simplified Common Lisp reference
+      description: The simplified version of CLHS.
+      url: http://jtra.cz/stuff/lisp/sclr/index.html
+    - title: CDR
+      description: "Common Lisp Document Repository. a repository of documents that are of interest to the Common Lisp community. The most important property of a CDR document is that it will never change: if you refer to it, you can be sure that your reference will always refer to exactly the same document."
+      url: https://cdr.common-lisp.dev/
+  - title: Beginner
+    links:
+    - title: Land of Lisp
+      description: A fun, game-oriented introduction to Common Lisp.
+      url: http://landoflisp.com/
+    - title: Practical Common Lisp
+      description: A good introductory text to Common Lisp, with practical examples.
+      url: http://www.gigamonkeys.com/book/
+  - title: Intermediate
+    links:
+    - title: ANSI Common Lisp
+      description: A thorough, practical covering of the entire language, with exercises. Not recommended as a starter text, due to [some caveats][20].
+      url: http://www.paulgraham.com/acl.html
+    - title: Common Lisp Recipes
+      description: "**Common Lisp Recipes** is a collection of solutions to problems and answers to questions you are likely to encounter when writing real-world applications in Common Lisp. Published in 2015."
+      url: http://weitz.de/cl-recipes/
+  - title: Advanced
+    links:
+    - title: Let Over Lambda
+      description: A book on advanced macro techniques. All eight chapters are available in the print copy.
+      url: http://letoverlambda.com/
+    - title: "Object-Oriented Programming in Common Lisp: A Programmer's Guide to CLOS"
+      description: An old, but very thorough book on CLOS.
+      url: http://www.goodreads.com/book/show/1175730.Object_Oriented_Programming_in_Common_LISP
+    - title: "Paradigms of Artificial Intelligence Programming: Case Studies in Common Lisp"
+      description: A book on programming AI that covers some advanced Lisp.
+      url: http://norvig.com/paip.html
+    - title: PAIP-lisp
+      description: Lisp code for the textbook "Paradigms of Artificial Intelligence Programming".
+      url: https://github.com/norvig/paip-lisp
+    - title: Norvig's Lisp style
+      description: ""
+      url: https://www.cs.umd.edu/~nau/cmsc421/norvig-lisp-style.pdf
+  - title: Other books
+    links:
+    - title: Building Problem Solvers
+      description: "([PDF](https://www.qrg.northwestern.edu/BPS/BPS-Searchable.pdf)) by Ken Forbus and Johan de Kleer, made available for free by MIT Press - a unique book among standard artificial intelligence texts in combining science and engineering, theory and craft to describe the construction of AI reasoning systems, and including code illustrating the ideas."
+      url: https://www.qrg.northwestern.edu/BPS/readme.html
+  - title: Community
+    links:
+    - title: /r/Common_Lisp
+      description: subreddit about Common Lisp
+      url: https://www.reddit.com/r/Common_Lisp/
+    - title: /r/learnlisp
+      description: a subreddit to ask questions and get help about Lisp
+      url: https://www.reddit.com/r/learnlisp/
+    - title: common-lisp.net
+      description: ""
+      url: https://common-lisp.net
+    - title: Lisp Discord Server
+      description: ""
+      url: https://discord.gg/hhk46CE
+    - title: "#commonlisp"
+      description: "on Libera Chat - main Common Lisp IRC channel."
+      url: https://irclog.tymoon.eu/libera/%23commonlisp
+    - title: "#lisp"
+      description: "on Libera Chat - IRC channel for all Lisp dialects."
+      url: https://irclog.tymoon.eu/libera/%23lisp
+    - title: Planet Lisp
+      description: A meta blog that collects the contents of various Lisp-related blogs.
+      url: http://planet.lisp.org/
+    - title: Lisp Jabber/XMPP channel
+      description: ""
+      url: "https://xmpp.link/#lisp@conference.a3.pm?join"
+    - title: Matrix-for-lispers
+      description: a space for chatting about different lisp topics with support for persistency, markdown, screenshots.
+      url: https://web.matrix-for-lispers.net/
+  - title: Showcase
+    links:
+    - title: lisp-lang.org
+      description: ""
+      url: https://lisp-lang.org/
+    - title: lisp-screenshots.org
+      description: ""
+      url: https://www.lisp-screenshots.org/
+    - title: awesome-lisp-companies
+      description: ""
+      url: https://github.com/azzamsa/awesome-lisp-companies/
+    - title: cl-software
+      description: ""
+      url: https://github.com/azzamsa/awesome-cl-software
+- title: Library Manager
+  links:
+  - title: Quicklisp
+    description: A library manager containing many libraries, with easy depencency management. [Expat][14].
+    url: https://www.quicklisp.org/beta/
+  - title: ql-https
+    description: shell out to cURL and use HTTPS by default.
+    url: https://github.com/rudolfochrist/ql-https
+  - title: Quicklisp bundles
+    description: self-contained sets of systems that are exported from Quicklisp and loadable without involving Quicklisp.
+    url: https://quicklisp.org/beta/bundles.html
+  - title: ocicl
+    description: A modern dependency management tool with novel features. [MIT][200].
+    url: https://github.com/ocicl/ocicl
+  - title: Ultralisp
+    description: A Quicklisp distribution which updates every 5 minutes and to which one can add his project in one click. [BSD][15].
+    url: http://ultralisp.org/
+  - title: Roswell
+    description: a Lisp implementation installer, script launcher and more. [MIT][200].
+    url: https://github.com/roswell/roswell
+  - title: Qlot
+    description: A project-local library installer, similar to Bundler or Virtualenv. [Expat][14].
+    url: https://github.com/fukamachi/qlot
+  - title: vend
+    description: Just vendor your dependencies! [MPL-2.0][211].
+    url: https://github.com/fosskers/vend
+  - title: CLPM
+    description: A package manager for Common Lisp that strives to cleanly separate the package manager process itself from the client image that uses it. [BSD_2Clause][17].
+    url: https://www.clpm.dev
+  - title: trivial-system-loader
+    description: A system installation/loading abstraction for Common Lisp.
+    url: https://github.com/atgreen/trivial-system-loader
+  - title: Quicksys
+    description: install systems from multiple Quicklisp distributions. [MIT][200].
+    url: https://lisp.com.br/quicksys/
+  - title: Quickutil
+    description: A utility manager, similar to Quicklisp, but for small utilities rather than whole libraries. [3-clause BSD][15].
+    url: https://github.com/stylewarning/quickutil
+  - title: redist
+    description: facilities to produce Quicklisp distributions.
+    url: https://github.com/shirakumo/redist
+  - title: quick-patch
+    description: easily override quicklisp projects without using git submodules. [MPL-2.0][211].
+    url: https://github.com/tdrhq/quick-patch/
+  - title: print-licenses
+    description: print licenses used by a project and its dependencies. [MIT][200].
+    url: https://github.com/vindarel/print-licenses
+  - title: asdf-dependency-graph
+    description: A minimal wrapper around `dot` to generate an image of the dependencies graph.
+    url: https://github.com/digikar99/asdf-dependency-graph/
+  subcategories:
+  - title: Interfaces to other package managers
+    links:
+    - title: linux-packaging
+      description: build .deb, .rpm or .pkg packages for your application with a single ASDF declaration. Uses fpm under the hood. [MIT][200].
+      url: https://gitlab.com/ralt/linux-packaging
+    - title: qldeb
+      description: Quicklisp systems to debian packages, along with [deb-packager](https://github.com/ralt/deb-packager) (simply create a debian package by defining an s-expression). Both [MIT][200].
+      url: https://github.com/ralt/qldeb
+    - title: ql-to-deb
+      description: Update cl-* debian packages from Quicklisp releases. WTFPL.
+      url: https://github.com/dimitri/ql-to-deb
+    - title: dh-quicklisp-buildapp
+      description: debhelper utility to let you compile your quicklisp-based Common Lisp code into a buildapp binary in a .deb with almost no effort. [MIT][200].
+      url: https://github.com/ralt/dh-quicklisp-buildapp
+    - title: cl-brewer
+      description: Homebrew formula builder for (command line) common lisp applications. Public domain.
+      url: https://github.com/can3p/cl-brewer
+    - title: flatpack-common-lisp
+      description: A BuildStream project for building Flatpak based runtime environments for Common Lisp applications.
+      url: https://gitlab.com/ralph-schleicher/flatpak-common-lisp
+    - title: alien-works-delivery
+      description: WIP system for delivering Common Lisp applications as executable bundles. For now it only supports AppImage format for Linux and MSIX for Windows, but .APK for Android and later MacOSX and iOS bundle formats are planned too.
+      url: https://github.com/borodust/alien-works-delivery
+    - title: cl-nix-lite
+      description: Common Lisp module for Nix, without Quicklisp. [AGPL-3.0][51]
+      url: https://github.com/hraban/cl-nix-lite
+    - title: asdf-sbcl
+      description: ", a plugin for the universal package manager."
+      url: https://github.com/smashedtoatoms/asdf-sbcl
+    - title: this Youtube video
+      description: (by 40ants, 2023) on how to use alien-works-delivery and linux-packaging.
+      url: https://www.youtube.com/watch?v=lGS4sr6AzKw
+- title: Network and Internet
+  description: See [Cliki](http://www.cliki.net/Web) for more.
+  subcategories:
+  - title: HTTP clients
+    links:
+    - title: Dexador
+      description: An HTTP client, that aims at replacing Drakma. [MIT][200].
+      url: https://github.com/fukamachi/dexador
+    - title: Carrier
+      description: A lightweight, async HTTP client built on top of cl-async and fast-http. [MIT][200].
+      url: https://github.com/orthecreedence/carrier
+    - title: fast-http
+      description: A fast HTTP request/response parser for Common Lisp. [MIT][200].
+      url: https://github.com/fukamachi/fast-http
+    - title: http2
+      description: HTTP/2 implementation in Common Lisp. [MIT][200].
+      url: https://github.com/zellerin/http2/
+  - title: HTTP Servers
+    links:
+    - title: Hunchentoot
+      description: A web server. [2-clause BSD][207]
+      url: http://weitz.de/hunchentoot/
+    - title: Clack
+      description: A web application environment inspired by Rack and WSGI. [LLGPL][8]. Provides a unified interface to a webserver of choice (default is Hunchentoot). With more [getting started guide](https://jasom.github.io/clack-tutorial/posts/getting-started-with-clack/).
+      url: https://github.com/fukamachi/clack
+    - title: wookie
+      description: Asynchronous HTTP server. [Expat][14].
+      url: https://github.com/orthecreedence/wookie
+    - title: woo
+      description: A fast non-blocking HTTP server on top of libev. [MIT][200].
+      url: https://github.com/fukamachi/woo
+    - title: portableaserve
+      description: an attempt to provide the functionality of Franz.com's [AllegroServe web server](https://github.com/franzinc/aserve) (open-source but tied to AllegroCL) to other lisp implementations.
+      url: https://github.com/sharplispers/portableaserve
+    - title: zaserve
+      description: a portable fork of AllegroServe [LLGPL][8].
+      url: https://github.com/gendl/aserve
+    - title: cl-http2-protocol
+      description: "(*archived*) - a pure Common Lisp transport agnostic implementation of the HTTP/2 protocol at draft-14. [MIT][200]."
+      url: https://github.com/akamai/cl-http2-protocol
+    subcategories:
+    - title: Hunchentoot plugins
+      links:
+      - title: easy-routes
+        description: a routes handling system on top of Hunchentoot. It supports dispatch based on HTTP method, arguments extraction from the url path, decorators, url generation from route name, etc. [MIT][200].
+        url: https://github.com/mmontone/easy-routes
+      - title: hunchentoot-cgi
+        description: a library for executing CGI scripts from the hunchentoot webserver. [BSD][207].
+        url: https://github.com/slyrus/hunchentoot-cgi
+      - title: hunchentoot-multi-acceptor
+        description: Route multiple domains (virtual hosts) on a single hunchentoot acceptor using a single port. [Apache2.0][89].
+        url: https://github.com/moderninterpreters/hunchentoot-multi-acceptor/
+      - title: hunchentoot-errors
+        description: Augments Hunchentoot error pages and logs with request and session information. [MIT][200].
+        url: https://github.com/mmontone/hunchentoot-errors
+      - title: hunchentoot-stuck-connection-monitor
+        description: Monitors hunchentoot connections and logs the connections stuck in the same state for a long time.
+        url: https://github.com/avodonosov/hunchentoot-stuck-connection-monitor/
+      - title: cl-tbnl-gserver-tmgr
+        description: Hunchentoot Gserver-based taskmanager. cl-gserver is an actor-like message-passing library (see below in "Actors pattern"). Experimental.
+        url: https://github.com/mdbergmann/cl-tbnl-gserver-tmgr
+      - title: hunchentoot-recycling-taskmaster
+        description: a taskmaster implementation for Hunchentoot, aiming to improve connection establishment efficiency through thread-pooling and flexible thread count adjustment. BSD_2Clause.
+        url: https://github.com/y2q-actionman/hunchentoot-recycling-taskmaster
+    - title: Clack plugins
+      links:
+      - title: tiny-routes
+        description: A tiny routing library for Common Lisp targeting Clack. [BSD_3Clause][15].
+        url: https://github.com/jeko2000/tiny-routes
+      - title: clack-errors
+        description: Error page middleware for Clack. Unmaintained. [LLGPL][8].
+        url: https://github.com/eudoxia0/clack-errors
+      - title: clath
+        description: a single sign-on middleware for Clack. It allows basic login with OAuth1.0a, OAuth2 and OpenID. At the time of writing, it supports authentication from Google, Twitter, LinkedIn, StackExchange, Reddit and Github. [Apache2.0][89].
+        url: https://github.com/BnMcGn/clath
+      - title: clack-pretend
+        description: a testing and debugging tool for clack. [Apache2.0][89].
+        url: https://github.com/BnMcGn/clack-pretend
+      - title: hismetic
+        description: Security for Clack-based web applications. [Expat][14].
+        url: https://github.com/dertuxmalwieder/cl-hismetic
+      - title: live-reload
+        description: Live reload prototype for clack. [LLGPL][8].
+        url: https://github.com/knobo/live-reload
+      - title: clack-static-asset-middleware
+        description: a cache-busting static asset middleware for the clack. [MIT][200].
+        url: https://github.com/fisxoj/clack-static-asset-middleware
+      - title: lack-expression-cache
+        description: lack middleware for compressing and caching static resources. MIT.
+        url: https://github.com/daninus14/lack-compression-cache
+      - title: lack-rerouter
+        description: lack middleware to reroute URIs of requests. MIT.
+        url: https://github.com/daninus14/lack-rerouter
+      - title: clack-cors
+        description: A Clack middleware to set CORS related HTTP headers. — Unlicense.
+        url: https://40ants.com/clack-cors/
+      - title: clack-promotheus
+        description: Clack middleware to serve stats in Prometheus format. Unlicense.
+        url: https://40ants.com/clack-prometheus/
+  - title: Web frameworks
+    links:
+    - title: Caveman
+      description: "A powerful web framework. [LLGPL][8]. Example projects: [Quickdocs](https://github.com/quickdocs)"
+      url: https://github.com/fukamachi/caveman
+    - title: ningle
+      description: A super-micro web framework. [LLGPL][8].
+      url: https://github.com/fukamachi/ningle
+    - title: jingle
+      description: based on ningle, adds bells and whistles, such as middlewares.
+      url: https://github.com/dnaeon/cl-jingle
+    - title: radiance
+      description: A web application environment and framework . [zlib][33].
+      url: https://codeberg.org/shirakumo/radiance
+    - title: Snooze
+      description: A RESTful web framework. Web server agnostic. Currently has support for Hunchentoot and Clack. Routes are just functions and HTTP conditions are just Lisp conditions. [LLGPL][8].
+      url: https://github.com/joaotavora/snooze
+    - title: cl-rest-server
+      description: a library for writing REST web APIs. Features validation with schemas, annotations for logging, caching, permissions or authentication, documentation via Swagger, etc. [MIT][200].
+      url: https://github.com/mmontone/cl-rest-server
+    subcategories:
+    - title: Isomorphic web frameworks
+      links:
+      - title: CLOG
+        description: The Common Lisp Omnificent GUI. Uses web technology to produce graphical user interfaces for applications locally or remotely. [BSD_3Clause][15].
+        url: https://github.com/rabbibotton/clog
+      - title: Weblocks (Reblocks)
+        description: A widgets-based framework with a built-in ajax update mechanism that "solves the JavaScript problem". [LLGPL][8].
+        url: https://github.com/40ants/reblocks
+      - title: Interactive SSR
+        description: ISSR allows you to make interactive web pages without writing client scripting. No knowledge about Javascript or DOM is necessary.
+        url: https://github.com/interactive-ssr/client/blob/master/main.org/
+      - title: Fluxion
+        description: Live, server-rendered reactive web UI framework. MIT.
+        url: https://github.com/parenworks/Fluxion
+      - title: mold-desktop
+        description: a programmable desktop.
+        url: https://codeberg.org/mmontone/mold-desktop
+  - title: Parsing html
+    links:
+    - title: Plump
+      description: A lenient HTML/XML parser, tolerant on malformed markup. [zlib][33]. Best used with [lquery][72] and [clss](https://codeberg.org/shinmera/CLSS).
+      url: https://codeberg.org/shinmera/plump
+    - title: cl-html5-parser
+      description: HTML5 parser for Common Lisp. GPL3.0.
+      url: https://github.com/rotatef/cl-html5-parser
+    - title: cl-sanitize-html
+      description: OWASP-style HTML sanitization library for Common Lisp, designed for safely rendering untrusted HTML content (like HTML emails or user-generated content). MIT.
+      url: https://github.com/atgreen/cl-sanitize-html/
+  - title: Querying HTML/DOM, web scraping
+    links:
+    - title: lquery
+      description: A jQuery-like HTML/DOM manipulation library. [zlib][33].
+      url: https://codeberg.org/shinmera/lquery
+    - title: scrapycl
+      description: web scraping framework for writing crawlers in Common Lisp. Unlicense.
+      url: https://40ants.com/scrapycl/
+  - title: HTML generators and templates
+    links:
+    - title: spinneret
+      description: Common Lisp HTML5 generator. [Expat][14].
+      url: https://github.com/ruricolist/spinneret
+    - title: cl-who
+      description: The venerable HTML generator. [FreeBSD][39].
+      url: http://weitz.de/cl-who/
+    - title: Djula
+      description: A port of Django's template engine to Common Lisp. [Expat][14].
+      url: https://github.com/mmontone/djula
+    - title: cl-djula-tailwind
+      description: use TailwindCSS classe in your Djula templates without any JavaScript or Node.js tooling.
+      url: https://github.com/rajasegar/cl-djula-tailwind
+    - title: djula-template-designer
+      description: a template designer tool.
+      url: https://github.com/mmontone/djula-template-designer
+    - title: TEN
+      description: the completness of Djula with the full usability of Common Lisp code in templates. [MIT][200].
+      url: https://github.com/mmontone/ten
+    - title: cl-closure-template
+      description: Implementation of Google's Closure templates, where compiling a template creates a function that generates the result. [LLGPL][8].
+      url: https://github.com/archimag/cl-closure-template
+    - title: hsx
+      description: An easily composable HTML5 generation library with the most simplistic syntax. [MIT][200].
+      url: https://github.com/skyizwhite/hsx/
+    - title: clip
+      description: An HTML template processor where the templates are written in HTML. [zlib][33].
+      url: https://shinmera.github.io/clip
+    - title: lsx
+      description: "and [markup](https://github.com/moderninterpreters/markup) - Two JSX-like templating engines, where HTML tags are Common Lisp code. `markup` comes with an Emacs package."
+      url: https://github.com/fukamachi/lsx/
+    - title: html
+      description: Spinneret-style HTML generation but with no dependencies. Avoids advanced features for simplicity (Parenscript integration, pretty printing customization, etc.). [MPL-2.0][211].
+      url: https://github.com/fosskers/html
+  - title: URI and IP handling
+    links:
+    - title: quri
+      description: Another URI library for Common Lisp. Supports userinfo, IPv6 hostname, encoding/decoding utilities,… [BSD_3Clause][15].
+      url: https://github.com/fukamachi/quri
+    - title: cl-slug
+      description: a small library to make slugs, mainly for URIs, transform in CamelCase, remove accentuation and punctuation, for english and beyond. [LLGPL][8].
+      url: https://github.com/lisp-maintainers/cl-slug
+    - title: netaddr
+      description: A network address manipulation library for Common Lisp. MIT.
+      url: https://github.com/ynadji/netaddr
+  - title: Javascript
+    links:
+    - title: Parenscript
+      description: A translator from Common Lisp to Javascript. [3-clause BSD][15]. See [Trident-mode](https://github.com/johnmastro/trident-mode.el), an Emacs mode that provides live interaction with the browser.[unlicence][5].
+      url: https://common-lisp.net/project/parenscript/
+    - title: paren6
+      description: a set of ES6 macros for Parenscript.
+      url: https://github.com/BnMcGn/paren6/
+    - title: paren-async
+      description: async/await for Parenscript.
+      url: https://github.com/Junker/paren-async
+    - title: paren-jquery
+      description: Jquery-style macros for Parenscript. MIT.
+      url: https://github.com/Junker/paren-jquery
+    - title: JSCL
+      description: A CL-to-JS compiler designed to be self-hosting from day one. GPL3.0.
+      url: https://github.com/jscl-project/jscl
+    - title: live playground
+      description: ""
+      url: https://jscl-project.github.io/
+    - title: live JupyterLite playground
+      description: "(Wasm powered Jupyter running in the browser). Project source: [jscl-kernel](https://github.com/wiki3-ai/jscl-kernel)."
+      url: https://wiki3-ai.github.io/jscl-kernel/
+    - title: CL-JavaScript
+      description: A translator from Javascript to Common Lisp. Not available on Quicklisp. [Expat][14].
+      url: http://marijnhaverbeke.nl/cl-javascript/
+    - title: parse-js
+      description: A package for parsing ECMAScript 3. [zlib][33].
+      url: http://marijnhaverbeke.nl/parse-js/
+    - title: remote-js
+      description: send JavaScript from Common Lisp to a browser. [MIT][200].
+      url: https://github.com/ceramic/remote-js
+    - title: sigil
+      description: A Parenscript to Javascript command line compiler and REPL. [MIT][200].
+      url: https://github.com/BnMcGn/sigil
+    - title: Valtan
+      description: Common Lisp to JavaScript compiler.
+      url: https://github.com/cxxxr/valtan
+    - title: JACL
+      description: an experimental Lisp system for the Web browser platform to explore new techniques for developing large Single Page Applications with Lisp.
+      url: https://tailrecursion.com/JACL/
+    - title: SLip
+      description: an aspiring Common Lisp environment in the browser.
+      url: https://lisperator.net/slip/
+    - title: Live demo
+      description: "!"
+      url: https://lisperator.net/s/slip/
+    - title: cl-react
+      description: Common Lisp (Parenscript) utilities for building web apps in ReactJs. MIT.
+      url: https://github.com/helmutkian/cl-react
+    - title: Panic
+      description: ", a Parenscript library for React. Not in Quicklisp. [MIT][200]. Its [TodoMVC example](https://github.com/40ants/todomvc/blob/common-lisp-example/examples/common-lisp-react/src/app.lisp)."
+      url: https://github.com/michaeljforster/panic
+    - title: Parenscriptx
+      description: Parenscript Macros to aid generating react code. [MIT][200].
+      url: https://github.com/jasom/parenscriptx
+    - title: jscl-react
+      description: A web framework for writing react components in common lisp using jscl. No license specified.
+      url: https://github.com/nilesr/jscl-react
+    - title: datastar-cl
+      description: Datastar Common Lisp SDK.
+      url: https://github.com/fsmunoz/datastar-cl
+    - title: online demo
+      description: ""
+      url: https://dataspice.interlaye.red/
+    - title: trident-mode
+      description: ", an Emacs minor mode for live Parenscript interaction."
+      url: https://github.com/johnmastro/trident-mode.el
+  - title: Deployment
+    links:
+    - title: deploy
+      description: A toolkit for binary deployment of Lisp applications, with extra support for foreign shared libraries. [zlib][33].
+      url: https://shinmera.github.io/deploy
+    - title: common-lisp-heroku-example
+      description: Example of Common Lisp server on Heroku using Docker.
+      url: https://github.com/fstamour/common-lisp-heroku-example
+    - title: cube
+      description: Kubernetes client library for Common LISP generated from the Swagger specification. [MIT][200].
+      url: https://github.com/xh4/cube
+    - title: s2i-lisp
+      description: Source-to-Image builder image based on CentOS or alternatively RHEL7 for building Common LISP images for OpenShift (and also Docker). It features an up-to-date SBCL with Quicklisp installation, SLIME or SLY integration and allows customization via environment variables. [Apache2][89]
+      url: https://github.com/container-lisp/s2i-lisp
+    - title: cl-aws-runtime-test
+      description: An example of using Common Lisp (SBCL) as a custom runtime on AWS lambda. WTFPL.
+      url: https://github.com/y2q-actionman/cl-aws-custom-runtime-test
+    - title: 40ants/ci
+      description: Highly opionated Github Actions workflow builder for Common Lisp projects.
+      url: https://github.com/40ants/ci/
+    - title: make-common-lisp-program
+      description: GitHub action to build an executable Common Lisp program on Ubuntu, MacOS and Windows. MIT.
+      url: https://github.com/melusina-org/make-common-lisp-program/
+    - title: Cloud Init file for SBCL
+      description: an init file for providers supporting the cloudinit format (DigitalOcean etc).
+      url: https://git.sr.ht/%7Emarcuskammer/cloudinit/tree/main/item/sbcl-nginx.yml
+    subcategories:
+    - title: Hosting platforms
+      description: "We can host Common Lisp services on any server. These services offer out of the box availability for CL:"
+      links:
+      - title: Heliohost
+        description: for a free hosting solution.
+        url: https://www.heliohost.org/
+      - title: Nearly Free Speech
+        description: 25+ programming languages, pay for what you use.
+        url: https://www.nearlyfreespeech.net/
+  - title: Monitoring
+    links:
+    - title: prometheus.cl
+      description: Prometheus.io client. Grafana dashboard for SBCL and Hunchentoot metrics (memory, threads, requests per second,…). [MIT][200].
+      url: https://github.com/deadtrickster/prometheus.cl
+    - title: prometheus-g
+      description: Extension for prometheus.cl which collects metrics about garbage collector state.
+      url: https://github.com/40ants/prometheus-gc
+    - title: lisp-sentry
+      description: A full-featured Common Lisp client library for Sentry application monitoring software. MIT.
+      url: https://gitlab.com/lockie/lisp-sentry
+    - title: cl-sentry-client
+      description: a Sentry client for Common Lisp, the cloud-based error monitoring system. [MIT][200].
+      url: https://github.com/mmontone/cl-sentry-client
+    - title: rollbar.lisp
+      description: interface to [Rollbar.com](https://rollbar.com/), an error tracking software.
+      url: https://github.com/adventuring/rollbar.lisp
+  - title: Websockets
+    links:
+    - title: usocket
+      description: A portable TCP and UDP socket interface. [Expat][14].
+      url: https://github.com/usocket/usocket
+    - title: Portal
+      description: Portable websockets for Common Lisp, using usocket. [LLGPL][8].
+      url: https://github.com/charJe/portal
+    - title: clws
+      description: websockets server in CL, built on IOlib and libfixposix. MIT.
+      url: https://github.com/3b/clws
+    - title: Hunchensocket
+      description: RFC6455 compliant WebSockets for Common Lisp, as an extension to Hunchentoot. [MIT][200].
+      url: https://github.com/joaotavora/hunchensocket
+    - title: websocket-driver
+      description: based on Clack.
+      url: https://github.com/fukamachi/websocket-driver
+    - title: iolib
+      description: I/O library. [Expat][14].
+      url: https://github.com/sionescu/iolib
+  - title: HTTPS
+    links:
+    - title: pure-tls
+      description: Pure Common Lisp TLS 1.3 implementation, HTTPS server with automatic Let's Encrypt certificate. MIT
+      url: https://github.com/atgreen/pure-tls
+    - title: Building a TLS 1.3 implementation in Common Lisp
+      description: ""
+      url: https://atgreen.github.io/repl-yell/posts/pure-tls/
+    - title: Automatic TLS Certificates for Common Lisp with pure-tls/acme
+      description: ""
+      url: https://atgreen.github.io/repl-yell/posts/pure-tls-acme/
+  - title: Web development utilities
+    subcategories:
+    - title: Browser tests
+      links:
+      - title: cl-webdriver-client
+        description: a binding library to WebDriver (supports Selenium 4.0).
+        url: https://github.com/copyleft/cl-webdriver-client/
+    - title: Form handling
+      links:
+      - title: cl-forms
+        description: Web forms handling library for Common lisp. [MIT][200].
+        url: https://github.com/mmontone/cl-forms
+    - title: User login and password management
+      links:
+      - title: cl-authentic
+        description: Password management for Common Lisp (web) applications. [LLGPL][8].
+        url: https://github.com/charJe/cl-authentic
+      - title: mito-email-auth
+        description: Helper to authenticate a website's users by sending them unique code by email.
+        url: https://github.com/40ants/mito-email-auth
+      - title: anansi
+        description: Rate-limited function calls with special support for mitigating potential denial of service on web login forms. Unlicence.
+        url: https://github.com/Jach/anansi/
+      - title: cl-cas
+        description: A library to help [CAS authenticaton](https://en.wikipedia.org/wiki/Central_Authentication_Service) to Common Lisp web applications. Not in Quicklisp.
+        url: https://github.com/fferrere/cl-cas
+      - title: cas-middleware
+        description: CAS authenticaton middleware for Caveman.
+        url: https://github.com/fferrere/cas-middleware
+      - title: cas-demo
+        description: a demo project.
+        url: https://github.com/fferrere/cas-demo
+    - title: Testing HTTP requests
+      links:
+      - title: the-great-rouclere
+        description: Programmable HTTP mocking library in Common Lisp. MIT.
+        url: https://github.com/phoe/the-great-rouclere
+    - title: Web project skeletons and generators
+      links:
+      - title: cl-cookieweb
+        description: a Cookiecutter template to start a web project. [BSD_3Clause][15]. Not in Quicklisp.
+        url: https://github.com/vindarel/cl-cookieweb
+      - title: make-like
+        description: an application template builder for LIKE (Lisp In Kubernetes + Emacs) applications. [Apache2.0][51].
+        url: https://github.com/container-lisp/make-like
+      - title: cl-webapp-seed
+        description: a simple web application boilerplate. Uses Hunchentoot, cl-who, deploys easily to Heroku. [MIT][200].
+        url: https://github.com/rajasegar/cl-webapp-seed
+  - title: Others
+    links:
+    - title: LASS
+      description: Lisp Augmented Style Sheets. Largely inspired by SASS. Zlib.
+      url: https://codeberg.org/shinmera/LASS
+    - title: css-lite
+      description: A CSS grammar. [Expat][14].
+      url: https://github.com/paddymul/css-lite
+    - title: find-port
+      description: Programmatically find open ports. [MIT][200].
+      url: https://github.com/lisp-maintainers/find-port
+    - title: cl-wget
+      description: Makes retrieving large files or mirroring entire websites easy. [AGPL-3.0][51].
+      url: https://github.com/cl-wget/cl-wget
+    - title: trivial-download
+      description: Download files.
+      url: https://github.com/sharplispers/trivial-download
+    - title: cl-cookie
+      description: "HTTP Cookie (jar) manager: parse and write (set-)cookie headers, compare cookies, optional cookie attribute sanity check. [MIT][200]"
+      url: https://github.com/fukamachi/cl-cookie
+    - title: dns-client
+      description: DNS record client. See [documentation](https://shinmera.github.io/dns-client/). [zlib][33].
+      url: https://codeberg.org/Shinmera/dns-client
+    - title: mobiledetect
+      description: System for detecting mobile devices (including tablets) in User-Agent strings. MIT.
+      url: https://github.com/Junker/mobiledetect
+    - title: random-ua
+      description: Random User-Agent generator for Common Lisp. BSD_2Clause.
+      url: https://github.com/Junker/random-ua
+    - title: cl-web-push
+      description: Web Push Notifications for Common Lisp applications.
+      url: https://github.com/ryukinix/cl-web-push
+    subcategories:
+    - title: Email
+      links:
+      - title: trivial-imap
+        description: tries to make easy some common cases of working with IMAP servers, like reading emails from the server. A thin wrapper over post-office library (which is a fork of Franz's cl-imap). [BSD][15].
+        url: https://github.com/40ants/trivial-imap
+      - title: cl-smtp
+        description: CL-SMTP is a simple lisp smtp client.
+        url: https://gitlab.common-lisp.net/cl-smtp/cl-smtp
+      - title: sendgrid
+        description: send emails with Sendgrid's API. [MIT][200].
+        url: https://github.com/vindarel/cl-sendgrid
+      - title: mailgun
+        description: A thin wrapper to post HTML emails through mailgun.com. [unlicence][5].
+        url: https://github.com/40ants/mailgun
+      - title: parcom/email
+        description: types and parsers for RFC5322 email addresses. The implementation is RFC-compliant and particularly memory-efficient for well-behaved addresses.
+        url: "https://github.com/fosskers/parcom/?tab=readme-ov-file#email-addresses"
+    - title: OpenAPI, OData, OpenRPC
+      links:
+      - title: apispec
+        description: A Common Lisp library for handling Web API requests and responses. [BSD_3Clause][15].
+        url: https://github.com/cxxxr/apispec
+      - title: cl-odata-client
+        description: Common Lisp client library for accessing [OData services](https://www.odata.org). [MIT][200].
+        url: https://github.com/copyleft/cl-odata-client
+      - title: OpenRPC
+        description: OpenRPC implementation for Common Lisp. [BSD][15].
+        url: https://github.com/40ants/openrpc
+      - title: jsonrpc
+        description: JSON-RPC 2.0 server/client for Common Lisp. [BSD][15].
+        url: https://github.com/cxxxr/jsonrpc
+    - title: Static site generators
+      links:
+      - title: coleslaw
+        description: "and its [coleslaw-cli](https://github.com/40ants/coleslaw-cli) - Flexible Lisp Blogware similar to Frog, Jekyll, or Hakyll. [BSD][15]."
+        url: https://github.com/kingcons/coleslaw
+    - title: Third-party APIs
+      links:
+      - title: pirá
+        description: Unofficial AWS SDK for Common Lisp.
+        url: https://github.com/fukamachi/pira
+      - title: aws-sdk-lisp
+        description: Provides interfaces for each AWS services as individual systems. [BSD_2Clause][17].
+        url: https://github.com/pokepay/aws-sdk-lisp/
+      - title: Aws-sign4
+        description: Common Lisp library for Amazon Web Services signing version 4. [GNU GPL3][2].
+        url: https://github.com/rotatef/aws-sign4
+      - title: zs3
+        description: A library for working with Amazon's Simple Storage Service (S3) and CloudFront service. [BSD][15].
+        url: https://github.com/xach/zs3
+      - title: north
+        description: The successor to the South (Simple OaUTH) library, implementing the full oAuth 1.0a protocol, both client and server sides. Using North you can easily become an oAuth provider or consumer. [zlib][33].
+        url: https://shinmera.github.io/north
+      - title: Ciao
+        description: an easy-to-use Common Lisp OAuth 2.0 client library. It is a port of the Racket OAuth 2.0 Client to Common Lisp. [LGPL3][9].
+        url: https://github.com/kjinho/ciao
+      - title: cl-oauth2
+        description: OAuth 2.0 and OpenID Connect client library for Common Lisp. Supports authorization code (with PKCE), client credentials, device authorization, token refresh, JWT verification (RS256/ES256/HS256), OIDC discovery, and token caching. MIT.
+        url: https://github.com/hajovonta/cl-oauth2/
+      - title: tooter
+        description: a client library implementing the full v1 REST API protocol for Mastodon. [zlib][33].
+        url: https://codeberg.org/shinmera/tooter
+      - title: cl-irc
+        description: An IRC client library. [Expat][14].
+        url: https://www.common-lisp.net/project/cl-irc/
+      - title: cl-mediawiki
+        description: a wrapper around the MediaWiki api. [MIT][200].
+        url: https://github.com/AccelerationNet/cl-mediawiki
+      - title: cl-openid
+        description: An implementation of OpenID. [LLGPL][8].
+        url: https://github.com/cl-openid/cl-openid
+      - title: cl-pushover
+        description: Common Lisp bindings to Pushover. [MIT][200].
+        url: https://github.com/TeMPOraL/cl-pushover
+      - title: humbler
+        description: A Tumblr API interface. [zlib][33].
+        url: https://codeberg.org/shinmera/humbler
+      - title: multiposter
+        description: post to multiple services simultaneously. [zlib][33].
+        url: https://codeberg.org/shinmera/multiposter
+      - title: stripe
+        description: a client for the Stripe payment system. [MIT][200].
+        url: https://github.com/boogsbunny/stripe
+      - title: lisp-pay
+        description: "Wrappers around various payment processors: Paypal, Stripe, Coinpayments and BTCPayServer. [MIT][200]."
+        url: https://github.com/K1D77A/lisp-pay
+      - title: lunamech-matrix-api
+        description: A complete wrapper over the Client -> Server Matrix API. [MIT][200].
+        url: https://github.com/K1D77A/lunamech-matrix-api
+      - title: cl-telegram-bot
+        description: Telegram bot API. [MIT][200].
+        url: https://40ants.com/cl-telegram-bot/
+      - title: cl-telegram-bot-auto-api
+        description: Alternative Telegram Bot API bindings, auto-generated from Telegram website. [3-clause BSD][15].
+        url: https://github.com/aartaka/cl-telegram-bot-auto-api
+- title: Numerical and Scientific
+  links:
+  - title: maxima
+    description: Computer Algebra System. [GNU GPL3][2].
+    url: http://maxima.sourceforge.net/
+  - title: wxMaxima
+    description: a graphical frontend.
+    url: https://wxmaxima-developers.github.io/wxmaxima/
+  - title: Maxima on Jupyter
+    description: ""
+    url: https://github.com/robert-dodier/maxima-jupyter
+  - title: maxima-mode
+    description: ([screenshot](https://community.linuxmint.com/img/screenshots/maxima-emacs.png))
+    url: https://gitlab.com/sasanidas/maxima
+  - title: maxima-interface
+    description: to ease the interface between Maxima and Common Lisp.
+    url: https://github.com/jmbr/maxima-interface
+  - title: symbol-cruncher
+    description: Computer algebra system for computations in differential geometry. Built on top of maxima-interface.
+    url: https://git.sr.ht/~jmbr/symbol-cruncher
+  - title: numcl
+    description: Numpy clone in Common Lisp. [LGPL3][9].
+    url: https://github.com/numcl/numcl
+  - title: numericals
+    description: SIMD powered simple-math numerical operations on arrays for Common Lisp through CFFI [still experimental]. MIT.
+    url: https://github.com/digikar99/numericals
+  - title: documentation
+    description: ""
+    url: https://digikar99.github.io/numericals/
+  - title: dense-arrays
+    description: Numpy like array object for common lisp. MIT.
+    url: https://github.com/digikar99/dense-arrays
+  - title: GSLL
+    description: GNU Scientific Library for Lisp; allows the use of the GSL from Common Lisp. [GNU LGPL2.1][11].
+    url: https://common-lisp.net/project/gsll/
+  - title: Xecto
+    description: A library for regular array parallelism. [3-clause BSD][15].
+    url: https://github.com/pkhuong/Xecto
+  - title: Petalisp
+    description: an attempt to generate high performance code for parallel computers by JIT-compiling array definitions. It works on a more fundamental level than NumPy, by providing even more powerful N-dimensional arrays, but just a few building blocks for working on them. [AGPL-3.0][agpl3].
+    url: https://github.com/marcoheisig/Petalisp
+  - title: cl-ana
+    description: Common Lisp data analysis library with emphasis on modularity and conceptual clarity. It aims to be a general purpose framework for analyzing small and large scale datasets, including binned data analysis and visualization. [GNU GPL3][2].
+    url: https://github.com/ghollisjr/cl-ana
+  - title: avm
+    description: Efficient and expressive arrayed vector math library with multi-threading and CUDA support. [MIT][200].
+    url: https://github.com/takagi/avm
+  - title: array-operations
+    description: a collection of functions and macros for manipulating Common Lisp arrays and performing numerical calculations with them. [MIT][200].
+    url: https://github.com/bendudson/array-operations
+  - title: cl-geometry
+    description: a system for two dimensional computational geometry for Common Lisp. [MIT][200].
+    url: https://github.com/Ramarren/cl-geometry/
+  - title: Vellum
+    description: Data Frames for Common Lisp. BSD_2Clause.
+    url: https://github.com/sirherrbatka/vellum
+  - title: rtg-math
+    description: a selection of the math routines most commonly needed for making realtime graphics in lisp (2, 3 and 4 component vectors, 3x3 and 4x4 matrices, quaternions, spherical and polar coordinates). BSD_2Clause.
+    url: https://github.com/cbaggers/rtg-math/
+  - title: linear-programming
+    description: a library for solving linear programming problems. [MIT][200].
+    url: https://neil-lindquist.github.io/linear-programming/
+  - title: shop3
+    description: a Hierarchical Task Network (HTN) AI planner. Mozilla Public License.
+    url: https://github.com/shop-planner/shop3
+  - title: cl-torch
+    description: "\"Like PyTorch, CL-Torch is mostly an FFI wrapper around C++ LibTorch, which handles all the numerics.\" MIT."
+    url: https://gitlab.common-lisp.net/sburson/cl-torch
+  - title: introductory blog post
+    description: "\"It's nowhere near done\" as of August, 2026."
+    url: https://scottlburson2.blogspot.com/2026/08/teaser-cl-torch.html
+  subcategories:
+  - title: Matrix libraries
+    links:
+    - title: LLA
+      description: Lisp Linear Algebra. MS-PL.
+      url: https://github.com/Lisp-Stat/lla
+    - title: magicl
+      description: Matrix Algebra proGrams In Common Lisp based on BLAS/LAPACK and Expokit, by Rigetti Computing. [BSD_3Clause][15].
+      url: https://github.com/quil-lang/magicl
+    - title: lisp-matrix
+      description: A matrix package. [FreeBSD][39].
+      url: https://github.com/blindglobe/lisp-matrix
+    - title: 3d-matrices
+      description: A library implementing common matrix calculations, with an emphasis on 2x2,3x3, and 4x4 matrices as commonly used in graphics. It provides some numerical functions as well, but those are not the focus. The library is heavily optimised, so it is not made of pretty code. [zlib][33].
+      url: https://shinmera.github.io/3d-matrices
+    - title: clem
+      description: a matrix library. [BSD_2Clause][17].
+      url: https://github.com/slyrus/clem
+  - title: Statistics
+    links:
+    - title: lisp-stat
+      description: an environment for statistical computing, conceptually similar to R, that is also suitable for front-line production deployments. "It grew out of a desire to have an environment for rapidly prototyping analytical and A.I. solutions, and move directly to production environments with minimal friction."
+      url: https://github.com/lisp-stat
+    - title: https://lisp-stat.dev/
+      description: ""
+      url: https://lisp-stat.dev/
+  - title: Units
+    links:
+    - title: physical-quantities
+      description: a library that provides a numeric type with optional unit and/or uncertainty for computations with automatic error propagation. GPL2
+      url: https://github.com/mrossini-ethz/physical-quantities
+  - title: Plotting
+    links:
+    - title: emacs-vega-view
+      description: an Emacs plugin that allows to display a Vega plot from a lisp-stat expression in a buffer.
+      url: "https://github.com/applied-science/emacs-vega-view?tab=readme-ov-file#common-lisp"
+    - title: vgplot
+      description: an interface to the gnuplot plotting utility with the intention to resemble some of the plot commands of octave or matlab. [GPL3][2].
+      url: https://github.com/volkers/vgplot
+    - title: eazy-gnuplot
+      description: a lispy, structure-less Gnuplot library. With its [cookbook](http://guicho271828.github.io/eazy-gnuplot/). [LLGPL][8]
+      url: https://github.com/guicho271828/eazy-gnuplot
+    - title: kai
+      description: A high-level plotter library for Common Lisp. A wrapper around the [Plotly](https://plotly.com/javascript/) JS library. [MIT][200].
+      url: https://github.com/komi1230/kai
+    - title: ADW-Charting
+      description: A simple chart drawing library written completely in Common Lisp. Also includes a backend to Google's chart service. BSD-like.
+      url: https://common-lisp.net/project/adw-charting/
+    - title: plotly-user
+      description: Use plotly in your browser to explore data from a Common Lisp REPL. [BSD_3Clause][15].
+      url: https://github.com/ajberkley/plotly-user
+    - title: cl-text-plot
+      description: Plot with text in Common Lisp. No licence specified.
+      url: https://github.com/moneylobster/cl-text-plot/
+    - title: cl-spark
+      description: "sparkline strings for the console: `(spark '(1 1 2 3 5 8))` => \"▁▁▂▃▅▇\". [MIT][200]."
+      url: https://github.com/tkych/cl-spark
+  - title: Utils
+    links:
+    - title: infix-math
+      description: An extensible infix syntax for math. MIT.
+      url: https://github.com/ruricolist/infix-math
+    - title: cmu-infix
+      description: A library for writing infix mathematical notation in Common Lisp.
+      url: https://github.com/rigetti/cmu-infix
+- title: Parallelism and Concurrency
+  links:
+  - title: BordeauxThreads
+    description: Portable, shared-state concurrency. [Expat][14].
+    url: https://common-lisp.net/project/bordeaux-threads/
+  - title: lparallel
+    description: A library for parallel programming. [3-clause BSD][15]. Originally on [lmj/lparallel](https://github.com/lmj/lparallel).
+    url: https://github.com/sharplispers/lparallel
+  - title: lfarm
+    description: distributing work across machines (on top of lparallel and usocket). [BSD_3Clause][15]
+    url: https://github.com/lmj/lfarm
+  - title: calispel
+    description: "[CSP](https://en.wikipedia.org/wiki/Communicating_sequential_processes)-like channels for common lisp. With blocking, optionally buffered channels and a \"CSP select\" statement. ISC-style."
+    url: https://github.com/hawkir/calispel
+  - title: chanl
+    description: Portable, channel-based concurrency. [Expat][14], with parts under [3-clause BSD][15].
+    url: https://github.com/zkat/chanl
+  - title: cl-async
+    description: A library for general-purpose, non-blocking programming. [Expat][14].
+    url: https://github.com/orthecreedence/cl-async
+  - title: Moira
+    description: Monitor and restart background threads. In-lisp process supervisor. [MIT][200].
+    url: https://github.com/TBRSS/moira
+  - title: trivial-monitored-thread
+    description: a Common Lisp library offering a way of spawning threads and being informed when one any of them crash and die. [MIT][200].
+    url: https://gitlab.com/ediethelm/trivial-monitored-thread
+  - title: cl-gearman
+    description: a library for the [Gearman](https://github.com/gearman/gearmand/) distributed job system. [LLGPL][8].
+    url: https://github.com/taksatou/cl-gearman
+  - title: swank-crew
+    description: distributed computation framework implemented using Swank Client. [BSD_3Clause][15].
+    url: https://github.com/brown/swank-crew
+  - title: cl-coroutine
+    description: a coroutine library. It uses the CL-CONT continuations library in its implementation. [MIT][200].
+    url: https://github.com/takagi/cl-coroutine
+  - title: STMX
+    description: High performance Transactional Memory for Common Lisp. [LLGPL][8].
+    url: https://github.com/cosmos72/stmx
+  - title: Blackbird
+    description: a Promise implementation for Common Lisp [MIT][200].
+    url: https://orthecreedence.github.io/blackbird/
+  - title: cl-cancel
+    description: Cancellation propagation library for Common Lisp with deadlines and timeouts. MIT. *With LLM*.
+    url: https://github.com/atgreen/cl-cancel
+  - title: cl-etcd
+    description: Run etcd as an asynchronous inferior process. [etcd](https://etcd.io/) is a strongly consistent, distributed key-value store. [AGPL-3.0][agpl3].
+    url: https://github.com/atgreen/cl-etcd
+  subcategories:
+  - title: Actors pattern
+    links:
+    - title: Sento
+      description: Sento is a 'message passing' library/framework with actors similar to Erlang or Akka. It supports creating systems that should work reactive, require parallel computing and event based message handling. [Apache2][89].
+      url: https://github.com/mdbergmann/cl-gserver
+    - title: lisp-actors
+      description: ", an \"ongoing investigation into the use of the Actor model in Common Lisp, which has had the benefit of real-world application\"."
+      url: https://github.com/dbmcclain/Lisp-Actors
+    - title: Actors
+      description: package for LispWorks ([announce](https://www.reddit.com/r/Common_Lisp/comments/77vsft/david_mcclains_actors_package_for_lispworks/)) [MIT][200].
+      url: https://github.com/aarvid/Actors
+  - title: Event processing
+    links:
+    - title: simple-tasks
+      description: A very simple task scheduling framework. [zlib][33].
+      url: https://codeberg.org/shinmera/simple-tasks
+    - title: deeds
+      description: Deeds is an Extensible Event Delivery System. It allows for efficient event delivery to multiple handlers with a complex event filtering system. [zlib][33].
+      url: https://codeberg.org/shinmera/deeds
+    - title: cl-flow
+      description: Data-flowish computation tree library for non-blocking concurrent Common Lisp. [MIT][200].
+      url: https://github.com/borodust/cl-flow/
+    - title: event-glue
+      description: simple eventing abstraction. No dependencies. It can be used anywhere you need a generic event handling system. [MIT][200].
+      url: https://github.com/orthecreedence/event-glue
+    - title: cl-nats
+      description: A full-featured NATS messaging client for Common Lisp. MIT. *With LLM*.
+      url: https://github.com/atgreen/cl-nats
+  - title: Job processing
+    links:
+    - title: SBCL's timers
+      description: ", system-wide event schedulers."
+      url: "http://www.sbcl.org/manual/#Timers"
+    - title: psychiq
+      description: redis-based background job processing for Common Lisp applications. Inspired by Ruby's Sidekiq and compatible with its web UI. [LLGPL][8].
+      url: https://github.com/fukamachi/psychiq
+    - title: cl-cron
+      description: A simple tool that provides cron like facilities. [GPL3][2].
+      url: https://github.com/lisp-maintainers/cl-cron
+    - title: clerk
+      description: run regular or one-time jobs at given intervals. [MIT][200].
+      url: https://github.com/tsikov/clerk
+- title: Regular expressions and string parsing
+  links:
+  - title: cl-ppcre
+    description: Portable, Perl-compatible regular expressions. [FreeBSD][39].
+    url: http://weitz.de/cl-ppcre/
+  - title: one-more-re-nightmare
+    description: a fast-ish regular expression compiler in Common Lisp. [BSD_2Clause][17].
+    url: https://github.com/no-defun-allowed/one-more-re-nightmare
+  - title: rexxparse
+    description: A string parsing tool inspired by the REXX PARSE construct. MIT.
+    url: https://github.com/dtenny/rexxparse
+  - title: pregexp
+    description: Portable Regular Expressions for Scheme and Common Lisp.
+    url: http://ds26gte.github.io/pregexp/index.html
+- title: Scripting
+  subcategories:
+  - title: Running scripts
+    description: Implementations can run files with `--load`, SBCL has `--script`, but there is a start-up time specially when loading libraries. Can we do better? We can always build a binary.
+    links:
+    - title: ScriptL
+      description: Shell scripting made Lisp-like! Or, live-coding remote function calls for the shell. Write a command in the REPL, and run it instantly in the shell. [LLGPL][8].
+      url: https://github.com/rpav/ScriptL
+    - title: CIEL
+      description: CIEL Is an Extended Lisp is a collection of dozens of libraries useful for mundane tasks (HTTP, JSON, regexps…). [unclear licence]
+      url: https://github.com/ciel-lang/CIEL/
+    - title: kiln
+      description: an infrastructure (managing a hidden multicall binary) to make Lisp scripting efficient and ergonomic. [MIT][200].
+      url: https://github.com/ruricolist/kiln
+  - title: Command-line options parsers
+    links:
+    - title: Clingon
+      description: a rich command-line options parser system.
+      url: https://github.com/dnaeon/clingon
+    - title: clingon-scripter
+      description: define flags as simple `defvar` declarations.
+      url: https://git.sr.ht/~michal_atlas/clingon-scripter
+    - title: Adopt
+      description: A Damn OPTion parsing library. [MIT][200].
+      url: https://github.com/sjl/adopt/
+  - title: Readline, ncurses and other graphical TUI helpers
+    links:
+    - title: cl-tuition
+      description: A Common Lisp library for building rich, responsive TUIs. MIT.
+      url: https://github.com/atgreen/cl-tuition
+    - title: cl-readline
+      description: a set of functions to edit lines as they are typed in, to maintain a list of previously-entered command lines, to recall and reedit them and perform csh-like history expansion. Emacs and vi editing modes. [GPL3][2].
+      url: https://github.com/vindarel/cl-readline
+    - title: cl-isocline
+      description: an alternative to libreadline, libedit and the likes.
+      url: https://codeberg.org/digikar/cl-isocline/
+    - title: Linedit
+      description: Readline-style library that provides customizable line-editing features. [MIT-style][210].
+      url: https://common-lisp.net/project/linedit
+    - title: cl-charms
+      description: an interface to `libcurses` in Common Lisp. It provides both a raw, low-level interface to libcurses via CFFI, and a more higher-level lispier interface. [MIT][200].
+      url: https://github.com/HiTECNOLOGYs/cl-charms
+    - title: cl-termbox2
+      description: "[Termbox2](https://github.com/termbox/termbox2) bindings."
+      url: https://github.com/garlic0x1/cl-termbox2
+    - title: replic
+      description: helpers to turn existing code into a readline application, with a focus on defining the completion of the commands' arguments. Also comes as a ready to use executable, that transforms a user's lispy init file into readline commands. [MIT][200].
+      url: https://github.com/vindarel/replic/
+    - title: cl-ansi-term
+      description: print colorized text, horizontal lines, progress bars, (un)ordered lists and tables on ANSI-compliant terminals. [GPL3][2].
+      url: https://github.com/vindarel/cl-ansi-term
+    - title: cl-progress-bar
+      description: progress bars, just like in Quicklisp ! [MIT][200].
+      url: https://github.com/sirherrbatka/cl-progress-bar/
+    - title: text-draw
+      description: "Toolkit to draw graphics using pure Unicode text only: boxes, backgrounds, checkboxes and radio buttons, lines, arrows, tables, trees… zlib."
+      url: https://codeberg.org/shinmera/text-draw
+    - title: old-norse
+      description: a low-latency, grid-based terminal graphics engine with an integrated event loop. MIT.
+      url: https://github.com/nallen05/old-norse
+    - title: uncursed
+      description: cross-platform library for writing terminal interfaces with minimal dependencies. BSD_3Clause.
+      url: https://github.com/Plisp/uncursed
+    - title: charmed
+      description: "Pure-Lisp ANSI terminal control library - no ncurses dependency. MIT."
+      url: https://github.com/parenworks/charmed
+  - title: Shells, shells interfaces
+    links:
+    - title: shcl
+      description: a POSIX-like shell in Common Lisp. [Apache2.0][89].
+      url: https://github.com/bradleyjensen/shcl
+    - title: unix-in-lisp
+      description: Mount Unix system into Common Lisp image.
+      url: https://github.com/PuellaeMagicae/unix-in-lisp
+    - title: cclsh
+      description: A system shell running inside Common Lisp. Ordinary Unix commands and Common Lisp forms share one live image, so the boundary between shell use and Lisp is small and explicit. ISC license.
+      url: https://github.com/lambda-symbolics/cclsh
+    - title: cmd
+      description: utility for running external programs. Protects against shell interpolation, built with multi-threaded programs in mind, Windows support. [MIT][200].
+      url: https://github.com/ruricolist/cmd
+    - title: "`uiop"
+      description: "run-program` (synchronous) and `uiop:launch-program` (async) are shipped with ASDF and available on all modern implementations. See the [CL Cookbook: running external programs](https://lispcookbook.github.io/cl-cookbook/os.html#running-external-programs)."
+      url: "https://lispcookbook.github.io/cl-cookbook/os.html#running-external-programs"
+    - title: Clesh
+      description: extends Common Lisp to embed shell code in a manner similar to perl's backtick. [FreeBSD][39].
+      url: https://github.com/Neronus/Clesh
+    - title: Lish
+      description: "`lish` may someday be a lisp shell. [GPL3][2]."
+      url: https://github.com/lisp-mirror/yew
+  - title: System administration
+    description: Configuration tools not unlike Ansible, Chef or Puppet.
+    links:
+    - title: Consfigurator
+      description: Lisp declarative configuration management system. You can use it to configure hosts as root, deploy services as unprivileged users, build and deploy containers, produce disc images, operate on files and directories and more. [GPL3][2].
+      url: https://spwhitton.name/tech/code/consfigurator/
+    - title: cl-unix-cybernetics
+      description: "(previously Adams) - UNIX system administration in Common Lisp. [ISC][22]."
+      url: https://github.com/cl-unix-cybernetics/cl-unix-cybernetics
+    - title: cl-ssh
+      description: SSH v2 client implementation. MIT.
+      url: https://github.com/jmeissen/cl-ssh
+  - title: Updating executables
+    links:
+    - title: cl-selfupdate
+      description: Self-update functionality for Common Lisp executables via GitHub/GitLab Releases. MIT.
+      url: https://github.com/atgreen/cl-selfupdate
+  - title: Other scripting utilities
+    links:
+    - title: clawk
+      description: an AWK implementation embedded into Common Lisp, to search files for lines and perform specified actions on its fields. BSD-style.
+      url: https://github.com/sharplispers/clawk
+    - title: lqn
+      description: query language and terminal utility for querying and transforming Lisp, JSON and other text files. written in Common Lisp. [MIT][200].
+      url: https://github.com/inconvergent/lqn
+    - title: WCL
+      description: "[stalled] - allow hundreds of Lisp applications to be realistically available at once, while allowing several of them to run concurrently. WCL accomplishes this by providing Common Lisp as a Unix shared library that can be linked with Lisp and C code to produce efficient applications. For example, the executable for a Lisp version of the canonical `Hello World!` program requires only 20k bytes on 32 bit x86 Linux. WCL also supports a full development environment, including dynamic file loading and debugging. A modified version of GDB is used to debug WCL programs, providing support for mixed language debugging."
+      url: https://github.com/wadehennessey/wcl
+- title: Text Editor Resources
+  description: This contains plugins and other goodies for various text editors.
+  links:
+  - title: Parinfer
+    description: Parinfer is a way to edit lisp code that helps to keep both the indentation and the parenthesis balanced. It is easy to start with and yet it offers advanced features à la Paredit. It is available on many editors (Emacs, Vim, Neovim, Atom, Sublime Text, Visual Studio Code, LightTable, CodeMirror,…).
+    url: https://shaunlebron.github.io/parinfer/
+  subcategories:
+  - title: Emacs
+    links:
+    - title: Slime
+      description: Superior Lisp Interaction Mode for Emacs; a full-blown environment for Common Lisp inside of Emacs. Public domain.
+      url: https://github.com/slime/slime
+    - title: Sly
+      description: SLY is a fork of SLIME and contains multiple changes and new features, such as Sly stickers.
+      url: https://github.com/joaotavora/sly
+    - title: lisp-ts-mode
+      description: Tree-sitter powered Common Lisp major-mode with FORMAT string syntax highlighting and indentation. Compatible with Sly and Slime.
+      url: https://codeberg.org/zshaftel/lisp-ts-mode
+    - title: gaudy-cl
+      description: Colorful semantic syntax highlighting, powered by lisp-ts-mode and Sly or Slime.
+      url: https://codeberg.org/zshaftel/gaudy-cl
+    - title: Emacs4CL
+      description: A tiny Emacs initialization file to quickly set up vanilla Emacs for Common Lisp programming. Comes with a line-by-line explanation of every line of code in the initialization file.
+      url: https://github.com/susam/emacs4cl
+    - title: plain-common-lisp
+      description: A trivial way to get a native Common Lisp environment on Windows.
+      url: https://github.com/pascalcombier/plain-common-lisp/
+    - title: cl-devel2
+      description: a Docker container for Common Lisp development environment. Ships SBCL, CCL, Roswell and Emacs 26 with Slime.
+      url: https://hub.docker.com/r/eshamster/cl-devel2/
+    - title: Portacle
+      description: "A portable and multiplatform Common Lisp environment: SBCL, Quicklisp, Emacs, Slime, Git."
+      url: https://shinmera.github.io/portacle/
+    - title: IDEmacs
+      description: is an attempt at making Emacs beginner friendly.
+      url: https://codeberg.org/IDEmacs/IDEmacs
+    - title: lisp-stat's Docker image
+      description: comes with a ready-to-use Emacs.
+      url: https://lisp-stat.dev/blog/2026/03/09/getting-started/
+    - title: slime-star
+      description: "a SLIME configuration with extensions pre-installed, with also some custom utilities and menus:"
+      url: https://github.com/mmontone/slime-star
+    - title: SLIME doc contrib
+      description: enhance the default help buffer.
+      url: https://github.com/mmontone/slime-doc-contribs
+    - title: Quicklisp systems
+      description: Search, browse and load Quicklisp systems from Emacs.
+      url: https://github.com/mmontone/quicklisp-systems
+    - title: Slime breakpoints
+      description: ""
+      url: https://github.com/mmontone/slime-breakpoints
+    - title: Slite
+      description: a test runner for FiveAM.
+      url: https://github.com/tdrhq/slite/
+    - title: Quicklisp-apropos
+      description: Perform `apropos` queries across libraries in Quicklisp (full-text search on symbol names, classes, documentation…).
+      url: https://github.com/mmontone/quicklisp-apropos
+    - title: slime-critic
+      description: the lisp critic gently critiques your code for bad patterns.
+      url: https://github.com/mmontone/slime-critic
+    - title: sly-overlay
+      description: an extension for Sly that enables the overlay of Common Lisp evaluation results directly into the buffer in the spirit of CIDER (Clojure), Eros (Emacs Lisp) and the Lem editor.
+      url: https://git.sr.ht/~fosskers/sly-overlay
+    - title: sly-mrepl-db
+      description: from the debugger, evaluate expressions in a REPL with frame context (and not only in the minibuffer).
+      url: https://gitlab.com/akashadutchie/sly-mrepl-db
+    - title: Quicksearch
+      description: search for projects on GitHub, Quicklisp, Cliki and Bitbucket. MIT.
+      url: https://github.com/lisp-maintainers/quicksearch
+  - title: Vim & Neovim
+    links:
+    - title: SLIMV
+      description: Superior Lisp Interaction Mode for Vim; a full-blown environment for Common Lisp inside of Vim. No license specified.
+      url: https://github.com/kovisoft/slimv
+    - title: Vlime
+      description: "VLIME: Vim plus Lisp Is Mostly Evil. A Common Lisp dev environment for Vim (and Neovim). [MIT][200]."
+      url: https://github.com/vlime/vlime
+    - title: quicklisp.nvim
+      description: A Quicklisp frontend for Neovim.
+      url: https://gitlab.com/HiPhish/quicklisp.nvim
+    - title: Slimv_box
+      description: slimv in a Docker container.
+      url: https://github.com/justin2004/slimv_box
+  - title: Eclipse
+    links:
+    - title: Dandelion
+      description: a Common Lisp plugin for the Eclipse IDE.
+      url: https://github.com/Ragnaroek/dandelion
+  - title: Lem
+    links:
+    - title: Lem
+      description: a general-purpose development environment extensible in Common Lisp.[MIT][200].
+      url: https://github.com/lem-project/lem
+    - title: "Rooms: Lem on the cloud"
+      description: (video presentation)
+      url: https://www.youtube.com/watch?v=IMN7feOQOak
+  - title: LispWorks
+    links:
+    - title: lw-plugins
+      description: LispWorks Plugins by April & May. OBSD.
+      url: https://github.com/apr3vau/lw-plugins
+    - title: lw-rich-text
+      description: LispWorks panes with support for HTML-like markup.
+      url: https://codeberg.org/fourier/lw-rich-text/
+  - title: "Mine - single-download beginner friendly IDE for Common Lisp and Coalton"
+    links:
+    - title: mine
+      description: an integrated development environment for Coalton and Common Lisp for Windows, macOS, and Linux.
+      url: https://coalton-lang.github.io/mine/
+  - title: Atom, Pulsar
+    links:
+    - title: SLIMA
+      description: allows you to interactively develop Common Lisp code, turning Atom (or now Pulsar) into a pretty good, and actively developped, Lisp IDE. [MIT][200].
+      url: https://github.com/neil-lindquist/slima
+  - title: Sublime Text
+    links:
+    - title: Sublime Text
+      description: (proprietary) has Common Lisp support with its SublimeREPL and [Slyblime](https://github.com/s-clerc/slyblime) packages. Slyblime is an implementation of SLY and it uses the same backend (SLYNK). It ships advanced features including a debugger with stack frame inspection.
+      url: http://www.sublimetext.com/3
+  - title: VSCode
+    links:
+    - title: announce and difference from Alive
+      description: ""
+      url: https://old.reddit.com/r/lisp/comments/1tn3zff/new_cl_vscode_extension_olive/
+    - title: alive
+      description: Common Lisp Extension for VSCode. Public domain.
+      url: https://github.com/nobody-famous/alive
+    - title: commonlisp-vscode
+      description: an extension to support syntax highlight, auto completion, documentation on hover, go to definition, compile & load file, REPL. It is [On GitHub](https://github.com/ailisp/commonlisp-vscode/).
+      url: https://marketplace.visualstudio.com/items?itemName=ailisp.commonlisp-vscode
+    - title: strict-paredit-vscode
+      description: structural editing and navigation like Emacs.
+      url: https://marketplace.visualstudio.com/items?itemName=ailisp.strict-paredit
+  - title: JetBrains
+    links:
+    - title: SLT
+      description: an IDE Plugin for Intellij/Jetbrains IDE lineup implementing support for Common Lisp via SBCL and Slime/Swank.
+      url: https://github.com/Enerccio/SLT
+  - title: Zed
+    links:
+    - title: zed-dl
+      description: Common Lisp language support for the Zed editor with integrated LSP server and Jupyter kernel support. Built with LLMs. NEW in 2026.
+      url: https://github.com/etyurkin/zed-cl
+  - title: Geany (experimental)
+    links:
+    - title: Geany-lisp
+      description: is an experimental lisp mode for the [Geany](https://geany.org/) editor.
+      url: https://github.com/jasom/geany-lisp
+  - title: Notebooks
+    links:
+    - title: common-lisp-jupyter
+      description: A Common Lisp kernel for Jupyter along with a library for building Jupyter kernels, based on Maxima-Jupyter by Robert Dodier which was based on cl-jupyter by Frederic Peschanski. [MIT][200].
+      url: https://github.com/yitzchak/common-lisp-jupyter
+    - title: Cytoscape widget
+      description: Cytoscape.js widget for common-lisp-jupyter.
+      url: https://github.com/yitzchak/cytoscape-clj
+    - title: Kekule widget
+      description: Kekule.js widget for common-lisp-jupyter.
+      url: https://github.com/yitzchak/kekule-clj
+    - title: ngl widget
+      description: A ngl widget (protein viewer) for common-lisp-jupyter.
+      url: https://github.com/yitzchak/ngl-clj
+    - title: sheet widget
+      description: Data grid widget for common-lisp-jupyter.
+      url: https://github.com/yitzchak/sheet-clj
+    - title: cl-jupyter
+      description: A Common Lisp kernel for Jupyter notebooks [custom licence](https://github.com/fredokun/cl-jupyter/blob/master/LICENSE).
+      url: https://github.com/fredokun/cl-jupyter
+    - title: icl
+      description: the enhanced REPL (see below) includes a very capable notebook feature with advanced charting capabilities.
+      url: https://github.com/atgreeen/icl
+  - title: REPLs
+    links:
+    - title: icl
+      description: an enhanced REPL for the terminal. MIT.
+      url: https://github.com/atgreen/icl
+    - title: cl-repl
+      description: an ipython-like REPL. With completion, shell commands, magic commands, debugger, etc. [GPL3][2].
+      url: https://github.com/lisp-maintainers/cl-repl
+    - title: colorthemes
+      description: .
+      url: https://github.com/koji-kojiro/lem-pygments-colorthemes
+    - title: cl-isocline
+      description: "contains `isocline-repl`, a feature-rich Common Lisp REPL with support for: multiline editing, history, syntax highlighting, basic debugging."
+      url: https://codeberg.org/digikar/cl-isocline/
+    - title: magic-ed
+      description: a tiny editing facility, where you can directly load, edit, manipulate and evaluate file or file content from the REPL, when going to a full IDE is too much. [MIT][200].
+      url: https://github.com/sanel/magic-ed
+  - title: Online editors
+    links:
+    - title: Judge0 IDE
+      description: is an online editor which supports Common Lisp (SBCL). [MIT][200].
+      url: https://ide.judge0.com/?lUpj
+    - title: Riju
+      description: ", a \"fast online playground for every programming language\", supports Common Lisp (SBCL)."
+      url: https://riju.codes/commonlisp
+    - title: OnlineCompiler.io
+      description: is an online editor which supports Common Lisp (SBCL 2.6), with standard input. Free, no sign-up.
+      url: https://onlinecompiler.io/common-lisp-online-compiler
+- title: Text and binary parsers
+  links:
+  - title: esrap
+    description: Parsing Grammar, Packrat parser, TDPL features and more. [Expat][14].
+    url: https://github.com/scymtym/esrap
+  - title: parseq
+    description: a library for parsing sequences such as strings and lists using Parsing Expression Grammars (PEGs). Inspired by Esrap. GPL2.
+    url: https://github.com/mrossini-ethz/parseq
+  - title: uclp
+    description: An experimental implementation of parsing expression grammars (PEGs, a la Janet) in Common Lisp. MIT.
+    url: https://github.com/ravi-delia/uclp
+  - title: alexa
+    description: A Lexical Analyzer Generator. [BSD_3Clause][15].
+    url: https://github.com/quil-lang/alexa
+  - title: cl-yacc
+    description: a LALR(1) parser generator. [MIT][200].
+    url: https://github.com/jech/cl-yacc
+  - title: cl-shlex
+    description: simple lexical analyzer for shell-like syntaxes. [MIT][200].
+    url: https://github.com/ruricolist/cl-shlex/
+  - title: smug
+    description: parser combinators for Common Lisp. SMUG makes it simple to create quick extensible recursive descent parsers without funky syntax or impenetrable macrology. [MIT][200].
+    url: https://github.com/drewc/smug
+  - title: MaxPC
+    description: a simple and pragmatic library for writing parsers and lexers based on combinatory parsing.
+    url: https://github.com/eugeneia/maxpc
+  - title: parcom
+    description: Simple parser combinators for Common Lisp, in the style of Haskell’s `parsec` and Rust’s `nom`. [MPL-2.0][211].
+    url: https://github.com/fosskers/parcom
+  - title: lisp-binary
+    description: A library to easily read and write complex binary formats. [GPL3][2].
+    url: https://github.com/j3pic/lisp-binary
+  - title: texp
+    description: A DSL to generate TeX. [AGPL-3.0][agpl3].
+    url: https://github.com/eugeneia/texp/
+- title: Text Processing
+  links:
+  - title: montezuma
+    description: Full-text indexing and search for Common Lisp. [Expat][14].
+    url: https://github.com/sharplispers/montezuma/
+  - title: mk-string-metrics
+    description: Calculate various string metrics efficiently in Common Lisp (Damerau-Levenshtein, Hamming, Jaro, Jaro-Winkler, Levenshtein, etc). [MIT][200].
+    url: https://github.com/cbaggers/mk-string-metrics
+  - title: wiki-lang-detect
+    description: Text language identification using Wikipedia data. No license specified.
+    url: https://github.com/vseloved/wiki-lang-detect
+  - title: cl-phonetic
+    description: Phonetic pattern matching library for Common Lisp (intended to replace the Sylvia library for Python). [MIT][200].
+    url: https://github.com/bgutter/cl-phonetic
+  - title: cl-string-generator
+    description: Generate string from regular expression. [MIT][200].
+    url: https://github.com/pokepay/cl-string-generator
+  - title: trivial-sanitize
+    description: "clean html strings: `\"<a>foo</a>\"` → `\"foo\"`. [LLGPL][8]."
+    url: https://codeberg.org/cage/trivial-sanitize
+  - title: Resolve
+    description: A software for AST-based diff calculation, display, and automated resolution. Written in C++ and CL, you'll find Lisp utilities.
+    url: https://github.com/GrammaTech/resolve
+- title: Tools
+  description: These are applications or bits of code that make development in Common Lisp easier without being Common Lisp libraries themselves.
+  links:
+  - title: quicksearch
+    description: Look up online libraries from the REPL. [Expat][14].
+    url: https://github.com/tkych/quicksearch
+  - title: lake
+    description: a GNU make like build utility. [MIT][200].
+    url: https://github.com/takagi/lake
+- title: Unit Testing
+  description: See also the "testing HTTP requests" subsection.
+  links:
+  - title: FiveAM
+    description: Simple regression testing framework. [FreeBSD][39].
+    url: https://github.com/sionescu/fiveam
+  - title: FiveAM documentation
+    description: ""
+    url: https://fiveam.common-lisp.dev/docs/index.html
+  - title: fiveam-matchers
+    description: an extensible, composable matchers library for fiveam. [Apache2.0][89].
+    url: https://github.com/tdrhq/fiveam-matchers/
+  - title: Parachute
+    description: An extensible and cross-compatible testing framework. With test dependencies, conditions, fixtures and restarts. [zlib][33].
+    url: https://codeberg.org/shinmera/parachute
+  - title: CLUnit2
+    description: A unit testing library. [MIT][200].
+    url: https://codeberg.org/cage/clunit2/
+  - title: Mockingbird
+    description: A small stubbing and mocking library for Common Lisp. Can also check wether a stubbed function was called, how many times and with which arguments. [MIT][200].
+    url: https://github.com/Chream/mockingbird
+  - title: cl-mock
+    description: Another mocking library. It has more features than Mockingbird, like pattern matching on the mocked call, etc.
+    url: https://github.com/Ferada/cl-mock
+  - title: Check-it
+    description: A QuickCheck-style randomized property-based testing. [LLGPL][8].
+    url: https://github.com/DalekBaldwin/check-it
+  - title: cl-coveralls
+    description: "a helper library to post test coverage to Coveralls. See [SBCL's code coverage tool](http://www.sbcl.org/manual/index.html#sb_002dcover). [FreeBSD][39]."
+    url: https://github.com/fukamachi/cl-coveralls
+  - title: CheckL
+    description: Why write programs in Common Lisp but tests like Java? Meet CheckL!
+    url: https://github.com/rpav/CheckL/
+  - title: Try
+    description: Try is an extensible test anti-framework with equal support for interactive and non-interactive workflows, as well as Emacs integration. [MIT][200].
+    url: https://github.com/melisgl/try
+  - title: testiere
+    description: a testing utility where tests are included at the top of a `defun/t` form. They are run when you recompile your functions interactively. With mocking and stubbing support. [GPL3][2].
+    url: https://cicadas.surf/cgit/colin/testiere.git/about/
+  - title: testiere-mode
+    description: "for Emacs, to hide and show the `#+testiere` section."
+    url: https://github.com/dotemacs/testiere-mode.el
+  - title: cl-hamcrest
+    description: a set of [Hamcrest](https://hamcrest.org/) matchers that can be combined to create flexible expressions of intent. Helps make your unittests more readable by using assertions such as `has-plist-entries`, `has-slots`, `has-length`, `contains`, `contains-in-any-order`, `has-all`… [BSD_3Clause][15].
+    url: https://github.com/40ants/cl-hamcrest
+  - title: sunny-side
+    description: "A minimal pure-Lisp Gherkin engine -- parses .feature files and runs each Scenario as an ordinary FiveAM test. BSD_3Clause."
+    url: https://github.com/denzuko/sunny-side/
+  - title: Slite
+    description: a SLIme-based TEst runner for FiveAM Tests. [Apache2.0][89]
+    url: https://github.com/tdrhq/slite/
+  - title: CI-utils
+    description: "(low activity) - a set of utilities and examples for working on continuous integration platforms, including a run script for the Fiveam test library."
+    url: https://github.com/neil-lindquist/CI-Utils
+- title: Utilities
+  subcategories:
+  - title: Caching (serialization)
+    links:
+    - title: cl-store
+      description: a portable serialization package which gives you the ability to store all common-lisp data types into streams. MIT.
+      url: https://github.com/skypher/cl-store
+    - title: clache
+      description: General caching facility. Cache any Lisp object on disk or in memory. [LLGPL][8].
+      url: https://github.com/html/clache
+    - title: conspack
+      description: binary serialization.
+      url: https://github.com/conspack/cl-conspack
+    - title: cl-naive-store
+      description: a naive persisted, in memory (lazy loading), indexed, document store for Common Lisp. [MIT][200].
+      url: https://gitlab.com/naive-x/cl-naive-store
+    - title: dare we add
+      description: used in production by the author's company (ASTN Group, see [awesome-lisp-companies](https://github.com/azzamsa/awesome-lisp-companies/))
+      url: https://github.com/azzamsa/awesome-lisp-companies/
+    - title: cl-binary-store
+      description: A fast Common Lisp binary serializer/deserializer. BSD_3Clause. See [reddit announce](https://www.reddit.com/r/Common_Lisp/comments/1hz5879/new_binary_serializationdeserialization_library/) (2025).
+      url: https://github.com/ajberkley/cl-binary-store
+    - title: cl-marshal
+      description: Simple and fast serialization of all kinds of Common Lisp data structures. MIT.
+      url: https://github.com/wlbr/cl-marshal
+  - title: Caching (memoization)
+    links:
+    - title: function-cache
+      description: A Common Lisp function caching / memoization library. [BSD][15].
+      url: https://github.com/AccelerationNet/function-cache
+  - title: Compression / decompression
+    links:
+    - title: chipz
+      description: A decompression library. [3-clause BSD][15].
+      url: https://github.com/sharplispers/chipz
+    - title: Salza2
+      description: A library for creating compressed data. [FreeBSD][39].
+      url: http://www.xach.com/lisp/salza2/
+    - title: zippy
+      description: A ZIP archive format library based on 3bz. [zlib][33].
+      url: https://codeberg.org/shinmera/zippy
+    - title: archive
+      description: a library for reading and creating archive (tar, cpio) files. [BSD_3Clause][15]. A pure Common Lisp replacement for the `tar` program.
+      url: https://github.com/froydnj/archive
+    - title: deoxybyte-gzip
+      description: Common Lisp interface to zlib via CFFI. GPL3.
+      url: https://github.com/keithj/deoxybyte-gzip
+  - title: Configuration
+    links:
+    - title: py-configparser
+      description: reads and writes Python's ConfigParser-like configuration files. [MIT][200].
+      url: https://common-lisp.net/project/py-configparser/
+    - title: envy
+      description: Configuration switcher. [FreeBSD][39].
+      url: https://github.com/fukamachi/envy
+    - title: chameleon
+      description: a configuration management library shipped with profile support. [MIT][200].
+      url: https://github.com/sheepduke/chameleon/
+  - title: Date and time
+    links:
+    - title: local-time
+      description: A development library for manipulating date and time information in a semi-standard manner. [3-clause BSD][15].
+      url: https://github.com/sharplispers/local-time
+    - title: local-time documentation
+      description: ", [github mirror](https://github.com/dlowe-net/local-time)."
+      url: https://local-time.common-lisp.dev/
+    - title: fuzzy-dates
+      description: A library to fuzzily parse date and time strings. Zlib.
+      url: https://codeberg.org/shinmera/fuzzy-dates
+    - title: cl-date-time-parser
+      description: Parse date-time-string, liberally. Hides the difference between date-time formats, and enables to manage date and time as the one date-time format. [MIT][200].
+      url: https://github.com/tkych/cl-date-time-parser
+    - title: chronicity
+      description: A natural language date and time parse, to parse strings like "3 days from now". [BSD_3Clause][15].
+      url: https://github.com/chaitanyagupta/chronicity
+    - title: local-time-duration
+      description: Duration processing library built on top of local-time. [MIT][200].
+      url: https://github.com/enaeher/local-time-duration
+    - title: iso-8601-date
+      description: Miscellaneous date routines in Common Lisp, based around the ISO 8601 string representation. [LLGPL][8].
+      url: https://gitlab.com/DataLinkDroid/iso-8601-date
+    - title: calendar-times
+      description: a calendar time library implemented on top of the LOCAL-TIME library. It features zoned calendar times and calculations.
+      url: https://github.com/copyleft/calendar-times
+    - title: periods
+      description: manipulating date/time objects at a higher level. With series-compatible data structure. [BSD_3Clause][15].
+      url: https://github.com/jwiegley/periods
+    - title: stopclock
+      description: a library for measuring time using (stop)clocks. It allows you to create a clock, pause it, resume it and change its speed. [Apache2.0][89].
+      url: https://github.com/Gleefre/stopclock
+  - title: Data validation
+    links:
+    - title: clavier
+      description: General purpose validation library for Common Lisp. [MIT][200].
+      url: https://github.com/mmontone/clavier
+    - title: ratify
+      description: A collection of utilities to ratify, validate and parse inputs. [zlib][33].
+      url: https://codeberg.org/shinmera/ratify
+    - title: json-schema
+      description: A library for validating data against schemas of drafts 4, 6, 7, and 2019-09 of the [JSON Schema](https://json-schema.org/) standard. [LLGPL][8].
+      url: https://github.com/fisxoj/json-schema
+    - title: sanity-clause
+      description: a data serialization/contract library for Common Lisp. Schemas can be property lists or class-based, allowing to check slots' types during `make-instance`. [LLGPL][8].
+      url: https://github.com/fisxoj/sanity-clause
+    - title: cl-semver
+      description: Implementation of the [Semantic Versioning](https://semver.org) Specification. [MIT][200]
+      url: https://github.com/cldm/cl-semver
+  - title: Developer utilities
+    description: "Common Lisp implementations have plenty of debugging tools. See: [Cookbook / debugging](https://lispcookbook.github.io/cl-cookbook/debugging.html). Those are additional utilities."
+    links:
+    - title: repl-utilities
+      description: Ease common tasks at the REPL (print documentation, print external symbols, call hooks when loading a package,…). [BSD_2Clause][17].
+      url: https://github.com/m-n/repl-utilities
+    - title: flight-recorder
+      description: a robust REPL history facility.
+      url: https://github.com/vseloved/flight-recorder
+    - title: tracer
+      description: tracing profiler for Common Lisp, with output suitable for display in Chrome’s/Chromium’s Tracing Viewer. [MIT][200].
+      url: https://github.com/TeMPOraL/tracer
+    - title: cl-flamegraph
+      description: A wrapper around SBCL's statistical profiler, to generate FlameGraph charts for Common Lisp programs. [BSD][15].
+      url: https://github.com/40ants/cl-flamegraph
+    - title: supertrace
+      description: Superior Common Lisp `trace` functionality for debugging/profiling. Trace many functions at once, use before and after hooks. [BSD_2Clause][17].
+      url: https://github.com/fukamachi/supertrace
+    - title: printv
+      description: A batteries-included tracing and debug-logging macro. [Apache2][89].
+      url: https://github.com/danlentz/printv
+    - title: journal
+      description: a library for logging, tracing, record-and-replay testing and persistence. MIT.
+      url: https://github.com/melisgl/journal
+    - title: brake
+      description: An extended breakpoint facility for Common Lisp. [MIT][200].
+      url: https://github.com/varjagg/brake
+    - title: cl-codegraph
+      description: Automatic Knowledge Graph of Common Lisp code via live image introspection.
+      url: https://github.com/hajovonta/cl-codegraph
+    - title: GTFL
+      description: A graphical terminal for Lisp, meant for Lisp programmers who want to debug or visualize their own algorithms. A graphical trace in the browser. BSD-style.
+      url: http://www.martin-loetzsch.de/gtfl/
+    - title: trivial-benchmark
+      description: Tiny benchmarking library. [zlib][33].
+      url: https://codeberg.org/shinmera/trivial-benchmark
+    - title: glyphs
+      description: A library for cutting down the verboseness of Common Lisp in places. [GNU GPL3][2].
+      url: https://github.com/ahungry/glyphs/
+    - title: Lisp REPL core dumper
+      description: A portable wrapper to generate Lisp cores on demand to start REPL blazing fast. It can preload provided systems to help build a collection of specialized Lisp cores.
+      url: https://gitlab.com/ambrevar/lisp-repl-core-dumper/
+  - title: Documentation builders
+    links:
+    - title: Staple
+      description: a tool to generate documentation pages using an HTML template. Uses the existing README, adds docstrings, crossreferences and links to the CLHS. [zlib][33].
+      url: https://codeberg.org/shinmera/staple
+    - title: mgl-pax
+      description: Exploratory programming environment and documentation generator. one may accomplish similar effects as with Literate Programming, but documentation is generated from code, not vice versa. Code is first, code must look pretty, documentation is code. [MIT][200].
+      url: https://github.com/melisgl/mgl-pax
+    - title: sphinxcontrib-cldomain
+      description: Extending Sphinx to cover Common Lisp. To build documentation with the same ease as sphinx would a Python project. [GPL3][2]
+      url: https://sphinxcontrib-cldomain.russellsim.org/
+    - title: Codex
+      description: A beautiful documentation system for Common Lisp. [MIT][200].
+      url: https://github.com/CommonDoc/codex
+    - title: QBook
+      description: generates HTML (or LaTeX) formatted code listings of Common Lisp source files. [BSD_3Clause][15].
+      url: https://github.com/mmontone/qbook
+    - title: Declt
+      description: Reference manual generator for Common Lisp libraries. Builds a texinfo document that can be further processed into various formats, such as HTML or PDF. BSD.
+      url: https://github.com/didierverna/declt
+    - title: cl-bibtex
+      description: A compatible re-implementation of the BibTeX program in Common Lisp, with a BST-to-CL compiler. [GNU LGPL2.1][11].
+      url: https://github.com/mkoeppe/cl-bibtex
+    - title: adp
+      description: Common Lisp documentation generator using Scribble files. [MIT][200].
+      url: https://github.com/HectareaGalbis/adp
+  - title: Documentation lookup
+    description: "`apropos` and `ppcre:regex-apropos` search in function names."
+    links:
+    - title: docbrowser
+      description: a server that generates documentation for the loaded systems on the fly.
+      url: https://github.com/lokedhs/docbrowser
+    - title: cl-livedocs
+      description: similar and newer, based on Webinfo.
+      url: https://github.com/mmontone/cl-livedocs
+    - title: cl-docsearch
+      description: A tool to search documentation of lisp symbols in the current lisp image.
+      url: https://github.com/digikar99/cl-docsearch
+    - title: docsearch-ollama
+      description: provides Common Lisp documentation search functionality through Ollama. It computes and caches embeddings corresponding to symbol documentation, and looks up user queries by comparing the cosine similarity of the query embedding with symbol documentation embeddings.
+      url: https://github.com/digikar99/cl-docsearch/blob/main/README-docsearch-ollama.md
+  - title: Files and directories
+    links:
+    - title: uiop
+      description: and its `pathname` package (replaces [cl-fad](http://weitz.de/cl-fad/)). uiop is part of ASDF3 and as thus is shipped in many implementations. [MIT][200].
+      url: https://common-lisp.net/project/asdf/uiop.html
+    - title: pathname-utils
+      description: A collection of utilities to help with pathname operations. [zlib][33].
+      url: https://codeberg.org/shinmera/pathname-utils
+    - title: filesystem-utils
+      description: deal with common problems with filesystems, such as listing files, probing file types, determining default directories, etc.
+      url: https://codeberg.org/shinmera/filesystem-utils
+    - title: file-attributes
+      description: access to common file attributes (uid, gid, permissions, ctime, mtime, atime).
+      url: https://codeberg.org/shinmera/file-attributes
+    - title: filepaths
+      description: Modern and consistent filepath manipulation for Common Lisp. [LGPL3][9].
+      url: https://github.com/fosskers/filepaths
+    - title: file-finder
+      description: File-object finder Common Lisp library. Enable rapid file search, inspection and manipulation. [GPL3][2].
+      url: https://github.com/lisp-maintainers/file-finder/
+    - title: osicat
+      description: A lightweight operating system interface on POSIX-like systems, including Windows (directory iteration and deletion, file permissions, file-type identification, etc) [Expat][14].
+      url: https://common-lisp.net/project/osicat/
+    - title: ppath
+      description: Common Lisp's implementation of the Python's os.path module. [BSD][15].
+      url: https://codeberg.org/fourier/ppath
+    - title: mmap
+      description: Portable mmap file memory mapping utility library. [zlib][33].
+      url: https://codeberg.org/shinmera/mmap
+    - title: nfiles
+      description: File persistence, watching, data synchronization, (per user profile) path resolution, and structured data retrieval. Has pre-defined classes for configuration files, remote fetched files, data files, Lisp-readable files and many others. [BSD][15].
+      url: https://github.com/atlas-engineer/nfiles
+    - title: trivial-glob
+      description: Shell-style glob pattern matching and filesystem globbing for Common Lisp. MIT.
+      url: https://github.com/fukamachi/trivial-glob
+    - title: file-notify
+      description: a cross-platform library for file change detection. [zlib][33].
+      url: https://codeberg.org/shinmera/file-notify
+  - title: Git
+    links:
+    - title: cl-git
+      description: a CFFI interface to the libgit2 library. [LGPL3][9].
+      url: https://cl-git.russellsim.org/
+    - title: legit
+      description: an interface to the Git binary. [zlib][33].
+      url: https://shinmera.github.io/legit/
+    - title: git-api
+      description: Common Lisp library to access a git repository. It doesn't need git or libgit installed. [BSD][15].
+      url: https://codeberg.org/fourier/git-api
+    - title: ingot
+      description: Git in Common Lisp, repositories byte-for-byte the ones C Git makes, with no git binary and no subprocess. *Built with LLMs*. MIT.
+      url: https://github.com/genworks/ingot/
+  - title: i18n
+    links:
+    - title: cl-i18n
+      description: an i18n library. Load translations from GNU gettext text or binary files or from its native format. Localisation helpers of plural forms. [LLGPL][8].
+      url: https://codeberg.org/cage/cl-i18n
+    - title: gettext
+      description: a port of the gettext runtime to Common Lisp. [GPL3][2].
+      url: https://github.com/rotatef/gettext
+    - title: fluent
+      description: implementation of [Fluent](https://github.com/projectfluent/fluent/), a modern localisation system. MPL-2.0.
+      url: https://github.com/fosskers/fluent
+    - title: translate
+      description: seamless language localization. LLGPL.
+      url: https://github.com/dkochmanski/translate
+    - title: enchant
+      description: bindings for the Enchant spell-checker library. Public domain.
+      url: https://github.com/tlikonen/cl-enchant
+    - title: oxenfurt
+      description: A client library for the Oxford dictionary API. [zlib][33].
+      url: https://codeberg.org/shinmera/oxenfurt
+    - title: language-codes
+      description: A database library for ISO language codes. [zlib][33]
+      url: https://shinmera.github.io/language-codes
+    - title: system-locale
+      description: A library to retrieve the user's preferred language, so that your application may choose a sensible default. [zlib][33].
+      url: https://shinmera.github.io/system-locale
+    - title: multilang-documentation
+      description: Allows writing docstrings in multiple languages, for truly internationally documented libraries. [zlib][33].
+      url: https://shinmera.github.io/multilang-documentation
+  - title: Linting, code formatting
+    links:
+    - title: sblint
+      description: a linter for Common Lisp source code using SBCL, suited for Reviewdog ([slides](http://www.slideshare.net/fukamachi/sblint)). [BSD_2Clause][17].
+      url: https://github.com/fukamachi/sblint
+    - title: mallet
+      description: A sensible Common Lisp linter that catches real mistakes, not style. MIT.
+      url: https://github.com/fukamachi/mallet
+    - title: ocicl
+      description: "'s built-in linter and auto-fix feature."
+      url: https://github.com/ocicl/ocicl/
+    - title: trivial-formatter
+      description: code formatter for Common Lisp. [MIT][200].
+      url: https://github.com/hyotang666/trivial-formatter
+    - title: lisp-format
+      description: and [cl-indentify](https://github.com/yitzchak/cl-indentify).
+      url: https://github.com/eschulte/lisp-format
+  - title: Literate programming
+    links:
+    - title: literate-lisp
+      description: Load Common Lisp code blocks from Emacs' Org files. [MIT][200].
+      url: https://github.com/jingtaozf/literate-lisp
+    - title: erudite
+      description: Literate Programming System built with interactive development in mind. [MIT][200].
+      url: https://github.com/mmontone/erudite
+    - title: papyrus
+      description: Papyrus makes your markdown executable with the reader macro of Common Lisp.[MIT][200]
+      url: https://github.com/tani/papyrus
+  - title: Logging
+    links:
+    - title: log4cl
+      description: Logging framework modelled after Log4J. [Apache2.0][89]. Advanced integration with Slime.
+      url: https://github.com/sharplispers/log4cl/
+    - title: log4cl-json
+      description: JSON appender extension. [BSD][15].
+      url: https://github.com/40ants/log4cl-json
+    - title: verbose
+      description: A fast and highly configurable logging framework. [zlib][33].
+      url: https://shinmera.github.io/verbose
+    - title: a-cl-logger
+      description: Logging library providing context sensitive logging of more than just strings to more than just local files or output streams. Features logstash support, json support, logger hierarchies, context sensitive logging, objects printed as an inspectable presentation,…
+      url: https://github.com/AccelerationNet/a-cl-logger
+    - title: cl-fluent-logger
+      description: A Common Lisp structured logger for [Fluentd](https://www.fluentd.org/).
+      url: https://github.com/fukamachi/cl-fluent-logger
+  - title: Macro helpers
+    links:
+    - title: easy-macros
+      description: an easy way to write 90% of your macros. [Apache2.0][89].
+      url: https://github.com/tdrhq/easy-macros/
+    - title: trivial-with-current-source-from
+      description: Helps macro writers produce better errors for macro users. [GPL3][2].
+      url: https://github.com/scymtym/trivial-with-current-source-form/
+  - title: Markdown
+    links:
+    - title: 3bmd
+      description: a markdown -> html converter. [MIT][200].
+      url: https://github.com/3b/3bmd
+  - title: Package declarations
+    links:
+    - title: cl-reexport
+      description: when you want to import and re-export many symbols at once and `:include` or `:exclude` some.
+      url: https://github.com/takagi/cl-reexport
+  - title: PDF
+    links:
+    - title: cl-typesetting
+      description: "and [cl-pdf](https://github.com/mbattyani/cl-pdf) - cross-platform Common Lisp libraries for generating PDF files. [FreeBSD][39]."
+      url: https://github.com/mbattyani/cl-typesetting
+    - title: cl-pslib
+      description: a (thin) wrapper around the [pslib](http://pslib.sourceforge.net/) library for generating PostScript files. Also [cl-pslib-barcode](https://codeberg.org/cage/cl-pslib-barcode). [LLGPL][8].
+      url: https://codeberg.org/cage/cl-pslib
+  - title: Project skeletons
+    links:
+    - title: cl-project
+      description: General modern project skeletons. [LLGPL][8].
+      url: https://github.com/fukamachi/cl-project
+    - title: cl-project-with-docs
+      description: uses Sphinx and reStructured text to render nice and readable HTML documentation. [BSD][15].
+      url: https://github.com/40ants/cl-project-with-docs
+    - title: cl-cookieproject
+      description: Generate a ready-to-use Common Lisp project. Not in Quicklisp. [BSD_3Clause][15].
+      url: https://github.com/vindarel/cl-cookieproject
+    - title: cookiecutter-lisp-game
+      description: "An opinionated cookiecutter template for Common Lisp videogame projects. Allows to choose [backend middleware library](#graphics) between liballegro, raylib and SDL2. Contains CI scripts using [docker-lisp-gamedev](#docker-images) to automatically build binaries for Windows, MacOS and Linux."
+      url: https://github.com/lockie/cookiecutter-lisp-game
+  - title: Security
+    links:
+    - title: cl-isolated
+      description: A restricted environment for Common Lisp code evaluation [AGPL-3.0][agpl3].
+      url: https://github.com/kanru/cl-isolated
+    - title: safe-read
+      description: a variant of READ secure against internbombing, excessive input and macro characters. [BSD_2Clause][17].
+      url: https://github.com/phoe/safe-read
+    - title: secret-values
+      description: A Common Lisp library to reduce the risk of accidentally revealing secret values such as passwords.
+      url: https://github.com/rotatef/secret-values
+    - title: privacy-output-stream
+      description: an output stream that masks secret strings with `****`, based on secret-values. MIT.
+      url: https://github.com/atgreen/privacy-output-stream
+  - title: System interface
+    links:
+    - title: machine-state
+      description: Retrieve machine state information about CPU time, memory usage, thread processing time, etc.
+      url: https://codeberg.org/shinmera/machine-state/
+  - title: Other
+    description: This contains anything which doesn't fit into another category.
+    links:
+    - title: babel
+      description: A charset encoding/decoding library. [Expat][14].
+      url: https://github.com/cl-babel/babel
+    - title: fast-io
+      description: Fast octet-vector/stream I/O. [3-clause BSD][15].
+      url: https://github.com/rpav/fast-io
+    - title: named-readtables
+      description: Provides a readtable namespace, akin to package namespaces. [3-clause BSD][15].
+      url: https://github.com/melisgl/named-readtables
+    - title: simple-currency
+      description: A currency conversion library using daily information published by the ECB. [FreeBSD][39].
+      url: https://github.com/a0-prw/simple-currency
+    - title: trivial-garbage
+      description: A portable finalizer, weak hash-table and weak pointer API. Public domain.
+      url: https://github.com/trivial-garbage/trivial-garbage
+    - title: trivial-utf8
+      description: A small library for doing UTF-8-based I/O. BSD.
+      url: https://common-lisp.net/project/trivial-utf-8/

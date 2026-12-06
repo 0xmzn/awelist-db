@@ -1,0 +1,427 @@
+- title: Testers
+  description: For building, testing, and playing with regexes.
+  links:
+  - title: regex101
+    description: "**Best free and best web-based tester**."
+    url: https://regex101.com/
+  - title: RegexBuddy
+    description: "(Windows, $40) - **Best tester**."
+    url: https://www.regexbuddy.com/
+  - title: RegexPilot
+    description: "(macOS, $21) - **Best Mac-native tester**."
+    url: https://regexpilot.com/
+  - title: RegExr
+    description: "\\[[*GitHub*](https://github.com/gskinner/regexr/)] - **Best open source tester**."
+    url: https://regexr.com/
+  - title: Languages
+    description: 🇺🇸, 🇨🇳 ([fork](https://regexr-cn.com/)).
+    url: https://regexr-cn.com/
+  - title: RegexLearn
+    description: "\\[[*GitHub*](https://github.com/aykutkardas/regexlearn.com/blob/develop/src/pages/%5Blang%5D/playground.tsx)] - **Best multilingual tester** (JavaScript)."
+    url: https://regexlearn.com/playground
+  - title: regexplained
+    description: "\\[[*GitHub*](https://github.com/LeaVerou/regexplained)] - **Best tester for presentations** (JavaScript)."
+    url: https://regexplained.com/
+  - title: pcre2test
+    description: "Includes regex debugger. Flavor: PCRE."
+    url: https://pcre2project.github.io/pcre2/doc/pcre2test/
+  - title: rxrx
+    description: "Includes regex debugger ([video intro](https://www.youtube.com/watch?v=zcSFIUiMgAs)). Flavor: Perl."
+    url: https://metacpan.org/dist/Regexp-Debugger/view/bin/rxrx
+  - title: CyrilEx
+    description: "\\[[*GitHub*](https://github.com/cyrilbois/cyrilex)] - Java, JavaScript, MySQL, PHP, Python, Ruby."
+    url: https://extendsclass.com/regex-tester.html
+  - title: Patterns
+    description: "(macOS, $3) - Bash, Emacs, grep, Java, Oniguruma, PCRE, POSIX BRE, POSIX ERE, Ruby, sed."
+    url: https://krillapps.com/patterns/
+  - title: RegexPlanet
+    description: "\\[[*GitHub*](https://github.com/regexplanet)] - Go, Java, JavaScript (Bun, Deno, Node.js), .NET, Perl, PHP, PostgreSQL, Python, Ruby, Rust, Swift, Tcl, XRegExp."
+    url: https://www.regexplanet.com/
+- title: Syntax-free regex builders
+  description: Build regexes without writing regex syntax or code.
+  links:
+  - title: ChatGPT
+    description: "and other LLMs - Ex: *\"create a regex that matches `X` and explain it step by step\"*."
+    url: https://chat.openai.com/
+  - title: RegexMagic
+    description: "(Windows, $40) - Generate regexes using samples and rules."
+    url: https://www.regexmagic.com/
+  - title: Regex Generator
+    description: "\\[[*GitHub*](https://github.com/noxone/regex-generator)] - Generate simple regexes from a sample text."
+    url: https://regex-generator.olafneumann.org/
+  - title: Regex.ai
+    description: Mark samples in a text and use AI to generate potential regexes.
+    url: https://regex.ai/
+- title: Visualizers
+  description: Visualize how your regular expressions are structured or operate.
+  links:
+  - title: Regex Vis
+    description: "\\[[*GitHub*](https://github.com/Bowen7/regex-vis)] - Create railroad diagrams, with visual editor. Flavor: JavaScript."
+    url: https://regex-vis.com/
+  - title: Regulex
+    description: "\\[[*GitHub*](https://github.com/CJex/regulex)] - Create railroad diagrams. Flavor: JavaScript."
+    url: https://jex.im/regulex/
+  - title: Nodexr
+    description: "\\[[*GitHub*](https://github.com/Jcparkyn/nodexr)] - Graphical editor with visual hierarchy. Flavor: .NET."
+    url: https://www.nodexr.net/
+  - title: Regex Nodes
+    description: "\\[[*GitHub*](https://github.com/johannesvollmer/regex-nodes)] - Graphical editor with visual hierarchy. Flavor: JavaScript."
+    url: https://johannesvollmer.com/regex-nodes/
+  - title: Debuggex
+    description: "Create railroad diagrams. Flavors: JavaScript, PCRE, Python."
+    url: https://www.debuggex.com/
+  - title: Regexper
+    description: "\\[[*GitLab*](https://gitlab.com/javallone/regexper-static)] - Create railroad diagrams. Flavor: JavaScript."
+    url: https://regexper.com/
+- title: Grep-like tools
+  description: Search and replace through files.
+  subcategories:
+  - title: Command line
+    links:
+    - title: ripgrep
+      description: Better and faster grep. Recursively searches directories while respecting gitignore rules and skipping hidden/binary files.
+      url: https://github.com/BurntSushi/ripgrep
+    - title: nomino
+      description: Rename files uses regexes.
+      url: https://github.com/yaa110/nomino
+  - title: GUI
+    links:
+    - title: Aba Search and Replace
+      description: "(Windows, $30) - Displays matches as you type."
+      url: https://www.abareplace.com/
+    - title: PowerGREP
+      description: "(Windows, $159) - Can search through archives, binary files, PDFs, docs/sheets, emails, etc., via its GUI or the command line."
+      url: https://www.powergrep.com/
+    - title: PowerRename
+      description: "(Windows) - Rename files using regexes."
+      url: https://github.com/microsoft/PowerToys
+- title: Tutorials
+  description: Learn how to use regular expressions.
+  subcategories:
+  - title: Traditional
+    links:
+    - title: Regular-Expressions.info
+      description: Covers numerous regex flavors.
+      url: https://www.regular-expressions.info/
+    - title: "The Modern JavaScript Tutorial: Regular expressions"
+      description: "\\[[*GitHub*](https://github.com/javascript-tutorial/en.javascript.info)] - Guide to using regexes in JavaScript."
+      url: https://javascript.info/regular-expressions
+    - title: Languages
+      description: 🇺🇸, 🇪🇸, 🇫🇷, 🇮🇹, 🇯🇵, 🇷🇺, 🇺🇦, 🇨🇳 (partial for [others](https://javascript.info/translate)).
+      url: https://javascript.info/translate
+    - title: RexEgg
+      description: Detailed tutorial with advanced topics.
+      url: https://rexegg.com/
+    - title: learnbyexample
+      description: "\\[[*GitHub*](https://github.com/learnbyexample)] - Ebooks on regexes ([JavaScript](https://learnbyexample.github.io/learn_js_regexp/), [Python](https://learnbyexample.github.io/py_regular_expressions/), [Ruby](https://learnbyexample.github.io/Ruby_Regexp/)) and command line text processing."
+      url: https://learnbyexample.github.io/books/
+    - title: Regular Expressions for Regular Folk
+      description: "\\[[*GitHub*](https://github.com/shreyasminocha/regex-for-regular-folk)] - Visual, example-based ebook for beginners."
+      url: https://refrf.dev/
+  - title: With interactive exercises
+    links:
+    - title: RegexLearn
+      description: "\\[[*GitHub*](https://github.com/aykutkardas/regexlearn.com)] - Interactive tutorial and practice problems."
+      url: https://regexlearn.com/
+    - title: RegexOne
+      description: Interactive tutorial and practice problems.
+      url: https://regexone.com/
+  - title: Videos
+    links:
+    - title: Demystifying Regular Expressions
+      description: Great presentation for beginners, by Lea Verou at HolyJS 2017 (1hr 12m).
+      url: https://www.youtube.com/watch?v=M7vDtxaD7ZU
+    - title: Learn Regular Expressions In 20 Minutes
+      description: Live syntax walkthrough in a regex tester, by Kyle Cook.
+      url: https://www.youtube.com/watch?v=rhzKDrUiJVk
+- title: Regex engines
+  description: Major regex implementations, built into programming languages or as standalone libraries.
+  subcategories:
+  - title: Documentation
+    description: Official regex references and guides.
+    subcategories:
+    - title: Regex flavors
+      links:
+      - title: Manual
+        description: Boost.Regex .
+        url: https://boost.org/libs/regex
+      - title: Introduction
+        description: Hyperscan .
+        url: https://www.hyperscan.io/
+      - title: Regular Expressions
+        description: ICU .
+        url: https://unicode-org.github.io/icu/userguide/strings/regexp.html
+      - title: Pattern
+        description: Java , [API](https://docs.oracle.com/en/java/javase/22/docs/api/java.base/java/util/regex/package-summary.html).
+        url: https://docs.oracle.com/en/java/javase/22/docs/api/java.base/java/util/regex/Pattern.html
+      - title: RegExp
+        description: JavaScript , [Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions), [Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions), [Cheatsheet](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Cheatsheet).
+        url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp
+      - title: Overview
+        description: .NET , [Language](https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference), [API](https://learn.microsoft.com/en-us/dotnet/api/system.text.regularexpressions).
+        url: https://learn.microsoft.com/en-us/dotnet/standard/base-types/regular-expressions
+      - title: RE
+        description: Onigmo .
+        url: https://github.com/k-takata/Onigmo/blob/master/doc/RE
+      - title: RE
+        description: Oniguruma .
+        url: https://github.com/kkos/oniguruma/blob/master/doc/RE
+      - title: Pattern
+        description: PCRE2 , [API](https://pcre2project.github.io/pcre2/doc/).
+        url: https://pcre2project.github.io/pcre2/doc/pcre2pattern/
+      - title: Syntax
+        description: Perl , [Tutorial](https://perldoc.perl.org/perlretut), [Quick Start](https://perldoc.perl.org/perlrequick).
+        url: https://perldoc.perl.org/perlre
+      - title: re
+        description: Python .
+        url: https://docs.python.org/library/re.html
+      - title: regex
+        description: "Rust See also: [regex-lite](https://docs.rs/regex-lite)."
+        url: https://docs.rs/regex
+      - title: Regex
+        description: "Swift See also: [RegexBuilder](https://developer.apple.com/documentation/regexbuilder), [NSRegularExpression](https://developer.apple.com/documentation/foundation/nsregularexpression)."
+        url: https://developer.apple.com/documentation/swift/regex/
+    - title: Without own flavor
+      links:
+      - title: Regular Expressions
+        description: "MySQL Flavor: ICU."
+        url: https://dev.mysql.com/doc/refman/en/regexp.html
+      - title: Regular Expressions
+        description: "PHP Flavor: PCRE."
+        url: https://www.php.net/manual/en/book.pcre.php
+      - title: Regexp
+        description: "Ruby Flavor: Onigmo."
+        url: https://docs.ruby-lang.org/en/master/Regexp.html
+  - title: Source code
+    description: Read or contribute to the code behind major regex implementations.
+    links:
+    - title: Boost.Regex
+      description: C++ regex library.
+      url: https://github.com/boostorg/regex
+    - title: Hyperscan
+      description: Intel's high-performance library, used for [DPI](https://en.wikipedia.org/wiki/Deep_packet_inspection).
+      url: https://github.com/intel/hyperscan
+    - title: ICU
+      description: Unicode org's package with full Unicode support.
+      url: https://github.com/unicode-org/icu/blob/main/icu4c/source/i18n/regexcmp.cpp
+    - title: "Java: java.util.regex"
+      description: JDK standard regexes.
+      url: https://github.com/openjdk/jdk/tree/master/src/java.base/share/classes/java/util/regex
+    - title: "JavaScriptCore: RegExp"
+      description: Regex engine used by Safari.
+      url: https://github.com/WebKit/WebKit/blob/main/Source/JavaScriptCore/runtime/RegExp.cpp
+    - title: "V8: Irregexp"
+      description: Regex engine used by Chrome, Edge, [Firefox](https://hacks.mozilla.org/2020/06/a-new-regexp-engine-in-spidermonkey/), etc.
+      url: https://github.com/v8/v8/tree/main/src/regexp
+    - title: ".NET: System.Text.RegularExpressions"
+      description: "Shared by all .NET languages (C#, VB, etc.)."
+      url: https://github.com/dotnet/runtime/tree/main/src/libraries/System.Text.RegularExpressions
+    - title: Onigmo
+      description: Forked from Oniguruma. Used by Ruby 2.0+.
+      url: https://github.com/k-takata/Onigmo
+    - title: Oniguruma
+      description: C regex library used by Ruby 1.9, TextMate grammars, etc.
+      url: https://github.com/kkos/oniguruma
+    - title: PCRE2
+      description: Popular C regex library used by PHP, R, etc.
+      url: https://github.com/PCRE2Project/pcre2
+    - title: Perl
+      description: See [perlreguts](https://perldoc.perl.org/perlreguts).
+      url: https://github.com/Perl/perl5/blob/blead/regexp.h
+    - title: "Python: re"
+      description: "and [regex](https://github.com/mrabarnett/mrab-regex) - Standard and extended regex libraries."
+      url: https://github.com/python/cpython/tree/main/Lib/re
+    - title: RE2
+      description: Popular C++ regex library used by Go, etc. Non-backtracking engine.
+      url: https://github.com/google/re2
+    - title: "Rust: regex"
+      description: Non-backtracking engine.
+      url: https://github.com/rust-lang/regex
+  - title: Flavor differences
+    description: Syntax and behavior differences between regex flavors.
+    links:
+    - title: Regular Expression Feature Comparisons
+      description: "Ron Buckton \\[[*GitHub*](https://github.com/rbuckton/regexp-features)]."
+      url: https://rbuckton.github.io/regexp-features/
+    - title: Tools & Languages
+      description: Regular-Expressions.info .
+      url: https://www.regular-expressions.info/tools.html
+    - title: Named capture
+      description: Steven Levithan , [Lookbehind](https://stevenlevithan.com/regex/tests/lookbehind.html).
+      url: https://xregexp.com/syntax/named_capture_comparison/
+    - title: Comparison of regular expression engines
+      description: Wikipedia .
+      url: https://en.wikipedia.org/wiki/Comparison_of_regular_expression_engines
+- title: Performance
+  description: Pattern and engine performance, benchmarks, and [ReDoS](https://en.wikipedia.org/wiki/ReDoS) prevention.
+  subcategories:
+  - title: Crafting efficient regexes
+    links:
+    - title: "Runaway Regular Expressions: Catastrophic Backtracking"
+      description: Exploration and solutions for superlinear backtracking.
+      url: https://www.regular-expressions.info/catastrophic.html
+    - title: "Book: High Performance JavaScript"
+      description: "(2010) - *Chapter 5: Strings and Regular Expressions*."
+      url: https://www.amazon.com/dp/059680279X/?tag=slev-20
+    - title: "Book: Mastering Regular Expressions, 3rd Edition"
+      description: "(2006) - *Chapter 6: Crafting an Efficient Expression*."
+      url: https://www.amazon.com/Mastering-Regular-Expressions-Jeffrey-Friedl/dp/0596528124/?tag=slev-20
+    - title: Performance of Greedy vs. Lazy Regex Quantifiers
+      description: Illustrates the mechanics of backtracking.
+      url: https://blog.stevenlevithan.com/archives/greedy-lazy-performance
+    - title: Performance of Regular Expressions
+      description: On backtracking performance, with detailed examples.
+      url: https://medium.com/textmaster-engineering/performance-of-regular-expressions-81371f569698
+  - title: Regex engine optimization
+    links:
+    - title: Regular Expression Matching Can Be Simple And Fast
+      description: On non-backtracking engines. A [follow up](https://swtch.com/~rsc/regexp/regexp3.html) includes comparisons of RE2 and PCRE performance.
+      url: https://swtch.com/~rsc/regexp/regexp1.html
+    - title: Regular Expression Improvements in .NET 7
+      description: "and [.NET 5](https://devblogs.microsoft.com/dotnet/regex-performance-improvements-in-net-5/) - Includes detailed explanations of performance optimizations."
+      url: https://devblogs.microsoft.com/dotnet/regular-expression-improvements-in-dotnet-7/
+    - title: ripgrep is faster than {grep, …}
+      description: Includes details about what makes ripgrep and Rust's `regex` fast.
+      url: https://blog.burntsushi.net/ripgrep/
+  - title: Benchmarking
+    links:
+    - title: "Boost.Regex: Performance"
+      description: Compares Boost, C++ `std::regex`, and others.
+      url: https://www.boost.org/doc/libs/release/libs/regex/doc/html/boost_regex/background/performance.html
+  - title: ReDoS checkers
+    links:
+    - title: regex.rip
+      description: Test a regex for ReDoS vulnerability.
+      url: https://regex.rip/
+    - title: recheck
+      description: "\\[[*home*](https://makenowjust-labs.github.io/recheck/)] - JavaScript and Scala library for detecting ReDoS vulnerability. Can be used as an ESLint plugin."
+      url: https://github.com/makenowjust-labs/recheck
+    - title: vuln-regex-detector
+      description: Perl library for detecting ReDoS vulnerability.
+      url: https://github.com/davisjam/vuln-regex-detector
+- title: Collections of patterns
+  description: Prewritten regexes for specific tasks.
+  links:
+  - title: "Book: Regular Expressions Cookbook, 2nd Edition"
+    description: "(2012) - High-quality solutions with detailed explanations."
+    url: https://www.amazon.com/Regular-Expressions-Cookbook-Solutions-Programming/dp/1449319432/?tag=slev-20
+  - title: Regex DB
+    description: Solutions include basic descriptions and examples of matching and non-matching text.
+    url: https://rgxdb.com/
+- title: JavaScript regex libraries
+  description: Open source JavaScript libraries for advanced regex use and processing.
+  subcategories:
+  - title: Alternative regex builders and engines
+    links:
+    - title: Regex+
+      description: A template tag for extended, readable, high-performance JavaScript regexes.
+      url: https://github.com/slevithan/regex
+    - title: Oniguruma-To-ES
+      description: Convert Oniguruma patterns to native JavaScript regexes.
+      url: https://github.com/slevithan/oniguruma-to-es
+  - title: Abstracted regex syntax
+    links:
+    - title: Rexx
+      description: A template tag that uses structured syntax with variables and comments.
+      url: https://github.com/yyytcool/rexx
+    - title: Melody
+      description: "\\[[*docs*](https://yoav-lavi.github.io/melody/book/)] - A language that compiles to regexes."
+      url: https://github.com/yoav-lavi/melody
+  - title: Regex processors, utilities, and more
+    links:
+    - title: regexp-ast-analysis
+      description: "\\[[*docs*](https://rundevelopment.github.io/regexp-ast-analysis/docs/latest/)] - Analyze AST nodes produced by regexpp."
+      url: https://github.com/RunDevelopment/regexp-ast-analysis
+    - title: eslint-plugin-regexp
+      description: "\\[[*home*](https://ota-meshi.github.io/eslint-plugin-regexp/)] - ESLint plugin for finding regex mistakes, etc."
+      url: https://github.com/ota-meshi/eslint-plugin-regexp
+    - title: arkregex
+      description: "`RegExp`-equivalent constructor with TS types."
+      url: https://github.com/arktypeio/arktype/tree/main/ark/regex
+    - title: super-regex
+      description: Add an execution timeout to regexes.
+      url: https://github.com/sindresorhus/super-regex
+    - title: regex-utils
+      description: Check regex equivalence, build regex intersections, and other utilities.
+      url: https://github.com/gruhn/regex-utils
+    - title: regexgen
+      description: Generate a regex that matches a set of strings.
+      url: https://github.com/devongovett/regexgen
+    - title: Regex Colorizer
+      description: "\\[[*home*](https://slevithan.github.io/regex-colorizer/demo/)] - Highlight regex syntax."
+      url: https://github.com/slevithan/regex-colorizer
+    - title: regex-to-mermaid
+      description: Generate Mermaid diagrams to visualize regexes.
+      url: https://github.com/tayles/regex-to-mermaid
+- title: JavaScript regex evolution
+  description: The history of improvements to regular expressions in the JavaScript [standard](https://tc39.es/ecma262/multipage/). Starting with ES2018, includes links to the TC39 proposals where features were developed and discussed.
+  links:
+  - title: ES6/ES2015 added
+    description: "\\[[*explainer*](https://2ality.com/2015/07/regexp-es6.html)]"
+    url: https://2ality.com/2015/07/regexp-es6.html
+  - title: "Regexes Got Good: The History And Future Of Regular Expressions In JavaScript"
+    description: ""
+    url: https://www.smashingmagazine.com/2024/08/history-future-regular-expressions-javascript/
+  - title: Can I use
+    description: Up-to-date browser support tables for individual features.
+    url: https://caniuse.com/
+  - title: Extended mode and comments
+    description: "(2021) - Flag `x` (`extended`) with insignificant whitespace and line comments (`#…`), plus inline comments via `(?#…)`."
+    url: https://github.com/tc39/proposal-regexp-x-mode
+  - title: Atomic operators
+    description: "(2021) - Atomic groups via `(?>…)` and possessive quantifiers (ex: `*+`, `++`)."
+    url: https://github.com/tc39/proposal-regexp-atomic-operators
+  - title: Buffer boundaries
+    description: "(2021) - Anchors `\\A` and `\\z`, not affected by flag `m`."
+    url: https://github.com/tc39/proposal-regexp-buffer-boundaries
+  - title: "\\R escape"
+    description: "(2021) - Outside character classes, `\\R` matches any line terminator."
+    url: https://github.com/tc39/proposal-regexp-r-escape
+  - title: Restrict subclassing support in built-ins
+    description: "(2020) - Scaled back `RegExp` subclassing."
+    url: https://github.com/tc39/proposal-rm-builtin-subclassing
+  - title: Legacy RegExp features
+    description: "(2015) - Standardization of legacy features."
+    url: https://github.com/tc39/proposal-regexp-legacy-features
+- title: Books
+  description: A curated list of regex books.
+  links:
+  - title: Regular Expressions Cookbook, 2nd Edition
+    description: "(2012) by Jan Goyvaerts and Steven Levithan - Regex tutorial with code samples for eight programming languages, 100+ regex recipes for practical problems, and a deep focus on cross-flavor differences."
+    url: https://www.amazon.com/dp/1449319432/?tag=slev-20
+  - title: Mastering Regular Expressions, 3rd Edition
+    description: "(2006) by Jeffrey Friedl - A computer science classic, best for people who already know the basics. Includes good coverage of crafting efficient regexes."
+    url: https://www.amazon.com/dp/0596528124/?tag=slev-20
+  - title: Introducing Regular Expressions
+    description: "(2012) by Michael Fitzgerald - An intro for programmers new to regular expressions that sticks to the basics."
+    url: https://www.amazon.com/dp/1449392687/?tag=slev-20
+- title: Articles
+  description: A curated list of regex articles.
+  links:
+  - title: The World's Shortest Regex Compiler?
+    description: "and a [follow up](https://jasonhpriestley.com/regex-dfa) on optimization - Introduction to writing a non-backtracking regex engine (in JavaScript)."
+    url: https://jasonhpriestley.com/regex
+  - title: "Regex Legends: The People Behind the Magic"
+    description: Influential people behind the technology.
+    url: https://blog.stevenlevithan.com/archives/regex-legends
+- title: Communities
+  description: Discuss, assist, and get help with regular expressions.
+  links:
+  - title: "Reddit: r/regex"
+    description: ""
+    url: https://www.reddit.com/r/regex/
+  - title: "Stack Overflow: &lsqb;regex&rsqb;"
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/regex?tab=Votes
+- title: Miscellaneous
+  description: Other interesting, fun, and useful stuff.
+  links:
+  - title: regex101 Regex Quiz
+    description: Quiz Requires sign-in.
+    url: https://regex101.com/quiz
+  - title: Regex Crossword
+    description: Games , [regexle](https://regexle.com/), [The Typing of the RegEX](https://thetypingoftheregex.com/), [Regex Machina](https://codepip.com/games/regex-machina/) ($).
+    url: https://regexcrossword.com/
+  - title: xkcd
+    description: Comics , [Garabato Kid](https://twitter.com/garabatokid/status/1147063121678389253).
+    url: https://xkcd.com/208/

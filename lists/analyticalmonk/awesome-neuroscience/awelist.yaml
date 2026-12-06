@@ -1,0 +1,218 @@
+- title: Programming
+  description: Software, libraries and frameworks for development purposes.
+  subcategories:
+  - title: Python
+    links:
+    - title: Nengo
+      description: Library for creating and simulating large-scale brain models.
+      url: https://github.com/nengo/nengo
+    - title: Nitime
+      description: Timeseries analysis for neuroscience data.
+      url: https://github.com/nipy/nitime
+    - title: Nilearn
+      description: Module for performing statistical learning/machine learning on NeuroImaging data.
+      url: https://github.com/nilearn/nilearn
+    - title: DIPY
+      description: Toolbox for analysis of MR diffusion imaging.
+      url: https://github.com/nipy/dipy
+    - title: MNE-Python
+      description: Community-driven software for processing time-resolved neural signals including electroencephalography (EEG) and magnetoencephalography (MEG).
+      url: https://github.com/mne-tools/mne-python
+    - title: NiBabel
+      description: Provides read and write access to some common medical and neuroimaging file formats.
+      url: https://github.com/nipy/nibabel
+    - title: PsychoPy
+      description: Package for running psychology and neuroscience experiments. It allows for creating psychology stimuli in Python.
+      url: https://github.com/psychopy/psychopy
+    - title: Brian2
+      description: Free, open source simulator for spiking neural networks.
+      url: https://github.com/brian-team/brian2
+    - title: expyriment
+      description: Platform-independent lightweight Python library for designing and conducting timing-critical behavioural and neuroimaging experiments.
+      url: https://github.com/expyriment/expyriment
+    - title: BindsNET
+      description: Package for simulating spiking neural networks for reinforcement & machine learning.
+      url: https://github.com/Hananel-Hazan/bindsnet
+    - title: SpikeInterface
+      description: Framework designed to unify spike-sorting technologies
+      url: https://github.com/SpikeInterface/spikeinterface
+    - title: NiMARE
+      description: NiMARE is a Python package for neuroimaging meta-analyses
+      url: https://nimare.readthedocs.io/en/latest/
+    - title: DeepLabCut
+      description: Markerless pose estimation toolkit for animal behavior analysis using transfer learning with deep neural networks.
+      url: https://github.com/DeepLabCut/DeepLabCut
+    - title: CaImAn
+      description: Computational toolbox for large-scale calcium imaging data analysis, including motion correction, source extraction, and deconvolution.
+      url: https://github.com/flatironinstitute/CaImAn
+    - title: Elephant
+      description: Library for the analysis of electrophysiology data, providing tools for spike train statistics, signal processing, and connectivity analysis.
+      url: https://github.com/NeuralEnsemble/elephant
+    - title: NEURON
+      description: Simulation environment for modeling individual neurons and networks of neurons, widely used in computational and systems neuroscience.
+      url: https://github.com/neuronsimulator/nrn
+    - title: Nipype
+      description: Workflow engine providing a uniform Python interface to existing neuroimaging packages (FSL, FreeSurfer, AFNI, SPM, ANTs) and flexible pipeline composition.
+      url: https://github.com/nipy/nipype
+    - title: PyNWB
+      description: Python API for reading and writing Neurodata Without Borders (NWB) files, the community standard data format for cellular-based neurophysiology data.
+      url: https://github.com/NeurodataWithoutBorders/pynwb
+    - title: fMRIPrep
+      description: Robust preprocessing pipeline for fMRI data that adapts to nearly any dataset and produces analysis-ready outputs with minimal manual intervention.
+      url: https://github.com/nipreps/fmriprep
+    - title: AllenSDK
+      description: Toolkit for accessing and processing data from the Allen Institute for Brain Science, including the Allen Brain Atlas and Allen Brain Observatory.
+      url: https://github.com/AllenInstitute/AllenSDK
+    - title: Suite2p
+      description: Pipeline for cell detection and signal extraction from large-scale two-photon calcium imaging recordings.
+      url: https://github.com/MouseLand/suite2p
+    - title: Neo
+      description: Package for representing electrophysiology data in Python, with readers for a wide range of neurophysiology file formats.
+      url: https://github.com/NeuralEnsemble/python-neo
+    - title: Monty
+      description: Sensorimotor learning framework based on the thousand brains theory of the neocortex.
+      url: https://github.com/thousandbrainsproject/tbp.monty
+    - title: PyNoetic
+      description: A Modular Python Framework for No-Code Development of EEG Brain-Computer Interfaces supporting end-to-end BCI design.
+      url: https://github.com/NeuroDiag/PyNoetic-official
+  - title: Matlab
+    links:
+    - title: Brain Dynamics Toolbox
+      description: Open software for simulating dynamical systems in neuroscience.
+      url: https://bdtoolbox.org/
+    - title: BrainStorm
+      description: Open-source application dedicated to the analysis of brain recordings (MEG, EEG, fNIRS, ECoG, depth electrodes and multiunit electrophysiology).
+      url: https://neuroimage.usc.edu/brainstorm/
+    - title: EEGLAB
+      description: Interactive Matlab toolbox for processing continuous and event-related EEG, MEG and other electrophysiological data.
+      url: https://sccn.ucsd.edu/eeglab/
+    - title: FieldTrip
+      description: Toolbox for MEG and EEG analysis.
+      url: https://github.com/fieldtrip/fieldtrip
+    - title: Psychtoolbox-3
+      description: Free set of Matlab and GNU Octave functions for vision and neuroscience research.
+      url: http://psychtoolbox.org/
+    - title: SPM
+      description: Free and open source software for the analysis of brain imaging data sequences (fMRI, PET, SPECT, EEG, MEG).
+      url: https://www.fil.ion.ucl.ac.uk/spm/
+  - title: C++
+    links:
+    - title: Brayns
+      description: Minimalistic visualiser that can perform ray-traced rendering of neurons. Ray-tracing can help to highlight areas of neural circuits where cells touch each other and where synapses are being created leading to a better understanding of how individual cells and subsequently the brain functions.
+      url: https://github.com/BlueBrain/Brayns
+  - title: JavaScript
+    links:
+    - title: Brainbrowser
+      description: Library exposing set of web-based 3D visualization tools primarily targetting neuroimaging.
+      url: https://github.com/aces/brainbrowser
+    - title: jsPsych
+      description: Library for creating and running behavioural experiments in a web browser.
+      url: https://www.jspsych.org/
+  - title: R
+    links:
+    - title: "nat: NeuroAnatomy Toolbox"
+      description: Package for the (3D) visualisation and analysis of biological image data, especially tracings of single neurons.
+      url: https://github.com/jefferis/nat
+    - title: brainGraph
+      description: Package for performing graph theory analyses of brain MRI data.
+      url: https://github.com/cwatson/brainGraph
+- title: Resources
+  description: Interesting resources related to neuroscience.
+  subcategories:
+  - title: Ebooks
+    links:
+    - title: Neuroscience Online
+      description: Open-access electronic textbook and interactive courseware covering neuroscience in depth. Provided by the Department of Neurobiology and Anantomy at the University of Texas Medical School at Houston.
+      url: http://nba.uth.tmc.edu/neuroscience/m/index.htm
+    - title: Computational Cognitive Neuroscience
+      description: Text which provides an in-depth introduction to the main ideas in the computational cognitive neuroscience, a field which aims to understand the brain by using biologically based computational models.
+      url: https://compcogneuro.org/book
+    - title: Neuronal Dynamics
+      description: Open-access electronic textbook that covers computational and theoretical neuroscience. Provided by École Polytechnique Fédérale de Lausanne (EPFL).
+      url: https://neuronaldynamics.epfl.ch
+    - title: Andy's Brain Book
+      description: Book companion to [Andy's Brain Blog](https://www.andysbrainblog.com/). Provides an introduction to working in a Unix environment, fMRI analysis, and commonplace neuroimaging tools and topics.
+      url: https://andysbrainbook.readthedocs.io/en/latest/
+    - title: NiPraxis
+      description: Textbook for the [NiPraxis course](https://nipraxis.org/), covers fundamental concepts in neuroimaging analysis and how they relate to the wider world of statistics, engineering and computer science. Learn how to work with data and code to get a deeper understanding of how fMRI methods work, how they can fail, how to fix them, and how to develop new methods.
+      url: https://textbook.nipraxis.org/intro.html
+  - title: Blogs
+    links:
+    - title: Neuroskeptic
+      description: "[Discover magazine](http://discovermagazine.com/)'s neuroscience blog which offers a look at the latest developments in neuroscience, psychiatry and psychology through a critical lens."
+      url: https://www.discovermagazine.com/author/neuroskeptic
+    - title: Andy's Brain Blog
+      description: A large collection of articles, tutorials, and videos, covering many of the popular neuroimaging tools and methods.
+      url: https://www.andysbrainblog.com/
+  - title: MOOCs
+    description: "[Massive Open Online Courses (MOOCs)](https://en.wikipedia.org/wiki/Massive_open_online_course) are free Web-based distance learning programs that are designed for the participation of large numbers of geographically dispersed students. MOOCs may be patterned on a college or university course or may be less structured."
+    links:
+    - title: Introduction to Neuroscience | MIT OCW
+      description: Introduction to the mammalian nervous system, with emphasis on the structure and function of the human brain.
+      url: https://ocw.mit.edu/courses/brain-and-cognitive-sciences/9-01-introduction-to-neuroscience-fall-2007/
+    - title: Computational Neuroscience | Coursera
+      description: Provides an introduction to basic computational methods for understanding what nervous systems do and for determining how they function.
+      url: https://www.coursera.org/learn/computational-neuroscience
+    - title: Medical Neuroscience
+      description: Explores the functional organization and neurophysiology of the human central nervous system, while providing a neurobiological framework for understanding human behavior.
+      url: https://www.coursera.org/learn/medical-neuroscience
+    - title: Neuromatch Academy
+      description: Jupyter notebooks for the three-week intensive summer school in computational neuroscience.
+      url: https://github.com/NeuromatchAcademy/course-content
+  - title: Communities
+    links:
+    - title: Quora
+      description: Neuroscience topic on Quora contains answers, often by experts, to questions ranging from basic to advanced.
+      url: https://www.quora.com/topic/Neuroscience-1
+    - title: r/neuroscience
+      description: Subreddit for discussion of neuroscience news, research, and questions.
+      url: https://www.reddit.com/r/neuroscience/
+    - title: StackExchange
+      description: Psychology and neuroscience StackExchange site.
+      url: https://psychology.stackexchange.com
+    - title: neuroimaging@python.org
+      description: A list for discussion of neuroimaging analysis in Python. Among other things, this list is home to discussions concerning [NiPy](https://nipy.org/) projects (including NiBabel, Nilearn, dipy, MNE-Python, and more).
+      url: https://mail.python.org/mailman/listinfo/neuroimaging
+  - title: Newsletters
+    links:
+    - title: On The Brain
+      description: Harvard Mahoney Neuroscience Institute's quarterly e-newsletter.
+      url: http://neuro.hms.harvard.edu/harvard-mahoney-neuroscience-institute/hmni-newsletter
+    - title: BrainPost
+      description: A mailing list that delivers weekly easy-to-read summaries of the latest neuroscience publications.
+      url: https://www.brainpost.co/
+  - title: Miscellaneous
+    links:
+    - title: "Awesome Public Datasets - Neuroscience"
+      description: High-quality open neuroscience datasets.
+      url: "https://github.com/awesomedata/awesome-public-datasets#neuroscience"
+    - title: McCulloch & Pitts Neural Net Simulator
+      description: Simulator for a historical computational model based on neurons.
+      url: https://justinmeiners.github.io/neural-nets-sim/
+    - title: ModelDB
+      description: Searchable database for computational neuroscience models.
+      url: https://modeldb.science/
+    - title: NeuroElectro
+      description: Searchable database of neurons and their electrophysiological properties (extracted from literature)
+      url: https://neuroelectro.org/
+    - title: Neuroscience Mindmap
+      description: Interactive mindmap containing curated resources for anyone interested in learning neuroscience.
+      url: https://learn-anything.xyz/neuroscience
+    - title: neuroSummerSchools
+      description: List of summer (and seasonal) summer schools in neuroscience and related fields.
+      url: https://github.com/PhABC/neuroSummerSchools
+    - title: Brain Matters
+      description: Neuroscience podcast where real neuroscientists sit down and talk about the brain.
+      url: https://brainpodcast.com/
+    - title: NeuroHackademy
+      description: Summer school in neuroimaging and data science, held at the University of Washington eScience Institute. Lectures are available through the institute's [YouTube channel](https://www.youtube.com/@UWeScienceInstitute).
+      url: https://neurohackademy.org/
+    - title: SORTED
+      description: "SORTED: a list of interesting science ideas and links (cognitive/neuro & data science)"
+      url: https://github.com/PTDZ/SORTED
+    - title: BIDS
+      description: "Brain Imaging Data Structure: community standard for organizing neuroimaging and behavioral data, supported by most modern neuroimaging tools."
+      url: https://bids.neuroimaging.io/
+    - title: OpenNeuro
+      description: Free and open platform for sharing and analyzing neuroimaging data (MRI, MEG, EEG, iEEG, ECoG, ASL, PET).
+      url: https://openneuro.org/

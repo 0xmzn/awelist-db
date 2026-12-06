@@ -1,0 +1,186 @@
+- title: Reporters
+  subcategories:
+  - title: JavaScript
+    links:
+    - title: tap-dot
+      description: Dotted output.
+      url: https://github.com/scottcorgan/tap-dot
+    - title: tap-spec
+      description: Mocha-like spec reporter.
+      url: https://github.com/scottcorgan/tap-spec
+    - title: tap-nyan
+      description: Nyan cat.
+      url: https://github.com/calvinmetcalf/tap-nyan
+    - title: tap-min
+      description: Minimal output.
+      url: https://github.com/derhuerst/tap-min
+    - title: tap-difflet
+      description: Minimal output with diffing.
+      url: https://github.com/namuol/tap-difflet
+    - title: tap-diff
+      description: Human-friendly output with diffing.
+      url: https://github.com/axross/tap-diff
+    - title: tap-simple
+      description: Simple output.
+      url: https://github.com/joeybaker/tap-simple
+    - title: faucet
+      description: Human-readable summarizer.
+      url: https://github.com/substack/faucet
+    - title: tap-mocha-reporter
+      description: Use any of the [Mocha reporters](https://github.com/isaacs/tap-mocha-reporter/tree/master/lib/reporters).
+      url: https://github.com/isaacs/tap-mocha-reporter
+    - title: tap-summary
+      description: Summarized output.
+      url: https://github.com/zoubin/tap-summary
+    - title: tap-pessimist
+      description: Only shows failed tests.
+      url: https://github.com/clux/tap-pessimist
+    - title: tap-prettify
+      description: Nice readable output with diffing.
+      url: https://github.com/toolness/tap-prettify
+    - title: tap-colorize
+      description: Colorize the output while preserving machine-readability.
+      url: https://github.com/substack/tap-colorize
+    - title: tap-bail
+      description: Bail out when the first test fails.
+      url: https://github.com/juliangruber/tap-bail
+    - title: tap-notify
+      description: Notifier for macOS, Linux and Windows.
+      url: https://github.com/axross/tap-notify
+    - title: tap-json
+      description: JSON output.
+      url: https://github.com/gummesson/tap-json
+    - title: ava-tap-json
+      description: JSON output with AVA compatibility.
+      url: https://github.com/yovasx2/ava-tap-json
+    - title: tap-xunit
+      description: xUnit output.
+      url: https://github.com/aghassemi/tap-xunit
+    - title: tap-teamcity
+      description: Output for TeamCity.
+      url: https://github.com/smockle/tap-teamcity
+  - title: Go
+    links:
+    - title: tapfmt
+      description: Standalone cross-platform formatter.
+      url: https://github.com/coreybutler/tapfmt
+- title: Producers
+  description: Things that produce TAP output.
+  subcategories:
+  - title: JavaScript
+    links:
+    - title: AVA
+      description: Futuristic test runner (`$ ava --tap`).
+      url: https://github.com/sindresorhus/ava
+    - title: tap
+      description: TAP test framework for Node.js.
+      url: https://github.com/isaacs/node-tap
+    - title: tape
+      description: TAP-producing test harness for Node.js and browsers.
+      url: https://github.com/substack/tape
+    - title: ESLint
+      description: Pluggable JavaScript linter (`$ eslint --format=tap`).
+      url: "https://eslint.org/docs/user-guide/formatters/#tap"
+    - title: Mocha
+      description: Feature-rich test framework for Node.js and browsers (`$ mocha reporter=tap`).
+      url: https://mochajs.org
+    - title: qunit-tap
+      description: TAP output for QUnit.
+      url: https://github.com/twada/qunit-tap
+    - title: jasmine-reporters
+      description: TAP output for Jasmine.
+      url: https://github.com/larrymyers/jasmine-reporters
+    - title: karma-tap-reporter
+      description: TAP output for Karma.
+      url: https://github.com/fumiakiy/karma-tap-reporter
+    - title: mos
+      description: Markdown file generator and tester (`$ mos test --tap`).
+      url: https://github.com/zkochan/mos
+    - title: zora
+      description: TAP-producing test runner that works with ES2015 without Babel.
+      url: https://github.com/lorenzofox3/zora
+    - title: node:test
+      description: Minimal TAP test runner included with Node.js.
+      url: https://nodejs.org/api/test.html
+  - title: Swift
+    links:
+    - title: TAP
+      description: A Swift package for the Test Anything Protocol (v13).
+      url: https://github.com/swiftdocorg/tap
+  - title: Fish
+    links:
+    - title: Fishtape
+      description: TAP producer and test harness for fish.
+      url: https://github.com/fisherman/fishtape
+  - title: Bash
+    links:
+    - title: bats
+      description: Bash Automated Testing System.
+      url: https://github.com/sstephenson/bats
+    - title: ShellSpec
+      description: A full-featured BDD unit testing framework for POSIX shells.
+      url: https://github.com/shellspec/shellspec
+- title: Consumers
+  description: Things that consume TAP output.
+  subcategories:
+  - title: JavaScript
+    links:
+    - title: tap-parser
+      description: TAP parser.
+      url: https://github.com/substack/tap-parser
+    - title: tap-out
+      description: TAP parser.
+      url: https://github.com/scottcorgan/tap-out
+    - title: yamlish
+      description: YAML-block parser.
+      url: https://github.com/isaacs/yamlish
+- title: Tools
+  subcategories:
+  - title: JavaScript
+    links:
+    - title: tap-dev-tool
+      description: Prettify TAP in the browser console.
+      url: https://github.com/Jam3/tap-dev-tool
+    - title: tap-merge
+      description: Merge multiple TAP streams.
+      url: https://github.com/anko/tap-merge
+    - title: smokestack
+      description: Run TAP tests in a browser and write the output to `stdout`.
+      url: https://github.com/hughsk/smokestack
+    - title: chutney
+      description: Run TAP tests at Sauce Labs. Lightweight [smokestack](https://github.com/hughsk/smokestack) alternative.
+      url: https://github.com/derhuerst/chutney
+  - title: Python
+    links:
+    - title: tappy
+      description: Tools for working with TAP.
+      url: https://github.com/mblayman/tappy
+- title: Articles
+  links:
+  - title: Understand the Test Anything Protocol
+    description: ""
+    url: https://www.effectiveperlprogramming.com/2011/05/understand-the-test-anything-protocol/
+- title: Tutorials
+  links:
+  - title: test-anything
+    description: Learn to test anything with TAP through an interactive workshop.
+    url: https://github.com/finnp/test-anything
+- title: Documentation
+  links:
+  - title: Specification
+    description: ""
+    url: https://testanything.org/tap-version-13-specification.html
+  - title: Wikipedia
+    description: ""
+    url: https://en.wikipedia.org/wiki/Test_Anything_Protocol
+- title: Community
+  links:
+  - title: Discuss
+    description: ""
+    url: https://github.com/TestAnything/Specification/issues
+  - title: Reddit
+    description: ""
+    url: https://www.reddit.com/r/testanythingprotocol
+  - title: Stack Overflow
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/tap

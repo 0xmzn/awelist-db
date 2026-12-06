@@ -1,0 +1,542 @@
+- title: Web Technologies
+  links:
+  - title: IETF RFCs
+    description: Publication in a series from the principal technical development and standards-setting bodies for the Internet, most prominently the IETF.
+    url: https://www.ietf.org/standards/rfcs/
+  - title: BCPs
+    description: Best Current Practice, sub-series of the RFC document series.
+    url: https://www.rfc-editor.org/rfc/bcp/bcp-index.txt
+  - title: ECMA International Standards
+    description: Standards for information and communication systems.
+    url: https://www.ecma-international.org/publications-and-standards/standards/
+  - title: W3C
+    description: World Wide Web Consortium publishes a range of technical reports (Standards and supporting Notes) which help move the web forward.
+    url: https://www.w3.org/TR/
+  - title: W3C WAI
+    description: Strategies, standards, and supporting resources to help you make the Web more accessible to people with disabilities.
+    url: https://www.w3.org/WAI/
+  - title: WHATWG
+    description: Web Hypertext Application Technology Working Group, founded by individuals of leading Web browser vendors.
+    url: https://whatwg.org/
+  - title: Unicode Standards
+    description: Text encoding standard maintained by the Unicode Consortium.
+    url: https://www.unicode.org/reports/
+  - title: OASIS Open
+    description: Standards by nonprofit consortium that works to develop both open standards and open source.
+    url: https://www.oasis-open.org/standards/
+  - title: OpenID Specifications
+    description: Identity standards, the most famous of which is the decentralized authentication protocol OpenID Connect.
+    url: https://openid.net/developers/specs/
+- title: APIs
+  links:
+  - title: GraphQL Spec
+    description: Specification for GraphQL, a query language and execution engine.
+    url: https://spec.graphql.org/
+  - title: Protobuf Spec
+    description: Protocol Buffers are language-neutral, platform-neutral extensible mechanisms for serializing structured data.
+    url: https://protobuf.dev/reference/protobuf/
+  - title: gRPC
+    description: This document serves as a detailed description for an implementation of gRPC carried over HTTP2 framing.
+    url: https://github.com/grpc/grpc/blob/master/doc/PROTOCOL-HTTP2.md
+  - title: XML-RPC
+    description: Remote procedure call protocol which uses XML to encode its calls and HTTP as a transport mechanism.
+    url: https://xmlrpc.com/spec.md
+  - title: JSON-RPC
+    description: Stateless, light-weight remote procedure call protocol.
+    url: https://www.jsonrpc.org/specification
+  - title: Apache Avro
+    description: Serialization format for record data, and first choice for streaming data pipelines.
+    url: https://avro.apache.org/docs/++version++/specification/
+  - title: Apache Thrift
+    description: Interface Definition Language and binary communication protocol used for defining and creating services for programming languages.
+    url: https://github.com/apache/thrift/tree/master/doc/specs
+  - title: OpenRPC Spec
+    description: The OpenRPC Specification defines a standard, programming language-agnostic interface description for JSON-RPC 2.0 APIs.
+    url: https://spec.open-rpc.org/
+  - title: OpenAPI Spec
+    description: The OpenAPI Specification (OAS) defines a standard, language-agnostic interface to HTTP APIs.
+    url: https://spec.openapis.org/
+  - title: API Blueprint Spec
+    description: A markdown based language for describing APIs with interactive documentation support.
+    url: https://apiblueprint.org/documentation/specification.html
+  - title: RAML Spec
+    description: RESTful API Modeling Language is a YAML based language for describing static APIs (but not REST APIs).
+    url: https://github.com/raml-org/raml-spec
+  - title: JSON Schema
+    description: Standard providing a format for what JSON data is required for a given application and how to interact with it.
+    url: https://json-schema.org/specification
+  - title: AsyncAPI Spec
+    description: This specification allows you to create machine-readable definitions of your asynchronous APIs.
+    url: https://www.asyncapi.com/docs/reference/specification/latest
+  - title: OpenMessaging Spec
+    description: Vendor-neutral and language-independent, aimed to develop messaging and streaming applications across heterogeneous systems.
+    url: https://github.com/openmessaging/specification
+  - title: CloudEvents Spec
+    description: A specification for describing event data in a common way.
+    url: https://github.com/cloudevents/spec
+  - title: HATEOAS
+    description: Hypermedia as the engine of application state is a constraint of the REST software architectural style.
+    url: https://datatracker.ietf.org/doc/html/draft-kelly-json-hal-11
+  - title: HAL
+    description: Convention for defining hypermedia such as links to external resources within JSON or XML code.
+    url: https://stateless.group/hal_specification.html
+  - title: JSON:API
+    description: A specification for building APIs in JSON, defines links and actions.
+    url: https://jsonapi.org/
+  - title: JSON-LD
+    description: JSON for Linked Data is a standard for hyperlinks in JSON, does not address actions.
+    url: https://json-ld.org/
+  - title: Ion
+    description: Simple and intuitive JSON-based hypermedia type for REST.
+    url: https://ionspec.org/
+  - title: Hydra
+    description: Builds on top of JSON-LD to add definition of actions.
+    url: https://www.hydra-cg.com/spec/
+  - title: Siren
+    description: Structured Interface for Representing Entities, super-rad hypermedia, defines links and actions.
+    url: https://github.com/kevinswiber/siren
+  - title: Collection+JSON
+    description: JSON-based read/write hypermedia-type designed, defines links and actions.
+    url: https://github.com/collection-json/spec
+  - title: Odata
+    description: A protocol for querying and updating data using RESTful APIs, with rich query capabilities.
+    url: https://www.odata.org/documentation/
+  - title: JSEND
+    description: Specification for a simple, no-frills, JSON based format for application-level communication.
+    url: https://github.com/omniti-labs/jsend
+  - title: Google API Design Guide
+    description: A general design guide for networked APIs provided by Google.
+    url: https://cloud.google.com/apis/design
+  - title: Microsoft REST API Guidelines
+    description: Repository contains a collection of documents and related materials.
+    url: https://github.com/Microsoft/api-guidelines
+  - title: Zalando RESTful Guidelines
+    description: A model set of guidelines for RESTful APIs and Events, created by Zalando.
+    url: https://opensource.zalando.com/restful-api-guidelines/
+  - title: API Stylebook
+    description: Collections of resources for API Design from other companies guidelines.
+    url: https://apistylebook.com/
+  - title: API Security Checklist
+    description: Checklist of the most important security countermeasures.
+    url: https://github.com/shieldfy/API-Security-Checklist
+- title: Programming Languages
+  links:
+  - title: ECMAScript Proposals
+    description: Ecma TC39 (Technical Committee 39) is responsible for evolving the ECMAScript programming language and authoring the specification.
+    url: https://github.com/tc39/proposals
+  - title: PEPs
+    description: Python Enhancement Proposals for language improvements.
+    url: https://peps.python.org/
+  - title: PHP FIG
+    description: Standards proposed and approved by PHP Framework Interop Group.
+    url: https://www.php-fig.org/
+  - title: Rust RFCs
+    description: Proposals to evolve the Rust language.
+    url: https://rust-lang.github.io/rfcs/
+  - title: Swift Evolution
+    description: Proposals for changes to the Swift language.
+    url: https://www.swift.org/swift-evolution/
+  - title: KEEP
+    description: Kotlin Evolution and Enhancement Process.
+    url: https://github.com/Kotlin/KEEP
+  - title: SIPs
+    description: Scala Improvement Proposals.
+    url: https://docs.scala-lang.org/sips/
+  - title: GHC Proposals
+    description: Compiler and language changes for Haskell/GHC.
+    url: https://github.com/ghc-proposals/ghc-proposals
+  - title: EEPs
+    description: Erlang Enhancement Proposals.
+    url: https://www.erlang.org/eep
+  - title: JSR
+    description: Java Specification Requests to standardize Java.
+    url: https://jcp.org/en/jsr/all
+  - title: Java SE Specs
+    description: Java Language and JVM specifications for Java by Oracle.
+    url: https://docs.oracle.com/javase/specs/
+  - title: Go Proposals
+    description: Design discussions for Go language evolution.
+    url: https://github.com/golang/proposal
+  - title: GoLang Spec
+    description: The Go Programming Language Specification.
+    url: https://go.dev/ref/spec
+  - title: Dart Design
+    description: Design of the Dart language.
+    url: https://github.com/dart-lang/language
+  - title: "C# Design"
+    description: "C# Language Design Proposals."
+    url: https://github.com/dotnet/csharplang
+  - title: "F# Design"
+    description: "F# Language Design RFCs."
+    url: https://github.com/fsharp/fslang-design
+  - title: Zig Proposals
+    description: Issues with Proposal label in Zig repository.
+    url: https://github.com/ziglang/zig/issues?q=is:issue+is:open+label:proposal
+  - title: C Standards
+    description: ISO/IEC standards for the C programming language.
+    url: https://www.open-std.org/jtc1/sc22/wg14/www/projects
+  - title: C++ Standards
+    description: ISO/IEC standards for C++.
+    url: https://www.open-std.org/jtc1/sc22/wg21/
+  - title: CEPs
+    description: Coq Enhancement Proposals.
+    url: https://github.com/coq/ceps
+  - title: OCaml RFCs
+    description: Design discussions about the OCaml language.
+    url: https://github.com/ocaml/RFCs
+  - title: SRFI
+    description: Scheme Requests for Implementation.
+    url: https://srfi.schemers.org/
+  - title: Scheme Standards
+    description: Revised Report on Scheme and other standards.
+    url: https://standards.scheme.org/
+  - title: CDR
+    description: Common Lisp Document Repository.
+    url: https://cdr.common-lisp.dev/
+  - title: PPCs
+    description: Proposed Perl Changes is proposals to change the Perl language.
+    url: https://github.com/Perl/PPCs
+  - title: DIPs
+    description: D language Improvement Proposals.
+    url: https://github.com/dlang/DIPs
+  - title: GEPs
+    description: Groovy Enhancement Proposals and Issues tracked in Jira.
+    url: https://groovy.apache.org/wiki/geps.html
+  - title: Vlang RFCs
+    description: RFCs for changes to V lang.
+    url: https://github.com/vlang/rfcs
+- title: Tools
+  links:
+  - title: npm RFCs
+    description: Change proposals for npm.
+    url: https://github.com/npm/rfcs
+  - title: Yarn RFCs
+    description: Proposals for improvements in Yarn package manager.
+    url: https://github.com/yarnpkg/rfcs
+  - title: React RFCs
+    description: Change requests for React.
+    url: https://github.com/reactjs/rfcs
+  - title: Vue RFCs
+    description: Suggestions for major changes to Vue.js.
+    url: https://github.com/vuejs/rfcs
+  - title: Svelte RFCs
+    description: Svelte framework enhancement discussions.
+    url: https://github.com/sveltejs/rfcs
+  - title: Ember RFCs
+    description: Standards for Ember.js framework evolution.
+    url: https://rfcs.emberjs.com/
+  - title: ESLint RFCs
+    description: Change requests for ESLint.
+    url: https://github.com/eslint/rfcs
+  - title: React Native RFCs
+    description: React Native enhancement discussions.
+    url: https://github.com/react-native-community/discussions-and-proposals
+  - title: Nix RFCs
+    description: The Nix community RFCs.
+    url: https://github.com/NixOS/rfcs
+  - title: DEPs
+    description: Django Enhancement Proposals.
+    url: https://github.com/django/deps
+  - title: CEPs
+    description: Conda Enhancement Proposals.
+    url: https://github.com/conda/ceps
+  - title: SLEPs
+    description: Enhancement proposals for scikit-learn.
+    url: https://scikit-learn-enhancement-proposals.readthedocs.io/en/latest/
+  - title: JEPs
+    description: Jupyter Ecosystem Enhancement Proposals.
+    url: https://jupyter.org/enhancement-proposals
+  - title: JEPs
+    description: Jenkins Enhancement Proposals.
+    url: https://github.com/jenkinsci/jep
+  - title: REPs
+    description: Enhancement proposals for ROS robotics framework.
+    url: https://www.ros.org/reps/rep-0000.html
+  - title: KEPs
+    description: Kubernetes Enhancement Proposals.
+    url: https://www.kubernetes.dev/resources/keps/
+  - title: HIPs
+    description: Helm Improvement Proposals.
+    url: https://github.com/helm/community
+  - title: OTEPs
+    description: OpenTelemetry Enhancement Proposals.
+    url: https://github.com/open-telemetry/opentelemetry-specification/tree/main/oteps/
+  - title: GIPs
+    description: Godot (Multi-platform 2D and 3D game engine) Improvement Proposals.
+    url: https://godot-proposals-viewer.github.io/
+  - title: Bazel Proposals
+    description: Index of all Bazel proposals and design documents.
+    url: https://github.com/bazelbuild/proposals
+  - title: Conventional Commits
+    description: A specification for adding human and machine readable meaning to commit messages.
+    url: https://www.conventionalcommits.org/
+  - title: Compose Specification
+    description: The Compose Specification is developer focused for defining cloud and platform agnostic container-based applications.
+    url: https://github.com/compose-spec/compose-spec
+  - title: Fluent Specs
+    description: This repository contains the specification, the reference implementation of the parser and the documentation for Fluent.
+    url: https://github.com/projectfluent/fluent
+  - title: "\\[x\\]it!"
+    description: A plain-text file format for todos and check lists.
+    url: https://xit.jotaen.net/
+  - title: SPDX Spec
+    description: The System Package Data Exchange Specification.
+    url: https://spdx.github.io/spdx-spec/
+  - title: HeadVer Spec
+    description: SemVer compatible version specification that has {head}.{yearweek}.{build} system.
+    url: https://github.com/line/headver
+  - title: SemVer Spec
+    description: Semantic Versioning Specification.
+    url: https://semver.org/
+  - title: CalVer Spec
+    description: Calendar Versioning Specification.
+    url: https://calver.org/
+  - title: OpenAutoComplete Spec
+    description: CLI autocomplete specification.
+    url: https://github.com/openautocomplete/openautocomplete
+- title: Decentralized Systems
+  links:
+  - title: BIPs
+    description: Bitcoin Improvement Proposals.
+    url: https://github.com/bitcoin/bips
+  - title: EIPs
+    description: Ethereum Improvement Proposals.
+    url: https://eips.ethereum.org/
+  - title: ZIPs
+    description: Zcash Improvement Proposals.
+    url: https://zips.z.cash/
+  - title: NEPs
+    description: NEAR Protocol Specifications and Standards.
+    url: https://github.com/near/NEPs
+  - title: BOLTs
+    description: Basis of Lightning Technology (Lightning Network Specifications).
+    url: https://github.com/lightning/bolts
+  - title: BEPs
+    description: BitTorrent Enhancement Proposals.
+    url: https://github.com/bittorrent/bittorrent.org
+  - title: BTIPs
+    description: BitTorrent File System Improvement Proposals.
+    url: https://github.com/bittorrent/BTIPs
+  - title: SLIPs
+    description: SatoshiLabs Improvement Proposals.
+    url: https://github.com/satoshilabs/slips
+  - title: YIPs
+    description: Yearn Finance Improvement Proposals.
+    url: https://yips.yearn.fi/
+  - title: AIPs
+    description: Aave Improvement Proposals.
+    url: https://github.com/aave/aip
+  - title: Optimism Specs
+    description: Optimism Stack Specifications.
+    url: https://specs.optimism.io/
+  - title: PIPs
+    description: Polygon Improvement Proposals.
+    url: https://github.com/maticnetwork/Polygon-Improvement-Proposals
+  - title: SIPs
+    description: Synthetix Improvement Proposals.
+    url: https://sips.synthetix.io/
+  - title: Fuel Specs
+    description: Specifications for the Fuel protocol and the FuelVM.
+    url: https://docs.fuel.network/docs/specs/
+  - title: Filecoin Specs
+    description: Filecoin protocol specification.
+    url: https://spec.filecoin.io/
+  - title: CAIPs
+    description: Chain Agnostic Improvement Proposals.
+    url: https://github.com/ChainAgnostic/CAIPs
+  - title: AIPs
+    description: Aptos Improvement Proposals.
+    url: https://governance.aptosfoundation.org/
+  - title: HIPs
+    description: Helium Improvement Proposals.
+    url: https://github.com/helium/HIP
+  - title: HCS
+    description: Hiero Consensus Standards.
+    url: https://github.com/hiero-ledger/hiero-consensus-specifications
+  - title: MIPs
+    description: Maker Improvement Proposals.
+    url: https://github.com/makerdao/mips
+  - title: SNIPs
+    description: Starknet Improvement Proposals.
+    url: https://github.com/starknet-io/SNIPs
+  - title: Nervos Network RFCs
+    description: Proposals, standards and documentations related to Nervos Network.
+    url: https://github.com/nervosnetwork/rfcs
+  - title: IPIP
+    description: InterPlanetary Improvement Proposals, technical specifications for the IPFS protocol stack.
+    url: https://specs.ipfs.tech/
+  - title: Tor Specs
+    description: Tor Specifications including proposals.
+    url: https://spec.torproject.org/
+  - title: I2P Specs
+    description: I2P Specification Documents including proposals.
+    url: https://geti2p.net/spec
+  - title: LibP2P Specs
+    description: Technical specifications for the libp2p networking stack.
+    url: https://github.com/libp2p/specs
+- title: Cybersecurity and Cryptography
+  links:
+  - title: NIST
+    description: National Institute of Standards and Technology of the United States.
+    url: https://www.nist.gov/documentary-standards
+  - title: FIPS
+    description: Federal Information Processing Standards of the United States.
+    url: https://www.nist.gov/itl/publications-0/federal-information-processing-standards-fips
+  - title: PKCS
+    description: Public Key Cryptography Standards is group of standards devised and published by RSA Security LLC.
+    url: https://arxiv.org/pdf/1207.5446v1.pdf
+  - title: FIDO Specifications
+    description: Authentication standards that "help reduce the world's over-reliance on passwords".
+    url: https://fidoalliance.org/specifications/
+  - title: OWASP MASVS
+    description: Mobile Application Security Verification Standard is the industry standard for mobile app security.
+    url: https://github.com/OWASP/owasp-masvs
+- title: Operating Systems
+  links:
+  - title: POSIX Standards
+    description: The Portable Operating System Interface is a family of standards specified by the IEEE Computer Society for maintaining compatibility between operating systems.
+    url: https://pubs.opengroup.org/onlinepubs/9799919799/
+  - title: Windows API (WinAPI)
+    description: Foundational API that allows a computer program to access the features of the Microsoft Windows OS.
+    url: https://learn.microsoft.com/en-us/windows/win32/apiindex/windows-api-list
+  - title: LSB
+    description: Linux Standard Base.
+    url: https://refspecs.linuxfoundation.org/lsb.shtml
+  - title: SUS
+    description: Single UNIX Specification.
+    url: https://unix.org/what_is_unix/single_unix_specification.html
+  - title: X/Open Portability Guide (XPG)
+    description: A precursor to POSIX and the Single UNIX Specification.
+    url: https://bitsavers.computerhistory.org/pdf/xOpen/X_Open_Portability_Guide_1985/
+  - title: UEFI Specifications
+    description: Unified Extensible Firmware Interface is a specification for the firmware architecture of a computing platform.
+    url: https://uefi.org/specifications
+  - title: FHS
+    description: The Filesystem Hierarchy Standard is reference describing the conventions used for the layout of Unix-like systems.
+    url: https://refspecs.linuxfoundation.org/fhs.shtml
+  - title: LUKS
+    description: The Linux Unified Key Setup is a disk encryption specification.
+    url: https://gitlab.com/cryptsetup/cryptsetup/-/wikis/Specification
+  - title: OVF (Open Virtualization Format)
+    description: OS images for virtualized environments.
+    url: https://www.dmtf.org/standards/ovf
+  - title: KVM (Kernel-based Virtual Machine)
+    description: OS-level virtualization in Linux.
+    url: https://public.dhe.ibm.com/software/dw/linux390/perf/ZSW03346USEN.pdf
+  - title: OCI (Open Container Initiative)
+    description: Standards for OS containers like Docker.
+    url: https://opencontainers.org/release-notices/overview/
+  - title: D-Bus
+    description: Desktop Bus Specification is message-based inter-process communication system.
+    url: https://dbus.freedesktop.org/doc/dbus-specification.html
+- title: Electronics and Hardware
+  links:
+  - title: IEEE
+    description: Institute of Electrical and Electronics Engineers.
+    url: https://standards.ieee.org/standard/
+  - title: PCI Standards
+    description: The Payment Card Industry Data Security Standard (PCI DSS).
+    url: https://www.pcisecuritystandards.org/
+  - title: HDMI Specifications
+    description: High-Definition Multimedia Interface is a proprietary audio/video interface for transmitting uncompressed video data and compressed or uncompressed digital audio data.
+    url: https://www.hdmi.org/spec/index
+  - title: Bluetooth Core Specifications
+    description: Short-range wireless technology standard.
+    url: https://www.bluetooth.com/specifications/specs/core-specification-6-0/
+- title: Databases and Storage
+  links:
+  - title: CEPs
+    description: Cassandra Enhancement Proposals.
+    url: https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=95652201
+  - title: SPIPs
+    description: Spark project improvement proposals.
+    url: https://spark.apache.org/improvement-proposals.html
+- title: Telecommunications
+  links:
+  - title: ITU-T
+    description: International Telecommunication Union.
+    url: https://www.itu.int/en/ITU-T/Pages/default.aspx
+  - title: ETSI
+    description: European Telecommunications Standards Institute.
+    url: https://www.etsi.org/standards
+- title: General
+  links:
+  - title: ISO
+    description: International standard development organization composed of representatives from the national standards organizations of member countries.
+    url: https://www.iso.org/standards.html
+  - title: IEC
+    description: International standards organization that prepares and publishes international standards for all electrical, electronic and related technologies – collectively known as "electrotechnology".
+    url: https://www.iec.ch/publications/international-standards
+  - title: ANSI
+    description: Private nonprofit organization that oversees the development of voluntary consensus standards for products, services, processes, systems, and personnel in the United States.
+    url: https://www.ansi.org/
+- title: Region Specific
+  links:
+  - title: BS
+    description: "**British Standards**: Standards published by the BSI Group, the UK's National Standards Body (NSB). They provide guidelines for quality, safety, and sustainability across various sectors."
+    url: https://www.bsigroup.com/
+  - title: CEN
+    description: "**European Committee for Standardization**: Develops European Standards (ENs) to harmonize technical specifications and promote trade across Europe."
+    url: https://www.cencenelec.eu/
+  - title: DIN
+    description: "**Deutsches Institut für Normung**: German Institute for Standardization, which develops national and international standards for a wide range of industries."
+    url: https://www.din.de/
+  - title: AFNOR
+    description: "**Association française de normalisation**: France's National Standardization Office."
+    url: https://www.afnor.org/
+  - title: NSAI
+    description: "**National Standards Authority of Ireland**: Ireland's official standards body."
+    url: https://www.nsai.ie/
+  - title: CSA Group
+    description: "**Canadian Standards Association**: Develops standards to address safety, sustainability, and performance for Canada and global markets."
+    url: https://www.csagroup.org/
+  - title: SII
+    description: "**Standards Institution of Israel**: National body for standards and certification."
+    url: https://www.sii.org.il/eng/
+  - title: NOM
+    description: "**Normas Oficiales Mexicanas**: Official Mexican standards governing the safety, health and quality of goods and services."
+    url: https://www.gob.mx/se/acciones-y-programas/standards
+  - title: ABNT
+    description: "**Associação Brasileira de Normas Técnicas**: Brazilian National Standards Organization."
+    url: https://abnt.org.br/
+  - title: SS
+    description: "**Singapore Standards**: Organization handling trade and technology standards."
+    url: https://www.singaporestandardseshop.sg/
+  - title: JIS
+    description: "**Japanese Industrial Standards**: Specifications published by the Japanese Industrial Standards Committee (JISC) to ensure product quality and safety in Japan."
+    url: https://www.jisc.go.jp/eng/
+  - title: KATS
+    description: "**Korean Agency for Technology and Standards**: Organization for developing standards across various sectors."
+    url: https://www.kats.go.kr/en/
+  - title: CNS
+    description: "**Chinese National Standards**: Taiwan's official standards, administered by the Bureau of Standards, Metrology, and Inspection."
+    url: https://www.cnsonline.com.tw/
+  - title: GB
+    description: "**Guobiao Standards**: China's national standards, including technical and industry-specific regulations."
+    url: https://www.gbstandards.org/
+  - title: GOST
+    description: "**Russian National Standards**: State standards developed by Rosstandart to regulate industries and ensure quality and compatibility in Russia."
+    url: https://www.gost.ru
+  - title: TCVN
+    description: "**Vietnamese National Standards**: Standards published by the Directorate for Standards, Metrology, and Quality of Vietnam to regulate local and international trade."
+    url: https://tcvn.gov.vn/?lang=en
+  - title: BIS
+    description: "**Bureau of Indian Standards**: National standards for industry, products, and services."
+    url: https://www.bis.gov.in/
+  - title: PSQCA
+    description: "**Pakistan Standards and Quality Control Authority**: Organization responsible for developing and certifying standards."
+    url: https://www.psqca.com.pk/
+  - title: TIS
+    description: "**Thai Industrial Standards**: National standards for Thailand."
+    url: https://www.tisi.go.th/home/en
+- title: Related Awesome Lists
+  links:
+  - title: Awesome Guidelines
+    description: Coding style conventions and standards.
+    url: https://github.com/Kristories/awesome-guidelines
+  - title: Awesome API Devtools
+    description: A collection of useful resources for building RESTful HTTP+JSON APIs.
+    url: https://github.com/yosriady/awesome-api-devtools
+  - title: Awesome Corporate Standards
+    description: International standards, frameworks, and certification bodies for organizations and businesses (quality, security, privacy, ESG, finance, and sector-specific compliance).
+    url: https://github.com/openapi/awesome-corporate-standards

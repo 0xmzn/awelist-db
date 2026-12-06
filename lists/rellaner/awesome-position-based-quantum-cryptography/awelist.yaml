@@ -1,0 +1,361 @@
+- title: Classical Impossibility
+  links:
+  - title: Position-based cryptography (2009)
+    description: N. Chandran, V. Goyal, R. Moriarty, and R. Ostrovsky Establishes classical impossibility of position-based cryptography in the vanilla model. Explores possibility in the bounded-storage model.
+    url: https://doi.org/10.1007/978-3-642-03356-8_23
+- title: First Protocols
+  links:
+  - title: Tagging systems (2006)
+    description: A. Kent, W. Munro, T. Spiller, and R. Beausoleil Introduces QPV under the name of 'quantum tagging'.
+    url: https://patents.google.com/patent/US20060022832A1/en
+  - title: Location-dependent communications using quantum entanglement (2010)
+    description: R. A. Malaney Introduces QPV in the academic literature, but incorrectly claims unconditional security. Studies QPV based on Bell states.
+    url: https://doi.org/10.1103/PhysRevA.81.042319
+  - title: Quantum location verification in noisy channels (2010)
+    description: R. A. Malaney Studies QPV based on Bell states, GHZ states and entanglement swapping. Studies the effect of noise/decoherence.
+    url: https://doi.org/10.1109/GLOCOM.2010.5684009
+  - title: "Quantum tagging: Authenticating location via quantum information and relativistic signalling constraints (2011)"
+    description: A. Kent, W. J. Munro, and T. P. Spiller Introduces a rooster of different QPV protocols like BB84 QPV, $f$-routing, $f$-BB84 QPV and variations of them. Mentions entanglement-based attacks on some of them.
+    url: https://doi.org/10.1103/PhysRevA.84.012326
+  subcategories:
+  - title: BB84 QPV and Generalisations
+    links:
+    - title: "Position-based quantum cryptography: Impossibility and constructions (2011)"
+      description: H. Buhrman, N. Chandran, S. Fehr, R. Gelles, V. Goyal, R. Ostrovsky, and C. Schaffner Shows security against unentangled attacks.
+      url: https://doi.org/10.1137/130913687
+    - title: A monogamy-of-entanglement game with applications to device-independent quantum cryptography (2013)
+      description: M. Tomamichel, S. Fehr, J. Kaniewski and S. Wehner Shows a tight upper bound for unentangled attacks, parallel repetition and a linear lower bound for the repeated protocol.
+      url: https://doi.org/10.1088/1367-2630/15/10/103002
+    - title: Practical position-based quantum cryptography (2015)
+      description: K. Chakraborty and A. Leverrier Considers the case where the two input bases are related by a unitary $U$.
+      url: https://doi.org/10.1103/PhysRevA.92.052304
+    - title: A tight lower bound for the BB84-states quantum-position-verification protocol (2015)
+      description: J. Ribeiro and F. Grosshans Gives essentially tight lower bound for attacks with classical communication.
+      url: https://arxiv.org/abs/1504.07171
+    - title: Loss-tolerant position-based quantum cryptography (2015)
+      description: B. Qi and G. Siopsis Generalises BB84 QPV to more input bases and notes better loss tolerance properties because of it. Also discusses using decoy states and continuous variables for BB84 QPV.
+      url: https://doi.org/10.1103/PhysRevA.91.042337
+    - title: Position-based quantum cryptography and catalytic computation (2016)
+      description: F. Speelman Chapter 5 independently generalises BB84 QPV to more input bases. Chapter 4 provides an efficient attack on the protocol based on interleaved unitaries.
+      url: https://eprints.illc.uva.nl/id/eprint/2138/
+    - title: Breaking simple quantum position verification protocols with little entanglement (2020)
+      description: "A. Olivo, U. Chabaud, A. Chailloux, and F. Grosshans Considers the case when the input bases are related by different angles and shows dimension-dependent attacks depending on the angle. Notably, they show the angle $\\pi/6$ (outside the Clifford hierarchy) can be attacked with a 6-dimensional resource state."
+      url: https://arxiv.org/abs/2007.15808
+    - title: Single-qubit loss-tolerant quantum position verification protocol secure against entangled attackers (2023)
+      description: L. Escolà-Farràs and F. Speelman Tightly characterises the secure region of the protocol depending on the loss and error rates.
+      url: https://doi.org/10.1103/PhysRevLett.131.140802
+    - title: Security of a continuous-variable based quantum position verification protocol (2023)
+      description: R. Allerstorfer, L. Escolà-Farràs, A. A. Ray, B. Škorić, F. Speelman, and P. Verduyn Lunel Generalises the protocol to continuous variable inputs and shows security against unentangled attacks depending on loss and noise rates.
+      url: https://arxiv.org/abs/2308.04166
+    - title: Perfect cheating is impossible for single-qubit position verification (2026)
+      description: "C. A. Miller and Y. Alnawakhtha Considers a generalisation where the input qubits are eigenstates of a $\\mathbb{C}^2$ projector chosen uniformly at random. Shows that no finite-dimensional resource state can perfectly attack this protocol."
+      url: https://doi.org/10.1103/4pcn-d1yj
+    - title: Lossy-and-Constrained Extended Non-Local Games with Applications to Quantum Cryptography (2025)
+      description: L. Escolà-Farràs and F. Speelman Improved analyis of the BB84 protocol under loss compared to "Single-qubit loss-tolerant quantum position verification protocol secure against entangled attackers" (2023) by the same authors, introduces SDP hierarchies to compute bounds on lossy-and-constrained extended non-local games
+      url: https://doi.org/10.22331/q-2025-04-18-1712
+    - title: Sharp error tolerance of the monogamy-of-entanglement game (2026)
+      description: L. Escolà-Farràs, F. Speelman Improved loss tolerance of f-measure in the random oracle model and in the plain model under parallel repetition, enabled by an improved analysis of the monogamy-of-entanglement game
+      url: https://doi.org/10.48550/arXiv.2611.09504
+  - title: $f$-route
+    links:
+    - title: The garden-hose model (2013)
+      description: "H. Buhrman, S. Fehr, C. Schaffner, and Florian Speelman Studies attacks on $f$-routing and introduces garden-hose complexity to connect attacks on $f$-routing to complexity theory. Provides many first results regarding that connection, for example that any $f \\in \\mathsf{L}$ (with pre-processing) can be attacked efficiently."
+      url: https://doi.org/10.1145/2422436.2422455
+    - title: A single-qubit position verification protocol that is secure against multi-qubit attacks (2022)
+      description: A. Bluhm, M. Christandl, and F. Speelman Shows a robust linear lower bound on the dimension of the attack resource state.
+      url: https://doi.org/10.1038/s41567-022-01577-0
+    - title: "Code-routing: A new attack on position verification (2023)"
+      description: "J. Cree and A. May Provides a new attack on $f$-routing, connecting attacks to secret-sharing schemes and span programs, and showing that any $f \\in \\mathsf{Mod}_p\\mathsf{L}$ (with pre-processing), for $p$ prime, can be attacked efficiently."
+      url: https://doi.org/10.22331/q-2023-08-09-1079
+    - title: Relating non-local quantum computation to information theoretic cryptography (2023)
+      description: "R. Allerstorfer, H. Buhrman, A. May, F. Speelman, and P. Verduyn Lunel Connects $f$-routing to topics in classical cryptography, in particular conditional disclosure of secrets. Shows a sub-exponential upper bound for attacks for any $f$ and finds an $f$ that is believed to be outside of $\\mathsf{P}$ (with pre-processing), but efficiently attacked."
+      url: https://doi.org/10.22331/q-2024-06-27-1387
+    - title: Rank lower bounds on non-local quantum computation (2024)
+      description: V. R. Asadi, E. Culf, and A. May Provides a lower bound in terms of the Schmidt-rank of the resource state for perfect attacks. Gives linear lower bounds for some concrete functions.
+      url: https://arxiv.org/abs/2402.18647
+    - title: Linear gate bounds against natural functions for position-verification (2025)
+      description: V. Asadi, R. Cleve, E. Culf, and A. May Provides a robust linear lower bound on the number of quantum gates/measurements needed to attack the inner product function.
+      url: https://doi.org/10.22331/q-2025-01-21-1604
+    - title: A quantum cloning game with applications to quantum position verification (2025)
+      description: L. Escolà-Farràs, L. Colisson Palais, F. Speelman Proves security of the $f$-route protocol in the random oracle model by analyzing a quantum cloning game.
+      url: https://doi.org/10.4230/LIPIcs.TQC.2025.2
+  - title: $f$-measure
+    links:
+    - title: Quantum position verification in the random oracle model (2014)
+      description: D. Unruh Considers QPV in higher dimensions carefully and shows unconditional security in the random oracle model.
+      url: https://doi.org/10.1007/978-3-662-44381-1_1
+    - title: A single-qubit position verification protocol that is secure against multi-qubit attacks (2022)
+      description: A. Bluhm, M. Christandl, and F. Speelman Shows a robust linear lower bound on the dimension of the attack resource state.
+      url: https://doi.org/10.1038/s41567-022-01577-0
+    - title: Single-qubit loss-tolerant quantum position verification protocol secure against entangled attackers (2023)
+      description: L. Escolà-Farràs and F. Speelman Tightly characterises the secure region of the protocol depending on the loss and error rates.
+      url: https://doi.org/10.1103/PhysRevLett.131.140802
+    - title: Making existing quantum position verification protocols secure against arbitrary transmission loss (2025)
+      description: R. Allerstorfer, A. Bluhm, H. Buhrman, M. Christand, L. Escolà-Farràs, F. Speelman, and P. Verduyn Lunel Introduces an extra commitment step into QPV and shows that for a class of protocols, involving $f$-BB84 QPV, this makes the transmission loss irrelevant for security. Argues $f$-BB84 is a practical QPV protocol.
+      url: https://doi.org/10.1103/szwj-s7r6
+    - title: Continuous-variable quantum position verification secure against entangled attackers (2024)
+      description: R. Allerstorfer, L. Escolà-Farràs, A. A. Ray, B. Skoric, and F. Speelman Generalises $f$-BB84 QPV to continuous-variable inputs and shows analogous security statements as for finite-dimensional inputs.
+      url: https://doi.org/10.1103/PhysRevA.110.062605
+    - title: Quantum gate lower bounds for loss-tolerant position verification
+      description: A. May and P. Verduyn Lunel Proves nearly-linear quantum gate lower for $f$-measure, even when allowing the attacker to declare a transmission loss of up to 50%. Proof is analytic, improved analysis of the monogamy-of-entanglement game.
+      url: https://arxiv.org/abs/2608.16495
+    subcategories:
+    - title: Bounds for concrete functions
+      links:
+      - title: Rank lower bounds on non-local quantum computation (2024)
+        description: V. R. Asadi, E. Culf, and A. May Provides a lower bound in terms of the Schmidt-rank of the resource state for perfect attacks. Gives linear lower bounds for some concrete functions.
+        url: https://arxiv.org/abs/2402.18647
+      - title: Linear gate bounds against natural functions for position-verification (2025)
+        description: V. Asadi, R. Cleve, E. Culf, and A. May Provides a robust linear lower bound on the number of quantum gates/measurements needed to attack the inner product function.
+        url: https://doi.org/10.22331/q-2025-01-21-1604
+      - title: Robust logarithmic entanglement lower bound for $f$-routing (2026)
+        description: K. Bogner Proves robust logarithmic lower bound for $f$-route with the binary inner product function
+        url: https://doi.org/10.48550/arXiv.2608.05775
+      - title: New lower bounds for CDS and $f$-routing (2026)
+        description: A. Hasegawa and R. Mataraarachchi Gives linear lower bounds for perfect attacks for the inner product function.
+        url: https://doi.org/10.48550/arXiv.2609.24291
+      - title: Computational Bounds for $f$-Routing (2026)
+        description: O. Renard and N. Spooner Proves unconditional resource lower bounds for concrete $f$ in the case of uniform attackers under computational assumptions
+        url: https://doi.org/10.48550/arXiv.2609.40278
+  - title: Bell QPV
+    links:
+    - title: Location-dependent communications using quantum entanglement (2010)
+      description: R. A. Malaney Studies QPV based on Bell states. Claimed unconditional security, which later turned out to be false.
+      url: https://doi.org/10.1103/PhysRevA.81.042319
+    - title: Quantum location verification in noisy channels (2010)
+      description: R. A. Malaney Studies QPV based on Bell states, GHZ states and entanglement swapping. Studies the effect of noise/decoherence.
+      url: https://doi.org/10.1109/GLOCOM.2010.5684009
+    - title: Insecurity of position-based quantum cryptography protocols against entanglement attacks (2011)
+      description: H.-K. Lau and H.-K. Lo Proves insecurity of QPV protocols that were previously claimed secure and studies general principle underlying entanglement attacks. Studies variations of QPV protocols based on Bell/GHZ states and shows that using eigenstates other than Pauli $X$, $Y$, $Z$ leads to protocols that need >1 EPR pair to be attacked.
+      url: https://doi.org/10.1103/PhysRevA.83.012322
+    - title: Loss-tolerant quantum secure positioning with weak laser sources (2016)
+      description: C. C. W. Lim, F. Xu, G. Siopsis, E. Chitambar, P. G. Evans, and B. Qi Studies a version of the protocol with separable inputs. Proves full loss tolerance and studies practical implementation based on decoy states.
+      url: https://doi.org/10.1103/PhysRevA.94.032315
+    - title: On the role of quantum communication and loss in attacks on quantum position verification (2022)
+      description: R. Allerstorfer, H. Buhrman, F. Speelman, P. Verduyn Lunel Proves a 3/4 upper bound on the success probability of unentangled attacks.
+      url: https://arxiv.org/abs/2208.04341
+    - title: Monogamy of highly symmetric states (2025)
+      description: "R. Allerstorfer, M. Christandl, D. Grinko, I. Nechita, M. Ozols, D. Rochette, and P. Verduyn Lunel The results in this paper imply a $\\ln(2) \\approx 0.69$ upper bound on the success probability of unentangled attacks."
+      url: https://doi.org/10.1007/s00220-025-05483-3
+  - title: Other protocols
+    links:
+    - title: Practical position-based quantum cryptography (2015)
+      description: K. Chakraborty and A. Leverrier Provides a protocol based on interleaved unitaries, conjecturing security. The protocol was broken efficiently later.
+      url: https://doi.org/10.1103/PhysRevA.92.052304
+    - title: Quantum position verification in bounded-attack-frequency model (2016)
+      description: F. Gao, B. Liu & QY. Wen Considers BB84 QPV with non-simultaneous arrival times of input information at the prover (the basis being encoded in which side arrived first). Discusses the general port-based attack in this setting.
+      url: https://doi.org/10.1007/s11433-016-0234-0
+    - title: Practically secure quantum position verification (2021)
+      description: S. Das and G. Siopsis Gives an overview over the existing protocols at the time and mixes elements of them to obtain different variations of those protocols.
+      url: https://doi.org/10.1088/1367-2630/ac0755
+    - title: Towards practical and error-robust quantum position verification (2021)
+      description: R. Allerstorfer, H. Buhrman, F. Speelman, and P. Verduyn Lunel Defines a new protocol based on the SWAP test and studies it theoretically and practically.
+      url: https://arxiv.org/abs/2106.12911
+    - title: Making existing quantum position verification protocols secure against arbitrary transmission loss (2025)
+      description: R. Allerstorfer, A. Bluhm, H. Buhrman, M. Christandl, L. Escolà-Farràs, F. Speelman, and P. Verduyn Lunel Introduces an extra commitment step into QPV and shows that for a class of protocols this makes the transmission loss irrelevant for security.
+      url: https://doi.org/10.1103/szwj-s7r6
+    - title: Quantum Position Verification with Remote Untrusted Devices (2026)
+      description: G. A. Kavuri, Y. Zhang, A. R. Gookin, S. Patra, J. C. Bienfang, H. Fu, Y. Alnawakhtha, D. V. Reddy, M. D. Mazurek, C. Abellán, W. Amaya, M. W. Mitchell, S. W. Nam, C. A. Miller, R. P. Mirin, M. J. Stevens, S. Glancy, E. Knill, L. K. Shalm Introduces and proves device-independent security of a Bell-test based QPV protocol which resembles $f$-measure, implements the protocol in an experiment
+      url: https://doi.org/10.48550/arXiv.2601.16892
+    - title: High-Fidelity Remote Graph State Preparation for Blind Quantum Computation (2026)
+      description: J. Cai, R. Fleur, B. Tissot, W. Löffler, T. B. Propp Proposes a QPV protocol based on remote graph state preparation.
+      url: https://doi.org/10.48550/arXiv.2610.06247
+    - title: Loss-Tolerant Quantum Position Verification for Metropolitan Area Networks (2026)
+      description: W. Y. Kon, N. Bigagli, A. Conrad, T. Shields, F. Kaleoglu, I. W. Primaatmaja, A. Craddock, RJ Pisani, M. Flament, J. Seeber, O. Amer, C. Lim, X. Ling, R. Otter, K. Chakraborty, and M. Namazi Introduces a QPV protocol that is fully loss-tolerant as long as all information travels at the speed of light and that has the prover prepare the quantum state. The protocol is secure in the random oracle model. It is demonstrated experimentally with off-the-shelf hardware.
+      url: https://doi.org/10.48550/arXiv.2609.23234
+- title: Protocols without quantum communication
+  links:
+  - title: Beating classical impossibility of position verification (2022)
+    description: J. Liu, Q. Liu, and L. Qian Constructs the first QPV protocol with only classical input and output information from the assumption that LWE is quantum-hard. Shows unconditional security in the random oracle model.
+    url: https://doi.org/10.4230/LIPIcs.ITCS.2022.100
+  - title: On the equivalence between classically verifiable position verification and certified randomness (2026)
+    description: F. Kaleoglu, M. Liu, D. Cui, O. Amer, M. Pistoia, C. Lim, and Kaushik Chakraborty Presents a compiler that converts any single-device certified randomness protocol to classically verifiable position verification protocol which is secure in the random oracle model.
+    url: https://doi.org/10.1038/s41467-026-70628-4
+  - title: Classical Verifier Position Verification from Non-Local Games (2026)
+    description: W. Y. Kon, F. Kaleoglu, and K. Chakraborty Provides a compiler that converts any complete-support non-local game with the required quantum advantage to a multi-prover classically verifiable position verification protocol.
+    url: https://doi.org/10.48550/arXiv.2609.38441
+- title: Universal Attacks on QPV
+  links:
+  - title: "Position-based quantum cryptography: Impossibility and constructions (2011)"
+    description: H. Buhrman, N. Chandran, S. Fehr, R. Gelles, V. Goyal, R. Ostrovsky, and C. Schaffner Rigorously defines QPV and provides an general attack on all such QPV protocols using a doubly exponential amount of pre-shared EPR pairs in the number of input qubits.
+    url: https://doi.org/10.1137/130913687
+  - title: Simplified instantaneous non-local quantum computation with applications to position-based cryptography (2011)
+    description: S. Beigi and R. König Provides a general attack on QPV based on port-based teleportation, using an exponential amount of pre-shared EPR pairs in the number of input qubits. Also provides a QPV protocol with a provably linear lower bound.
+    url: https://doi.org/10.1088/1367-2630/13/9/093036
+  - title: Instantaneous non-local computation of low T-depth quantum circuits (2016)
+    description: F. Speelman Provides a general attack on QPV using an exponential amount of pre-shared EPR pairs in the number of T-gates or T-depth based on the circuit decomposition of the task unitary into Clifford+T gates.
+    url: https://doi.org/10.4230/LIPIcs.TQC.2016.9
+  - title: Non-local computation of quantum circuits with small light cones (2022)
+    description: K. Dolev and S. Cree Provides a general attack on QPV based on the geometric structure of a circuit decomposition of the task unitary. Is more efficient for certain classes of unitaries than previous general attacks.
+    url: https://arxiv.org/abs/2203.10106
+  subcategories:
+  - title: Attacks on classes of unitaries
+    links:
+    - title: Practical position-based quantum cryptography (2015)
+      description: K. Chakraborty and A. Leverrier Shows efficient attacks for certain classes, like the second level of the Clifford hierarchy.
+      url: https://doi.org/10.1103/PhysRevA.92.052304
+    - title: Bounds on instantaneous non-local quantum computation (2020)
+      description: "A. Gonzales and E. Chitambar Shows that any 2-qubit unitary can be attacked up to error $\\varepsilon$ using $\\log(1/\\varepsilon)$ EPR pairs and that any hermitian bipartite binary controlled unitary can be attacked with 1 EPR pair. Shows logarithmic lower bound on entanglement entropy for general bipartite binary controlled unitary."
+      url: https://doi.org/10.1109/TIT.2019.2950190
+- title: Ways Around the Universal Attacks on QPV
+  links:
+  - title: Quantum tagging for tags containing secret classical data (2011)
+    description: A. Kent Considers QPV in the setting when the verifiers and the prover pre-share a secret. Shows that then QPV is unconditionally secure by indefinitely expanding the secret using QKD.
+    url: https://doi.org/10.1103/PhysRevA.84.022335
+  - title: Quantum position verification in the random oracle model (2014)
+    description: D. Unruh Shows unconditional security of $f$-BB84 QPV in the random oracle model.
+    url: https://doi.org/10.1007/978-3-662-44381-1_1
+  - title: Beating classical impossibility of position verification (2022)
+    description: J. Liu, Q. Liu, and L. Qian Constructs a QPV protocol with only classical input and output information from the assumption that LWE is quantum-hard. Shows unconditional security in the random oracle model.
+    url: https://doi.org/10.4230/LIPIcs.ITCS.2022.100
+  - title: Breaking the Bounded Entanglement Barrier for Quantum Position Verification (2026)
+    description: A. Behera, V. Goyal Introduces a model, in which the verifiers' messages are sent at a time drawn uniformly at random from a continuous time interval and proves security against LOCC adversaries. Also considers a model with discretized time where security depends on how accurately time can be measured
+    url: https://doi.org/10.48550/arXiv.2609.39234
+  - title: Computational Bounds for $f$-Routing (2026)
+    description: O. Renard and N. Spooner Proves unconditional resource lower bounds for concrete $f$ in the case of uniform attackers under computational assumptions
+    url: https://doi.org/10.48550/arXiv.2609.40278
+- title: Conjectured Exponential Lower Bound
+  links:
+  - title: "Geometry of Banach spaces: A new route towards position based cryptography (2021)"
+    description: M. Junge, A. M. Kubicki, C. Palazuelos, and D. Pérez-García Provides a new protocol based on applying a phase unitary depending on the classical input information. Shows an exponential lower bound (i.e., exponential in the quantum resources of the honest parties) under a regularity assumption on the attack, and an exponential lower bound conditioned on an, as yet, unresolved Banach space geometry conjecture.
+    url: https://doi.org/10.1007/s00220-022-04407-9
+  - title: Exponential lower bounds for low-degree strategies in position-based quantum cryptography (2026)
+    description: I.M. Moreno-Cuadrado, C. Palazuelos, and D. Perez-Garcia Proposes a variant of the phase unitary protocol that needs less resources for the honest parties, proves exponential lower bounds (i.e., exponential in all resources of the honest parties) against low-degree strategies. As in the preceding paper, there is also an exponential lower bound conditioned on an unresolved Banach space geometry conjecture.
+    url: https://doi.org/10.48550/arXiv.2609.35592
+- title: Quantum Position-based Authentication
+  links:
+  - title: "Position-based quantum cryptography: Impossibility and constructions (2011)"
+    description: H. Buhrman, N. Chandran, S. Fehr, R. Gelles, V. Goyal, R. Ostrovsky, and C. Schaffner Provides a generic, but inefficient, construction to go from QPV to QPA to PB-QKD.
+    url: https://doi.org/10.1137/130913687
+  - title: Quantum position verification in the random oracle model (2014)
+    description: D. Unruh Provides more efficient extensions to QPA and PB-QKD in the random oracle model for $f$-BB84 QPV.
+    url: https://doi.org/10.1007/978-3-662-44381-1_1
+  - title: Efficient multi-basis quantum position verification secure against generalized adversaries (2026)
+    description: W. Y. Kon, I. W. Primaatmaja, K. Chakraborty, and C. Lim Improved analysis of how to use QPV to provide the authentication within QKD.
+    url: https://doi.org/10.1038/s41534-026-01325-9
+- title: Towards Understanding NLQC
+  links:
+  - title: Quantum tasks in Minkowski space (2012)
+    description: A. Kent Considers more general quantum tasks than QPV.
+    url: https://doi.org/10.1088/0264-9381/29/22/224013
+  - title: Popescu-Rohrlich correlations imply efficient instantaneous nonlocal quantum computation (2016)
+    description: A. Broadbent Shows that if attackers share PR boxes, then any unitary can be attacked using only linear entanglement and a linear number of PR box uses.
+    url: https://doi.org/10.1103/PhysRevA.94.022318
+  - title: Constraining the doability of relativistic quantum tasks (2019)
+    description: K. Dolev Generalises the port-based attack to more general quantum tasks and spacetime circuits. Finds that the coarse causal structure of the task is the relevant property determining whether the task is doable non-locally.
+    url: https://arxiv.org/abs/1909.05403
+  - title: On the role of quantum communication and loss in attacks on quantum position verification (2022)
+    description: R. Allerstorfer, H. Buhrman, F. Speelman, and P. Verduyn Lunel Shows that any QPV protocol that can be broken unentangled with quantum communication, but is secure against classical communication attacks, can be transformed into one that is secure against quantum communication attacks. Also notes that if the signal loss is high enough any QPV protocol can be attacked efficiently by a trivial teleportation attack.
+    url: https://doi.org/10.48550/arXiv.2208.04341
+  - title: Complexity and entanglement in non-local computation and holography (2022)
+    description: A. May Notes that the necessary attack resource requirements are controlled by the entangled part of the task unitary. Shows that for tasks where one side is classical input information, a doubly-logarithmic (later improved to logarithmic) lower bound and exponential upper bound (in terms of any complexity measure of your choice of the entangled part of the task unitary) hold for attacks.
+    url: https://doi.org/10.22331/q-2022-11-28-864
+  - title: Relating non-local quantum computation to information theoretic cryptography (2023)
+    description: R. Allerstorfer, H. Buhrman, A. May, F. Speelman, and P. Verduyn Lunel Connects NLQC to some protocols in classical cryptography via $f$-routing.
+    url: https://doi.org/10.22331/q-2024-06-27-1387
+  - title: Orthogonality Broadcasting and Quantum Position Verification (2025)
+    description: I. George, R. Allerstorfer, P. Verduyn Lunel, and E. Chitambar Studies the difference between unentangled quantum and classical attacks on state discrimination QPV protocols and proves several results on that, for example that there is a separable state ensemble that can be perfectly discriminated with quantum communication, but not without.
+    url: https://doi.org/10.1088/1367-2630/add87c
+  - title: Security of position-based quantum cryptography limits Hamiltonian simulation via holography (2024)
+    description: H. Apel, T. Cubitt, P. Hayden, T. Kohler, and D. Pérez-García Connects QPV to Hamiltonian simulation. Shows that if a superlinear lower bound can be shown for QPV attacks, then there are new fundamental lower bounds for resources required for one Hamiltonian to simulate another.
+    url: https://doi.org/10.1007/JHEP08(2024)152
+  - title: A complexity theory for non-local quantum computation (2026)
+    description: A. Bluhm, S. Höfer, A. May, M. Stasiuk, P. Verduyn Lunel, and H. Yuen Finds relations between a wide range of different NLQC tasks, including showing that $f$-route and $f$-measure are equivalent, with a constant-overhead reduction between them.
+    url: https://doi.org/10.22331/q-2026-07-01-2152
+  - title: Equivalence of non-local computation tasks beyond Clifford operations (2026)
+    description: A. Bluhm, S. Höfer, A. May, F. Speelman, and P. Verduyn Lunel Extends the equivalence between $f$-routing and $f$-measure (in the Hadamard basis) to $f$-measure with arbitrary bases, the controlled application of any Clifford unitary, and the controlled application of any unitary of the form $U=C_1 D C_0$ with $D$ an arbitrary diagonal unitary and $C_0$, $C_1$ Clifford circuits.
+    url: https://doi.org/10.48550/arXiv.2606.26354
+  - title: Perfect non-local quantum computation is impossible(2026)
+    description: M. Folkertsma, D. Grinko, G. Muuss, and F. Speelman Proves that perfect NLQC is impossible.
+    url: https://doi.org/10.48550/arXiv.2609.40228
+  subcategories:
+  - title: Connection to holography
+    links:
+    - title: Quantum tasks in holography (2019)
+      description: A. May Connects QPV to the AdS/CFT conjecture by noting that a QPV protocol in the bulk must have an equivalent protocol in the boundary. The boundary implementation turns out to be a valid attack on the bulk QPV protocol, implementing it non-locally.
+      url: https://doi.org/10.1007/JHEP10(2019)233
+    - title: Holographic scattering requires a connected entanglement wedge (2020)
+      description: A. May, G. Penington, and J. Sorce Furthers the connection between QPV and holography and estimates the mutual information between the relevant boundary regions. Results based on the conjecture could yield efficient attacks on all QPV protocols due to the results in this paper.
+      url: https://doi.org/10.1007/JHEP08(2020)132
+    - title: Holography as a resource for non-local quantum computation (2022)
+      description: K. Dolev and S. Cree Discusses and fills a loophole in the paper one above. Costructs an attacked based on simulating a holographic CFT and argues that, based on some assumptions, any polynomially complex unitary can be efficiently attacked.
+      url: https://arxiv.org/abs/2210.13500
+- title: Towards Practicality
+  links:
+  - title: Loss-tolerant position-based quantum cryptography (2015)
+    description: B. Qi and G. Siopsis Generalises BB84 QPV to more input bases and notes better loss tolerance properties because of it. Also discusses using decoy states and continuous variables for BB84 QPV.
+    url: https://doi.org/10.1103/PhysRevA.91.042337
+  - title: Loss-tolerant quantum secure positioning with weak laser sources (2016)
+    description: C. C. W. Lim, F. Xu, G. Siopsis, E. Chitambar, P. G. Evans, and B. Qi Studies Bell QPV with separable inputs. Proves full loss tolerance and studies practical implementation based on decoy states.
+    url: https://doi.org/10.1103/PhysRevA.94.032315
+  - title: Towards practical and error-robust quantum position verification (2021)
+    description: R. Allerstorfer, H. Buhrman, F. Speelman, and P. Verduyn Lunel Defines a new protocol based on the SWAP test and studies it theoretically and practically. Argues that this protocol has practically versatile and robust properties.
+    url: https://arxiv.org/abs/2106.12911
+  - title: Single-qubit loss-tolerant quantum position verification protocol secure against entangled attackers (2023)
+    description: L. Escolà-Farràs and F. Speelman Tightly characterises the secure region of BB84 QPV and $f$-BB84 QPV depending on the loss and error rates.
+    url: https://doi.org/10.1103/PhysRevLett.131.140802
+  - title: Security of a continuous-variable based quantum position verification protocol (2023)
+    description: R. Allerstorfer, L. Escolà-Farràs, A. A. Ray, B. Škorić, F. Speelman, and P. Verduyn Lunel Generalises BB84 QPV to continuous variable inputs and shows security against unentangled attacks depending on loss and noise rates.
+    url: https://arxiv.org/abs/2308.04166
+  - title: Making existing quantum position verification protocols secure against arbitrary transmission loss (2025)
+    description: R. Allerstorfer, A. Bluhm, H. Buhrman, M. Christandl, L. Escolà-Farràs, F. Speelman, and P. Verduyn Lunel Introduces an extra commitment step into QPV and shows that for a class of protocols, involving $f$-BB84 QPV, this makes the transmission loss irrelevant for security. Argues $f$-BB84 is a practical QPV protocol.
+    url: https://doi.org/10.1103/szwj-s7r6
+  - title: Towards practical quantum position verification (2023)
+    description: G. Cowperthwaite, A. Kent, D. Pitalua-Garcia Delves into some technical hardware details of a practical QPV implementation.
+    url: https://arxiv.org/abs/2309.10070
+  - title: Continuous-variable quantum position verification secure against entangled attackers (2024)
+    description: R. Allerstorfer, L. Escolà-Farràs, A. A. Ray, B. Skoric, F. Speelman Generalises $f$-BB84 QPV to continuous-variable inputs and shows analogous security statements as for finite-dimensional inputs.
+    url: https://doi.org/10.1103/PhysRevA.110.062605
+  subcategories:
+  - title: Security under parallel repetition
+    links:
+    - title: A monogamy-of-entanglement game with applications to device-independent quantum cryptography (2013)
+      description: M. Tomamichel, S. Fehr, J. Kaniewski and S. Wehner Shows a tight upper bound for unentangled attacks, parallel repetition and a linear lower bound for the repeated protocol.
+      url: https://doi.org/10.1088/1367-2630/15/10/103002
+    - title: "Quantum position verification in one shot: parallel repetition of the $f$-BB84 and $f$-routing protocols (2025)"
+      description: L. Escolà-Farràs and F. Speelman Proves security of $f$-route and $f$-measure under parallel repetition for random functions $f$.
+      url: https://doi.org/10.48550/arXiv.2503.09544
+    - title: Arbitrarily Loss-Tolerant Quantum Position Verification in a Single Execution (2026)
+      description: L. Escolà-Farràs, B. Škorić, and F. Speelman Proves security of the $f$-measure protocol with commitment step (which is the version of the protocol that is fully loss tolerant) under parallel repetition.
+      url: https://doi.org/10.48550/arXiv.2606.25037
+  - title: QPV beyond one dimension
+    links:
+    - title: "Position-based quantum cryptography: Impossibility and constructions (2011)"
+      description: H. Buhrman, N. Chandran, S. Fehr, R. Gelles, V. Goyal, R. Ostrovsky, and C. Schaffner Shows security against unentangled attacks, mentions extensions to higher dimensions.
+      url: https://doi.org/10.1137/130913687
+    - title: Quantum position verification in the random oracle model (2014)
+      description: D. Unruh Considers QPV in higher dimensions carefully and shows unconditional security in the random oracle model.
+      url: https://doi.org/10.1007/978-3-662-44381-1_1
+    - title: Enhancing Position Verification in Multi-Node Quantum Networks (2025)
+      description: Z. Zhang; F. Speelman; and P. Grosso Extension of QPV to 2D networks in a restricted attack model.
+      url: https://doi.org/10.1109/INFOCOM55648.2025.11044770
+  - title: Additional Features
+    links:
+    - title: Private Proofs of When and Where (2026)
+      description: U. Girish, G. Gluch, S. Goldwasser, T. Malkin, L. Orshansky and H. Yuen Introduces zero-knowledge position verification and constructs such protocols from secure position verification and post-quantum one-way functions.
+      url: https://doi.org/10.1007/978-3-032-35409-9_14
+    - title: "How To Track Qubits Through Space and Time (Or: Sailing in a Quantum Boat) (2026)"
+      description: J. Bartusek, Z. Huang, L. Orshansky, and H. Yuen Introduces a stronger notions of position verification called quantum localization, which requires that there is a specified, unclonable state at the verified spacetime point-and that this state can be found nowhere else. Security of such schemes in proven in the classical oracle model.
+      url: https://doi.org/10.48550/arXiv.2605.30732
+  - title: Applications
+    links:
+    - title: Secure quantum ranging (2025)
+      description: Y. Wang, G. Smith, A. May Proposes a secure quantum ranging protocol that combines quantum ranging with quantum position verification.
+      url: https://doi.org/10.48550/arXiv.2505.04776
+    - title: "I Prove, Therefore I Am: Spatiotemporal Multi-Party Computation (2026)"
+      description: Z. Guo, F. Kitagawa, and X. Liang Uses prover’s ability to pass position verification as the definition of its physical presence at the asserted position.
+      url: https://doi.org/10.48550/arXiv.2609.26448
+- title: Experiments
+  links:
+  - title: Towards experimental demonstration of quantum position verification using single photons (2025)
+    description: K. Kanneworff, M. Poortvliet, D. Bouwmeester, R. Allerstorfer, P. Verduyn Lunel, F. Speelman, H. Buhrman, P. Steindl and W. Löffler A first demonstration experiment of QPV using the SWAP protocol, with single photons from a single semiconductor quantum dot in an optical microcavity.
+    url: https://doi.org/10.1088/2058-9565/adf2da
+  - title: Relativistic position verification with coherent states (2026)
+    description: G.-J. Fan-Yuan, Y.-G. Shan, C. Zhang, Y.-L. Wang, Y.-X. Fan, W.-X. Xie, D.-Y. He, S. Wang, Z.-Q. Yin, W. Chen, S.-N. Fu, G.-C. Guo, and Z.-F. Han Experimental implementation of the $f$-measure protocol using phase-randomized weak coherent states
+    url: https://doi.org/10.1038/s41567-026-03439-5
+  - title: Quantum Position Verification with Remote Untrusted Devices (2026)
+    description: G. A. Kavuri, Y. Zhang, A. R. Gookin, S. Patra, J. C. Bienfang, H. Fu, Y. Alnawakhtha, D. V. Reddy, M. D. Mazurek, C. Abellán, W. Amaya, M. W. Mitchell, S. W. Nam, C. A. Miller, R. P. Mirin, M. J. Stevens, S. Glancy, E. Knill, L. K. Shalm Introduces and proves device-independent security of a Bell-test based QPV protocol which resembles $f$-measure, implements the protocol in an experiment
+    url: https://doi.org/10.48550/arXiv.2601.16892
+  - title: Loss-Tolerant Quantum Position Verification for Metropolitan Area Networks (2026)
+    description: W. Y. Kon, N. Bigagli, A. Conrad, T. Shields, F. Kaleoglu, I. W. Primaatmaja, A. Craddock, RJ Pisani, M. Flament, J. Seeber, O. Amer, C. Lim, X. Ling, R. Otter, K. Chakraborty, and M. Namazi Introduces a QPV protocol that is fully loss-tolerant as long as all information travels at the speed of light and that has the prover prepare the quantum state. The protocol is secure in the random oracle model. It is demonstrated experimentally with off-the-shelf hardware.
+    url: https://doi.org/10.48550/arXiv.2609.23234

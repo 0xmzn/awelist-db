@@ -1,0 +1,793 @@
+- title: What is Magento?
+  description: Magento is an open-source e-commerce application that allows you to create webshops. We often speak of a frontend (the storefront where customers buy products) and a backend (the Magento Admin Panel where customers and products are being managed). The open source bit refers to the fact that the source code of Magento (PHP, HTML, CSS, JS, XML, and others) is distributed under an open-source license (OSLv3) that allows anyone to reuse the code and make changes to it. This open-source aspect has led to the massive popularity of the product Magento so that we often use the word Magento to refer to either the product, the community around it or both.
+  links:
+  - title: en.wikipedia.org/wiki/Magento
+    description: ""
+    url: https://en.wikipedia.org/wiki/Magento
+- title: "Events: Meet the community"
+  links:
+  - title: MageUnconference Netherlands
+    description: "🫡 - Magento unconference held in the Netherlands."
+    url: https://mageunconference.nl/
+  - title: Meet Commerce
+    description: "🫡 - Global series of conferences focused on commerce and innovation."
+    url: https://www.meetcommerce.com/
+  - title: MageUnconference Germany
+    description: Magento unconference held in Germany.
+    url: https://www.mageunconference.org/
+  subcategories:
+  - title: Meet Magento
+    description: "[Meet Magento events](https://www.meet-magento.com/) bring together everyone from merchants through developers, solution and technology providers, and marketers—and we continue to expand."
+    links:
+    - title: Meet Magento Florida
+      description: "🫡 - Meet Magento event series — Florida."
+      url: https://meetmagentofl.com/
+    - title: Meet Magento India
+      description: "🫡 - Meet Magento event series — India."
+      url: https://www.meetmagento.in/
+    - title: Meet Magento Malaysia
+      description: "🫡 - Meet Magento event series — Malaysia."
+      url: https://www.meetmagento.asia/
+    - title: Meet Magento Netherlands
+      description: "🫡 - Meet Magento event series — Netherlands."
+      url: https://nl.meet-magento.com/
+    - title: Meet Magento New York City
+      description: "🫡 - Meet Magento event series — NYC."
+      url: https://meetmagentonyc.com/
+    - title: Meet Magento Poland
+      description: "🫡 - Meet Magento event series — Poland."
+      url: https://meetmagento.pl/
+    - title: Meet Magento UK
+      description: "🫡 - Meet Magento event series — UK."
+      url: https://meet-magento.co.uk/
+    - title: Meet Magento Romania
+      description: Meet Magento event series — Romania.
+      url: https://ro.meet-magento.com/
+    - title: Meet Magento Baltics
+      description: Meet Magento event series — Baltics.
+      url: https://meetmagentobaltics.com/
+    - title: Meet Magento Brazil
+      description: Meet Magento event series — Brazil.
+      url: https://meetmagentobrasil.org/
+    - title: Meet Magento Singapore
+      description: Meet Magento event series — Singapore.
+      url: https://meetmagento.sg/
+- title: Front-ends
+  description: "The storefront of Magento 2 can be styled in numerous ways:"
+  links:
+  - title: Adobe PWA Studio
+    description: Adobe's headless React frontend. GraphQL client; offers Venia theme, Peregrine hooks, Buildpack (Webpack) and UPWARD (SSR/image middleware).
+    url: https://developer.adobe.com/commerce/pwa-studio/
+  - title: Magento Luma
+    description: "Magento 2's default demo theme (extends Magento/blank). The name also refers to the whole Luma stack: XML layout + blocks/containers + PHTML templates, enriched with LESS-compiled CSS and RequireJS/KnockoutJS/jQuery."
+    url: https://developer.adobe.com/commerce/frontend-core/guide/
+  - title: MageObsidian
+    description: "🫡 - Open-source Luma replacement using Vite, Vue 3 islands and TailwindCSS 4 on top of native layouts/blocks/templates. Native ESM, HMR, optional Twig engine."
+    url: https://github.com/mage-obsidian/module-modern-frontend
+  - title: Alokai
+    description: Formerly Vue Storefront — headless frontend framework.
+    url: https://github.com/vuestorefront/vue-storefront
+  - title: Breeze Evolution
+    description: Lightweight Luma-compatible theme targeting 100 PageSpeed.
+    url: https://breezefront.com/themes
+  - title: Hyvä
+    description: Luma replacement using TailwindCSS and AlpineJS. Commercial license. Active compatibility-module ecosystem.
+    url: https://hyva.io/
+  - title: ScandiPWA
+    description: React/Redux PWA theme for Magento 2.3+.
+    url: https://github.com/scandipwa/scandipwa
+- title: Tools
+  links:
+  - title: PhpInsights
+    description: "🔥 🫡 - PHP quality checks with Magento 2 presets."
+    url: https://github.com/nunomaduro/phpinsights
+  - title: DDEV
+    description: "🔥 🫡 - Open source tool for launching local web development environments in minutes. Supports PHP, Node.js and Python."
+    url: https://github.com/ddev/ddev
+  - title: markshust/docker-magento
+    description: "🫡 - Mark Shust's Docker configuration for Magento."
+    url: https://github.com/markshust/docker-magento
+  - title: n98-magerun2
+    description: "🫡 - The CLI Swiss Army Knife for Magento 2."
+    url: https://github.com/netz98/n98-magerun2
+  - title: Warden
+    description: "🫡 - CLI utility for working with docker-compose environments by David Alger."
+    url: https://github.com/wardenenv/warden
+  - title: PhpStorm Magento2 Extension
+    description: "🫡 - Official PhpStorm Magento 2 extension."
+    url: https://github.com/magento/magento2-phpstorm-plugin
+  - title: Magento 2 Url Data Integrity Checker
+    description: "🫡 - Magento 2 module that finds potential URL-related problems in your catalog data."
+    url: https://github.com/baldwin-agency/magento2-module-url-data-integrity-checker
+  - title: Magento 2 Database Synchronizer
+    description: "🫡 - Database synchronizer for Magento 2 (and WordPress), based on Magerun2. Keeps development, staging and production in sync."
+    url: https://github.com/jellesiderius/mage-db-sync
+  - title: madock
+    description: "🫡 - Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site."
+    url: https://github.com/faradey/madock
+  - title: Mage
+    description: "🫡 - Simplifies bin/magento commands with shortcuts and productivity helpers."
+    url: https://github.com/GrimLink/mage
+  - title: MageForge
+    description: "🫡 - Magento 2 CLI automatic theme builder (Hyvä ready)."
+    url: https://github.com/OpenForgeProject/mageforge
+  - title: magento2-devcontainer
+    description: "🫡 - Devcontainer for Magento 2 development."
+    url: https://github.com/graycoreio/magento2-devcontainer
+  - title: Mage Chrome Toolbar
+    description: Chrome extension for Magento 2 development by MageSpecialist.
+    url: https://github.com/magespecialist/mage-chrome-toolbar
+  - title: AmpersandHQ/ampersand-magento2-upgrade-patch-helper
+    description: Helper script to aid upgrading Magento 2 websites by detecting overrides.
+    url: https://github.com/AmpersandHQ/ampersand-magento2-upgrade-patch-helper
+  - title: MageSpecialist DevTools for Magento 2
+    description: Developer toolbar for Magento 2.
+    url: https://github.com/magespecialist/m2-MSP_DevTools
+  - title: Tango
+    description: CLI for analyzing access logs.
+    url: https://github.com/roma-glushko/tango
+  - title: Migrate DB Magento 2 Commerce to Magento 2 Open-Source
+    description: Migrate a Magento 2 Commerce database to Magento 2 Open Source.
+    url: https://github.com/opengento/magento2-downgrade-ee-ce
+  - title: RabbitMQ Retry Mechanism
+    description: Magento 2 extension that brings possibility to retry RabbitMQ failed messages.
+    url: https://github.com/run-as-root/magento2-message-queue-retry
+  - title: Mage Wizard
+    description: Local web UI to view and create modules, plugins, configs, observers, commands, crontabs directly in a Magento 2 codebase.
+    url: https://github.com/clickAndMortar/mage-wizard
+  - title: magento2docker
+    description: MariaDB, PHP, Redis, ElasticSearch in one Dockerfile for fast demo/development environments.
+    url: https://github.com/aliuosio/magento2docker
+  - title: Mage2Gen
+    description: Online module creator.
+    url: https://mage2gen.com/
+  - title: Magento 2 Composer patches helper
+    description: Chrome extension to create copy-pastable composer patch definitions for vaimo/composer-patches.
+    url: https://chrome.google.com/webstore/detail/magento-2-composer-patche/gfndadbceejgfjahpfaijcacnmdloiad
+  - title: Magento Log Viewer (VS Code extension)
+    description: VS Code extension to view, watch and manage Magento log files and reports directly in your workspace.
+    url: https://marketplace.visualstudio.com/items?itemName=MathiasElle.magento-log-viewer
+  - title: magento.watch
+    description: Release dates, end-of-life dates and system requirements for every Magento, Adobe Commerce and Mage-OS version, plus security bulletins with fixed-in versions, Quality Patches and upstream fixes per release. Free JSON API and MCP server.
+    url: https://magento.watch
+  - title: Tablerates Generator
+    description: Generate tablerates online.
+    url: https://www.tableratesgenerator.com/
+  - title: Pestle
+    description: Code generation tool by Alan Storm.
+    url: https://github.com/astorm/pestle
+  - title: Masquerade
+    description: Faker-driven, configuration-based, platform-agnostic, locale-compatible data faker tool.
+    url: https://github.com/elgentos/masquerade
+  - title: Subodha Magento2 Gulp Integration
+    description: Magento 2 Gulp integration.
+    url: https://github.com/subodha/magento-2-gulp
+  - title: Documentation Search for Alfred
+    description: Alfred workflow integrating the official Magento 2 documentation search.
+    url: https://github.com/DavidLambauer/Alfred-Workflow-Magento-2-DevDocs-Search
+- title: Open Source Extensions
+  subcategories:
+  - title: Development Utilities
+    links:
+    - title: Magento Cache Clean
+      description: "🔥 - A faster drop-in replacement for bin/magento cache:clean with file watcher by Vinai Kopp."
+      url: https://github.com/mage2tv/magento-cache-clean
+    - title: magento2-regenerate_url_rewrites
+      description: "🫡 - Console command to regenerate the URL rewrites of products and categories."
+      url: https://github.com/olegkoval/magento2-regenerate_url_rewrites
+    - title: magento2-regenerate-catalog-urls
+      description: "🫡 - Console commands to regenerate product and category URL rewrites and category URL paths."
+      url: https://github.com/elgentos/magento2-regenerate-catalog-urls
+    - title: Magewire PHP
+      description: "🫡 - A Laravel Livewire port for building complex AJAX-based components with ease. Used by the Hyvä Checkout."
+      url: https://github.com/magewirephp/magewire
+    - title: Scope Hints
+      description: "🫡 - Displays additional information in the Store Configuration by Andreas von Studnitz."
+      url: https://github.com/avstudnitz/AvS_ScopeHint2
+    - title: bitExpert/phpstan-magento
+      description: "🫡 - Magento-specific extension for PHPStan."
+      url: https://github.com/bitExpert/phpstan-magento
+    - title: graycoreio/magento2-cors
+      description: "🫡 - Enables configurable CORS headers on the Magento GraphQL API."
+      url: https://github.com/graycoreio/magento2-cors
+    - title: Whoops Exceptions
+      description: "🫡 - PHP Exceptions for Cool Kids in Magento 2."
+      url: https://github.com/yireo/Yireo_Whoops
+    - title: Magento 2 Prometheus Exporter
+      description: "🫡 - Prometheus Exporter for common Magento data."
+      url: https://github.com/run-as-root/magento2-prometheus-exporter
+    - title: Loki Components
+      description: "🫡 - A library for building AJAX-driven form components with ease. Used by the Loki Checkout."
+      url: https://github.com/LokiExtensions/Loki_Components
+    - title: Developer Toolbar
+      description: Magento 2 Developer Toolbar.
+      url: https://github.com/mgtcommerce/Mgt_Developertoolbar
+    - title: Advanced Template Hints
+      description: Magento 2 Template Hints Helper.
+      url: https://github.com/ho-nl/magento2-Ho_Templatehints
+    - title: MageVulnDB
+      description: Central repository for third-party Magento extensions with known security issues.
+      url: https://github.com/gwillem/magevulndb
+    - title: Magento 2 Configurator
+      description: A Magento module initially created by CTI Digital to create and maintain database variables using files.
+      url: https://github.com/ctidigital/magento2-configurator
+    - title: Cypress Testing Suite
+      description: A community-driven Cypress testing suite for Magento 2.
+      url: https://github.com/elgentos/magento2-cypress-testing-suite/
+    - title: Config ImportExport
+      description: CLI-based config management.
+      url: https://github.com/semaio/Magento2-ConfigImportExport
+    - title: Auto Cache Flush
+      description: Magento 2 module to automatically flush the cache.
+      url: https://github.com/yireo/Yireo_AutoFlushCache
+    - title: Dot Env
+      description: Magento 2 Environment Variable Component implementing Symfony Dotenv.
+      url: https://github.com/zepgram/magento-dotenv
+    - title: Rest Client
+      description: Technical Magento 2 module providing simple development pattern, configurations and optimizations to make REST API requests toward external services based on Guzzle Client.
+      url: https://github.com/zepgram/module-rest
+    - title: Magento 2 MCP Module
+      description: Extensible MCP server module that lets MCP-compatible AI agents work with a store.
+      url: https://github.com/magebitcom/magento2-mcp-module
+    - title: Magento 2 Model Generator / CRUD Generator
+      description: A more up-to-date version of a Magento 2 Model & CRUD Generator by Michiel Gerritsen.
+      url: https://www.model-generator.com/
+    - title: Simon's Troubleshooting Guide
+      description: A list with the most common errors you encounter during development.
+      url: https://gist.github.com/ProcessEight/000245eac361cbcfeb9daf6de3c1c2e4
+    - title: Magento 2 PHPStorm File Templates
+      description: PHPStorm Magento 2 File Templates.
+      url: https://github.com/lfolco/phpstorm-m2-filetemplates
+  - title: Deployment
+    links:
+    - title: easyaudit-cli
+      description: "🫡 - Static analysis CLI tool for Magento 2 codebases - detects anti-patterns, code quality issues, and architectural problems. SARIF output for CI/CD integration."
+      url: https://github.com/crealoz/easyaudit-cli
+    - title: Deployer Magento2 Recipe
+      description: Magento 2 deployment recipe for deployer.
+      url: https://github.com/deployphp/deployer/blob/master/recipe/magento2.php
+    - title: Github Actions for Magento2
+      description: GitHub Actions for Magento 2 Extensions.
+      url: https://github.com/extdn/github-actions-m2
+    - title: Magento 2 Deployer Plus
+      description: Tool based on deployer.org to perform zero-downtime deployments of Magento 2 projects.
+      url: https://github.com/jalogut/magento2-deployer-plus
+  - title: Localization
+    links:
+    - title: de_DE
+      description: "🔥 🫡 - German Language Package."
+      url: https://github.com/splendidinternet/Magento2_German_LocalePack_de_DE
+    - title: tr_TR
+      description: "🫡 - Turkish Language Package."
+      url: https://github.com/hidonet/magento2-language-tr_tr
+    - title: module-eu-withdrawal
+      description: "🫡 - EU withdrawal button (Widerrufsbutton) required by Directive (EU) 2023/2673, with audit trail and confirmation receipt. Hyvä-compatible."
+      url: https://github.com/mageme/module-eu-withdrawal
+    - title: pl_PL
+      description: Polish Language Package.
+      url: https://github.com/SnowdogApps/magento2-pl_pl
+    - title: it_IT
+      description: Italian Language Package.
+      url: https://github.com/mageplaza/magento-2-italian-language-pack
+    - title: nl_NL
+      description: Dutch Language Package.
+      url: https://github.com/magento-l10n/language-nl_NL
+    - title: da_DK
+      description: Danish Language Package.
+      url: https://magentodanmark.dk/
+    - title: hr_HR
+      description: Croatian Language Package.
+      url: https://marketplace.magento.com/inchoo-language-hr-hr.html
+    - title: pt_BR
+      description: Portuguese Brazil Language Package.
+      url: https://github.com/rafaelstz/traducao_magento2_pt_br
+    - title: fr_FR
+      description: French Language Package.
+      url: https://github.com/Imaginaerum/magento2-language-fr-fr
+    - title: es_ES
+      description: Spanish Language Package.
+      url: https://github.com/eusonlito/magento2-language-es_es
+    - title: sl_SI
+      description: Slovenian Language Package.
+      url: https://github.com/symfony-si/magento2-sl-si
+    - title: ro_RO
+      description: Romanian Language Package.
+      url: https://github.com/EaDesgin/magento2-romanian-language-pack
+    - title: de_CH
+      description: Swiss Language Package.
+      url: https://github.com/staempfli/magento2-language-de-ch
+    - title: ko_KR
+      description: Korean Language Package.
+      url: https://github.com/mageplaza/magento-2-korean-language-pack
+    - title: en_GB
+      description: British Language Package.
+      url: https://github.com/cubewebsites/magento2-language-en-gb
+    - title: es_AR
+      description: Spanish (Argentina) Language Package.
+      url: https://github.com/SemExpert/Magento2-language-es_ar
+    - title: fi_FL
+      description: Finnish Language Package.
+      url: https://github.com/mageplaza/magento-2-finnish-language-pack
+    - title: sk_SK
+      description: Slovakian Language Package.
+      url: https://github.com/mageplaza/magento-2-slovak-language-pack
+  - title: Search
+    links:
+    - title: Elastic Suite Integration
+      description: "🔥 🫡 - Elastic Suite Integration."
+      url: https://github.com/Smile-SA/elasticsuite/
+    - title: Algolia Search Integration
+      description: "🫡 - Algolia Search (SaaS) Integration."
+      url: https://github.com/algolia/algoliasearch-magento-2
+    - title: FastSimpleImport2
+      description: "🫡 - Wrapper for Magento 2 ImportExport functionality, which imports products and customers from arrays."
+      url: https://github.com/firegento/FireGento_FastSimpleImport2
+    - title: Typesense-Magento-2
+      description: "🫡 - Open-source Typesense search integration for Magento 2 and Mage-OS. Instant search, autocomplete, faceted filtering, visual category merchandising, query merchandising, and zero-downtime reindexing — all Hyva-native and CSP-compatible."
+      url: https://github.com/run-as-root/Typesense-Magento-2
+    - title: Disable Search Engine
+      description: Disable Elasticsearch and fulltext indexing for category search.
+      url: https://github.com/zepgram/module-disable-search-engine
+    - title: magento2-module-meilisearch
+      description: The Meilisearch extension for Magento 2 enables replacing Magento's default search engine (OpenSearch) with Meilisearch.
+      url: https://github.com/walkwizus/magento2-module-meilisearch
+  - title: CMS
+    links:
+    - title: Magento 2 Blog Extension by Magefan
+      description: "🔥 🫡 - Free Blog module for Magento 2 with unlimited blog posts and categories, SEO friendly, lazy load and AMP support."
+      url: https://github.com/magefan/module-blog
+    - title: Mageplaza Blog Extension
+      description: "🫡 - Simple but well-working Blog Extension."
+      url: https://github.com/mageplaza/magento-2-blog-extension
+    - title: magento-2-seeder
+      description: "🫡 - Laravel-style database seeder for Magento 2 / Mage-OS. Generate realistic products (all types), categories, customers, orders (all states), CMS pages, and reviews via bin/magento db:seed."
+      url: https://github.com/run-as-root/magento-2-seeder
+    - title: Opengento GDPR
+      description: Magento 2 GDPR module to help be GDPR compliant.
+      url: https://github.com/opengento/magento2-gdpr
+    - title: hyva-ai-tools
+      description: AI-powered skills for Magento 2 development with Hyva Theme. These skills extend AI coding assistants with specialized knowledge for creating Hyva themes, modules, and CMS components.
+      url: https://github.com/hyva-themes/hyva-ai-tools
+    - title: module-page-builder-widget
+      description: Native Magento Page Builder support for CMS Widgets
+      url: https://github.com/mage-os/module-page-builder-widget
+    - title: Angeo LLMs.txt
+      description: Generates llms.txt, llms-full.txt and JSONL files so AI crawlers can read the catalog.
+      url: https://github.com/angeo-dev/module-llms-txt
+    - title: magento2-catalog-infinite-scroll
+      description: AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.
+      url: https://github.com/CoullWorks/magento2-catalog-infinite-scroll
+  - title: Marketing
+    links:
+    - title: Google Tag Manager
+      description: "🔥 🫡 - Google Tag Manager (GTM) with Data Layer for Magento 2."
+      url: https://github.com/magepal/magento2-google-tag-manager
+    - title: MagePlaza Seo
+      description: "🫡 - Well-documented multi-purpose SEO Extension."
+      url: https://github.com/mageplaza/magento-2-seo-extension
+    - title: magento2-withdrawl
+      description: "🫡 - Magento 2 module providing a compliant EU withdrawal button required from June 19, 2026 (§356a BGB / Directive (EU) 2023/2673). Enables customers and guests to revoke orders via a simple form (name, order number, email), sends automatic confirmation emails, and allows admin management in the backend."
+      url: https://github.com/Zwernemann/magento2-withdrawl
+    - title: module-blog
+      description: "🫡 - Blog module for Mage-OS / Magento 2 with posts, categories, tags, authors, scheduled publishing, SEO, RSS, sitemap, 6 widgets, and a full GraphQL API. Luma + Hyvä."
+      url: https://github.com/mage-os-lab/module-blog
+    - title: Mage-OS RMA
+      description: "🫡 - Return Merchandise Authorization (RMA) for Mage-OS and Magento Open Source."
+      url: https://github.com/mage-os/module-rma
+    - title: ACP-for-Magento-2
+      description: Agentic Commerce Protocol integration, with a product feed for AI shopping agents.
+      url: https://github.com/run-as-root/ACP-for-Magento-2
+    - title: Mage-OS Shopping Feed
+      description: Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling.
+      url: https://github.com/mage-os/module-shopping-feed
+    - title: Mageplaza SMTP
+      description: Send transactional emails through a custom SMTP server, with an email log.
+      url: https://github.com/mageplaza/magento-2-smtp
+    - title: Magento 2 PDF
+      description: PDF Generator based on wkhtmltopdf.
+      url: https://github.com/staempfli/magento2-module-pdf
+  - title: Adminhtml / Backend
+    links:
+    - title: Menu Editor
+      description: "🔥 🫡 - Provides a powerful menu editor to replace category-based menus in Magento 2."
+      url: https://github.com/SnowdogApps/magento2-menu
+    - title: Sentry.io
+      description: "🫡 - Application monitoring and error tracking software for Magento 2."
+      url: https://github.com/justbetter/magento2-sentry
+    - title: magento2-hyva-admin
+      description: "🫡 - This module aims to make creating grids and forms in the Magento 2 adminhtml area joyful and fast."
+      url: https://github.com/hyva-themes/magento2-hyva-admin
+    - title: FireGento Fast Simple Import
+      description: "🫡 - Wrapper for Magento 2 ImportExport functionality, which imports products and customers from arrays."
+      url: https://github.com/firegento/FireGento_FastSimpleImport2
+    - title: Checkout Tester
+      description: "🫡 - Extension to quickly test Checkout changes."
+      url: https://github.com/yireo/Yireo_CheckoutTester2
+    - title: theme-adminhtml-m137
+      description: "🫡 - M137 Admin Theme for Magento/Mage-OS"
+      url: https://github.com/mage-os/theme-adminhtml-m137
+    - title: Custom SMTP
+      description: Configure Magento 2 to send all transactional email using Google App, Gmail, Amazon SES, Microsoft Office 365 and other SMTP servers.
+      url: https://github.com/magepal/magento2-gmail-smtp-app
+    - title: Disable Stock Reservation
+      description: Disables the inventory reservation logic introduced as part of MSI in Magento 2.3.3.
+      url: https://github.com/AmpersandHQ/magento2-disable-stock-reservation
+    - title: Customer Force Login
+      description: Forces customers to log in before accessing certain pages.
+      url: https://github.com/bitExpert/magento2-force-login
+    - title: Clean Admin Menu
+      description: Merges 3rd-party extensions into a single menu.
+      url: https://github.com/redchamps/clean-admin-menu
+    - title: Magento 2 Import Framework
+      description: A library supporting generic Magento 2 import functionality.
+      url: https://github.com/techdivision/import
+    - title: Preview Checkout Success Page
+      description: Quickly and easily preview and test your order confirmation page, without the need to place a new order each time.
+      url: https://github.com/magepal/magento2-preview-checkout-success-page
+    - title: Guest to Customer
+      description: Quickly and easily convert existing guest checkout customers to registered customers.
+      url: https://github.com/magepal/magento2-guest-to-customer
+    - title: PageNotFound
+      description: Saves upcoming 404s in your database with the possibility to create a redirect.
+      url: https://github.com/experius/Magento-2-Module-PageNotFound
+    - title: Reset UI Bookmarks
+      description: Allows admin users to reset their own UI bookmarks such as filter state, column positions and applied sorting (e.g. Sales > Orders).
+      url: https://github.com/magenizr/Magenizr_ResetUiBookmarks
+    - title: Product Links Navigator
+      description: Enhances admin product-to-product navigation. Adds direct frontend/backend links to products in grids and modals, and a "Parent Products" tab.
+      url: https://github.com/elninotech/ElNino_ProductLinksNavigator
+    - title: magento2-composer-dashboard
+      description: Admin dashboard showing installed Composer packages and available updates.
+      url: https://github.com/LBannenberg/magento2-composer-dashboard
+    - title: EU Tax Rate Sync
+      description: Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.
+      url: https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync
+    - title: Mago
+      description: AI admin assistant that answers questions about the store and changes settings after confirmation.
+      url: https://github.com/mago-assistant/mago
+    - title: shkoliar/magento-grid-colors
+      description: Magento 2 Grid Colors module for colorizing admin grids. Supports saving of states with the help of grid bookmarks by Dmitry Shkoliar.
+      url: https://github.com/shkoliar/magento-grid-colors
+    - title: extdn/extension-dashboard-m2
+      description: A Magento 2 dashboard to display installed extensions by the Magento Extension Developers Network.
+      url: https://github.com/extdn/extension-dashboard-m2
+    - title: Reset Customer Password
+      description: Set a customer password with bin/magento by Vinai Kopp.
+      url: https://github.com/Vinai/module-customer-password-command
+    - title: hivecommerce/magento2-content-fuzzyfyr
+      description: The Content Fuzzyfyr module for Magento 2 replaces real content with dummy content — useful for development, test data, and matching GDPR restrictions.
+      url: https://github.com/hivecommerce/magento2-content-fuzzyfyr
+  - title: Security
+    links:
+    - title: m2-meta-security-patches
+      description: Composer meta-package that applies the critical and isolated security patches Adobe releases.
+      url: https://github.com/SamJUK/m2-meta-security-patches
+    - title: Magento Quality Patches
+      description: Every Magento / Adobe Commerce patch you need all in one place.
+      url: https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html
+  - title: Payment Service Provider
+    links:
+    - title: PAYONE
+      description: "🫡 - PAYONE Payment Integration."
+      url: https://github.com/PAYONE-GmbH/magento-2
+    - title: Braintree Payments
+      description: Official Braintree Integration for Magento 2.
+      url: https://marketplace.magento.com/paypal-module-braintree.html
+    - title: Stripe
+      description: Stripe Payments for Magento 2.
+      url: https://github.com/pmclain/module-stripe
+  - title: Infrastructure
+    links:
+    - title: Magento-nginx-config
+      description: "🔥 - Optimised Nginx configuration for Magento 2."
+      url: https://github.com/magenx/Magento-nginx-config
+    - title: Ethan3600/magento2-CronjobManager
+      description: "🔥 - Cron Job Manager for Magento 2."
+      url: https://github.com/Ethan3600/magento2-CronjobManager
+    - title: Magento Inventory (MSI)
+      description: "🫡 - Source of the Multi-Source Inventory modules."
+      url: https://github.com/magento/inventory
+    - title: Yireo_Webp2
+      description: "🫡 - Adds WebP image support to Magento 2."
+      url: https://github.com/yireo/Yireo_Webp2
+    - title: magento-cache-clean
+      description: "🫡 - A faster drop in replacement for bin/magento cache:clean with file watcher"
+      url: https://github.com/mage-os/magento-cache-clean
+    - title: module-theme-optimization
+      description: "🫡 - bfcache, speculative loading, and view transitions for Magento"
+      url: https://github.com/mage-os/module-theme-optimization
+    - title: Fastly Extension
+      description: Magento 2 Fastly integration.
+      url: https://github.com/fastly/fastly-magento2
+    - title: Interceptor Optimization
+      description: New interceptors approach for Magento 2.
+      url: https://github.com/creatuity/magento2-interceptors
+    - title: Clean Media
+      description: A module that provides information about media files and potential removal options.
+      url: https://github.com/sivaschenko/magento2-clean-media
+    - title: Magento 2 Ngrok
+      description: Magento 2 Ngrok Integration.
+      url: https://github.com/shkoliar/magento-ngrok
+    - title: Govard
+      description: Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.
+      url: https://github.com/ddtcorex/govard
+  - title: Proprietary Extensions
+    links:
+    - title: Magicento
+      description: PHPStorm plugin to add Magento 2 related functionality.
+      url: http://magicento.com/
+  - title: Progressive Web Application
+    links:
+    - title: graphcommerce
+      description: "🫡 - GraphCommerce® is a headless storefront replacement for Magento 2 (PWA), that delivers a faster, better user experience. Fully customizable (React, Next.js) and open-source."
+      url: https://github.com/graphcommerce-org/graphcommerce
+    - title: magento2-default-theme
+      description: A Magento theme built with Tailwind
+      url: https://github.com/hyva-themes/magento2-default-theme
+    - title: magento2-theme-module
+      description: Magento Tailwind Theme companion module
+      url: https://github.com/hyva-themes/magento2-theme-module
+    - title: magento2-default-theme-csp
+      description: A strict CSP compatible Magento theme built with Tailwind and Alpine.js
+      url: https://github.com/hyva-themes/magento2-default-theme-csp
+    - title: Satoshi for Hyvä
+      description: Open-source storefront theme built on top of Hyvä.
+      url: https://github.com/scandiweb/satoshi-hyva
+    - title: ScandiPWA Theme
+      description: "🔥 - Magento 2.3+ PWA theme based on React and Redux."
+      url: https://github.com/scandipwa/base-theme
+- title: Blogs
+  subcategories:
+  - title: Personal Blogs
+    links:
+    - title: Jigar Karangiya
+      description: "🫡 - Personal blog on Magento 2 and Adobe Commerce development."
+      url: https://jigarkarangiya.com/
+    - title: Alan Storm
+      description: Deep Magento 2 technical writeups.
+      url: http://alanstorm.com/category/magento-2/
+    - title: Fabian Schmengler
+      description: Personal blog covering Magento 2 architecture and process.
+      url: https://www.schmengler-se.de/
+  - title: Company Blogs
+    links:
+    - title: Atwix
+      description: "🫡 - Magento development agency blog."
+      url: https://www.atwix.com/blog/
+    - title: FireBear Studio
+      description: "🫡 - FireBear Studio's Magento development blog."
+      url: https://firebearstudio.com/blog
+    - title: M.academy
+      description: "🫡 - Blog from the M.academy team."
+      url: https://m.academy/blog/
+    - title: Classy Llama
+      description: Magento agency blog.
+      url: https://www.classyllama.com/blog
+    - title: inchoo
+      description: Inchoo's Magento development blog.
+      url: http://inchoo.net/category/magento-2/
+    - title: bitExpert AG
+      description: bitExpert's Magento-tagged blog posts.
+      url: https://blog.bitexpert.de/blog/tags/magento
+    - title: dev98
+      description: German Magento agency blog.
+      url: https://dev98.de/
+    - title: Fooman
+      description: Fooman's Magento extension and development blog.
+      url: http://store.fooman.co.nz/blog
+    - title: integer_net blog
+      description: integer_net's technical Magento blog.
+      url: https://www.integer-net.com/blog/
+    - title: MageComp
+      description: MageComp's Magento 2 tutorials and tips.
+      url: https://magecomp.com/blog/category/magento-2/
+    - title: OneStepCheckout
+      description: OneStepCheckout's Magento blog.
+      url: https://blog.onestepcheckout.com/
+  - title: Other
+    links:
+    - title: MageTalk
+      description: Community podcast by Kalen Jordan and Phillip Jackson.
+      url: http://magetalk.com/
+- title: Podcasts
+  links:
+  - title: Talk Commerce
+    description: "🫡 - Brent Peterson's interviews with digital commerce practitioners, merchants, and platform experts."
+    url: https://talk-commerce.com/podcasts/
+  - title: The JetRails Podcast
+    description: "🫡 - Ecommerce-focused podcast from JetRails covering hosting, performance, and platform strategy."
+    url: https://jetrails.com/podcast/
+  - title: MageTalk
+    description: Weekly Magento podcast hosted by Phillip Jackson and Kalen Jordan covering Magento news, interviews, and community topics.
+    url: https://magetalk.com/
+- title: Newsletters
+  links:
+  - title: M Bytes Newsletter
+    description: "🫡 - Weekly developer newsletter from M.academy delivering three free Magento video lessons every Thursday."
+    url: https://m.academy/newsletter/
+  - title: Mage Dispatch
+    description: "🫡 - Community-driven newsletter collecting links the Magento community should know about."
+    url: https://www.magedispatch.com/
+  - title: Mageres Monthly Digest
+    description: Hand-curated monthly newsletter by Alessandro Ronchi collecting useful Magento resources.
+    url: https://mailchi.mp/6a498018d9ef/mageres
+  - title: The Devletter
+    description: Free weekly email digest by Max Pronko covering Magento 2 development tips and news.
+    url: https://www.maxpronko.com/the-devletter/
+- title: Community
+  links:
+  - title: Dutchento
+    description: The Magento community in the Netherlands.
+    url: https://www.dutchento.org/
+  - title: ExtDN
+    description: A network of leading Magento extension developers committed to quality and best practices.
+    url: https://extdn.org/
+  - title: Firegento
+    description: A group of Magento enthusiasts developing open-source modules and organizing hackathons.
+    url: https://firegento.com/
+  - title: Mage-OS Association
+    description: The community alliance ensuring the accessibility, longevity, and success of Magento Open Source.
+    url: https://mage-os.org/
+  - title: Magento Association
+    description: The open and powerful Magento ecosystem association.
+    url: https://www.magentoassociation.org/home
+  - title: Magento Stack Exchange
+    description: Q&A site for users and developers of the Magento e-Commerce platform.
+    url: https://magento.stackexchange.com/
+  - title: OpenGento
+    description: The Magento community in France.
+    url: https://opengento.fr/
+  - title: Reddit r/Magento
+    description: Magento community on Reddit — questions, news, and discussion.
+    url: https://www.reddit.com/r/Magento/
+- title: Learning
+  links:
+  - title: Max Pronko DevChannel
+    description: "🫡 - Max Pronko's YouTube channel for Magento 2 development."
+    url: https://www.youtube.com/channel/UCxbWGz6h6KNQsi2ughRUV2Q
+  - title: M.academy
+    description: Video lessons and courses for Magento 2 and Adobe Commerce.
+    url: https://m.academy/
+  - title: Max Bucknell — Magento 2 JavaScript
+    description: Max Bucknell's talk on Magento 2's JavaScript stack.
+    url: https://www.youtube.com/watch?v=tHxebA-jOSo
+  - title: Yireo Training
+    description: Magento 2 backend and frontend development courses.
+    url: https://www.yireo.com/training
+  - title: magento-notes/magento2-exam-notes
+    description: Preparation notes for the Magento 2 Certified Professional Developer exam.
+    url: https://github.com/magento-notes/magento2-exam-notes
+  - title: fisheye-academy/m2cpfed-training
+    description: Resources for the Magento 2 Certified Professional Front End Developer exam.
+    url: https://github.com/fisheye-academy/m2cpfed-training
+  - title: magento-notes/magento2-cloud-developer-notes
+    description: Preparation notes for the Magento 2 Certified Professional Cloud Developer exam.
+    url: https://github.com/magento-notes/magento2-cloud-developer-notes
+  - title: roma-glushko/magento2-dev-plus-exam
+    description: Preparation notes for the Magento 2 Certified Professional Developer Plus exam.
+    url: https://github.com/roma-glushko/magento2-dev-plus-exam
+  - title: MageTitans Italia 2016
+    description: MageTitans Italia 2016 conference recordings.
+    url: https://www.youtube.com/playlist?list=PLwB4Uz_0hoVP3Fm_c4HfNPK5JdRD6DIDl
+  - title: MageTitans MCR 2016
+    description: MageTitans Manchester 2016 conference recordings.
+    url: https://www.youtube.com/playlist?list=PLwB4Uz_0hoVMOnBRS49ICbNWOU5jhNNWC
+  - title: MageTitans USA/Texas 2016
+    description: MageTitans USA/Texas 2016 conference recordings.
+    url: https://www.youtube.com/playlist?list=PLwB4Uz_0hoVOLU7LPRNL4lAmJeAv7HQ-b
+  - title: The Magento 2 Beginner Tutorial Class
+    description: Free YouTube series for learning Magento 2.
+    url: https://www.youtube.com/playlist?list=PLtaXuX0nEZk9eL59JGE3ny-_GAU-z5X5D
+  - title: Vinai Kopp Mage2Katas
+    description: Vinai Kopp's Mage2Katas YouTube channel.
+    url: https://www.youtube.com/channel/UCRFDWo7jTlrpEsJxzc7WyPw
+- title: Platforms
+  links:
+  - title: Mage-OS
+    description: "🫡 - Independent, community-driven distribution of Magento Open Source."
+    url: https://github.com/mage-os/mageos-magento2
+  - title: StackExchange
+    description: Q&A forum for Magento developers.
+    url: http://magento.stackexchange.com/
+- title: Official Resources
+  links:
+  - title: Magento GitHub Repository
+    description: "🫡 - Magento 2 GitHub repository."
+    url: https://github.com/magento/magento2
+  - title: Magento Coding Standards
+    description: "🫡 - Official Magento 2 advanced ruleset for PHP_CodeSniffer."
+    url: https://github.com/magento/magento-coding-standard
+  - title: Magento 2 data migration tool
+    description: Official Magento 1 → Magento 2 migration tool.
+    url: https://github.com/magento/data-migration-tool
+  - title: Magento 2 Architecture
+    description: Architectural discussions about Magento 2.
+    url: https://github.com/magento/architecture
+  - title: Magento Developer Documentation
+    description: Official developer documentation.
+    url: http://devdocs.magento.com/
+- title: List of trustworthy Extension Developers
+  links:
+  - title: CustomGento
+    description: Quality-focused Magento 2 extension vendor; member of ExtDN.
+    url: https://www.customgento.com/extensions/
+  - title: Hyva Themes
+    description: Creators of the Hyva frontend framework for Magento 2; open-sourced in November 2025.
+    url: https://www.hyva.io/
+  - title: integer_net
+    description: German Magento agency and extension vendor; ExtDN member; known for Solr search and code quality tooling.
+    url: https://www.integer-net.com/
+  - title: Modulwerft
+    description: German Magento 2 extension vendor.
+    url: https://www.modulwerft.com/
+  - title: Paradox Labs
+    description: Magento 2 extensions for subscriptions, tokenized payments, and customer account management.
+    url: https://www.paradoxlabs.com/
+  - title: ProxiBlue
+    description: Australian Magento 2 extension vendor specializing in promotions and dynamic categories.
+    url: https://www.proxiblue.com.au/
+  - title: run-as-root
+    description: German Magento agency and open-source contributor; maintainer of awesome-magento2 and multiple community extensions.
+    url: https://www.run-as-root.sh/
+  - title: Smile.io
+    description: Loyalty and rewards platform with Magento 2 integration (formerly Sweet Tooth).
+    url: https://smile.io/
+  - title: Yireo
+    description: Dutch Magento 2 extension vendor and training provider; Hyva and GraphQL specialist; ExtDN member.
+    url: https://www.yireo.com/
+- title: Influencing People
+  description: Community members worth following — talks, blog posts, open-source maintenance, and training material.
+  links:
+  - title: Alessandro Ronchi
+    description: Mage-OS Documentation Working Group member; maintainer of Mageres; co-founder of ExtDN; Engineering Manager at Hyva Themes.
+    url: https://github.com/aleron75
+  - title: Andreas von Studnitz
+    description: Mage-OS Technical Working Group member; Magento architect at Hyva Themes; 2x Magento Master; formerly co-owner of integer_net.
+    url: https://github.com/avstudnitz
+  - title: David Lambauer
+    description: Vice President of Mage-OS; Adobe Certified Master Architect; creator of Mage-OS DevDocs; founder of run-as-root GmbH.
+    url: https://www.davidlambauer.de
+  - title: Fabrizio Balliano
+    description: Mage-OS Technical Working Group member; release manager for the Mage-OS 2.0 distribution; 5x Magento certified freelance engineer.
+    url: https://fabrizioballiano.com
+  - title: Jisse Reitsma
+    description: Vice President of the Magento Association; 3x Magento Master; founder of Yireo; trainer on Hyva, GraphQL, and Loki Checkout; Mage-OS Open Source Task Force member.
+    url: https://www.yireo.com/blog
+  - title: Mark Shust
+    description: Creator of markshust/docker-magento (the most-starred Magento-specific GitHub repo); educator at M.academy with 600+ video lessons.
+    url: https://markshust.com/
+  - title: Peter Jaap Blaakmeer
+    description: CTO at elgentos; Mage-OS founding signatory; prolific open-source contributor to Magento 2 and Mage-OS.
+    url: https://github.com/peterjaap
+  - title: Ryan Hoerr
+    description: Mage-OS board member and Technical Working Group contributor; primary release engineer for Mage-OS distributions throughout 2025–2026; ParadoxLabs.
+    url: https://github.com/rhoerr
+  - title: Sanne Bolkenstein
+    description: Commercial Director and Partner at Hyva Themes; chairs Mage-OS Netherlands.
+    url: https://www.hyva.io/about
+  - title: Sergej Derzap
+    description: Treasurer of the Magento Association; CEO and CPO of Amasty, one of the largest Magento 2 extension vendors; 18+ years in the ecosystem.
+    url: https://amasty.com
+  - title: Vinai Kopp
+    description: President of Mage-OS; Technical Director at Hyva Themes; 3x Magento Master; creator of Mage2Katas; lead of the Mage-OS Technical Working Group.
+    url: https://mage2.tv/
+  - title: Willem Poortman
+    description: Senior Developer at Hyva Themes; creator of the Magewire framework for server-side Magento 2 components.
+    url: https://wpoortman.nl
+  - title: Willem Wigman
+    description: Founder and CEO of Hyva Themes; creator of the Hyva frontend framework for Magento 2; released Hyva as open source in November 2025.
+    url: https://www.hyva.io/blog/author/willemwigman
+- title: Other Magento 2 related Awesome Lists
+  links:
+  - title: Awesome PHP
+    description: A curated list of awesome PHP resources.
+    url: https://github.com/ziadoz/awesome-php
+  - title: Mageres
+    description: Alessandro Ronchi's list of resources for Magento 1 and Magento 2.
+    url: https://github.com/aleron75/mageres
+  - title: Awesome Magento AI
+    description: A curated list of AI tools for Magento 2, Adobe Commerce and Mage-OS.
+    url: https://github.com/MagePsycho/awesome-magento-ai
+  - title: Awesome Magento
+    description: An awesome Magento list with mixed M1 and M2 content by sunel.
+    url: https://github.com/sunel/awesome-magento

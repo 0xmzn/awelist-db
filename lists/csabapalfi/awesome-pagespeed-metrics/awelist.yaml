@@ -1,0 +1,258 @@
+- title: Concepts
+  subcategories:
+  - title: Lab Data (Synthetic Measurements)
+    description: Make a request to your page with a tool and evaluate performance. Be sure to make it realistic (e.g. by throttling network and CPU) and reduce noise (e.g. by running multiple times).
+    links:
+    - title: Lighthouse
+      description: A tool built on Google Chrome to audit web pages. You can run it from Chrome DevTools, a Chrome Extension or from the command line (even with headless Chrome).
+      url: https://developers.google.com/web/tools/lighthouse/
+    - title: Google PageSpeed Insights
+      description: Free and hosted Lighthouse reporting (and more) by Google.
+      url: https://developers.google.com/speed/pagespeed/insights/
+    - title: WebpageTest
+      description: Free and hosted web performance testing (also an open source project).
+      url: https://www.webpagetest.org/
+    - title: Sitespeed.io
+      description: A set of open source performance monitoring tools.
+      url: https://www.sitespeed.io/
+    - title: Calibre
+      description: Web performance monitoring SaaS.
+      url: https://calibreapp.com
+    - title: treo.sh
+      description: Web performance monitoring SaaS.
+      url: https://treo.sh/
+    - title: SpeedCurve
+      description: Web performance monitoring SaaS.
+      url: https://speedcurve.com/
+    - title: AwesomeTechStack
+      description: Website awesomeness monitoring Tool.
+      url: https://awesometechstack.com/
+  - title: "Field Data (Real User Monitoring - RUM)"
+    description: Collect performance data from real users visiting your page. Be mindful of the actual overhead, as it runs in your user's browser and watch out for browser support of more recent metrics (e.g. compared to your user-base).
+    links:
+    - title: Performance tracking with Google Analytics (GA)
+      description: ""
+      url: "https://philipwalton.com/articles/the-google-analytics-setup-i-use-on-every-site-i-build/#performance-tracking"
+    - title: Chrome User Experience Report (CrUX)
+      description: ""
+      url: https://developers.google.com/web/tools/chrome-user-experience-report/
+    - title: Load abandonment
+      description: Track `visibilitychange` to account for survivorship bias.
+      url: "https://developers.google.com/web/updates/2017/06/user-centric-performance-metrics#load_abandonment"
+    - title: SpeedCurve LUX
+      description: Real User Monitoring SaaS.
+      url: https://speedcurve.com/features/lux/
+    - title: Akamai mPulse
+      description: Real User Monitoring SaaS.
+      url: https://www.akamai.com/uk/en/products/performance/mpulse-real-user-monitoring.jsp
+    - title: Sematext Experience
+      description: Real User Monitoring SaaS.
+      url: https://sematext.com/experience/
+    - title: Perfume.js
+      description: Open Source Library to collect Field Data.
+      url: https://zizzamia.github.io/perfume/
+    - title: Web Vitals
+      description: Open Source Library to collect Field Data.
+      url: https://github.com/GoogleChrome/web-vitals
+    - title: Vercel Analytics
+      description: Real User Monitoring based on Web Vitals.
+      url: https://vercel.com/docs/analytics
+  - title: Critical rendering path
+    description: "The critical rendering path is **everything that happens between receiving network bytes and rendering something on the screen**. To optimize any rendering metrics like [First Contentful Paint (FCP)](#first-contentful-paint-fcp) or [Speed Index](#speed-index) you have to understand how the critical rendering path works."
+    links:
+    - title: Critical rendering path
+      description: ""
+      url: https://developers.google.com/web/fundamentals/performance/critical-rendering-path/
+  - title: Long tasks
+    description: The browser Main Thread that handles user input is also the one executing JavaScript (among many other things). Blocking the Main Thread for too long can make your page unresponsive.
+    links:
+    - title: "Spec - Long Tasks"
+      description: ""
+      url: https://w3c.github.io/longtasks/
+    - title: "Blogpost - Tracking CPU with Long Tasks API"
+      description: ""
+      url: https://calendar.perfplanet.com/2017/tracking-cpu-with-long-tasks-api/
+  - title: User-centric metrics
+    description: It's important to track metrics relevant to users and their experience. To measure the perceived performance we can choose metrics by framing them around a few key questions.
+    links:
+    - title: "Docs - User-centric Performance Metrics - web.dev"
+      description: ""
+      url: https://web.dev/user-centric-performance-metrics/
+    - title: Is it happening?
+      description: "Did the navigation start successfully? Has the server responded? (e.g [FCP](https://github.com/csabapalfi/awesome-web-performance-metrics/#first-contentful-paint-fcp))"
+      url: "https://github.com/csabapalfi/awesome-web-performance-metrics/#first-contentful-paint-fcp"
+    - title: Is it useful/meaningful?
+      description: "Has enough content rendered that users can engage with it? (e.g. [LCP](https://github.com/csabapalfi/awesome-web-performance-metrics/#largest-contentful-paint-lcp))"
+      url: "https://github.com/csabapalfi/awesome-web-performance-metrics/#largest-contentful-paint-lcp"
+    - title: Is it usable
+      description: "Can users interact with the page, or is it still busy loading? (e.g [TBT](https://github.com/csabapalfi/awesome-web-performance-metrics/#total-blocking-time-tbt))"
+      url: "https://github.com/csabapalfi/awesome-web-performance-metrics/#total-blocking-time-tbt"
+- title: Rendering metrics
+  subcategories:
+  - title: First Contentful Paint (FCP)
+    description: The First Contentful Paint (FCP) metric measures the time from when the page starts loading to when any part of the page's content is rendered on the screen. For this metric, "content" refers to text, images (including background images), `<svg>` elements, or non-white `<canvas>` elements.
+    links:
+    - title: "Docs - FCP - web.dev"
+      description: ""
+      url: https://web.dev/fcp/
+    - title: "Spec - Paint Timing - W3C"
+      description: ""
+      url: https://w3c.github.io/paint-timing/
+  - title: Largest Contentful Paint (LCP)
+    description: The Largest Contentful Paint (LCP) metric reports the render time of the largest content element visible within the viewport.
+    links:
+    - title: "Docs - LCP - web.dev"
+      description: ""
+      url: https://web.dev/largest-contentful-paint/
+    - title: "Spec - LCP - W3C"
+      description: ""
+      url: "https://github.com/WICG/largest-contentful-paint#readme"
+  - title: Cumulative Layout Shift (CLS)
+    description: A layout shift occurs any time a visible element changes its position from one frame to the next. CLS measures the sum total of all individual layout shift scores for every unexpected layout shift that occurs during the entire lifespan of the page.
+    links:
+    - title: "Docs - CLS - web.dev"
+      description: ""
+      url: https://web.dev/cls/
+    - title: "Spec - Layout Instability API - W3C"
+      description: ""
+      url: https://github.com/WICG/layout-instability
+  - title: Visually Complete
+    description: The Visually Complete is the time from the start of the initial navigation until the **visible (above the fold) part of your page is no longer changing**. (e.g. WPT measures this using a color histogram of the page based on video/screenshots recording).
+    links:
+    - title: "Docs - Visually Complete - WPT"
+      description: ""
+      url: https://sites.google.com/a/webpagetest.org/docs/using-webpagetest/metrics/speed-index
+  - title: Speed Index
+    description: Speed Index shows **how quickly the contents of a page are visibly populated** (lower numbers are better). This is done by frequently measuring visual completeness during loading. The quicker the page is more visually complete the lower the value.
+    links:
+    - title: "Docs - Speed Index - web.dev"
+      description: ""
+      url: https://web.dev/speed-index/
+    - title: "Docs - Speed Index - WPT"
+      description: ""
+      url: https://sites.google.com/a/webpagetest.org/docs/using-webpagetest/metrics/speed-index
+    - title: "Talk - Speed Perception and Lighthouse"
+      description: ""
+      url: https://ldnwebperf.org/sessions/speed-perception-and-lighthouse/
+  - title: (Hero) Element Timing
+    description: Element Timing captures **when specific elements are painted** by the browser. Hero elements can be defined as the largest h1, img or background image (or custom ones using the Element Timing API)
+    links:
+    - title: "Docs - Last Painted Hero - WPT"
+      description: ""
+      url: https://github.com/WPO-Foundation/webpagetest/blob/master/docs/Metrics/HeroElements.md
+    - title: "Spec - Element Timing API"
+      description: ""
+      url: https://wicg.github.io/element-timing/
+    - title: "Blogpost - Hero Element Timing - SpeedCurve"
+      description: ""
+      url: https://speedcurve.com/blog/web-performance-monitoring-hero-times/
+- title: Interactivity metrics
+  subcategories:
+  - title: Time to Interactive (TTI)
+    description: "Time to interactive is **the time it takes for the page to become fully interactive** (as in Main Thread quiet for 5s). Sometimes called Consistently Interactice and not to be confused with First Interactive or First CPU Idle. (Warning: one of the most confusing and misunderstood metrics)."
+    links:
+    - title: "Docs - TTI - web.dev"
+      description: ""
+      url: https://web.dev/tti/
+    - title: "Spec - TTI - Lighthouse"
+      description: ""
+      url: https://docs.google.com/document/d/1GGiI9-7KeY3TPqS3YT271upUVimo-XiL5mwWorDUD4c/edit
+    - title: "Blogpost - TTI"
+      description: ""
+      url: https://blog.dareboost.com/en/2019/05/measuring-interactivity-time-to-interactive/
+  - title: Total Blocking Time (TBT)
+    description: The Total Blocking Time (TBT) metric measures the total amount of time between First Contentful Paint (FCP) and Time to Interactive (TTI) where the main thread was blocked for long enough to prevent input responsiveness.
+    links:
+    - title: "Docs - TBT - web.dev"
+      description: ""
+      url: https://web.dev/tbt/
+  - title: First Input Delay (FID)
+    description: First Input Delay (FID) measures **the time from when a user first interacts with your site to the time when the browser is actually able to respond** to that interaction. An interaction can be when users click a link, tap on a button, or use a custom, JavaScript-powered control.
+    links:
+    - title: "Docs - FID - web.dev"
+      description: ""
+      url: https://web.dev/fid/
+    - title: "Polyfill - FID"
+      description: ""
+      url: https://github.com/GoogleChromeLabs/first-input-delay
+  - title: Max Potential First Input Delay
+    description: "The maximum potential [First Input Delay](#first-input-delay-fid) that your users could experience. Basically equals to the duration of the longest [long task](#long-tasks) on the browser Main Thread."
+    links:
+    - title: "Docs - Max Potential FID - web.dev"
+      description: ""
+      url: https://web.dev/lighthouse-max-potential-fid/
+- title: Network metrics
+  description: "Network timing field data can uncover a non-optimized TLS setup, slow DNS lookups or server side processing and issues with CDN configuration. See also a separate section about measuring [transferred bytes](#transferred-bytes)."
+  links:
+  - title: "Blogpost - Navigation and Resource Timing"
+    description: ""
+    url: https://developers.google.com/web/fundamentals/performance/navigation-and-resource-timing/
+  - title: "Spec - Navigation Timing"
+    description: ""
+    url: https://www.w3.org/TR/navigation-timing-2/
+  - title: "Spec - Resource Timing"
+    description: ""
+    url: https://www.w3.org/TR/resource-timing-2/
+  subcategories:
+  - title: Transferred bytes
+    description: You can measure the byte weight of your assets with a number of tools. You would normally track these Lab only as the numbers are usually the same in the Field (but be mindful of device type or geographical location specific pages).
+    links:
+    - title: Sitespeed.io PageXray
+      description: ""
+      url: https://www.sitespeed.io/documentation/pagexray/
+    - title: Lighthouse Performance Budgets
+      description: ""
+      url: https://developers.google.com/web/tools/lighthouse/audits/budgets
+    - title: "Can You Afford It?: Real-world Web Performance Budgets"
+      description: ""
+      url: https://infrequently.org/2017/10/can-you-afford-it-real-world-web-performance-budgets/
+    - title: Which third party scripts are most excessive
+      description: ""
+      url: https://github.com/patrickhulce/third-party-web
+- title: Other metrics
+  subcategories:
+  - title: Google PageSpeed Insights score
+    links:
+    - title: About PageSpeed Insights
+      description: ""
+      url: https://developers.google.com/speed/docs/insights/v5/about
+    - title: What's in the Google PageSpeed score
+      description: ""
+      url: https://medium.com/expedia-group-tech/whats-in-the-google-pagespeed-score-a5fc93f91e91
+    - title: How Google Pagespeed works
+      description: ""
+      url: https://calibreapp.com/blog/how-pagespeed-works/
+  - title: User Timing
+    description: The User Timing API allows the developer to create application specific timestamps that are part of the browser's performance timeline. e.g. you can create a user timing mark to measure when your JS has loaded for a specific component on the page.
+    links:
+    - title: "Spec - User Timing"
+      description: ""
+      url: https://www.w3.org/TR/user-timing/
+  - title: Server Timing
+    description: Surface any backend server timing metrics (e.g. database latency, etc.) in the developer tools in the user's browser or in the PerformanceServerTiming interface.
+    links:
+    - title: "Docs - Server Timing"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Server-Timing
+  - title: Frame rate
+    description: The frame rate is the **frequency at which the browser can display frames**. A frame represents the amount of work a browser does in one event loop iteration such as processing DOM events, resizing, scrolling, rendering, CSS animations, etc. A frame rate of 60 fps (frames per second) is a common target for a good responsive user experience. This means the browser should process a frame in about 16.7 ms.
+    links:
+    - title: "Docs - Frame Timing API"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/API/Frame_Timing_API
+    - title: "Docs - Chrome Devtools - FPS"
+      description: ""
+      url: "https://developers.google.com/web/tools/chrome-devtools/evaluate-performance/#analyze_frames_per_second"
+    - title: "Docs - Firefox Developer Tools - Frame rate"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Tools/Performance/Frame_rate
+  - title: DOMContentLoaded
+    links:
+    - title: "Docs - `DOMContentLoaded`"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/Events/DOMContentLoaded
+  - title: window.load
+    links:
+    - title: "Docs - `window.load`"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/Events/load

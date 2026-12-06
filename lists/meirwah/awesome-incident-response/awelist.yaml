@@ -1,0 +1,718 @@
+- title: Adversary Emulation
+  links:
+  - title: APTSimulator
+    description: Windows Batch script that uses a set of tools and output files to make a system look as if it was compromised.
+    url: https://github.com/NextronSystems/APTSimulator
+  - title: Atomic Red Team (ART)
+    description: Small and highly portable detection tests mapped to the MITRE ATT&CK Framework.
+    url: https://github.com/redcanaryco/atomic-red-team
+  - title: AutoTTP
+    description: Automated Tactics Techniques & Procedures. Re-running complex sequences manually for regression tests, product evaluations, generate data for researchers.
+    url: https://github.com/jymcheong/AutoTTP
+  - title: Caldera
+    description: Automated adversary emulation system that performs post-compromise adversarial behavior within Windows Enterprise networks. It generates plans during operation using a planning system and a pre-configured adversary model based on the Adversarial Tactics, Techniques & Common Knowledge (ATT&CK™) project.
+    url: https://github.com/mitre/caldera
+  - title: DumpsterFire
+    description: Modular, menu-driven, cross-platform tool for building repeatable, time-delayed, distributed security events. Easily create custom event chains for Blue Team drills and sensor / alert mapping. Red Teams can create decoy incidents, distractions, and lures to support and scale their operations.
+    url: https://github.com/TryCatchHCF/DumpsterFire
+  - title: Metta
+    description: Information security preparedness tool to do adversarial simulation.
+    url: https://github.com/uber-common/metta
+  - title: Network Flight Simulator
+    description: Lightweight utility used to generate malicious network traffic and help security teams to evaluate security controls and network visibility.
+    url: https://github.com/alphasoc/flightsim
+  - title: Red Team Automation (RTA)
+    description: RTA provides a framework of scripts designed to allow blue teams to test their detection capabilities against malicious tradecraft, modeled after MITRE ATT&CK.
+    url: https://github.com/endgameinc/RTA
+  - title: RedHunt-OS
+    description: Virtual machine for adversary emulation and threat hunting.
+    url: https://github.com/redhuntlabs/RedHunt-OS
+- title: All-In-One Tools
+  links:
+  - title: Belkasoft Evidence Center
+    description: The toolkit will quickly extract digital evidence from multiple sources by analyzing hard drives, drive images, memory dumps, iOS, Blackberry and Android backups, UFED, JTAG and chip-off dumps.
+    url: https://belkasoft.com/ec
+  - title: CimSweep
+    description: Suite of CIM/WMI-based tools that enable the ability to perform incident response and hunting operations remotely across all versions of Windows.
+    url: https://github.com/PowerShellMafia/CimSweep
+  - title: CIRTkit
+    description: CIRTKit is not just a collection of tools, but also a framework to aid in the ongoing unification of Incident Response and Forensics investigation processes.
+    url: https://github.com/byt3smith/CIRTKit
+  - title: Cyber Triage
+    description: Cyber Triage collects and analyzes host data to determine if it is compromised. It's scoring system and recommendation engine allow you to quickly focus on the important artifacts. It can import data from its collection tool, disk images, and other collectors (such as KAPE). It can run on an examiner's desktop or in a server model. Developed by Sleuth Kit Labs, which also makes Autopsy.
+    url: http://www.cybertriage.com
+  - title: Cynative
+    description: "Deep research agent for your infra - sandboxed, read-only, covers AWS, GCP, Azure, K8s, GitHub and GitLab."
+    url: https://github.com/cynative/cynative
+  - title: Dissect
+    description: Dissect is a digital forensics & incident response framework and toolset that allows you to quickly access and analyse forensic artefacts from various disk and file formats, developed by Fox-IT (part of NCC Group).
+    url: https://github.com/fox-it/dissect
+  - title: Doorman
+    description: osquery fleet manager that allows remote management of osquery configurations retrieved by nodes. It takes advantage of osquery's TLS configuration, logger, and distributed read/write endpoints, to give administrators visibility across a fleet of devices with minimal overhead and intrusiveness.
+    url: https://github.com/mwielgoszewski/doorman
+  - title: Flare
+    description: A fully customizable, Windows-based security distribution for malware analysis, incident response, penetration testing.
+    url: https://github.com/fireeye/flare-vm
+  - title: Fleetdm
+    description: State of the art host monitoring platform tailored for security experts. Leveraging Facebook's battle-tested osquery project, Fleetdm delivers continuous updates, features and fast answers to big questions.
+    url: https://github.com/fleetdm/fleet
+  - title: GRR Rapid Response
+    description: Incident response framework focused on remote live forensics. It consists of a python agent (client) that is installed on target systems, and a python server infrastructure that can manage and talk to the agent. Besides the included Python API client, [PowerGRR](https://github.com/swisscom/PowerGRR) provides an API client library in PowerShell working on Windows, Linux and macOS for GRR automation and scripting.
+    url: https://github.com/google/grr
+  - title: IRIS
+    description: IRIS is a web collaborative platform for incident response analysts allowing to share investigations at a technical level.
+    url: https://github.com/dfir-iris/iris-web
+  - title: Kuiper
+    description: Digital Forensics Investigation Platform
+    url: https://github.com/DFIRKuiper/Kuiper
+  - title: Limacharlie
+    description: Endpoint security platform composed of a collection of small projects all working together that gives you a cross-platform (Windows, OSX, Linux, Android and iOS) low-level environment for managing and pushing additional modules into memory to extend its functionality.
+    url: https://www.limacharlie.io/
+  - title: Matano
+    description: Open source serverless security lake platform on AWS that lets you ingest, store, and analyze petabytes of security data into an Apache Iceberg data lake and run realtime Python detections as code.
+    url: https://github.com/matanolabs/matano
+  - title: MozDef
+    description: Automates the security incident handling process and facilitate the real-time activities of incident handlers.
+    url: https://github.com/mozilla/MozDef
+  - title: MutableSecurity
+    description: CLI program for automating the setup, configuration, and use of cybersecurity solutions.
+    url: https://github.com/MutableSecurity/mutablesecurity
+  - title: nightHawk
+    description: Application built for asynchronous forensic data presentation using ElasticSearch as the backend. It's designed to ingest Redline collections.
+    url: https://github.com/biggiesmallsAG/nightHawkResponse
+  - title: Open Computer Forensics Architecture
+    description: Another popular distributed open-source computer forensics framework. This framework was built on Linux platform and uses postgreSQL database for storing data.
+    url: http://sourceforge.net/projects/ocfa/
+  - title: osquery
+    description: Easily ask questions about your Linux and macOS infrastructure using a SQL-like query language; the provided *incident-response pack* helps you detect and respond to breaches.
+    url: https://osquery.io/
+  - title: Redline
+    description: Provides host investigative capabilities to users to find signs of malicious activity through memory and file analysis, and the development of a threat assessment profile.
+    url: https://www.fireeye.com/services/freeware/redline.html
+  - title: SOC Multi-tool
+    description: A powerful and user-friendly browser extension that streamlines investigations for security professionals.
+    url: https://github.com/zdhenard42/SOC-Multitool
+  - title: The Sleuth Kit & Autopsy
+    description: Unix and Windows based tool which helps in forensic analysis of computers. It comes with various tools which helps in digital forensics. These tools help in analyzing disk images, performing in-depth analysis of file systems, and various other things.
+    url: http://www.sleuthkit.org
+  - title: TheHive
+    description: Scalable 3-in-1 open source and free solution designed to make life easier for SOCs, CSIRTs, CERTs and any information security practitioner dealing with security incidents that need to be investigated and acted upon swiftly.
+    url: https://thehive-project.org/
+  - title: VanGuard
+    description: Cross-platform incident response toolkit with 28 pre-built use cases in a single zero-install binary. Collects memory, disk, network, and cloud artifacts with automated timeline generation.
+    url: https://github.com/ridgelinecyberdefence/vanguard
+  - title: Velociraptor
+    description: Endpoint visibility and collection tool
+    url: https://github.com/Velocidex/velociraptor
+  - title: X-Ways Forensics
+    description: Forensics tool for Disk cloning and imaging. It can be used to find deleted files and disk analysis.
+    url: http://www.x-ways.net/forensics/
+  - title: Zentral
+    description: Combines osquery's powerful endpoint inventory features with a flexible notification and action framework. This enables one to identify and react to changes on OS X and Linux clients.
+    url: https://github.com/zentralopensource/zentral
+- title: Books
+  links:
+  - title: Applied Incident Response
+    description: Steve Anson's book on Incident Response.
+    url: https://www.amazon.com/Applied-Incident-Response-Steve-Anson/dp/1119560268/
+  - title: Art of Memory Forensics
+    description: Detecting Malware and Threats in Windows, Linux, and Mac Memory.
+    url: https://www.amazon.com/Art-Memory-Forensics-Detecting-Malware/dp/1118825098/
+  - title: "Crafting the InfoSec Playbook: Security Monitoring and Incident Response Master Plan"
+    description: by Jeff Bollinger, Brandon Enright and Matthew Valites.
+    url: https://www.amazon.com/Crafting-InfoSec-Playbook-Security-Monitoring/dp/1491949406
+  - title: "Digital Forensics and Incident Response: Incident response techniques and procedures to respond to modern cyber threats"
+    description: by Gerard Johansen.
+    url: https://www.amazon.com/Digital-Forensics-Incident-Response-techniques/dp/183864900X
+  - title: Introduction to DFIR
+    description: By Scott J. Roberts.
+    url: https://medium.com/@sroberts/introduction-to-dfir-d35d5de4c180/
+  - title: Incident Response & Computer Forensics, Third Edition
+    description: The definitive guide to incident response.
+    url: https://www.amazon.com/Incident-Response-Computer-Forensics-Third/dp/0071798684/
+  - title: Incident Response Techniques for Ransomware Attacks
+    description: A great guide to build an incident response strategy for ransomware attacks. By Oleg Skulkin.
+    url: https://www.amazon.com/Incident-Response-Techniques-Ransomware-Attacks/dp/180324044X
+  - title: Incident Response with Threat Intelligence
+    description: Great reference to build an incident response plan based also on Threat Intelligence. By Roberto Martinez.
+    url: https://www.amazon.com/Incident-response-Threat-Intelligence-intelligence-based/dp/1801072957
+  - title: Intelligence-Driven Incident Response
+    description: By Scott J. Roberts, Rebekah Brown.
+    url: https://www.amazon.com/Intelligence-Driven-Incident-Response-Outwitting-Adversary-ebook-dp-B074ZRN5T7/dp/B074ZRN5T7
+  - title: "Operator Handbook: Red Team + OSINT + Blue Team Reference"
+    description: Great reference for incident responders.
+    url: https://www.amazon.com/Operator-Handbook-Team-OSINT-Reference/dp/B085RR67H5/
+  - title: Practical Memory Forensics
+    description: The definitive guide to practice memory forensics. By Svetlana Ostrovskaya and Oleg Skulkin.
+    url: https://www.amazon.com/Practical-Memory-Forensics-Jumpstart-effective/dp/1801070334
+  - title: "The Practice of Network Security Monitoring: Understanding Incident Detection and Response"
+    description: Richard Bejtlich's book on IR.
+    url: http://www.amazon.com/gp/product/1593275099
+- title: Communities
+  links:
+  - title: Digital Forensics Discord Server
+    description: Community of 8,000+ working professionals from Law Enforcement, Private Sector, and Forensic Vendors. Additionally, plenty of students and hobbyists! Guide [here](https://aboutdfir.com/a-beginners-guide-to-the-digital-forensics-discord-server/).
+    url: https://discordapp.com/invite/JUqe9Ek
+  - title: Slack DFIR channel
+    description: "Slack DFIR Communitiy channel - [Signup here](https://start.paloaltonetworks.com/join-our-slack-community)."
+    url: https://dfircommunity.slack.com
+- title: Disk Image Creation Tools
+  links:
+  - title: AccessData FTK Imager
+    description: Forensics tool whose main purpose is to preview recoverable data from a disk of any kind. FTK Imager can also acquire live memory and paging file on 32bit and 64bit systems.
+    url: "http://accessdata.com/product-download/?/support/adownloads#FTKImager"
+  - title: Bitscout
+    description: Bitscout by Vitaly Kamluk helps you build your fully-trusted customizable LiveCD/LiveUSB image to be used for remote digital forensics (or perhaps any other task of your choice). It is meant to be transparent and monitorable by the owner of the system, forensically sound, customizable and compact.
+    url: https://github.com/vitaly-kamluk/bitscout
+  - title: GetData Forensic Imager
+    description: Windows based program that will acquire, convert, or verify a forensic image in one of the following common forensic file formats.
+    url: http://www.forensicimager.com/
+  - title: Guymager
+    description: Free forensic imager for media acquisition on Linux.
+    url: http://guymager.sourceforge.net
+  - title: Magnet ACQUIRE
+    description: ACQUIRE by Magnet Forensics allows various types of disk acquisitions to be performed on Windows, Linux, and OS X as well as mobile operating systems.
+    url: https://www.magnetforensics.com/magnet-acquire/
+- title: Evidence Collection
+  links:
+  - title: Acquire
+    description: Acquire is a tool to quickly gather forensic artifacts from disk images or a live system into a lightweight container. This makes Acquire an excellent tool to, among others, speedup the process of digital forensic triage. It uses [Dissect](https://github.com/fox-it/dissect) to gather that information from the raw disk, if possible.
+    url: https://github.com/fox-it/acquire
+  - title: artifactcollector
+    description: The artifactcollector project provides a software that collects forensic artifacts on systems.
+    url: https://github.com/forensicanalysis/artifactcollector
+  - title: bulk_extractor
+    description: Computer forensics tool that scans a disk image, a file, or a directory of files and extracts useful information without parsing the file system or file system structures. Because of ignoring the file system structure, the program distinguishes itself in terms of speed and thoroughness.
+    url: https://github.com/simsong/bulk_extractor
+  - title: Cold Disk Quick Response
+    description: Streamlined list of parsers to quickly analyze a forensic image file (`dd`, E01, `.vmdk`, etc) and output nine reports.
+    url: https://github.com/rough007/CDQR
+  - title: CyLR
+    description: The CyLR tool collects forensic artifacts from hosts with NTFS file systems quickly, securely and minimizes impact to the host.
+    url: https://github.com/orlikoski/CyLR
+  - title: Forensic Artifacts
+    description: Digital Forensics Artifact Repository
+    url: https://github.com/ForensicArtifacts/artifacts
+  - title: ir-rescue
+    description: Windows Batch script and a Unix Bash script to comprehensively collect host forensic data during incident response.
+    url: https://github.com/diogo-fernan/ir-rescue
+  - title: Margarita Shotgun
+    description: Command line utility (that works with or without Amazon EC2 instances) to parallelize remote memory acquisition.
+    url: https://github.com/ThreatResponse/margaritashotgun
+  - title: SPECTR3
+    description: Acquire, triage and investigate remote evidence via portable iSCSI readonly access
+    url: https://github.com/alpine-sec/SPECTR3
+  - title: UAC
+    description: UAC (Unix-like Artifacts Collector) is a Live Response collection script for Incident Response that makes use of native binaries and tools to automate the collection of AIX, Android, ESXi, FreeBSD, Linux, macOS, NetBSD, NetScaler, OpenBSD and Solaris systems artifacts.
+    url: https://github.com/tclahr/uac
+- title: Incident Management
+  links:
+  - title: Catalyst
+    description: A free SOAR system that helps to automate alert handling and incident response processes.
+    url: https://github.com/SecurityBrewery/catalyst
+  - title: CyberCPR
+    description: Community and commercial incident management tool with Need-to-Know built in to support GDPR compliance while handling sensitive incidents.
+    url: https://www.cybercpr.com
+  - title: Cyphon
+    description: Cyphon eliminates the headaches of incident management by streamlining a multitude of related tasks through a single platform. It receives, processes and triages events to provide an all-encompassing solution for your analytic workflow — aggregating data, bundling and prioritizing alerts, and empowering analysts to investigate and document incidents.
+    url: https://medevel.com/cyphon/
+  - title: CORTEX XSOAR
+    description: Paloalto security orchestration, automation and response platform with full Incident lifecycle management and many integrations to enhance automations.
+    url: https://www.paloaltonetworks.com/cortex/xsoar
+  - title: DFTimewolf
+    description: A framework for orchestrating forensic collection, processing and data export.
+    url: https://github.com/log2timeline/dftimewolf
+  - title: DFIRTrack
+    description: Incident Response tracking application handling one or more incidents via cases and tasks with a lot of affected systems and artifacts.
+    url: https://github.com/dfirtrack/dfirtrack
+  - title: Fast Incident Response (FIR)
+    description: Cybersecurity incident management platform designed with agility and speed in mind. It allows for easy creation, tracking, and reporting of cybersecurity incidents and is useful for CSIRTs, CERTs and SOCs alike.
+    url: https://github.com/certsocietegenerale/FIR/
+  - title: RTIR
+    description: Request Tracker for Incident Response (RTIR) is the premier open source incident handling system targeted for computer security teams. We worked with over a dozen CERT and CSIRT teams around the world to help you handle the ever-increasing volume of incident reports. RTIR builds on all the features of Request Tracker.
+    url: https://www.bestpractical.com/rtir/
+  - title: Sandia Cyber Omni Tracker (SCOT)
+    description: Incident Response collaboration and knowledge capture tool focused on flexibility and ease of use. Our goal is to add value to the incident response process without burdening the user.
+    url: https://github.com/sandialabs/scot
+  - title: Shuffle
+    description: A general purpose security automation platform focused on accessibility.
+    url: https://github.com/frikky/Shuffle
+  - title: threat_note
+    description: Lightweight investigation notebook that allows security researchers the ability to register and retrieve indicators related to their research.
+    url: https://github.com/defpoint/threat_note
+  - title: Zenduty
+    description: Zenduty is a novel incident management platform providing end-to-end incident alerting, on-call management and response orchestration, giving teams greater control and automation over the incident management lifecycle.
+    url: https://www.zenduty.com
+- title: Knowledge Bases
+  links:
+  - title: Digital Forensics Artifact Knowledge Base
+    description: Digital Forensics Artifact Knowledge Base
+    url: https://github.com/ForensicArtifacts/artifacts-kb
+  - title: Windows Events Attack Samples
+    description: Windows Events Attack Samples
+    url: https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES
+  - title: Windows Registry Knowledge Base
+    description: Windows Registry Knowledge Base
+    url: https://github.com/libyal/winreg-kb
+- title: Linux Distributions
+  links:
+  - title: The Appliance for Digital Investigation and Analysis (ADIA)
+    description: VMware-based appliance used for digital investigation and acquisition and is built entirely from public domain software. Among the tools contained in ADIA are Autopsy, the Sleuth Kit, the Digital Forensics Framework, log2timeline, Xplico, and Wireshark. Most of the system maintenance uses Webmin. It is designed for small-to-medium sized digital investigations and acquisitions. The appliance runs under Linux, Windows, and Mac OS. Both i386 (32-bit) and x86_64 (64-bit) versions are available.
+    url: "https://forensics.cert.org/#ADIA"
+  - title: Computer Aided Investigative Environment (CAINE)
+    description: Contains numerous tools that help investigators during their analysis, including forensic evidence collection.
+    url: http://www.caine-live.net/index.html
+  - title: CCF-VM
+    description: "CyLR CDQR Forensics Virtual Machine (CCF-VM): An all-in-one solution to parsing collected data, making it easily searchable with built-in common searches, enable searching of single and multiple hosts simultaneously."
+    url: https://github.com/rough007/CCF-VM
+  - title: "NST - Network Security Toolkit"
+    description: Linux distribution that includes a vast collection of best-of-breed open source network security applications useful to the network security professional.
+    url: https://sourceforge.net/projects/nst/files/latest/download?source=files
+  - title: NullSec Linux
+    description: Security-focused Linux distribution with 140+ pre-installed forensic and offensive security tools, custom hardened kernel, and integrated incident response workflows.
+    url: https://github.com/bad-antics/nullsec-linux
+  - title: PALADIN
+    description: Modified Linux distribution to perform various forensics task in a forensically sound manner. It comes with many open source forensics tools included.
+    url: https://sumuri.com/software/paladin/
+  - title: Security Onion
+    description: Special Linux distro aimed at network security monitoring featuring advanced analysis tools.
+    url: https://github.com/Security-Onion-Solutions/security-onion
+  - title: SANS Investigative Forensic Toolkit (SIFT) Workstation
+    description: Demonstrates that advanced incident response capabilities and deep dive digital forensic techniques to intrusions can be accomplished using cutting-edge open-source tools that are freely available and frequently updated.
+    url: http://digital-forensics.sans.org/community/downloads
+- title: Linux Evidence Collection
+  links:
+  - title: FastIR Collector Linux
+    description: FastIR for Linux collects different artifacts on live Linux and records the results in CSV files.
+    url: https://github.com/SekoiaLab/Fastir_Collector_Linux
+  - title: MAGNET DumpIt
+    description: Fast memory acquisition open source tool for Linux written in Rust. Generate full memory crash dumps of Linux machines.
+    url: https://github.com/MagnetForensics/dumpit-linux
+- title: Log Analysis Tools
+  links:
+  - title: AppCompatProcessor
+    description: AppCompatProcessor has been designed to extract additional value from enterprise-wide AppCompat / AmCache data beyond the classic stacking and grepping techniques.
+    url: https://github.com/mbevilacqua/appcompatprocessor
+  - title: APT Hunter
+    description: APT-Hunter is Threat Hunting tool for windows event logs.
+    url: https://github.com/ahmedkhlief/APT-Hunter
+  - title: Chainsaw
+    description: Chainsaw provides a powerful ‘first-response’ capability to quickly identify threats within Windows event logs.
+    url: https://github.com/countercept/chainsaw
+  - title: Event Log Explorer
+    description: Tool developed to quickly analyze log files and other data.
+    url: https://eventlogxp.com/
+  - title: Event Log Observer
+    description: View, analyze and monitor events recorded in Microsoft Windows event logs with this GUI tool.
+    url: https://lizard-labs.com/event_log_observer.aspx
+  - title: Hayabusa
+    description: Hayabusa is a Windows event log fast forensics timeline generator and threat hunting tool created by the Yamato Security group in Japan.
+    url: https://github.com/Yamato-Security/hayabusa
+  - title: Kaspersky CyberTrace
+    description: Threat intelligence fusion and analysis tool that integrates threat data feeds with SIEM solutions. Users can immediately leverage threat intelligence for security monitoring and incident report (IR) activities in the workflow of their existing security operations.
+    url: https://support.kaspersky.com/13850
+  - title: Kelora
+    description: Command-line tool for parsing, filtering, transforming and aggregating logs with embedded scripting.
+    url: https://github.com/dloss/kelora
+  - title: Log Parser Lizard
+    description: "Execute SQL queries against structured log data: server logs, Windows Events, file system, Active Directory, log4net logs, comma/tab separated text, XML or JSON files. Also provides a GUI to Microsoft LogParser 2.2 with powerful UI elements: syntax editor, data grid, chart, pivot table, dashboard, query manager and more."
+    url: https://lizard-labs.com/log_parser_lizard.aspx
+  - title: Lorg
+    description: Tool for advanced HTTPD logfile security analysis and forensics.
+    url: https://github.com/jensvoid/lorg
+  - title: Logdissect
+    description: CLI utility and Python API for analyzing log files and other data.
+    url: https://github.com/dogoncouch/logdissect
+  - title: NullSec LogReaper
+    description: High-speed log analysis and forensics tool with multi-format parsing, pattern matching, timeline reconstruction and anomaly detection for incident response.
+    url: https://github.com/bad-antics/nullsec-logreaper
+  - title: LogonTracer
+    description: Tool to investigate malicious Windows logon by visualizing and analyzing Windows event log.
+    url: https://github.com/JPCERTCC/LogonTracer
+  - title: Sigma
+    description: Generic signature format for SIEM systems already containing an extensive ruleset.
+    url: https://github.com/SigmaHQ/sigma
+  - title: StreamAlert
+    description: Serverless, real-time log data analysis framework, capable of ingesting custom data sources and triggering alerts using user-defined logic.
+    url: https://github.com/airbnb/streamalert
+  - title: SysmonSearch
+    description: SysmonSearch makes Windows event log analysis more effective and less time consuming by aggregation of event logs.
+    url: https://github.com/JPCERTCC/SysmonSearch
+  - title: WELA
+    description: Windows Event Log Analyzer aims to be the Swiss Army knife for Windows event logs.
+    url: https://github.com/Yamato-Security/WELA
+  - title: Zircolite
+    description: A standalone and fast SIGMA-based detection tool for EVTX or JSON.
+    url: https://github.com/wagga40/Zircolite
+- title: Memory Analysis Tools
+  links:
+  - title: AVML
+    description: A portable volatile memory acquisition tool for Linux.
+    url: https://github.com/microsoft/avml
+  - title: Evolve
+    description: Web interface for the Volatility Memory Forensics Framework.
+    url: https://github.com/JamesHabben/evolve
+  - title: inVtero.net
+    description: Advanced memory analysis for Windows x64 with nested hypervisor support.
+    url: https://github.com/ShaneK2/inVtero.net
+  - title: LiME
+    description: Loadable Kernel Module (LKM), which allows the acquisition of volatile memory from Linux and Linux-based devices, formerly called DMD.
+    url: https://github.com/504ensicsLabs/LiME
+  - title: MalConfScan
+    description: MalConfScan is a Volatility plugin extracts configuration data of known malware. Volatility is an open-source memory forensics framework for incident response and malware analysis. This tool searches for malware in memory images and dumps configuration data. In addition, this tool has a function to list strings to which malicious code refers.
+    url: https://github.com/JPCERTCC/MalConfScan
+  - title: Memoryze
+    description: Free memory forensic software that helps incident responders find evil in live memory. Memoryze can acquire and/or analyze memory images, and on live systems, can include the paging file in its analysis.
+    url: https://www.fireeye.com/services/freeware/memoryze.html
+  - title: Memoryze for Mac
+    description: Memoryze for Mac is Memoryze but then for Macs. A lower number of features, however.
+    url: https://www.fireeye.com/services/freeware/memoryze.html
+  - title: Orochi
+    description: Orochi is an open source framework for collaborative forensic memory dump analysis.
+    url: https://github.com/LDO-CERT/orochi
+  - title: Rekall
+    description: Open source tool (and library) for the extraction of digital artifacts from volatile memory (RAM) samples.
+    url: http://www.rekall-forensic.com/
+  - title: Volatility
+    description: Advanced memory forensics framework.
+    url: https://github.com/volatilityfoundation/volatility
+  - title: Volatility 3
+    description: The volatile memory extraction framework (successor of Volatility)
+    url: https://github.com/volatilityfoundation/volatility3
+  - title: VolatilityBot
+    description: Automation tool for researchers cuts all the guesswork and manual tasks out of the binary extraction phase, or to help the investigator in the first steps of performing a memory analysis investigation.
+    url: https://github.com/mkorman90/VolatilityBot
+  - title: VolDiff
+    description: Malware Memory Footprint Analysis based on Volatility.
+    url: https://github.com/aim4r/VolDiff
+  - title: WindowsSCOPE
+    description: Memory forensics and reverse engineering tool used for analyzing volatile memory offering the capability of analyzing the Windows kernel, drivers, DLLs, and virtual and physical memory.
+    url: http://www.windowsscope.com/windowsscope-cyber-forensics/
+- title: Memory Imaging Tools
+  links:
+  - title: Belkasoft Live RAM Capturer
+    description: Tiny free forensic tool to reliably extract the entire content of the computer’s volatile memory – even if protected by an active anti-debugging or anti-dumping system.
+    url: http://belkasoft.com/ram-capturer
+  - title: Linux Memory Grabber
+    description: Script for dumping Linux memory and creating Volatility profiles.
+    url: https://github.com/halpomeranz/lmg/
+  - title: MAGNET DumpIt
+    description: Fast memory acquisition tool for Windows (x86, x64, ARM64). Generate full memory crash dumps of Windows machines.
+    url: https://www.magnetforensics.com/resources/magnet-dumpit-for-windows
+  - title: Magnet RAM Capture
+    description: Free imaging tool designed to capture the physical memory of a suspect’s computer. Supports recent versions of Windows.
+    url: https://www.magnetforensics.com/free-tool-magnet-ram-capture/
+  - title: OSForensics
+    description: Tool to acquire live memory on 32-bit and 64-bit systems. A dump of an individual process’s memory space or physical memory dump can be done.
+    url: http://www.osforensics.com/
+- title: OSX Evidence Collection
+  links:
+  - title: Knockknock
+    description: Displays persistent items(scripts, commands, binaries, etc.) that are set to execute automatically on OSX.
+    url: https://objective-see.com/products/knockknock.html
+  - title: macOS Artifact Parsing Tool (mac_apt)
+    description: Plugin based forensics framework for quick mac triage that works on live machines, disk images or individual artifact files.
+    url: https://github.com/ydkhatri/mac_apt
+  - title: OSX Auditor
+    description: Free Mac OS X computer forensics tool.
+    url: https://github.com/jipegit/OSXAuditor
+  - title: OSX Collector
+    description: OSX Auditor offshoot for live response.
+    url: https://github.com/yelp/osxcollector
+  - title: The ESF Playground
+    description: A tool to view the events in Apple Endpoint Security Framework (ESF) in real time.
+    url: https://themittenmac.com/the-esf-playground/
+- title: Other Lists
+  links:
+  - title: Awesome Event IDs
+    description: Collection of Event ID resources useful for Digital Forensics and Incident Response.
+    url: https://github.com/stuhli/awesome-event-ids
+  - title: Awesome Forensics
+    description: A curated list of awesome forensic analysis tools and resources.
+    url: https://github.com/cugu/awesome-forensics
+  - title: Didier Stevens Suite
+    description: Tool collection
+    url: https://github.com/DidierStevens/DidierStevensSuite
+  - title: Eric Zimmerman Tools
+    description: An updated list of forensic tools created by Eric Zimmerman, an instructor for SANS institute.
+    url: https://ericzimmerman.github.io/
+  - title: List of various Security APIs
+    description: Collective list of public JSON APIs for use in security.
+    url: https://github.com/deralexxx/security-apis
+- title: Other Tools
+  links:
+  - title: Cortex
+    description: Cortex allows you to analyze observables such as IP and email addresses, URLs, domain names, files or hashes one by one or in bulk mode using a Web interface. Analysts can also automate these operations using its REST API.
+    url: https://thehive-project.org
+  - title: Crits
+    description: Web-based tool which combines an analytic engine with a cyber threat database.
+    url: https://crits.github.io/
+  - title: Diffy
+    description: DFIR tool developed by Netflix's SIRT that allows an investigator to quickly scope a compromise across cloud instances (Linux instances on AWS, currently) during an incident and efficiently triaging those instances for followup actions by showing differences against a baseline.
+    url: https://github.com/Netflix-Skunkworks/diffy
+  - title: domfind
+    description: Python DNS crawler for finding identical domain names under different TLDs.
+    url: https://github.com/diogo-fernan/domfind
+  - title: Fileintel
+    description: Pull intelligence per file hash.
+    url: https://github.com/keithjjones/fileintel
+  - title: HELK
+    description: Threat Hunting platform.
+    url: https://github.com/Cyb3rWard0g/HELK
+  - title: Hindsight
+    description: Internet history forensics for Google Chrome/Chromium.
+    url: https://github.com/obsidianforensics/hindsight
+  - title: Hostintel
+    description: Pull intelligence per host.
+    url: https://github.com/keithjjones/hostintel
+  - title: IPASIS
+    description: Real-time IP reputation and email validation API for investigating suspicious interactions. Returns an Interaction Trust Score (0-100) combining VPN/proxy/Tor detection with email risk assessment in a single API call.
+    url: https://ipasis.com/
+  - title: imagemounter
+    description: Command line utility and Python package to ease the (un)mounting of forensic disk images.
+    url: https://github.com/ralphje/imagemounter
+  - title: Kansa
+    description: Modular incident response framework in PowerShell.
+    url: https://github.com/davehull/Kansa/
+  - title: MFT Browser
+    description: MFT directory tree reconstruction & record info.
+    url: https://github.com/kacos2000/MFT_Browser
+  - title: Munin
+    description: Online hash checker for VirusTotal and other services.
+    url: https://github.com/Neo23x0/munin
+  - title: PowerSponse
+    description: PowerSponse is a PowerShell module focused on targeted containment and remediation during security incident response.
+    url: https://github.com/swisscom/PowerSponse
+  - title: PyaraScanner
+    description: Very simple multi-threaded many-rules to many-files YARA scanning Python script for malware zoos and IR.
+    url: https://github.com/nogoodconfig/pyarascanner
+  - title: rastrea2r
+    description: Allows one to scan disks and memory for IOCs using YARA on Windows, Linux and OS X.
+    url: https://github.com/rastrea2r/rastrea2r
+  - title: RaQet
+    description: Unconventional remote acquisition and triaging tool that allows triage a disk of a remote computer (client) that is restarted with a purposely built forensic operating system.
+    url: https://raqet.github.io/
+  - title: Raccine
+    description: A Simple Ransomware Protection
+    url: https://github.com/Neo23x0/Raccine
+  - title: Wiretap
+    description: Open-source application firewall and network observer that captures outbound connections per process, evaluates them against Sigma rules and threat-intel feeds, keeps a bounded forensic ring buffer of traffic, and can automatically block suspicious flows.
+    url: https://github.com/aixisstudio/Wiretap
+  - title: Stalk
+    description: Collect forensic data about MySQL when problems occur.
+    url: https://www.percona.com/doc/percona-toolkit/2.2/pt-stalk.html
+  - title: Scout2
+    description: Security tool that lets Amazon Web Services administrators assess their environment's security posture.
+    url: https://nccgroup.github.io/Scout2/
+  - title: Stenographer
+    description: Packet capture solution which aims to quickly spool all packets to disk, then provide simple, fast access to subsets of those packets. It stores as much history as it possible, managing disk usage, and deleting when disk limits are hit. It's ideal for capturing the traffic just before and during an incident, without the need explicit need to store all of the network traffic.
+    url: https://github.com/google/stenographer
+  - title: sqhunter
+    description: Threat hunter based on osquery and Salt Open (SaltStack) that can issue ad-hoc or distributed queries without the need for osquery's tls plugin. sqhunter allows you to query open network sockets and check them against threat intelligence sources.
+    url: https://github.com/0x4d31/sqhunter
+  - title: sysmon-config
+    description: Sysmon configuration file template with default high-quality event tracing
+    url: https://github.com/SwiftOnSecurity/sysmon-config
+  - title: sysmon-modular
+    description: A repository of sysmon configuration modules
+    url: https://github.com/olafhartong/sysmon-modular
+  - title: traceroute-circl
+    description: Extended traceroute to support the activities of CSIRT (or CERT) operators. Usually CSIRT team have to handle incidents based on IP addresses received. Created by Computer Emergency Response Center Luxembourg.
+    url: https://github.com/CIRCL/traceroute-circl
+  - title: X-Ray 2.0
+    description: Windows utility (poorly maintained or no longer maintained) to submit virus samples to AV vendors.
+    url: https://www.raymond.cc/blog/xray/
+- title: Playbooks
+  links:
+  - title: AWS Incident Response Runbook Samples
+    description: "AWS IR Runbook Samples meant to be customized per each entity using them. The three samples are: \"DoS or DDoS attack\", \"credential leakage\", and \"unintended access to an Amazon S3 bucket\"."
+    url: https://github.com/aws-samples/aws-incident-response-runbooks/tree/0d9a1c0f7ad68fb2c1b2d86be8914f2069492e21
+  - title: Counteractive Playbooks
+    description: Counteractive PLaybooks collection.
+    url: https://github.com/counteractive/incident-response-plan-template/tree/master/playbooks
+  - title: GuardSIght Playbook Battle Cards
+    description: A collection of Cyber Incident Response Playbook Battle Cards
+    url: https://github.com/guardsight/gsvsoc_cirt-playbook-battle-cards
+  - title: IRM
+    description: Incident Response Methodologies by CERT Societe Generale.
+    url: https://github.com/certsocietegenerale/IRM
+  - title: PagerDuty Incident Response Documentation
+    description: Documents that describe parts of the PagerDuty Incident Response process. It provides information not only on preparing for an incident, but also what to do during and after. Source is available on [GitHub](https://github.com/PagerDuty/incident-response-docs).
+    url: https://response.pagerduty.com/
+  - title: Phantom Community Playbooks
+    description: Phantom Community Playbooks for Splunk but also customizable for other use.
+    url: https://github.com/phantomcyber/playbooks
+  - title: ThreatHunter-Playbook
+    description: Playbook to aid the development of techniques and hypothesis for hunting campaigns.
+    url: https://github.com/OTRF/ThreatHunter-Playbook
+- title: Process Dump Tools
+  links:
+  - title: Microsoft ProcDump
+    description: Dumps any running Win32 processes memory image on the fly.
+    url: https://docs.microsoft.com/en-us/sysinternals/downloads/procdump
+  - title: PMDump
+    description: Tool that lets you dump the memory contents of a process to a file without stopping the process.
+    url: http://www.ntsecurity.nu/toolbox/pmdump/
+- title: Sandboxing/Reversing Tools
+  links:
+  - title: Any Run
+    description: Interactive online malware analysis service for dynamic and static research of most types of threats using any environment.
+    url: https://app.any.run/
+  - title: CAPA
+    description: detects capabilities in executable files. You run it against a PE, ELF, .NET module, or shellcode file and it tells you what it thinks the program can do.
+    url: https://github.com/mandiant/capa
+  - title: CAPEv2
+    description: Malware Configuration And Payload Extraction.
+    url: https://github.com/kevoreilly/CAPEv2
+  - title: Cuckoo
+    description: Open Source Highly configurable sandboxing tool.
+    url: https://github.com/cuckoosandbox/cuckoo
+  - title: Cuckoo-modified
+    description: Heavily modified Cuckoo fork developed by community.
+    url: https://github.com/spender-sandbox/cuckoo-modified
+  - title: Cuckoo-modified-api
+    description: Python library to control a cuckoo-modified sandbox.
+    url: https://github.com/keithjjones/cuckoo-modified-api
+  - title: Cutter
+    description: Free and Open Source Reverse Engineering Platform powered by rizin.
+    url: https://github.com/rizinorg/cutter
+  - title: Ghidra
+    description: Software Reverse Engineering Framework.
+    url: https://github.com/NationalSecurityAgency/ghidra
+  - title: Hybrid-Analysis
+    description: Free powerful online sandbox by CrowdStrike.
+    url: https://www.hybrid-analysis.com/
+  - title: Intezer
+    description: Intezer Analyze dives into Windows binaries to detect micro-code similarities to known threats, in order to provide accurate yet easy-to-understand results.
+    url: "https://analyze.intezer.com/#/"
+  - title: Joe Sandbox (Community)
+    description: Joe Sandbox detects and analyzes potential malicious files and URLs on Windows, Android, Mac OS, Linux, and iOS for suspicious activities; providing comprehensive and detailed analysis reports.
+    url: https://www.joesandbox.com/
+  - title: Mastiff
+    description: Static analysis framework that automates the process of extracting key characteristics from a number of different file formats.
+    url: https://github.com/KoreLogicSecurity/mastiff
+  - title: Metadefender Cloud
+    description: Free threat intelligence platform providing multiscanning, data sanitization and vulnerability assessment of files.
+    url: https://www.metadefender.com
+  - title: Radare2
+    description: Reverse engineering framework and command-line toolset.
+    url: https://github.com/radareorg/radare2
+  - title: REA
+    description: Local CLI and MCP server for static binary triage, including file metadata, imports, and hardening flags with supporting evidence.
+    url: https://github.com/morluto/rea
+  - title: Reverse.IT
+    description: Alternative domain for the Hybrid-Analysis tool provided by CrowdStrike.
+    url: https://www.reverse.it/
+  - title: Rizin
+    description: UNIX-like reverse engineering framework and command-line toolset
+    url: https://github.com/rizinorg/rizin
+  - title: StringSifter
+    description: A machine learning tool that ranks strings based on their relevance for malware analysis.
+    url: https://github.com/fireeye/stringsifter
+  - title: Threat.Zone
+    description: Cloud based threat analysis platform which include sandbox, CDR and interactive analysis for researchers.
+    url: https://app.threat.zone
+  - title: Valkyrie Comodo
+    description: Valkyrie uses run-time behavior and hundreds of features from a file to perform analysis.
+    url: https://valkyrie.comodo.com
+  - title: Viper
+    description: Python based binary analysis and management framework, that works well with Cuckoo and YARA.
+    url: https://github.com/viper-framework/viper
+  - title: Virustotal
+    description: Free online service that analyzes files and URLs enabling the identification of viruses, worms, trojans and other kinds of malicious content detected by antivirus engines and website scanners.
+    url: https://www.virustotal.com
+  - title: Visualize_Logs
+    description: Open source visualization library and command line tools for logs (Cuckoo, Procmon, more to come).
+    url: https://github.com/keithjjones/visualize_logs
+  - title: Yomi
+    description: Free MultiSandbox managed and hosted by Yoroi.
+    url: https://yomi.yoroi.company
+- title: Scanner Tools
+  links:
+  - title: Fenrir
+    description: Simple IOC scanner. It allows scanning any Linux/Unix/OSX system for IOCs in plain bash. Created by the creators of THOR and LOKI.
+    url: https://github.com/Neo23x0/Fenrir
+  - title: LOKI
+    description: Free IR scanner for scanning endpoint with yara rules and other indicators(IOCs).
+    url: https://github.com/Neo23x0/Loki
+  - title: Spyre
+    description: Simple YARA-based IOC scanner written in Go
+    url: https://github.com/spyre-project/spyre
+- title: Timeline Tools
+  links:
+  - title: Aurora Incident Response
+    description: Platform developed to build easily a detailed timeline of an incident.
+    url: https://github.com/cyb3rfox/Aurora-Incident-Response
+  - title: Highlighter
+    description: Free Tool available from Fire/Mandiant that will depict log/text file that can highlight areas on the graphic, that corresponded to a key word or phrase. Good for time lining an infection and what was done post compromise.
+    url: https://www.fireeye.com/services/freeware/highlighter.html
+  - title: Morgue
+    description: PHP Web app by Etsy for managing postmortems.
+    url: https://github.com/etsy/morgue
+  - title: Plaso
+    description: a Python-based backend engine for the tool log2timeline.
+    url: https://github.com/log2timeline/plaso
+  - title: Timesketch
+    description: Open source tool for collaborative forensic timeline analysis.
+    url: https://github.com/google/timesketch
+- title: Videos
+  links:
+  - title: The Future of Incident Response
+    description: Presented by Bruce Schneier at OWASP AppSecUSA 2015.
+    url: https://www.youtube.com/watch?v=bDcx4UNpKNc
+- title: Windows Evidence Collection
+  links:
+  - title: AChoir
+    description: Framework/scripting tool to standardize and simplify the process of scripting live acquisition utilities for Windows.
+    url: https://github.com/OMENScan/AChoir
+  - title: Crowd Response
+    description: Lightweight Windows console application designed to aid in the gathering of system information for incident response and security engagements. It features numerous modules and output formats.
+    url: http://www.crowdstrike.com/community-tools/
+  - title: Cyber Triage
+    description: Cyber Triage has a lightweight collection tool that is free to use. It collects source files (such as registry hives and event logs), but also parses them on the live host so that it can also collect the executables that the startup items, scheduled, tasks, etc. refer to. It's output is a JSON file that can be imported into the free version of Cyber Triage. Cyber Triage is made by Sleuth Kit Labs, which also makes Autopsy.
+    url: http://www.cybertriage.com
+  - title: DFIR ORC
+    description: "DFIR ORC is a collection of specialized tools dedicated to reliably parse and collect critical artifacts such as the MFT, registry hives or event logs. DFIR ORC collects data, but does not analyze it: it is not meant to triage machines. It provides a forensically relevant snapshot of machines running Microsoft Windows. The code can be found on [GitHub](https://github.com/DFIR-ORC/dfir-orc)."
+    url: https://dfir-orc.github.io/
+  - title: FastIR Collector
+    description: Tool that collects different artifacts on live Windows systems and records the results in csv files. With the analyses of these artifacts, an early compromise can be detected.
+    url: https://github.com/SekoiaLab/Fastir_Collector
+  - title: Fibratus
+    description: Tool for exploration and tracing of the Windows kernel.
+    url: https://github.com/rabbitstack/fibratus
+  - title: Hoarder
+    description: Collecting the most valuable artifacts for forensics or incident response investigations.
+    url: https://github.com/muteb/Hoarder
+  - title: IREC
+    description: All-in-one IR Evidence Collector which captures RAM Image, $MFT, EventLogs, WMI Scripts, Registry Hives, System Restore Points and much more. It is FREE, lightning fast and easy to use.
+    url: https://binalyze.com/products/irec-free/
+  - title: Invoke-LiveResponse
+    description: Invoke-LiveResponse is a live response tool for targeted collection.
+    url: https://github.com/mgreen27/Invoke-LiveResponse
+  - title: IOC Finder
+    description: Free tool from Mandiant for collecting host system data and reporting the presence of Indicators of Compromise (IOCs). Support for Windows only. No longer maintained. Only fully supported up to Windows 7 / Windows Server 2008 R2.
+    url: https://www.fireeye.com/services/freeware/ioc-finder.html
+  - title: IRTriage
+    description: "Incident Response Triage - Windows Evidence Collection for Forensic Analysis."
+    url: https://github.com/AJMartel/IRTriage
+  - title: KAPE
+    description: Kroll Artifact Parser and Extractor (KAPE) by Eric Zimmerman. A triage tool that finds the most prevalent digital artifacts and then parses them quickly. Great and thorough when time is of the essence.
+    url: https://www.kroll.com/en/services/cyber-risk/incident-response-litigation-support/kroll-artifact-parser-extractor-kape
+  - title: LOKI
+    description: Free IR scanner for scanning endpoint with yara rules and other indicators(IOCs).
+    url: https://github.com/Neo23x0/Loki
+  - title: MEERKAT
+    description: PowerShell-based triage and threat hunting for Windows.
+    url: https://github.com/TonyPhipps/Meerkat
+  - title: Panorama
+    description: Fast incident overview on live Windows systems.
+    url: https://github.com/AlmCo/Panorama
+  - title: PowerForensics
+    description: Live disk forensics platform, using PowerShell.
+    url: https://github.com/Invoke-IR/PowerForensics
+  - title: PSRecon
+    description: PSRecon gathers data from a remote Windows host using PowerShell (v2 or later), organizes the data into folders, hashes all extracted data, hashes PowerShell and various system properties, and sends the data off to the security team. The data can be pushed to a share, sent over email, or retained locally.
+    url: https://github.com/gfoss/PSRecon/
+  - title: RegRipper
+    description: Open source tool, written in Perl, for extracting/parsing information (keys, values, data) from the Registry and presenting it for analysis.
+    url: https://github.com/keydet89/RegRipper3.0

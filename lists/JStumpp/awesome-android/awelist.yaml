@@ -1,0 +1,555 @@
+- title: Emulators
+  links:
+  - title: Android Emulator
+    description: Official Android emulator integrated into Android Studio.
+    url: https://developer.android.com/studio/run/emulator
+  - title: Genymotion
+    description: Fast Android emulator for app testing and development. *Commercial*
+    url: https://www.genymotion.com
+- title: Libraries
+  subcategories:
+  - title: Jetpack Compose
+    links:
+    - title: Jetpack Compose
+      description: Modern toolkit for building native Android UI with declarative Kotlin APIs and Material 3 support.
+      url: https://developer.android.com/compose
+    - title: Haze
+      description: Blur and frosted-glass effects for Jetpack Compose and Compose Multiplatform.
+      url: https://github.com/chrisbanes/haze
+    - title: Showkase
+      description: Annotation-processor-based browser for your Jetpack Compose UI elements, colors and typography.
+      url: https://github.com/airbnb/Showkase
+  - title: Architecture
+    links:
+    - title: Circuit
+      description: Modern architecture framework for building Android apps with Compose.
+      url: https://github.com/slackhq/circuit
+    - title: Decompose
+      description: Kotlin Multiplatform library for breaking down your code into lifecycle-aware business logic components.
+      url: https://github.com/arkivanov/Decompose
+    - title: Molecule
+      description: Build a StateFlow or Flow stream using Jetpack Compose runtime.
+      url: https://github.com/cashapp/molecule
+    - title: Store
+      description: Kotlin Multiplatform library for loading, caching and syncing data with a Flow-based API.
+      url: https://github.com/MobileNativeFoundation/Store
+  - title: Charts
+    links:
+    - title: MPAndroidChart
+      description: An Android chart and graph library supporting scaling and dragging by gesture.
+      url: https://github.com/PhilJay/MPAndroidChart
+    - title: Vico
+      description: Modern chart library with support for both Jetpack Compose and Android Views.
+      url: https://github.com/patrykandpatrick/vico
+  - title: Data binding
+    links:
+    - title: Data Binding Library
+      description: Official Android Data Binding Library to write declarative layouts and minimize the glue code necessary to bind application logic and layouts.
+      url: https://developer.android.com/topic/libraries/data-binding/
+  - title: Dependency Injection
+    links:
+    - title: Hilt
+      description: Official dependency injection library built on top of Dagger for Android.
+      url: https://developer.android.com/training/dependency-injection/hilt-android
+    - title: Dagger 2
+      description: A fast dependency injector for Android and Java.
+      url: https://github.com/google/dagger
+    - title: Koin
+      description: Lightweight dependency injection framework for Kotlin.
+      url: https://insert-koin.io/
+  - title: Game Development
+    links:
+    - title: Libgdx
+      description: Cross-platform game engine and SDK. [Open Source](https://github.com/libgdx/libgdx)
+      url: https://libgdx.com/
+    - title: Godot
+      description: Cross-platform 2/3D game engine with an IDE and under MIT license.
+      url: https://github.com/godotengine/godot
+    - title: Vuforia
+      description: Augmented Reality library. *Commercial*
+      url: https://www.ptc.com/en/products/vuforia
+    - title: Unity
+      description: Cross-platform game creation system. *Commercial*
+      url: https://unity.com/features/multiplatform
+  - title: Security
+    links:
+    - title: Google Tink
+      description: Multi-language cross-platform cryptography library providing secure APIs for common cryptographic tasks.
+      url: https://github.com/tink-crypto/tink-java
+  - title: GUI
+    links:
+    - title: Material Components for Android
+      description: Modular and customizable Material Design UI components for Android.
+      url: https://github.com/material-components/material-components-android
+    - title: Navigation
+      description: Framework for building in-app navigation with type-safe argument passing.
+      url: https://developer.android.com/guide/navigation
+    - title: Pull to refresh
+      description: A swipe refresh layout is available in AndroidX.
+      url: https://developer.android.com/reference/androidx/swiperefreshlayout/widget/SwipeRefreshLayout
+    - title: TapTargetView
+      description: An implementation of tap targets from the Material Design guidelines for feature discovery.
+      url: https://github.com/KeepSafe/TapTargetView
+    - title: Litho (By Meta)
+      description: A declarative framework for building efficient UIs on Android.
+      url: https://github.com/meta/litho
+    - title: MaterialDrawer
+      description: Simple take on a material design navigation drawer.
+      url: https://github.com/mikepenz/MaterialDrawer
+    - title: AppIntro
+      description: Library for creating beautiful intro slides for your app.
+      url: https://github.com/AppIntro/AppIntro
+    - title: Lottie
+      description: Library for rendering After Effects animations natively on Android.
+      url: https://github.com/airbnb/lottie-android
+    - title: Compressor
+      description: Lightweight and powerful Android image compression library.
+      url: https://github.com/zetbaitsu/Compressor
+    - title: Material Dots Indicators
+      description: Three Material Dots Indicators styles for View Pagers.
+      url: https://github.com/tommybuonomo/dotsindicator
+    - title: Glide
+      description: An image loading and caching library for Android focused on smooth scrolling, Recommended by Google.
+      url: https://github.com/bumptech/glide
+    - title: Fresco
+      description: An Android library for managing images and the memory they use.
+      url: https://github.com/meta/fresco
+    - title: Coil
+      description: Image loading for Android backed by Kotlin Coroutines.
+      url: https://github.com/coil-kt/coil
+    - title: Landscapist
+      description: Image loading for Jetpack Compose and Kotlin Multiplatform with Coil, Glide and Fresco as backends.
+      url: https://github.com/skydoves/landscapist
+    - title: Media3 (ExoPlayer)
+      description: Jetpack Media3 support libraries for media use cases, including ExoPlayer, an extensible media player for Android.
+      url: https://github.com/androidx/media
+    - title: CameraX
+      description: Jetpack library that makes camera app development easier with consistent API across devices.
+      url: https://developer.android.com/training/camerax
+  - title: JSON
+    links:
+    - title: kotlinx.serialization
+      description: Kotlin multiplatform serialization library with JSON support.
+      url: https://github.com/Kotlin/kotlinx.serialization
+    - title: Gson
+      description: Java library used for serializing and deserializing Java objects from and into JSON.
+      url: https://github.com/google/gson
+    - title: Jackson JSON Processor
+      description: High-performance JSON processor.
+      url: https://github.com/FasterXML/jackson
+    - title: Moshi
+      description: A modern JSON library for Android and Java.
+      url: https://github.com/square/moshi
+  - title: Crash monitoring
+    links:
+    - title: Measure
+      description: Open source tool to monitor crashes, ANRs, and performance of mobile apps. Can be self-hosted.
+      url: https://github.com/measure-sh/measure/
+    - title: Sentry Android
+      description: Open source error tracking with real-time crash reporting. *Commercial (has free tier)*
+      url: https://github.com/getsentry/sentry-java
+    - title: Bugsnag
+      description: Cross platform error monitoring. Free tier. Support for SDK & NDK. Error reports include data on device, release, user, and allows arbitrary data. *Commercial*
+      url: https://www.bugsnag.com/
+    - title: Firebase Crashlytics
+      description: Easy crash reporting solution. *Commercial (has free tier)*
+      url: https://firebase.google.com/products/crashlytics
+  - title: Networking
+    links:
+    - title: Retrofit
+      description: Turns your REST API into a Java interface (continued project).
+      url: https://github.com/lysine-dev/retrofit
+    - title: OkHttp
+      description: An HTTP+SPDY client for Android and Java applications (continued project).
+      url: https://github.com/lysine-dev/okhttp
+    - title: Ktor Client
+      description: Asynchronous HTTP client for Kotlin with multiplatform support.
+      url: https://github.com/ktorio/ktor
+    - title: Apollo Kotlin
+      description: Strongly-typed GraphQL client for Kotlin and Java.
+      url: https://github.com/apollographql/apollo-kotlin
+    - title: Android Volley
+      description: Official Android HTTP library that makes networking for easier and faster.
+      url: https://google.github.io/volley/
+    - title: Fast-Android-Networking
+      description: A Complete Fast Android Networking Library that also support HTTP/2.
+      url: https://github.com/amitshekhariitbhu/Fast-Android-Networking
+    - title: Wire
+      description: Protocol buffers and gRPC for Kotlin, Java and Kotlin Multiplatform.
+      url: https://github.com/square/wire
+  - title: Logger
+    links:
+    - title: timber
+      description: A logger with a small, extensible API which provides utility on top of Android's normal Log class.
+      url: https://github.com/JakeWharton/timber
+    - title: Kermit
+      description: Kotlin Multiplatform logging library with support for multiple platforms.
+      url: https://github.com/touchlab/Kermit
+    - title: logger
+      description: Simple, pretty and powerful logger for Android.
+      url: https://github.com/orhanobut/logger
+    - title: LoggingInterceptor
+      description: An OkHttp interceptor which pretty logs request and response data.
+      url: https://github.com/ihsanbal/LoggingInterceptor
+    - title: Logback Android
+      description: Logback port to Android which provides a highly configurable logging framework for Android apps.
+      url: https://github.com/tony19/logback-android
+  - title: Database
+    links:
+    - title: Room
+      description: Official SQLite object mapping library with compile-time verification of SQL queries.
+      url: https://developer.android.com/training/data-storage/room
+    - title: SQLDelight
+      description: Generates typesafe Kotlin APIs from SQL statements with Kotlin Multiplatform support.
+      url: https://github.com/sqldelight/sqldelight
+    - title: ObjectBox
+      description: Simple but powerful object database, optimized for performance & mobile.
+      url: https://github.com/objectbox/objectbox-java
+    - title: requery
+      description: Compile time ORM and SQL query library for Java & Android.
+      url: https://github.com/requery/requery
+    - title: DBFlow
+      description: Fast and powerful ORM with compile-time annotation processing.
+      url: https://github.com/agrosner/DBFlow
+    - title: DbInspector
+      description: Provides a simple way to view the contents of the in-app database for debugging purposes.
+      url: https://github.com/infinum/android_dbinspector
+    - title: Nitrite Database
+      description: A NoSQL embedded document store for Android with MongoDB like API.
+      url: https://github.com/nitrite/nitrite-java
+  - title: Testing
+    links:
+    - title: Espresso
+      description: Official Android UI testing framework for writing reliable UI tests.
+      url: https://developer.android.com/training/testing/espresso
+    - title: AndroidX Test
+      description: Testing libraries for Android including JUnit rules and Espresso APIs.
+      url: https://github.com/android/android-test
+    - title: Roboletric
+      description: Unit test framework to run tests inside the JVM on your workstation, not in the emulator.
+      url: https://robolectric.org/
+    - title: MockK
+      description: Mocking library for Kotlin with natural syntax and comprehensive DSL.
+      url: https://github.com/mockk/mockk
+    - title: Turbine
+      description: Testing library for Kotlin Flows with simple and expressive assertions.
+      url: https://github.com/cashapp/turbine
+    - title: Kotest
+      description: Flexible and comprehensive testing framework for Kotlin with multiple testing styles.
+      url: https://github.com/kotest/kotest
+    - title: Maestro
+      description: Mobile UI testing framework for end-to-end testing with simple YAML-based syntax.
+      url: https://github.com/mobile-dev-inc/maestro
+    - title: Paparazzi
+      description: Render Android screens as images for snapshot testing without a device or emulator.
+      url: https://github.com/cashapp/paparazzi
+    - title: Roborazzi
+      description: Screenshot testing library for Android using Robolectric.
+      url: https://github.com/takahirom/roborazzi
+    - title: Ghost in the Droid
+      description: Python MCP server for AI agent control of Android and iOS devices via ADB and WebDriverAgent.
+      url: https://github.com/ghost-in-the-droid/android-agent
+    - title: Droidline
+      description: "Automate real Android phones from Python, Node.js, C# or a CLI over Wi-Fi, without ADB or root."
+      url: https://github.com/KnifeLemon/Droidline
+    - title: e2e
+      description: End-to-end testing framework for Android and web apps that combines natural-language agent steps with locator-based assertions.
+      url: https://github.com/e2e-inc/e2e
+  - title: Tracking
+    links:
+    - title: Countly
+      description: Open source mobile & web analytics, push notifications and crash reporting platform, based on Node.js, MongoDB and Linux.
+      url: https://countly.com/
+    - title: Mixpanel
+      description: Analytics platform to analyze the users. *Commercial*
+      url: https://mixpanel.com/
+  - title: Maps
+    links:
+    - title: android-maps-utils
+      description: Utility library for Google Maps Android API with features like marker clustering and heat maps.
+      url: https://github.com/googlemaps/android-maps-utils
+    - title: Maps Compose
+      description: Jetpack Compose components for Google Maps.
+      url: https://github.com/googlemaps/android-maps-compose
+  - title: Utility
+    links:
+    - title: Byte Buddy
+      description: Runtime code generation library with support for Android.
+      url: https://bytebuddy.net
+    - title: LeakCanary
+      description: Catch memory leaks as they occur.
+      url: https://github.com/square/leakcanary
+  - title: Debugging Tools
+    links:
+    - title: Linx
+      description: Show logcat inside the device for debug builds.
+      url: https://github.com/pedrovgs/Lynx
+    - title: Chucker
+      description: An HTTP inspector for Android & OkHTTP (like Charles but on device).
+      url: https://github.com/ChuckerTeam/chucker
+    - title: Android Debug Database
+      description: Powerful library for debugging databases and shared preferences in Android applications.
+      url: https://github.com/amitshekhariitbhu/Android-Debug-Database
+    - title: "Android Debug Bridge - ADB"
+      description: A command-line tool to assist in debugging Android-powered devices.
+      url: https://github.com/mzlogin/awesome-adb/blob/master/README.en.md
+    - title: ADB Enhanced
+      description: A command-line wrapper around ADB for developers, so that, developers don't have to remember esoteric version-dependent commands.
+      url: https://github.com/ashishb/adb-enhanced
+    - title: handsets
+      description: Android control CLI that drives devices over ADB with no APK required.
+      url: https://github.com/elliotgao2/handsets
+    - title: Pidcat
+      description: A colored command-line ADB wrapper that only shows log entries for a specific application package.
+      url: https://github.com/JakeWharton/pidcat
+    - title: scrcpy
+      description: Display and control Android devices connected via USB or TCP/IP.
+      url: https://github.com/Genymobile/scrcpy
+  - title: Wireless
+    links:
+    - title: Kable
+      description: Kotlin Asynchronous Bluetooth Low Energy library for Android and other platforms.
+      url: https://github.com/JuulLabs/kable
+    - title: Nordic Android-BLE-Library
+      description: Android BLE library from Nordic Semiconductor for reliable BLE communication.
+      url: https://github.com/nordicsemi/Android-BLE-Library
+  - title: Chat & Messaging
+    links:
+    - title: Stream Chat
+      description: Comprehensive SDK & Components for real-time chat, powered by [Stream](https://getstream.io/chat/). *Commercial*
+      url: https://getstream.io/chat/sdk/android/tutorial/compose/
+  - title: Date & Time
+    links:
+    - title: kotlinx-datetime
+      description: A multiplatform Kotlin library for working with date and time.
+      url: https://github.com/Kotlin/kotlinx-datetime
+  - title: Payments
+    links:
+    - title: Square In-App Payments for Android
+      description: Integrate Square payments into your mobile app with Digital wallet and stored card support for quick checkout. *Commercial*
+      url: https://developer.squareup.com/docs/in-app-payments-sdk/build-on-android
+  - title: Google Play
+    links:
+    - title: Google Play Billing
+      description: Official library for in-app purchases and subscriptions on Google Play.
+      url: https://developer.android.com/google/play/billing
+    - title: In-App Updates
+      description: Keep your app up to date with flexible and immediate in-app update flows.
+      url: https://developer.android.com/guide/playcore/in-app-updates
+    - title: In-App Review
+      description: Prompt users to submit Play Store ratings and reviews without leaving your app.
+      url: https://developer.android.com/guide/playcore/in-app-review
+  - title: Code Quality
+    links:
+    - title: Detekt
+      description: Static code analysis tool for Kotlin with over 200 built-in rules.
+      url: https://github.com/detekt/detekt
+    - title: ktlint
+      description: Anti-bikeshedding Kotlin linter with built-in formatter.
+      url: https://github.com/ktlint/ktlint
+    - title: Spotless
+      description: Code formatter that supports multiple languages and can enforce consistent formatting in builds.
+      url: https://github.com/diffplug/spotless
+  - title: Other
+    links:
+    - title: AndroidX
+      description: The modern Android development toolkit that replaces the Android Support Library, providing backward-compatible versions of Android framework APIs.
+      url: https://developer.android.com/jetpack/androidx
+    - title: Kotlin Coroutines
+      description: Library for asynchronous programming with coroutines and Flow for reactive streams.
+      url: https://github.com/Kotlin/kotlinx.coroutines
+    - title: WorkManager
+      description: Schedule deferrable and guaranteed background work with a flexible API.
+      url: https://developer.android.com/topic/libraries/architecture/workmanager
+    - title: Paging
+      description: Load and display pages of data from a larger dataset with efficient memory usage.
+      url: https://developer.android.com/topic/libraries/architecture/paging/v3-overview
+    - title: DataStore
+      description: Modern data storage solution using Kotlin coroutines and Flow to replace SharedPreferences.
+      url: https://developer.android.com/topic/libraries/architecture/datastore
+    - title: Arrow
+      description: Functional companion to Kotlin's Standard Library with typed functional programming support.
+      url: https://github.com/arrow-kt/arrow
+    - title: KSP
+      description: Kotlin Symbol Processing API for writing lightweight compiler plugins with better performance than kapt.
+      url: https://github.com/google/ksp
+    - title: Google Play Services
+      description: Library to access Google services, such as account syncing, Google+ (sharing, single sign-on), Google Maps, Location APIs, Google Play Games, Cloud Messaging, Android Device Manager, and others.
+      url: https://developers.google.com/android/guides/overview
+    - title: ML Kit
+      description: Mobile SDK for machine learning tasks like barcode scanning, text recognition, and face detection.
+      url: https://developers.google.com/ml-kit
+    - title: Google Code Scanner
+      description: High-quality barcode scanning without requiring app permissions using Google Play Services.
+      url: https://developers.google.com/ml-kit/vision/barcode-scanning/code-scanner
+    - title: "Guava: Google Core Libraries for Java"
+      description: Collections, caching, primitives support, concurrency libraries, common annotations, string processing, I/O, and so forth.
+      url: https://github.com/google/guava
+    - title: RxJava
+      description: Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.
+      url: https://github.com/ReactiveX/RxJava
+    - title: RxAndroid
+      description: Adds minimum RxJava bindings for easy writing of reactive Android java code.
+      url: https://github.com/ReactiveX/RxAndroid
+    - title: AboutLibraries
+      description: Automatically generates an About this app section, with a list of used libraries.
+      url: https://github.com/mikepenz/AboutLibraries
+    - title: refreshVersions
+      description: A Kotlin dsl to simplify dependencies management.
+      url: https://github.com/Splitties/refreshVersions
+    - title: Licensee
+      description: Gradle plugin which validates the licenses of your dependency graph match what you expect, or it fails your build!
+      url: https://github.com/cashapp/licensee
+- title: Resources
+  links:
+  - title: Programming Community Curated Resources for Learning Android Development
+    description: Android Tutorials & Courses submitted and voted by the programming community.
+    url: https://hackr.io/tutorials/learn-android-development
+  - title: Vogella Tutorials
+    description: Very good tutorials by Lars Vogel.
+    url: https://www.vogella.com/tutorials/android.html
+  - title: Android API Levels
+    description: A quick reference table of Android versions with SDK & API levels, version codes, codenames, cumulative usage, and more.
+    url: https://apilevels.com/
+  - title: Android Hive Tutorials
+    description: Very good tutorials for beginners.
+    url: https://www.androidhive.info
+  - title: Android Weekly
+    description: Newsletter with weekly information about Android.
+    url: https://androidweekly.net
+  - title: Android Asset Studio
+    description: Generator for icons and other assets.
+    url: https://romannurik.github.io/AndroidAssetStudio/
+  - title: Device Art Generator
+    description: Wraps app screenshots in real device artwork.
+    url: https://developer.android.com/distribute/marketing-tools/device-art-generator
+  - title: Pencil Project
+    description: An open source prototyping software.
+    url: https://pencil.evolus.vn/
+  - title: Future Studio
+    description: Extensive Android tutorials on Retrofit, Glide & Gson.
+    url: https://futurestud.io/tutorials/tag/android
+  - title: Android Tips & Tricks
+    description: Cheatsheet about tips and tricks for Android Development.
+    url: https://github.com/nisrulz/android-tips-tricks
+  - title: Google Developers Training
+    description: Google Developers Official Training page has list of various useful learning resources for beginner as well seasoned developer.
+    url: https://developer.android.com/courses/
+  - title: Mindorks
+    description: Become a complete and happy Android developer.
+    url: https://mindorks.com/
+  - title: AndroidVille
+    description: Become a better Android Engineer. A website dedicated to Android Development covering advanced topics such as RxJava, Android Zygote and much more.
+    url: https://ayusch.com/
+  - title: Android Stack Weekly
+    description: A weekly newsletter on new development and updates of Android universe.
+    url: https://canopas.com/tagged/canopas-android-weekly
+  - title: Roadmap.sh Android Roadmap
+    description: Community-created Android developer roadmap.
+    url: https://roadmap.sh/android
+  subcategories:
+  - title: Code examples
+    links:
+    - title: Now in Android
+      description: Official sample app demonstrating modern Android development best practices.
+      url: https://github.com/android/nowinandroid
+    - title: Compose Samples
+      description: Official sample apps showcasing Jetpack Compose UI toolkit.
+      url: https://github.com/android/compose-samples
+    - title: Android Architecture Blueprints
+      description: The Android Architecture Blueprints project demonstrates strategies to help solve or avoid common Android problems.
+      url: https://github.com/android/architecture-samples
+  - title: Podcasts
+    links:
+    - title: Fragmented
+      description: Is the Android developer podcast where Donn Felker and Kaushik Gopal talk about building good software and becoming better Android developers.
+      url: https://fragmentedpodcast.com/
+    - title: Android Developers Backstage
+      description: Is a podcast by and for Android developers. Hosted by developers from the Android engineering team, this show covers topics of interest to Android programmers, with in-depth discussions and interviews with engineers on the Android team at Google.
+      url: https://androidbackstage.blogspot.com/
+    - title: Android Dialogs
+      description: Is a video based podcast, where they have bite-sized conversations with people from the Android community.
+      url: https://www.youtube.com/channel/UCMEmNnHT69aZuaOrE-dF6ug/feed
+    - title: Talking Kotlin
+      description: A Podcast on Kotlin and more.
+      url: https://talkingkotlin.com/
+    - title: Android Authority
+      description: Is a weekly Android podcast hosted by Adam Doud, Joe Hindy, and Jonathan Feist from the Android Authority team.
+      url: https://www.androidauthority.com/podcast/
+  - title: More lists of libraries
+    links:
+    - title: Square libraries
+      description: Multiple high quality libraries by square.
+      url: https://square.github.io/
+    - title: Awesome Android @LibHunt
+      description: Your go-to Android Toolbox.
+      url: https://android.libhunt.com
+    - title: Android Store
+      description: Search Android Libraries, Projects, and Tools.
+      url: https://mindorks.com/android/store
+- title: Development Alternatives
+  description: My personal recommendation is (for now) to use the Android SDK to build a native app. Scala and Kotlin are both options; multidex requirements depend on an app's method-reference count and minimum SDK level, not its language. Cross-platform alternatives can also be useful when they fit a project's requirements.
+  subcategories:
+  - title: Cross-Platform
+    links:
+    - title: Flutter
+      description: Google's mobile app SDK for high-quality native interfaces for Android and iOS in very quick time.
+      url: https://flutter.dev/
+    - title: React Native
+      description: A framework for building native apps with React.
+      url: https://github.com/react/react-native
+    - title: .NET MAUI
+      description: ".NET Multi-platform App UI, the evolution of Xamarin.Forms, for building native cross-platform apps with .NET and C#."
+      url: https://github.com/dotnet/maui
+    - title: NativeScript
+      description: An open-source framework to build native iOS and Android apps with JavaScript from a single code base.
+      url: https://nativescript.org/
+    - title: Ionic Framework
+      description: A framework to build hybrid apps with mobile-optimized HTML, CSS and JS with AngularJS.
+      url: https://ionicframework.com
+    - title: Apache Cordova
+      description: "Cordova based applications are, at the core, applications written with web technology: HTML, CSS and JavaScript."
+      url: https://github.com/apache/cordova-android
+    - title: Capacitor
+      description: Build cross-platform Native Progressive Web Apps for iOS, Android, and the web. Very promising Cordova alternative.
+      url: https://github.com/ionic-team/capacitor
+    - title: Solar2D
+      description: Cross-platform framework for creating 2D games and apps (formerly Corona SDK).
+      url: https://github.com/coronalabs/corona
+    - title: BeeWare
+      description: Write native Android apps in Python using Toga and Briefcase.
+      url: https://github.com/beeware/toga
+    - title: Flet
+      description: Build Flutter apps using Python.
+      url: https://github.com/flet-dev/flet
+    - title: Kivy
+      description: Open source Python framework for Android apps, packaged with Buildozer.
+      url: https://github.com/kivy/kivy
+  - title: Kotlin Multiplatform
+    links:
+    - title: Compose Multiplatform
+      description: Jetpack Compose for iOS, Desktop, and Web built on Kotlin Multiplatform.
+      url: https://github.com/JetBrains/compose-multiplatform
+    - title: KuiklyUI
+      description: Kotlin Multiplatform UI framework supporting Android, iOS, and other platforms.
+      url: https://github.com/Tencent-TDS/KuiklyUI
+    - title: Kotlin coding challenges
+      description: Set of programming challenges thats helps to improve whiteboard coding and problem-solving skills.
+      url: https://github.com/igorwojda/kotlin-coding-challenges
+    - title: Compose Hot Reload
+      description: Hot reload for Compose Multiplatform, by JetBrains.
+      url: https://github.com/JetBrains/compose-hot-reload
+- title: Build & Performance
+  links:
+  - title: R8
+    description: Default code shrinker and optimizer for Android apps.
+    url: https://developer.android.com/topic/performance/app-optimization/enable-app-optimization
+  - title: ProGuard
+    description: Open-source Java bytecode optimizer and shrinker for Android apps.
+    url: https://www.guardsquare.com/proguard
+  - title: ProGuard Playground
+    description: Interactive online tool for visualizing and testing ProGuard and R8 keep rules.
+    url: https://playground.proguard.com/
+  - title: Booster
+    description: An optimization toolkit for Android applications.
+    url: https://github.com/didi/booster

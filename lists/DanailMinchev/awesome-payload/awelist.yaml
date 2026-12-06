@@ -1,0 +1,137 @@
+- title: Official
+  description: Official resources.
+  links:
+  - title: GitHub
+    description: Official GitHub repository of the Payload framework.
+    url: https://github.com/payloadcms/payload
+  - title: Blog
+    description: Official blog. Announcements.
+    url: https://payloadcms.com/blog
+  - title: Payload Guides & Tutorials
+    description: High-quality guides and articles.
+    url: https://payloadcms.com/posts/guides
+  - title: YouTube
+    description: Official YouTube channel with learning materials.
+    url: https://www.youtube.com/@payloadcms
+  - title: Discord
+    description: Official Discord. Community chat and support.
+    url: https://discord.gg/payload
+  - title: X (Twitter)
+    description: Official X account. Payload news and announcements.
+    url: https://twitter.com/payloadcms
+  - title: Reddit
+    description: Discuss and share anything Payload related on Reddit.
+    url: https://www.reddit.com/r/PayloadCMS/
+- title: Education
+  description: Learning resources in various formats.
+  subcategories:
+  - title: YouTube channels
+    links:
+    - title: Aaron Saunders
+      description: Payload videos related to integrations and custom components.
+      url: https://www.youtube.com/@AaronSaundersCI
+    - title: All About Payload
+      description: Tutorials, tips and tricks.
+      url: https://www.youtube.com/@AllAboutPayload
+    - title: Danail Minchev
+      description: Practical Payload tutorials.
+      url: https://www.youtube.com/@DanailMinchev
+    - title: Learn Payload with Colyn
+      description: Payload series.
+      url: https://www.youtube.com/@LearnPayload
+    - title: NLV Codes
+      description: Channel dedicated to Payload, starting with beginner lessons.
+      url: https://www.youtube.com/@nlv_codes
+    - title: Sam Thoyre
+      description: Full courses related to Payload.
+      url: https://www.youtube.com/@SamThoyre
+    - title: Studio Monty
+      description: Custom components for Payload and useful tips.
+      url: https://www.youtube.com/watch?v=MIJRgfRYHSU&list=PLmIBeoKTwgwlVxmmzU3L03v4Iq2mZ_tcR
+  - title: Examples
+    links:
+    - title: Official examples
+      description: Examples from the official repository.
+      url: https://github.com/payloadcms/payload/tree/main/examples
+    - title: Payload website
+      description: This is the repository for Payload's official website. It was built completely in public using Payload itself.
+      url: https://github.com/payloadcms/website
+    - title: DanailMinchev / payload-clerk-example
+      description: Payload and Clerk example.
+      url: https://github.com/DanailMinchev/payload-clerk-example
+    - title: Payload and Clerk example
+      description: Part 1. Role-based access control and custom components.
+      url: https://www.youtube.com/watch?v=7PNGNqqFlu0
+    - title: Payload and Clerk advanced integration
+      description: Part 2. Advanced integration with Clerk webhooks and custom components tested with Playwright.
+      url: https://www.youtube.com/watch?v=egKaeOuddFA
+  - title: Blogs
+    links:
+    - title: Adrian Maj
+      description: Practical guides for Payload.
+      url: https://adrianmaj.com/en/blog
+  - title: Articles
+    links:
+    - title: The Listener Pattern in Payload
+      description: Using React principles to create useful behavior for your Payload admin panel.
+      url: https://thelastcode.substack.com/p/the-listener-pattern-in-payloadcms
+    - title: "Payload: 2FA Implementation"
+      description: Two-factor authentication (2FA) for Payload.
+      url: https://zarif.dev/blogs/payload-cms-2fa-implementation
+    - title: Creating a Color Picker
+      description: How to create a custom color picker for Payload's rich-text editor (Lexical).
+      url: https://medium.com/@mleg1234/creating-a-color-picker-for-payload-cmss-rich-text-editor-lexical-a2ec3528669c
+- title: Components
+  description: Reusable component and block resources for Payload projects.
+  links:
+  - title: Payload Components
+    description: MIT registry and CLI for installing wired Payload CMS blocks into Payload v3 and Next.js projects.
+    url: https://github.com/Ducksss/payload-components
+- title: Templates
+  description: Begin your next project by starting with a pre-made template. These are production-ready, end-to-end solutions.
+  links:
+  - title: Official templates
+    description: Templates from the official repository.
+    url: https://github.com/payloadcms/payload/tree/main/templates
+  - title: ShopNex
+    description: An open-source Shopify alternative built with Payload.
+    url: https://github.com/shopnex-ai/shopnex
+- title: Plugins
+  description: List of interesting community plugins.
+  links:
+  - title: r1tsuu / payload-enchants
+    description: A collection of enhancement packages for Payload.
+    url: https://github.com/r1tsuu/payload-enchants
+  - title: authsmith / payload-auth-plugin
+    description: "This plugin extends the Payload authentication process and implements OAuth- and Passkey-based authentication features."
+    url: https://github.com/authsmith/payload-auth-plugin
+  - title: payload-auth / payload-auth
+    description: A monorepo for integrating Payload with various authentication providers.
+    url: https://github.com/payload-auth/payload-auth
+  - title: CrawlerCode / payload-authjs
+    description: A Payload plugin for Auth.js.
+    url: https://github.com/CrawlerCode/payload-authjs
+  - title: ashbuilds / payload-ai
+    description: The Payload AI Plugin is a powerful extension, integrating advanced AI capabilities to enhance content creation and management.
+    url: https://github.com/ashbuilds/payload-ai
+  - title: elliott-w / imageAspectRatios.ts
+    description: Payload image aspect ratios plugin.
+    url: https://gist.github.com/elliott-w/19676d9373d79ee20b9195601dc45808
+  - title: AdrianMaj / payload-lexical-typography
+    description: Payload plugin for extending lexical typography options (Text color, Font size, Letter spacing, Line height, Font Family etc.)
+    url: https://github.com/AdrianMaj/payload-lexical-typography
+  - title: rilrom / payload-bites
+    description: Collection of various bite-sized Payload v3 plugins including image-search, fullscreen-editor, audit-fields, soft-delete and activity-log.
+    url: https://github.com/rilrom/payload-bites
+  - title: shefing / payload-tools
+    description: Contains a set of powerful plugins designed to enhance your Payload projects (Authorization, Authors Info, Rich-text Comments, Right Panel, Custom Version View, Cross-Collection Config, Field-type Component Override, Color Picker Field, Icon Select, Quick Filter, Reset List View, etc).
+    url: https://github.com/shefing/payload-tools
+  - title: Crayonan / payload-plugin-ai-localization
+    description: Adds an AI-powered "Translate" button to non-primary localized fields in Payload. Automatically translates content from the primary language using OpenAI or other models.
+    url: https://github.com/Crayonan/payload-plugin-ai-localization
+  - title: s1awek / payload-ecommerce-tpay
+    description: "Tpay payment adapter for the official ecommerce plugin: BLIK, bank transfers and cards for shops selling to Polish customers."
+    url: https://github.com/s1awek/payload-ecommerce-tpay
+  - title: relative23 / payload-live-preview
+    description: "Astro-first live preview for Payload: patches the DOM in the admin iframe as you edit, for any SSR or static frontend (Astro, SvelteKit, Nuxt, Next.js, plain HTML)."
+    url: https://github.com/relative23/payload-live-preview

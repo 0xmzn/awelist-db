@@ -1,0 +1,383 @@
+- title: Construct Libraries
+  description: This section includes code libraries in various programming languages which vend constructs that can be used in CDK apps.
+  subcategories:
+  - title: APIs
+    links:
+    - title: cdk-chalice
+      description: AWS CDK construct for AWS Chalice (Python Serverless Microframework for AWS).
+      url: https://github.com/alexpulver/cdk-chalice
+    - title: auto-cdk
+      description: Automatically generate api-gateway/lambda integrations with the filesystem (beta).
+      url: https://github.com/wulfmann/auto-cdk
+    - title: crow-api
+      description: Create a serverless API with routes based on your file structure.
+      url: https://github.com/thomasstep/crow-api
+  - title: Databases
+    links:
+    - title: aws-cdk-dynamodb-seeder
+      description: A simple CDK seeder for DynamoDB.
+      url: https://github.com/elegantdevelopment/aws-cdk-dynamodb-seeder
+    - title: cdk-tweet-sentiment
+      description: Identify sentiments in tweets and log them into an Amazon DynamoDB table.
+      url: https://www.npmjs.com/package/cdk-tweet-sentiment
+    - title: cdk-dynamo-table-viewer
+      description: Exposes the contents of an Amazon DynamoDB table through a public HTML page.
+      url: https://github.com/eladb/cdk-dynamo-table-viewer
+    - title: cdk-postgresql
+      description: AWS CDK Constructs for PostgreSQL.
+      url: https://github.com/botpress/cdk-postgresql
+    - title: cdk-sqlserver-seeder
+      description: CDK construct that executes custom SQL scripts against SQL Server database.
+      url: https://github.com/kolomied/cdk-sqlserver-seeder
+  - title: Static Websites
+    links:
+    - title: cdk-static-website
+      description: CDK component that creates a static website using S3, configures CloudFront (CDN) and maps a custom domain via Route53 (DNS).
+      url: https://github.com/cloudcomponents/cdk-components/blob/master/packages/cdk-static-website
+    - title: ness
+      description: CDK powered CLI tool for deploying static sites to your AWS account.
+      url: https://github.com/nessjs/ness
+  - title: Security
+    links:
+    - title: cdk-passwordless
+      description: Construct for having passwordless authentication using userpool.
+      url: https://github.com/farminf/aws-cdk-passwordless
+    - title: cdk-iam-generator
+      description: Construct to generate IAM Managed Policies and IAM Roles using JSON Configuration.
+      url: https://github.com/srihariph/cdk-iam-generator
+    - title: c3
+      description: Enables compliancy with privacy and security best practices.
+      url: https://github.com/SSHcom/c3
+    - title: cdk-iam-floyd
+      description: IAM policy statement generator with fluent interface.
+      url: https://github.com/udondan/iam-floyd
+    - title: k9-cdk
+      description: Construct to generate secure S3 bucket policies easily.
+      url: https://github.com/k9securityio/k9-cdk
+    - title: cdk-cloudfront-authorization
+      description: CloudFront with Cognito authentication using Lambda@Edge.
+      url: https://github.com/cloudcomponents/cdk-constructs/tree/master/packages/cdk-cloudfront-authorization
+    - title: aws-firewall-factory
+      description: Deploy, update, and stage your WAFs while managing them centrally via FMS.
+      url: https://github.com/globaldatanet/aws-firewall-factory
+  - title: Ops
+    links:
+    - title: cdk-instanceStopRule
+      description: CDK component which creates an instance with a CloudWatch rule to stop it at the end of the day.
+      url: https://github.com/tecracer/cdk-constructs/tree/master/packages/cdk-instanceStopRule
+    - title: cdk-time-bomb
+      description: CDK Construct that implodes your AWS CDK Stack after a set amount of time.
+      url: https://github.com/jmb12686/cdk-time-bomb
+  - title: Queue
+    links:
+    - title: cdk-tweet-queue
+      description: Fills up an SQS queue with tweets from a tweeter search query.
+      url: https://www.npmjs.com/package/cdk-tweet-queue
+    - title: cdk-ses-template-mailer
+      description: Constructs to create AWS SES email templates + microservice to send templated emails with AWS SES.
+      url: https://github.com/mkrn/cdk-ses-template-mailer
+    - title: cdk-sqs-monitored
+      description: SQS Construct with dead letter queue and configured alarms.
+      url: https://github.com/kamilbiela/cdk-sqs-monitored
+  - title: CI/CD
+    links:
+    - title: aws-delivlib
+      description: Synthesizes CI/CD pipelines for multi-language software delivery (used by the CDK itself).
+      url: https://github.com/awslabs/aws-delivlib
+    - title: cdk-blue-green-container-deployment
+      description: Blue/Green container deployment with CodeDeploy.
+      url: https://github.com/cloudcomponents/cdk-constructs/tree/master/packages/cdk-blue-green-container-deployment
+  - title: Monitoring
+    links:
+    - title: cdk-watchful
+      description: Automatic dashboards and alarms for CDK apps.
+      url: https://github.com/eladb/cdk-watchful
+    - title: aws-cdk-billing-alarm
+      description: Construct that sets up email alerts for exceeding an amount on your AWS bill.
+      url: https://github.com/alvyn279/aws-cdk-billing-alarm
+    - title: cdk-monitoring-constructs
+      description: Use high-level APIs to create monitoring for your AWS apps. Generates dashboards automatically.
+      url: https://github.com/cdklabs/cdk-monitoring-constructs
+  - title: Workflows
+    links:
+    - title: cdk-pull-request-check
+      description: CDK component that automatically check pull requests.
+      url: https://github.com/cloudcomponents/cdk-components/blob/master/packages/cdk-pull-request-check
+    - title: cdk-github-webhook
+      description: CDK component that provisions GitHub webhooks.
+      url: https://github.com/cloudcomponents/cdk-components/blob/master/packages/cdk-github-webhook
+    - title: cdk-codepipeline-slack
+      description: "CDK component that provisions a #slack approval workflow."
+      url: https://github.com/cloudcomponents/cdk-components/blob/master/packages/cdk-codepipeline-slack
+    - title: cdk-codecommit-backup
+      description: Backup CodeCommit repositories to S3.
+      url: https://github.com/cloudcomponents/cdk-components/tree/master/packages/cdk-codecommit-backup
+    - title: Alexa Deployment Pipeline
+      description: Construct which creates a CodePipeline to deploy Alexa Skills to Lambda and to the Developer console using AWS SAM and DeployToAlexa action.
+      url: https://github.com/taimos/cdk-constructs/tree/master/lib/alexa
+    - title: cdk-developer-tools-notifications
+      description: "Slack / Microsoft Teams / Email notifications for developer tools: CodeCommit, CodeBuild, CodeDeploy, CodePipeline."
+      url: https://github.com/cloudcomponents/cdk-constructs/tree/master/packages/cdk-developer-tools-notifications
+    - title: aws-pdf-textract-pipeline
+      description: ETL pipeline for crawling PDFs from the Web using Puppeteer and transforming their contents into structured data using AWS Textract and storing the results in DynamoDB.
+      url: https://github.com/aeksco/aws-pdf-textract-pipeline
+  - title: Multi-accounts setup
+    links:
+    - title: aws-bootstrap-kit
+      description: Creates a multi-account set-up with AWS Organization, AWS SSO, DNS, and AWS CodePipeline.
+      url: https://github.com/awslabs/aws-bootstrap-kit
+    - title: cdk-organizations
+      description: CDK constructs that helps to provision AWS Organization, Organizational Units (OU), Accounts and Policies.
+      url: https://github.com/pepperize/cdk-organizations
+- title: High-Level Frameworks
+  links:
+  - title: punchcard
+    description: TypeScript framework to unify infrastructure and runtime code for the CDK, so you can declare constructs and implement runtime logic within the context of one Node.js application.
+    url: https://github.com/punchcard/punchcard
+  - title: aws-cdk-pure
+    description: A toolkit to develop purely functional and high-order cloud components with AWS CDK.
+    url: https://github.com/fogfish/aws-cdk-pure
+  - title: cdk-stepfunctions-patterns
+    description: A set of Step Functions high-level resiliency patterns.
+    url: https://github.com/kolomied/cdk-stepfunctions-patterns
+  - title: Orkestra
+    description: An event-driven alternative to Airflow built on the AWS CDK and Step Functions.
+    url: https://github.com/knowsuchagency/orkestra
+  - title: SST
+    description: An open source framework for building serverless applications with CDK. It features a Live Lambda Development environment, to test and debug Lambda functions locally without having to redeploy them.
+    url: https://github.com/serverless-stack/serverless-stack
+  - title: Datajob
+    description: Build and deploy a serverless data pipeline or machine learning pipeline on AWS with no effort.
+    url: https://github.com/vincentclaes/datajob
+- title: Scaffolding
+  links:
+  - title: ReactJS + Cognito + CDK Starter
+    description: Starter project for ReactJS + Amazon Cognito + Amazon Amplify Framework with AWS CDK support.
+    url: https://github.com/vbudilov/reactjs-cognito-starter
+  - title: cra-template-aws-cdk
+    description: Create React App template using AWS CDK for out of the box, simple provisioning of serverless React apps.
+    url: https://github.com/luisfarzati/rnbw-aws-cdk/tree/master/packages/cra-template-aws-cdk
+  - title: create-cdk-app
+    description: Create CDK apps from templates.
+    url: https://github.com/cdk-tools/create-cdk-app
+  - title: awscdk-jsii-template
+    description: A GitHub template repository to generate a ready environment to build, test and publish your [JSII]((https://github.com/aws/jsii)) construct lib for AWS CDK.
+    url: https://github.com/pahud/awscdk-jsii-template
+- title: Language Support
+  links:
+  - title: AWS-CDK-Kotlin-DSL
+    description: A Wrapper library of [AWS CDK Java](https://mvnrepository.com/artifact/software.amazon.awscdk). CI automatically generates code and deploys it by daily.
+    url: https://github.com/justincase-jp/AWS-CDK-Kotlin-DSL
+  - title: aws-cdk-maven-plugin
+    description: A plugin to define and deploy your AWS CDK applications using Java and Maven.
+    url: https://github.com/LinguaRobot/aws-cdk-maven-plugin
+  - title: aws-lambda-nodejs-webpack
+    description: Alternative Node.js lambda CDK construct, using [webpack](https://webpack.js.org/).
+    url: https://github.com/vvo/aws-lambda-nodejs-webpack
+  - title: aws-lambda-nodejs-esbuild
+    description: Alternative Node.js lambda CDK construct, using [esbuild](https://github.com/evanw/esbuild).
+    url: https://github.com/floydspace/aws-lambda-nodejs-esbuild
+- title: Library Publishing
+  links:
+  - title: GitHub Action
+    description: GitHub Action for AWS CDK.
+    url: https://github.com/marketplace/actions/aws-cdk-action
+  - title: jsii-publish
+    description: A [Docker image](https://hub.docker.com/r/udondan/jsii-publish) and [GitHub action](https://github.com/marketplace/actions/jsii-publish) to build and publish CDK constructs created via [JSII](https://github.com/aws/jsii).
+    url: https://github.com/udondan/jsii-publish
+- title: Tools
+  links:
+  - title: CDK-Dia
+    description: Automatic infrastructure diagrams for AWS CDK.
+    url: https://github.com/pistazie/cdk-dia
+- title: Training Materials and Sample Code
+  links:
+  - title: Official CDK Examples
+    description: A set of example projects for the AWS CDK.
+    url: https://github.com/aws-samples/aws-cdk-examples
+  - title: CDK Serverless Workshop
+    description: A workshop that guides you through the process of creating and deploying CDK application.
+    url: https://cdkworkshop.com/
+  - title: Build an App with AWS Cloud Development Kit course on egghead.io
+    description: ""
+    url: https://egghead.io/courses/build-an-app-with-the-aws-cloud-development-kit?af=6p5abz
+  - title: Infrastructure is Code with the AWS CDK
+    description: Recording of re:Invent 2018 session.
+    url: https://youtu.be/Lh-kVC2r2AU
+  - title: GitHub Changelog Crawler
+    description: A fully fledged CDK app written by Nathan Peck which uses Fargate, API Gateway, Lambda, CloudFront, S3, ElastiCache, and Dynamodb.
+    url: https://github.com/aws-samples/aws-cdk-changelogs-demo
+  - title: ECS with CI/CD
+    description: Demo of deploying ECS application using CDK.
+    url: https://github.com/rix0rrr/cdk-ecs-demo
+  - title: Example templates for aws cdk
+    description: Working TypeScript snippets from several AWS projects.
+    url: https://github.com/tecracer/cdk-templates
+  - title: Lambda packaging asset
+    description: CDK asset which builds lambda function and produces a ZIP file with dependencies.
+    url: https://gitlab.com/josef.stach/aws-cdk-lambda-asset
+  - title: Open CDK Guide
+    description: Open source guide on CDK and best practices.
+    url: https://github.com/kevinslin/open-cdk
+  - title: Colorteller Example
+    description: Great example project using Fargate and Appmesh.
+    url: https://github.com/denmat/colorteller-aws-cdk
+  - title: CDK Patterns
+    description: An opensource collection of serverless architecture patterns built with CDK.
+    url: https://github.com/cdk-patterns/serverless
+  - title: Create a CI/CD pipeline using CodePipeline and CodeBuild
+    description: The [cra-pipeline](https://github.com/sbstjn/cra-pipeline) project on GitHub shows an AWS CodePipeline with AWS CodeBuild to deploy a static React application.
+    url: https://sbstjn.com/deploy-react-cra-with-cdk-codepipeline-and-codebuild.html
+  - title: React SPA with server-side rendering on AWS Lambda
+    description: The [cra-serverless](https://github.com/sbstjn/cra-serverless) project is a serverless architecture to add pre-rendering to a React website created with [create-react-app](https://create-react-app.dev).
+    url: https://sbstjn.com/serverless-create-react-app-server-side-rendering-ssr-lamda.html
+  - title: "Mini Tutorial: Setup AWS Lambda + ACM + API Gateway with AWS Cloud Development Kit"
+    description: Deploy a functional public API that receives an HTML form (e.g. /contact_us.html) POST request and delivers its data to Pushover notification service.
+    url: https://github.com/shaftoe/api-gateway-lambda-cdk-example
+  - title: Example of REST API built with CDK
+    description: Source code that powers REST APIs at https://api.l3x.in/.
+    url: https://github.com/shaftoe/api-l3x-in
+  - title: dilbert-feed
+    description: A serverless application written in Go that allows you to enjoy Dilbert in your RSS feed reader without any ads.
+    url: https://github.com/mlafeldt/dilbert-feed
+  - title: django-postgres-vue-gitlab-ecs
+    description: An example Django + Vue.js web app deployed with CDK using GitLab CI.
+    url: https://gitlab.com/verbose-equals-true/django-postgres-vue-gitlab-ecs
+  - title: nextjs-vercel-aws-cdk-example
+    description: A PostgreSQL (RDS), EventBridge (crons) and SNS (background jobs) example along with a Next.js application.
+    url: https://github.com/vvo/nextjs-vercel-aws-cdk-example
+  - title: Create and Publish CDK Constructs Using projen and jsii
+    description: A step-by-step guide with sample code to create a new CDK construct using [projen](https://github.com/projen/projen) and `jsii` and publish it to npm, Maven Central, PyPi and NuGet.
+    url: https://github.com/seeebiii/projen-test
+- title: Blog Posts & Talks
+  links:
+  - title: Introduction to how and why CDK
+    description: By Leo Lapworth.
+    url: https://www.slideshare.net/ranguard/aws-cdk-introduction-191140240
+  - title: How to Build a CDK Construct Library
+    description: By Philipp Garbe.
+    url: https://garbe.io/blog/2019/03/26/construct-your-own-cdk-construct-library/
+  - title: "CDK All The Things: A Whirlwind Tour"
+    description: By Kevin S Lin.
+    url: https://kevinslin.com/aws/cdk_all_the_things/
+  - title: AWS CDK Developer Preview Announcement
+    description: The first AWS CDK Developer Preview announced on on 27 August 2018.
+    url: https://aws.amazon.com/blogs/developer/aws-cdk-developer-preview/
+  - title: Contributing to the AWS Cloud Development Kit
+    description: By Mike Cowgill from Intuit.
+    url: https://aws.amazon.com/blogs/developer/contributing-to-the-aws-cloud-development-kit/
+  - title: First look into AWS Cloud Development Kit
+    description: By Philipp Garbe.
+    url: https://garbe.io/blog/2018/08/17/first-look-into-cdk/
+  - title: Boost your AWS Infrastructure with the CDK
+    description: SlideShare by Philipp Garbe.
+    url: https://www.slideshare.net/philippgarbe/boost-your-aws-infrastructure-with-cdk
+  - title: Getting started with AWS CDK for Amazon ECS
+    description: By Nathan Peck.
+    url: https://aws.amazon.com/blogs/compute/getting-started-with-the-aws-cloud-development-kit-for-amazon-ecs/
+  - title: "AWS re:Invent 2018, best of show: CDK"
+    description: Aller Media Tech Blog.
+    url: https://medium.com/allermedia-techblog/aws-re-invent-2018-best-of-show-cloud-development-kit-cdk-ad1755561ade
+  - title: AWS Cloud Development Kit introduction with Live Demos
+    description: AWS User Group Finland Meetup January 2019.
+    url: https://youtu.be/IIiIoMGTJec
+  - title: AWS CDK — a glimpse into the future
+    description: By Nordcloud Engineering.
+    url: https://medium.com/nordcloud-engineering/aws-cdk-a-glimpse-into-the-future-90db660f8a89
+  - title: AWS Infrastructure as Code with CDK
+    description: By Ross Rhodes.
+    url: https://medium.com/avmconsulting-blog/aws-infrastructure-as-code-with-cdk-1d6fa013ce7d
+  - title: Callbacks with AWS Step Functions
+    description: By Ross Rhodes.
+    url: https://medium.com/swlh/callbacks-with-aws-step-functions-a3dde1bc7203
+  - title: Using the CDK for CodePipelines Setup
+    description: By Stefan Freitag.
+    url: https://www.stefreitag.de/wp/2019/03/07/using-aws-cdk-for-code-pipeline-setup/
+  - title: Using the CDK for AWS MSK Setup
+    description: By Stefan Freitag.
+    url: https://www.stefreitag.de/wp/2019/08/31/paths-are-made-by-walking-or-how-aws-cdk-and-msk-work-together/
+  - title: "Serverless Dotnet - E01: Intro to AWS CDK"
+    description: By Jake Scott.
+    url: https://youtu.be/c9UXHPX6-Ns
+  - title: GitHub repository
+    description: By Jake Scott.
+    url: https://github.com/jakejscott/aws-cdk-phone-verify-api
+  - title: Infrastructure is Code with the AWS CDK
+    description: AWS Tech Talk Webinar.
+    url: https://youtu.be/ZWCvNFUN-sU
+  - title: tecRacer Amazon AWS Blog
+    description: Several Blog Posts from aws-blog.de by Gernot Glawe.
+    url: https://aws-blog.de/tags/cdk.html
+  - title: Using CDK to build a UDP NLB Logging Service
+    description: By ClouderDex.
+    url: https://youtu.be/dXTEVp0ATzo
+  - title: GitHub Repo
+    description: By ClouderDex.
+    url: https://github.com/ClouderDex/CDK-UDP-NLB-Demo
+  - title: Purely Functional Cloud Components with AWS CDK
+    description: Bu fogfish.
+    url: https://i.am.fog.fish/2019/08/23/purely-functional-cloud-with-aws-cdk.html
+  - title: Using the CDK to probe multiple accounts (sfn/lambda/sqs/sechub)
+    description: Blog post from [fudless.xyz](https://fudless.xyz).
+    url: https://fudless.xyz/aws/seedecay/
+  - title: Scheduled Lambda Functions and CI/CD pipeline with AWS CDK
+    description: By Maarten Thoelen.
+    url: https://medium.com/hatchsoftware/using-the-aws-cdk-to-build-scheduled-lambda-functions-13eb1674586e
+  - title: GitHub Repo
+    description: By Maarten Thoelen.
+    url: https://github.com/HatchSoftware/automatic-aws-db-shutdown-cdk
+  - title: AWS Client VPN with mutual TLS
+    description: By Kirill Merkushev.
+    url: https://lanwen.ru/posts/aws-client-vpn/
+  - title: CDK Step Functions
+    description: By Matt Morgan.
+    url: https://dev.to/elthrasher/exploring-aws-cdk-step-functions-1d1e
+  - title: Loading DynamoDB with Custom Resources
+    description: By Matt Morgan.
+    url: https://dev.to/elthrasher/exploring-aws-cdk-loading-dynamodb-with-custom-resources-jlf
+  - title: Loading DynamoDB with Provider Framework
+    description: By Matt Morgan.
+    url: https://dev.to/elthrasher/exploring-aws-cdk-a-million-a-minute-dynamodb-and-providerframework-e92
+  - title: "German: React SPA und server-side rendering (SSR) mit AWS Lambda und CloudFront"
+    description: By superluminar GmbH.
+    url: https://superluminar.io/2020/02/07/react-spa-und-server-side-rendering-ssr-mit-aws-lambda-cloudfront-und-dem-cdk/
+  - title: Introducing AWS CDK with a real life Lambda and API gateway example
+    description: By Alexander Fortin.
+    url: https://a.l3x.in/2020/02/04/migrating-from-terraform-to-cdk.html
+  - title: CloudWatch Dashboards as Code (the Right Way) Using AWS CDK
+    description: By Simon-Pierre Gingras.
+    url: https://medium.com/poka-techblog/cloudwatch-dashboards-as-code-the-right-way-using-aws-cdk-1453309c5481
+  - title: "Coding the Jamstack missing parts: databases, crons & background jobs"
+    description: By Vincent Voyer.
+    url: https://dev.to/vvo/coding-the-jamstack-missing-parts-databases-crons-background-jobs-1bpj
+  - title: AWS CDK Continuous Integration and Delivery Using Travis CI
+    description: By Thomas Poignant.
+    url: https://medium.com/better-programming/aws-cdk-continuous-integration-and-delivery-using-travis-ci-ee5dd7549434
+  - title: Custom Resources with AWS CDK
+    description: By Roy Ben-Yosef.
+    url: https://medium.com/cyberark-engineering/custom-resources-with-aws-cdk-d9a8fad6b673?source=friends_link&sk=549fcf9d998bbea304bdd8d834aca9e6
+  - title: Recommended AWS CDK project structure for Python applications
+    description: By Alex Pulver.
+    url: https://aws.amazon.com/blogs/developer/recommended-aws-cdk-project-structure-for-python-applications/
+- title: Related Projects
+  links:
+  - title: jsii
+    description: JavaScript interop interface, the technology that CDK uses to create language bindings (currently supports .NET, Java and Python).
+    url: https://github.com/awslabs/jsii
+  - title: cdk8s
+    description: Define Kubernetes native apps and abstractions using object-oriented programming.
+    url: https://github.com/awslabs/cdk8s/
+  - title: cdktf
+    description: Define infrastructure resources using programming constructs and provision them using HashiCorp Terraform.
+    url: https://github.com/hashicorp/terraform-cdk
+  - title: cdktg
+    description: Agile Threat Modeling as Code.
+    url: https://github.com/hupe1980/cdk-threagile
+- title: Tips & Tricks
+  links:
+  - title: Reflect on the CDK Type System
+    description: Explore the CDK's type system.
+    url: https://gist.github.com/eladb/68a009cf9c953b04a637bac5c40afdbc
+  - title: Testing Your Construct Library CodeBuild Configuration Locally
+    description: With the `jsii/superchain:latest` Docker Image.
+    url: https://github.com/aws/aws-codebuild-docker-images/tree/master/local_builds

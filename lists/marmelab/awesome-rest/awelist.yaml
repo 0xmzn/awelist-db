@@ -1,0 +1,605 @@
+- title: Design
+  links:
+  - title: Architectural Styles and the Design of Network-based Software Architectures
+    description: Roy Fielding's dissertation defining REST
+    url: https://roy.gbiv.com/pubs/dissertation/top.htm
+  - title: HTTP API design guide extracted from work on the Heroku Platform API
+    description: ""
+    url: https://github.com/interagent/http-api-design
+  - title: Best Practices for Designing a Pragmatic RESTful API
+    description: ""
+    url: https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
+  - title: How to design a REST API?
+    description: Full guide tackling security, pagination, filtering, versioning, partial answers, CORS, etc.
+    url: https://blog.octo.com/en/design-a-rest-api/
+  - title: Richardson Maturity Model
+    description: Explained by Martin Fowler, originally presented by Leonard Richardson at the [QCon 2008](https://www.crummy.com/writing/speaking/2008-QCon/act3.html).
+    url: https://martinfowler.com/articles/richardsonMaturityModel.html
+  - title: Enterprise Integration Using REST
+    description: Discusses the constraints and flexibility that you have with nonpublic APIs, and lessons learned from doing large scale RESTful integration across multiple teams.
+    url: https://martinfowler.com/articles/enterpriseREST.html
+  - title: HATEOAS
+    description: Clear explanation on what HATEOAS is, and why you should use it.
+    url: https://web.archive.org/web/20201111235328/timelessrepo.com/haters-gonna-hateoas
+  - title: How to GET a cup of coffee
+    description: ""
+    url: https://www.infoq.com/articles/webber-rest-workflow/
+  - title: REST API Tutorial
+    description: RestApiTutorial.com is dedicated to tracking REST API best practices and making resources available to enable quick reference and self education for the development crafts-person.
+    url: https://www.restapitutorial.com/
+  - title: API-Security-Checklist
+    description: Best practices about REST API security
+    url: https://github.com/shieldfy/API-Security-Checklist
+  subcategories:
+  - title: Guidelines
+    links:
+    - title: Adidas REST API Guidelines
+      description: Adidas REST API Guidelines define standards and guidelines for building REST APIs at adidas.
+      url: https://github.com/adidas/api-guidelines/blob/master/rest-api-guidelines/rest.md
+    - title: Atlassian REST API design guidelines version 1
+      description: This document provides guidelines to Atlassian developers who are designing REST APIs for Atlassian applications.
+      url: https://developer.atlassian.com/server/framework/atlassian-sdk/atlassian-rest-api-design-guidelines-version-1/
+    - title: Cisco REST API Guide
+      description: Guidelines for designing REST APIs at Cisco.
+      url: https://github.com/CiscoDevNet/api-design-guide
+    - title: Google Cloud API design guide
+      description: Guidelines Google follows when designing Cloud APIs and other Google APIs (REST APIs and gRPC APIs).
+      url: https://cloud.google.com/apis/design/
+    - title: Haufe API Style Guide
+      description: Guidelines created by Haufe-Lexware CTO team.
+      url: https://github.com/Haufe-Lexware/api-style-guide
+    - title: Microsoft REST API Guidelines
+      description: The Microsoft REST API Guidelines, as a design principle, encourages application developers to have resources accessible to them via a RESTful HTTP interface.
+      url: https://github.com/microsoft/api-guidelines/blob/vNext/graph/GuidelinesGraph.md
+    - title: Restful API Guidelines by Zalando
+      description: "Developing Restful APIs: A Comprehensive Set of Guidelines."
+      url: https://github.com/zalando/restful-api-guidelines
+- title: Standards
+  links:
+  - title: JSON API
+    description: Standard for building APIs in JSON.
+    url: https://jsonapi.org/
+  - title: RAML
+    description: Simple and succinct way to describe RESTful API.
+    url: https://raml.org/
+  - title: JSend
+    description: Simple specification that lays down some rules for how JSON responses from web servers should be formatted.
+    url: https://github.com/omniti-labs/jsend
+  - title: OData
+    description: Open protocol to allow the creation and consumption of queryable and interoperable RESTful APIs. Quite complex.
+    url: https://www.odata.org/
+  - title: HAL
+    description: Simple format that gives a consistent and easy way to hyperlink between resources in your API.
+    url: https://tools.ietf.org/html/draft-kelly-json-hal-06
+  - title: JSON-LD
+    description: Standard for describing Linked Data and hypermedia relations in JSON (W3C).
+    url: https://json-ld.org/
+  - title: Hydra
+    description: Vocabulary for Hypermedia-Driven Web APIs (W3C).
+    url: https://www.hydra-cg.com/
+  - title: Schema.org
+    description: Collection of schemas describing common data models.
+    url: https://schema.org
+  - title: OpenAPI
+    description: Formerly known as the Swagger Specification, OpenAPI specifcation is the world’s most popular description format for defining Restful APIs.
+    url: https://openapis.org/
+- title: Clients
+  subcategories:
+  - title: PHP Clients
+    links:
+    - title: Guzzle
+      description: HTTP client and framework for consuming RESTful web services.
+      url: https://guzzle.readthedocs.org/en/latest/
+    - title: Buzz
+      description: Another lightweight HTTP client.
+      url: https://github.com/kriswallsmith/buzz
+    - title: unirest for PHP
+      description: Simplified, lightweight HTTP client library.
+      url: https://github.com/Mashape/unirest-php
+  - title: JavaScript Clients
+    links:
+    - title: traverson
+      description: A Hypermedia API/HATEOAS Client for Node.js and the Browser
+      url: https://github.com/basti1302/traverson
+    - title: raml-client-generator
+      description: Generates static client libs for js.
+      url: https://github.com/mulesoft/raml-client-generator
+    - title: HyperFetch
+      description: Type-safe TypeScript client for REST APIs with caching, retries, request deduplication, offline queue and React hooks.
+      url: https://github.com/BetterTyped/hyper-fetch
+  - title: Node.js Clients
+    links:
+    - title: restler
+      description: REST client library for node.js.
+      url: https://github.com/danwrong/restler
+    - title: unirest for Node.js
+      description: Simplified, lightweight HTTP client library.
+      url: https://github.com/Mashape/unirest-nodejs
+  - title: Ruby Clients
+    links:
+    - title: RESTClient
+      description: Simple HTTP and REST client for Ruby, inspired by microframework syntax for specifying actions.
+      url: https://github.com/rest-client/rest-client
+    - title: Spyke
+      description: Interact with REST services in an ActiveRecord-like manner.
+      url: https://github.com/balvig/spyke
+    - title: excon
+      description: Usable, fast, simple Ruby HTTP 1.1. It works great as a general HTTP(s) client and is particularly well suited to usage in API clients.
+      url: https://github.com/excon/excon
+    - title: httparty
+      description: Makes HTTP fun again!
+      url: https://github.com/jnunemaker/httparty
+    - title: Net::HTTP
+      description: Net::HTTP provides a rich library which can be used to build HTTP user-agents.
+      url: https://ruby-doc.org/3.2.0/stdlibs/net/Net/HTTP.html
+    - title: raml-ruby-client-generator
+      description: Auto generate API client from a RAML file.
+      url: https://github.com/zlx/raml-ruby-client-generator
+  - title: Go Clients
+    links:
+    - title: gopencils
+      description: Small and simple package to easily consume REST APIs.
+      url: https://github.com/bndr/gopencils
+    - title: resty
+      description: Simple HTTP and REST client for Go inspired by Ruby rest-client.
+      url: https://github.com/go-resty/resty
+  - title: .NET Clients
+    links:
+    - title: RestSharp
+      description: Simple REST and HTTP API client for .NET
+      url: https://github.com/restsharp/RestSharp
+    - title: Refit
+      description: The automatic type-safe REST library for Xamarin and .NET
+      url: https://github.com/reactiveui/refit
+    - title: Flurl
+      description: Fluent, portable, testable REST/HTTP client library
+      url: https://flurl.dev
+    - title: RestEase
+      description: Easy-to-use typesafe REST API client library, which is simple and customisable. Heavily inspired by Refit
+      url: https://github.com/canton7/RestEase
+    - title: Tiny.RestClient
+      description: Simpliest Fluent REST client for .NET.
+      url: https://github.com/jgiacomini/Tiny.RestClient
+    - title: RestLess
+      description: The automatic type-safe-reflectionless REST API client library for .Net Standard.
+      url: https://github.com/letsar/RestLess
+    - title: Apizr
+      description: Refit-based web api client, but resilient (retry, connectivity, cache, auth, log, priority, etc...).
+      url: https://github.com/Respawnsive/Apizr
+  - title: Generators
+    links:
+    - title: openapi-generator
+      description: OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3).
+      url: https://github.com/OpenAPITools/openapi-generator
+- title: Servers
+  subcategories:
+  - title: Directly On Top Of A RMDB
+    links:
+    - title: postgrest
+      description: Serve a fully RESTful API directly from an existing PostgreSQL database.
+      url: https://github.com/begriffs/postgrest
+    - title: MySQL HTTP plugin
+      description: Simple REST-like / CRUD server for any MySQL database.
+      url: http://blog.ulf-wendel.de/2014/mysql-5-7-http-plugin-mysql/
+    - title: pREST
+      description: A fully RESTful API from any existing PostgreSQL database written in Go.
+      url: https://github.com/prest/prest
+  - title: Node.js
+    links:
+    - title: node-restify
+      description: Framework specifically meant for REST API.
+      url: https://github.com/restify/node-restify
+    - title: Sails.js
+      description: Node.js Web framework embedding a command to generate automatically a REST API.
+      url: https://sailsjs.org/
+    - title: mers
+      description: Express service exposing Mongoose finders as RESTful API.
+      url: https://github.com/jspears/mers
+    - title: flatiron/resourceful
+      description: Isomorphic Resource engine for JavaScript.
+      url: https://github.com/flatiron/resourceful
+    - title: loopback
+      description: Powerful Node.js framework for creating APIs and easily connecting to backend data sources.
+      url: https://loopback.io/
+    - title: Feathers
+      description: is a real-time, micro-service web framework that gives you control over your data via RESTful resources, sockets and flexible plug-ins.
+      url: https://feathersjs.com/
+    - title: Expressa
+      description: Express middleware for creating APIs from JSON schemas with a simple admin editor and permissions model.
+      url: https://github.com/thomas4019/expressa
+    - title: rest-hapi
+      description: Generate RESTful API based on mongoose models that supports relational data.
+      url: https://github.com/JKHeadley/rest-hapi
+    - title: Nestjsx/crud
+      description: Generate CRUD controllers and services for RESTful API with NestJS and TypeORM.
+      url: https://github.com/nestjsx/crud
+  - title: PHP
+    links:
+    - title: Microrest
+      description: Micro-web application providing a REST API on top of any relational database.
+      url: https://github.com/marmelab/microrest.php
+    - title: Negotiation
+      description: Content negotiation library.
+      url: https://github.com/willdurand/Negotiation
+    - title: Drest
+      description: Library for exposing Doctrine entities as REST resource endpoints.
+      url: https://github.com/leedavis81/drest
+    - title: Restler
+      description: Lightweight framework to expose PHP methods as RESTful web API.
+      url: https://github.com/Luracast/Restler
+    - title: HAL
+      description: Hypertext Application Language (HAL) builder library.
+      url: https://github.com/blongden/hal
+    - title: Apigility
+      description: API builder built with Zend Framework 2.
+      url: https://github.com/zfcampus/zf-apigility-skeleton
+    - title: phprest
+      description: Specialized REST microframework for PHP.
+      url: https://github.com/phprest/phprest
+    - title: Hateoas
+      description: PHP library to support implementing representations for HATEOAS REST web services.
+      url: https://github.com/willdurand/Hateoas
+    - title: Fusio
+      description: Open source API management platform.
+      url: https://github.com/apioo/fusio
+    subcategories:
+    - title: Symfony2
+      links:
+      - title: "REST APIs with Symfony2: the Right Way"
+        description: Complete guide to build a state-of-the-art REST API with Symfony2 framework.
+        url: https://williamdurand.fr/2012/08/02/rest-apis-with-symfony2-the-right-way/
+      - title: FOSRestBundle
+        description: Bundle handling view, routing, error handling, etc. for your REST API.
+        url: https://github.com/FriendsOfSymfony/FOSRestBundle
+      - title: stanlemon/rest-bundle
+        description: Build a REST API based on Doctrine entities using conventions over configuration.
+        url: https://github.com/stanlemon/rest-bundle
+      - title: BazingaHateoasBundle
+        description: Integrate the [Hateoas](https://github.com/willdurand/Hateoas) library into a Symfony2 application.
+        url: https://github.com/willdurand/BazingaHateoasBundle
+      - title: Symfony REST Edition
+        description: Start with a Symfony2 application with all REST-friendly bundles pre-configured.
+        url: https://github.com/gimler/symfony-rest-edition
+      - title: NgAdminGeneratorBundle
+        description: Boostrap ng-admin configuration based on `stanlemon/rest-bundle`.
+        url: https://github.com/marmelab/NgAdminGeneratorBundle
+      - title: DunglasApiBundle
+        description: Build a REST API which follow Hydra/JSON-LD specification.
+        url: https://github.com/dunglas/DunglasApiBundle
+      - title: API Platform
+        description: Specialize Symfony edition for the creation of hypermedia REST APIs.
+        url: https://github.com/api-platform/api-platform
+      - title: NelmioApiDocBundle
+        description: Generate documentation for your REST API from annotations.
+        url: https://github.com/nelmio/NelmioApiDocBundle
+  - title: PowerShell
+    links:
+    - title: Pode
+      description: Pode is an cross-platform, open-source, community-supported web server and REST API framework for PowerShell developers
+      url: https://github.com/Badgerati/Pode
+  - title: Python
+    links:
+    - title: Django REST framework
+      description: Powerful and flexible toolkit that makes it easy to build Web APIs.
+      url: https://www.django-rest-framework.org/
+    - title: django-tastypie
+      description: Creating delicious APIs for Django apps.
+      url: http://tastypieapi.org/
+    - title: flask-restful
+      description: Extension for Flask that adds support for quickly building REST APIs.
+      url: https://flask-restful.readthedocs.org/
+    - title: flask-restless
+      description: Flask extension for generating ReSTful APIs for database models defined with SQLAlchemy (or Flask-SQLAlchemy).
+      url: https://flask-restless.readthedocs.org/en/latest/
+    - title: sandman
+      description: Automated REST APIs for existing database-driven systems.
+      url: https://github.com/jeffknupp/sandman
+    - title: restless
+      description: Framework agnostic REST framework based on lessons learned from TastyPie.
+      url: https://restless.readthedocs.org/en/latest/
+    - title: Python Eve
+      description: Eve is an open source Python REST API framework designed for human beings. It allows to effortlessly build and deploy highly customizable, fully featured RESTful Web Services.
+      url: https://python-eve.org/
+    - title: Ramses
+      description: Makes RAML files executable by generating production-ready APIs from them at runtime.
+      url: https://ramses.readthedocs.org/en/stable/
+    - title: Flask-Potion
+      description: Flask-Potion is a powerful Flask extension for building RESTful JSON APIs. It also provides several Clients for easier access to the API.
+      url: https://github.com/biosustain/potion
+    - title: apistar
+      description: A smart Web API framework, designed for Python 3.
+      url: https://github.com/encode/apistar
+    - title: Falcon
+      description: Falcon is a bare-metal Python web API framework for building high-performance microservices, app backends, and higher-level frameworks.
+      url: https://github.com/falconry/falcon
+    - title: FastAPI
+      description: FastAPI is a modern, fast (high-performance), web framework for building APIs with Python 3.6+ based on standard Python type hints. With automatic API documentation using Swagger UI and ReDoc, based on OpenAPI and JSON Schema.
+      url: https://github.com/tiangolo/fastapi
+    - title: Zato
+      description: Platform for building server-side integrations, automations and API backends in Python.
+      url: https://github.com/zatosource/zato/
+  - title: Ruby
+    links:
+    - title: Grape
+      description: Opinionated micro-framework for creating REST-like APIs in Ruby.
+      url: https://www.ruby-grape.org
+    - title: Rails
+      description: "RailsGuides: Using Rails for API-only applications."
+      url: https://guides.rubyonrails.org/api_app.html
+  - title: Go
+    links:
+    - title: gocrud
+      description: Go library to simplify creating, updating and deleting arbitrary depth structured data — to make building REST services fast and easy.
+      url: https://github.com/manishrjain/gocrud
+    - title: go-json-rest
+      description: Thin layer on top of `net/http` that helps building RESTful APIs easily.
+      url: https://github.com/ant0ine/go-json-rest
+    - title: sleepy
+      description: RESTful micro-framework written in Go.
+      url: https://github.com/dougblack/sleepy
+    - title: restit
+      description: Go micro framework to help writing RESTful API integration test.
+      url: https://github.com/yookoala/restit
+    - title: go-relax
+      description: Framework of pluggable components to build RESTful API's.
+      url: https://github.com/codehack/go-relax
+    - title: go-rest
+      description: Small and evil REST framework for Go.
+      url: https://github.com/ungerik/go-rest
+    - title: go-restful
+      description: A declarative highly readable framework for building restful API's.
+      url: https://github.com/emicklei/go-restful
+    - title: Resoursea
+      description: REST framework for quickly writing resource based services.
+      url: https://github.com/resoursea/api
+  - title: Java
+    links:
+    - title: RestExpress
+      description: Netty-based, highly performant, lightweight, container-less, plugin-extensible, framework that is ideal for microservice architectures.
+      url: https://github.com/RestExpress/RestExpress
+    - title: Vertx-Web
+      description: Vert.x-Web is a set of building blocks for building web applications with Vert.x, a toolkit for building reactive applications on the JVM.
+      url: https://github.com/vert-x3/vertx-web
+    - title: Dropwizard
+      description: A framework for developing ops-friendly, high-performance, RESTful web services.
+      url: https://github.com/dropwizard/dropwizard
+  - title: Scala
+    links:
+    - title: Chaos
+      description: A lightweight framework for writing REST services in Scala.
+      url: https://github.com/mesosphere/chaos
+  - title: Haskell
+    links:
+    - title: Rest for Haskell
+      description: This package allows you to create REST APIs in Haskell. These APIs can be run in different web frameworks. They can also be used to automatically generate documentation as well as client libraries.
+      url: https://github.com/silkapp/rest
+- title: Testing
+  subcategories:
+  - title: Querying
+    links:
+    - title: httpie
+      description: Command line HTTP client, far more dev-friendly than `curl`.
+      url: https://github.com/jkbrzt/httpie
+    - title: resty
+      description: Little command line REST client that you can use in pipelines (bash or zsh).
+      url: https://github.com/micha/resty
+    - title: jq
+      description: Command line JSON processor, to use in combination with a command-line HTTP client like cURL.
+      url: https://github.com/stedolan/jq
+    - title: HttpMaster
+      description: GUI tool for testing REST APIs and services. Windows OS only.
+      url: https://www.httpmaster.net
+    - title: Http-console
+      description: Command line interface for HTTP that let you *speak HTTP like a local*
+      url: https://github.com/cloudhead/http-console
+    - title: HTTP Prompt
+      description: HTTP Prompt is an interactive command-line HTTP client featuring autocomplete and syntax highlighting, built on HTTPie and prompt_toolkit.
+      url: https://github.com/eliangcs/http-prompt
+    - title: rest-assured
+      description: Java DSL for easy testing of REST services.
+      url: https://github.com/rest-assured/rest-assured
+    - title: Insomnia
+      description: Cross-platform HTTP and GraphQL Client
+      url: https://github.com/getinsomnia/insomnia
+    - title: ExtendsClass
+      description: Make HTTP requests with a simple web-based HTTP client.
+      url: https://extendsclass.com/rest-client-online.html
+    - title: TestMace
+      description: Cross-platform simple but powerful IDE for API automation testing.
+      url: https://testmace.com
+    - title: Milkman
+      description: Extensible cross-platform request/response workbench, not only for http calls.
+      url: https://github.com/warmuuh/milkman
+    - title: Schemathesis
+      description: Property-based testing tool for web applications built with Open API and GraphQL specifications.
+      url: https://github.com/schemathesis/schemathesis
+    - title: Step CI
+      description: Open-source framework for API Quality Assurance, which tests REST, GraphQL and gRPC automated and from Open API spec.
+      url: https://github.com/stepci/stepci
+    - title: RestQA
+      description: A REST API testing Framework based on BDD / Gherkin to manage microservice local testing.
+      url: https://github.com/restqa/restqa
+    - title: Postman
+      description: Cross-platform API development and testing platform.
+      url: https://www.postman.com/
+    - title: SoapUI
+      description: Cross-platform API testing tool for REST and SOAP APIs.
+      url: https://www.soapui.org/
+    - title: RapidAPI
+      description: Full-featured HTTP client for macOS.
+      url: https://paw.cloud/
+  - title: Mocking
+    links:
+    - title: FakeRest
+      description: Redirect fetch() calls to a client-side fake REST API.
+      url: https://github.com/marmelab/FakeRest
+    - title: json-server
+      description: Serve a REST API from fixture files using quick prototyping.
+      url: https://github.com/typicode/json-server
+    - title: RequestBin
+      description: Inspect and debug webhook requests sent by your clients or third-party APIs.
+      url: https://requestbin.com/
+    - title: httpbin
+      description: "HTTP request and response service - a/k/a Swiss Army Knife for HTTP."
+      url: https://httpbin.org
+    - title: MockServer
+      description: Easy mocking of any system you integrate with via HTTP or HTTPS.
+      url: https://www.mock-server.com/
+    - title: Request Baskets
+      description: Service to collect HTTP requests and inspect them via RESTful API or web UI.
+      url: https://github.com/darklynx/request-baskets
+    - title: DuckRails
+      description: Mock quickly & dynamically API endpoints.
+      url: https://github.com/iridakos/duckrails
+    - title: Mockoon
+      description: Easily create mock APIs locally. No remote deployment, no account required, open source.
+      url: https://mockoon.com
+    - title: Mockintosh
+      description: A mock server generator that's capable to generate RESTful APIs and communicate with the message queues to mimick asynchronous tasks.
+      url: https://mockintosh.io/
+    - title: Mockae
+      description: Fake REST API powered by Lua.
+      url: https://mockae.com/
+  - title: Debugging Proxies
+    links:
+    - title: mitmproxy
+      description: Free, open-source interactive HTTPS proxy for debugging API traffic.
+      url: https://mitmproxy.org/
+    - title: Charles
+      description: HTTP proxy/monitor for inspecting API traffic on Windows, Mac, and Linux.
+      url: https://www.charlesproxy.com/
+    - title: Fiddler
+      description: Web debugging proxy tool by Telerik/Progress.
+      url: https://www.telerik.com/fiddler
+  - title: Validating
+    links:
+    - title: JSON Schema
+      description: Declarative language that allows you to annotate and validate JSON documents
+      url: http://json-schema.org/
+  - title: Public REST APIs To Use In Tests
+    links:
+    - title: Public APIs
+      description: The world's largest directory of public APIs.
+      url: https://publicapis.dev/
+    - title: APIs.guru
+      description: Wikipedia for Web APIs, each API has OpenAPI/Swagger description.
+      url: https://APIs.guru
+    - title: JSON Placeholder
+      description: Fake REST API abput posts, users and comments
+      url: https://jsonplaceholder.typicode.com/
+- title: Documentation
+  links:
+  - title: Swagger
+    description: Documentation/querying web interface for REST APIs.
+    url: https://swagger.io/
+  - title: API doc
+    description: Inline Documentation for RESTful web APIs.
+    url: https://apidocjs.com/
+  - title: raml2html
+    description: Generates HTML documentation from a RAML file.
+    url: https://github.com/raml2html/raml2html
+  - title: ReDoc
+    description: OpenAPI/Swagger-powered three-panel documentation.
+    url: https://github.com/Rebilly/ReDoc/
+  - title: Slate
+    description: Beautiful and responsive three-panel API documentation using Middleman.
+    url: https://github.com/lord/slate
+  - title: Optic
+    description: Maintain an accurate API specification without writing OpenAPI/Swagger. Works with any Stack
+    url: https://github.com/opticdev/optic
+  - title: Zudoku
+    description: Create clean, consistent API docs with Zudoku — open source, extensible, and developer-first
+    url: https://zudoku.dev/
+  - title: Sourcey
+    description: Static documentation generator from OpenAPI, MCP, Doxygen, godoc, rustdoc, and Markdown sources.
+    url: https://sourcey.com/docs
+  - title: Stoplight
+    description: Design-first API platform with visual OpenAPI editor, documentation, and mocking.
+    url: https://stoplight.io/
+  - title: Cortex
+    description: Generate interactive API documentation, typed SDKs, and MCP servers from OpenAPI and other API specification formats.
+    url: https://github.com/cortex-docs/cortex
+- title: API Gateway
+  links:
+  - title: Kong
+    description: Scalable, distributed, and plugin oriented API gateway backed by Nginx.
+    url: https://github.com/Kong/kong
+  - title: Tyk API Gateway
+    description: Lightweight API gateway with analytics logging, written in Go.
+    url: https://github.com/TykTechnologies/tyk
+  - title: API Umbrella
+    description: API management platform for exposing web services, with web interface and analytics, written in Lua.
+    url: https://github.com/NREL/api-umbrella
+  - title: WSO2 API Management
+    description: API management tool with lightweight gateway and API lifecycle management, written in Java.
+    url: https://github.com/wso2/product-apim
+  - title: Express Gateway
+    description: Microservices API Gateway built on top of ExpressJS (Node.js).
+    url: https://github.com/ExpressGateway/express-gateway
+  - title: Lura
+    description: Ultra performant API Gateway with middleware. Written in Go.
+    url: https://github.com/luraproject/lura
+  - title: AWS API Gateway
+    description: Fully managed service that helps developers to create, publish, maintain, monitor, and secure APIs at any scale.
+    url: https://aws.amazon.com/api-gateway/
+  - title: Zuplo
+    description: OpenAPI-Powered API & MCP Management platform for Security, Deployment, and Documentation. Add auth, rate-limiting, and monetization to your API or MCP Server in minutes, written in TypeScript & Go.
+    url: https://zuplo.com/
+- title: SaaS Tools
+  links:
+  - title: Nango
+    description: Native integrations framework to consume REST APIs (open-source).
+    url: https://github.com/NangoHQ/nango
+  - title: Runscope
+    description: Automated API Monitoring & Testing.
+    url: https://www.runscope.com/
+  - title: Keploy
+    description: Open-source API testing and data mocking tool that generates test cases and stubs automatically from real traffic, enabling end-to-end API testing and monitoring.
+    url: https://keploy.io
+  - title: Apiary
+    description: Collaborative design, instant API mock, generated documentation, integrated code samples, debugging and automated testing.
+    url: https://apiary.io/
+  - title: Amazon API Gateway
+    description: Amazon API Gateway is a fully managed service that makes it easy for developers to create, publish, maintain, monitor, and secure APIs at any scale.
+    url: https://aws.amazon.com/api-gateway/
+  - title: Apigee
+    description: Apigee is the leading provider of API technology and services for enterprises and developers.
+    url: https://apigee.com
+  - title: 3scale
+    description: Nginx based API gateway to integrate internal and external API services with 3scale's API Management Platform.
+    url: https://www.3scale.net/
+  - title: Assertible
+    description: Continuously test and monitor your APIs after deployments and across environments.
+    url: https://assertible.com
+  - title: Moesif
+    description: API Analytics for Debugging, Monitoring, and Usage Tracking for RESTful and GraphQL.
+    url: https://www.moesif.com
+  - title: Beeceptor
+    description: An HTTP inspecting, mocking and proxing service. Gives named endpoints for creating mock API endpoints and simulate responses.
+    url: https://beeceptor.com/
+  - title: Apitally
+    description: Analytics, request logging and monitoring for REST APIs with a focus on simplicity and data privacy.
+    url: https://apitally.io
+  - title: BlazeMeter
+    description: Continuous testing platform for API performance and load testing at scale.
+    url: https://www.blazemeter.com/
+  - title: Loader.io
+    description: Free cloud-based load testing service for APIs.
+    url: https://loader.io/
+- title: Miscellaneous
+  links:
+  - title: shadcn-admin-kit
+    description: Build internal tools, admin panels, B2B apps, and dashboards on top of any REST API
+    url: https://github.com/marmelab/shadcn-admin-kit
+  - title: react-admin
+    description: Add a ReactJS admin GUI to any RESTful API.
+    url: https://github.com/marmelab/react-admin
+  - title: ng-admin
+    description: Add an AngularJS admin GUI to any RESTful API.
+    url: https://github.com/marmelab/ng-admin
+  - title: swagger-codegen
+    description: Auto generation of client libraries or server stubs given an OpenAPI specification (formerly known as the Swagger Specification).
+    url: https://github.com/swagger-api/swagger-codegen
+  - title: Linx
+    description: Low-code API platform. Build, debug and host REST APIs
+    url: https://linx.software

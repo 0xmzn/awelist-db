@@ -1,0 +1,333 @@
+- title: Official resources
+  links:
+  - title: Website
+    description: Official Prometheus project website.
+    url: https://prometheus.io/
+  - title: GitHub repository
+    description: Prometheus' source code, issues discussion and collaboration.
+    url: https://github.com/prometheus/prometheus
+  - title: Documentation
+    description: Official Prometheus documentation.
+    url: https://prometheus.io/docs/introduction/overview/
+  - title: Blog
+    description: Official Prometheus blog.
+    url: https://prometheus.io/blog/
+  - title: Official Prometheus demo
+    description: Official Prometheus demo site managed by Cloud Alchemy Ansible roles updating daily using configuration from [Prometheus repository](https://github.com/prometheus/demo-site).
+    url: https://demo.do.prometheus.io
+- title: Tutorials
+  links:
+  - title: Kubernetes monitoring with Prometheus, the ultimate guide
+    description: Kubernetes monitoring with Prometheus, the ultimate guide by Mateo Burillo.
+    url: https://sysdig.com/blog/kubernetes-monitoring-prometheus/
+  - title: How To Install Prometheus using Docker on CentOS 7
+    description: Walkthrough on how to install Prometheus on CentOS 7.
+    url: https://www.digitalocean.com/community/tutorials/how-to-install-prometheus-using-docker-on-centos-7
+  - title: How to Use Prometheus to Monitor Your CentOS 7 Server
+    description: Walkthrough on how to monitor a CentOS 7 server using Prometheus.
+    url: https://www.digitalocean.com/community/tutorials/how-to-use-prometheus-to-monitor-your-centos-7-server
+  - title: How To Add a Prometheus Dashboard to Grafana
+    description: Walkthrough on how to add a Prometheus dashboard to Grafana.
+    url: https://www.digitalocean.com/community/tutorials/how-to-add-a-prometheus-dashboard-to-grafana
+  - title: Instructions and example code for a Prometheus workshop
+    description: Instructions and example code for a Prometheus workshop by Julius Volz.
+    url: https://github.com/juliusv/prometheus_workshop
+  - title: Checking if SSH is responding with Prometheus
+    description: Walkthrough on how to use the Blackbox Exporter to check if SSH is responding by Brian Brazil.
+    url: https://www.robustperception.io/checking-if-ssh-is-responding-with-prometheus/
+  - title: Monitor your GitHub Repos with Docker and Prometheus
+    description: Monitor your GitHub Repos with Docker and Prometheus.
+    url: https://www.brianchristner.io/monitor-your-github-repos-with-docker/
+  - title: Docker daemon metrics in Prometheus
+    description: Docker daemon metrics in Prometheus by Luc Juggery.
+    url: https://medium.com/lucjuggery/docker-daemon-metrics-in-prometheus-7c359c7ff550
+  - title: Prometheus Monitoring Tutorial (10 minutes)
+    description: Simple tutorial to create a Prometheus monitoring stack with Grafana, AlertManager, and PagerTree by Austin Miller.
+    url: https://pagertree.com/blog/prometheus-monitoring-tutorial
+  - title: Prometheus-Basics
+    description: Beginner friendly introduction to Prometheus by [yolossn](https://github.com/yolossn).
+    url: https://github.com/yolossn/Prometheus-Basics
+  - title: Setting up Prometheus Monitoring On a Kubernetes Cluster
+    description: Setting up Prometheus Monitoring On a Kubernetes Cluster by James Walker.
+    url: https://spacelift.io/blog/prometheus-kubernetes
+- title: Books
+  links:
+  - title: Monitoring with Prometheus
+    description: Monitoring with Prometheus by James Turnbull.
+    url: https://www.prometheusbook.com/
+  - title: "Prometheus: Up & Running"
+    description: "Prometheus: Up & Running by Brian Brazil."
+    url: http://shop.oreilly.com/product/0636920147343.do
+  - title: Hands-On Infrastructure Monitoring with Prometheus
+    description: Hands-On Infrastructure Monitoring with Prometheus by Joel Bastos & Pedro Araújo, reviewed by Brian Brazil.
+    url: https://www.prombook.info/
+- title: Videos
+  links:
+  - title: PromCon Online 2020
+    description: "PromCon Online - July 14-16, 2020."
+    url: https://www.youtube.com/playlist?list=PLoz-W_CUquUm0r6nxziK9B9LnmNntzctE
+  - title: PromCon 2019
+    description: "PromCon Munich - November 7-8, 2019, PromCon EU 2019."
+    url: https://www.youtube.com/playlist?list=PLoz-W_CUquUmIYKS97RBghcWumZIX2kvv
+  - title: An Introduction to Systems & Service Monitoring with Prometheus
+    description: "GOTO 2019: An Introduction to Systems & Service Monitoring with Prometheus - Julius Volz."
+    url: https://www.youtube.com/watch?v=5O1djJ13gRU
+  - title: "Explain it Like I'm Five - What I Learned Teaching Observability to My Kids"
+    description: "Monitorama PDX, 2019 - Dave Cadwallader."
+    url: https://vimeo.com/341142428
+  - title: Prometheus Deep Dive
+    description: "KubeCon - 2017 - GitLab: Prometheus Deep Dive - Ben Kochie."
+    url: https://www.youtube.com/watch?v=Me-kZi4xkEs
+  - title: PromCon 2018
+    description: "PromCon Munich - August 9-10, 2018 - talk recordings from PromCon 2018 in Munich."
+    url: https://www.youtube.com/playlist?list=PLoz-W_CUquUlml1wBtQVBKErwoszt5B0h
+  - title: Prometheus Monitoring for Java Web Applications w o Modifying Source Code
+    description: "Devoxx Belgium - November 7, 2017 - Fabian Stäber."
+    url: https://www.youtube.com/watch?v=BjyI93c8ltA
+  - title: PromCon 2017
+    description: "PromCon Munich - August 17-18, 2017 - talk recordings from PromCon 2017 in Berlin."
+    url: "https://www.youtube.com/playlist\\?list\\=PLoz-W_CUquUlnvoEBbqChb7A0ZEZsWSXt"
+  - title: Best Practices and Beastly Pitfalls
+    description: "PromCon 2017: Best Practices and Beastly Pitfalls - Julius Volz."
+    url: https://www.youtube.com/watch?v=_MNYuTNfTb4
+  - title: Counting with Prometheus
+    description: "Cloud Native Con - 2017 - Counting with Prometheus - Brian Brazil, Robust Perception."
+    url: https://www.youtube.com/watch?v=67Ulrq6DxwA
+  - title: Understanding and Extending Prometheus AlertManager
+    description: "Cloud Native Con - 2017 - Understanding and Extending Prometheus AlertManager - Lee Calcote, SolarWinds."
+    url: https://www.youtube.com/watch?v=jpb6fLQOgn4
+  - title: Infrastructure and application monitoring using Prometheus
+    description: "Devoxx - May 17, 2017 at Devoxx UK - Marco Pas."
+    url: https://www.youtube.com/watch?v=5GYe_-qqP30
+  - title: Prometheus Monitoring for Java Developers
+    description: "Devoxx Belgium - November 8, 2016 - Fabian Stäber."
+    url: https://www.youtube.com/watch?v=jb9j_IYv4cU
+  - title: "Prometheus: Design and Philosophy - why it is the way it is"
+    description: "Docker - October 14, 2016 - Julius Volz."
+    url: https://www.youtube.com/watch?v=QgJbxCWRZ1s
+  - title: PromCon 2016
+    description: "PromCon Berlin - August 25-26, 2016 - talk recordings from PromCon 2016 in Berlin."
+    url: https://www.youtube.com/playlist?list=PLoz-W_CUquUlCq-Q0hy53TolAhaED9vmU
+  - title: "Prometheus: A Next Generation Monitoring System"
+    description: "FOSDEM 2016 - January 31, 2016 - Brian Brazil."
+    url: https://www.youtube.com/watch?v=cwRmXqXKGtk
+  - title: The Prometheus Time Series Database
+    description: "PromCon 2016: The Prometheus Time Series Database - Björn Rabenstein."
+    url: https://www.youtube.com/watch?v=HbnGSNEjhUc
+  - title: "PromCon 2016: So You Want to Write an Exporter"
+    description: "PromCon 2016 - So You Want to Write an Exporter - Brian Brazil."
+    url: https://www.youtube.com/watch?v=KXq5ibSj2qA
+- title: Podcasts and interviews
+  links:
+  - title: Prometheus on FLOSS Weekly 357
+    description: Julius Volz on the FLOSS Weekly TWiT.tv show.
+    url: https://twit.tv/shows/floss-weekly/episodes/357
+  - title: Prometheus and Service Monitoring
+    description: Julius Volz on the Changelog podcast.
+    url: https://changelog.com/podcast/168
+  - title: Prometheus Monitoring with Brian Brazil
+    description: Brian Brazil on the Software Engineering Daily podcast.
+    url: https://softwareengineeringdaily.com/2016/08/10/prometheus-monitoring-with-brian-brazil/
+- title: Presentations
+  links:
+  - title: Prometheus Overview
+    description: The Promethean ideal of monitoring by Brian Brazil.
+    url: http://www.slideshare.net/brianbrazil/prometheus-overview
+  - title: System Monitoring with Prometheus
+    description: Brian Brazil at Devops Ireland Meetup, Dublin.
+    url: http://www.slideshare.net/brianbrazil/devops-ireland-systems-monitoring-with-prometheus
+  - title: OMG! Prometheus
+    description: Benjamin Staffin, Fitbit Site Operations, explains the case for Prometheus to his team.
+    url: https://www.dropbox.com/s/0l7kxhjqjbabtb0/prometheus%20site-ops%20preso.pdf?dl=0
+  - title: Deploying Prometheus
+    description: Filippo Giunchedi, WikiMedia Foundation at FOSDEM 2017.
+    url: https://fosdem.org/2017/schedule/event/deploying_prometheus_at_wikimedia_foundation/attachments/slides/1773/export/events/attachments/deploying_prometheus_at_wikimedia_foundation/slides/1773/Prometheus_at_WMF_Fosdem_2017.pdf
+- title: Blog posts and opinions
+  links:
+  - title: "Prometheus: Monitoring at SoundCloud"
+    description: Overview of Prometheus and first hand experience from Soundcloud.
+    url: https://developers.soundcloud.com/blog/prometheus-monitoring-at-soundcloud
+  - title: Monitor Docker Containers with Prometheus
+    description: Using Prometheus to monitor Docker containers.
+    url: http://5pi.de/2015/01/26/monitor-docker-containers-with-prometheus/
+  - title: "Prometheus and Kubernetes: A Perfect Match"
+    description: Part 1 of 3 in the series _Prometheus and Kubernetes_.
+    url: https://www.weave.works/prometheus-kubernetes-perfect-match/
+  - title: "Prometheus and Kubernetes: Deploying"
+    description: Part 2 of 3 in the series _Prometheus and Kubernetes_.
+    url: https://www.weave.works/prometheus-kubernetes-deploying/
+  - title: "Prometheus and Kubernetes: Monitoring Your Applications"
+    description: Part 3 in the series _Prometheus and Kubernetes_.
+    url: https://www.weave.works/prometheus-and-kubernetes-monitoring-your-applications/
+  - title: Robust Perception
+    description: Multiple blog posts about Prometheus by Brian Bazil.
+    url: https://www.robustperception.io/tag/prometheus/
+  - title: Initial experiences with the Prometheus monitoring system
+    description: Initial experiences with the Prometheus by Grig Gheorghiu.
+    url: "https://medium.com/@griggheo/initial-experiences-with-the-prometheus-monitoring-system-167054ac439c#.q565suk4h"
+  - title: Monitor your applications with Prometheus
+    description: Monitor your applications with Prometheus by Alex Ellis.
+    url: http://blog.alexellis.io/prometheus-monitoring/
+  - title: Practical Services Monitoring with Prometheus and Docker
+    description: Practical services monitoring with Prometheus and Docker by Simon KP.
+    url: https://web.archive.org/web/20221206045124/https://airtame.engineering/practical-services-monitoring-with-prometheus-and-docker-30abd3cf9603?gi=b81b1156b4d9
+  - title: "Prometheus Blog Series (Part 1): Metrics and Labels"
+    description: Part 1 in the series _Prometheus Blog Series_ by Pierre Vincent.
+    url: https://pierrevincent.github.io/2017/12/prometheus-blog-series-part-1-metrics-and-labels/
+  - title: "Prometheus Blog Series (Part 2): Metric types"
+    description: Part 2 in the series _Prometheus Blog Series_ by Pierre Vincent.
+    url: https://pierrevincent.github.io/2017/12/prometheus-blog-series-part-2-metric-types/
+  - title: "Prometheus Blog Series (Part 3): Exposing and collecting metrics"
+    description: Part 3 in the series _Prometheus Blog Series_ by Pierre Vincent.
+    url: https://pierrevincent.github.io/2017/12/prometheus-blog-series-part-3-exposing-and-collecting-metrics/
+  - title: "Prometheus Blog Series (Part 4): Instrumenting code in Go and Java"
+    description: Part 4 in the series _Prometheus Blog Series_ by Pierre Vincent.
+    url: https://pierrevincent.github.io/2017/12/prometheus-blog-series-part-4-instrumenting-code-in-go-and-java/
+  - title: Horizontal Pod Autoscaling in Kubernetes with Prometheus
+    description: Horizontal Pod Autoscaling in Kubernetes with Prometheus by Louise.
+    url: https://livewyer.io/blog/2019/05/28/horizontal-pod-autoscaling/
+  - title: PromQL tutorial for beginners
+    description: PromQL tutorial for beginners by Aliaksandr Valialkin.
+    url: https://medium.com/@valyala/promql-tutorial-for-beginners-9ab455142085
+  - title: "Prometheus storage: technical terms explained"
+    description: "Prometheus storage: technical terms for humans by Aliaksandr Valialkin."
+    url: https://medium.com/@valyala/prometheus-storage-technical-terms-for-humans-4ab4de6c3d48
+  - title: Alerting issues with Alertmanager
+    description: Addressing alert flapping and duplicates in Alertmanager by [Ali Sattari](https://github.com/ali-sattari).
+    url: https://ali.sattari.me/posts/2020/alerting-issues-with-alertmanager/
+  - title: Contributing to Prometheus
+    description: Contributing to Prometheus by Atibhi Agrawal.
+    url: https://atibhiagrawal.medium.com/contributing-to-prometheus-2bf35bd28256
+  - title: Simple Prometheus queries for metrics inspection
+    description: Overview of PromQL queries that help to identify high cardinality metrics by Michal Kazmierczak.
+    url: https://mkaz.me/blog/2023/simple-prometheus-queries-for-metrics-inspection/
+  - title: Learn Prometheus
+    description: A crash course of Prometheus by PagerTree LLC.
+    url: https://pagertree.com/learn/prometheus
+- title: Deployment tools
+  links:
+  - title: Ansitheus
+    description: Ansible playbook to containerize, configure and deploy Prometheus ecosystem _by ntk148v_.
+    url: https://github.com/ntk148v/ansitheus
+  - title: Cloud Alchemy Ansible roles
+    description: Ansible roles to manage Prometheus, Alertmanager, Grafana, and common Prometheus exporters.
+    url: https://github.com/cloudalchemy
+  - title: Ansible-prometheus
+    description: "Ansible playbook for installing Prometheus monitoring system, exporters such as: node, snmp, blackbox, thus alert manager and push gateway _by Ernestas Poskus_."
+    url: https://github.com/ernestas-poskus/ansible-prometheus
+  - title: Click-to-deploy Prometheus
+    description: Source for Google Click to Deploy Prometheus solutions listed on Google Cloud Marketplace _by GoogleCloudPlatform_.
+    url: https://github.com/GoogleCloudPlatform/click-to-deploy/tree/master/k8s/prometheus
+  - title: Prometheus Operator
+    description: Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes _by CoreOS_.
+    url: https://github.com/coreos/prometheus-operator
+- title: Dashboards
+  links:
+  - title: Grafana
+    description: Grafana is an open-source metric analytics & visualization suite _tutorial by Prometheus_.
+    url: https://prometheus.io/docs/visualization/grafana/
+  - title: Prometheus Monitoring with Grafana
+    description: Prometheus Monitoring with Grafana _tutorial by logz.io_.
+    url: http://logz.io/blog/prometheus-monitoring/
+- title: Exporters
+  description: The lists below contain all the official Prometheus exporters that are maintained by the [Prometheus GitHub organization](https://github.com/prometheus). For a complete list of exporters including any non-official exporters see [prometheus.io](https://prometheus.io/docs/instrumenting/exporters/) or [exporterhub.io](https://exporterhub.io) for a curated list of Prometheus exporters.
+  subcategories:
+  - title: Databases
+    links:
+    - title: Consul exporter
+      description: The exporter for Consul metrics.
+      url: https://github.com/prometheus/consul_exporter
+    - title: Memcached exporter
+      description: The Memcached exporter periodically scrapes Memcached stats.
+      url: https://github.com/prometheus/memcached_exporter
+    - title: MySQL server exporter
+      description: The MySQL server exporter periodically scrapes MySQL stats.
+      url: https://github.com/prometheus/mysqld_exporter
+  - title: Hardware related
+    links:
+    - title: Node/system metrics exporter
+      description: The Node exporter periodically scrapes system stats.
+      url: https://github.com/prometheus/node_exporter
+  - title: HTTP
+    links:
+    - title: HAProxy exporter
+      description: The HAProxy exporter periodically scrapes HAProxy stats.
+      url: https://github.com/prometheus/haproxy_exporter
+  - title: Other monitoring systems
+    links:
+    - title: AWS CloudWatch exporter
+      description: The exporter for Amazon AWS CloudWatch metrics.
+      url: https://github.com/prometheus/cloudwatch_exporter
+    - title: Collectd exporter
+      description: The exporter for Collectd metrics.
+      url: https://github.com/prometheus/collectd_exporter
+    - title: Graphite exporter
+      description: The exporter for Graphite metrics.
+      url: https://github.com/prometheus/graphite_exporter
+    - title: InfluxDB
+      description: The exporter for InfluxDB metrics.
+      url: https://github.com/prometheus/influxdb_exporter
+    - title: JMX exporter
+      description: The exporter for JMX metrics.
+      url: https://github.com/prometheus/jmx_exporter
+    - title: SNMP exporter
+      description: The exporter for SNMP metrics.
+      url: https://github.com/prometheus/snmp_exporter
+    - title: StatsD exporter
+      description: The exporter for StatsD metrics.
+      url: https://github.com/prometheus/statsd_exporter
+  - title: Miscellaneous
+    links:
+    - title: Blackbox
+      description: The Blackbox exporter allows blackbox probing of endpoints over HTTP, HTTPS, DNS, TCP and ICMP.
+      url: https://github.com/prometheus/blackbox_exporter
+- title: Alertmanager
+  links:
+  - title: Monitoring mixins
+    description: Community managed bundles of alerts, recording rules, and Grafana dashboards.
+    url: https://monitoring.mixins.dev
+  - title: Awesome Prometheus Alerting Rules
+    description: Awesome List of Prometheus alerting rules.
+    url: https://github.com/samber/awesome-prometheus-alerts
+  - title: Karma
+    description: Alert dashboard for Prometheus Alertmanager.
+    url: https://github.com/prymitive/karma
+- title: Proxies
+  links:
+  - title: Multi-prometheus proxy
+    description: Forwards incoming requests to one of a set of multiple Prometheus instances deployed as HA duplicates of each other using a selector strategy.
+    url: https://github.com/matt-deboer/mpp
+  - title: Promxy
+    description: Deduplicates data from Prometheus HA pairs.
+    url: https://github.com/jacksontj/promxy
+  - title: Trickster
+    description: HTTP reverse proxy/cache for HTTP applications and a dashboard query accelerator for time series databases.
+    url: https://github.com/tricksterproxy/trickster
+  - title: exporter_proxy
+    description: A tiny, simple pure-python reverse-proxy for Prometheus exporters, with TLS support.
+    url: https://github.com/mrichar1/exporter_proxy
+  - title: PromQL Guard
+    description: Provides a thin proxy on top of Prometheus, that allows PromQL queries to be inspected and re-written, so that a tenant can only see allowed data, even when using a shared Prometheus server.
+    url: https://github.com/kfdm/promql-guard
+- title: High Availability
+  links:
+  - title: Cortex
+    description: Horizontally scalable, highly available, multi-tenant, long-term Prometheus.
+    url: https://github.com/cortexproject/cortex
+  - title: Thanos
+    description: Highly available Prometheus setup with long term storage capabilities.
+    url: https://github.com/thanos-io/thanos
+  - title: M3DB
+    description: Scalable long-term remote storage for Prometheus.
+    url: https://github.com/m3db/m3
+  - title: VictoriaMetrics
+    description: Cost-effective easy to operate remote storage for Prometheus.
+    url: https://github.com/VictoriaMetrics/VictoriaMetrics
+- title: Uncategorized
+  links:
+  - title: Prometheus Monitoring subreddit
+    description: Subreddit collecting all Prometheus-related resources on the internet.
+    url: https://www.reddit.com/r/PrometheusMonitoring/
+  - title: PromCon
+    description: The Prometheus conference.
+    url: https://promcon.io/

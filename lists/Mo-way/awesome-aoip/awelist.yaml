@@ -1,0 +1,98 @@
+- title: Tools
+  links:
+  - title: Network Audio Controller
+    description: Reverse engineered Dante Controller. Supports Web GUI and command line.
+    url: https://github.com/chris-ritsen/network-audio-controller
+  - title: Pipewire AES67
+    description: Show AES67 streams as native audio devices on Linux.
+    url: https://gitlab.freedesktop.org/pipewire/pipewire/-/wikis/AES67
+  - title: Merging ALSA RAVENNA/AES67 Driver
+    description: Open source driver that doesn't accept contributions.
+    url: https://bitbucket.org/MergingTechnologies/ravenna-alsa-lkm/src/master/
+  - title: AES67 Linux Daemon
+    description: Fork of Merging's driver with an open source web server.
+    url: https://github.com/bondagit/aes67-linux-daemon
+  - title: AES67 Monitor
+    description: Cross platform AES67 monitoring app.
+    url: https://github.com/philhartung/aes67-monitor
+  - title: JackTrip
+    description: An open source tool for transmitting real-time audio over LAN and WAN.
+    url: https://jacktrip.github.io/jacktrip/
+  - title: LinuxPTP
+    description: PTP IEEE 1588 for Linux. Provides various tools, e.g. `ptp4l` and `phc2sys`.
+    url: https://linuxptp.sourceforge.net/
+  - title: PAM
+    description: FOSS AES67 capable audio monitor.
+    url: https://github.com/martim01/pam
+  - title: Snapcast
+    description: FOSS project for a Sonos-like multiroom solution, using a custom TCP-based protocol.
+    url: https://github.com/badaix/snapcast/tree/develop
+  - title: Ravennakit SDK
+    description: Provides a cross-platform C++ SDK for professional networked audio using AES67, RAVENNA, and ST2110-30.
+    url: https://github.com/soundondigital/ravennakit
+  - title: Inferno
+    description: Open source implementation of Dante AoIP in Rust ([GitHub mirror](https://github.com/teodly/inferno/)).
+    url: https://gitlab.com/lumifaza/inferno
+  - title: ROC-streaming
+    description: A tool for streaming audio over IP networks using UDP or RTP, specialized for real-time streaming. You write the stream to one end and read it from another end. Roc handles all the complexities.
+    url: https://roc-streaming.org/
+  subcategories:
+  - title: Closed Source
+    links:
+    - title: Aneman
+      description: "**A**udio **NE**twork **MAN**ager, the Ravenna equivalent for Dante controller."
+      url: https://www.merging.com/aneman/
+    - title: PTP Track Hound
+      description: PTP network traffic analysis tool (cross-platform, basic free version available).
+      url: https://www.ptptrackhound.com/
+- title: Organizations
+  links:
+  - title: IPMX
+    description: A proposed set of open standards and specifications for control, copy protection, connection management and security.
+    url: https://ipmx.io/about/
+  - title: Audinate
+    description: Its proprietary Dante technology is the most popular AoIP solution by far.
+    url: https://audinate.com
+  - title: Ravenna
+    description: Second most popular AoIP solution, which is more open than Dante.
+    url: https://www.ravenna-network.com/
+- title: Education
+  links:
+  - title: Networked Audio Products
+    description: "A census of AoIP products, conducted every year (current: [2025](https://rhconsulting.uk/blog/networked-audio-products-2025/))."
+    url: https://rhconsulting.uk/blog/
+  - title: Dante Certification
+    description: Understanding Dante helps to understand AoIP. The training requires an account. I recommend lv 1 and lv 2.
+    url: https://www.getdante.com/resources/training/dante-certification-program/
+  - title: Ravenna Resources
+    description: Webinars and slides by Andreas Hildebrand about Ravenna, AES67, SMPTE 2110, PTP and IPMX.
+    url: https://www.ravenna-network.com/resources/
+  - title: Connecting Dante with AES67
+    description: Setting up AES67 to and from a Dante devices. This guide by Yamaha contains intricacies missing in Audinate docs.
+    url: https://download.yamaha.com/files/tcm:39-868466/
+- title: Standards
+  links:
+  - title: AES67
+    description: ", public [draft](https://aes2.org/standards-blog/call-for-comment-on-draft-revised-aes67-xxxx-high-performance-streaming-audio-over-ip-interoperability/) - The open standard for Audio over IP."
+    url: https://www.aes.org/publications/standards/search.cfm?docID=96
+  - title: NMOS
+    description: REST APIs for controlling network media devices.
+    url: https://github.com/AMWA-TV/nmos
+  - title: SMPTE ST 2110-30
+    description: ", public [version](https://pub.smpte.org/latest/st2110-30/st2110-30-2017.pdf) - AES67 based audio transport in a video stream. Adds some contains to AES67."
+    url: https://www.smpte.org/standards/st2110
+- title: Security
+  description: AES67 itself is unencrypted. Dante offers media encryption. Collect information relevant to IT security of AoIP here
+  links:
+  - title: IPMX PEP Draft
+    description: The VSF used to host a draft on IPMX encryption (linked the archived copy).
+    url: https://web.archive.org/web/20250402090003/https://static.vsf.tv/download/technical_recommendations/VSF_TR-10-13_2024-01-19.pdf
+  - title: Dante Encryption
+    description: Dante encrypts media streams, but requires a cloud connection for encrypted control traffic.
+    url: https://www.getdante.com/products/network-management/dante-media-encryption/
+  - title: Vulnerability assessment of the Dante Protocol
+    description: This article looks at the low-level implementation of Dante protocol.
+    url: https://ritcsec.wordpress.com/2020/04/28/reverse-engineering-and-vulnerability-assessment-of-the-dante-protocol/
+  - title: Secuirty analysis of PTP paper
+    description: A paper from 2025 explaining which attack vectors on PTP exist in theory.
+    url: https://web.archive.org/web/20250823221404/http://lersse-dl.ece.ubc.ca/record/123/files/123.pdf

@@ -1,0 +1,666 @@
+- title: Introduction
+  subcategories:
+  - title: Complementary Resources
+    description: "If you're struggling with something CSS-related, look for answers within the following resources:"
+    links:
+    - title: "CSS - MDN - Mozilla"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/CSS
+    - title: Reddit (CSS)
+      description: ""
+      url: https://www.reddit.com/r/css/
+    - title: StackOverflow (CSS)
+      description: ""
+      url: https://stackoverflow.com/questions/tagged/css
+- title: CSS Working Group
+  description: "The CSS Working Group creates and defines CSS specifications. These specifications are assigned [maturity levels](https://www.w3.org/2005/10/Process-20051014/tr#maturity-levels) as they move through the design process. If you would like to learn more, visit [CSS Working Group Page](https://www.w3.org/Style/CSS/)."
+  subcategories:
+  - title: "Editor's Draft :black_nib:"
+    description: Editor's drafts of CSS specifications
+    links:
+    - title: W3c/csswg-drafts
+      description: Mirror of CSS WG Editor Draft repository.
+      url: https://github.com/w3c/csswg-drafts
+    - title: W3c/css-houdini-drafts
+      description: Mirror of Houdini WG Editor repository.
+      url: https://github.com/w3c/css-houdini-drafts
+- title: "Parsers :mag:"
+  links:
+  - title: CSSOM
+    description: CSS Object Model implemented in pure JavaScript.
+    url: https://github.com/NV/CSSOM
+  - title: CSSTree
+    description: Detailed CSS parser with syntax validator.
+    url: https://github.com/csstree/csstree
+  - title: Gonzales PE
+    description: CSS parser with support for preprocessors.
+    url: https://github.com/tonyganch/gonzales-pe
+  - title: Mensch
+    description: A decent CSS parser.
+    url: https://github.com/brettstimmerman/mensch
+  - title: ParserLib
+    description: CSSLint/parser-lib.
+    url: https://github.com/CSSLint/parser-lib
+  - title: PostCSS
+    description: Transforming styles with JS plugins.
+    url: https://github.com/postcss/postcss
+  - title: Rework
+    description: Plugin framework for CSS preprocessing in Node.js.
+    url: https://github.com/reworkcss/rework
+  - title: Stylecow
+    description: Modern CSS for all browsers.
+    url: https://github.com/stylecow/stylecow
+- title: "Preprocessors :pill:"
+  description: Write CSS faster
+  links:
+  - title: LESS
+    description: Backwards compatible with CSS, and the extra features it adds use existing CSS syntax.
+    url: https://github.com/less/less.js
+  - title: PostCSS
+    description: Transforming CSS with JS plugins.
+    url: https://github.com/postcss/postcss
+  - title: Sass
+    description: Mature, stable, and powerful professional-grade CSS extension language.
+    url: https://github.com/sass/sass
+  - title: STYLIS
+    description: Light-weight CSS preprocessor.
+    url: https://github.com/thysultan/stylis.js
+  - title: Stylus
+    description: Expressive, robust, feature-rich CSS language built for NodeJs.
+    url: http://learnboost.github.io/stylus/
+  - title: Vanilla Extract
+    description: Generate static CSS using Typescript. Write type‑safe, locally scoped classes, variables and themes.
+    url: https://vanilla-extract.style/
+- title: "Frameworks :art:"
+  links:
+  - title: AgnosticUI
+    description: Accessible CSS component primitives that also work with React, Vue 3, Svelte, and Angular.
+    url: https://www.agnosticui.com/
+  - title: Bonsai
+    description: A complete Utility First CSS Framework for less than 50kb.
+    url: https://www.bonsaicss.com/
+  - title: Bootstrap
+    description: The most popular HTML, CSS, and JS framework.
+    url: https://getbootstrap.com/
+  - title: Bulma
+    description: A modern CSS framework based on Flexbox. Also has Sass import for modification.
+    url: http://bulma.io/
+  - title: Butter Cake
+    description: A Modern Lightweight Front End CSS framework for faster and easier web development.
+    url: http://getbuttercake.com/
+  - title: Charts.css
+    description: CSS data visualization framework.
+    url: https://chartscss.org/
+  - title: Chota
+    description: A responsive, customizable micro-framework (3kb) with helpful utilities and a grid system.
+    url: https://jenil.github.io/chota/
+  - title: Cirrus
+    description: A fully responsive and comprehensive CSS framework with beautiful controls and simplistic structure.
+    url: https://spiderpig86.github.io/Cirrus/
+  - title: Foundation
+    description: advanced responsive front-end framework.
+    url: http://foundation.zurb.com/
+  - title: Gralig
+    description: A modest, grayish CSS library.
+    url: http://gralig.com/
+  - title: Halfmoon
+    description: A responsive front-end framework with a built-in dark mode.
+    url: https://www.gethalfmoon.com/
+  - title: Hasser CSS
+    description: A lightweight (12k, not minified) but useful CSS framework with flexible Grid, Hero and more.
+    url: https://github.com/HeavenMercy/HasserCSS
+  - title: Inuit.css
+    description: Powerful, scalable, Sass-based, BEM, OOCSS framework.
+    url: http://inuitcss.com/
+  - title: Material-components-web
+    description: Modular and customizable Material Design UI components for the web.
+    url: https://github.com/material-components/material-components-web
+  - title: Materialize
+    description: A modern responsive front-end framework based on Material Design.
+    url: http://materializecss.com/
+  - title: Milligram
+    description: A minimalist CSS framework.
+    url: http://milligram.io
+  - title: Numl
+    description: An HTML-based language and design system that lets you create responsive and accessible high-quality web interfaces with any look.
+    url: https://numl.design
+  - title: Pure.css
+    description: A set of small, responsive CSS modules that you can use in every web project.
+    url: http://purecss.io/
+  - title: Semantic UI
+    description: Powerful framework that uses human-friendly HTML.
+    url: http://semantic-ui.com/
+  - title: Shorthand Framework
+    description: Feature rich CSS framework for the new decade.
+    url: https://github.com/shorthandcss/shorthand
+  - title: Spectre.css
+    description: A lightweight, responsive and modern CSS framework.
+    url: https://picturepan2.github.io/spectre/index.html
+  - title: Strawberry
+    description: A set of common flexbox utilities focused on making your life easier and faster with nested flexboxes.
+    url: https://github.com/jfet97/strawberry
+  - title: Tachyons
+    description: Functional CSS for humans.
+    url: http://tachyons.io/
+  - title: Tacit
+    description: CSS framework for dummies with zero skills in graphic design.
+    url: https://yegor256.github.io/tacit/
+  - title: Tailwindcss
+    description: A utility-first CSS framework for rapid UI development.
+    url: https://github.com/tailwindcss/tailwindcss
+  - title: Tronic247 Material
+    description: A responsive framework based on CSS and some JS while following Material Design guidelines.
+    url: https://material.pages.dev/
+  - title: UIkit
+    description: A lightweight and modular front-end framework.
+    url: http://getuikit.com/
+  - title: Unsemantic
+    description: Fluid grid for mobile, tablet, and desktop.
+    url: http://unsemantic.com/
+  - title: Wing
+    description: A Minimal, Lightweight, Responsive framework.
+    url: https://kbrsh.github.io/wing/
+- title: "Toolkits :wrench:"
+  links:
+  - title: Bourbon
+    description: A simple and lightweight mixin library for Sass.
+    url: http://bourbon.io/
+- title: Reset and Normalize
+  links:
+  - title: CSS Checker
+    description: Find and Reduce Similar & Duplicated CSS Scripts.
+    url: https://github.com/ruilisi/css-checker
+  - title: MiniReset.css
+    description: A tiny modern CSS reset.
+    url: https://github.com/jgthms/minireset.css
+  - title: Normalize-OpenType
+    description: Adds OpenType features—ligatures, kerning, and more—to Normalize.css.
+    url: https://github.com/kennethormandy/normalize-opentype.css
+  - title: Normalize
+    description: A set of CSS rules that provide better cross-browser consistency in the default styling of HTML elements.
+    url: https://github.com/necolas/normalize.css
+  - title: Reset.css
+    description: "CSS Tools: Reset CSS."
+    url: https://meyerweb.com/eric/tools/css/reset/
+  - title: Reseter.css
+    description: A Futuristic CSS Reset/Normalizer. That Redifines Instead Of Preserving.
+    url: https://github.com/krishdevdb/reseter.css
+  - title: Sanitize.css
+    description: A set of CSS rules that style with today’s best practices out-of-the-box.
+    url: https://github.com/jonathantneal/sanitize.css/
+  - title: Unstyle.css
+    description: Specialised stylesheet for removing user agent styles, style the web with your baseline.
+    url: https://github.com/Martin-Pitt/css-unstyle
+- title: CSS Development at Large-Scale Websites
+  links:
+  - title: Bugsnag's CSS Architecture
+    description: by [Max Luster](https://twitter.com/maxluster)
+    url: http://blog.bugsnag.com/bugsnags-css-architecture
+  - title: CSS at BBC Sport
+    description: by Shaun Bent
+    url: https://medium.com/@shaunbent/css-at-bbc-sport-part-1-bab546184e66
+  - title: CSS AT HOOTSUITE
+    description: by Steve Mynett
+    url: http://code.hootsuite.com/css-at-hootsuite/
+  - title: GitHub's CSS
+    description: by [Mark Otto](https://twitter.com/mdo)
+    url: http://markdotto.com/2014/07/23/githubs-css/
+  - title: How we do CSS at Ghost
+    description: by Paul Davis
+    url: https://dev.ghost.org/css-at-ghost/
+  - title: Lonely Planet
+    description: by [Ian Feather](https://twitter.com/ianfeather)
+    url: http://ianfeather.co.uk/css-at-lonely-planet/
+  - title: Medium’s CSS is actually pretty good.
+    description: by [Jacob Thornton](https://twitter.com/fat)
+    url: https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06
+  - title: Refining The Way We Structure Our CSS At Trello
+    description: by [Bobby Grace](https://twitter.com/bobbygrace)
+    url: http://blog.trello.com/refining-the-way-we-structure-our-css-at-trello/
+  - title: Scalable-css-reading-list
+    description: ""
+    url: https://github.com/davidtheclark/scalable-css-reading-list
+- title: "Code Style Guidelines :book:"
+  links:
+  - title: Code Guide
+    description: by [Mark Otto](https://twitter.com/mdo)
+    url: http://codeguide.co/
+  - title: CSS Guidelines
+    description: by [Harry Roberts](https://twitter.com/csswizardry)
+    url: http://cssguidelin.es/
+  - title: CSS Styleguide
+    description: by [Guilherme Rv Coelho](https://github.com/grvcoelho)
+    url: https://github.com/grvcoelho/css
+  - title: Dropbox (S)CSS Style Guide
+    description: by Dropbox
+    url: https://github.com/dropbox/css-style-guide
+  - title: Google HTML/CSS Style Guide
+    description: by Google
+    url: https://google.github.io/styleguide/htmlcssguide.html
+  - title: Idiomatic CSS
+    description: by [Nicolas Gallagher](https://twitter.com/necolas)
+    url: https://github.com/necolas/idiomatic-css
+  - title: Official Trello CSS Guide
+    description: by Bobby Grace
+    url: https://gist.github.com/bobbygrace/9e961e8982f42eb91b80
+  - title: Sass Guidelines
+    description: by [Kitty Giraudel](https://twitter.com/KittyGiraudel)
+    url: https://sass-guidelin.es/
+  - title: SASS Style Guide
+    description: by Sass team
+    url: http://sass-lang.com/styleguide
+  - title: ThinkUp CSS Style Guide
+    description: by ThinkUp
+    url: https://github.com/ThinkUpLLC/ThinkUp/wiki/Code-Style-Guide:-CSS
+  - title: WordPress CSS Coding Standards
+    description: by WorldPress
+    url: https://make.wordpress.org/core/handbook/best-practices/coding-standards/css/
+- title: Style Guide
+  links:
+  - title: AUI
+    description: by Atlassian Design
+    url: http://docs.atlassian.com/aui/latest/docs
+  - title: Design Elements
+    description: by lonely planet
+    url: http://rizzo.lonelyplanet.com/styleguide/design-elements/colours
+  - title: Fluent UI
+    description: by Microsoft
+    url: https://github.com/microsoft/fluentui
+  - title: GitHub CSS Style Guide
+    description: by Github
+    url: https://primer.github.io/
+  - title: Lighting Design System
+    description: by Salesforce
+    url: https://www.lightningdesignsystem.com/
+  - title: Patterns
+    description: by MailChimp
+    url: https://ux.mailchimp.com/patterns
+  - title: Solid
+    description: by BuzzFeed
+    url: http://solid.buzzfeed.com/
+  - title: Style Guide
+    description: by Starbucks
+    url: https://www.starbucks.com/static/reference/styleguide/
+  - title: Website Style Guide Resources
+    description: by Awesome people
+    url: http://styleguides.io/examples.html
+- title: "Style Guide Generators :slot_machine:"
+  links:
+  - title: Hologram
+    description: ""
+    url: https://github.com/trulia/hologram
+  - title: mdcss
+    description: ""
+    url: https://github.com/jonathantneal/mdcss
+  - title: Source
+    description: ""
+    url: https://github.com/sourcejs/Source
+  - title: Styledoc
+    description: ""
+    url: https://github.com/Joony/styledoc/
+  - title: Styledocco
+    description: ""
+    url: https://github.com/jacobrask/styledocco
+  - title: Styledown
+    description: ""
+    url: https://github.com/styledown/styledown
+  - title: Sc5-styleguide
+    description: ""
+    url: https://github.com/SC5/sc5-styleguide
+- title: "Naming conventions & Methodologies :bulb:"
+  links:
+  - title: Atomic Design
+    description: ""
+    url: http://patternlab.io/resources.html
+  - title: Atomic OOBEMITSCSS
+    description: ""
+    url: https://www.sitepoint.com/atomic-oobemitscss/
+  - title: BEM
+    description: ""
+    url: https://en.bem.info/
+  - title: ITCSS
+    description: ""
+    url: http://itcss.io/
+  - title: Kickoff CSS
+    description: ""
+    url: "http://trykickoff.com/learn/css.html#namingscheme"
+  - title: MaintainableCSS
+    description: ""
+    url: http://maintainablecss.com
+  - title: NCSS
+    description: ""
+    url: https://ncss.io
+  - title: OOCSS
+    description: ""
+    url: https://www.smashingmagazine.com/2011/12/an-introduction-to-object-oriented-css-oocss/
+  - title: Point North
+    description: ""
+    url: "http://pointnorth.io/#base-browser-styling"
+  - title: RSCSS
+    description: ""
+    url: https://rscss.io/
+  - title: SUIT CSS
+    description: ""
+    url: "https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md#u-utilityname"
+  - title: Title CSS
+    description: ""
+    url: https://www.sitepoint.com/title-css-simple-approach-css-class-naming/
+- title: CSS in JS
+  links:
+  - title: Aphrodite
+    description: ""
+    url: https://github.com/Khan/aphrodite
+  - title: Babel-plugin-css-in-js
+    description: ""
+    url: https://github.com/martinandert/babel-plugin-css-in-js
+  - title: Classy
+    description: ""
+    url: https://github.com/inturn/classy
+  - title: Csjs
+    description: ""
+    url: https://github.com/rtsao/csjs
+  - title: Css-loader
+    description: ""
+    url: https://github.com/webpack/css-loader
+  - title: JSS
+    description: ""
+    url: https://github.com/cssinjs/jss
+  - title: React-styled
+    description: ""
+    url: https://github.com/bloodyowl/react-styled
+  - title: React-with-styles
+    description: ""
+    url: https://github.com/airbnb/react-with-styles
+  - title: Styled-jsx
+    description: ""
+    url: https://github.com/zeit/styled-jsx
+  - title: Styled-components
+    description: ""
+    url: https://github.com/styled-components/styled-components
+  - title: Stylin
+    description: ""
+    url: https://github.com/sultan99/stylin
+- title: CSS Polyfills
+  links:
+  - title: Polyfill.js
+    description: A library to make creating CSS polyfills much easier.
+    url: https://github.com/philipwalton/polyfill/
+  - title: Prefixfree
+    description: Break free from CSS prefix hell.
+    url: https://github.com/LeaVerou/prefixfree
+  - title: Fixed-sticky
+    description: A CSS position:sticky polyfill.
+    url: https://github.com/filamentgroup/fixed-sticky
+  - title: Selectivizr
+    description: A JavaScript utility that emulates CSS3 pseudo-classes and attribute selectors in Internet Explorer 6-8.
+    url: https://github.com/keithclark/selectivizr
+  - title: PIE
+    description: Allows Internet Explorer to recognize and render various CSS3 box decoration properties.
+    url: https://github.com/lojjic/PIE
+- title: Miscellaneous
+  links:
+  - title: Beautiful CSS box-shadow examples
+    description: Curated collection of 93 beautiful CSS box-shadow. Click to copy.
+    url: https://getcssscan.com/css-box-shadow-examples
+  - title: Can I use
+    description: Browser support for CSS, HTML5 and other front-end web technologies.
+    url: https://caniuse.com/
+  - title: CSSnippets
+    description: A collection of HTML, React, CSS and Tailwind CSS code snippets for buttons, box-shadows, cards, checkboxes, dropdowns and many more.
+    url: https://cssnippets.shefali.dev/
+  - title: Flexbox Patterns
+    description: by cjcenizal
+    url: https://flexboxpatterns.com/
+  - title: Glassmorphism CSS Generator
+    description: Generate CSS for glassmorphism.
+    url: https://ui.glass/generator/
+  - title: GradientArt
+    description: An advanced CSS gradient editor with layering, design tools and free cloud storage.
+    url: https://gra.dient.art/
+  - title: Live editor for CSS and LESS
+    description: Magic CSS extension for Chrome, Firefox and Edge.
+    url: https://github.com/webextensions/live-css-editor
+  - title: RevengeCSS
+    description: A CSS bookmarklet that uses selectors to find bad markup, displaying ugly pink error messages in comic sans serif wherever you write bad HTML
+    url: https://github.com/Heydon/REVENGE.CSS
+  - title: Single Div Project
+    description: One `<div>`. Many possibilities.
+    url: https://github.com/ManrajGrover/SingleDivProject
+  - title: You Might Not Need JS
+    description: CSS alternatives for common JS UI components.
+    url: http://youmightnotneedjs.com/
+  - title: Xpath-to-selector
+    description: Convert xpath to css selector.
+    url: https://github.com/steambap/xpath-to-selector
+- title: "Podcasts :radio:"
+  description: Something to listen to while programming.
+  links:
+  - title: CSS Podcast
+    description: Una Kravets and Adam Argyle,and development.
+    url: https://thecsspodcast.libsyn.com/
+  - title: Non Breaking Space Show
+    description: Seeking out the best,and smartest creative people on digital art,and the accompanying blog,and UX.
+    url: http://goodstuff.fm/nbsp
+  - title: Shop Talk Show
+    description: A live podcast with Chris Coyier and Dave Rupert about front-end web design,hosted by Anna Debenham and Brad Frost.
+    url: http://shoptalkshow.com/
+  - title: Style Guide Podcast
+    description: A small batch series of interviews on style guides,art direction,brightest,content strategy,design,Developer Advocates from Google,development,gleefully breakdown complex aspects of CSS into digestible episodes covering everything from accessibility to z-index.
+    url: http://styleguides.io/podcast/index.html
+  - title: Syntax
+    description: A Tasty Treats Podcast for Web Developers.,typography,web technology
+    url: https://syntax.fm/
+  - title: The Big Web Show
+    description: Topics like web publishing,is all about keeping you updated with the latest in Open Source Technology.
+    url: http://5by5.tv/bigwebshow/
+  - title: The Changelog
+    description: "The tagline for the Changelog says it all: “Open Source moves fast. Keep up.” This podcast,and more. It's everything web that matters."
+    url: https://changelog.com/
+  - title: The Web Ahead
+    description: Conversations with world experts on changing technologies and future of the web.
+    url: http://5by5.tv/webahead/
+- title: "Twitter :satellite:"
+  description: Active accounts to follow.
+  links:
+  - title: Adam Morse
+    description: Advocate for users and open-source.
+    url: https://twitter.com/mrmrs_
+  - title: Andrey Sitnik
+    description: Author of @Autoprefixer, http://easings.net and @PostCSS.
+    url: https://twitter.com/andreysitnik
+  - title: Ben Briggs
+    description: Final year web technologies student. node.js, javascript, open source modules, client side optimisation, web performance.
+    url: https://twitter.com/ben_eb
+  - title: Brad Frost
+    description: Web designer, speaker, writer, consultant, musician.
+    url: https://twitter.com/brad_frost
+  - title: Chris Coyier
+    description: Designer @CodePen. Writer @Real_CSS_Tricks.
+    url: https://twitter.com/chriscoyier
+  - title: Connor Sears
+    description: Designer at GitHub.
+    url: https://twitter.com/connors
+  - title: CSS Animation
+    description: ""
+    url: https://twitter.com/cssanimation
+  - title: CSS Commits
+    description: Latest commits to @CSSWG’s public Mercurial repository.
+    url: https://twitter.com/CSScommits
+  - title: Daniel Glazman
+    description: W3C CSS Working Group Co-chairman, entrepreneur, software engineer, geek, father of two, polyglot, duck lover. Nah. Tweets are strictly mine.
+    url: https://twitter.com/glazou
+  - title: Dave McFarland
+    description: "Web developer, author of CSS: The Missing Manual, JavaScript & jQuery."
+    url: https://twitter.com/davemcfarland
+  - title: Donovan Hutchinson
+    description: Designer, developer, writer. Occasionally blogs at http://Hop.ie, and currently building @cssanimation.
+    url: https://twitter.com/donovanh
+  - title: Dudley Storey
+    description: Web development writer, teacher, and speaker.
+    url: https://twitter.com/dudleystorey
+  - title: Eric Bidelman
+    description: Engineer at Google working on Chrome, web components, and Polymer.
+    url: https://twitter.com/ebidel
+  - title: Evangelina Ferreira
+    description: Web Designer. Professor at @multimedial_utn HTML5 & CSS Freak. Ocassional Translator.
+    url: https://twitter.com/evaferreira92
+  - title: Guy Routledge
+    description: Front-end dev, Teacher @GA_London, Screencaster at http://www.atozcss.com, property snob, Foodie.
+    url: https://twitter.com/guyroutledge
+  - title: Harry Roberts
+    description: "Consultant Front-end Architect: @google, @Etsy, @kickstarter, @BBC, @Deloitte, @FT, more."
+    url: https://twitter.com/csswizardry
+  - title: Heydon Pickering
+    description: Moderate consumer of rice. Also a UX designer, author, @smashingmag editor and programmer.
+    url: https://twitter.com/heydonworks
+  - title: Jonathan Snook
+    description: Designer, Developer, Writer, Speaker. I make stuff on the web. I wrote SMACSS.
+    url: https://twitter.com/snookca
+  - title: Kitty Giraudel
+    description: Non-binary accessibility & diversity advocate, frontend developer, author.
+    url: https://twitter.com/KittyGiraudel
+  - title: L. David Baron
+    description: Mozilla developer, CSS and W3C standards diplomat.
+    url: https://twitter.com/davidbaron
+  - title: Lea Verou
+    description: Research Assistant @MIT_CSAIL, @CSSWG IE, @OReillyMedia author, Ex @W3C staff.
+    url: https://twitter.com/LeaVerou
+  - title: Manoela Ilic
+    description: ...aka Mary Lou @codrops ༶ CSS & HTML are my crayons ༶ Interested in Cognitive Science, AI, HCI, UI Design & Astrophysics ༶ Digital nomad.
+    url: https://twitter.com/crnacura
+  - title: Mark Otto
+    description: GitHub and Bootstrap. Formerly at Twitter. Huge nerd.
+    url: https://twitter.com/mdo
+  - title: Maxime Thirouin
+    description: Freelance front-end vigilante, UI/UX developer.
+    url: https://twitter.com/MoOx
+  - title: Natalie Weizenbaum
+    description: Trans coder lady. Lead designer/developer of @SassCSS, working for @google on @dart_lang.
+    url: https://twitter.com/nex3
+  - title: Nicolas Gallagher
+    description: Software Engineer at @twitter.
+    url: https://twitter.com/necolas
+  - title: Nicole Sullivan
+    description: GEEK.
+    url: https://twitter.com/stubbornella
+  - title: Patrick Hamann
+    description: Lover of mountains, craft beers and discovering new food.
+    url: https://twitter.com/patrickhamann
+  - title: Paul Lewis
+    description: Googler who noodles with code and design.
+    url: https://twitter.com/aerotwist
+  - title: Phil Walton
+    description: Engineer at Google • Open Source Advocate • Developer • Designer • Writer.
+    url: https://twitter.com/philwalton
+  - title: Rachel Andrew
+    description: Web Developer, half of @grabaperch CMS, CSS Working Group Invited Expert.
+    url: https://twitter.com/rachelandrew
+  - title: Remy Sharp
+    description: All about CSS sizing units.
+    url: https://twitter.com/rem
+  - title: Sara Soueidan
+    description: "Author of the @Codrops CSS Reference & Co-author of the Smashing Book #5."
+    url: https://twitter.com/SaraSoueidan
+  - title: Scott Jehl
+    description: Author of @responsiblerwd, now on sale from @abookapart.
+    url: https://twitter.com/scottjehl
+  - title: Simon
+    description: UI designer, CSS doodler.
+    url: https://twitter.com/simurai
+  - title: The Chris Eppstein
+    description: Loves love. Hates hate. Has a kick-ass family. Writes code. Leads stylesheet tech @LinkedIn.
+    url: https://twitter.com/chriseppstein
+  - title: Una Kravets
+    description: Front-end @IBMDesign. Sassvocate, community builder, & handcrafter. STEMinist :) Open source all the things.
+    url: https://twitter.com/Una
+  - title: Zoe M. Gillenwater
+    description: Web designer/developer specializing in CSS, RWD, UX, & accessibility.
+    url: https://twitter.com/zomigi
+  - title: Zoltán Szőgyényi
+    description: Web developer, Co-founder at Themesberg. I'm building Glass UI.
+    url: https://twitter.com/zoltanszogyenyi
+  - title: 앗킨스 탭
+    description: Literally Jenn Schiffer's Mom.
+    url: https://twitter.com/tabatkins
+- title: "Videos :tv:"
+  description: "*Good study videos from CSS Must Watch Videos. Some items are quoted from [AllThingsSmitty/must-watch-css](https://github.com/AllThingsSmitty/must-watch-css)."
+  subcategories:
+  - title: "2019"
+    links:
+    - title: Next-Generation Web Styling
+      description: Una Kravets & Adam Argyle @ Chrome Dev Summit 2019.
+      url: https://www.youtube.com/watch?v=-oyeaIirVC0
+  - title: "2016"
+    links:
+    - title: Component-Based Style Reuse
+      description: "page_facing_up: [transcript](https://2016.cssconf.com/) :watch: `37:24` - Pete Hunt @ CSS conf 2016."
+      url: https://www.youtube.com/watch?v=_70Yp8KPXH8
+    - title: "CSS4 Grid: True Layout Finally Arrives"
+      description: "page_facing_up: [transcript](https://2016.cssconf.com/) :watch: `29:27` - Jen Kramer @ CSS conf 2016."
+      url: https://www.youtube.com/watch?v=jl164y-Vb5E
+    - title: "Houdini: Demystifying the Future of CSS"
+      description: "watch: `36:58` @ Google I/O 2016."
+      url: https://www.youtube.com/watch?v=sE3ttkP15f8
+  - title: "2015"
+    links:
+    - title: Mdo-ular CSS
+      description: "watch: `30:06` - Mark Otto @ jQuery UK."
+      url: http://jqueryuk.com/2015/videos.php?s=mdo-ular-css
+    - title: CSS Architecture with SMACSS
+      description: "watch: `30:15` - Caleb Meredith @ DevTips channel."
+      url: https://www.youtube.com/watch?v=6co781JgoqQ
+    - title: CSS Workflow from the Ground Up
+      description: "watch: `46:06` - Jonathan Snook @ Generate conf 2015."
+      url: https://www.youtube.com/watch?v=ZVk3GQHfkbU
+- title: "Books :books:"
+  links:
+  - title: "CSS: The Definitive Guide, 4th Edition"
+    description: Visual Presentation for the Web
+    url: http://shop.oreilly.com/product/0636920012726.do
+  - title: "CSS: The Missing Manual"
+    description: Really Helpful in Advancing your Design Skills to a whole new Level
+    url: http://shop.oreilly.com/product/0636920036357.do
+  - title: CSS Secrets
+    description: Better Solutions to Everyday Web Design Problems
+    url: http://shop.oreilly.com/product/0636920031123.do
+  - title: "Every Layout: Relearn CSS Layout"
+    description: Solving responsive layout problems using algorithmic design.
+    url: https://every-layout.dev/
+  - title: Tiny CSS Projects
+    description: Improve the way you write CSS as you build 12 tiny projects.
+    url: https://www.manning.com/books/tiny-css-projects
+- title: "Tutorials :clapper:"
+  links:
+  - title: 30 Seconds of CSS
+    description: A curated collection of useful CSS snippets you can understand in 30 seconds or less.
+    url: https://www.30secondsofcode.org/css/p/1
+  - title: All selectors in CSS
+    description: All selectors in CSS.
+    url: https://medium.com/@ymzEmre/css-cascade-specificity-basic-selectors-c5adc01dd861
+  - title: Community Curated CSS Resources
+    description: Top Recommended Resources.
+    url: https://hackr.io/tutorials/learn-css
+  - title: CSS Diner
+    description: Interactive gamified tutorial for learning selection with CSS.
+    url: https://flukeout.github.io/
+  - title: CSS Grid PlayGround
+    description: Simple tutorial to learn CSS Grid from Mozilla.
+    url: https://mozilladevelopers.github.io/playground/
+  - title: CSS Grids videos tutorial
+    description: Free video course by Wes Bos to learn CSS Grids.
+    url: https://cssgrid.io/
+  - title: CSS Hands-on Tutorial
+    description: Free CSS hands-on tutorial by LabEx.
+    url: https://labex.io/tutorials/quick-start-with-css-free-tutorials-413795
+  - title: CSS Math Functions
+    description: Using CSS Math for responsive design.
+    url: https://stackdiary.com/css-math-functions/
+  - title: Flexbox video tutorial
+    description: Free video course by Wes Bos to learn flexbox.
+    url: https://flexbox.io/
+  - title: "Organize CSS with a Modular Architecture: OOCSS, BEM, SMACSS"
+    description: In-depth intro to OOCSS, BEM, SMACSS, with examples.
+    url: https://snipcart.com/blog/organize-css-modular-architecture
+  - title: Work With Animations
+    description: Inspecting animations.
+    url: https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Work_with_animations

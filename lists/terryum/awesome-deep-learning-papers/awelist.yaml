@@ -1,0 +1,714 @@
+- title: Awesome list criteria
+  description: (Citation criteria)
+  subcategories:
+  - title: Understanding / Generalization / Transfer
+    links:
+    - title: "**Distilling the knowledge in a neural network** (2015), G. Hinton et al."
+      description: ""
+      url: http://arxiv.org/pdf/1503.02531
+    - title: "**Deep neural networks are easily fooled"
+      description: High confidence predictions for unrecognizable images** (2015), A. Nguyen et al. [[pdf]](http://arxiv.org/pdf/1412.1897)
+      url: http://arxiv.org/pdf/1412.1897
+    - title: "**How transferable are features in deep neural networks?** (2014), J. Yosinski et al."
+      description: ""
+      url: http://papers.nips.cc/paper/5347-how-transferable-are-features-in-deep-neural-networks.pdf
+    - title: "**CNN features off-the-Shelf"
+      description: An astounding baseline for recognition** (2014), A. Razavian et al. [[pdf]](http://www.cv-foundation.org//openaccess/content_cvpr_workshops_2014/W15/papers/Razavian_CNN_Features_Off-the-Shelf_2014_CVPR_paper.pdf)
+      url: http://www.cv-foundation.org//openaccess/content_cvpr_workshops_2014/W15/papers/Razavian_CNN_Features_Off-the-Shelf_2014_CVPR_paper.pdf
+    - title: "**Learning and transferring mid-Level image representations using convolutional neural networks** (2014), M. Oquab et al."
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Oquab_Learning_and_Transferring_2014_CVPR_paper.pdf
+    - title: "**Visualizing and understanding convolutional networks** (2014), M. Zeiler and R. Fergus"
+      description: ""
+      url: http://arxiv.org/pdf/1311.2901
+    - title: "**Decaf"
+      description: A deep convolutional activation feature for generic visual recognition** (2014), J. Donahue et al. [[pdf]](http://arxiv.org/pdf/1310.1531)
+      url: http://arxiv.org/pdf/1310.1531
+  - title: Optimization / Training Techniques
+    links:
+    - title: "**Training very deep networks** (2015), R. Srivastava et al."
+      description: ""
+      url: http://papers.nips.cc/paper/5850-training-very-deep-networks.pdf
+    - title: "**Batch normalization"
+      description: Accelerating deep network training by reducing internal covariate shift** (2015), S. Loffe and C. Szegedy [[pdf]](http://arxiv.org/pdf/1502.03167)
+      url: http://arxiv.org/pdf/1502.03167
+    - title: "**Delving deep into rectifiers"
+      description: Surpassing human-level performance on imagenet classification** (2015), K. He et al. [[pdf]](http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/He_Delving_Deep_into_ICCV_2015_paper.pdf)
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/He_Delving_Deep_into_ICCV_2015_paper.pdf
+    - title: "**Dropout"
+      description: A simple way to prevent neural networks from overfitting** (2014), N. Srivastava et al. [[pdf]](http://jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf)
+      url: http://jmlr.org/papers/volume15/srivastava14a/srivastava14a.pdf
+    - title: "**Adam"
+      description: A method for stochastic optimization** (2014), D. Kingma and J. Ba [[pdf]](http://arxiv.org/pdf/1412.6980)
+      url: http://arxiv.org/pdf/1412.6980
+    - title: "**Improving neural networks by preventing co-adaptation of feature detectors** (2012), G. Hinton et al."
+      description: ""
+      url: http://arxiv.org/pdf/1207.0580.pdf
+    - title: "**Random search for hyper-parameter optimization** (2012) J. Bergstra and Y. Bengio"
+      description: ""
+      url: http://www.jmlr.org/papers/volume13/bergstra12a/bergstra12a
+  - title: Unsupervised / Generative Models
+    links:
+    - title: "**Pixel recurrent neural networks** (2016), A. Oord et al."
+      description: ""
+      url: http://arxiv.org/pdf/1601.06759v2.pdf
+    - title: "**Improved techniques for training GANs** (2016), T. Salimans et al."
+      description: ""
+      url: http://papers.nips.cc/paper/6125-improved-techniques-for-training-gans.pdf
+    - title: "**Unsupervised representation learning with deep convolutional generative adversarial networks** (2015), A. Radford et al."
+      description: ""
+      url: https://arxiv.org/pdf/1511.06434v2
+    - title: "**DRAW"
+      description: A recurrent neural network for image generation** (2015), K. Gregor et al. [[pdf]](http://arxiv.org/pdf/1502.04623)
+      url: http://arxiv.org/pdf/1502.04623
+    - title: "**Generative adversarial nets** (2014), I. Goodfellow et al."
+      description: ""
+      url: http://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf
+    - title: "**Auto-encoding variational Bayes** (2013), D. Kingma and M. Welling"
+      description: ""
+      url: http://arxiv.org/pdf/1312.6114
+    - title: "**Building high-level features using large scale unsupervised learning** (2013), Q. Le et al."
+      description: ""
+      url: http://arxiv.org/pdf/1112.6209
+  - title: Convolutional Neural Network Models
+    links:
+    - title: "**Rethinking the inception architecture for computer vision** (2016), C. Szegedy et al."
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Szegedy_Rethinking_the_Inception_CVPR_2016_paper.pdf
+    - title: "**Inception-v4, inception-resnet and the impact of residual connections on learning** (2016), C. Szegedy et al."
+      description: ""
+      url: http://arxiv.org/pdf/1602.07261
+    - title: "**Identity Mappings in Deep Residual Networks** (2016), K. He et al."
+      description: ""
+      url: https://arxiv.org/pdf/1603.05027v2.pdf
+    - title: "**Deep residual learning for image recognition** (2016), K. He et al."
+      description: ""
+      url: http://arxiv.org/pdf/1512.03385
+    - title: "**Spatial transformer network** (2015), M. Jaderberg et al.,"
+      description: ""
+      url: http://papers.nips.cc/paper/5854-spatial-transformer-networks.pdf
+    - title: "**Going deeper with convolutions** (2015), C. Szegedy et al."
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Szegedy_Going_Deeper_With_2015_CVPR_paper.pdf
+    - title: "**Very deep convolutional networks for large-scale image recognition** (2014), K. Simonyan and A. Zisserman"
+      description: ""
+      url: http://arxiv.org/pdf/1409.1556
+    - title: "**Return of the devil in the details"
+      description: delving deep into convolutional nets** (2014), K. Chatfield et al. [[pdf]](http://arxiv.org/pdf/1405.3531)
+      url: http://arxiv.org/pdf/1405.3531
+    - title: "**OverFeat"
+      description: Integrated recognition, localization and detection using convolutional networks** (2013), P. Sermanet et al. [[pdf]](http://arxiv.org/pdf/1312.6229)
+      url: http://arxiv.org/pdf/1312.6229
+    - title: "**Maxout networks** (2013), I. Goodfellow et al."
+      description: ""
+      url: http://arxiv.org/pdf/1302.4389v4
+    - title: "**Network in network** (2013), M. Lin et al."
+      description: ""
+      url: http://arxiv.org/pdf/1312.4400
+    - title: "**ImageNet classification with deep convolutional neural networks** (2012), A. Krizhevsky et al."
+      description: ""
+      url: http://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf
+  - title: "Image: Segmentation / Object Detection"
+    links:
+    - title: "**You only look once"
+      description: Unified, real-time object detection** (2016), J. Redmon et al. [[pdf]](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Redmon_You_Only_Look_CVPR_2016_paper.pdf)
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Redmon_You_Only_Look_CVPR_2016_paper.pdf
+    - title: "**Fully convolutional networks for semantic segmentation** (2015), J. Long et al."
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Long_Fully_Convolutional_Networks_2015_CVPR_paper.pdf
+    - title: "**Faster R-CNN"
+      description: Towards Real-Time Object Detection with Region Proposal Networks** (2015), S. Ren et al. [[pdf]](http://papers.nips.cc/paper/5638-faster-r-cnn-towards-real-time-object-detection-with-region-proposal-networks.pdf)
+      url: http://papers.nips.cc/paper/5638-faster-r-cnn-towards-real-time-object-detection-with-region-proposal-networks.pdf
+    - title: "**Fast R-CNN** (2015), R. Girshick"
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Girshick_Fast_R-CNN_ICCV_2015_paper.pdf
+    - title: "**Rich feature hierarchies for accurate object detection and semantic segmentation** (2014), R. Girshick et al."
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Girshick_Rich_Feature_Hierarchies_2014_CVPR_paper.pdf
+    - title: "**Spatial pyramid pooling in deep convolutional networks for visual recognition** (2014), K. He et al."
+      description: ""
+      url: http://arxiv.org/pdf/1406.4729
+    - title: "**Semantic image segmentation with deep convolutional nets and fully connected CRFs**, L. Chen et al."
+      description: ""
+      url: https://arxiv.org/pdf/1412.7062
+    - title: "**Learning hierarchical features for scene labeling** (2013), C. Farabet et al."
+      description: ""
+      url: https://hal-enpc.archives-ouvertes.fr/docs/00/74/20/77/PDF/farabet-pami-13.pdf
+  - title: Image / Video / Etc
+    links:
+    - title: "**Image Super-Resolution Using Deep Convolutional Networks** (2016), C. Dong et al."
+      description: ""
+      url: https://arxiv.org/pdf/1501.00092v3.pdf
+    - title: "**A neural algorithm of artistic style** (2015), L. Gatys et al."
+      description: ""
+      url: https://arxiv.org/pdf/1508.06576
+    - title: "**Deep visual-semantic alignments for generating image descriptions** (2015), A. Karpathy and L. Fei-Fei"
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Karpathy_Deep_Visual-Semantic_Alignments_2015_CVPR_paper.pdf
+    - title: "**Show, attend and tell"
+      description: Neural image caption generation with visual attention** (2015), K. Xu et al. [[pdf]](http://arxiv.org/pdf/1502.03044)
+      url: http://arxiv.org/pdf/1502.03044
+    - title: "**Show and tell"
+      description: A neural image caption generator** (2015), O. Vinyals et al. [[pdf]](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Vinyals_Show_and_Tell_2015_CVPR_paper.pdf)
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Vinyals_Show_and_Tell_2015_CVPR_paper.pdf
+    - title: "**Long-term recurrent convolutional networks for visual recognition and description** (2015), J. Donahue et al."
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Donahue_Long-Term_Recurrent_Convolutional_2015_CVPR_paper.pdf
+    - title: "**VQA"
+      description: Visual question answering** (2015), S. Antol et al. [[pdf]](http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Antol_VQA_Visual_Question_ICCV_2015_paper.pdf)
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Antol_VQA_Visual_Question_ICCV_2015_paper.pdf
+    - title: "**DeepFace"
+      description: "Closing the gap to human-level performance in face verification** (2014), Y. Taigman et al. [[pdf]](http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Taigman_DeepFace_Closing_the_2014_CVPR_paper.pdf):"
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Taigman_DeepFace_Closing_the_2014_CVPR_paper.pdf
+    - title: "**Large-scale video classification with convolutional neural networks** (2014), A. Karpathy et al."
+      description: ""
+      url: http://vision.stanford.edu/pdf/karpathy14.pdf
+    - title: "**Two-stream convolutional networks for action recognition in videos** (2014), K. Simonyan et al."
+      description: ""
+      url: http://papers.nips.cc/paper/5353-two-stream-convolutional-networks-for-action-recognition-in-videos.pdf
+    - title: "**3D convolutional neural networks for human action recognition** (2013), S. Ji et al."
+      description: ""
+      url: http://machinelearning.wustl.edu/mlpapers/paper_files/icml2010_JiXYY10.pdf
+  - title: Natural Language Processing / RNNs
+    links:
+    - title: "**Neural Architectures for Named Entity Recognition** (2016), G. Lample et al."
+      description: ""
+      url: http://aclweb.org/anthology/N/N16/N16-1030.pdf
+    - title: "**Exploring the limits of language modeling** (2016), R. Jozefowicz et al."
+      description: ""
+      url: http://arxiv.org/pdf/1602.02410
+    - title: "**Teaching machines to read and comprehend** (2015), K. Hermann et al."
+      description: ""
+      url: http://papers.nips.cc/paper/5945-teaching-machines-to-read-and-comprehend.pdf
+    - title: "**Effective approaches to attention-based neural machine translation** (2015), M. Luong et al."
+      description: ""
+      url: https://arxiv.org/pdf/1508.04025
+    - title: "**Conditional random fields as recurrent neural networks** (2015), S. Zheng and S. Jayasumana."
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Zheng_Conditional_Random_Fields_ICCV_2015_paper.pdf
+    - title: "**Memory networks** (2014), J. Weston et al."
+      description: ""
+      url: https://arxiv.org/pdf/1410.3916
+    - title: "**Neural turing machines** (2014), A. Graves et al."
+      description: ""
+      url: https://arxiv.org/pdf/1410.5401
+    - title: "**Neural machine translation by jointly learning to align and translate** (2014), D. Bahdanau et al."
+      description: ""
+      url: http://arxiv.org/pdf/1409.0473
+    - title: "**Sequence to sequence learning with neural networks** (2014), I. Sutskever et al."
+      description: ""
+      url: http://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf
+    - title: "**Learning phrase representations using RNN encoder-decoder for statistical machine translation** (2014), K. Cho et al."
+      description: ""
+      url: http://arxiv.org/pdf/1406.1078
+    - title: "**A convolutional neural network for modeling sentences** (2014), N. Kalchbrenner et al."
+      description: ""
+      url: http://arxiv.org/pdf/1404.2188v1
+    - title: "**Convolutional neural networks for sentence classification** (2014), Y. Kim"
+      description: ""
+      url: http://arxiv.org/pdf/1408.5882
+    - title: "**Glove"
+      description: Global vectors for word representation** (2014), J. Pennington et al. [[pdf]](http://anthology.aclweb.org/D/D14/D14-1162.pdf)
+      url: http://anthology.aclweb.org/D/D14/D14-1162.pdf
+    - title: "**Distributed representations of sentences and documents** (2014), Q. Le and T. Mikolov"
+      description: ""
+      url: http://arxiv.org/pdf/1405.4053
+    - title: "**Distributed representations of words and phrases and their compositionality** (2013), T. Mikolov et al."
+      description: ""
+      url: http://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf
+    - title: "**Efficient estimation of word representations in vector space** (2013), T. Mikolov et al."
+      description: ""
+      url: http://arxiv.org/pdf/1301.3781
+    - title: "**Recursive deep models for semantic compositionality over a sentiment treebank** (2013), R. Socher et al."
+      description: ""
+      url: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.383.1327&rep=rep1&type=pdf
+    - title: "**Generating sequences with recurrent neural networks** (2013), A. Graves."
+      description: ""
+      url: https://arxiv.org/pdf/1308.0850
+  - title: Speech / Other Domain
+    links:
+    - title: "**End-to-end attention-based large vocabulary speech recognition** (2016), D. Bahdanau et al."
+      description: ""
+      url: https://arxiv.org/pdf/1508.04395
+    - title: "**Deep speech 2"
+      description: End-to-end speech recognition in English and Mandarin** (2015), D. Amodei et al. [[pdf]](https://arxiv.org/pdf/1512.02595)
+      url: https://arxiv.org/pdf/1512.02595
+    - title: "**Speech recognition with deep recurrent neural networks** (2013), A. Graves"
+      description: ""
+      url: http://arxiv.org/pdf/1303.5778.pdf
+    - title: "**Deep neural networks for acoustic modeling in speech recognition"
+      description: The shared views of four research groups** (2012), G. Hinton et al. [[pdf]](http://www.cs.toronto.edu/~asamir/papers/SPM_DNN_12.pdf)
+      url: http://www.cs.toronto.edu/~asamir/papers/SPM_DNN_12.pdf
+    - title: "**Context-dependent pre-trained deep neural networks for large-vocabulary speech recognition** (2012) G. Dahl et al."
+      description: ""
+      url: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.337.7548&rep=rep1&type=pdf
+    - title: "**Acoustic modeling using deep belief networks** (2012), A. Mohamed et al."
+      description: ""
+      url: http://www.cs.toronto.edu/~asamir/papers/speechDBN_jrnl.pdf
+  - title: Reinforcement Learning / Robotics
+    links:
+    - title: "**End-to-end training of deep visuomotor policies** (2016), S. Levine et al."
+      description: ""
+      url: http://www.jmlr.org/papers/volume17/15-522/source/15-522.pdf
+    - title: "**Learning Hand-Eye Coordination for Robotic Grasping with Deep Learning and Large-Scale Data Collection** (2016), S. Levine et al."
+      description: ""
+      url: https://arxiv.org/pdf/1603.02199
+    - title: "**Asynchronous methods for deep reinforcement learning** (2016), V. Mnih et al."
+      description: ""
+      url: http://www.jmlr.org/proceedings/papers/v48/mniha16.pdf
+    - title: "**Deep Reinforcement Learning with Double Q-Learning** (2016), H. Hasselt et al."
+      description: ""
+      url: https://arxiv.org/pdf/1509.06461.pdf
+    - title: "**Mastering the game of Go with deep neural networks and tree search** (2016), D. Silver et al."
+      description: ""
+      url: http://www.nature.com/nature/journal/v529/n7587/full/nature16961.html
+    - title: "**Continuous control with deep reinforcement learning** (2015), T. Lillicrap et al."
+      description: ""
+      url: https://arxiv.org/pdf/1509.02971
+    - title: "**Human-level control through deep reinforcement learning** (2015), V. Mnih et al."
+      description: ""
+      url: http://www.davidqiu.com:8888/research/nature14236.pdf
+    - title: "**Deep learning for detecting robotic grasps** (2015), I. Lenz et al."
+      description: ""
+      url: http://www.cs.cornell.edu/~asaxena/papers/lenz_lee_saxena_deep_learning_grasping_ijrr2014.pdf
+    - title: "**Playing atari with deep reinforcement learning** (2013), V. Mnih et al."
+      description: )
+      url: http://arxiv.org/pdf/1312.5602.pdf
+  - title: More Papers from 2016
+    links:
+    - title: "**Layer Normalization** (2016), J. Ba et al."
+      description: ""
+      url: https://arxiv.org/pdf/1607.06450v1.pdf
+    - title: "**Learning to learn by gradient descent by gradient descent** (2016), M. Andrychowicz et al."
+      description: ""
+      url: http://arxiv.org/pdf/1606.04474v1
+    - title: "**Domain-adversarial training of neural networks** (2016), Y. Ganin et al."
+      description: ""
+      url: http://www.jmlr.org/papers/volume17/15-239/source/15-239.pdf
+    - title: "**WaveNet"
+      description: A Generative Model for Raw Audio** (2016), A. Oord et al. [[pdf]](https://arxiv.org/pdf/1609.03499v2) [[web]](https://deepmind.com/blog/wavenet-generative-model-raw-audio/)
+      url: https://arxiv.org/pdf/1609.03499v2
+    - title: "**Colorful image colorization** (2016), R. Zhang et al."
+      description: ""
+      url: https://arxiv.org/pdf/1603.08511
+    - title: "**Generative visual manipulation on the natural image manifold** (2016), J. Zhu et al."
+      description: ""
+      url: https://arxiv.org/pdf/1609.03552
+    - title: "**Texture networks"
+      description: Feed-forward synthesis of textures and stylized images** (2016), D Ulyanov et al. [[pdf]](http://www.jmlr.org/proceedings/papers/v48/ulyanov16.pdf)
+      url: http://www.jmlr.org/proceedings/papers/v48/ulyanov16.pdf
+    - title: "**SSD"
+      description: Single shot multibox detector** (2016), W. Liu et al. [[pdf]](https://arxiv.org/pdf/1512.02325)
+      url: https://arxiv.org/pdf/1512.02325
+    - title: "**SqueezeNet"
+      description: AlexNet-level accuracy with 50x fewer parameters and< 1MB model size** (2016), F. Iandola et al. [[pdf]](http://arxiv.org/pdf/1602.07360)
+      url: http://arxiv.org/pdf/1602.07360
+    - title: "**Eie"
+      description: Efficient inference engine on compressed deep neural network** (2016), S. Han et al. [[pdf]](http://arxiv.org/pdf/1602.01528)
+      url: http://arxiv.org/pdf/1602.01528
+    - title: "**Binarized neural networks"
+      description: Training deep neural networks with weights and activations constrained to+ 1 or-1** (2016), M. Courbariaux et al. [[pdf]](https://arxiv.org/pdf/1602.02830)
+      url: https://arxiv.org/pdf/1602.02830
+    - title: "**Dynamic memory networks for visual and textual question answering** (2016), C. Xiong et al."
+      description: ""
+      url: http://www.jmlr.org/proceedings/papers/v48/xiong16.pdf
+    - title: "**Stacked attention networks for image question answering** (2016), Z. Yang et al."
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Yang_Stacked_Attention_Networks_CVPR_2016_paper.pdf
+    - title: "**Hybrid computing using a neural network with dynamic external memory** (2016), A. Graves et al."
+      description: ""
+      url: https://www.gwern.net/docs/2016-graves.pdf
+    - title: "**Google's neural machine translation system"
+      description: Bridging the gap between human and machine translation** (2016), Y. Wu et al. [[pdf]](https://arxiv.org/pdf/1609.08144)
+      url: https://arxiv.org/pdf/1609.08144
+  - title: New papers
+    description: Newly published papers (< 6 months) which are worth reading
+    links:
+    - title: MobileNets
+      description: Efficient Convolutional Neural Networks for Mobile Vision Applications (2017), Andrew G. Howard et al. [[pdf]](https://arxiv.org/pdf/1704.04861.pdf)
+      url: https://arxiv.org/pdf/1704.04861.pdf
+    - title: Convolutional Sequence to Sequence Learning (2017), Jonas Gehring et al.
+      description: ""
+      url: https://arxiv.org/pdf/1705.03122
+    - title: A Knowledge-Grounded Neural Conversation Model (2017), Marjan Ghazvininejad et al.
+      description: ""
+      url: https://arxiv.org/pdf/1702.01932
+    - title: Accurate, Large Minibatch SGD
+      description: Training ImageNet in 1 Hour (2017), Priya Goyal et al. [[pdf]](https://research.fb.com/wp-content/uploads/2017/06/imagenet1kin1h3.pdf)
+      url: https://research.fb.com/wp-content/uploads/2017/06/imagenet1kin1h3.pdf
+    - title: TACOTRON
+      description: Towards end-to-end speech synthesis (2017), Y. Wang et al. [[pdf]](https://arxiv.org/pdf/1703.10135.pdf)
+      url: https://arxiv.org/pdf/1703.10135.pdf
+    - title: Deep Photo Style Transfer (2017), F. Luan et al.
+      description: ""
+      url: http://arxiv.org/pdf/1703.07511v1.pdf
+    - title: Evolution Strategies as a Scalable Alternative to Reinforcement Learning (2017), T. Salimans et al.
+      description: ""
+      url: http://arxiv.org/pdf/1703.03864v1.pdf
+    - title: Deformable Convolutional Networks (2017), J. Dai et al.
+      description: ""
+      url: http://arxiv.org/pdf/1703.06211v2.pdf
+    - title: Mask R-CNN (2017), K. He et al.
+      description: ""
+      url: https://128.84.21.199/pdf/1703.06870
+    - title: Learning to discover cross-domain relations with generative adversarial networks (2017), T. Kim et al.
+      description: ""
+      url: http://arxiv.org/pdf/1703.05192v1.pdf
+    - title: Deep voice
+      description: Real-time neural text-to-speech (2017), S. Arik et al., [[pdf]](http://arxiv.org/pdf/1702.07825v2.pdf)
+      url: http://arxiv.org/pdf/1702.07825v2.pdf
+    - title: PixelNet
+      description: Representation of the pixels, by the pixels, and for the pixels (2017), A. Bansal et al. [[pdf]](http://arxiv.org/pdf/1702.06506v1.pdf)
+      url: http://arxiv.org/pdf/1702.06506v1.pdf
+    - title: Batch renormalization
+      description: Towards reducing minibatch dependence in batch-normalized models (2017), S. Ioffe. [[pdf]](https://arxiv.org/abs/1702.03275)
+      url: https://arxiv.org/abs/1702.03275
+    - title: Wasserstein GAN (2017), M. Arjovsky et al.
+      description: ""
+      url: https://arxiv.org/pdf/1701.07875v1
+    - title: Understanding deep learning requires rethinking generalization (2017), C. Zhang et al.
+      description: ""
+      url: https://arxiv.org/pdf/1611.03530
+    - title: Least squares generative adversarial networks (2016), X. Mao et al.
+      description: ""
+      url: https://arxiv.org/abs/1611.04076v2
+  - title: Old Papers
+    description: Classic papers published before 2012
+    links:
+    - title: An analysis of single-layer networks in unsupervised feature learning (2011), A. Coates et al.
+      description: ""
+      url: http://machinelearning.wustl.edu/mlpapers/paper_files/AISTATS2011_CoatesNL11.pdf
+    - title: Deep sparse rectifier neural networks (2011), X. Glorot et al.
+      description: ""
+      url: http://machinelearning.wustl.edu/mlpapers/paper_files/AISTATS2011_GlorotBB11.pdf
+    - title: Natural language processing (almost) from scratch (2011), R. Collobert et al.
+      description: ""
+      url: http://arxiv.org/pdf/1103.0398
+    - title: Recurrent neural network based language model (2010), T. Mikolov et al.
+      description: ""
+      url: http://www.fit.vutbr.cz/research/groups/speech/servite/2010/rnnlm_mikolov.pdf
+    - title: Stacked denoising autoencoders
+      description: Learning useful representations in a deep network with a local denoising criterion (2010), P. Vincent et al. [[pdf]](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.297.3484&rep=rep1&type=pdf)
+      url: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.297.3484&rep=rep1&type=pdf
+    - title: Learning mid-level features for recognition (2010), Y. Boureau
+      description: ""
+      url: http://ece.duke.edu/~lcarin/boureau-cvpr-10.pdf
+    - title: A practical guide to training restricted boltzmann machines (2010), G. Hinton
+      description: ""
+      url: http://www.csri.utoronto.ca/~hinton/absps/guideTR.pdf
+    - title: Understanding the difficulty of training deep feedforward neural networks (2010), X. Glorot and Y. Bengio
+      description: ""
+      url: http://machinelearning.wustl.edu/mlpapers/paper_files/AISTATS2010_GlorotB10.pdf
+    - title: Why does unsupervised pre-training help deep learning (2010), D. Erhan et al.
+      description: ""
+      url: http://machinelearning.wustl.edu/mlpapers/paper_files/AISTATS2010_ErhanCBV10.pdf
+    - title: Learning deep architectures for AI (2009), Y. Bengio.
+      description: ""
+      url: http://sanghv.com/download/soft/machine%20learning,%20artificial%20intelligence,%20mathematics%20ebooks/ML/learning%20deep%20architectures%20for%20AI%20(2009).pdf
+    - title: Convolutional deep belief networks for scalable unsupervised learning of hierarchical representations (2009), H. Lee et al.
+      description: ""
+      url: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.149.802&rep=rep1&type=pdf
+    - title: Greedy layer-wise training of deep networks (2007), Y. Bengio et al.
+      description: ""
+      url: http://machinelearning.wustl.edu/mlpapers/paper_files/NIPS2006_739.pdf
+    - title: Reducing the dimensionality of data with neural networks, G. Hinton and R. Salakhutdinov.
+      description: ""
+      url: http://homes.mpimf-heidelberg.mpg.de/~mhelmsta/pdf/2006%20Hinton%20Salakhudtkinov%20Science.pdf
+    - title: A fast learning algorithm for deep belief nets (2006), G. Hinton et al.
+      description: ""
+      url: http://nuyoo.utm.mx/~jjf/rna/A8%20A%20fast%20learning%20algorithm%20for%20deep%20belief%20nets.pdf
+    - title: Gradient-based learning applied to document recognition (1998), Y. LeCun et al.
+      description: ""
+      url: http://yann.lecun.com/exdb/publis/pdf/lecun-01a.pdf
+    - title: Long short-term memory (1997), S. Hochreiter and J. Schmidhuber.
+      description: ""
+      url: http://www.mitpressjournals.org/doi/pdfplus/10.1162/neco.1997.9.8.1735
+  - title: HW / SW / Dataset
+    links:
+    - title: SQuAD
+      description: 100,000+ Questions for Machine Comprehension of Text (2016), Rajpurkar et al. [[pdf]](https://arxiv.org/pdf/1606.05250.pdf)
+      url: https://arxiv.org/pdf/1606.05250.pdf
+    - title: OpenAI gym (2016), G. Brockman et al.
+      description: ""
+      url: https://arxiv.org/pdf/1606.01540
+    - title: TensorFlow
+      description: Large-scale machine learning on heterogeneous distributed systems (2016), M. Abadi et al. [[pdf]](http://arxiv.org/pdf/1603.04467)
+      url: http://arxiv.org/pdf/1603.04467
+    - title: Torch7
+      description: A matlab-like environment for machine learning, R. Collobert et al. [[pdf]](https://ronan.collobert.com/pub/matos/2011_torch7_nipsw.pdf)
+      url: https://ronan.collobert.com/pub/matos/2011_torch7_nipsw.pdf
+    - title: MatConvNet
+      description: Convolutional neural networks for matlab (2015), A. Vedaldi and K. Lenc [[pdf]](http://arxiv.org/pdf/1412.4564)
+      url: http://arxiv.org/pdf/1412.4564
+    - title: Imagenet large scale visual recognition challenge (2015), O. Russakovsky et al.
+      description: ""
+      url: http://arxiv.org/pdf/1409.0575
+    - title: Caffe
+      description: Convolutional architecture for fast feature embedding (2014), Y. Jia et al. [[pdf]](http://arxiv.org/pdf/1408.5093)
+      url: http://arxiv.org/pdf/1408.5093
+  - title: Book / Survey / Review
+    links:
+    - title: On the Origin of Deep Learning (2017), H. Wang and Bhiksha Raj.
+      description: ""
+      url: https://arxiv.org/pdf/1702.07800
+    - title: Deep Reinforcement Learning
+      description: An Overview (2017), Y. Li, [[pdf]](http://arxiv.org/pdf/1701.07274v2.pdf)
+      url: http://arxiv.org/pdf/1701.07274v2.pdf
+    - title: Neural Machine Translation and Sequence-to-sequence Models(2017)
+      description: A Tutorial, G. Neubig. [[pdf]](http://arxiv.org/pdf/1703.01619v1.pdf)
+      url: http://arxiv.org/pdf/1703.01619v1.pdf
+    - title: LSTM
+      description: A search space odyssey (2016), K. Greff et al. [[pdf]](https://arxiv.org/pdf/1503.04069.pdf?utm_content=buffereddc5&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer)
+      url: https://arxiv.org/pdf/1503.04069.pdf?utm_content=buffereddc5&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer
+    - title: Tutorial on Variational Autoencoders (2016), C. Doersch.
+      description: ""
+      url: https://arxiv.org/pdf/1606.05908
+    - title: Deep learning (2015), Y. LeCun, Y. Bengio and G. Hinton
+      description: ""
+      url: https://www.cs.toronto.edu/~hinton/absps/NatureDeepReview.pdf
+    - title: Deep learning in neural networks
+      description: An overview (2015), J. Schmidhuber [[pdf]](http://arxiv.org/pdf/1404.7828)
+      url: http://arxiv.org/pdf/1404.7828
+    - title: Representation learning
+      description: A review and new perspectives (2013), Y. Bengio et al. [[pdf]](http://arxiv.org/pdf/1206.5538)
+      url: http://arxiv.org/pdf/1206.5538
+  - title: Video Lectures / Tutorials / Blogs
+    description: (Lectures)
+    links:
+    - title: "[web]"
+      description: NIPS 2016 Tutorials, Long Beach
+      url: https://nips.cc/Conferences/2016/Schedule?type=Tutorial
+    - title: "[web]"
+      description: ICML 2016 Tutorials, New York City
+      url: http://techtalks.tv/icml/2016/tutorials/
+    - title: "[web]"
+      description: ICLR 2016 Videos, San Juan
+      url: http://videolectures.net/iclr2016_san_juan/
+    - title: "[web]"
+      description: OpenAI
+      url: https://www.openai.com/
+    - title: "[web]"
+      description: Distill
+      url: http://distill.pub/
+    - title: "[web]"
+      description: Andrej Karpathy Blog
+      url: http://karpathy.github.io/
+    - title: "[Web]"
+      description: Colah's Blog
+      url: http://colah.github.io/
+    - title: "[Web]"
+      description: WildML
+      url: http://www.wildml.com/
+    - title: "[web]"
+      description: FastML
+      url: http://www.fastml.com/
+    - title: "[web]"
+      description: TheMorningPaper
+      url: https://blog.acolyer.org
+  - title: "Appendix: More than Top 100"
+    description: (2016)
+    links:
+    - title: A character-level decoder without explicit segmentation for neural machine translation (2016), J. Chung et al.
+      description: ""
+      url: https://arxiv.org/pdf/1603.06147
+    - title: Weakly supervised object localization with multi-fold multiple instance learning (2017), R. Gokberk et al.
+      description: ""
+      url: https://arxiv.org/pdf/1503.00949
+    - title: Brain tumor segmentation with deep neural networks (2017), M. Havaei et al.
+      description: ""
+      url: https://arxiv.org/pdf/1505.03540
+    - title: Professor Forcing
+      description: A New Algorithm for Training Recurrent Networks (2016), A. Lamb et al. [[pdf]](https://arxiv.org/pdf/1610.09038)
+      url: https://arxiv.org/pdf/1610.09038
+    - title: Understanding convolutional neural networks (2016), J. Koushik
+      description: ""
+      url: https://arxiv.org/pdf/1605.09081v1
+    - title: Taking the human out of the loop
+      description: A review of bayesian optimization (2016), B. Shahriari et al. [[pdf]](https://www.cs.ox.ac.uk/people/nando.defreitas/publications/BayesOptLoop.pdf)
+      url: https://www.cs.ox.ac.uk/people/nando.defreitas/publications/BayesOptLoop.pdf
+    - title: Adaptive computation time for recurrent neural networks (2016), A. Graves
+      description: ""
+      url: http://arxiv.org/pdf/1603.08983
+    - title: Densely connected convolutional networks (2016), G. Huang et al.
+      description: ""
+      url: https://arxiv.org/pdf/1608.06993v1
+    - title: Continuous deep q-learning with model-based acceleration (2016), S. Gu et al.
+      description: ""
+      url: http://www.jmlr.org/proceedings/papers/v48/gu16.pdf
+    - title: A thorough examination of the cnn/daily mail reading comprehension task (2016), D. Chen et al.
+      description: ""
+      url: https://arxiv.org/pdf/1606.02858
+    - title: Achieving open vocabulary neural machine translation with hybrid word-character models, M. Luong and C. Manning.
+      description: ""
+      url: https://arxiv.org/pdf/1604.00788
+    - title: Very Deep Convolutional Networks for Natural Language Processing (2016), A. Conneau et al.
+      description: ""
+      url: https://arxiv.org/pdf/1606.01781
+    - title: Bag of tricks for efficient text classification (2016), A. Joulin et al.
+      description: ""
+      url: https://arxiv.org/pdf/1607.01759
+    - title: Efficient piecewise training of deep structured models for semantic segmentation (2016), G. Lin et al.
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Lin_Efficient_Piecewise_Training_CVPR_2016_paper.pdf
+    - title: Learning to compose neural networks for question answering (2016), J. Andreas et al.
+      description: ""
+      url: https://arxiv.org/pdf/1601.01705
+    - title: Perceptual losses for real-time style transfer and super-resolution (2016), J. Johnson et al.
+      description: ""
+      url: https://arxiv.org/pdf/1603.08155
+    - title: Reading text in the wild with convolutional neural networks (2016), M. Jaderberg et al.
+      description: ""
+      url: http://arxiv.org/pdf/1412.1842
+    - title: What makes for effective detection proposals? (2016), J. Hosang et al.
+      description: ""
+      url: https://arxiv.org/pdf/1502.05082
+    - title: Inside-outside net
+      description: Detecting objects in context with skip pooling and recurrent neural networks (2016), S. Bell et al. [[pdf]](http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Bell_Inside-Outside_Net_Detecting_CVPR_2016_paper.pdf).
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Bell_Inside-Outside_Net_Detecting_CVPR_2016_paper.pdf
+    - title: Instance-aware semantic segmentation via multi-task network cascades (2016), J. Dai et al.
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Dai_Instance-Aware_Semantic_Segmentation_CVPR_2016_paper.pdf
+    - title: Conditional image generation with pixelcnn decoders (2016), A. van den Oord et al.
+      description: ""
+      url: http://papers.nips.cc/paper/6527-tree-structured-reinforcement-learning-for-sequential-object-localization.pdf
+    - title: Deep networks with stochastic depth (2016), G. Huang et al.,
+      description: ""
+      url: https://arxiv.org/pdf/1603.09382
+    - title: Consistency and Fluctuations For Stochastic Gradient Langevin Dynamics (2016), Yee Whye Teh et al.
+      description: ""
+      url: http://www.jmlr.org/papers/volume17/teh16a/teh16a.pdf
+    - title: Ask your neurons
+      description: A neural-based approach to answering questions about images (2015), M. Malinowski et al. [[pdf]](http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Malinowski_Ask_Your_Neurons_ICCV_2015_paper.pdf)
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Malinowski_Ask_Your_Neurons_ICCV_2015_paper.pdf
+    - title: Exploring models and data for image question answering (2015), M. Ren et al.
+      description: ""
+      url: http://papers.nips.cc/paper/5640-stochastic-variational-inference-for-hidden-markov-models.pdf
+    - title: Are you talking to a machine? dataset and methods for multilingual image question (2015), H. Gao et al.
+      description: ""
+      url: http://papers.nips.cc/paper/5641-are-you-talking-to-a-machine-dataset-and-methods-for-multilingual-image-question.pdf
+    - title: Mind's eye
+      description: A recurrent visual representation for image caption generation (2015), X. Chen and C. Zitnick. [[pdf]](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Chen_Minds_Eye_A_2015_CVPR_paper.pdf)
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Chen_Minds_Eye_A_2015_CVPR_paper.pdf
+    - title: From captions to visual concepts and back (2015), H. Fang et al.
+      description: .
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Fang_From_Captions_to_2015_CVPR_paper.pdf
+    - title: Towards AI-complete question answering
+      description: A set of prerequisite toy tasks (2015), J. Weston et al. [[pdf]](http://arxiv.org/pdf/1502.05698)
+      url: http://arxiv.org/pdf/1502.05698
+    - title: Ask me anything
+      description: Dynamic memory networks for natural language processing (2015), A. Kumar et al. [[pdf]](http://arxiv.org/pdf/1506.07285)
+      url: http://arxiv.org/pdf/1506.07285
+    - title: Unsupervised learning of video representations using LSTMs (2015), N. Srivastava et al.
+      description: ""
+      url: http://www.jmlr.org/proceedings/papers/v37/srivastava15.pdf
+    - title: Deep compression
+      description: Compressing deep neural networks with pruning, trained quantization and huffman coding (2015), S. Han et al. [[pdf]](https://arxiv.org/pdf/1510.00149)
+      url: https://arxiv.org/pdf/1510.00149
+    - title: Improved semantic representations from tree-structured long short-term memory networks (2015), K. Tai et al.
+      description: ""
+      url: https://arxiv.org/pdf/1503.00075
+    - title: Character-aware neural language models (2015), Y. Kim et al.
+      description: ""
+      url: https://arxiv.org/pdf/1508.06615
+    - title: Grammar as a foreign language (2015), O. Vinyals et al.
+      description: ""
+      url: http://papers.nips.cc/paper/5635-grammar-as-a-foreign-language.pdf
+    - title: Trust Region Policy Optimization (2015), J. Schulman et al.
+      description: ""
+      url: http://www.jmlr.org/proceedings/papers/v37/schulman15.pdf
+    - title: Beyond short snippents
+      description: Deep networks for video classification (2015) [[pdf]](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Ng_Beyond_Short_Snippets_2015_CVPR_paper.pdf)
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Ng_Beyond_Short_Snippets_2015_CVPR_paper.pdf
+    - title: Learning Deconvolution Network for Semantic Segmentation (2015), H. Noh et al.
+      description: ""
+      url: https://arxiv.org/pdf/1505.04366v1
+    - title: Learning spatiotemporal features with 3d convolutional networks (2015), D. Tran et al.
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Tran_Learning_Spatiotemporal_Features_ICCV_2015_paper.pdf
+    - title: Understanding neural networks through deep visualization (2015), J. Yosinski et al.
+      description: ""
+      url: https://arxiv.org/pdf/1506.06579
+    - title: An Empirical Exploration of Recurrent Network Architectures (2015), R. Jozefowicz et al.
+      description: ""
+      url: http://www.jmlr.org/proceedings/papers/v37/jozefowicz15.pdf
+    - title: Deep generative image models using a￼ laplacian pyramid of adversarial networks (2015), E.Denton et al.
+      description: ""
+      url: http://papers.nips.cc/paper/5773-deep-generative-image-models-using-a-laplacian-pyramid-of-adversarial-networks.pdf
+    - title: Gated Feedback Recurrent Neural Networks (2015), J. Chung et al.
+      description: ""
+      url: http://www.jmlr.org/proceedings/papers/v37/chung15.pdf
+    - title: Fast and accurate deep network learning by exponential linear units (ELUS) (2015), D. Clevert et al.
+      description: ""
+      url: https://arxiv.org/pdf/1511.07289.pdf%5Cnhttp://arxiv.org/abs/1511.07289%5Cnhttp://arxiv.org/abs/1511.07289
+    - title: Pointer networks (2015), O. Vinyals et al.
+      description: ""
+      url: http://papers.nips.cc/paper/5866-pointer-networks.pdf
+    - title: Visualizing and Understanding Recurrent Networks (2015), A. Karpathy et al.
+      description: ""
+      url: https://arxiv.org/pdf/1506.02078
+    - title: Attention-based models for speech recognition (2015), J. Chorowski et al.
+      description: ""
+      url: http://papers.nips.cc/paper/5847-attention-based-models-for-speech-recognition.pdf
+    - title: End-to-end memory networks (2015), S. Sukbaatar et al.
+      description: ""
+      url: http://papers.nips.cc/paper/5846-end-to-end-memory-networks.pdf
+    - title: Describing videos by exploiting temporal structure (2015), L. Yao et al.
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Yao_Describing_Videos_by_ICCV_2015_paper.pdf
+    - title: A neural conversational model (2015), O. Vinyals and Q. Le.
+      description: ""
+      url: https://arxiv.org/pdf/1506.05869.pdf
+    - title: Improving distributional similarity with lessons learned from word embeddings, O. Levy et al. [[pdf]]
+      description: )
+      url: https://www.transacl.org/ojs/index.php/tacl/article/download/570/124
+    - title: Transition-Based Dependency Parsing with Stack Long Short-Term Memory (2015), C. Dyer et al.
+      description: ""
+      url: http://aclweb.org/anthology/P/P15/P15-1033.pdf
+    - title: Improved Transition-Based Parsing by Modeling Characters instead of Words with LSTMs (2015), M. Ballesteros et al.
+      description: ""
+      url: http://aclweb.org/anthology/D/D15/D15-1041.pdf
+    - title: Finding function in form
+      description: Compositional character models for open vocabulary word representation (2015), W. Ling et al. [[pdf]](http://aclweb.org/anthology/D/D15/D15-1176.pdf)
+      url: http://aclweb.org/anthology/D/D15/D15-1176.pdf
+    - title: DeepPose
+      description: Human pose estimation via deep neural networks (2014), A. Toshev and C. Szegedy [[pdf]](http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Toshev_DeepPose_Human_Pose_2014_CVPR_paper.pdf)
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Toshev_DeepPose_Human_Pose_2014_CVPR_paper.pdf
+    - title: Recurrent models of visual attention (2014), V. Mnih et al.
+      description: ""
+      url: http://arxiv.org/pdf/1406.6247.pdf
+    - title: Empirical evaluation of gated recurrent neural networks on sequence modeling (2014), J. Chung et al.
+      description: ""
+      url: https://arxiv.org/pdf/1412.3555
+    - title: Addressing the rare word problem in neural machine translation (2014), M. Luong et al.
+      description: ""
+      url: https://arxiv.org/pdf/1410.8206
+    - title: Recurrent neural network regularization (2014), W. Zaremba et al.
+      description: ""
+      url: http://arxiv.org/pdf/1409.2329
+    - title: Intriguing properties of neural networks (2014), C. Szegedy et al.
+      description: ""
+      url: https://arxiv.org/pdf/1312.6199.pdf
+    - title: Towards end-to-end speech recognition with recurrent neural networks (2014), A. Graves and N. Jaitly.
+      description: ""
+      url: http://www.jmlr.org/proceedings/papers/v32/graves14.pdf
+    - title: Scalable object detection using deep neural networks (2014), D. Erhan et al.
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Erhan_Scalable_Object_Detection_2014_CVPR_paper.pdf
+    - title: On the importance of initialization and momentum in deep learning (2013), I. Sutskever et al.
+      description: ""
+      url: http://machinelearning.wustl.edu/mlpapers/paper_files/icml2013_sutskever13.pdf
+    - title: Regularization of neural networks using dropconnect (2013), L. Wan et al.
+      description: ""
+      url: http://machinelearning.wustl.edu/mlpapers/paper_files/icml2013_wan13.pdf
+    - title: Learning Hierarchical Features for Scene Labeling (2013), C. Farabet et al.
+      description: ""
+      url: https://hal-enpc.archives-ouvertes.fr/docs/00/74/20/77/PDF/farabet-pami-13.pdf
+    - title: Linguistic Regularities in Continuous Space Word Representations (2013), T. Mikolov et al.
+      description: ""
+      url: "http://www.aclweb.org/anthology/N13-1#page=784"
+    - title: Large scale distributed deep networks (2012), J. Dean et al.
+      description: ""
+      url: http://papers.nips.cc/paper/4687-large-scale-distributed-deep-networks.pdf
+    - title: A Fast and Accurate Dependency Parser using Neural Networks. Chen and Manning.
+      description: ""
+      url: http://cs.stanford.edu/people/danqi/papers/emnlp2014.pdf

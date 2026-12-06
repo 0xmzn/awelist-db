@@ -1,0 +1,140 @@
+- title: Bindings
+  links:
+  - title: RxAndroid
+    description: Android specific bindings for RxJava.
+    url: https://github.com/ReactiveX/RxAndroid
+  - title: RxBinding
+    description: RxJava binding APIs for Android UI widgets from the platform and support libraries.
+    url: https://github.com/JakeWharton/RxBinding
+  - title: rx-preferences
+    description: Reactive `SharedPreferences` for Android.
+    url: https://github.com/f2prateek/rx-preferences
+  - title: RxPermissions
+    description: Android M runtime permissions powered by RxJava.
+    url: https://github.com/tbruyelle/RxPermissions
+  - title: SQLBrite
+    description: A lightweight wrapper around SQLiteOpenHelper and ContentResolver which introduces reactive stream semantics to queries.
+    url: https://github.com/square/sqlbrite
+  - title: Android-ReactiveLocation
+    description: Small library that wraps Google Play Service API in brilliant RxJava Observables reducing boilerplate to minimum.
+    url: https://github.com/mcharmas/Android-ReactiveLocation
+  - title: ReactiveNetwork
+    description: Android library listening network connection state and change of the WiFi signal strength with RxJava Observables.
+    url: https://github.com/pwittchen/ReactiveNetwork
+  - title: ReactiveSensors
+    description: Android library monitoring hardware sensors with RxJava Observables.
+    url: https://github.com/pwittchen/ReactiveSensors
+  - title: RxPalette
+    description: RxJava bindings for the Palette library on Android.
+    url: https://github.com/hzsweers/RxPalette
+  - title: rxjava-jdbc
+    description: Efficient execution and functional composition of database calls using jdbc and RxJava Observables.
+    url: https://github.com/davidmoten/rxjava-jdbc
+  - title: rxjava-file
+    description: RxJava observables for files including NIO events.
+    url: https://github.com/davidmoten/rxjava-file
+  - title: RxTuples
+    description: Simple tuples to use with RxJava.
+    url: https://github.com/pakoito/RxTuples
+  - title: RxAnimationBinding
+    description: RxJava binding APIs for Android's animations.
+    url: https://github.com/blipinsk/RxAnimationBinding
+- title: Utilities
+  links:
+  - title: RxJavaAsyncUtil
+    description: Async utilities for RxJava.
+    url: https://github.com/ReactiveX/RxJavaAsyncUtil
+  - title: RxJavaJoins
+    description: Joins operators for RxJava.
+    url: https://github.com/ReactiveX/RxJavaJoins
+  - title: RxJavaMath
+    description: Math operators for RxJava.
+    url: https://github.com/ReactiveX/RxJavaMath
+  - title: RxJavaString
+    description: String and Byte operators for RxJava.
+    url: https://github.com/ReactiveX/RxJavaString
+  - title: RxJavaComputationExpressions
+    description: Computation expressions for RxJava.
+    url: https://github.com/ReactiveX/RxJavaComputationExpressions
+  - title: rxjava-extras
+    description: Utilities for use with RxJava.
+    url: https://github.com/davidmoten/rxjava-extras
+  - title: RxActions
+    description: Simple ActionN composition to use with RxJava.
+    url: https://github.com/pakoito/RxActions
+  - title: RxRelay
+    description: RxJava types that are both an Observable and an Action1.
+    url: https://github.com/JakeWharton/RxRelay
+  - title: Frodo
+    description: Android Library for Logging RxJava Observables and Subscribers.
+    url: https://github.com/android10/frodo
+  - title: RxPartialApplication
+    description: Simple partial application for FuncN and ActionN on RxJava.
+    url: https://github.com/pakoito/RxPartialApplication
+  - title: RxCurrying
+    description: Simple currying for FuncN and ActionN on RxJava.
+    url: https://github.com/pakoito/RxCurrying
+  - title: RxEither
+    description: Either type for RxJava.
+    url: https://github.com/eleventigers/rxeither
+  - title: RxReplayingShare
+    description: An RxJava transformer which combines replay(1), publish(), and refCount() operators.
+    url: https://github.com/JakeWharton/RxReplayingShare
+  - title: RxFunctions
+    description: Advanced Function composition to use with RxJava.
+    url: https://github.com/pakoito/RxFunctions
+  - title: rxlint
+    description: An Android lint rule for RxJava code.
+    url: https://bitbucket.org/littlerobots/rxlint
+  - title: RxComprehensions
+    description: Reduce boilerplate in RxJava by abstracting chained flatMaps, concatMaps and switchMaps.
+    url: https://github.com/pakoito/RxComprehensions
+- title: Testing
+  links:
+  - title: assertj-rx
+    description: AssertJ assertions for RxJava Observables.
+    url: https://github.com/ribot/assertj-rx
+  - title: rxpresso
+    description: Easy Espresso UI testing for Android applications using RxJava.
+    url: https://github.com/novoda/rxpresso
+- title: Guides
+  links:
+  - title: RxJava-Android-Samples
+    description: Learning RxJava for Android by example.
+    url: https://github.com/kaushikgopal/RxJava-Android-Samples
+  - title: Intro-To-RxJava
+    description: An extensive tutorial on RxJava.
+    url: https://github.com/Froussios/Intro-To-RxJava
+- title: Articles
+  links:
+  - title: Rx glitches aren't actually a problem
+    description: Glitches are temporary inconsistencies emitted by Observables. André Staltz looks at why it's not really a problem.
+    url: http://staltz.com/rx-glitches-arent-actually-a-problem.html
+  - title: RxJava's repeatWhen and retryWhen, explained
+    description: "`repeatWhen` and `retryWhen` are fairly baffling at first glance. Dan Lew explains the operators in depth."
+    url: http://blog.danlew.net/2016/01/25/rxjavas-repeatwhen-and-retrywhen-explained/
+  - title: "RxJava - The Problem with Subjects"
+    description: Thomas Nield explains why `Subject` is not a panacea.
+    url: http://tomstechnicalblog.blogspot.co.uk/2016/03/rxjava-problem-with-subjects.html
+- title: Tools
+  links:
+  - title: RxMarbles
+    description: Interactive diagrams of Rx Observables.
+    url: http://rxmarbles.com/
+- title: Community
+  links:
+  - title: Google Group
+    description: ""
+    url: http://groups.google.com/d/forum/rxjava
+  - title: StackOverflow
+    description: ""
+    url: http://stackoverflow.com/search?q=rx-java
+  - title: "`@RxJava` on Twitter"
+    description: ""
+    url: http://twitter.com/RxJava
+  - title: "`ReactiveX/RxJava` on Gitter"
+    description: ""
+    url: https://gitter.im/ReactiveX/RxJava
+  - title: GitHub Issues
+    description: ""
+    url: https://github.com/ReactiveX/RxJava/issues

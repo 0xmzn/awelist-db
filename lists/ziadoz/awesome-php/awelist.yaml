@@ -1,0 +1,1917 @@
+- title: Contributing and Collaborating
+  description: Please see [CONTRIBUTING](https://github.com/ziadoz/awesome-php/blob/master/CONTRIBUTING.md), [CODE-OF-CONDUCT](https://github.com/ziadoz/awesome-php/blob/master/CODE-OF-CONDUCT.md) and [COLLABORATING](https://github.com/ziadoz/awesome-php/blob/master/COLLABORATING.md) for details.
+  subcategories:
+  - title: Composer Repositories
+    description: Composer Repositories.
+    links:
+    - title: Firegento
+      description: Magento Module Composer Repository.
+      url: https://packages.firegento.com/
+    - title: Packagist
+      description: The PHP Package Repository.
+      url: https://packagist.org/
+    - title: Packalyst
+      description: The Laravel package repository.
+      url: https://packalyst.com/
+    - title: Private Packagist
+      description: Composer package archive as a service for PHP.
+      url: https://packagist.com/
+    - title: WordPress Packagist
+      description: Manage your plugins with Composer.
+      url: https://wpackagist.org/
+  - title: Dependency Management
+    description: Libraries for dependency and package management.
+    links:
+    - title: Composer
+      description: A package and dependency manager.
+      url: https://getcomposer.org/
+    - title: Composer Installers
+      description: A multi-framework Composer library installer.
+      url: https://github.com/composer/installers
+    - title: Phive
+      description: A PHAR manager.
+      url: https://phar.io/
+    - title: Pie
+      description: The official PHP installer for extensions.
+      url: https://github.com/php/pie
+  - title: Dependency Management Extras
+    description: Extras related to dependency management.
+    links:
+    - title: Composer Merge Plugin
+      description: A composer plugin to merge several `composer.json` files.
+      url: https://github.com/wikimedia/composer-merge-plugin
+    - title: Composer Normalize
+      description: A plugin for normalizing `composer.json` files.
+      url: https://github.com/ergebnis/composer-normalize
+    - title: Composer Patches
+      description: A plugin for Composer to apply patches.
+      url: https://github.com/cweagans/composer-patches
+    - title: Composer Prefer Lowest Validator
+      description: A plugin to check if minimum dependencies can be installed and tested.
+      url: https://github.com/dereuromark/composer-prefer-lowest
+    - title: Composer Require Checker
+      description: CLI tool to analyze composer dependencies and verify that no unknown symbols are used in the sources of a package.
+      url: https://github.com/maglnet/ComposerRequireChecker
+    - title: Composer Unused
+      description: A CLI Tool to scan for unused composer packages.
+      url: https://github.com/composer-unused/composer-unused
+    - title: Repman
+      description: A private PHP package repository manager and Packagist proxy.
+      url: https://repman.io
+    - title: Satis
+      description: A static Composer repository generator.
+      url: https://github.com/composer/satis
+  - title: Frameworks
+    description: Web development frameworks.
+    links:
+    - title: CakePHP
+      description: A rapid application development framework.
+      url: https://cakephp.org/
+    - title: CodeIgniter
+      description: A powerful PHP framework with a very small footprint.
+      url: https://codeigniter.com/
+    - title: Ecotone
+      description: A Service Bus for PHP based on architectural principles of DDD CQRS and Event Sourcing.
+      url: https://docs.ecotone.tech/
+    - title: Laminas
+      description: A framework comprised of individual components (previously Zend Framework).
+      url: https://getlaminas.org/
+    - title: Laravel
+      description: A web application framework with expressive, elegant syntax.
+      url: https://laravel.com/
+    - title: Nette
+      description: A web framework comprised of mature components.
+      url: https://nette.org
+    - title: Phalcon
+      description: A framework implemented as a C extension.
+      url: https://phalcon.io/
+    - title: Spiral
+      description: A high-performance PHP/Go framework.
+      url: https://spiral.dev/
+    - title: Symfony
+      description: A set of reusable components and a web framework.
+      url: https://symfony.com/
+    - title: Tempest
+      description: A framework that gets out of your way.
+      url: https://github.com/tempestphp/tempest-framework
+    - title: Yii2
+      description: A fast, secure, and efficient web framework.
+      url: https://github.com/yiisoft/yii2/
+  - title: Framework Extras
+    description: Extras related to web development frameworks.
+    links:
+    - title: CakePHP CRUD
+      description: A Rapid Application Development (RAD) plugin for CakePHP.
+      url: https://github.com/friendsofcake/crud
+    - title: Filament PHP
+      description: A powerful open source UI framework for Laravel.
+      url: https://filamentphp.com/
+    - title: Inertia.js
+      description: An adapter for building single-page applications using server-side routing and controllers, without a separate API.
+      url: https://inertiajs.com/
+    - title: LaravelS
+      description: An out-of-the-box adapter between Laravel/Lumen and Swoole.
+      url: https://github.com/hhxsv5/laravel-s
+    - title: Livewire
+      description: Powerful, dynamic, front-end UIs without leaving PHP.
+      url: https://livewire.laravel.com/
+  - title: Content Management Systems (CMS)
+    description: Tools for managing digital content.
+    links:
+    - title: Backdrop
+      description: A CMS targeting small-to-medium-sized business and non-profits (a fork of Drupal).
+      url: https://backdropcms.org
+    - title: Concrete5
+      description: A CMS targeting users with a minimum of technical skills.
+      url: https://www.concretecms.com/
+    - title: CraftCMS
+      description: A flexible, user-friendly CMS for creating custom digital experiences on the web and beyond.
+      url: https://github.com/craftcms/cms
+    - title: Drupal
+      description: An enterprise level CMS.
+      url: https://new.drupal.org/home
+    - title: Grav
+      description: A modern flat-file CMS.
+      url: https://github.com/getgrav/grav
+    - title: Joomla
+      description: Another leading CMS.
+      url: https://www.joomla.org/
+    - title: Kirby
+      description: A flat-file CMS that adapts to any project.
+      url: https://getkirby.com/
+    - title: Magento
+      description: A widely used open-source e-commerce platform.
+      url: https://github.com/magento/magento2
+    - title: Moodle
+      description: An open-source learning platform.
+      url: https://github.com/moodle/moodle
+    - title: OctoberCMS
+      description: A CMS built on Laravel.
+      url: https://octobercms.com/
+    - title: OpenMage
+      description: Fork of EoL Magento 1 e-commerce platform.
+      url: https://github.com/OpenMage/magento-lts
+    - title: Pico CMS
+      description: A lightweight flat-file CMS.
+      url: https://picocms.org/
+    - title: Silverstripe
+      description: A simple, flexible, and secure CMS.
+      url: https://www.silverstripe.org/
+    - title: Statamic
+      description: A flat-file and Git-based CMS built on Laravel.
+      url: https://statamic.com/
+    - title: Sulu
+      description: "A user- and developer-friendly CMS built on the Symfony Framework."
+      url: https://sulu.io/
+    - title: TYPO3
+      description: An enterprise level CMS.
+      url: https://typo3.org
+    - title: WinterCMS
+      description: A community-maintained fork of OctoberCMS built on Laravel.
+      url: https://wintercms.com
+    - title: WordPress
+      description: A blogging platform and CMS.
+      url: https://github.com/WordPress/WordPress
+  - title: Components
+    description: Standalone components from web development frameworks and development groups.
+    links:
+    - title: Aura
+      description: Independent components, fully decoupled from each other and from any framework.
+      url: https://auraphp.com/
+    - title: CakePHP Plugins
+      description: A directory of CakePHP plugins.
+      url: https://plugins.cakephp.org/
+    - title: Laminas Components
+      description: The components that make the Laminas Framework.
+      url: https://docs.laminas.dev/components/
+    - title: Laravel Components
+      description: The Laravel Framework components.
+      url: https://github.com/illuminate
+    - title: League of Extraordinary Packages
+      description: A PHP package development group.
+      url: https://thephpleague.com/
+    - title: Spatie Open Source
+      description: A collection of open-source PHP and Laravel packages.
+      url: https://spatie.be/open-source
+    - title: Symfony Packages
+      description: Decoupled libraries for PHP applications.
+      url: https://symfony.com/packages
+  - title: Micro Frameworks
+    description: Micro frameworks and routers.
+    links:
+    - title: Laravel Zero
+      description: A micro-framework for console applications.
+      url: https://laravel-zero.com
+    - title: Mezzio
+      description: A micro-framework by Laminas.
+      url: https://getexpressive.org/
+    - title: Minicli
+      description: Minimalist, dependency-free framework for building CLI-centric PHP applications.
+      url: https://github.com/minicli/minicli
+    - title: Silly
+      description: A micro-framework for CLI applications.
+      url: https://github.com/mnapoli/silly
+    - title: Slim
+      description: Another simple micro framework.
+      url: https://www.slimframework.com/
+  - title: Micro Framework Extras
+    description: Extras related to micro frameworks and routers.
+    links:
+    - title: Slim Skeleton
+      description: A skeleton for Slim.
+      url: https://github.com/slimphp/Slim-Skeleton
+    - title: Slim PHP View
+      description: A simple PHP renderer for Slim.
+      url: https://github.com/slimphp/PHP-View
+  - title: Routers
+    description: Libraries for handling application routing.
+    links:
+    - title: Aura.Router
+      description: A full-featured routing library.
+      url: https://github.com/auraphp/Aura.Router
+    - title: Fast Route
+      description: A fast routing library.
+      url: https://github.com/nikic/FastRoute
+    - title: Klein
+      description: A flexible router.
+      url: https://github.com/klein/klein.php
+    - title: Route
+      description: A routing library built on top of Fast Route.
+      url: https://github.com/thephpleague/route
+  - title: Templating
+    description: Libraries and tools for templating and lexing.
+    links:
+    - title: Latte
+      description: The safest and truly intuitive templates for PHP.
+      url: https://latte.nette.org/
+    - title: MtHaml
+      description: A PHP implementation of the HAML template language.
+      url: https://github.com/arnaud-lb/MtHaml
+    - title: Mustache
+      description: A PHP implementation of the Mustache template language.
+      url: https://github.com/bobthecow/mustache.php
+    - title: PHPTAL
+      description: A PHP implementation of the [TAL](https://en.wikipedia.org/wiki/Template_Attribute_Language) templating language.
+      url: https://phptal.org/
+    - title: Plates
+      description: A native PHP templating library.
+      url: https://platesphp.com/
+    - title: Smarty
+      description: A template engine to complement PHP.
+      url: https://www.smarty.net/
+    - title: Twig
+      description: A comprehensive templating language.
+      url: https://twig.symfony.com/
+  - title: Static Site Generators
+    description: Tools for pre-processing content to generate web pages.
+    links:
+    - title: Cecil
+      description: A simple and powerful content-driven static site generator.
+      url: https://cecil.app/
+    - title: Couscous
+      description: A tool for converting Markdown documentation into websites.
+      url: https://couscous.io
+    - title: Jigsaw
+      description: Simple static sites with Laravel's Blade.
+      url: https://jigsaw.tighten.com/
+    - title: Sculpin
+      description: A tool that converts Markdown and Twig into static HTML.
+      url: https://sculpin.io
+  - title: HTTP
+    description: Libraries for working with HTTP.
+    links:
+    - title: Buzz
+      description: Another HTTP client.
+      url: https://github.com/kriswallsmith/Buzz
+    - title: Guzzle
+      description: A comprehensive HTTP client.
+      url: https://github.com/guzzle/guzzle
+    - title: HTTPlug
+      description: An HTTP client abstraction without binding to a specific implementation.
+      url: https://httplug.io
+    - title: Nyholm PSR-7
+      description: A super lightweight PSR-7 implementation. Very strict and very fast.
+      url: https://github.com/Nyholm/psr7
+    - title: PHP VCR
+      description: A library for recording and replaying HTTP requests.
+      url: https://php-vcr.github.io/
+    - title: Requests
+      description: A simple HTTP library.
+      url: https://github.com/WordPress/Requests
+    - title: Retrofit
+      description: A library to ease creation of REST API clients.
+      url: https://github.com/tebru/retrofit-php
+    - title: Saloon
+      description: A framework for building beautiful API integrations and SDKs.
+      url: https://github.com/saloonphp/saloon
+    - title: Symfony HTTP Client
+      description: A component to fetch HTTP resources synchronously or asynchronously.
+      url: https://github.com/symfony/http-client
+    - title: Laminas Diactoros
+      description: PSR-7 HTTP Message implementation.
+      url: https://github.com/laminas/laminas-diactoros
+  - title: Scraping
+    description: Libraries for scraping websites and detecting crawlers.
+    links:
+    - title: Chrome PHP
+      description: Instrument headless Chrome/Chromium instances from PHP.
+      url: https://github.com/chrome-php/chrome
+    - title: CrawlerDetect
+      description: A PHP class for detecting bots/crawlers/spiders via the user agent.
+      url: https://github.com/JayBizzle/Crawler-Detect
+    - title: DiDOM
+      description: A super-fast HTML scrapper and parser.
+      url: https://github.com/Imangazaliev/DiDOM
+    - title: Embed
+      description: An information extractor from any web service or page.
+      url: https://github.com/php-embed/Embed
+    - title: PHP Spider
+      description: A configurable and extensible PHP web spider.
+      url: https://github.com/mvdbos/php-spider
+    - title: Symfony Panther
+      description: A browser testing and web crawling library for PHP and Symfony.
+      url: https://github.com/symfony/panther
+  - title: Middlewares
+    description: Libraries for building application using middlewares.
+    links:
+    - title: PSR-15 Middlewares
+      description: Inspiring collection of handy middlewares.
+      url: https://github.com/middlewares/psr15-middlewares
+    - title: Stack
+      description: A library of stackable middleware for Symfony.
+      url: https://github.com/stackphp
+    - title: Laminas Stratigility
+      description: Middleware for PHP built on top of PSR-7.
+      url: https://github.com/laminas/laminas-stratigility
+  - title: URL
+    description: Libraries for parsing URLs.
+    links:
+    - title: PHP Domain Parser
+      description: A domain suffix parser library.
+      url: https://github.com/jeremykendall/php-domain-parser
+    - title: sabre/uri
+      description: A functional URI manipulation library.
+      url: https://github.com/sabre-io/uri
+    - title: Uri
+      description: Another URL manipulation library.
+      url: https://github.com/thephpleague/uri
+  - title: Email
+    description: Libraries for sending and parsing email.
+    links:
+    - title: CssToInlineStyles
+      description: A library to inline CSS in email templates.
+      url: https://github.com/tijsverkoyen/CssToInlineStyles
+    - title: ddeboer/imap
+      description: Object-oriented, fully tested PHP IMAP library.
+      url: https://github.com/ddeboer/imap
+    - title: Email Reply Parser
+      description: An email reply parser library.
+      url: https://github.com/willdurand/EmailReplyParser
+    - title: Fetch
+      description: An IMAP library.
+      url: https://github.com/tedious/Fetch
+    - title: Mautic
+      description: Email marketing automation.
+      url: https://github.com/mautic/mautic
+    - title: PHPMailer
+      description: Another mailer solution.
+      url: https://github.com/PHPMailer/PHPMailer
+    - title: Symfony Mailer
+      description: A powerful library for creating and sending emails.
+      url: https://github.com/symfony/mailer
+  - title: Files
+    description: Libraries for file manipulation and MIME type detection.
+    links:
+    - title: CSV
+      description: A CSV data manipulation library.
+      url: https://github.com/thephpleague/csv
+    - title: Flysystem
+      description: Abstraction for local and remote filesystems.
+      url: https://github.com/thephpleague/Flysystem
+    - title: Gaufrette
+      description: A filesystem abstraction layer.
+      url: https://github.com/KnpLabs/Gaufrette
+    - title: PHP FFmpeg
+      description: A wrapper for the [FFmpeg](https://www.ffmpeg.org/) video library.
+      url: https://github.com/PHP-FFmpeg/PHP-FFmpeg/
+    - title: UnifiedArchive
+      description: A unified reader and writer of compressed archives.
+      url: https://github.com/wapmorgan/UnifiedArchive
+    - title: Parquet
+      description: PHP implementation of Parquet file format.
+      url: https://github.com/flow-php/parquet
+  - title: Streams
+    description: Libraries for working with streams.
+    links:
+    - title: ByteStream
+      description: An asynchronous stream abstraction.
+      url: https://amphp.org/byte-stream
+  - title: Dependency Injection
+    description: Libraries that implement the dependency injection design pattern.
+    links:
+    - title: Aura.Di
+      description: A serializable dependency injection container with constructor and setter injection, interface and trait awareness, configuration inheritance, and much more.
+      url: https://github.com/auraphp/Aura.Di
+    - title: Acclimate
+      description: A common interface to dependency injection containers and service locators.
+      url: https://github.com/AcclimateContainer/acclimate-container
+    - title: Auryn
+      description: A recursive dependency injector.
+      url: https://github.com/rdlowrey/Auryn
+    - title: Container
+      description: Another flexible dependency injection container.
+      url: https://github.com/thephpleague/container
+    - title: Disco
+      description: A PSR-11 compatible, annotation-based dependency injection container.
+      url: https://github.com/bitExpert/disco
+    - title: PHP-DI
+      description: A dependency injection container that supports autowiring.
+      url: https://php-di.org/
+    - title: Pimple
+      description: A tiny dependency injection container.
+      url: https://github.com/silexphp/Pimple
+    - title: Symfony DI
+      description: A dependency injection container component.
+      url: https://github.com/symfony/dependency-injection
+  - title: Imagery
+    description: Libraries for manipulating images.
+    links:
+    - title: Color Extractor
+      description: A library for extracting colours from images.
+      url: https://github.com/thephpleague/color-extractor
+    - title: Glide
+      description: An on-demand image manipulation library.
+      url: https://github.com/thephpleague/glide
+    - title: Image Hash
+      description: A library for generating perceptual image hashes.
+      url: https://github.com/jenssegers/imagehash
+    - title: Image Optimizer
+      description: A library for optimizing images.
+      url: https://github.com/psliwa/image-optimizer
+    - title: Imagine
+      description: An image manipulation library.
+      url: https://imagine.readthedocs.io/en/latest/index.html
+    - title: Intervention Image
+      description: Another image manipulation library.
+      url: https://github.com/Intervention/image
+    - title: PHP Image Workshop
+      description: Another image manipulation library.
+      url: https://github.com/Sybio/ImageWorkshop
+    - title: PHP QR Code
+      description: QR Code generator and reader.
+      url: https://github.com/chillerlan/php-qrcode/
+  - title: Testing
+    description: Libraries for testing codebases and generating test data.
+    links:
+    - title: Alice
+      description: An expressive fixture generation library.
+      url: https://github.com/nelmio/alice
+    - title: Behat
+      description: A behaviour driven development (BDD) testing framework.
+      url: https://docs.behat.org/en/latest/
+    - title: Codeception
+      description: A full stack testing framework.
+      url: https://github.com/Codeception/Codeception
+    - title: Faker
+      description: A fake data generator library.
+      url: https://github.com/fakerphp/faker
+    - title: Foundry
+      description: A fixture factory generation library for Doctrine.
+      url: https://github.com/zenstruck/foundry
+    - title: Infection
+      description: An AST-based PHP Mutation testing framework.
+      url: https://github.com/infection/infection
+    - title: Kahlan
+      description: Full stack Unit/BDD testing framework with built-in stub, mock and code-coverage support.
+      url: https://github.com/kahlan/kahlan
+    - title: Mink
+      description: Web acceptance testing.
+      url: https://mink.behat.org/en/latest/
+    - title: Mockery
+      description: A mock object library for testing.
+      url: https://github.com/mockery/mockery
+    - title: Nette Tester
+      description: A productive and enjoyable parallel unit testing framework.
+      url: https://github.com/nette/tester
+    - title: ParaTest
+      description: A parallel testing library for PHPUnit.
+      url: https://github.com/paratestphp/paratest
+    - title: Pest
+      description: A testing framework with a focus on simplicity.
+      url: https://pestphp.com/
+    - title: Phake
+      description: Another mock object library for testing.
+      url: https://github.com/phake/phake
+    - title: PHP-Mock
+      description: A mock library for built-in PHP functions (e.g. time()).
+      url: https://github.com/php-mock/php-mock
+    - title: PHP MySQL Engine
+      description: A MySQL engine written in pure PHP.
+      url: https://github.com/vimeo/php-mysql-engine
+    - title: PHPSpec
+      description: A design by specification unit testing library.
+      url: https://github.com/phpspec/phpspec
+    - title: PHPT
+      description: A test tool used by PHP itself.
+      url: https://php.github.io/php-src/miscellaneous/writing-tests.html
+    - title: PHPUnit
+      description: A unit testing framework.
+      url: https://github.com/sebastianbergmann/phpunit
+    - title: PHPUnit Polyfills
+      description: Simplifies running PHPUnit tests on multiple PHPUnit versions.
+      url: https://github.com/Yoast/PHPUnit-Polyfills/
+    - title: Prophecy
+      description: A highly opinionated mocking framework.
+      url: https://github.com/phpspec/prophecy
+    - title: VFS Stream
+      description: A virtual filesystem stream wrapper for testing.
+      url: https://github.com/bovigo/vfsStream
+  - title: Continuous Integration
+    description: Libraries and applications for continuous integration.
+    links:
+    - title: CircleCI
+      description: A continuous integration platform.
+      url: https://circleci.com
+    - title: GitLab CI
+      description: A continuous integration platform.
+      url: https://about.gitlab.com/solutions/continuous-integration/
+    - title: Jenkins
+      description: A continuous integration platform with [PHP support](https://www.jenkins.io/solutions/php/).
+      url: https://www.jenkins.io/
+    - title: SemaphoreCI
+      description: A continuous integration platform for open-source and private projects.
+      url: https://semaphore.io/
+    - title: Travis CI
+      description: A continuous integration platform.
+      url: https://www.travis-ci.com
+    - title: Setup PHP
+      description: A GitHub Action for PHP.
+      url: https://github.com/shivammathur/setup-php
+  - title: Documentation
+    description: Libraries for generating project documentation.
+    links:
+    - title: APIGen
+      description: Another API documentation generator.
+      url: https://github.com/apigen/apigen
+    - title: daux.io
+      description: A documentation generator that uses Markdown files.
+      url: https://github.com/dauxio/daux.io
+    - title: phpDocumentor
+      description: A documentation generator.
+      url: https://phpdoc.org/
+    - title: Scramble
+      description: Automatically generates OpenAPI documentation from your code without annotations.
+      url: https://github.com/dedoc/scramble
+    - title: zircote/swagger-php
+      description: Generate OpenAPI documentation for your RESTful API.
+      url: https://github.com/zircote/swagger-php
+  - title: Security
+    description: Libraries for generating secure random numbers, encrypting data and scanning and testing for vulnerabilities.
+    links:
+    - title: AntiXSS
+      description: A library that tries to preventing Cross-Site Scripting (XSS) attacks by blacklisting.
+      url: https://github.com/voku/anti-xss
+    - title: Halite
+      description: A simple library for encryption using [libsodium](https://github.com/jedisct1/libsodium).
+      url: https://paragonie.com/project/halite
+    - title: Optimus
+      description: Id obfuscation based on Knuth's multiplicative hashing method.
+      url: https://github.com/jenssegers/optimus
+    - title: OWASP
+      description: Explore the world of cyber security.
+      url: https://owasp.org/
+    - title: PHPGGC
+      description: A library of PHP unserializable payloads along with a tool to generate them.
+      url: https://github.com/ambionics/phpggc
+    - title: PHP Encryption
+      description: Secure PHP Encryption Library.
+      url: https://github.com/defuse/php-encryption
+    - title: PHPSecLib
+      description: A pure PHP secure communications library.
+      url: https://github.com/phpseclib/phpseclib
+    - title: Roave Security Advisories
+      description: This package ensures that your application doesn't have installed dependencies with known security vulnerabilities.
+      url: https://github.com/Roave/SecurityAdvisories
+    - title: Secure Headers
+      description: A package that adds security related headers to HTTP response.
+      url: https://github.com/BePsvPT/secure-headers
+    - title: SQLMap
+      description: An automatic SQL injection and database takeover tool.
+      url: https://github.com/sqlmapproject/sqlmap
+    - title: Zap
+      description: An integrated penetration testing tool for web applications.
+      url: https://github.com/zaproxy/zaproxy
+  - title: Passwords
+    description: Libraries and tools for working with and storing passwords.
+    links:
+    - title: GenPhrase
+      description: A library for generating secure random passphrases.
+      url: https://github.com/timoh6/GenPhrase
+    - title: Password Validator
+      description: A library for validating and upgrading password hashes.
+      url: https://github.com/jeremykendall/password-validator
+    - title: Password-Generator
+      description: PHP library to generate random passwords.
+      url: https://github.com/hackzilla/password-generator
+    - title: phpass
+      description: A portable password hashing framework.
+      url: https://www.openwall.com/phpass/
+    - title: Zxcvbn PHP
+      description: A realistic PHP password strength estimate library based on Zxcvbn JS.
+      url: https://github.com/bjeavons/zxcvbn-php
+  - title: Code Analysis
+    description: Libraries and tools for analysing, parsing and manipulating codebases.
+    links:
+    - title: Better Reflection
+      description: An AST-based reflection library that allows analysis and manipulation of code.
+      url: https://github.com/Roave/BetterReflection
+    - title: Bladestan
+      description: A PHPStan extension for static analysis of Blade templates.
+      url: https://github.com/bladestan/bladestan
+    - title: Code Climate
+      description: An automated code review.
+      url: https://codeclimate.com
+    - title: Editorconfig-Checker
+      description: A command line utility which verifies that your files implement your `.editorconfig` rules.
+      url: https://github.com/editorconfig-checker/editorconfig-checker.php
+    - title: GrumPHP
+      description: A PHP code-quality tool.
+      url: https://github.com/phpro/grumphp
+    - title: PHP AST Viewer
+      description: A tool for viewing the Abstract Syntax Tree of PHP code.
+      url: https://php-ast-viewer.com/
+    - title: PHP Magic Number Detector
+      description: A library that detects magic numbers in code.
+      url: https://github.com/povils/phpmnd
+    - title: PHP Parser
+      description: A PHP parser written in PHP.
+      url: https://github.com/nikic/PHP-Parser
+    - title: PHP Semantic Versioning Checker
+      description: A command line utility that compares two source sets and determines the appropriate semantic versioning to apply.
+      url: https://github.com/tomzx/php-semver-checker
+    - title: Phpactor
+      description: PHP completion, refactoring and introspection tool.
+      url: https://github.com/phpactor/phpactor
+    - title: PHPQA
+      description: A tool for running QA tools (phploc, phpcpd, phpcs, pdepend, phpmd, phpmetrics).
+      url: https://github.com/EdgedesignCZ/phpqa
+    - title: Rector
+      description: A tool to upgrade and refactor code.
+      url: https://github.com/rectorphp/rector
+    - title: Scrutinizer
+      description: A web tool to [scrutinise PHP code](https://github.com/scrutinizer-ci/php-analyzer).
+      url: https://scrutinizer-ci.com/
+    - title: UBench
+      description: A simple micro-benchmark library.
+      url: https://github.com/devster/ubench
+  - title: Code Quality
+    description: Libraries for managing code quality, formatting and linting.
+    links:
+    - title: CaptainHook
+      description: An easy-to-use and flexible Git hook library.
+      url: https://github.com/captainhook-git/captainhook
+    - title: Laravel Pint
+      description: A coding standards fixer library for Laravel.
+      url: https://github.com/laravel/pint
+    - title: PHP CodeSniffer
+      description: A library that detects and can auto-fix PHP, CSS and JS coding standard violations.
+      url: https://github.com/PHPCSStandards/PHP_CodeSniffer
+    - title: PHP CS Fixer
+      description: A coding standards fixer library.
+      url: https://github.com/PHP-CS-Fixer/PHP-CS-Fixer
+    - title: PHP CS Fixer Configurator
+      description: A web application to help configure PHP CS Fixer rule sets.
+      url: https://mlocati.github.io/php-cs-fixer-configurator/
+    - title: PHP Mess Detector
+      description: A library that scans code for bugs, sub-optimal code, unused parameters and more.
+      url: https://github.com/phpmd/phpmd
+    - title: PHPCheckstyle
+      description: A tool to help adhere to certain coding conventions.
+      url: https://github.com/PHPCheckstyle/phpcheckstyle
+  - title: Static Analysis
+    description: Libraries for performing static analysis of PHP code.
+    links:
+    - title: Dead Code Detector
+      description: A PHPStan extension for finding unused PHP code.
+      url: https://github.com/shipmonk-rnd/dead-code-detector
+    - title: Deptrac
+      description: A static analysis tool for enforcing dependency rules between architectural layers.
+      url: https://github.com/deptrac/deptrac
+    - title: Exakat
+      description: A static analysis engine for PHP.
+      url: https://github.com/exakat/exakat
+    - title: Larastan
+      description: A PHPStan wrapper for Laravel that adds static analysis to Laravel projects.
+      url: https://github.com/larastan/larastan
+    - title: Mago
+      description: A toolchain for PHP that aims to improve the developer experience.
+      url: https://github.com/carthage-software/mago
+    - title: phan
+      description: A static analyzer based on PHP 7+ and the php-ast extension.
+      url: https://github.com/phan/phan
+    - title: PHP Architecture Tester
+      description: Easy-to-use architecture testing tool for PHP.
+      url: https://github.com/carlosas/phpat
+    - title: PHPCompatibility
+      description: A PHP compatibility checker for PHP CodeSniffer.
+      url: https://github.com/PHPCompatibility/PHPCompatibility
+    - title: PHPDoc Parser
+      description: Next-gen phpDoc parser with support for intersection types and generics.
+      url: https://github.com/phpstan/phpdoc-parser
+    - title: PHP Metrics
+      description: A static metric library.
+      url: https://github.com/phpmetrics/PhpMetrics
+    - title: PHPStan
+      description: A PHP Static Analysis Tool.
+      url: https://github.com/phpstan/phpstan
+    - title: Psalm
+      description: A static analysis tool for finding errors in PHP applications.
+      url: https://github.com/vimeo/psalm
+  - title: Architectural
+    description: Libraries related to design patterns, programming approaches and ways to organize code.
+    links:
+    - title: Design Patterns PHP
+      description: A repository of software patterns implemented in PHP.
+      url: https://github.com/DesignPatternsPHP/DesignPatternsPHP
+    - title: Finite
+      description: A simple PHP finite state machine.
+      url: https://github.com/yohang/Finite
+    - title: Functional PHP
+      description: A functional programming library.
+      url: https://github.com/lstrojny/functional-php
+    - title: Iter
+      description: A library that provides iteration primitives using generators.
+      url: https://github.com/nikic/iter
+    - title: IterTools PHP
+      description: A library that provides functionality for working with iterable entities (similar to itertools library in Python).
+      url: https://github.com/markrogoyski/itertools-php
+    - title: Pipeline
+      description: A pipeline pattern implementation.
+      url: https://github.com/thephpleague/pipeline
+    - title: Porter
+      description: Data import abstraction library for consuming Web APIs and other data sources.
+      url: https://github.com/ScriptFUSION/Porter
+    - title: RulerZ
+      description: A powerful rule engine and implementation of the Specification pattern.
+      url: https://github.com/K-Phoen/rulerz
+  - title: Debugging and Profiling
+    description: Libraries and tools for debugging errors and profiling code.
+    links:
+    - title: APM
+      description: Monitoring extension collecting errors and statistics into SQLite/MySQL/StatsD.
+      url: https://pecl.php.net/package/APM
+    - title: Barbushin PHP Console
+      description: Another web debugging console using Google Chrome.
+      url: https://github.com/barbushin/php-console
+    - title: Kint
+      description: A debugging and profiling tool.
+      url: https://github.com/kint-php/kint
+    - title: LaraDumps
+      description: A debugging tool for Laravel with a dedicated desktop application.
+      url: https://github.com/laradumps/laradumps
+    - title: Metrics
+      description: A simple metrics API library.
+      url: https://github.com/beberlei/metrics
+    - title: PCOV
+      description: A self-contained code coverage compatible driver.
+      url: https://github.com/krakjoe/pcov
+    - title: PHP Console
+      description: A web debugging console.
+      url: https://github.com/Seldaek/php-console
+    - title: PHP Debug Bar
+      description: A debugging toolbar.
+      url: https://php-debugbar.com/
+    - title: PHPBench
+      description: A benchmarking framework.
+      url: https://github.com/phpbench/phpbench
+    - title: PHPSpy
+      description: A low-overhead sampling profiler.
+      url: https://github.com/adsr/phpspy
+    - title: Symfony VarDumper
+      description: A variable dumper component.
+      url: https://github.com/symfony/var-dumper
+    - title: Tracy
+      description: A simple error detection, logging and time measuring library.
+      url: https://github.com/nette/tracy
+    - title: Trap
+      description: An extended variable dumper with a web interface and IDE plugin.
+      url: https://github.com/buggregator/trap
+    - title: Whoops
+      description: A pretty error-handling library.
+      url: https://github.com/filp/whoops
+    - title: xDebug
+      description: A debug and profile tool for PHP.
+      url: https://github.com/xdebug/xdebug
+    - title: XHProf
+      description: A profiling tool originally developed by Facebook.
+      url: https://github.com/longxinH/xhprof
+    - title: Z-Ray
+      description: A debug and profile tool for Zend Server.
+      url: https://www.zend.com/products/z-ray
+  - title: Error Tracking and Monitoring Services
+    description: Self-hosted or cloud-based application performance monitoring & error tracking tools
+    links:
+    - title: Blackfire
+      description: A low-overhead code profiler.
+      url: https://www.blackfire.io
+    - title: Buggregator
+      description: A debug server that aggregates var-dumps, profiling data, emails, logs and Sentry events.
+      url: https://buggregator.dev
+    - title: BugSnag
+      description: Error and Real User Monitoring.
+      url: https://www.bugsnag.com/
+    - title: Honeybadger
+      description: Error Tracking & Application Monitoring for Developers.
+      url: https://www.honeybadger.io/
+    - title: Rollbar
+      description: Error Logging & Tracking Service for Software Teams.
+      url: https://rollbar.com/
+    - title: Sentry
+      description: Application Performance Monitoring & Error Tracking Software.
+      url: https://sentry.io/welcome/
+    - title: Tideways
+      description: Monitoring and profiling tool.
+      url: https://tideways.com/
+  - title: Build Tools
+    description: Project build and automation tools.
+    links:
+    - title: Box
+      description: A utility to build PHAR files.
+      url: https://github.com/box-project/box
+    - title: PHPacker
+      description: A PHAR builder that compiles PHP apps to standalone executables.
+      url: https://github.com/phpacker/phpacker
+    - title: Phing
+      description: A PHP project build system inspired by Apache Ant.
+      url: https://www.phing.info/
+    - title: RMT
+      description: A library for versioning and releasing software.
+      url: https://github.com/liip/RMT
+  - title: Task Runners
+    description: Libraries for automating and running tasks.
+    links:
+    - title: Jobby
+      description: A PHP cron job manager without modifying crontab.
+      url: https://github.com/jobbyphp/jobby
+    - title: Robo
+      description: A PHP task runner with object-oriented configurations.
+      url: https://github.com/consolidation/Robo
+  - title: Navigation
+    description: Tools for building navigation structures.
+    links:
+    - title: KnpMenu
+      description: A menu library.
+      url: https://github.com/KnpLabs/KnpMenu
+    - title: Menu
+      description: A flexible menu library with a fluent interface.
+      url: https://github.com/spatie/menu
+  - title: Asset Management
+    description: Tools for managing, compressing and minifying website assets.
+    links:
+    - title: JShrink
+      description: A JavaScript minifier library.
+      url: https://github.com/tedious/JShrink
+    - title: Laravel Mix
+      description: An elegant wrapper around Webpack for the 80% use case.
+      url: https://github.com/laravel-mix/laravel-mix
+    - title: Symfony Asset
+      description: Manages URL generation and versioning of web assets.
+      url: https://github.com/symfony/asset
+    - title: Symfony Encore
+      description: A simple but powerful API for processing and compiling assets built around Webpack.
+      url: https://github.com/symfony/webpack-encore
+  - title: Geolocation
+    description: Libraries for geocoding addresses and working with latitudes and longitudes.
+    links:
+    - title: Country List
+      description: A list of all countries with names and ISO 3166-1 codes.
+      url: https://github.com/umpirsky/country-list
+    - title: GeoCoder
+      description: A geocoding library.
+      url: https://geocoder-php.org/
+    - title: GeoJSON
+      description: A GeoJSON implementation.
+      url: https://github.com/jmikola/geojson
+    - title: GeoTools
+      description: A library of geo-related tools.
+      url: https://github.com/thephpleague/geotools
+    - title: PHPGeo
+      description: A simple geo library.
+      url: https://github.com/mjaschen/phpgeo
+  - title: Date and Time
+    description: Libraries for working with dates and times.
+    links:
+    - title: Business Time
+      description: A Carbon extension for handling business hours and working days.
+      url: https://github.com/kylekatarnls/business-time
+    - title: CalendR
+      description: A calendar management library.
+      url: https://github.com/yohang/CalendR
+    - title: Carbon
+      description: A simple DateTime API extension.
+      url: https://github.com/briannesbitt/Carbon
+    - title: Chronos
+      description: A DateTime API extension supporting both mutable and immutable date/time.
+      url: https://github.com/cakephp/chronos
+    - title: Moment.php
+      description: Moment.js inspired PHP DateTime handler with i18n support.
+      url: https://github.com/fightbulc/moment.php
+    - title: PHP RRule
+      description: A library for working with recurring dates and times based on the iCalendar RRule spec.
+      url: https://github.com/rlanvin/php-rrule
+    - title: Yasumi
+      description: A library to help you calculate the dates and names of holidays.
+      url: https://github.com/azuyalabs/yasumi
+  - title: Event
+    description: Libraries that are event-driven or implement non-blocking event loops.
+    links:
+    - title: Amp
+      description: An event-driven non-blocking I/O library.
+      url: https://github.com/amphp/amp
+    - title: CakePHP Event
+      description: An event dispatcher library.
+      url: https://github.com/cakephp/event
+    - title: Elephant.io
+      description: Yet another web socket library.
+      url: https://github.com/ElephantIO/elephant.io
+    - title: Evenement
+      description: An event dispatcher library.
+      url: https://github.com/igorw/evenement
+    - title: Event
+      description: An event library with a focus on domain events.
+      url: https://github.com/thephpleague/event
+    - title: Fast CGI Client
+      description: A client to make synchronous/asynchronous requests through php-fpm socket.
+      url: https://github.com/hollodotme/fast-cgi-client
+    - title: FrankenPHP
+      description: A modern PHP app server written in Go.
+      url: https://frankenphp.dev/
+    - title: Pawl
+      description: An asynchronous web socket client.
+      url: https://github.com/ratchetphp/Pawl
+    - title: Prooph Event Store
+      description: An event source component to persist event messages.
+      url: https://github.com/prooph/event-store
+    - title: PHP Defer
+      description: Golang's defer statement for PHP.
+      url: https://github.com/php-defer/php-defer
+    - title: Ratchet
+      description: A web socket library.
+      url: https://github.com/ratchetphp/Ratchet
+    - title: ReactPHP
+      description: An event-driven non-blocking I/O library.
+      url: https://github.com/reactphp/reactphp
+    - title: RxPHP
+      description: A reactive extension library.
+      url: https://github.com/ReactiveX/RxPHP
+    - title: Swoole
+      description: An event-driven asynchronous and concurrent networking communication framework with high performance for PHP written in C.
+      url: https://github.com/swoole/swoole-src
+    - title: Workerman
+      description: An event-driven non-blocking I/O library.
+      url: https://github.com/walkor/Workerman
+  - title: Logging
+    description: Libraries for generating and working with log files.
+    links:
+    - title: Monolog
+      description: A comprehensive logger.
+      url: https://github.com/Seldaek/monolog
+  - title: E-commerce
+    description: Libraries and applications for taking payments and building online e-commerce stores.
+    links:
+    - title: Money
+      description: A PHP implementation of Fowler's money pattern.
+      url: https://github.com/moneyphp/money
+    - title: Brick Money
+      description: A money library for PHP, with support for contexts, cash roundings, currency conversion.
+      url: https://github.com/brick/money
+    - title: OmniPay
+      description: A framework agnostic multi-gateway payment processing library.
+      url: https://github.com/thephpleague/omnipay
+    - title: Payum
+      description: A payment abstraction library.
+      url: https://github.com/payum/payum
+    - title: Shopsys Framework
+      description: An open source e-commerce platform for in-house development teams.
+      url: https://github.com/shopsys/shopsys/
+    - title: Shopware
+      description: Highly customizable e-commerce software.
+      url: https://github.com/shopware/shopware
+    - title: Swap
+      description: An exchange rates library.
+      url: https://github.com/florianv/swap
+    - title: Sylius
+      description: An open source e-commerce solution.
+      url: https://sylius.com/
+  - title: PDF
+    description: Libraries and software for working with PDF files.
+    links:
+    - title: Browsershot
+      description: Convert HTML to an image, PDF or string.
+      url: https://github.com/spatie/browsershot
+    - title: Dompdf
+      description: A HTML to PDF converter.
+      url: https://github.com/dompdf/dompdf
+    - title: Gotenberg
+      description: A PHP client for interacting with Gotenberg.
+      url: https://github.com/gotenberg/gotenberg-php
+    - title: Snappy
+      description: A PDF and image generation library.
+      url: https://github.com/KnpLabs/snappy
+    - title: TCPDF
+      description: An open source PHP class for generating PDF documents.
+      url: https://tcpdf.org/
+  - title: Office
+    description: Libraries for working with office suite documents.
+    links:
+    - title: PHPPowerPoint
+      description: A library for working with Microsoft PowerPoint Presentations.
+      url: https://github.com/PHPOffice/PHPPresentation
+    - title: PHPWord
+      description: A library for working with Microsoft Word documents.
+      url: https://github.com/PHPOffice/PHPWord
+    - title: PHPSpreadsheet
+      description: A pure PHP library for reading and writing spreadsheet files (successor of PHPExcel).
+      url: https://github.com/PHPOffice/PhpSpreadsheet
+    - title: OpenSpout
+      description: A community driven fork of `box/spout`, a PHP library to read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way.
+      url: https://github.com/openspout/openspout
+  - title: Database
+    description: Libraries for interacting with databases using object-relational mapping (ORM) or datamapping techniques.
+    links:
+    - title: Atlas.Orm
+      description: A data mapper implementation for your persistence model in PHP.
+      url: https://github.com/atlasphp/Atlas.Orm
+    - title: Aura.Sql
+      description: Provides an extension to the native PDO along with a profiler and connection locator.
+      url: https://github.com/auraphp/Aura.Sql
+    - title: Aura.SqlQuery
+      description: Independent query builders for MySQL, PostgreSQL, SQLite, and Microsoft SQL Server.
+      url: https://github.com/auraphp/Aura.SqlQuery
+    - title: Baum
+      description: A nested set implementation for Eloquent.
+      url: https://github.com/etrepat/baum
+    - title: CakePHP ORM
+      description: Object-Relational Mapper, implemented using the DataMapper pattern.
+      url: https://github.com/cakephp/orm
+    - title: Cycle ORM
+      description: PHP DataMapper, ORM.
+      url: https://github.com/cycle/orm
+    - title: Doctrine Extensions
+      description: A collection of Doctrine behavioural extensions.
+      url: https://github.com/doctrine-extensions/DoctrineExtensions
+    - title: Doctrine
+      description: A comprehensive DBAL and ORM.
+      url: https://www.doctrine-project.org/
+    - title: Laravel Eloquent
+      description: A simple ORM.
+      url: https://github.com/illuminate/database
+    - title: ProxyManager
+      description: A set of utilities to generate proxy objects for data mappers.
+      url: https://github.com/Ocramius/ProxyManager
+    - title: RedBean
+      description: A lightweight, configuration-less ORM.
+      url: https://redbeanphp.com/index.php
+    - title: Slimdump
+      description: An easy dumper tool for MySQL.
+      url: https://github.com/webfactory/slimdump
+    - title: Spot2
+      description: A MySQL datamapper ORM.
+      url: https://github.com/spotorm/spot2
+  - title: Migrations
+    description: Libraries to help manage database schemas and migrations.
+    links:
+    - title: Doctrine Migrations
+      description: A migration library for Doctrine.
+      url: https://www.doctrine-project.org/projects/migrations.html
+    - title: Phinx
+      description: Another database migration library.
+      url: https://github.com/cakephp/phinx
+    - title: PHPMig
+      description: Another migration management library.
+      url: https://github.com/davedevelopment/phpmig
+    - title: Ruckusing
+      description: Database migrations for PHP ala ActiveRecord Migrations with support for MySQL, Postgres, SQLite.
+      url: https://github.com/ruckus/ruckusing-migrations
+  - title: NoSQL
+    description: Libraries for working with "NoSQL" backends.
+    links:
+    - title: MongoDB
+      description: MongoDB PHP Driver.
+      url: https://github.com/mongodb/mongo-php-driver
+    - title: MongoDB PHP Library
+      description: The official high-level MongoDB PHP library built on top of the MongoDB PHP Driver.
+      url: https://github.com/mongodb/mongo-php-library
+    - title: Predis
+      description: A feature-complete Redis library.
+      url: https://github.com/predis/predis
+  - title: Queue
+    description: Libraries for working with event and task queues.
+    links:
+    - title: BunnyPHP
+      description: A performant pure-PHP AMQP (RabbitMQ) sync and also async (ReactPHP) library.
+      url: https://github.com/jakubkulhan/bunny
+    - title: Pheanstalk
+      description: A Beanstalkd client library.
+      url: https://github.com/pheanstalk/pheanstalk
+    - title: PHP AMQP
+      description: A pure PHP AMQP library.
+      url: https://github.com/php-amqplib/php-amqplib
+    - title: Tarantool Queue
+      description: PHP bindings for Tarantool Queue.
+      url: https://github.com/tarantool-php/queue
+    - title: Thumper
+      description: A RabbitMQ pattern library.
+      url: https://github.com/php-amqplib/Thumper
+    - title: Enqueue
+      description: A message queue package for PHP that supports RabbitMQ, AMQP, STOMP, Amazon SQS, Redis and Doctrine transports.
+      url: https://github.com/php-enqueue/enqueue-dev
+  - title: Search
+    description: Libraries and software for indexing and performing search queries on data.
+    links:
+    - title: Elastica
+      description: A client library for ElasticSearch.
+      url: https://github.com/ruflin/Elastica
+    - title: ElasticSearch PHP
+      description: The official client library for [ElasticSearch](https://www.elastic.co/).
+      url: https://github.com/elastic/elasticsearch-php
+    - title: Solarium
+      description: A client library for [Solr](https://solr.apache.org/).
+      url: https://www.solarium-project.org/
+    - title: SphinxQL Query Builder
+      description: A query library for the [Sphinx](https://sphinxsearch.com/) and [Manticore](https://manticoresearch.com/) search engines.
+      url: https://foolcode.github.io/SphinxQL-Query-Builder/
+  - title: Command Line
+    description: Libraries related to the command line.
+    links:
+    - title: Aura.Cli
+      description: Provides the equivalent of request ( Context ) and response ( Stdio ) objects for the command line interface, including Getopt support, and an independent Help object for describing commands.
+      url: https://github.com/auraphp/Aura.Cli
+    - title: CLI Menu
+      description: A library for building CLI menus.
+      url: https://github.com/php-school/cli-menu
+    - title: CLIFramework
+      description: A command-line framework that supports zsh/bash completion generation, subcommands and option constraints. It also powers phpbrew.
+      url: https://github.com/c9s/CLIFramework
+    - title: CLImate
+      description: A library for outputting colors and special formatting.
+      url: https://github.com/thephpleague/climate
+    - title: Commando
+      description: Another simple command line opt parser.
+      url: https://github.com/nategood/commando
+    - title: Cron Expression
+      description: A library to calculate cron run dates.
+      url: https://github.com/dragonmantank/cron-expression
+    - title: GetOpt
+      description: A command line opt parser.
+      url: https://github.com/getopt-php/getopt-php
+    - title: GetOptionKit
+      description: Another command line opt parser.
+      url: https://github.com/c9s/GetOptionKit
+    - title: PsySH
+      description: Another PHP REPL.
+      url: https://github.com/bobthecow/psysh
+    - title: ShellWrap
+      description: A simple command line wrapper library.
+      url: https://github.com/MrRio/shellwrap
+  - title: Authentication and Authorization
+    description: Libraries for implementing user authentication and authorization.
+    links:
+    - title: Aura.Auth
+      description: Provides authentication functionality and session tracking using various adapters.
+      url: https://github.com/auraphp/Aura.Auth
+    - title: SocialConnect Auth
+      description: "An open source social sign (OAuth1\\OAuth2\\OpenID\\OpenIDConnect)."
+      url: https://github.com/socialConnect/auth
+    - title: Json Web Token
+      description: Json Tokens to authenticate and transmit information.
+      url: https://github.com/lcobucci/jwt
+    - title: OAuth 1.0 Client
+      description: An OAuth 1.0 client library.
+      url: https://github.com/thephpleague/oauth1-client
+    - title: OAuth 2.0 Client
+      description: An OAuth 2.0 client library.
+      url: https://github.com/thephpleague/oauth2-client
+    - title: OAuth2 Server
+      description: Another OAuth2 server implementation.
+      url: https://bshaffer.github.io/oauth2-server-php-docs/
+    - title: OAuth2 Server
+      description: An OAuth2 authentication server, resource server and client library.
+      url: https://oauth2.thephpleague.com/
+    - title: Paseto
+      description: Platform-Agnostic Security Tokens.
+      url: https://github.com/paragonie/paseto
+    - title: PHP oAuthLib
+      description: Another OAuth library.
+      url: https://github.com/daviddesberg/PHPoAuthLib
+    - title: TwitterOAuth
+      description: A Twitter OAuth library.
+      url: https://github.com/abraham/twitteroauth
+  - title: Markup and CSS
+    description: Libraries for working with markup and CSS formats.
+    links:
+    - title: Carve
+      description: A PHP parser for [Carve](https://markup-carve.github.io/carve/), a lightweight markup language derived from Markdown and Djot.
+      url: https://github.com/markup-carve/carve-php
+    - title: Cebe Markdown
+      description: A fast and extensible Markdown parser.
+      url: https://github.com/cebe/markdown
+    - title: CommonMark PHP
+      description: Highly-extensible Markdown parser which fully supports the [CommonMark spec](https://spec.commonmark.org/).
+      url: https://github.com/thephpleague/commonmark
+    - title: Decoda
+      description: A lightweight markup parser library.
+      url: https://github.com/milesj/decoda
+    - title: Djot
+      description: A PHP parser for [Djot](https://djot.net/), a modern light markup language (successor of Markdown).
+      url: https://github.com/php-collective/djot-php
+    - title: Essence
+      description: A library for extracting web media.
+      url: https://github.com/essence/essence
+    - title: Embera
+      description: An Oembed consumer library.
+      url: https://github.com/mpratt/Embera
+    - title: HTML to Markdown
+      description: Converts HTML into Markdown.
+      url: https://github.com/thephpleague/html-to-markdown
+    - title: HTML5 PHP
+      description: An HTML5 parser and serializer library.
+      url: https://github.com/Masterminds/html5-php
+    - title: Parsedown
+      description: Another Markdown parser.
+      url: https://github.com/erusev/parsedown
+    - title: PHP CSS Parser
+      description: A Parser for CSS Files written in PHP.
+      url: https://github.com/MyIntervals/PHP-CSS-Parser
+    - title: PHP Markdown
+      description: A Markdown parser.
+      url: https://github.com/michelf/php-markdown
+    - title: Shiki PHP
+      description: A [Shiki](https://github.com/shikijs/shiki) code highlighting package in PHP.
+      url: https://github.com/spatie/shiki-php
+    - title: VObject
+      description: A library for parsing VCard and iCalendar objects.
+      url: https://github.com/sabre-io/vobject
+  - title: JSON
+    description: Libraries for working with JSON.
+    links:
+    - title: JSON Lint
+      description: A JSON lint utility.
+      url: https://github.com/Seldaek/jsonlint
+    - title: JSONMapper
+      description: A library for mapping JSON to PHP objects.
+      url: https://github.com/JsonMapper/JsonMapper
+    - title: Lazy JSON
+      description: A memory-efficient lazy parser for large JSON files.
+      url: https://github.com/cerbero90/lazy-json
+  - title: Strings
+    description: Libraries for parsing and manipulating strings.
+    links:
+    - title: Agent
+      description: A PHP desktop/mobile user agent parser, based on Mobiledetect.
+      url: https://github.com/jenssegers/agent
+    - title: ANSI to HTML5
+      description: An ANSI to HTML5 converter library.
+      url: https://github.com/sensiolabs/ansi-to-html
+    - title: Color Jizz
+      description: A library for manipulating and converting colors.
+      url: https://github.com/mikeemoo/ColorJizz-PHP
+    - title: Device Detector
+      description: Another library for parsing user agent strings.
+      url: https://github.com/matomo-org/device-detector
+    - title: Hyphenation
+      description: Text hyphenation based on the TeX hyphenation algorithm.
+      url: https://github.com/heiglandreas/Org_Heigl_Hyphenator
+    - title: Jieba-PHP
+      description: A PHP port of Python's jieba. Chinese text segmentation for natural language processing.
+      url: https://github.com/fukuball/jieba-php
+    - title: Mobile-Detect
+      description: A lightweight PHP class for detecting mobile devices (including tablets).
+      url: https://github.com/serbanghita/Mobile-Detect
+    - title: Patchwork UTF-8
+      description: A portable library for working with UTF-8 strings.
+      url: https://github.com/nicolas-grekas/Patchwork-UTF8
+    - title: Portable ASCII
+      description: A library to convert strings to ASCII.
+      url: https://github.com/voku/portable-ascii
+    - title: Portable UTF-8
+      description: A string manipulation library with UTF-8 safe replacement methods.
+      url: https://github.com/voku/portable-utf8
+    - title: Slugify
+      description: A library to convert strings to slugs.
+      url: https://github.com/cocur/slugify
+    - title: SQL Formatter
+      description: A library for formatting SQL statements.
+      url: https://github.com/doctrine/sql-formatter
+    - title: Stringy
+      description: A string manipulation library with multibyte support.
+      url: https://github.com/voku/Stringy
+    - title: Url highlight
+      description: A library for parsing URLs from text and converting them into clickable links.
+      url: https://github.com/vstelmakh/url-highlight
+    - title: URLify
+      description: A PHP port of Django's URLify.js.
+      url: https://github.com/jbroadway/urlify
+    - title: UUID
+      description: A library for generating UUIDs.
+      url: https://github.com/ramsey/uuid
+  - title: Numbers
+    description: Libraries for working with numbers.
+    links:
+    - title: Brick Math
+      description: "A library providing large number support: `BigInteger`, `BigDecimal` and `BigRational`."
+      url: https://github.com/brick/math
+    - title: ByteUnits
+      description: A library to parse, format and convert byte units in binary and metric systems.
+      url: https://github.com/gabrielelana/byte-units
+    - title: DecimalObject
+      description: A value object to handle decimals/floats easily and more precisely.
+      url: https://github.com/php-collective/decimal-object
+    - title: IP
+      description: An immutable value object for working with IPv4 and IPv6 addresses.
+      url: https://github.com/darsyn/ip
+    - title: PHP Conversion
+      description: Another library for converting between units of measure.
+      url: https://github.com/cniska/php-conversion
+    - title: PHP Units of Measure
+      description: A library for converting between units of measure.
+      url: https://github.com/triplepoint/php-units-of-measure
+    - title: MathPHP
+      description: A math library for PHP.
+      url: https://github.com/markrogoyski/math-php
+  - title: Filtering, Sanitizing and Validation
+    description: Libraries for filtering, sanitizing and validating data.
+    links:
+    - title: Assert
+      description: A validation library with a rich set of assertions. Supports assertion chaining and lazy assertions.
+      url: https://github.com/beberlei/assert
+    - title: Aura.Filter
+      description: Provides tools to validate and sanitize objects and arrays.
+      url: https://github.com/auraphp/Aura.Filter
+    - title: CakePHP Validation
+      description: Another validation library.
+      url: https://github.com/cakephp/validation
+    - title: Filterus
+      description: A simple PHP filtering library.
+      url: https://github.com/ircmaxell/filterus
+    - title: HTML Purifier
+      description: A standards compliant HTML filter.
+      url: https://github.com/ezyang/htmlpurifier
+    - title: ISO-codes
+      description: A library for validating inputs according to standards from ISO, International Finance, Public Administrations, GS1, Book Industry, Phone numbers & Zipcodes for many countries.
+      url: https://github.com/ronanguilloux/IsoCodes
+    - title: JSON Schema
+      description: A [JSON Schema](https://json-schema.org/) validation library.
+      url: https://github.com/jsonrainbow/json-schema
+    - title: LibPhoneNumber for PHP
+      description: A PHP implementation of Google's phone number handling library.
+      url: https://github.com/giggsey/libphonenumber-for-php
+    - title: MetaYaml
+      description: A schema validation library that supports YAML, JSON and XML.
+      url: https://github.com/romaricdrigon/MetaYaml
+    - title: Respect Validation
+      description: A simple validation library.
+      url: https://github.com/Respect/Validation
+    - title: Symfony HTML Sanitizer
+      description: An HTML sanitizer library.
+      url: https://github.com/symfony/html-sanitizer
+    - title: Valitron
+      description: Another validation library.
+      url: https://github.com/vlucas/valitron
+    - title: Valinor
+      description: A library for mapping to strongly typed value objects.
+      url: https://github.com/CuyZ/Valinor
+    - title: Volan
+      description: Another simplified validation library.
+      url: https://github.com/serkin/Volan
+  - title: API
+    description: Libraries and web tools for developing APIs.
+    links:
+    - title: API Platform
+      description: Expose in minutes a hypermedia REST API that embraces JSON-LD, Hydra format.
+      url: https://api-platform.com
+    - title: Laminas API Tool Skeleton
+      description: An API builder built with the Laminas Framework.
+      url: https://github.com/laminas-api-tools/api-tools-skeleton
+    - title: HAL
+      description: A Hypertext Application Language (HAL) builder library.
+      url: https://github.com/blongden/hal
+    - title: Hateoas
+      description: A HATEOAS REST web service library.
+      url: https://github.com/willdurand/Hateoas
+    - title: Jane
+      description: An OpenApi client generator with validation support.
+      url: https://github.com/janephp/janephp/
+    - title: Negotiation
+      description: A content negotiation library.
+      url: https://github.com/willdurand/Negotiation
+    - title: Restler
+      description: A lightweight framework to expose PHP methods as RESTful web API.
+      url: https://github.com/Luracast/Restler
+    - title: PackageGenerator
+      description: Package Generator generates a PHP SDK from any WSDL.
+      url: https://github.com/WsdlToPhp/PackageGenerator
+  - title: Caching and Locking
+    description: Libraries for caching data and acquiring locks.
+    links:
+    - title: APIx Cache
+      description: A thin PSR-6 cache wrapper to various caching backends emphasizing cache tagging and indexing.
+      url: https://github.com/apix/cache
+    - title: CacheTool
+      description: A tool to clear APC/opcode caches from the command line.
+      url: https://github.com/gordalina/cachetool
+    - title: CakePHP Cache
+      description: A caching library.
+      url: https://github.com/cakephp/cache
+    - title: Doctrine Cache
+      description: A caching library.
+      url: https://github.com/doctrine/cache
+    - title: Metaphore
+      description: Cache slam defense using a semaphore to prevent dogpile effect.
+      url: https://github.com/sobstel/metaphore
+    - title: Stash
+      description: Another library for caching.
+      url: https://github.com/tedious/Stash
+    - title: Laminas Cache
+      description: Another caching library.
+      url: https://github.com/laminas/laminas-cache
+    - title: Lock
+      description: A lock library to provide exclusive execution.
+      url: https://github.com/php-lock/lock
+  - title: Data Structure and Storage
+    description: Libraries that implement data structure or storage techniques.
+    links:
+    - title: CakePHP Collection
+      description: A simple collections library.
+      url: https://github.com/cakephp/collection
+    - title: DeepClone
+      description: A PHP extension to export serializable values as plain arrays and reconstruct them.
+      url: https://github.com/symfony/php-ext-deepclone
+    - title: Fractal
+      description: A library for converting complex data structures to JSON output.
+      url: https://github.com/thephpleague/fractal
+    - title: JsonMapper
+      description: A library that maps nested JSON structures onto PHP classes.
+      url: https://github.com/cweiske/jsonmapper
+    - title: JSON Machine
+      description: Provides iteration over huge JSONs using simple `foreach`.
+      url: https://github.com/halaxa/json-machine
+    - title: msgpack.php
+      description: A pure PHP implementation of the [MessagePack](https://msgpack.org/) serialization format.
+      url: https://github.com/rybakit/msgpack.php
+    - title: Serializer
+      description: A library for serializing and de-serializing data.
+      url: https://github.com/schmittjoh/serializer
+    - title: YaLinqo
+      description: Yet Another LINQ to Objects for PHP.
+      url: https://github.com/Athari/YaLinqo
+    - title: Laminas Serializer
+      description: Another library for serialising and de-serialising data.
+      url: https://github.com/laminas/laminas-serializer
+  - title: Notifications
+    description: Libraries for working with notification software.
+    links:
+    - title: JoliNotif
+      description: A cross-platform library for desktop notification (support for Growl, notify-send, toaster, etc).
+      url: https://github.com/jolicode/JoliNotif
+  - title: Deployment
+    description: Libraries for project deployment.
+    links:
+    - title: Deployer
+      description: A deployment tool.
+      url: https://github.com/deployphp/deployer
+    - title: Envoy
+      description: A tool to run SSH tasks with PHP.
+      url: https://github.com/laravel/envoy
+  - title: Internationalisation and Localisation
+    description: Libraries for Internationalization (I18n) and Localization (L10n).
+    links:
+    - title: Aura.Intl
+      description: Provides internationalization (I18N) tools, specifically package-oriented per-locale message translation.
+      url: https://github.com/auraphp/Aura.Intl
+    - title: CakePHP I18n
+      description: Message translation and localization for dates and numbers.
+      url: https://github.com/cakephp/i18n
+  - title: Serverless
+    description: Libraries and tools to help build serverless web applications.
+    links:
+    - title: Bref
+      description: Serverless PHP on AWS Lambda.
+      url: https://bref.sh/
+    - title: OpenWhisk
+      description: An open-source serverless cloud platform.
+      url: https://openwhisk.apache.org/
+    - title: Serverless Framework
+      description: An open-source framework for building serverless applications.
+      url: https://www.serverless.com/framework
+    - title: Laravel Vapor
+      description: A serverless deployment platform for Laravel, powered by AWS.
+      url: https://vapor.laravel.com/
+  - title: Configuration
+    description: Libraries and tools for configuration.
+    links:
+    - title: PHP Dotenv
+      description: Parse and load environment variables from `.env` files.
+      url: https://github.com/phpdotenv/phpdotenv
+    - title: Symfony Dotenv
+      description: Parse and load environment variables from `.env` files.
+      url: https://github.com/symfony/dotenv
+    - title: Toml
+      description: A TOML parser and encoder with AST access and error recovery.
+      url: https://github.com/php-collective/toml
+  - title: LLMs
+    description: Libraries for working with Large Language Models.
+    links:
+    - title: Anthropic
+      description: A PHP client for the Anthropic API, supporting messages, streaming, tool use, and batch processing.
+      url: https://github.com/mozex/anthropic-php
+    - title: Anthropic for Laravel
+      description: A Laravel wrapper for the Anthropic PHP client with Facades, config publishing, and testing fakes.
+      url: https://github.com/mozex/anthropic-laravel
+    - title: Instructor for PHP
+      description: Structured data outputs with LLMs, in PHP.
+      url: https://github.com/cognesy/instructor-php
+    - title: LLPhant
+      description: A comprehensive PHP Generative AI Framework using OpenAI GPT 4. Inspired by Langchain.
+      url: https://github.com/LLPhant/LLPhant
+    - title: OpenAI Client
+      description: OpenAI PHP is a supercharged community-maintained PHP API client that allows you to interact with OpenAI API.
+      url: https://github.com/openai-php/client
+    - title: OpenAI Client for Laravel
+      description: OpenAI PHP for Laravel is a supercharged PHP API client that allows you to interact with OpenAI API.
+      url: https://github.com/openai-php/laravel
+    - title: PHP Mistral AI SDK
+      description: A powerful and easy-to-use PHP SDK for the Mistral AI API, allowing seamless integration of advanced AI-powered features into your PHP projects.
+      url: https://github.com/SoftCreatR/php-mistral-ai-sdk
+  - title: Third Party APIs
+    description: Libraries for accessing third party APIs.
+    links:
+    - title: Amazon Web Service SDK
+      description: The official PHP AWS SDK library.
+      url: https://github.com/aws/aws-sdk-php
+    - title: AsyncAWS
+      description: An unofficial asynchronous PHP AWS SDK.
+      url: https://async-aws.com/
+    - title: Campaign Monitor
+      description: The official Campaign Monitor PHP library.
+      url: https://campaignmonitor.github.io/createsend-php/
+    - title: Github
+      description: A library to interface with the Github API.
+      url: https://github.com/KnpLabs/php-github-api
+    - title: Mailgun
+      description: The official Mailgun PHP API.
+      url: https://github.com/mailgun/mailgun-php
+    - title: Stripe
+      description: The official Stripe PHP library.
+      url: https://github.com/stripe/stripe-php
+    - title: Twilio
+      description: The official Twilio PHP REST API.
+      url: https://github.com/twilio/twilio-php
+  - title: Extensions
+    description: Libraries to help build PHP extensions.
+    links:
+    - title: PHP CPP
+      description: A C++ library for developing PHP extensions.
+      url: https://www.php-cpp.com/
+    - title: Zephir
+      description: A compiled language between PHP and C++ for developing PHP extensions.
+      url: https://github.com/zephir-lang/zephir
+  - title: Miscellaneous
+    description: Useful libraries or utilities that don't fit into the categories above.
+    links:
+    - title: Annotations
+      description: An annotation library (part of Doctrine).
+      url: https://github.com/doctrine/annotations
+    - title: BotMan
+      description: A framework agnostic PHP library to build cross-platform chatbots.
+      url: https://github.com/botman/botman
+    - title: ClassPreloader
+      description: A library for optimizing autoloading.
+      url: https://github.com/ClassPreloader/ClassPreloader
+    - title: Ganesha
+      description: A PHP implementation of Circuit Breaker pattern.
+      url: https://github.com/ackintosh/ganesha
+    - title: Hprose-PHP
+      description: A cross-language RPC.
+      url: https://github.com/hprose/hprose-php
+    - title: Laravel Serializable Closure
+      description: A library that allows Closures to be serialized.
+      url: https://github.com/laravel/serializable-closure
+    - title: noCAPTCHA
+      description: Helper for Google's noCAPTCHA (reCAPTCHA).
+      url: https://github.com/ARCANEDEV/noCAPTCHA
+    - title: Pagerfanta
+      description: A pagination library.
+      url: https://github.com/BabDev/Pagerfanta
+    - title: Safe
+      description: All PHP functions, rewritten to throw exceptions instead of returning false.
+      url: https://github.com/thecodingmachine/safe
+- title: Software
+  description: Software for creating a development environment.
+  subcategories:
+  - title: PHP Installation
+    description: Tools to help install and manage PHP on your computer.
+    links:
+    - title: Brew PHP Switcher
+      description: Brew PHP switcher.
+      url: https://github.com/philcook/brew-php-switcher
+    - title: Homebrew
+      description: A package manager for macOS.
+      url: https://brew.sh/
+    - title: PHP Brew
+      description: A PHP version manager and installer.
+      url: https://github.com/phpbrew/phpbrew
+    - title: PHP Build
+      description: Another PHP version installer.
+      url: https://github.com/php-build/php-build
+    - title: Static PHP CLI
+      description: Build or [download](https://dl.static-php.dev/static-php-cli/) static versions of PHP CLI and FPM.
+      url: https://github.com/crazywhalecc/static-php-cli
+  - title: Development Environment
+    description: Software and tools for creating and sharing a development environment.
+    links:
+    - title: Ansible
+      description: A radically simple orchestration framework.
+      url: https://www.redhat.com/en/ansible-collaborative
+    - title: DDEV
+      description: A local web development environment system for PHP.
+      url: https://github.com/ddev/ddev
+    - title: Docker
+      description: A containerization platform.
+      url: https://www.docker.com/
+    - title: Docker PHP Extension Installer
+      description: Easily install PHP extensions in Docker containers.
+      url: https://github.com/mlocati/docker-php-extension-installer
+    - title: Docksal
+      description: "Unified, Docker :whale: powered web development environments for macOS, Windows, and Linux."
+      url: https://github.com/docksal/docksal
+    - title: Expose
+      description: An open-source PHP tunneling service.
+      url: https://github.com/exposedev/expose
+    - title: Lando
+      description: Push-button development environments.
+      url: https://www.lando.dev/
+    - title: Laravel Homestead
+      description: A local development environment for Laravel.
+      url: https://laravel.com/framework/docs/master/homestead
+    - title: Laravel Herd
+      description: A one click PHP development environment for macOS and Windows.
+      url: https://herd.laravel.com/windows
+    - title: Laradock
+      description: A full PHP development environment based on Docker.
+      url: https://laradock.io/
+    - title: PHPMon
+      description: A macOS menu bar app for managing PHP installations (works with [Laravel Valet](https://laravel.com/framework/docs/master/valet)).
+      url: https://phpmon.app/
+    - title: Puppet
+      description: A server automation framework and application.
+      url: https://www.puppet.com
+    - title: Solo
+      description: A terminal application to manage processes for a Laravel application.
+      url: https://github.com/soloterm/solo
+    - title: Takeout
+      description: A Docker-based development-only dependency manager.
+      url: https://github.com/tighten/takeout
+    - title: Vagrant
+      description: A portable development environment utility.
+      url: https://developer.hashicorp.com/vagrant
+  - title: Virtual Machines
+    description: Alternative PHP virtual machines.
+    links:
+    - title: Hack
+      description: A programming language for HHVM.
+      url: https://hacklang.org/
+    - title: HHVM
+      description: A Virtual Machine, Runtime and JIT for PHP by Facebook.
+      url: https://github.com/meta/hhvm
+    - title: PeachPie
+      description: PHP compiler and runtime for .NET and .NET Core.
+      url: https://github.com/peachpiecompiler/peachpie
+  - title: Text Editors and IDEs
+    description: Text Editors and Integrated Development Environments (IDE) with support for PHP.
+    links:
+    - title: Eclipse for PHP Developers
+      description: A PHP IDE based on the Eclipse platform.
+      url: https://www.eclipse.org/downloads/
+    - title: Apache NetBeans
+      description: An IDE with support for PHP and HTML5.
+      url: https://netbeans.apache.org/front/main/index.html
+    - title: PhpEd
+      description: An IDE with professional commercial debugger.
+      url: https://www.nusphere.com/products/phped.htm
+    - title: PhpStorm
+      description: A commercial PHP IDE.
+      url: https://www.jetbrains.com/phpstorm/
+    - title: VS Code
+      description: An open source code editor.
+      url: https://code.visualstudio.com/
+  - title: Web Applications
+    description: Web-based applications and tools.
+    links:
+    - title: 3V4L
+      description: An online PHP & HHVM shell.
+      url: https://3v4l.org/
+    - title: Adminer
+      description: Database management in a single PHP file.
+      url: https://www.adminer.org/en/
+    - title: Cachet
+      description: The open source status page system.
+      url: https://github.com/cachethq/cachet
+    - title: Lychee
+      description: An easy to use and great looking photo-management-system.
+      url: https://github.com/LycheeOrg/Lychee
+    - title: Leantime
+      description: Strategic project management system for the non project manager.
+      url: https://leantime.io
+    - title: MailCatcher
+      description: A web tool for capturing and viewing emails.
+      url: https://github.com/sj26/mailcatcher
+    - title: Mailpit
+      description: An email and SMTP testing tool for developers.
+      url: https://github.com/axllent/mailpit
+    - title: phpMyAdmin
+      description: A web interface for MySQL/MariaDB.
+      url: https://github.com/phpmyadmin/phpmyadmin
+    - title: PHP Queue
+      description: An application for managing queueing backends.
+      url: https://github.com/CoderKungfu/php-queue
+    - title: phpRedisAdmin
+      description: A simple web interface to manage [Redis](https://redis.io/) databases.
+      url: https://github.com/ErikDubbelboer/phpRedisAdmin
+    - title: PHPSandbox
+      description: An online IDE for PHP in the browser.
+      url: https://phpsandbox.io
+  - title: Infrastructure
+    description: Infrastructure for providing PHP applications and services.
+    links:
+    - title: appserver.io
+      description: A multithreaded application server for PHP, written in PHP.
+      url: https://github.com/appserver-io/appserver
+    - title: php-pm
+      description: A process manager, supercharger and load balancer for PHP applications.
+      url: https://github.com/php-pm/php-pm
+    - title: RoadRunner
+      description: High-performance PHP application server, load-balancer and process manager.
+      url: https://github.com/roadrunner-server/roadrunner
+- title: Resources
+  description: Various resources, such as books, websites and articles, for improving your PHP development skills and knowledge.
+  subcategories:
+  - title: PHP Websites
+    description: Useful PHP-related websites.
+    links:
+    - title: Nomad PHP
+      description: A online PHP learning resource.
+      url: https://nomadphp.com/
+    - title: Laravel News
+      description: The official Laravel blog.
+      url: https://laravel-news.com/
+    - title: PHP Annotated Monthly
+      description: A monthly digest of PHP news.
+      url: https://blog.jetbrains.com/phpstorm/tag/php-annotated-monthly/
+    - title: PHP FIG
+      description: The PHP Framework Interoperability Group.
+      url: https://www.php-fig.org/
+    - title: PHP Package Development Standards
+      description: Package development standards for PHP.
+      url: https://php-pds.com/
+    - title: PHP School
+      description: Open Source Learning for PHP.
+      url: https://www.phpschool.io/
+    - title: PHP The Right Way
+      description: A PHP best practice quick reference guide.
+      url: https://phptherightway.com/
+    - title: PHP UG
+      description: A website to help people locate their nearest PHP user group (UG).
+      url: https://php.ug
+    - title: PHP Watch
+      description: PHP articles, news, upcoming changes, RFCs and more.
+      url: https://php.watch/
+    - title: Unit Testing Tips
+      description: Unit Testing Tips by examples in PHP.
+      url: https://testing-tips.sarvendev.com/
+  - title: PHP Books
+    description: Fantastic PHP-related books.
+    links:
+    - title: Domain-Driven Design in PHP
+      description: Real examples written in PHP showcasing DDD Architectural Styles.
+      url: https://leanpub.com/ddd-in-php
+    - title: Functional Programming in PHP
+      description: A book on applying functional programming principles and techniques in PHP.
+      url: https://www.functionalphp.com/
+    - title: Mastering Object-Orientated PHP
+      description: A book about object-orientated PHP by Brandon Savage.
+      url: https://masteringobjectorientedphp.com/
+    - title: PHP Cookbook
+      description: This cookbook provides code recipes to help you resolve a variety of coding issues.
+      url: https://www.oreilly.com/library/view/php-cookbook/9781098121310/
+    - title: Modernizing Legacy Applications in PHP
+      description: A book about modernizing legacy PHP applications by Paul M. Jones.
+      url: https://leanpub.com/mlaphp
+    - title: Scaling PHP Applications
+      description: An ebook about scaling PHP applications by Steve Corona.
+      url: https://www.scalingphpbook.com
+    - title: "Securing PHP: Core Concepts"
+      description: A book about common security terms and practices for PHP by Chris Cornutt.
+      url: https://leanpub.com/securingphp-coreconcepts
+    - title: Signaling PHP
+      description: A book about catching PCNTL signals in CLI scripts by Cal Evans.
+      url: https://leanpub.com/signalingphp
+    - title: XML Parsing with PHP
+      description: This book covers parsing and validating XML documents, leveraging XPath expressions, and working with namespaces as well as how to create and modify XML files programmatically.
+      url: https://www.phparch.com/books/xml-parsing-with-php/
+  - title: PHP Videos
+    description: Fantastic PHP-related videos.
+    links:
+    - title: Laracasts
+      description: Screencasts about Laravel, Vue JS and more.
+      url: https://laracasts.com
+    - title: Laravel YouTube Channel
+      description: The official Laravel YouTube channel.
+      url: https://www.youtube.com/channel/UCfO2GiQwb-cwJTb1CuRSkwg
+    - title: Program With Gio
+      description: PHP 8 course by Gio.
+      url: https://www.youtube.com/playlist?list=PLr3d3QYzkw2xabQRUpcZ_IBk9W50M9pe-
+    - title: Programming with Anthony
+      description: A video series by Anthony Ferrara.
+      url: https://www.youtube.com/playlist?list=PLM-218uGSX3DQ3KsB5NJnuOqPqc5CW2kW
+    - title: SymfonyCasts
+      description: Screencasts and tutorials about PHP and Symfony.
+      url: https://symfonycasts.com/
+  - title: PHP Conferences
+    description: PHP conferences.
+    links:
+    - title: Laracon EU
+      description: Laracon EU is a 2-day event for people who are interested in learning Laravel and related technologies, or who want to share their knowledge with others.
+      url: https://www.youtube.com/@LaraconEU
+    - title: PHP[TEK]
+      description: The longest-running web developer conference in the United States that has a focus on the PHP programming language.
+      url: https://phptek.io/
+    - title: PHP UK Conference
+      description: A collection of videos from the PHP UK Conference.
+      url: https://www.youtube.com/user/phpukconference/videos
+  - title: PHP Podcasts
+    description: Podcasts with a focus on PHP topics.
+    links:
+    - title: Laravel News Podcast
+      description: The Laravel News Podcast brings you all the latest news and events related to the Laravel PHP Framework.
+      url: https://podcast.laravel-news.com/
+    - title: Mostly Technical
+      description: Hosted by Ian Landsman and Aaron Francis, Mostly Technical is a lively discussion on Laravel, business, and an eclectic mix of related topics.
+      url: https://mostlytechnical.com/
+    - title: No Compromises
+      description: Two seasoned salty programming veterans talk best practices based on years of working with Laravel SaaS teams.
+      url: https://show.nocompromises.io/
+    - title: North Meets South Web Podcast
+      description: Jacob Bennett and Michael Dyrynda conquer a 14.5 hour time difference to talk about life as web developers.
+      url: https://www.northmeetssouth.audio/
+    - title: Over Engineered
+      description: A podcast in mini-series where we explore unimportant programming questions in extreme detail.
+      url: https://overengineered.fm/
+    - title: PHP Internals News
+      description: A podcast about PHP internals.
+      url: https://phpinternals.news
+    - title: PHP Town Hall
+      description: A casual PHP podcast by Ben Edmunds and Phil Sturgeon.
+      url: https://phptownhall.com/
+    - title: php[podcast] episodes from php[architect]
+      description: The official podcast of php[architect] the industry's leading tech magazine and publisher focused on PHP and web development.
+      url: https://www.phparch.com/podcast/
+    - title: PHPUgly
+      description: The ramblings of a few overworked PHP Developers.
+      url: https://www.phpugly.com/
+    - title: The Laracasts Snippet
+      description: The Laracasts snippet, each episode, offers a single thought on some aspect of web development.
+      url: https://laracasts.simplecast.com
+    - title: The Laravel Podcast
+      description: Laravel and PHP development news and discussion.
+      url: https://laravelpodcast.com/
+    - title: The PHP Roundtable
+      description: The PHP Roundtable is a casual gathering of developers discussing topics that PHP nerds care about.
+      url: https://phproundtable.com/
+  - title: PHP Newsletters
+    description: PHP-related news directly to your inbox.
+    links:
+    - title: PHP Weekly
+      description: A weekly newsletter about PHP.
+      url: https://www.phpweekly.com/
+  - title: PHP Reading
+    description: PHP-related reading materials.
+    links:
+    - title: php[architect]
+      description: A monthly magazine dedicated to PHP.
+      url: https://www.phparch.com/magazine/
+  - title: PHP Internals Reading
+    description: Reading materials related to the PHP internals or performance.
+    links:
+    - title: PHP RFCs
+      description: The home of PHP RFCs (Request for Comments).
+      url: https://wiki.php.net/rfc
+    - title: Externals
+      description: PHP internal discussions.
+      url: https://externals.io/
+    - title: PHP RFC Watch
+      description: Watch the latest PHP [RFCs](https://wiki.php.net/rfc).
+      url: https://github.com/beberlei/php-rfc-watch
+    - title: PHP Internals Book
+      description: An online book about PHP internals, written by three core developers.
+      url: https://www.phpinternalsbook.com/

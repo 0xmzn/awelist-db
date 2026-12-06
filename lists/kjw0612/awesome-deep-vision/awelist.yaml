@@ -1,0 +1,547 @@
+- title: Sharing
+  links:
+  - title: Share on Facebook
+    description: ""
+    url: http://www.facebook.com/sharer/sharer.php?u=https://jiwonkim.org/awesome-deep-vision
+  - title: Share on Google Plus
+    description: ""
+    url: http://plus.google.com/share?url=https://jiwonkim.org/awesome-deep-vision
+  - title: Share on LinkedIn
+    description: ""
+    url: http://www.linkedin.com/shareArticle?mini=true&url=https://jiwonkim.org/awesome-deep-vision&title=Awesome%20Deep%20Vision&summary=&source=
+- title: Papers
+  subcategories:
+  - title: ImageNet Classification
+    description: "![classification](https://cloud.githubusercontent.com/assets/5226447/8451949/327b9566-2022-11e5-8b34-53b4a64c13ad.PNG) (from Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton, ImageNet Classification with Deep Convolutional Neural Networks, NIPS, 2012.)"
+    links:
+    - title: Microsoft (Deep Residual Learning)
+      description: "][[Slide](http://image-net.org/challenges/talks/ilsvrc2015_deep_residual_learning_kaiminghe.pdf)]"
+      url: http://arxiv.org/pdf/1512.03385v1.pdf
+    - title: Microsoft (PReLu/Weight Initialization)
+      description: ""
+      url: http://arxiv.org/pdf/1502.01852
+    - title: Batch Normalization
+      description: ""
+      url: http://arxiv.org/pdf/1502.03167
+    - title: GoogLeNet
+      description: ""
+      url: http://arxiv.org/pdf/1409.4842
+    - title: AlexNet
+      description: ""
+      url: http://papers.nips.cc/book/advances-in-neural-information-processing-systems-25-2012
+  - title: Object Detection
+    description: "![object_detection](https://cloud.githubusercontent.com/assets/5226447/8452063/f76ba500-2022-11e5-8db1-2cd5d490e3b3.PNG) (from Shaoqing Ren, Kaiming He, Ross Girshick, Jian Sun, Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks, arXiv:1506.01497.)"
+    links:
+    - title: PVANET
+      description: "[[Code]](https://github.com/sanghoon/pva-faster-rcnn)"
+      url: https://arxiv.org/pdf/1608.08021
+    - title: OverFeat, NYU
+      description: ""
+      url: http://arxiv.org/pdf/1312.6229.pdf
+    - title: SPP, Microsoft Research
+      description: ""
+      url: http://arxiv.org/pdf/1406.4729
+    - title: Fast R-CNN, Microsoft Research
+      description: ""
+      url: http://arxiv.org/pdf/1504.08083
+    - title: Faster R-CNN, Microsoft Research
+      description: ""
+      url: http://arxiv.org/pdf/1506.01497
+    - title: R-CNN minus R, Oxford
+      description: ""
+      url: http://arxiv.org/pdf/1506.06981
+    - title: End-to-end people detection in crowded scenes
+      description: ""
+      url: http://arxiv.org/abs/1506.04878
+    - title: You Only Look Once
+      description: Unified, Real-Time Object Detection [[Paper]](http://arxiv.org/abs/1506.02640), [[Paper Version 2]](https://arxiv.org/abs/1612.08242), [[C Code]](https://github.com/pjreddie/darknet), [[Tensorflow Code]](https://github.com/thtrieu/darkflow)
+      url: http://arxiv.org/abs/1506.02640
+    - title: Inside-Outside Net
+      description: ""
+      url: http://arxiv.org/abs/1512.04143
+    - title: Deep Residual Network (Current State-of-the-Art)
+      description: ""
+      url: http://arxiv.org/abs/1512.03385
+    - title: Weakly Supervised Object Localization with Multi-fold Multiple Instance Learning
+      description: "]"
+      url: http://arxiv.org/pdf/1503.00949.pdf
+    - title: R-FCN
+      description: "[[Code]](https://github.com/daijifeng001/R-FCN)"
+      url: https://arxiv.org/abs/1605.06409
+    - title: SSD
+      description: "[[Code]](https://github.com/weiliu89/caffe/tree/ssd)"
+      url: https://arxiv.org/pdf/1512.02325v2.pdf
+    - title: Speed/accuracy trade-offs for modern convolutional object detectors
+      description: ""
+      url: https://arxiv.org/pdf/1611.10012v1.pdf
+  - title: Video Classification
+    links:
+    - title: Nicolas Ballas, Li Yao, Pal Chris, Aaron Courville, "Delving Deeper into Convolutional Networks for Learning Video Representations", ICLR 2016.
+      description: "]"
+      url: http://arxiv.org/pdf/1511.06432v4.pdf
+    - title: Michael Mathieu, camille couprie, Yann Lecun, "Deep Multi Scale Video Prediction Beyond Mean Square Error", ICLR 2016.
+      description: "]"
+      url: http://arxiv.org/pdf/1511.05440v6.pdf
+  - title: Object Tracking
+    links:
+    - title: Seunghoon Hong, Tackgeun You, Suha Kwak, Bohyung Han, Online Tracking by Learning Discriminative Saliency Map with Convolutional Neural Network, arXiv
+      description: 1502.06796. [[Paper]](http://arxiv.org/pdf/1502.06796)
+      url: http://arxiv.org/pdf/1502.06796
+    - title: Hanxi Li, Yi Li and Fatih Porikli, DeepTrack
+      description: Learning Discriminative Feature Representations by Convolutional Neural Networks for Visual Tracking, BMVC, 2014. [[Paper]](http://www.bmva.org/bmvc/2014/files/paper028.pdf)
+      url: http://www.bmva.org/bmvc/2014/files/paper028.pdf
+    - title: N Wang, DY Yeung, Learning a Deep Compact Image Representation for Visual Tracking, NIPS, 2013.
+      description: ""
+      url: http://winsty.net/papers/dlt.pdf
+    - title: Chao Ma, Jia-Bin Huang, Xiaokang Yang and Ming-Hsuan Yang, Hierarchical Convolutional Features for Visual Tracking, ICCV 2015
+      description: "] [[Code](https://github.com/jbhuang0604/CF2)]"
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Ma_Hierarchical_Convolutional_Features_ICCV_2015_paper.pdf
+    - title: Lijun Wang, Wanli Ouyang, Xiaogang Wang, and Huchuan Lu, Visual Tracking with fully Convolutional Networks, ICCV 2015
+      description: "] [[Code](https://github.com/scott89/FCNT)]"
+      url: http://202.118.75.4/lu/Paper/ICCV2015/iccv15_lijun.pdf
+    - title: Hyeonseob Namand Bohyung Han, Learning Multi-Domain Convolutional Neural Networks for Visual Tracking,
+      description: "] [[Code](https://github.com/HyeonseobNam/MDNet)] [[Project Page](http://cvlab.postech.ac.kr/research/mdnet/)]"
+      url: http://arxiv.org/pdf/1510.07945.pdf
+  - title: Low-Level Vision
+    subcategories:
+    - title: Super-Resolution
+      links:
+      - title: Sven Behnke
+        description: Learning Iterative Image Reconstruction. IJCAI, 2001. [[Paper]](http://www.ais.uni-bonn.de/behnke/papers/ijcai01.pdf)
+        url: http://www.ais.uni-bonn.de/behnke/papers/ijcai01.pdf
+      - title: Sven Behnke
+        description: Learning Iterative Image Reconstruction in the Neural Abstraction Pyramid. International Journal of Computational Intelligence and Applications, vol. 1, no. 4, pp. 427-438, 2001. [[Paper]](http://www.ais.uni-bonn.de/behnke/papers/ijcia01.pdf)
+        url: http://www.ais.uni-bonn.de/behnke/papers/ijcia01.pdf
+      - title: Jiwon Kim, Jung Kwon Lee, Kyoung Mu Lee, Accurate Image Super-Resolution Using Very Deep Convolutional Networks, arXiv
+        description: 1511.04587, 2015. [[Paper]](http://arxiv.org/abs/1511.04587)
+        url: http://arxiv.org/abs/1511.04587
+      - title: Jiwon Kim, Jung Kwon Lee, Kyoung Mu Lee, Deeply-Recursive Convolutional Network for Image Super-Resolution, arXiv
+        description: 1511.04491, 2015. [[Paper]](http://arxiv.org/abs/1511.04491)
+        url: http://arxiv.org/abs/1511.04491
+      - title: Zhaowen Wang, Ding Liu, Wei Han, Jianchao Yang and Thomas S. Huang, Deep Networks for Image Super-Resolution with Sparse Prior. ICCV, 2015.
+        description: "[[Code]](http://www.ifp.illinois.edu/~dingliu2/iccv15/)"
+        url: http://www.ifp.illinois.edu/~dingliu2/iccv15/iccv15.pdf
+      - title: Justin Johnson, Alexandre Alahi, Li Fei-Fei, Perceptual Losses for Real-Time Style Transfer and Super-Resolution, arXiv
+        description: 1603.08155, 2016. [[Paper]](http://arxiv.org/abs/1603.08155) [[Supplementary]](http://cs.stanford.edu/people/jcjohns/papers/fast-style/fast-style-supp.pdf)
+        url: http://arxiv.org/abs/1603.08155
+      - title: Christian Ledig, Lucas Theis, Ferenc Huszar, Jose Caballero, Andrew Cunningham, Alejandro Acosta, Andrew Aitken, Alykhan Tejani, Johannes Totz, Zehan Wang, Wenzhe Shi, Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network, arXiv
+        description: 1609.04802v3, 2016. [[Paper]](https://arxiv.org/pdf/1609.04802v3.pdf)
+        url: https://arxiv.org/pdf/1609.04802v3.pdf
+    - title: Other Applications
+      links:
+      - title: Optical Flow (FlowNet)
+        description: ""
+        url: http://arxiv.org/pdf/1504.06852
+      - title: Christian J. Schuler, Michael Hirsch, Stefan Harmeling, Bernhard Schölkopf, Learning to Deblur, arXiv
+        description: 1406.7444 [[Paper]](http://arxiv.org/pdf/1406.7444.pdf)
+        url: http://arxiv.org/pdf/1406.7444.pdf
+      - title: Jian Sun, Wenfei Cao, Zongben Xu, Jean Ponce, Learning a Convolutional Neural Network for Non-uniform Motion Blur Removal, CVPR, 2015
+        description: ""
+        url: http://arxiv.org/pdf/1503.00593
+      - title: Deep Edge-Aware Filter
+        description: ""
+        url: http://jmlr.org/proceedings/papers/v37/xub15.pdf
+      - title: Computing the Stereo Matching Cost with a Convolutional Neural Network
+        description: ""
+        url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Zbontar_Computing_the_Stereo_2015_CVPR_paper.pdf
+      - title: Colorful Image Colorization Richard Zhang, Phillip Isola, Alexei A. Efros, ECCV, 2016
+        description: ", [[Code]](https://github.com/richzhang/colorization)"
+        url: http://arxiv.org/pdf/1603.08511.pdf
+      - title: Feature Learning by Inpainting
+        description: "[[Code]](https://github.com/pathak22/context-encoder)"
+        url: https://arxiv.org/pdf/1604.07379v1.pdf
+  - title: Edge Detection
+    description: "![edge_detection](https://cloud.githubusercontent.com/assets/5226447/8452371/93ca6f7e-2025-11e5-90f2-d428fd5ff7ac.PNG) (from Gedas Bertasius, Jianbo Shi, Lorenzo Torresani, DeepEdge: A Multi-Scale Bifurcated Deep Network for Top-Down Contour Detection, CVPR, 2015.)"
+    links:
+    - title: Holistically-Nested Edge Detection
+      description: "[[Code]](https://github.com/s9xie/hed)"
+      url: http://arxiv.org/pdf/1504.06375
+    - title: DeepEdge
+      description: ""
+      url: http://arxiv.org/pdf/1412.1123
+    - title: DeepContour
+      description: ""
+      url: http://mc.eistar.net/UpLoadFiles/Papers/DeepContour_cvpr15.pdf
+  - title: Semantic Segmentation
+    description: "![semantic_segmantation](https://cloud.githubusercontent.com/assets/5226447/8452076/0ba8340c-2023-11e5-88bc-bebf4509b6bb.PNG) (from Jifeng Dai, Kaiming He, Jian Sun, BoxSup: Exploiting Bounding Boxes to Supervise Convolutional Networks for Semantic Segmentation, arXiv:1503.01640.)"
+    links:
+    - title: PASCAL VOC2012 Challenge Leaderboard (01 Sep. 2016) ![VOC2012_top_rankings](https
+      description: //cloud.githubusercontent.com/assets/3803777/18164608/c3678488-7038-11e6-9ec1-74a1542dce13.png) (from PASCAL VOC2012 [leaderboards](http://host.robots.ox.ac.uk:8080/leaderboard/displaylb.php?challengeid=11&compid=6))
+      url: http://host.robots.ox.ac.uk:8080/leaderboard/displaylb.php?challengeid=11&compid=6
+    - title: Alexander Kolesnikov, Christoph Lampert, Seed, Expand and Constrain
+      description: Three Principles for Weakly-Supervised Image Segmentation, ECCV, 2016. [[Paper]](http://pub.ist.ac.at/~akolesnikov/files/ECCV2016/main.pdf) [[Code]](https://github.com/kolesman/SEC)
+      url: http://pub.ist.ac.at/~akolesnikov/files/ECCV2016/main.pdf
+    - title: CentraleSuperBoundaries, INRIA
+      description: ""
+      url: http://arxiv.org/pdf/1511.07386
+    - title: BoxSup
+      description: ""
+      url: http://arxiv.org/pdf/1503.01640
+    - title: Seunghoon Hong, Hyeonwoo Noh, Bohyung Han, Decoupled Deep Neural Network for Semi-supervised Semantic Segmentation, arXiv
+      description: 1506.04924. [[Paper]](http://arxiv.org/pdf/1506.04924)
+      url: http://arxiv.org/pdf/1506.04924
+    - title: Seunghoon Hong,Junhyuk Oh, Bohyung Han, and Honglak Lee, Learning Transferrable Knowledge for Semantic Segmentation with Deep Convolutional Neural Network, arXiv
+      description: 1512.07928 [[Paper](http://arxiv.org/pdf/1512.07928.pdf)] [[Project Page](http://cvlab.postech.ac.kr/research/transfernet/)]
+      url: http://arxiv.org/pdf/1512.07928.pdf
+    - title: Conditional Random Fields as Recurrent Neural Networks
+      description: ""
+      url: http://arxiv.org/pdf/1502.03240
+    - title: Zoom-out
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Mostajabi_Feedforward_Semantic_Segmentation_2015_CVPR_paper.pdf
+    - title: Joint Calibration
+      description: ""
+      url: http://arxiv.org/pdf/1507.01581
+    - title: Hypercolumn
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Hariharan_Hypercolumns_for_Object_2015_CVPR_paper.pdf
+    - title: Abhishek Sharma, Oncel Tuzel, David W. Jacobs, Deep Hierarchical Parsing for Semantic Segmentation, CVPR, 2015.
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Sharma_Deep_Hierarchical_Parsing_2015_CVPR_paper.pdf
+    - title: Vijay Badrinarayanan, Alex Kendall and Roberto Cipolla "SegNet
+      description: A Deep Convolutional Encoder-Decoder Architecture for Image Segmentation." arXiv preprint arXiv:1511.00561, 2015. [[Paper]](http://arxiv.org/abs/1511.00561)
+      url: http://arxiv.org/abs/1511.00561
+    - title: Alex Kendall, Vijay Badrinarayanan and Roberto Cipolla "Bayesian SegNet
+      description: Model Uncertainty in Deep Convolutional Encoder-Decoder Architectures for Scene Understanding." arXiv preprint arXiv:1511.02680, 2015. [[Paper]](http://arxiv.org/abs/1511.00561)
+      url: http://arxiv.org/abs/1511.00561
+    - title: Fisher Yu, Vladlen Koltun, "Multi-Scale Context Aggregation by Dilated Convolutions", ICLR 2016,
+      description: "]"
+      url: http://arxiv.org/pdf/1511.07122v2.pdf
+    - title: Hamid Izadinia, Fereshteh Sadeghi, Santosh Kumar Divvala, Yejin Choi, Ali Farhadi, "Segment-Phrase Table for Semantic Segmentation, Visual Entailment and Paraphrasing", ICCV, 2015,
+      description: "]"
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Izadinia_Segment-Phrase_Table_for_ICCV_2015_paper.pdf
+    - title: Iasonas Kokkinos, "Pusing the Boundaries of Boundary Detection Using deep Learning", ICLR 2016,
+      description: "]"
+      url: http://arxiv.org/pdf/1511.07386v2.pdf
+    - title: Niloufar Pourian, S. Karthikeyan, and B.S. Manjunath, "Weakly supervised graph based semantic segmentation by learning communities of image-parts", ICCV, 2015,
+      description: "]"
+      url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Pourian_Weakly_Supervised_Graph_ICCV_2015_paper.pdf
+  - title: Visual Attention and Saliency
+    description: "![saliency](https://cloud.githubusercontent.com/assets/5226447/8492362/7ec65b88-2183-11e5-978f-017e45ddba32.png) (from Nian Liu, Junwei Han, Dingwen Zhang, Shifeng Wen, Tianming Liu, Predicting Eye Fixations using Convolutional Neural Networks, CVPR, 2015.)"
+    links:
+    - title: Mr-CNN
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Liu_Predicting_Eye_Fixations_2015_CVPR_paper.pdf
+    - title: Learning a Sequential Search for Landmarks
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Singh_Learning_a_Sequential_2015_CVPR_paper.pdf
+    - title: Multiple Object Recognition with Visual Attention
+      description: ""
+      url: http://arxiv.org/pdf/1412.7755.pdf
+    - title: Recurrent Models of Visual Attention
+      description: ""
+      url: http://papers.nips.cc/paper/5542-recurrent-models-of-visual-attention.pdf
+  - title: Object Recognition
+    links:
+    - title: Weakly-supervised learning with convolutional neural networks
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Oquab_Is_Object_Localization_2015_CVPR_paper.pdf
+    - title: FV-CNN
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Cimpoi_Deep_Filter_Banks_2015_CVPR_paper.pdf
+  - title: Understanding CNN
+    description: "![understanding](https://cloud.githubusercontent.com/assets/5226447/8452083/1aaa0066-2023-11e5-800b-2248ead51584.PNG) (from Aravindh Mahendran, Andrea Vedaldi, Understanding Deep Image Representations by Inverting Them, CVPR, 2015.)"
+    links:
+    - title: Karel Lenc, Andrea Vedaldi, Understanding image representations by measuring their equivariance and equivalence, CVPR, 2015.
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Lenc_Understanding_Image_Representations_2015_CVPR_paper.pdf
+    - title: Anh Nguyen, Jason Yosinski, Jeff Clune, Deep Neural Networks are Easily Fooled
+      description: High Confidence Predictions for Unrecognizable Images, CVPR, 2015. [[Paper]](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Nguyen_Deep_Neural_Networks_2015_CVPR_paper.pdf)
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Nguyen_Deep_Neural_Networks_2015_CVPR_paper.pdf
+    - title: Aravindh Mahendran, Andrea Vedaldi, Understanding Deep Image Representations by Inverting Them, CVPR, 2015.
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Mahendran_Understanding_Deep_Image_2015_CVPR_paper.pdf
+    - title: Alexey Dosovitskiy, Thomas Brox, Inverting Visual Representations with Convolutional Networks, arXiv, 2015.
+      description: ""
+      url: http://arxiv.org/abs/1506.02753
+    - title: Matthrew Zeiler, Rob Fergus, Visualizing and Understanding Convolutional Networks, ECCV, 2014.
+      description: ""
+      url: https://www.cs.nyu.edu/~fergus/papers/zeilerECCV2014.pdf
+  - title: Image and Language
+    subcategories:
+    - title: Image Captioning
+      description: "![image_captioning](https://cloud.githubusercontent.com/assets/5226447/8452051/e8f81030-2022-11e5-85db-c68e7d8251ce.PNG) (from Andrej Karpathy, Li Fei-Fei, Deep Visual-Semantic Alignments for Generating Image Description, CVPR, 2015.)"
+      links:
+      - title: UCLA / Baidu
+        description: ""
+        url: http://arxiv.org/pdf/1410.1090
+      - title: Toronto
+        description: ""
+        url: http://arxiv.org/pdf/1411.2539
+      - title: Berkeley
+        description: ""
+        url: http://arxiv.org/pdf/1411.4389
+      - title: Google
+        description: ""
+        url: http://arxiv.org/pdf/1411.4555
+      - title: UML / UT
+        description: ""
+        url: http://arxiv.org/pdf/1412.4729
+      - title: Microsoft
+        description: ""
+        url: http://arxiv.org/pdf/1411.4952
+      - title: Idiap / EPFL / Facebook
+        description: "]"
+        url: http://arxiv.org/pdf/1502.03671
+      - title: UCLA / Baidu
+        description: "]"
+        url: http://arxiv.org/pdf/1504.06692
+      - title: Jacob Devlin, Saurabh Gupta, Ross Girshick, Margaret Mitchell, C. Lawrence Zitnick, Exploring Nearest Neighbor Approaches for Image Captioning, arXiv
+        description: 1505.04467 [[Paper](http://arxiv.org/pdf/1505.04467.pdf)]
+        url: http://arxiv.org/pdf/1505.04467.pdf
+      - title: Jacob Devlin, Hao Cheng, Hao Fang, Saurabh Gupta, Li Deng, Xiaodong He, Geoffrey Zweig, Margaret Mitchell, Language Models for Image Captioning
+        description: The Quirks and What Works, arXiv:1505.01809 [[Paper](http://arxiv.org/pdf/1505.01809.pdf)]
+        url: http://arxiv.org/pdf/1505.01809.pdf
+      - title: Adelaide
+        description: "]"
+        url: http://arxiv.org/pdf/1506.01144.pdf
+      - title: Tilburg
+        description: "]"
+        url: http://arxiv.org/pdf/1506.03694.pdf
+      - title: Univ. Montreal
+        description: "]"
+        url: http://arxiv.org/pdf/1507.01053.pdf
+      - title: Cornell
+        description: "]"
+        url: http://arxiv.org/pdf/1508.02091.pdf
+      - title: MS + City Univ. of HongKong
+        description: "]"
+        url: http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Yao_Learning_Query_and_ICCV_2015_paper.pdf
+    - title: Video Captioning
+      links:
+      - title: UT / UML / Berkeley
+        description: ""
+        url: http://arxiv.org/pdf/1412.4729
+      - title: Microsoft
+        description: ""
+        url: http://arxiv.org/pdf/1505.01861
+      - title: UT / Berkeley / UML
+        description: ""
+        url: http://arxiv.org/pdf/1505.00487
+      - title: Univ. Montreal / Univ. Sherbrooke
+        description: "]"
+        url: http://arxiv.org/pdf/1502.08029.pdf
+      - title: MPI / Berkeley
+        description: "]"
+        url: http://arxiv.org/pdf/1506.01698.pdf
+      - title: Univ. Toronto / MIT
+        description: "]"
+        url: http://arxiv.org/pdf/1506.06724.pdf
+      - title: Univ. Montreal
+        description: "]"
+        url: http://arxiv.org/pdf/1507.01053.pdf
+      - title: TAU / USC
+        description: "]"
+        url: https://arxiv.org/pdf/1612.06950.pdf
+    - title: Question Answering
+      description: "![question_answering](https://cloud.githubusercontent.com/assets/5226447/8452068/ffe7b1f6-2022-11e5-87ab-4f6d4696c220.PNG) (from Stanislaw Antol, Aishwarya Agrawal, Jiasen Lu, Margaret Mitchell, Dhruv Batra, C. Lawrence Zitnick, Devi Parikh, VQA: Visual Question Answering, CVPR, 2015 SUNw:Scene Understanding workshop)"
+      links:
+      - title: Toronto
+        description: "[[Dataset]](http://www.cs.toronto.edu/~mren/imageqa/data/cocoqa/)"
+        url: http://arxiv.org/pdf/1505.02074
+      - title: Baidu / UCLA
+        description: "[[Dataset]]()"
+        url: http://arxiv.org/pdf/1505.05612
+      - title: POSTECH
+        description: "] [[Project Page](http://cvlab.postech.ac.kr/research/dppnet/)]"
+        url: http://arxiv.org/pdf/1511.05756.pdf
+      - title: CMU / Microsoft Research
+        description: "]"
+        url: http://arxiv.org/pdf/1511.02274v2.pdf
+      - title: MetaMind
+        description: "]"
+        url: http://arxiv.org/pdf/1603.01417v1.pdf
+      - title: SNU + NAVER
+        description: "]"
+        url: http://arxiv.org/abs/1606.01455
+      - title: UC Berkeley + Sony
+        description: "]"
+        url: https://arxiv.org/pdf/1606.01847
+      - title: Postech
+        description: "]"
+        url: http://arxiv.org/pdf/1606.03647.pdf
+      - title: SNU + NAVER
+        description: "]"
+        url: http://arxiv.org/abs/1610.04325
+  - title: Image Generation
+    links:
+    - title: Aäron van den Oord, Nal Kalchbrenner, Oriol Vinyals, Lasse Espeholt, Alex Graves, Koray Kavukcuoglu. "Conditional Image Generation with PixelCNN Decoders"
+      description: "[[Code]](https://github.com/kundan2510/pixelCNN)"
+      url: https://arxiv.org/pdf/1606.05328v2.pdf
+    - title: Alexey Dosovitskiy, Jost Tobias Springenberg, Thomas Brox, "Learning to Generate Chairs with Convolutional Neural Networks", CVPR, 2015.
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Dosovitskiy_Learning_to_Generate_2015_CVPR_paper.pdf
+    - title: Karol Gregor, Ivo Danihelka, Alex Graves, Danilo Jimenez Rezende, Daan Wierstra, "DRAW
+      description: A Recurrent Neural Network For Image Generation", ICML, 2015. [[Paper](https://arxiv.org/pdf/1502.04623v2.pdf)]
+      url: https://arxiv.org/pdf/1502.04623v2.pdf
+    - title: Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, Yoshua Bengio, Generative Adversarial Networks, NIPS, 2014.
+      description: ""
+      url: http://arxiv.org/abs/1406.2661
+    - title: Emily Denton, Soumith Chintala, Arthur Szlam, Rob Fergus, Deep Generative Image Models using a ￼Laplacian Pyramid of Adversarial Networks, NIPS, 2015.
+      description: ""
+      url: http://arxiv.org/abs/1506.05751
+    - title: Lucas Theis, Aäron van den Oord, Matthias Bethge, "A note on the evaluation of generative models", ICLR 2016.
+      description: "]"
+      url: http://arxiv.org/abs/1511.01844
+    - title: Zhenwen Dai, Andreas Damianou, Javier Gonzalez, Neil Lawrence, "Variationally Auto-Encoded Deep Gaussian Processes", ICLR 2016.
+      description: "]"
+      url: http://arxiv.org/pdf/1511.06455v2.pdf
+    - title: Elman Mansimov, Emilio Parisotto, Jimmy Ba, Ruslan Salakhutdinov, "Generating Images from Captions with Attention", ICLR 2016,
+      description: "]"
+      url: http://arxiv.org/pdf/1511.02793v2.pdf
+    - title: Jost Tobias Springenberg, "Unsupervised and Semi-supervised Learning with Categorical Generative Adversarial Networks", ICLR 2016,
+      description: "]"
+      url: http://arxiv.org/pdf/1511.06390v1.pdf
+    - title: Harrison Edwards, Amos Storkey, "Censoring Representations with an Adversary", ICLR 2016,
+      description: "]"
+      url: http://arxiv.org/pdf/1511.05897v3.pdf
+    - title: Takeru Miyato, Shin-ichi Maeda, Masanori Koyama, Ken Nakae, Shin Ishii, "Distributional Smoothing with Virtual Adversarial Training", ICLR 2016,
+      description: "]"
+      url: http://arxiv.org/pdf/1507.00677v8.pdf
+    - title: Jun-Yan Zhu, Philipp Krahenbuhl, Eli Shechtman, and Alexei A. Efros, "Generative Visual Manipulation on the Natural Image Manifold", ECCV 2016.
+      description: "] [[Code](https://github.com/junyanz/iGAN)] [[Video](https://youtu.be/9c4z6YsBGQ0)]"
+      url: https://arxiv.org/pdf/1609.03552v2.pdf
+    - title: Alec Radford, Luke Metz, Soumith Chintala, "Unsupervised Representation Learning with Deep Convolutional Generative Adversarial Networks", ICLR 2016.
+      description: "]"
+      url: http://arxiv.org/pdf/1511.06434.pdf
+  - title: Other Topics
+    links:
+    - title: Visual Analogy
+      description: "]"
+      url: https://web.eecs.umich.edu/~honglak/nips2015-analogy.pdf
+    - title: Surface Normal Estimation
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Wang_Designing_Deep_Networks_2015_CVPR_paper.pdf
+    - title: Action Detection
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Gkioxari_Finding_Action_Tubes_2015_CVPR_paper.pdf
+    - title: Crowd Counting
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Zhang_Cross-Scene_Crowd_Counting_2015_CVPR_paper.pdf
+    - title: 3D Shape Retrieval
+      description: ""
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Wang_Sketch-Based_3D_Shape_2015_CVPR_paper.pdf
+    - title: Samaneh Azadi, Jiashi Feng, Stefanie Jegelka, Trevor Darrell, "Auxiliary Image Regularization for Deep CNNs with Noisy Labels", ICLR 2016,
+      description: "]"
+      url: http://arxiv.org/pdf/1511.07069v2.pdf
+    - title: Artistic Style
+      description: "[[Code]](https://github.com/jcjohnson/neural-style)"
+      url: http://arxiv.org/abs/1508.06576
+    - title: Xucong Zhang, Yusuke Sugano, Mario Fritz, Andreas Bulling, Appearance-Based Gaze Estimation in the Wild, CVPR, 2015.
+      description: "[[Website]](https://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze/)"
+      url: http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Zhang_Appearance-Based_Gaze_Estimation_2015_CVPR_paper.pdf
+    - title: Yaniv Taigman, Ming Yang, Marc'Aurelio Ranzato, Lior Wolf, DeepFace
+      description: Closing the Gap to Human-Level Performance in Face Verification, CVPR, 2014. [[Paper]](https://www.cs.toronto.edu/~ranzato/publications/taigman_cvpr14.pdf)
+      url: https://www.cs.toronto.edu/~ranzato/publications/taigman_cvpr14.pdf
+    - title: Yi Sun, Ding Liang, Xiaogang Wang, Xiaoou Tang, DeepID3
+      description: Face Recognition with Very Deep Neural Networks, 2015. [[Paper]](http://arxiv.org/abs/1502.00873)
+      url: http://arxiv.org/abs/1502.00873
+    - title: Florian Schroff, Dmitry Kalenichenko, James Philbin, FaceNet
+      description: A Unified Embedding for Face Recognition and Clustering, CVPR, 2015. [[Paper]](http://arxiv.org/abs/1503.03832)
+      url: http://arxiv.org/abs/1503.03832
+    - title: Yue Wu, Tal Hassner, KangGeon Kim, Gerard Medioni, Prem Natarajan, Facial Landmark Detection with Tweaked Convolutional Neural Networks, 2015.
+      description: "[[Project]](http://www.openu.ac.il/home/hassner/projects/tcnn_landmarks/)"
+      url: http://arxiv.org/abs/1511.04031
+- title: Courses
+  links:
+  - title: "CS231n: Convolutional Neural Networks for Visual Recognition"
+    description: "[Stanford]"
+    url: http://cs231n.stanford.edu/
+  - title: "ELEG 5040: Advanced Topics in Signal Processing(Introduction to Deep Learning)"
+    description: "[CUHK]"
+    url: https://piazza.com/cuhk.edu.hk/spring2015/eleg5040/home
+  - title: "CS224d: Deep Learning for Natural Language Processing"
+    description: "[Stanford]"
+    url: http://cs224d.stanford.edu/
+  - title: Deep Learning by Prof. Nando de Freitas
+    description: "[Oxford]"
+    url: https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/
+  - title: Deep Learning by Prof. Yann LeCun
+    description: "[NYU]"
+    url: http://cilvr.cs.nyu.edu/doku.php?id=courses:deeplearning2014:start
+- title: Books
+  links:
+  - title: Deep Learning by Ian Goodfellow, Yoshua Bengio, and Aaron Courville
+    description: ""
+    url: http://www.iro.umontreal.ca/~bengioy/dlbook/
+  - title: Neural Networks and Deep Learning by Michael Nielsen
+    description: ""
+    url: http://neuralnetworksanddeeplearning.com/
+  - title: Deep Learning Tutorial by LISA lab, University of Montreal
+    description: ""
+    url: http://deeplearning.net/tutorial/deeplearning.pdf
+- title: Videos
+  links:
+  - title: Deep Learning, Self-Taught Learning and Unsupervised Feature Learning By Andrew Ng
+    description: ""
+    url: https://www.youtube.com/watch?v=n1ViNeWhC24
+  - title: Recent Developments in Deep Learning By Geoff Hinton
+    description: ""
+    url: https://www.youtube.com/watch?v=vShMxxqtDDs
+  - title: The Unreasonable Effectiveness of Deep Learning by Yann LeCun
+    description: ""
+    url: https://www.youtube.com/watch?v=sc-KbuZqGkI
+  - title: Deep Learning of Representations by Yoshua bengio
+    description: ""
+    url: https://www.youtube.com/watch?v=4xsVFLnHC_0
+- title: Software
+  subcategories:
+  - title: Framework
+    links:
+    - title: Tensorflow
+      description: An open source software library for numerical computation using data flow graph by Google [[Web](https://www.tensorflow.org/)]
+      url: https://www.tensorflow.org/
+    - title: Torch7
+      description: Deep learning library in Lua, used by Facebook and Google Deepmind [[Web](http://torch.ch/)]
+      url: http://torch.ch/
+    - title: Torch-based deep learning libraries
+      description: "[[torchnet](https://github.com/torchnet/torchnet)],"
+      url: https://github.com/torchnet/torchnet
+    - title: Caffe
+      description: Deep learning framework by the BVLC [[Web](http://caffe.berkeleyvision.org/)]
+      url: http://caffe.berkeleyvision.org/
+    - title: Theano
+      description: Mathematical library in Python, maintained by LISA lab [[Web](http://deeplearning.net/software/theano/)]
+      url: http://deeplearning.net/software/theano/
+    - title: Theano-based deep learning libraries
+      description: "[[Pylearn2](http://deeplearning.net/software/pylearn2/)], [[Blocks](https://github.com/mila-udem/blocks)], [[Keras](http://keras.io/)], [[Lasagne](https://github.com/Lasagne/Lasagne)]"
+      url: http://deeplearning.net/software/pylearn2/
+    - title: MatConvNet
+      description: CNNs for MATLAB [[Web](http://www.vlfeat.org/matconvnet/)]
+      url: http://www.vlfeat.org/matconvnet/
+    - title: MXNet
+      description: A flexible and efficient deep learning library for heterogeneous distributed systems with multi-language support [[Web](http://mxnet.io/)]
+      url: http://mxnet.io/
+    - title: Deepgaze
+      description: A computer vision library for human-computer interaction based on CNNs [[Web](https://github.com/mpatacchiola/deepgaze)]
+      url: https://github.com/mpatacchiola/deepgaze
+  - title: Applications
+    links:
+    - title: Source code for the paper "DeepContour
+      description: A Deep Convolutional Feature Learned by Positive-Sharing Loss for Contour Detection," CVPR, 2015. [[Web]](https://github.com/shenwei1231/DeepContour)
+      url: https://github.com/shenwei1231/DeepContour
+- title: Tutorials
+  links:
+  - title: Tutorial on Deep Learning in Computer Vision
+    description: "[CVPR 2014]"
+    url: https://sites.google.com/site/deeplearningcvpr2014/
+  - title: Applied Deep Learning for Computer Vision with Torch
+    description: "[CVPR 2015]"
+    url: https://github.com/soumith/cvpr2015
+- title: Blogs
+  links:
+  - title: "Deep down the rabbit hole: CVPR 2015 and beyond@Tombone's Computer Vision Blog"
+    description: ""
+    url: http://www.computervisionblog.com/2015/06/deep-down-rabbit-hole-cvpr-2015-and.html
+  - title: CVPR recap and where we're going@Zoya Bylinskii (MIT PhD Student)'s Blog
+    description: ""
+    url: http://zoyathinks.blogspot.kr/2015/06/cvpr-recap-and-where-were-going.html
+  - title: Facebook's AI Painting@Wired
+    description: ""
+    url: http://www.wired.com/2015/06/facebook-googles-fake-brains-spawn-new-visual-reality/
+  - title: "Inceptionism: Going Deeper into Neural Networks@Google Research"
+    description: ""
+    url: http://googleresearch.blogspot.kr/2015/06/inceptionism-going-deeper-into-neural.html
+  - title: Implementing Neural networks
+    description: ""
+    url: http://peterroelants.github.io/

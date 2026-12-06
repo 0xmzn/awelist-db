@@ -1,0 +1,228 @@
+- title: Reference Documentation
+  links:
+  - title: Website
+    description: Official website of Cilium, originally created by [Isovalent](https://isovalent.com/).
+    url: https://cilium.io
+  - title: Official GitHub repository
+    description: GitHub repository of the Cilium project.
+    url: https://github.com/cilium
+  - title: A cookbook of installing Cilium on AWS EKS
+    description: Multiple ways to install Cilium in EKS.
+    url: https://github.com/littlejo/cilium-eks-cookbook
+  - title: Cilium Certified Associate Study Guide
+    description: Study guide to help the Cilium community prepare for the CNCF's Cilium Certified Associate (CCA) Exam.
+    url: https://github.com/isovalent/CCA-Study-Guide
+- title: Cilium related projects
+  links:
+  - title: Cilium
+    description: A networking plugin for various container runtimes such as Kubernetes, Docker, and Mesos. It leverages Linux kernel features like eBPF to provide fast and secure networking and load balancing for applications.
+    url: https://github.com/cilium/cilium
+  - title: eBPF
+    description: Technology that allows for dynamic, programmable packet filtering and network analysis in the Linux kernel.
+    url: https://github.com/cilium/ebpf
+  - title: Cilium Proxy
+    description: High-performance HTTP, TCP, and gRPC proxy that can be automatically injected into Kubernetes pods. It provides features like load balancing, health checking, and L7 visibility.
+    url: https://github.com/cilium/proxy
+  - title: Cilium Cluster Mesh
+    description: Securely connects multiple Kubernetes clusters together using encrypted tunnels. It enables seamless communication and service discovery across clusters while maintaining strong security boundaries.
+    url: https://docs.cilium.io/en/v1.9/gettingstarted/clustermesh/
+  - title: Hubble
+    description: Network visibility and monitoring tool built by the Cilium community. It provides real-time visibility into network traffic, allowing operators to gain insights into application behavior, troubleshoot connectivity issues, and enforce network security policies.
+    url: https://github.com/cilium/hubble
+  - title: Cilium Operator
+    description: Kubernetes operator that simplifies the deployment and management of Cilium within a Kubernetes cluster. It automates tasks such as deploying Cilium agents, configuring eBPF policies, and handling upgrades.
+    url: https://docs.cilium.io/en/stable/internals/cilium_operator/
+  - title: Tetragon
+    description: Runtime security enforcement and observability tool.
+    url: https://github.com/cilium/tetragon
+  - title: Cilium Mesh
+    description: Connects Kubernetes workloads, virtual machines, and physical servers running in the cloud, on-premises, or at the edge.
+    url: https://isovalent.com/blog/post/introducing-cilium-mesh/
+  - title: NetworkPolicy Editor
+    description: Create, visualize, and share Kubernetes network policies.
+    url: https://editor.networkpolicy.io/
+  - title: Prometheus & Grafana for Cilium
+    description: Collects metrics from Cilium and stores them in Prometheus for analysis and alerting.
+    url: https://github.com/cilium/cilium/tree/main/examples/kubernetes/addons/prometheus
+  - title: Cilium Helm Chart
+    description: Helm chart that can be used to deploy Cilium on Kubernetes.
+    url: https://artifacthub.io/packages/helm/cilium/cilium
+  - title: Hubble adaptor for OpenTelemetry
+    description: Enables exporting Hubble flow data using OpenTelemetry collector.
+    url: https://github.com/cilium/hubble-otel
+  - title: Packet, where are you?
+    description: eBPF-based Linux kernel networking debugger.
+    url: https://github.com/cilium/pwru
+  - title: Coroot
+    description: Turns telemetry data into actionable insights, helping you identify and resolve application issues quickly.
+    url: https://github.com/coroot/coroot
+  - title: Pixie
+    description: Instant Kubernetes-native application observability.
+    url: https://github.com/pixie-io/pixie
+  - title: caretta
+    description: Instant K8s service dependency map, right to your Grafana.
+    url: https://github.com/groundcover-com/caretta
+  - title: Netreap
+    description: Cilium controller implementation for Nomad.
+    url: https://github.com/cosmonic-labs/netreap
+  - title: Gloo Network
+    description: Enables Cilium-CNI powered by eBPF to provide networking, packet filtering, and observability for modern applications.
+    url: https://www.solo.io/products/gloo-network/
+  - title: Bpfilter instead of iptables for routing
+    description: Bpfilter offers a new approach to packet filtering in Linux.
+    url: https://www.admin-magazine.com/Archive/2019/50/Bpfilter-offers-a-new-approach-to-packet-filtering-in-Linux
+  - title: Inter-node traffic control
+    description: Policies that are applicable to the whole cluster (non-namespaced) and provide you with the means to specify nodes as the source and target.
+    url: "https://docs.cilium.io/en/latest/network/kubernetes/policy/#ciliumclusterwidenetworkpolicy"
+  - title: BPF and XDP Reference Guide
+    description: Guide from the Cilium project.
+    url: http://docs.cilium.io/en/latest/bpf/
+  - title: Why is the kernel community replacing iptables with BPF?
+    description: Blog post by Cilium on the motivations behind eBPF and bpfilter, with examples and links to other projects using eBPF and bpfilter.
+    url: https://cilium.io/blog/2018/04/17/why-is-the-kernel-community-replacing-iptables/
+  - title: "Bpfilter: Linux firewall with eBPF sauce"
+    description: Slides from a talk by Quentin Monnet with a background on eBPF and comparing bpfilter to iptables.
+    url: https://qmo.fr/docs/talk_20180316_frnog_bpfilter.pdf
+  - title: "Cilium: Networking & Security for Containers with BPF & XDP"
+    description: Featuring a load balancer use case.
+    url: http://www.slideshare.net/ThomasGraf5/clium-container-networking-with-bpf-xdp
+  - title: "Cilium: Networking & Security for Containers with BPF & XDP"
+    description: "[Video](https://www.youtube.com/watch?v=TnJF7ht3ZYc&list=PLkA60AVN3hh8oPas3cq2VA9xB7WazcIgs)."
+    url: http://www.slideshare.net/Docker/cilium-bpf-xdp-for-containers-66969823
+  - title: "Cilium: Fast IPv6 container Networking with BPF and XDP"
+    description: Fast IPv6 container networking with BPF and XDP.
+    url: http://www.slideshare.net/ThomasGraf5/cilium-fast-ipv6-container-networking-with-bpf-and-xdp
+  - title: "Cilium: BPF & XDP for containers"
+    description: BPF & XDP for containers.
+    url: https://fosdem.org/2017/schedule/event/cilium/
+  - title: Learning ebpf book
+    description: Learning eBPF, published by O'Reilly! Here's where you will find a VM config for the examples.
+    url: https://github.com/lizrice/learning-ebpf
+- title: Articles and Presentations
+  links:
+  - title: eBPF log analytics in your Kubernetes cluster
+    description: Leverage Cilium's Tetragon to capture eBPF-based file access logs and send them to Parseable for alerting and further analytics.
+    url: https://www.parseable.io/blog/ebpf-log-analytics
+  - title: Introduction to Cilium
+    description: A livestream covering all things related to eBPF and Cilium presented by Isovalent's Thomas Graf & Liz Rice.
+    url: https://www.youtube.com/watch?v=80OYrzS1dCA
+  - title: Cilium CNI
+    description: Comprehensive deep dive guide for networking and security enthusiasts.
+    url: https://medium.com/itnext/cilium-cni-a-comprehensive-deep-dive-guide-for-networking-and-security-enthusiasts-588afbf72d5c
+  - title: Cilium for Kubernetes networking
+    description: Why we use it and why we love it.
+    url: https://blog.palark.com/why-cilium-for-kubernetes-networking/
+  - title: A generic introduction to Cilium
+    description: Generic introduction to Cilium.
+    url: https://opensource.googleblog.com/2016/11/cilium-networking-and-security.html
+  - title: A podcast interviewing Thomas Graf
+    description: Ivan Pepelnjak interviewing Thomas, October 2016, on eBPF, P4, XDP, and Cilium.
+    url: http://blog.ipspace.net/2016/10/fast-linux-packet-forwarding-with.html
+  - title: How eBPF streamlines the service mesh
+    description: Explore how eBPF allows us to streamline the service mesh, making the data plane more efficient and easier to deploy.
+    url: https://thenewstack.io/how-ebpf-streamlines-the-service-mesh/
+  - title: From Amazon VPC CNI to Cilium with zero downtime
+    description: Migrate to Cilium from Amazon VPC CNI with zero downtime.
+    url: https://medium.com/codex/migrate-to-cilium-from-amazon-vpc-cni-with-zero-downtime-493827c6b45e
+  - title: Cilium CNI and OKE on Oracle Cloud
+    description: Kubernetes networking with Cilium CNI and OKE on Oracle Cloud.
+    url: https://medium.com/oracledevs/cni-adventures-with-kubernetes-on-oracle-cloud-cilium-5c6f011746d5
+  - title: Cilium in Azure Kubernetes Service (AKS)
+    description: Configure Azure CNI powered by Cilium in Azure Kubernetes Service (AKS).
+    url: https://learn.microsoft.com/en-us/azure/aks/azure-cni-powered-by-cilium
+  - title: eCHO News NEWSLETTER
+    description: eCHO news in a bi-weekly wrap-up of all things eBPF and Cilium.
+    url: https://www.linkedin.com/newsletters/echo-news-6937495018668482560/
+  - title: Exploring eBPF and XDP
+    description: Basic example of how to get started with XDP.
+    url: https://naftalyava.com/example-xdp-ebpf-code-for-handling-ingress-traffic/
+  - title: "eBPF - Rethinking the Linux Kernel"
+    description: eBPF JavaScript-like capabilities to the Linux Kernel.
+    url: "https://docs.google.com/presentation/d/1AcB4x7JCWET0ysDr0gsX-EIdQSTyBtmi6OAW7bE0jm0/edit#slide=id.g6e43ab8f8d_0_612"
+  - title: Learn how Tetragon can stop CVEs with YAML
+    description: Prevent overlayfs privilege escalation on Ubuntu kernels with YAML (bpf).
+    url: https://djalal.opendz.org/post/prevent-kernel-overlayfs-ubuntu-cves-with-yaml/
+  - title: Cilium + Istio
+    description: Quick tour of Cilium 1.14 with Istio.
+    url: https://www.solo.io/blog/cilium-1-14-istio/
+  - title: "Cilium: Decoding the packet path with security groups for pods in EKS"
+    description: Decoding the packet path with security groups for pods in EKS.
+    url: https://medium.com/@amitmavgupta/security-groups-for-pods-in-eks-cilium-and-networking-f809cf72fc31
+  - title: Cilium mutual auth … DIY
+    description: Quick run-through on setting up Cilium, mtls on a self-managed Kubernetes cluster.
+    url: https://xxradar.medium.com/cilium-mutual-auth-diy-5d5036a82cf9
+  - title: Istio service mesh with ALB in EKS
+    description: Install Cilium in a BYOCNI mode seamlessly and leverage eBPF functionality as compared to iptables.
+    url: https://medium.com/@amitmavgupta/installing-cilium-in-azure-kubernetes-service-byocni-with-no-kube-proxy-825b9007b24b
+  - title: Kubernetes LoadBalance service using Cilium BGP control plane
+    description: Walk through the process of creating Cilium-based support for load balancer services in a minimal K3s Kubernetes cluster.
+    url: https://medium.com/@valentin.hristev/kubernetes-loadbalance-service-using-cilium-bgp-control-plane-8a5ad416546a
+  - title: eBPF-based networking with Cilium
+    description: What is it and what can it do?
+    url: https://b-nova.com/en/home/content/ebpf-based-networking-with-cilium
+  - title: Deploying Red Hat OpenShift with Cilium
+    description: Tutorial on deploying Cilium and Red Hat OpenShift.
+    url: https://isovalent.com/blog/post/deploying-red-hat-openshift-with-cilium/
+  - title: Setting up EKS Amazon clusters, adding Cilium to projects using Terraform and Helm, supporting GitOps, and using Karpenter for efficient resource utilization and cost savings
+    description: "Architecting for resilience: Crafting opinionated EKS clusters with Karpenter & Cilium Cluster Mesh."
+    url: https://aws.plainenglish.io/architecting-for-resilience-crafting-opinionated-eks-clusters-with-karpenter-cilium-cluster-mesh-c87cee1df934
+  - title: Kubernetes Gateway API with Cilium
+    description: Guidance on how to effectively configure Cilium for setting up the Gateway API in Kubernetes environments.
+    url: https://kubito.dev/posts/kubernetes-gateway-api-cilium/
+  - title: How to migrate from Red Hat OpenShiftSDN/OVN-Kubernetes to Cilium
+    description: Step-by-step process of migrating from OpenShiftSDN or OVN-Kubernetes to Cilium.
+    url: https://veducate.co.uk/migrate-red-hat-openshiftsdn-ovn-kubernetes-cilium/
+  - title: Setup basic L4 load balancing with Cilium CNI and Ubuiqiti Edge Router
+    description: Setting up basic L4 load balancing with Cilium CNI and Ubuiqiti Edge Router.
+    url: https://www.viktorious.nl/2024/01/05/setup-basic-l4-load-balancing-with-cilium-cni-and-ubuiqiti-edge-router/
+- title: Community Events
+  links:
+  - title: CiliumCon
+    description: Full-day co-located event for Cilium users, contributors, and new community members.
+    url: https://cilium.io/events/
+  - title: Isovalent Security Summer School 2023
+    description: Virtual Security Summer School with hands-on labs. Learn how Cilium, Tetragon, and Hubble help improve Kubernetes security.
+    url: https://isovalent.com/events/2023-07-security-summer-school/
+  - title: Isovalent's cilium related events
+    description: Events featuring diverse voices, innovative companies, and big ideas.
+    url: https://isovalent.com/events/
+- title: Community and Contributing
+  links:
+  - title: Slack channel
+    description: For live conversation and quick questions, join the Cilium Slack workspace.
+    url: https://cilium.herokuapp.com/
+  - title: Twitter
+    description: Follow Cilium on Twitter for the latest news and announcements.
+    url: https://twitter.com/ciliumproject
+  - title: YouTube
+    description: Watch videos from the Cilium and eBPF communities.
+    url: https://www.youtube.com/c/eBPFCiliumCommunity
+  - title: Contributors
+    description: Contributions to main.
+    url: https://github.com/cilium/cilium/graphs/contributors
+- title: Hands on Contents
+  links:
+  - title: Isovalent library for Cilium
+    description: Find videos, case studies, blogs, books, labs, and analyst reports.
+    url: https://isovalent.com/resource-library/
+  - title: Cilium Learning Tracks
+    description: Tracks for cloud network engineers, security professionals, platform engineers, platform ops (service mesh), and cloud architects.
+    url: https://isovalent.com/learning-tracks/
+  - title: K0S Cilium Playground
+    description: Full bash-based k0s Cilium Clustermesh enabled playground.
+    url: https://github.com/xinity/k0s_cilium_playground
+  - title: "Podcast: Kubernetes Unpacked Podcast"
+    description: "Kubernetes Unpacked 022: Kubernetes networking and abstraction with Cilium and eBPF."
+    url: https://packetpushers.net/podcast/kubernetes-unpacked-022-kubernetes-networking-and-abstraction-with-cilium-and-ebpf/
+  - title: "From Zero to Cluster Mesh: Installing and Configuring Cilium CNI on Kubernetes"
+    description: How to install and configure the Cilium CNI and enable its advanced cluster mesh feature across Kubernetes clusters.
+    url: https://www.youtube.com/watch?v=z8Kifl3M3LU&list=PLQpKr4_0p0jEIGtCeV4VcGd_-Jf49e1JY
+  - title: Cilium and SPIRE integration
+    description: Tutorials about Cilium and SPIRE integration.
+    url: https://github.com/accuknox/cilium-spire-tutorials
+  - title: Cilium Network policies Library
+    description: Community curated list of system and network policy templates for KubeArmor and Cilium.
+    url: https://github.com/kubearmor/policy-templates/tree/main
+  - title: Kyverno policies for Cilium Network Policies
+    description: Examples of Kyverno policies for controlling the creation of Cilium network policies.
+    url: https://github.com/adobeSlash/cilium-kyverno

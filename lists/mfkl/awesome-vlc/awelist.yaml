@@ -1,0 +1,163 @@
+- title: Docs
+  links:
+  - title: videolan.org
+    description: Where it all starts.
+    url: https://www.videolan.org/
+  - title: LibVLC API docs
+    description: Docs for LibVLC's engine. C APIs.
+    url: https://videolan.videolan.me/vlc/group__libvlc.html
+  - title: Wiki
+    description: Lots of great info on here.
+    url: https://wiki.videolan.org/
+  - title: Code & Bug tracker
+    description: Recently moved from Trac, contains a lot of valuable info on bugs and feature requests.
+    url: https://code.videolan.org/videolan/vlc/-/issues
+  - title: CLI flags
+    description: A comprehensive list of all VLC commandline flags. Really useful for searching random flags that you come across in the wild.
+    url: https://wiki.videolan.org/VLC_command-line_help
+- title: VLC native plugins
+  links:
+  - title: vlc-pause-click-plugin
+    description: Plugin for VLC that pauses/plays video on mouse click.
+    url: https://github.com/nurupo/vlc-pause-click-plugin
+  - title: vlc-tip-plugin
+    description: TIP (translate it, please) is a plugin for VLC media player that helps you to study languages by watching videos.
+    url: https://github.com/aklexel/vlc-tip-plugin
+  - title: vlc-bittorrent
+    description: A bittorrent plugin for VLC.
+    url: https://github.com/johang/vlc-bittorrent
+  - title: vlc-plugin-marker
+    description: The marker plugin provides you the ability to mark important sections of a video. These sections can be viewed later without the need to search for it in the entire video.
+    url: https://github.com/nemosharma6/vlc-plugin-marker
+  - title: vlc-win10smtc
+    description: Plugin that integrates VLC Media Player with Windows 10 System Media Transport Controls (SMTC).
+    url: https://github.com/spmn/vlc-win10smtc
+  - title: vlc-mixer
+    description: Audio mixer VLC plugin written in Zig.
+    url: https://github.com/lachie/vlc-mixer
+  - title: vlc-waveform
+    description: Full-file audio waveform visualization with click-to-seek for VLC on Windows.
+    url: https://github.com/ChrizzElabs/vlc-waveform
+- title: VLC web & lua extensions
+  links:
+  - title: VideoLAN addons website
+    description: VideoLAN addons website.
+    url: https://addons.videolan.org/browse/
+  - title: vlc-delete
+    description: VLC extension to remove videos from the hard disk.
+    url: https://github.com/surrim/vlc-delete
+  - title: TraktForVLC
+    description: Automatically trakt.tv what you're watching on VLC.
+    url: https://github.com/XaF/TraktForVLC
+  - title: playlist-youtube-vlc
+    description: Lua plugin to parse Youtube playlists.
+    url: https://github.com/Abstraxt-AA/playlist-youtube-vlc
+  - title: vlc-super-skipper
+    description: Automatically Skip Opening and Ending Sequences.
+    url: https://github.com/Trevelopment/vlc-super-skipper
+  - title: vlc-mcp-server
+    description: An MCP (Model Context Protocol) Server to play and control movies using the VLC HTTP API and natural language using an LLM.
+    url: https://github.com/piebro/vlc-mcp-server
+  - title: vlc-auto-dir-enqueue-prev-next
+    description: Automatically adds the previous and next track from the same directory to the VLC playlist as soon as a file starts playing.
+    url: https://github.com/eltoro0815/vlc-auto-dir-enqueue-prev-next
+- title: Apps
+  links:
+  - title: VLC desktop
+    description: The original Desktop app running on Linux/Windows (Qt) and macOS (Cocoa).
+    url: https://code.videolan.org/videolan/vlc
+  - title: VLC iOS
+    description: VLC for iOS is the official port of VLC on the iOS/tvOS platforms.
+    url: https://code.videolan.org/videolan/vlc-ios
+  - title: VLC Android
+    description: VLC for Android, Android TV and ChromeOS.
+    url: https://code.videolan.org/videolan/vlc-android
+  - title: VLC Benchmark (Beta)
+    description: Video decoding and rendering benchmark tool, based on VLC.
+    url: https://code.videolan.org/videolan/vlc-bench
+- title: Bindings
+  links:
+  - title: VLCKit
+    description: The libvlc bindings for macOS, iOS, iPadOS and tvOS in Objective-C.
+    url: https://code.videolan.org/videolan/VLCKit
+  - title: libvlcjni
+    description: The libvlc bindings for the Android platform.
+    url: https://code.videolan.org/videolan/vlc-android/-/tree/master/libvlc
+  - title: vlc-unity
+    description: Unity3D integration for VLC.
+    url: https://code.videolan.org/videolan/vlc-unity
+  - title: python-vlc
+    description: Python vlc bindings.
+    url: https://github.com/oaubert/python-vlc
+  - title: vlcj
+    description: Java framework for the vlc media player (desktop).
+    url: https://github.com/caprica/vlcj
+  - title: LibVLCSharp
+    description: Cross-platform .NET/Mono bindings for LibVLC.
+    url: https://github.com/videolan/libvlcsharp
+  - title: libvlc-go
+    description: Go bindings for libVLC and high-level media player interface.
+    url: https://github.com/adrg/libvlc-go
+  - title: libvlcpp
+    description: C++ bindings for libvlc.
+    url: https://code.videolan.org/videolan/libvlcpp/
+  - title: vlc.js (beta)
+    description: WebAssembly support for LibVLC.
+    url: https://code.videolan.org/jbk/vlc.js
+  - title: flutter_vlc_player
+    description: Flutter bindings to LibVLC.
+    url: https://github.com/solid-software/flutter_vlc_player
+  - title: dart_vlc
+    description: Dart bindings for libvlc.
+    url: https://github.com/alexmercerind/dart_vlc
+  - title: WebChimera.js
+    description: Electron bindings for libvlc.
+    url: https://github.com/RSATom/WebChimera.js
+  - title: libvlc-zig
+    description: Zig bindings for libVLC.
+    url: https://github.com/kassane/libvlc-zig
+- title: Tutorials
+  links:
+  - title: HLS Record tutorial
+    description: How to record an HLS stream with LibVLCSharp and .NET Core.
+    url: https://mfkl.github.io/hls/2018/10/10/How-to-record-HLS-stream-with-LibVLCSharp-and-.NET-Core.html
+  - title: RTSP mosaic tutorial
+    description: Cross-platform RTSP Mosaic views with LibVLCSharp.
+    url: https://mfkl.github.io/libvlc/rtsp/xamarin/forms/2018/12/05/crossplatform-RTSP-mosaic-views-with-libvlcsharp.html
+  - title: MediaElement tutorial
+    description: VLC Media Player control in Xamarin Forms.
+    url: https://doumer.me/vlc-media-player-in-xamarinforms-alternative-avplayer-andmediaplayer
+  - title: LibVLC LLM Skill
+    description: A Claude Code plugin that gives AI coding assistants deep knowledge of the libvlc API (both 3.x and 4.x), the multimedia framework behind VLC media player.
+    url: https://github.com/mfkl/libvlc-skill
+- title: Ebook
+  links:
+  - title: The Good Parts of LibVLC
+    description: The first ebook about the VideoLAN non-profit organization and the opensource LibVLC developer SDK.
+    url: https://mfkl.gumroad.com/l/libvlc-good-parts
+- title: Community
+  links:
+  - title: "Stack Overflow - LibVLC"
+    description: LibVLC on Stack Overflow.
+    url: https://stackoverflow.com/questions/tagged/libvlc
+  - title: "Stack Overflow - VLC"
+    description: VLC on Stack Overflow.
+    url: https://stackoverflow.com/questions/tagged/vlc
+  - title: Mailing Lists
+    description: VideoLAN developer mailing lists.
+    url: https://www.videolan.org/support/lists.html
+  - title: IRC
+    description: The VideoLAN IRC information.
+    url: "https://wiki.videolan.org/Contact_VideoLAN/#IRC"
+  - title: Forum
+    description: The official VideoLAN forum.
+    url: https://forum.videolan.org/
+  - title: LibVLC Discord
+    description: The official LibVLC Community Discord Server.
+    url: https://discord.gg/3h3K3JF
+  - title: Twitter
+    description: The official VideoLAN Twitter account.
+    url: https://twitter.com/videolan
+  - title: Reddit
+    description: Unofficial VLC community on Reddit.
+    url: https://www.reddit.com/r/vlc

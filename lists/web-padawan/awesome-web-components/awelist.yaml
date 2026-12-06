@@ -1,0 +1,1720 @@
+- title: Introduction
+  links:
+  - title: Intro to Web Components
+    description: ""
+    url: https://developer.salesforce.com/blogs/2020/01/intro-to-web-components
+  - title: The Motivation For Using Web Components, an Introduction
+    description: ""
+    url: https://www.thinktecture.com/web-components/introduction-and-motivation/
+  - title: Web Components 101
+    description: ""
+    url: https://nhswd.com/blog/web-components-101-what-are-web-components/
+  - title: "Web Components: From the orbital height"
+    description: ""
+    url: https://javascript.info/webcomponents-intro
+  - title: What are browser-native web components?
+    description: ""
+    url: https://gomakethings.com/what-are-browser-native-web-components/
+  - title: Why Web Components?
+    description: ""
+    url: https://fast.design/docs/3.x/resources/why-web-components/
+- title: Standards
+  subcategories:
+  - title: Custom Elements
+    description: Custom Elements provide a way for authors to build their own fully-featured DOM elements.
+    links:
+    - title: Custom elements
+      description: ""
+      url: https://javascript.info/custom-elements
+    - title: "Custom Elements v1: Reusable Web Components"
+      description: ""
+      url: https://web.dev/custom-elements-v1/
+    - title: Handling properties in custom element upgrades
+      description: ""
+      url: https://nolanlawson.com/2021/08/03/handling-properties-in-custom-element-upgrades/
+    - title: "HTML Living Standard: Custom elements"
+      description: ""
+      url: https://html.spec.whatwg.org/multipage/custom-elements.html
+    - title: "MDN - Using Custom Elements"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements
+  - title: Shadow DOM
+    description: Shadow DOM describes a method of combining multiple DOM trees into one hierarchy and how these trees interact with each other within a document, thus enabling better composition of the DOM.
+    links:
+    - title: A complete guide on shadow DOM and event propagation
+      description: ""
+      url: https://pm.dartus.fr/blog/a-complete-guide-on-shadow-dom-and-event-propagation/
+    - title: "DOM Living Standard: Shadow tree"
+      description: ""
+      url: "https://dom.spec.whatwg.org/#shadow-trees"
+    - title: "MDN - Using Shadow DOM"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM
+    - title: Mind the document.activeElement!
+      description: ""
+      url: https://dev.to/open-wc/mind-the-document-activeelement-2o9a
+    - title: Shadow DOM
+      description: ""
+      url: https://javascript.info/shadow-dom
+    - title: Shadow DOM and events
+      description: ""
+      url: https://javascript.info/shadow-dom-events
+    - title: Shadow DOM in depth
+      description: ""
+      url: https://github.com/praveenpuglia/shadow-dom-in-depth
+    - title: Shadow DOM slots, composition
+      description: ""
+      url: https://javascript.info/slots-composition
+    - title: Shadow DOM styling
+      description: ""
+      url: https://javascript.info/shadow-dom-style
+    - title: "Shadow DOM v1: Self-Contained Web Components"
+      description: ""
+      url: https://web.dev/shadowdom-v1/
+    - title: "The Shadow DOM Explained: Achieving True Encapsulation in Web Components"
+      description: ""
+      url: https://medium.com/@rgndunes/the-shadow-dom-explained-achieving-true-encapsulation-in-web-components-e3422f5957cd
+    - title: Understanding Slot Updates with Web Components
+      description: ""
+      url: https://coryrylan.com/blog/understanding-slot-updates-with-web-components
+    - title: "Web Components: Working With Shadow DOM"
+      description: ""
+      url: https://www.smashingmagazine.com/2025/07/web-components-working-with-shadow-dom/
+    - title: What is the Shadow DOM?
+      description: ""
+      url: https://bitsofco.de/what-is-the-shadow-dom/
+  - title: HTML Templates
+    description: "`<template>` element is used to declare fragments of HTML that can be cloned and inserted in the document by script."
+    links:
+    - title: Crafting Reusable HTML Templates
+      description: ""
+      url: https://css-tricks.com/crafting-reusable-html-templates/
+    - title: "HTML Living Standard: The `template` element"
+      description: ""
+      url: "https://html.spec.whatwg.org/multipage/scripting.html#the-template-element"
+    - title: HTML templates with vanilla JavaScript
+      description: ""
+      url: https://gomakethings.com/html-templates-with-vanilla-javascript/
+    - title: "MDN - &lt;template&gt;: The Content Template element"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template
+    - title: "MDN - Using templates and slots"
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_templates_and_slots
+    - title: Template element
+      description: ""
+      url: https://javascript.info/template-element
+    - title: Templating in HTML
+      description: ""
+      url: https://kittygiraudel.com/2022/09/30/templating-in-html/
+    - title: The HTML5 template element
+      description: ""
+      url: https://dev.to/ahferroin7/the-html5-template-element-26b6
+    - title: Understanding The Template Element In HTML
+      description: ""
+      url: https://blog.openreplay.com/understanding-the-template-element-in-html/
+  - title: CSS Shadow Parts
+    description: CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM for styling purposes.
+    links:
+    - title: CSS Shadow Parts Module Level 1
+      description: ""
+      url: https://www.w3.org/TR/css-shadow-parts-1/
+    - title: CSS shadow parts
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shadow_parts
+    - title: CSS Shadow Parts are coming!
+      description: ""
+      url: https://dev.to/webpadawan/css-shadow-parts-are-coming-mi5
+    - title: web-platform-tests
+      description: ""
+      url: https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part
+  - title: Form Associated Custom Elements
+    links:
+    - title: "HTML Living Standard: Creating a form-associated custom element"
+      description: ""
+      url: "https://html.spec.whatwg.org/dev/custom-elements.html#custom-elements-face-example"
+    - title: "Form-Associated Custom Elements: Web Components That Belong in a Form"
+      description: ""
+      url: https://dev.to/grimicorn/form-associated-custom-elements-web-components-that-belong-in-a-form-19kd
+    - title: Form-Associated Custom Elements in Practice
+      description: ""
+      url: https://blog.master.dev/form-associated-custom-elements-in-practice/
+    - title: ElementInternals and Form-Associated Custom Elements
+      description: ""
+      url: https://webkit.org/blog/13711/elementinternals-and-form-associated-custom-elements/
+- title: Guides
+  subcategories:
+  - title: Accessibility
+    links:
+    - title: Accessibility for Web Components
+      description: ""
+      url: https://developer.salesforce.com/blogs/2020/01/accessibility-for-web-components
+    - title: Accessibility with ID Referencing and Shadow DOM
+      description: ""
+      url: https://coryrylan.com/blog/accessibility-with-id-referencing-and-shadow-dom
+    - title: "Dialogs and shadow DOM: can we make it accessible?"
+      description: ""
+      url: https://nolanlawson.com/2022/06/14/dialogs-and-shadow-dom-can-we-make-it-accessible/
+    - title: How Shadow DOM and accessibility are in conflict
+      description: ""
+      url: https://alice.pages.igalia.com/blog/how-shadow-dom-and-accessibility-are-in-conflict/
+    - title: How to Make Accessible Web Components — a Brief Guide
+      description: ""
+      url: https://www.sitepoint.com/accessible-web-components/
+    - title: Managing focus in the shadow DOM
+      description: ""
+      url: https://nolanlawson.com/2021/02/13/managing-focus-in-the-shadow-dom/
+    - title: "Shadow DOM Focus Delegation: Getting delegatesFocus Right"
+      description: ""
+      url: https://blog.master.dev/shadow-dom-focus-delegation-getting-delegatesfocus-right/
+    - title: The future of accessibility for custom elements
+      description: ""
+      url: https://robdodson.me/the-future-of-accessibility-for-custom-elements/
+    - title: The Guide to Accessible Web Components
+      description: ""
+      url: https://www.erikkroes.nl/blog/accessibility/the-guide-to-accessible-web-components-draft/
+    - title: Web Components and accessibility
+      description: ""
+      url: https://www.accessibility-developer-guide.com/knowledge/web-components/
+    - title: Web Components punch list
+      description: ""
+      url: https://www.tpgi.com/web-components-punch-list/
+    - title: Web components still need to be accessible
+      description: ""
+      url: https://www.24a11y.com/2018/web-components-still-need-to-be-accessible/
+  - title: Best Practices
+    links:
+    - title: Custom Element Best Practices
+      description: ""
+      url: https://web.dev/custom-elements-best-practices/
+    - title: "Developing Components: Publishing"
+      description: ""
+      url: https://open-wc.org/guides/developing-components/publishing/
+    - title: Gold Standard Checklist for Web Components
+      description: ""
+      url: https://github.com/webcomponents/gold-standard/wiki
+    - title: Guidelines for creating web platform compatible components
+      description: ""
+      url: https://w3ctag.github.io/webcomponents-design-guidelines/
+    - title: How to Publish Web Components to NPM
+      description: ""
+      url: https://justinfagnani.com/2019/11/01/how-to-publish-web-components-to-npm/
+    - title: Open Web Components Recommendations
+      description: ""
+      url: https://open-wc.org
+  - title: Usage Patterns
+    links:
+    - title: Handy Custom Elements' Patterns
+      description: ""
+      url: https://gist.github.com/WebReflection/ec9f6687842aa385477c4afca625bbf4
+    - title: Managing event listeners in custom elements
+      description: ""
+      url: https://knowler.dev/blog/managing-event-listeners-in-custom-elements
+    - title: Who doesn't love some slots?
+      description: ""
+      url: https://dev.to/westbrook/who-doesnt-love-some-s-3de0
+    - title: Your Content in Shadow DOM Portals
+      description: ""
+      url: https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb
+  - title: Codelabs
+    links:
+    - title: Build a Story Web Component with LitElement
+      description: ""
+      url: https://dev.to/straversi/build-a-story-web-component-with-litelement-e59
+    - title: Building Custom Elements with Web Components for the 2020 Elections
+      description: ""
+      url: https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a
+    - title: Creating Custom Form Controls with ElementInternals
+      description: ""
+      url: https://css-tricks.com/creating-custom-form-controls-with-elementinternals/
+    - title: From Web Component to Lit Element
+      description: ""
+      url: https://codelabs.developers.google.com/codelabs/the-lit-path
+    - title: HowTo Components –`<howto-checkbox>`
+      description: ""
+      url: https://web.dev/components-howto-checkbox/
+    - title: HowTo Components –`<howto-tabs>`
+      description: ""
+      url: https://web.dev/components-howto-tabs/
+    - title: HowTo Components – `<howto-tooltip>`
+      description: ""
+      url: https://web.dev/components-howto-tooltip/
+    - title: "Lit: basics"
+      description: ""
+      url: "https://open-wc.org/codelabs/basics/lit-html.html#0"
+    - title: "Lit: intermediate"
+      description: ""
+      url: "https://open-wc.org/codelabs/intermediate/lit-html.html#0"
+    - title: Lit for React Developers
+      description: ""
+      url: "https://codelabs.developers.google.com/codelabs/lit-2-for-react-devs#0"
+    - title: "Web Components: basics"
+      description: ""
+      url: "https://open-wc.org/codelabs/basics/web-components.html#0"
+  - title: Examples
+    links:
+    - title: generic-components
+      description: Collection of generic web components with a focus on accessibility, and ease of use.
+      url: https://github.com/thepassle/generic-components
+    - title: howto-components
+      description: Collection of web components that implement common web UI patterns.
+      url: https://github.com/GoogleChromeLabs/howto-components
+    - title: Nude UI
+      description: Collection of accessible, customizable, ultra-light web components.
+      url: https://github.com/LeaVerou/nudeui
+    - title: open-wc code examples
+      description: Collection of best practices and design patterns for developing web components.
+      url: https://open-wc.org/guides/developing-components/code-examples/
+    - title: vanilla-retro-js
+      description: Vanilla JS UI component library of HTML deprecated tags.
+      url: https://github.com/martine-dowden/vanilla-retro-js
+    - title: web-components-examples
+      description: Series of web components examples, related to the MDN web components documentation.
+      url: https://github.com/mdn/web-components-examples
+- title: Articles
+  subcategories:
+  - title: Architecture
+    links:
+    - title: "A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends"
+      description: ""
+      url: https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9
+    - title: "Frankenstein Migration: Framework-Agnostic Approach (Part 1)"
+      description: ""
+      url: https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/
+    - title: "Frankenstein Migration: Framework-Agnostic Approach (Part 2)"
+      description: ""
+      url: https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/
+    - title: Generating Config driven Dynamic Forms using Web Components
+      description: ""
+      url: https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e
+    - title: Hiding internal framework methods and properties from web component APIs
+      description: ""
+      url: https://component.kitchen/blog/posts/hiding-internal-framework-methods-and-properties-from-web-component-apis
+    - title: How to deliver Custom Elements
+      description: ""
+      url: https://medium.com/@WebReflection/how-to-deliver-custom-elements-702fae32d25c
+    - title: Making Web Components for Different Contexts
+      description: ""
+      url: https://css-tricks.com/making-web-components-for-different-contexts/
+    - title: Supporting both automatic and manual registration of custom elements
+      description: ""
+      url: https://component.kitchen/blog/posts/supporting-both-automatic-and-manual-registration-of-custom-elements
+  - title: Interoperability
+    links:
+    - title: Advanced Tooling for Web Components
+      description: ""
+      url: https://css-tricks.com/advanced-tooling-for-web-components/
+    - title: Custom Elements Everywhere
+      description: ""
+      url: https://custom-elements-everywhere.com
+    - title: Custom Elements That Work Anywhere
+      description: ""
+      url: https://robdodson.me/interoperable-custom-elements/
+    - title: JavaScript frameworks, meet Web Components
+      description: ""
+      url: https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/
+    - title: "Web Components aren't a framework replacement - they're better than that"
+      description: ""
+      url: https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/
+    - title: "Web Components: Seamlessly interoperable"
+      description: ""
+      url: https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4
+  - title: Opinions
+    links:
+    - title: "Liskov's Gun: The parallel evolution of React and Web Components"
+      description: ""
+      url: https://www.baldurbjarnason.com/2024/liskovs-gun/
+    - title: Web Components are not Framework Components — and That’s Okay
+      description: ""
+      url: https://lea.verou.me/blog/2024/wcs-vs-frameworks/
+    - title: Web components are okay
+      description: ""
+      url: https://nolanlawson.com/2024/09/28/web-components-are-okay/
+    - title: Web Components Are Not the Future — They’re the Present
+      description: ""
+      url: https://www.abeautifulsite.net/posts/web-components-are-not-the-future-they-re-the-present/
+    - title: Web Components Are Not the Future
+      description: ""
+      url: https://dev.to/ryansolid/web-components-are-not-the-future-48bh
+    - title: HTML Web Components
+      description: by Jim Nielsen
+      url: https://blog.jim-nielsen.com/2023/html-web-components/
+    - title: HTML Web Components
+      description: by Jeremy Keith
+      url: https://adactio.com/journal/20618
+    - title: If Web Components are so great, why am I not using them?
+      description: ""
+      url: https://daverupert.com/2023/07/why-not-webcomponents/
+    - title: Debunking Web Component Myths and Misconceptions
+      description: ""
+      url: https://eisenbergeffect.medium.com/debunking-web-component-myths-and-misconceptions-ea9bb13daf61
+    - title: Let’s talk about web components
+      description: ""
+      url: https://bradfrost.com/blog/post/lets-talk-about-web-components/
+    - title: A Web Component Story
+      description: ""
+      url: https://www.abeautifulsite.net/posts/a-web-component-story/
+    - title: Why it’s okay for web components to use frameworks
+      description: ""
+      url: https://nolanlawson.com/2021/08/01/why-its-okay-for-web-components-to-use-frameworks/
+    - title: Misadventures in web components
+      description: ""
+      url: https://www.falldowngoboone.com/blog/misadventures-in-web-components/
+    - title: What happened to web components?
+      description: ""
+      url: https://blog.logrocket.com/what-happened-to-web-components/
+    - title: The Failed Criticism of Web Components
+      description: ""
+      url: https://www.dannymoerkerke.com/blog/the-failed-criticism-of-web-components/
+    - title: The failed promise of Web Components
+      description: ""
+      url: https://lea.verou.me/blog/2020/09/the-failed-promise-of-web-components/
+    - title: The Flaws Of Web Components (And Possible Solutions)
+      description: ""
+      url: https://www.thinktecture.com/web-components/web-components-flaws/
+    - title: The Perks Of Web Components
+      description: ""
+      url: https://www.thinktecture.com/web-components/web-components-perks/"
+    - title: There’s No Need To Hate Web Components
+      description: ""
+      url: https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/
+    - title: Why I don't use web components
+      description: ""
+      url: https://dev.to/richharris/why-i-don-t-use-web-components-2cia
+    - title: "The Web Components journey: wrong ways, lacking parts and promising paths"
+      description: ""
+      url: https://dev.to/webpadawan/the-journey-of-web-components-wrong-ways-lacking-parts-and-promising-paths-1d5a
+  - title: Limitations
+    links:
+    - title: Custom elements, shadow DOM and implicit form submission
+      description: ""
+      url: https://www.hjorthhansen.dev/shadow-dom-and-forms/
+    - title: You might not need shadow DOM
+      description: ""
+      url: https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/
+  - title: Styling
+    links:
+    - title: Does shadow DOM improve style performance?
+      description: ""
+      url: https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/
+    - title: Eschewing Shadow DOM
+      description: ""
+      url: https://every-layout.dev/blog/eschewing-shadow-dom/
+    - title: How Nordhealth uses Custom Properties in Web Components
+      description: ""
+      url: https://web.dev/custom-properties-web-components/
+    - title: Options for styling web components
+      description: ""
+      url: https://nolanlawson.com/2021/01/03/options-for-styling-web-components/
+    - title: "Style scoping versus shadow DOM: which is fastest?"
+      description: ""
+      url: https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/
+    - title: Styling a Web Component
+      description: ""
+      url: https://css-tricks.com/styling-a-web-component/
+    - title: Styling in the Shadow DOM With CSS Shadow Parts
+      description: ""
+      url: https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/
+    - title: Thinking Through Styling Options for Web Components
+      description: ""
+      url: https://css-tricks.com/thinking-through-styling-options-for-web-components/
+    - title: Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think
+      description: ""
+      url: https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/
+    - title: "Web Standards Meet User-Land: Using CSS-in-JS to Style Custom Elements"
+      description: ""
+      url: https://css-tricks.com/web-standards-meet-user-land-using-css-in-js-to-style-custom-elements/
+- title: Real World
+  subcategories:
+  - title: Case Studies
+    links:
+    - title: Apple Just Shipped Web Components to Production and You Probably Missed It
+      description: ""
+      url: https://dev.to/ionic/apple-just-shipped-web-components-to-production-and-you-probably-missed-it-57pf
+    - title: Bringing Order to Web Design Chaos (with Web Components)
+      description: ""
+      url: https://dev.to/thatjoemoore/bringing-order-to-web-design-chaos--3fhb
+    - title: Get moving with Microsoft’s FAST web components
+      description: ""
+      url: https://www.infoworld.com/article/3618410/get-moving-with-microsofts-fast-web-components.html
+    - title: How Web Components Are Used at GitHub and Salesforce
+      description: ""
+      url: https://thenewstack.io/how-web-components-are-used-at-github-and-salesforce/
+    - title: How we use Web Components at GitHub
+      description: ""
+      url: https://github.blog/2021-05-04-how-we-use-web-components-at-github/
+    - title: Implementing a Design Language System with Stencil.js
+      description: ""
+      url: https://medium.com/@Danetag/implementing-a-design-language-system-with-stencil-js-515432918eb5
+    - title: ING ❤ Web Components
+      description: ""
+      url: https://dev.to/thepassle/ing--web-components-aef
+    - title: ING Open-Sources Lion, Its White-Label Web Component Library – Q&A with Thomas Allmer
+      description: ""
+      url: https://www.infoq.com/articles/ing-open-sources-lion-web-component/
+    - title: Lessons Learned, making our app with Web Components
+      description: ""
+      url: https://medium.com/samsung-internet-dev/lessons-learned-making-our-app-with-web-components-bf55379cfcda
+    - title: Looking back on five years of web components
+      description: ""
+      url: https://bitworking.org/news/2019/07/looking-back-on-five-years-of-web-components
+    - title: Shipping Web Components in 2020
+      description: ""
+      url: https://dev.to/joe8bit/shipping-web-components-in-2020-2h54
+    - title: The Firefox UI is now built with Web Components
+      description: ""
+      url: https://briangrinstead.com/blog/firefox-webcomponents/
+    - title: Under the hood of MDN's new frontend
+      description: ""
+      url: https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/
+    - title: Using web components to encapsulate CSS and resolve design system conflicts
+      description: ""
+      url: https://about.gitlab.com/blog/2021/05/03/using-web-components-to-encapsulate-css-and-resolve-design-system-conflicts/
+    - title: "Web Components at GitHub - Web Components SF Meetup"
+      description: ""
+      url: https://www.infoq.com/news/2020/08/web-components-sf-meetup-2020/
+    - title: "Web Components at Scale at Salesforce: Challenges Encountered, Lessons Learnt"
+      description: ""
+      url: https://www.infoq.com/news/2020/03/web-components-salesforce-lwc/
+    - title: "Web Development At Scale: Composable Applications With Web Components"
+      description: ""
+      url: https://medium.com/@jarrodek/composable-applications-with-web-components-ebe5158387be
+    - title: "web.dev engineering blog #1: How we build the site and use Web Components"
+      description: ""
+      url: https://web.dev/how-we-build-webdev-and-use-web-components/
+  - title: Components
+    links:
+    - title: "`<active-table>`"
+      description: Editable table web component.
+      url: https://github.com/OvidijusParsiunas/active-table
+    - title: "`<api-viewer>`"
+      description: API documentation and live playground for Web Components.
+      url: https://github.com/web-padawan/api-viewer-element
+    - title: "`<aura-router>`"
+      description: HTML-first client-side router web component.
+      url: https://github.com/aura-ui/router
+    - title: "`<chess-board>`"
+      description: Standalone chess board web component.
+      url: https://github.com/justinfagnani/chessboard-element
+    - title: "`<css-doodle>`"
+      description: Web component for drawing patterns with CSS.
+      url: https://github.com/css-doodle/css-doodle
+    - title: "`<dark-mode-toggle>`"
+      description: Custom element that allows to create a dark mode toggle or switch.
+      url: https://github.com/GoogleChromeLabs/dark-mode-toggle
+    - title: "`<deep-chat>`"
+      description: Web component for chat with AI capabilities.
+      url: https://github.com/OvidijusParsiunas/deep-chat
+    - title: "`<emoji-picker>`"
+      description: Lightweight emoji picker, distributed as a web component.
+      url: https://github.com/nolanlawson/emoji-picker-element
+    - title: "`<fg-modal>`"
+      description: Accessible modal dialog web component.
+      url: https://github.com/filamentgroup/fg-modal
+    - title: "`<file-viewer>`"
+      description: Web component built with Svelte to view files.
+      url: https://github.com/avipunes/file-viewer
+    - title: "`<json-viewer>`"
+      description: Web component to visualize JSON data in a tree view.
+      url: https://github.com/alenaksu/json-viewer
+    - title: "`<lite-youtube>`"
+      description: Lite YouTube embed with a focus on visual performance.
+      url: https://github.com/paulirish/lite-youtube-embed
+    - title: "`<midi-player>`"
+      description: MIDI file player and visualizer web components.
+      url: https://github.com/cifkao/html-midi-player
+    - title: "`<model-viewer>`"
+      description: Web component for rendering interactive 3D models.
+      url: https://github.com/google/model-viewer
+    - title: "`<notectl-editor>`"
+      description: Modern rich text editor with plugin architecture, immutable state, and zero-config framework-agnostic deployment.
+      url: https://github.com/Samyssmile/notectl
+    - title: "`<pdfjs-viewer-element>`"
+      description: Custom element that embeds PDF.js default viewer.
+      url: https://github.com/alekswebnet/pdfjs-viewer-element
+    - title: "`<phantom-ui>`"
+      description: Skeleton loader that measures your real DOM to render matching shimmer placeholders.
+      url: https://github.com/Aejkatappaja/phantom-ui
+    - title: "`<player-x>`"
+      description: Media player web component.
+      url: https://github.com/playerxo/playerx
+    - title: "`<progressive-image>`"
+      description: Custom element to progressively enhance image placeholders.
+      url: https://github.com/andreruffert/progressive-image-element
+    - title: "`<qr-code>`"
+      description: Web component for rendering customizable, animate-able, SVG-based QR codes.
+      url: https://github.com/bitjson/qr-code
+    - title: "`<range-slider>`"
+      description: Accessible range slider custom element with keyboard support.
+      url: https://github.com/andreruffert/range-slider-element
+    - title: "`<rapi-doc>`"
+      description: Web component for creating documentation from OpenAPI Specification.
+      url: https://github.com/mrin9/RapiDoc
+    - title: "`<shader-doodle>`"
+      description: Web component for writing and rendering shaders.
+      url: https://github.com/halvves/shader-doodle
+    - title: "`<theme-switch>`"
+      description: Animated toggle button to switch between light, dark, and system theme.
+      url: https://github.com/mahozad/theme-switch
+    - title: "`<trix-editor>`"
+      description: Rich text editor custom element for everyday writing.
+      url: https://github.com/basecamp/trix
+    - title: "`<vime-player>`"
+      description: Customizable, extensible, accessible and framework agnostic media player.
+      url: https://github.com/vime-js/vime
+    - title: "`<web-vitals>`"
+      description: Bring [web vitals](https://github.com/GoogleChrome/web-vitals) quickly into your page using custom elements.
+      url: https://github.com/stefanjudis/web-vitals-element
+  - title: Component Libraries
+    links:
+    - title: Accesserty UI Kit
+      description: HTML-first accessible web components with built-in keyboard behavior, state handling, and i18n. No runtime dependencies.
+      url: https://github.com/Accesserty/UI-Kit
+    - title: AgnosticUI
+      description: A CLI-based UI component library that copies Lit web components directly into your project. Full React and Vue wrappers for native framework experience.
+      url: https://github.com/AgnosticUI/agnosticui
+    - title: AMP
+      description: Web component framework for easily creating user-first websites, stories, ads, emails and more.
+      url: https://github.com/ampproject/amphtml
+    - title: AnywhereUI
+      description: Collection of rich web components that includes framework bindings. Created with StencilJS.
+      url: https://github.com/adaleks/anywhere-ui
+    - title: Apollo Elements
+      description: Custom elements for using Apollo GraphQL with various web components libraries.
+      url: https://github.com/apollo-elements/apollo-elements
+    - title: AXA Pattern Library
+      description: AXA CH UI components library built with Web Components.
+      url: https://github.com/axa-ch-webhub-cloud/pattern-library
+    - title: AWC UI
+      description: Material Design 3 component library built with Stencil and shipped as custom elements.
+      url: https://github.com/awc-ui/core
+    - title: Blackstone UI
+      description: Web components for creating interfaces by Blackstone Publishing.
+      url: https://github.com/kjantzer/bui
+    - title: Blaze UI Atoms
+      description: Set of web components powered by Blaze CSS.
+      url: https://github.com/BlazeSoftware/atoms
+    - title: Brightspace UI core
+      description: Collection of web components for building Brightspace applications.
+      url: https://github.com/BrightspaceUI/core
+    - title: Burnish Components
+      description: Web components for rendering MCP tool-call output as UI.
+      url: https://github.com/danfking/burnish/tree/main/packages/components
+    - title: Clever components
+      description: Collection of Web Components made by Clever Cloud.
+      url: https://github.com/CleverCloud/clever-components
+    - title: Curvenote
+      description: Web components for creating interactive scientific articles.
+      url: https://github.com/curvenote/article
+    - title: DataFormsJS
+      description: Standalone Components for SPA routing, displaying data from web services, and more.
+      url: https://github.com/dataformsjs/dataformsjs
+    - title: Dile Components
+      description: General use Web Components for websites and applications.
+      url: https://github.com/Polydile/dile-components
+    - title: github-elements
+      description: GitHub's Web Component collection.
+      url: https://github.com/github/github-elements
+    - title: Elix
+      description: High-quality, customizable web components for common user interface patterns.
+      url: https://github.com/elix/elix
+    - title: Furo Webcomponents
+      description: Enterprise ready set of web components which work best with Eclipse Furo.
+      url: https://github.com/eclipse/eclipsefuro-web
+    - title: Fusion Web Components
+      description: Ser of web components used by Equinor Fusion.
+      url: https://github.com/equinor/fusion-web-components
+    - title: IconOven
+      description: 85,000+ UI Icons as a Web Component on One 24 px Grid, Free in the Stroke Style Under MIT.
+      url: https://www.npmjs.com/package/@iconoven/web-component
+    - title: Ignite UI Web Components
+      description: Complete library of UI components from Infragistics.
+      url: https://github.com/IgniteUI/igniteui-webcomponents
+    - title: Joomla UI custom elements
+      description: Compilation of Joomla 4 Custom Elements.
+      url: https://github.com/joomla-projects/custom-elements
+    - title: Ketch.UP
+      description: Web components library for Sme.UP.
+      url: https://github.com/smeup/ketchup
+    - title: LDRS
+      description: Lightweight, customizable loading animations/spinners.
+      url: https://github.com/GriffinJohnston/ldrs
+    - title: Lion Web Components
+      description: Set of highly performant, accessible and flexible Web Components.
+      url: https://github.com/ing-bank/lion
+    - title: LRNWebComponents
+      description: ELMS:LN produced web components for any project.
+      url: https://github.com/elmsln/lrnwebcomponents/
+    - title: Lume
+      description: Custom elements for 3D graphics. Built with Three.js for WebGL/WebGPU rendering, and Solid.js for reactivity and templating.
+      url: https://github.com/lume/lume
+    - title: Marvelous UI
+      description: Framework-agnostic custom elements and CSS components with design tokens and no runtime dependencies.
+      url: https://github.com/marvelous-ui/marvelous-ui
+    - title: Medblocks UI
+      description: Web Components for rapid development of openEHR and FHIR systems.
+      url: https://github.com/medblocks/medblocks-ui
+    - title: Morpheus
+      description: An experimental web components UI kit.
+      url: https://github.com/romshark/morpheus
+    - title: Mutation testing elements
+      description: A schema for mutation testing results with the web components to visualize it.
+      url: https://github.com/stryker-mutator/mutation-testing-elements
+    - title: Nightingale
+      description: Data visualisation web components for the life sciences.
+      url: https://github.com/ebi-webcomponents/nightingale
+    - title: Nuxeo Elements
+      description: Components for building web applications with Nuxeo using Web Components.
+      url: https://github.com/nuxeo/nuxeo-elements
+    - title: One Platform Components
+      description: Set of web components for Red Hat One Platform.
+      url: https://github.com/1-Platform/op-components
+    - title: Open Business Application Platform Web Components
+      description: Collection of web components designed for business applications.
+      url: https://github.com/openbap/obap-elements
+    - title: Pixano Elements
+      description: Re-usable web components dedicated to data annotation tasks.
+      url: https://github.com/pixano/pixano-elements
+    - title: PlayCanvas Web Components
+      description: Custom elements for building 3D interactive web apps with the PlayCanvas Engine.
+      url: https://github.com/playcanvas/web-components
+    - title: Playground Elements
+      description: Serverless code experiences with web components.
+      url: https://github.com/PolymerLabs/playground-elements
+    - title: seele
+      description: An extensible Web Components library, with Material Design 3 components pre-provided.
+      url: https://github.com/vollowx/seele
+    - title: Smart Web Components
+      description: Web components for business applications.
+      url: https://github.com/HTMLElements/smart-webcomponents
+    - title: Snice
+      description: Comprehensive and full-featured component library and web component design system.
+      url: https://snice.dev
+    - title: Stripe Elements
+      description: Custom Element Wrapper for Stripe.js v3 Elements.
+      url: https://github.com/bennypowers/stripe-elements
+    - title: TEI Publisher Components
+      description: Collection of web components used by TEI Publisher and apps generated by it.
+      url: https://github.com/eeditiones/tei-publisher-components
+    - title: Titanium Elements
+      description: Collection of lightweight web components used by Leavitt Group Enterprises.
+      url: https://github.com/LeavittSoftware/titanium-elements
+    - title: Tradeshift Elements
+      description: Reusable Tradeshift UI Components as Web Components.
+      url: https://github.com/Tradeshift/elements
+    - title: TrendChart Elements
+      description: Components to generate simple, light and responsive charts.
+      url: https://github.com/WebLogin/trendchart-elements
+    - title: Umbraco UI Components
+      description: Collection of user interface web components for Umbraco CMS.
+      url: https://github.com/umbraco/Umbraco.UI
+    - title: Vaadin components
+      description: Evolving set of high-quality web components for building business web applications.
+      url: https://github.com/vaadin/web-components
+    - title: VSCode Elements
+      description: Web component library for developing Visual Studio Code extensions.
+      url: https://github.com/vscode-elements/elements
+    - title: Web Awesome
+      description: Open source library of web components from Font Awesome.
+      url: https://github.com/shoelace-style/webawesome
+    - title: Webmarkets web components
+      description: Set of Webmarkets' public web components.
+      url: https://github.com/Webmarkets/wm-web-components
+    - title: Wired Elements
+      description: Set of common UI elements with a hand-drawn, sketchy look.
+      url: https://github.com/wiredjs/wired-elements
+    - title: Wokwi Elements
+      description: Web Components for Arduino and various electronic parts.
+      url: https://github.com/wokwi/wokwi-elements
+    - title: XWeather
+      description: Collection of web components implementing portions of the OpenWeatherMap API.
+      url: https://github.com/kherrick/x-weather
+  - title: Design Systems
+    links:
+    - title: Astro Space UX Design System
+      description: Set of components to build rich space app experiences with established interaction patterns.
+      url: https://github.com/RocketCommunicationsInc/astro
+    - title: Auro Design System
+      description: Alaska Airlines design system to innovate on ideas and collaborate on the future.
+      url: https://auro.alaskaair.com
+    - title: Blueprint UI
+      description: Web Component based design system with flexible and lightweight components.
+      url: https://blueprintui.dev
+    - title: Calcite Design System
+      description: Web Components for Esri's Calcite design framework.
+      url: https://github.com/Esri/calcite-design-system
+    - title: Carbon Web Components
+      description: Carbon Design System variant on top of Web Components.
+      url: https://github.com/carbon-design-system/carbon-for-ibm-dotcom/tree/main/packages/web-components
+    - title: Crayons
+      description: Collection of web components that adheres to the Freshworks Design System.
+      url: https://github.com/freshdesk/crayons
+    - title: Fluent UI Web Components
+      description: Library of Web Components that supports Microsoft's Fluent design language.
+      url: https://github.com/microsoft/fluentui/tree/master/packages/web-components
+    - title: Forge Components
+      description: Library of Web Components adhering to the Forge Design System.
+      url: https://github.com/tyler-technologies-oss/forge
+    - title: Liquid
+      description: UI component library based on the Liquid Design System.
+      url: https://github.com/emdgroup-liquid/liquid
+    - title: Lyne Components
+      description: Building blocks of the Lyne Design System are based on Web Components.
+      url: https://github.com/sbb-design-systems/lyne-components
+    - title: Material Web Components
+      description: Material Design implemented as Web Components.
+      url: https://github.com/material-components/material-web
+    - title: Momentum UI Web Components
+      description: Set of UI components based on Momentum Design.
+      url: https://github.com/momentum-design/momentum-ui/tree/main/web-components
+    - title: Nessie Design System
+      description: Web components by NS Dutch Railways for consumer (external) applications.
+      url: https://design.ns.nl
+    - title: Nord
+      description: Nordhealth’s design system for products, digital experiences and brand.
+      url: https://nordhealth.design
+    - title: Nucleus design system
+      description: Standardised set of reusable components for British Gas.
+      url: https://britishgas.design/introduction/
+    - title: NVIDIA Elements
+      description: The Design Language and UI Agent Harness for AI/ML Factories, Robotics, and Autonomous Vehicles.
+      url: https://github.com/nvidia/elements
+    - title: OutlineJS
+      description: Web component based design system starter kit.
+      url: https://github.com/phase2/outline
+    - title: PatternFly Elements
+      description: Collection of flexible and lightweight Web Components based on the Unified Design Kit.
+      url: https://github.com/patternfly/patternfly-elements
+    - title: Pharos Design System
+      description: JSTOR's design system to create cohesive, supportive, and beautiful experiences.
+      url: https://github.com/ithaka/pharos
+    - title: PIE Design System
+      description: Just Eat Takeaway.com’s global design system
+      url: https://pie.design
+    - title: Polaris web components
+      description: Native UI elements that follow Shopify's design system.
+      url: https://shopify.dev/docs/api/app-home/latest/web-components
+    - title: Porsche Design System
+      description: Toolkit for creating web applications based on Web Components.
+      url: https://designsystem.porsche.com/v4/
+    - title: Red Hat Design System
+      description: Web components for building uniform experiences with the Red Hat brand.
+      url: https://github.com/RedHat-UX/red-hat-design-system
+    - title: Siemens iX Web Components
+      description: Web Components implementing Siemens iX design system.
+      url: https://github.com/siemens/ix/tree/main/packages/core
+    - title: Spectrum Web Components
+      description: Adobe Spectrum design language implementation built with Web Components.
+      url: https://github.com/adobe/spectrum-web-components
+    - title: Tractie — NS Design System
+      description: Web components by NS Dutch Railways for employee internal applications.
+      url: https://tractie.ns.nl
+    - title: UI5 Web Components
+      description: Set of reusable UI elements implementing SAP Fiori Design Guidelines.
+      url: https://github.com/UI5/webcomponents
+  - title: Use Cases
+    links:
+    - title: How we chose to build our Design System using StencilJS Web Components
+      description: ""
+      url: https://medium.com/8451/how-we-chose-to-build-our-design-system-using-stenciljs-web-components-4878c36743c5
+    - title: How searching for a bundle-free React led me to web components
+      description: ""
+      url: https://www.bryanbraun.com/2020/08/31/how-searching-for-a-bundle-free-react-led-me-to-web-components/
+    - title: "Post Mortem: Rewriting AgnosticUI with Lit Web Components"
+      description: ""
+      url: https://blog.master.dev/post-mortem-rewriting-agnosticui-with-lit-web-components/
+    - title: Reasons Web Components are perfect for a big company
+      description: ""
+      url: https://medium.com/@sergicontre/reasons-web-components-are-perfect-for-a-big-company-28790d712ad5
+    - title: 5 Reasons Web Components Are Perfect for Design Systems
+      description: ""
+      url: https://ionicframework.com/blog/5-reasons-web-components-are-perfect-for-design-systems/
+    - title: "Web components: the secret ingredient helping power the web"
+      description: ""
+      url: https://web.dev/web-components-io-2019/
+    - title: "Web Components for Enterprise. Part 1: Salesforce, Oracle, SAP"
+      description: ""
+      url: https://dev.to/webpadawan/web-components-for-enterprise-part-1-salesforce-oracle-sap-e70
+    - title: "Web Components for Enterprise. Part 2: Nuxeo, Ionic, Vaadin"
+      description: ""
+      url: https://dev.to/webpadawan/web-components-for-enterprise-part-2-nuxeo-ionic-vaadin-22l7
+    - title: "Why I use Web Components - My use cases"
+      description: ""
+      url: https://dev.to/shihn/why-i-use-web-components-my-use-cases-1nip
+    - title: Why we use Web Components
+      description: ""
+      url: https://arielsalminen.com/2019/why-we-use-web-components/
+    - title: Why we use Web Components
+      description: ""
+      url: https://dev.to/ionic/why-we-use-web-components-2c1i
+- title: Libraries
+  subcategories:
+  - title: Class Based
+    links:
+    - title: DNA
+      description: Progressive Web Components library.
+      url: https://github.com/chialab/dna
+    - title: element-js
+      description: Simple and lightweight base classes for web components with a beautiful API.
+      url: https://github.com/webtides/element-js
+    - title: FAST Element
+      description: Lightweight library for building performant, memory-efficient, standards-compliant Web Components.
+      url: https://github.com/microsoft/fast/tree/main/packages/fast-element
+    - title: Joist
+      description: Set of small libraries designed to add the bare minimum to web components to make you productive.
+      url: https://github.com/joist-framework/joist
+    - title: Lit
+      description: Simple library for building fast, lightweight web components.
+      url: https://lit.dev
+    - title: Lightning Web Components
+      description: blazing fast, enterprise-grade Web Components foundation.
+      url: https://github.com/salesforce/lwc
+    - title: Lume Element
+      description: Write custom elements with reactivity and templating powered by Solid.js signals and effects.
+      url: https://github.com/lume/element
+    - title: Omi
+      description: Next generation web framework in 4kb JavaScript (Web Components + JSX + Proxy + Store + Path Updating).
+      url: https://github.com/Tencent/omi
+    - title: Panel
+      description: "Web Components + Virtual DOM: web standards for powerful UIs."
+      url: https://github.com/mixpanel/panel
+    - title: ReadyMade
+      description: Write custom element classes with decorators. No dependencies.
+      url: https://github.com/readymade-ui/readymade/tree/main/src/modules/core
+    - title: Snice
+      description: Elegant decorators for building web components declaratively or imperatively.
+      url: https://gitlab.com/Hedzer/snice
+    - title: Stencil
+      description: Compiler for generating Web Components.
+      url: https://github.com/stenciljs/core
+    - title: WebCell
+      description: Web Components engine based on VDOM, JSX, MobX & TypeScript.
+      url: https://github.com/EasyWebApp/WebCell
+  - title: Functional
+    links:
+    - title: atomico
+      description: Small library for the creation of interfaces based on web components using functions and hooks.
+      url: https://github.com/atomicojs/atomico
+    - title: Elemento
+      description: A lightweight library for building functional web components using signals and Lit.
+      url: https://github.com/dsolimando/elemento
+    - title: haunted
+      description: React's Hooks API implemented for web components.
+      url: https://github.com/matthewp/haunted
+    - title: pion
+      description: React's Hooks API for web components with lit-html.
+      url: https://github.com/pionjs/pion
+    - title: hybrids
+      description: UI library for creating Web Components with simple and functional API.
+      url: https://github.com/hybridsjs/hybrids
+    - title: Solid Element
+      description: Library that extends Solid adding Custom Web Components and extensions.
+      url: https://github.com/solidjs/solid/tree/main/packages/solid-element
+  - title: Integrations
+    links:
+    - title: ember-custom-elements
+      description: Render Ember and Glimmer components using custom elements.
+      url: https://github.com/Ravenstine/ember-custom-elements
+    - title: preact-custom-element
+      description: Generate/register a custom element from a preact component.
+      url: https://github.com/preactjs/preact-custom-element
+    - title: "@adobe/react-webcomponent"
+      description: Automate the wrapping of a React component in a custom element.
+      url: https://github.com/adobe/react-webcomponent
+    - title: nuxt-custom-elements
+      description: Export your project components as custom elements for integration into external pages.
+      url: https://github.com/GrabarzUndPartner/nuxt-custom-elements
+    - title: react-shadow
+      description: Utilise Shadow DOM in React with all the benefits of style encapsulation.
+      url: https://github.com/Wildhoney/ReactShadow
+    - title: reactify-wc
+      description: Use web components with React properties and functions.
+      url: https://github.com/BBKolton/reactify-wc
+    - title: remount
+      description: Mount React components to the DOM using custom elements.
+      url: https://github.com/rstacruz/remount
+    - title: "@riotjs/custom-elements"
+      description: Simple API to create vanilla custom elements with Riot.js.
+      url: https://github.com/riot/custom-elements
+  - title: Benchmarks
+    links:
+    - title: All the Ways to Make a Web Component
+      description: ""
+      url: https://webcomponents.dev/blog/all-the-ways-to-make-a-web-component/
+    - title: web-components-benchmark
+      description: Benchmark Web Components technologies with various examples.
+      url: https://vogloblinsky.github.io/web-components-benchmark/
+    - title: web-components-todo
+      description: The same todo application built in different Web Components libraries for benchmark purpose.
+      url: https://github.com/shprink/web-components-todo
+- title: Frameworks
+  subcategories:
+  - title: Angular
+    links:
+    - title: "Web Components in Angular: Integrating React Components Across Framework Boundaries"
+      description: ""
+      url: https://dev.to/ujja/web-components-in-angular-integrating-react-components-across-framework-boundaries-29l5
+    - title: "Web Components in Angular - Why Passing Inputs Breaks on Navigation"
+      description: ""
+      url: https://dev.to/playfulprogramming-angular/web-components-in-angular-why-passing-inputs-breaks-on-navigation-52b6
+    - title: Angular Elements Overview
+      description: ""
+      url: https://angular.dev/guide/elements
+    - title: Building and consuming Angular Elements as Web Components
+      description: ""
+      url: https://angular.love/building-and-consuming-angular-elements-as-web-components
+    - title: How to use Angular ngModel and ngForms with WebComponents
+      description: ""
+      url: https://itnext.io/how-to-use-angular-ngmodel-and-ngforms-with-webcomponents-802bd9e1d3d7
+    - title: Using Web Components in Angular
+      description: ""
+      url: https://coryrylan.com/blog/using-web-components-in-angular
+  - title: React
+    links:
+    - title: 3 Approaches to Integrate React with Custom Elements
+      description: ""
+      url: https://css-tricks.com/3-approaches-to-integrate-react-with-custom-elements/
+    - title: Building Interoperable Web Components That Even Work With React
+      description: ""
+      url: https://css-tricks.com/building-interoperable-web-components-react/
+    - title: Rendering React Components With Custom Elements
+      description: ""
+      url: https://guillaumebriday.fr/rendering-react-components-with-custom-elements
+    - title: How to use Web Components in React
+      description: ""
+      url: https://www.robinwieruch.de/react-web-components
+    - title: Using Web Components With Next (or Any SSR Framework)
+      description: ""
+      url: https://css-tricks.com/using-web-components-with-next-or-any-ssr-framework/
+  - title: Vue
+    links:
+    - title: Using Web Components in Vue
+      description: ""
+      url: https://coryrylan.com/blog/using-web-components-in-vue
+  - title: Svelte
+    links:
+    - title: Svelte Custom Element API
+      description: ""
+      url: https://svelte.dev/docs/svelte/custom-elements
+    - title: How to Create a Web Component in Svelte
+      description: ""
+      url: https://dev.to/silvio/how-to-create-a-web-components-in-svelte-2g4j
+    - title: Svelte Web Component — 5.4KB
+      description: ""
+      url: https://itnext.io/svelte-web-component-5-4kb-4afe46590d99
+- title: Meta Frameworks
+  links:
+  - title: AMP
+    description: Web component framework to easily create user-first experiences for the web.
+    url: https://github.com/ampproject/amphtml
+  - title: Enhance
+    description: Web standards-based HTML framework for building lightweight web applications.
+    url: https://enhance.dev/docs/
+  - title: luna-js
+    description: SSR framework that makes working with the WebComponents standard a breeze.
+    url: https://github.com/webtides/luna-js
+  - title: Rocket
+    description: Modern web setup for static sites with a sprinkle of JavaScript.
+    url: https://rocket.modern-web.dev
+  - title: Web Components Compiler
+    description: Compiler to make server-side rendering of native web components easier.
+    url: https://github.com/ProjectEvergreen/wcc
+  - title: WebC
+    description: Framework-independent standalone HTML serializer for generating markup for web components.
+    url: https://github.com/11ty/webc
+  subcategories:
+  - title: Starter Kits
+    links:
+    - title: Create Open Web Components
+      description: Web component project scaffolding.
+      url: https://open-wc.org/docs/development/generator/
+    - title: custom-element-boilerplate
+      description: Boilerplate for creating a custom element.
+      url: https://github.com/github/custom-element-boilerplate
+    - title: hello-web-components
+      description: Simple starter hello world web component written in TypeScript.
+      url: https://github.com/fernandopasik/hello-web-components
+    - title: nutmeg
+      description: Build, test, and publish vanilla Web Components with a little spice.
+      url: https://github.com/abraham/nutmeg
+  - title: Testing Solutions
+    links:
+    - title: capybara-shadowdom
+      description: Ruby gem that adds basic support for the Shadow DOM to Capybara.
+      url: https://github.com/yuki24/capybara-shadowdom
+    - title: Cypress component tests for Lit
+      description: How to run component tests for a Lit web component with Cypress.
+      url: https://dev.to/simonireilly/cypress-component-tests-for-lit-elements-web-components-45oj
+    - title: cypress-lit
+      description: Test your Lit elements and native web components in Cypress with all the modern browsers.
+      url: https://github.com/simonireilly/cypress-lit
+    - title: "Developing Components: Testing"
+      description: Using @web/test-runner for testing web components in a real browser.
+      url: https://open-wc.org/guides/developing-components/testing/
+    - title: How To Automate Shadow DOM In Selenium WebDriver
+      description: Locating Shadow DOM elements using Selenium WebDriver in a Maven project.
+      url: https://www.lambdatest.com/blog/shadow-dom-in-selenium/
+    - title: Native Automation support for Shadow DOM
+      description: Shadow DOM and open-source testing frameworks.
+      url: https://staleelement.medium.com/native-automation-support-for-shadow-dom-with-webdriverio-and-cypress-chapter-3-26249a589f5e
+    - title: "Open Web Components: Testing"
+      description: Opinionated package that combines and configures testing libraries.
+      url: https://open-wc.org/docs/testing/testing-package/
+    - title: query-selector-shadow-dom
+      description: querySelector that can pierce Shadow DOM roots, useful for automated testing.
+      url: https://github.com/webdriverio/query-selector-shadow-dom
+    - title: shadow-automation-selenium
+      description: Shadow DOM automation using Selenium.
+      url: https://github.com/sukgu/shadow-automation-selenium
+    - title: Test web components with Playwright
+      description: So you’ve created a native web component or two. How do you test them in popular browsers?
+      url: https://alexbilson.dev/plants/technology/test-web-components-with-playwright/
+    - title: W3C Webdriver conquering automation of Shadow DOM
+      description: Shadow DOM tree and its interaction with the W3C Webdriver.
+      url: https://staleelement.medium.com/w3c-webdriver-conquering-automation-of-shadow-dom-chapter-2-d92c7fe9e74c
+  - title: Tools
+    links:
+    - title: Custom Elements Manifest
+      description: Codegen for Web Components.
+      url: https://custom-elements-manifest.open-wc.org/
+    - title: Custom Elements Locator
+      description: Chrome extension to find custom elements on a page.
+      url: https://github.com/open-wc/locator
+    - title: "@storybook/web-components"
+      description: UI development environment for plain web-component snippets.
+      url: https://www.npmjs.com/package/@storybook/web-components
+    - title: "@web/storybook-builder"
+      description: Storybook builder with support for Web Components.
+      url: https://modern-web.dev/docs/storybook-builder/overview/
+    - title: web-component-analyzer
+      description: CLI that analyzes web components and emits documentation / diagnostics.
+      url: https://github.com/runem/web-component-analyzer
+    - title: Web Components Codemods
+      description: Codemods for Web Components.
+      url: https://github.com/kcmr/web-components-codemods
+- title: Books
+  links:
+  - title: Web Components in Action
+    description: Book by Ben Farrell, available at Manning early release program.
+    url: https://www.manning.com/books/web-components-in-action
+  - title: Web Component Development with Modern Libraries and Tooling
+    description: Book by Mark Volkmann, available at Manning early access program.
+    url: https://www.manning.com/books/web-component-development-with-modern-libraries-and-tooling
+  - title: Web Component Essentials
+    description: Book by Cory Rylan, early preview edition available at Leanpub.
+    url: https://leanpub.com/web-component-essentials
+- title: Tutorials
+  links:
+  - title: Building Web Components with Vanilla JavaScript
+    description: ""
+    url: https://dev.to/aspittel/building-web-components-with-vanilla-javascript--jho
+  - title: Creating a Custom Element from Scratch
+    description: ""
+    url: https://css-tricks.com/creating-a-custom-element-from-scratch/
+  - title: Creating a Reusable Avatar Web Component
+    description: ""
+    url: https://marcoslooten.com/blog/creating-a-reusable-avatar-web-component/
+  - title: Creating Web Components with Stencil
+    description: ""
+    url: https://auth0.com/blog/creating-web-components-with-stencil/
+  - title: Encapsulating Style and Structure with Shadow DOM
+    description: ""
+    url: https://css-tricks.com/encapsulating-style-and-structure-with-shadow-dom/
+  - title: Getting started with LitElement and TypeScript
+    description: ""
+    url: https://www.thisdot.co/blog/getting-started-with-litelement-and-typescript
+  - title: "Web Components: from zero to hero"
+    description: ""
+    url: https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m
+  - title: "Deep Dive: Web Components & Dependency Injection – The Experiment"
+    description: ""
+    url: https://www.thinktecture.com/web-components/dependency-injection/
+  - title: Recreating The Arduino Pushbutton Using SVG And `<lit-element>`
+    description: ""
+    url: https://www.smashingmagazine.com/2020/01/recreating-arduino-pushbutton-svg/
+  - title: Snake-Eating Game Making with Web Components of Omi and MVP Architecture
+    description: ""
+    url: https://dev.to/dntzhang/snake-eating-game-making-with-web-components-of-omi-and-mvp-architecture-206
+  - title: Stencil – Web Components On Steroids
+    description: ""
+    url: https://www.thinktecture.com/web-components/stenciljs-web-components-on-steroids/
+  - title: The Missing Link for Web Components
+    description: ""
+    url: https://blog.master.dev/the-missing-link-for-web-components/
+  - title: Using Modern Web Components
+    description: ""
+    url: https://coryrylan.com/blog/using-modern-web-components
+  - title: Using Web Components in WordPress is Easier Than You Think
+    description: ""
+    url: https://css-tricks.com/using-web-components-in-wordpress-is-easier-than-you-think/
+  - title: "Web Components 101: Framework Comparison"
+    description: ""
+    url: https://coderpad.io/blog/development/web-components-101-framework-comparison/
+  - title: "Web Components 101: Lit Framework"
+    description: ""
+    url: https://coderpad.io/blog/development/web-components-101-lit-framework/
+  - title: "Web Components Tools: A Comparison"
+    description: ""
+    url: https://developer.vonage.com/en/blog/web-components-tools-a-comparison
+  - title: "Where to begin building Web Components? - The Basics"
+    description: ""
+    url: https://dev.to/alangdm/where-to-begin-building-web-components-the-basics-3b78
+  - title: "Where to begin building Web Components? - Class-based Libraries"
+    description: ""
+    url: https://dev.to/alangdm/where-to-begin-building-web-components-class-based-libraries-18m6
+- title: Insights
+  subcategories:
+  - title: Podcasts
+    links:
+    - title: "Code[ish], episode 38: Building with Web Components"
+      description: ""
+      url: https://www.heroku.com/codeish-podcasts/38-building-with-web-components/
+    - title: "Frontend Happy Hour, episode 62: Web Components - shots of shadow DOM"
+      description: ""
+      url: https://frontendhappyhour.com/episodes/web-components-shots-of-shadow-dom/
+    - title: "JSJ 424: UI5 and web components with Peter Muessig"
+      description: ""
+      url: https://www.youtube.com/watch?v=LPzYKrBzUoY
+    - title: "Real Talk JavaScript, episode 7: Custom Web Components with Rob Wormald"
+      description: ""
+      url: https://www.devshows.dev/podcasts/web-rush/episode-7-custom-web-components-with-rob-wormald
+    - title: "Real Talk JavaScript, episode 101: Back to Basics with Native HTML and LitElement"
+      description: ""
+      url: https://www.devshows.dev/podcasts/web-rush/episode-101-back-to-basics-with-native-html-and-litelement
+    - title: "ShopTalk Show, episode 657: David Darnes on Web Components and Design Systems"
+      description: ""
+      url: https://shoptalkshow.com/657/
+  - title: Presentations
+    links:
+    - title: Are Web Components the Betamax of web development?
+      description: by [@lostinbrittany](https://twitter.com/lostinbrittany)
+      url: https://noti.st/lostinbrittany/EjUZyd/are-web-components-the-betamax-of-web-development
+    - title: Frontend Architecture for Scalable Design Systems
+      description: by [@salem_cobalt](https://twitter.com/salem_cobalt)
+      url: https://speakerdeck.com/sghoweri/frontend-architecture-for-scalable-design-systems
+    - title: "lit-apollo: Data-Driven Components that Use the Platform"
+      description: by [@PowersBenny](https://twitter.com/PowersBenny)
+      url: https://apolloelements.dev/using-lit-apollo/
+    - title: Mastering Shadow DOM
+      description: by [@Martine_Dowden](https://twitter.com/Martine_Dowden)
+      url: https://martine.dev/publications/mastering-shadow-dom
+    - title: Modernizing Large Frontends with Web Components
+      description: by [@samjulien](https://twitter.com/samjulien)
+      url: https://speakerdeck.com/samjulien/modernizing-large-frontends-with-web-components
+    - title: "Shadow DOM: off the beaten track"
+      description: by [@serhiikulykov](https://twitter.com/serhiikulykov)
+      url: https://docs.google.com/presentation/d/1wi74YiTLtLSfgjyccKm5LxYp9k8aeJda0AekWV5mqJI/edit?usp=sharing
+    - title: Using Web Components to Build a Framework-agnostic UI Library
+      description: by [@brianbouril](https://twitter.com/brianbouril) and [@danciupuliga](https://twitter.com/danciupuliga)
+      url: https://gotochgo.com/2019/sessions/866/using-web-components-to-build-a-framework-agnostic-ui-library
+    - title: Web Components can do that?!
+      description: by [@vogloblinsky](https://twitter.com/vogloblinsky)
+      url: https://slides.com/vogloblinsky/web-components-can-do-that
+  - title: Talks
+    links:
+    - title: "Better Apps: Delivering Universal UI Patterns as Web Components"
+      description: by [@janmiksovsky](https://twitter.com/janmiksovsky)
+      url: https://youtu.be/mtHf7crZZIQ
+    - title: Custom Web Shadow Elements, or Whatever…
+      description: by [@aerotwist](https://twitter.com/aerotwist)
+      url: https://vimeo.com/364370506
+    - title: Styling and Theming Web Components
+      description: by [@justinfagnani](https://twitter.com/justinfagnani)
+      url: https://youtu.be/FM7ROEVPA4k
+    - title: Web Components at Enterprise Scale
+      description: by [@diervo](https://twitter.com/diervo)
+      url: https://youtu.be/iFp-P2UJT_Y
+- title: Usage Metrics
+  links:
+  - title: "Chrome Platform Status: `CustomElementRegistryDefine`"
+    description: ""
+    url: https://chromestatus.com/metrics/feature/timeline/popularity/1689
+  - title: "Chrome Platform Status: `ElementAttachShadow`"
+    description: ""
+    url: https://chromestatus.com/metrics/feature/timeline/popularity/804
+  - title: "Chrome Platform Status: `HTMLTemplateElement`"
+    description: ""
+    url: https://chromestatus.com/metrics/feature/timeline/popularity/2769
+  subcategories:
+  - title: Web Platform Tests
+    links:
+    - title: wpt/custom-elements
+      description: ""
+      url: https://github.com/web-platform-tests/wpt/tree/master/custom-elements
+    - title: wpt/shadow-dom
+      description: ""
+      url: https://github.com/web-platform-tests/wpt/tree/master/shadow-dom
+    - title: wpt/css-shadow
+      description: ""
+      url: https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part
+    - title: wpt/template-element
+      description: ""
+      url: https://github.com/web-platform-tests/wpt/tree/master/html/semantics/scripting-1/the-template-element
+- title: Proposals
+  subcategories:
+  - title: Constructable Stylesheet Objects
+    links:
+    - title: Specification Draft
+      description: ""
+      url: https://wicg.github.io/construct-stylesheets/
+    - title: Explainer
+      description: ""
+      url: https://github.com/WICG/construct-stylesheets/blob/gh-pages/explainer.md
+    - title: Constructable Stylesheets
+      description: Feature in Chrome platform status.
+      url: https://www.chromestatus.com/feature/5394843094220800
+  - title: Custom State Pseudo Class
+    links:
+    - title: "Blink: Intent to implement"
+      description: ""
+      url: "https://groups.google.com/a/chromium.org/forum/#!topic/blink-dev/CApU9QIu3TM"
+    - title: "`ElementInternals`'s `states` property and the `:state()` pseudo class"
+      description: ""
+      url: https://github.com/w3c/webcomponents/blob/gh-pages/proposals/custom-states-and-state-pseudo-class.md
+- title: Miscellaneous
+  links:
+  - title: bruck
+    description: Prototyping system built with web components and the Houdini Paint API.
+    url: https://github.com/Heydon/bruck
+  - title: Vaadin Directory
+    description: Publish, discuss and rate web components
+    url: https://vaadin.com/directory
+  - title: webcomponents.org
+    description: Discuss &amp; share web components.
+    url: http://webcomponents.org/
+- title: Archive
+  subcategories:
+  - title: Polyfills
+    description: Modern browsers supports web components standards without any of the polyfills listed below. The only notable exception is that customized built-in elements are rejected by WebKit (Safari).
+    subcategories:
+    - title: Custom Elements polyfills
+      links:
+      - title: "@webcomponents/custom-elements"
+        description: Custom Elements polyfill by Polymer team.
+        url: https://github.com/webcomponents/polyfills/tree/master/packages/custom-elements
+      - title: document-register-element
+        description: Custom Elements polyfill by Andrea Giammarchi.
+        url: https://github.com/WebReflection/document-register-element
+    - title: Customized Built-in Elements polyfills
+      links:
+      - title: "@corpuscule/custom-builtin-elements"
+        description: Customized built-in elements polyfill by [CorpusculeJS](https://github.com/corpusculejs).
+        url: https://github.com/corpusculejs/custom-builtin-elements
+      - title: "@ungap/custom-elements-builtin"
+        description: Customized built-in elements polyfill by [ungap project](https://ungap.github.io).
+        url: https://github.com/ungap/custom-elements-builtin
+    - title: Shadow DOM shims
+      links:
+      - title: "@webcomponents/shadydom"
+        description: ShadowDOM v1 shim.
+        url: https://github.com/webcomponents/polyfills/tree/master/packages/shadydom
+      - title: "@webcomponents/shadycss"
+        description: ShadowDOM style encapsulation shim.
+        url: https://github.com/webcomponents/polyfills/tree/master/packages/shadycss
+      - title: "@lwc/synthetic-shadow"
+        description: Shadow DOM polyfill by [LWC](https://lwc.dev).
+        url: https://github.com/salesforce/lwc/blob/master/packages/@lwc/synthetic-shadow
+    - title: HTML Templates polyfills
+      links:
+      - title: "@webcomponents/template"
+        description: Minimal polyfill for `<template>`.
+        url: https://github.com/webcomponents/polyfills/tree/master/packages/template
+      - title: "@ungap/import-node"
+        description: An `importNode` polyfill for IE11 by [ungap project](https://ungap.github.io).
+        url: https://github.com/ungap/import-node
+  - title: History
+    description: The articles below represent a long story of the Web Components specifications on the way towards the standardization. Some of them refer to earlier, so-called "v0" Shadow DOM and Custom Elements specs, and abandoned HTML Imports spec. These materials are here for historical reasons only, they are grouped by years and listed in chronological order.
+    subcategories:
+    - title: "2019"
+      links:
+      - title: Web Components and the Accessibility Object model (AOM)
+        description: _2019-12-02_
+        url: https://www.24a11y.com/2019/web-components-and-the-aom/
+      - title: Web Components for Cross-Framework Component Libraries
+        description: _2019-09-02_
+        url: https://codeburst.io/web-components-for-cross-framework-component-libraries-2647741f9470
+      - title: Form-associated custom elements
+        description: _2019-07-01_
+        url: https://www.hjorthhansen.dev/shadow-dom-form-participation/
+      - title: "Web Components in 2019: Part 4"
+        description: _2019-07-01_
+        url: https://codeburst.io/web-components-in-2019-part-4-7fe8e63a4dee
+      - title: "Web Components in 2019: Part 3"
+        description: _2019-06-30_
+        url: https://codeburst.io/web-components-in-2019-part-3-e725b781a414
+      - title: "Web Components in 2019: Part 2"
+        description: _2019-06-30_
+        url: https://codeburst.io/web-components-in-2019-part-2-a7de8c770c5a
+      - title: "Web Components in 2019: Part 1"
+        description: _2019-06-29_
+        url: https://codeburst.io/web-components-in-2019-part-1-6bd7251edce5
+      - title: "Beyond the polyfills: how Web Components affect us today?"
+        description: _2019-04-09_
+        url: https://dev.to/webpadawan/beyond-the-polyfills-how-web-components-affect-us-today-3j0a
+      - title: An Introduction to Web Components
+        description: _2019-03-18_
+        url: https://css-tricks.com/an-introduction-to-web-components/
+      - title: A history of the HTML slot element
+        description: _2019-04-08_
+        url: https://component.kitchen/blog/posts/a-history-of-the-html-slot-element
+      - title: Developments in Web Components I’m excited about in 2019
+        description: _2019-02-05_
+        url: https://medium.com/angular-in-depth/developments-in-web-components-im-excited-about-in-2019-3ae7751c2f64
+    - title: "2018"
+      links:
+      - title: "Styling Accessibility: A Web Components Approach"
+        description: _2018-12-19_
+        url: https://medium.com/@cfscorreia/styling-accessibility-a-web-components-approach-dc2aa8123eb2
+      - title: The Rise of Shadow DOM
+        description: _2018-11-29_
+        url: https://medium.com/front-end-hacking/the-rise-of-shadow-dom-84aa1f731e82
+      - title: "Web Components 101: An Introduction to Web Components"
+        description: _2018-11-28_
+        url: https://www.telerik.com/blogs/web-components-101-an-introduction-to-web-components
+      - title: Get started with Vue web components
+        description: _2018-11-21_
+        url: https://medium.com/@royprins/get-started-with-vue-web-components-593b3d5b3200
+      - title: The Power of Web Components
+        description: _2018-11-15_
+        url: https://hacks.mozilla.org/2018/11/the-power-of-web-components/
+      - title: A Guide to Custom Elements for React Developers
+        description: _2018-11-08_
+        url: https://css-tricks.com/a-guide-to-custom-elements-for-react-developers/
+      - title: All about HTML Custom Elements
+        description: _2018-08-21_
+        url: https://github.com/shawnbot/custom-elements
+      - title: 6 Reasons You Should Use Native Web Components
+        description: _2018-08-19_
+        url: https://codeburst.io/6-reasons-you-should-use-native-web-components-b45e18e069c2
+      - title: "The Holy Grail Of Reusable Components: Custom Elements, Shadow DOM, And NPM"
+        description: _2018-07-16_
+        url: https://www.smashingmagazine.com/2018/07/reusable-components-custom-elements-shadow-dom-npm/
+      - title: Web Components in 2018
+        description: _2018-07-06_
+        url: https://www.sitepen.com/blog/web-components-in-2018
+      - title: "Web Components Introduction: Creating Custom HTML Elements in 2018"
+        description: _2018-05-23_
+        url: https://www.grapecity.com/en/blogs/web-components-introduction-creating-custom-html-elements-2018
+      - title: Create & Publish Web Components With Vue CLI 3
+        description: _2018-05-21_
+        url: https://vuejsdevelopers.com/2018/05/21/vue-js-web-component/
+      - title: Extending Native DOM Elements with Web Components
+        description: _2018-04-17_
+        url: https://medium.com/revillweb/extending-native-dom-elements-with-web-components-233350c8e86a
+    - title: "2017"
+      links:
+      - title: ::part and ::theme, an ::explainer
+        description: _2017-12-18_
+        url: https://meowni.ca/posts/part-theme-explainer/
+      - title: Styling is critical to web component reuse, but may prove difficult in practice
+        description: _2017-11-20_
+        url: https://component.kitchen/blog/posts/styling-is-critical-to-web-component-reuse-but-may-prove-difficult-in-practice
+      - title: "Web Components: The Long Game"
+        description: _2017-10-01_
+        url: https://infrequently.org/2017/10/web-components-the-long-game/
+      - title: "Web Components: Just in the Nick of Time (Polymer Summit 2017)"
+        description: _2017-08-23_
+        url: https://youtu.be/y-8Lmg5Gobw
+      - title: Using Web Components in Ionic (Polymer Summit 2017)
+        description: _2017-08-23_
+        url: https://youtu.be/UfD-k7aHkQE
+      - title: Web Components for VR (Polymer Summit 2017)
+        description: _2017-08-23_
+        url: https://youtu.be/8GmTu2JF4-0
+      - title: Building UI at Enterprise Scale with Web Components (Polymer Summit 2017)
+        description: _2017-08-22_
+        url: https://youtu.be/FJ2KEvzlyo4
+      - title: Custom Elements Everywhere (Polymer Summit 2017)
+        description: _2017-08-22_
+        url: https://youtu.be/sK1ODp0nDbM
+      - title: Evolving the Next Generation of Polymer Elements (Polymer Summit 2017)
+        description: _2017-08-22_
+        url: https://youtu.be/rvpJ5O0W_6A
+      - title: Polymer @ YouTube (Polymer Summit 2017)
+        description: _2017-08-22_
+        url: https://youtu.be/tNulrEbTQf8
+      - title: Web Components for CMS (Polymer Summit 2017)
+        description: _2017-08-22_
+        url: https://youtu.be/c-WDHG6rrdU
+      - title: An intro to web components with otters
+        description: _2017-06-06_
+        url: https://meowni.ca/posts/web-components-with-otters/
+      - title: Make a Native Web Component with Custom Elements v1 and Shadow DOM v1
+        description: _2017-05-04_
+        url: https://bendyworks.com/blog/native-web-components/
+      - title: The broken promise of Web Components
+        description: _2017-03-16_
+        url: https://dmitriid.com/the-broken-promise-of-web-components
+      - title: Regarding the broken promise of Web Components
+        description: _2017-03-16_
+        url: https://robdodson.me/posts/regarding-the-broken-promise-of-web-components/
+      - title: "Web Components v1 - the next generation"
+        description: _2017-01-10_
+        url: https://web.dev/webcomponents-org/
+    - title: "2016"
+      links:
+      - title: Introducing Custom Elements
+        description: ""
+        url: https://webkit.org/blog/7027/introducing-custom-elements/
+      - title: "The Case for Custom Elements: Part 1"
+        description: ""
+        url: https://medium.com/dev-channel/the-case-for-custom-elements-part-1-65d807b4b439
+      - title: "The Case for Custom Elements: Part 2"
+        description: ""
+        url: https://medium.com/dev-channel/the-case-for-custom-elements-part-2-2efe42ce9133
+      - title: Demythstifying Web Components
+        description: ""
+        url: https://backalleycoder.com/posts/demythstifying-web-components/
+      - title: Extensible web components
+        description: ""
+        url: https://adactio.com/journal/11052
+      - title: Web Component Challenges
+        description: ""
+        url: https://archive.is/RUhaE
+      - title: Web Components and progressive enhancement
+        description: ""
+        url: https://onishi.ltd/articles/2016/08/web-components-and-progressive-enhancement/
+      - title: Update on standardizing Shadow DOM and Custom Elements
+        description: ""
+        url: https://annevankesteren.nl/2015/07/shadow-dom-custom-elements-update
+      - title: What's New in Shadow DOM v1 (by examples)
+        description: ""
+        url: https://hayatoito.github.io/2016/shadowdomv1/
+      - title: Why web components are so important
+        description: ""
+        url: https://archive.is/aHSeX
+      - title: Understanding Web Components
+        description: ""
+        url: https://medium.com/the-ui-files/understanding-web-components-d051baa66019
+    - title: "2015"
+      links:
+      - title: Introducing Slot-Based Shadow DOM API
+        description: ""
+        url: https://webkit.org/blog/4096/introducing-shadow-dom-api/
+      - title: There is an Element for that
+        description: ""
+        url: https://medium.com/synsugar/there-is-an-element-for-that-a9fcdafe4a25
+      - title: What happened to Web Components?
+        description: ""
+        url: https://2ality.com/2015/08/web-component-status.html
+      - title: Web Components and their role in the future of web development
+        description: ""
+        url: http://kaytcat.github.io/web-components/
+      - title: Microsoft Edge and Web Components
+        description: ""
+        url: https://archive.is/BtcAM
+      - title: "Bringing componentization to the web: An overview of Web Components"
+        description: ""
+        url: https://blogs.windows.com/msedgedev/2015/07/14/bringing-componentization-to-the-web-an-overview-of-web-components/
+      - title: Why Web Components will make the web a better place for our users
+        description: ""
+        url: https://medium.com/@kaelig/why-web-components-will-make-the-web-a-better-place-for-our-users-38dc3154fc1d
+      - title: Practical Questions around Web Components
+        description: ""
+        url: https://www.ianfeather.co.uk/practical-questions-around-web-components/
+      - title: The state of Web Components
+        description: ""
+        url: https://hacks.mozilla.org/2015/06/the-state-of-web-components/
+    - title: "2014"
+      links:
+      - title: "A No-Nonsense Guide to Web Components, Part 1: The Specs"
+        description: ""
+        url: http://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-1-the-specs/
+      - title: "A No-Nonsense Guide to Web Components, Part 2: Practical Use"
+        description: ""
+        url: http://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-2-practical-use/
+      - title: "Web Components + Backbone: A Game-Changing Combination"
+        description: ""
+        url: https://youtu.be/dztuKgjk0Bg
+      - title: "Mozilla and Web Components: Update"
+        description: ""
+        url: https://hacks.mozilla.org/2014/12/mozilla-and-web-components/
+      - title: Server-less applications powered by Web Components
+        description: ""
+        url: https://youtu.be/MdcD1rNkNLE
+      - title: Web Components and the Future of CSS
+        description: ""
+        url: https://youtu.be/QHxrr6Q82yI
+      - title: Easy composition and reuse with Web Components
+        description: ""
+        url: https://youtu.be/6vcQlD-jadk
+      - title: Let’s build some apps with Polymer!
+        description: ""
+        url: https://youtu.be/kV0hgdMpH28
+      - title: "Polymer: State of the Union"
+        description: ""
+        url: https://youtu.be/0LT6W5QVCJI
+      - title: "Web Components 101: An Introduction to Fundamental Changes in HTML"
+        description: ""
+        url: https://youtu.be/hEzmy93zr0Y?t=540
+      - title: "Web Components 201: Designing Web Components for Reuse"
+        description: ""
+        url: https://youtu.be/dwxaG-eoxdU
+      - title: Why Web Components — Does the Web Really Need Another Component?
+        description: ""
+        url: https://medium.com/@shaunwalla/why-web-components-does-the-web-really-need-another-component-4af010b6446
+      - title: "“Don’t stop thinking about tomorrow” - AngularJS and Web Components"
+        description: ""
+        url: https://youtu.be/gSTNTXtQwaY
+      - title: Multi-device Apps with Web Components
+        description: ""
+        url: https://youtu.be/kn0y7uugO0Y
+      - title: As I Walk Through The Valley Of The Shadow Of DOM
+        description: ""
+        url: https://youtu.be/nbsWP2cPhhU
+      - title: Why Web Components Are Ready For Production
+        description: ""
+        url: https://www.telerik.com/blogs/web-components-ready-production
+      - title: The State of the Componentised Web
+        description: ""
+        url: https://www.leggetter.co.uk/2014/08/06/state-componentised-web.html
+      - title: An Addendum to Why Web Components Aren't Ready for Production Yet
+        description: ""
+        url: https://www.tjvantoll.com/2014/07/18/an-addendum-to-why-web-components-arent-ready-for-production-yet/
+      - title: Why Web Components Aren't Ready for Production... Yet
+        description: ""
+        url: https://www.telerik.com/blogs/web-components-arent-ready-production-yet
+      - title: Component Interop With React And Custom Elements
+        description: ""
+        url: https://addyosmani.com/blog/component-interop-with-react-and-custom-elements/
+      - title: Accessibility of Web Components
+        description: ""
+        url: https://youtu.be/BgvDZZ8Ms8c
+      - title: "Componentize The Web: Back To The Browser!"
+        description: ""
+        url: https://youtu.be/GOPXVLxp9Nc
+      - title: "Google I/O 2014 - Polymer and the Web Components revolution"
+        description: ""
+        url: https://youtu.be/yRbOSdAe_JU
+      - title: "Google I/O 2014 - Polymer and Web Components change everything you know about Web development"
+        description: ""
+        url: https://youtu.be/8OJ7ih8EE7s
+      - title: "Google I/O 2014 - Unlock the next era of UI development with Polymer"
+        description: ""
+        url: https://youtu.be/HKrYfrAzqFA
+      - title: Making Polymer Elements Accessible
+        description: ""
+        url: https://youtu.be/_IBiXfxhF-A
+      - title: Building an Accessible Disclosure Button – using Web Components
+        description: ""
+        url: https://stevefaulkner.github.io/Articles/Building%20an%20Accessible%20Disclosure%20Button%20%E2%80%93%20using%20Web%20Components.html
+      - title: The Road to Web Components
+        description: ""
+        url: https://youtu.be/yLyyXHhSl8w
+      - title: The Web Components Revolution is Here
+        description: ""
+        url: https://youtu.be/3QLmAm9xtnU
+      - title: "Web Components: A chance to create the future"
+        description: ""
+        url: https://youtu.be/JUzjr1bIRUg
+      - title: Web Component Mashups at 3 a.m.
+        description: ""
+        url: https://youtu.be/75EuHl6CSTo
+      - title: Web Components Tools & Libraries
+        description: ""
+        url: https://youtu.be/iPmN4CvLGJc
+      - title: Web Components Can Do That?!
+        description: ""
+        url: https://addyosmani.com/fitc-wccdt/
+      - title: Web Components and you – dangers to avoid
+        description: ""
+        url: https://christianheilmann.com/2014/04/18/web-components-and-you-dangers-to-avoid/
+      - title: HTML as Custom Elements
+        description: ""
+        url: https://github.com/domenic/html-as-custom-elements
+      - title: The Web's Declarative, Composable Future
+        description: ""
+        url: https://addyosmani.com/blog/the-webs-declarative-composable-future/
+      - title: Using Polymer to Create Web Components
+        description: ""
+        url: https://code.tutsplus.com/tutorials/using-polymer-to-create-web-components--cms-20475
+      - title: The Shadow DOM Diaries
+        description: ""
+        url: https://gist.github.com/dglazkov/efd2deec54f65aa86f2e
+      - title: A Detailed Introduction To Custom Elements
+        description: ""
+        url: https://www.smashingmagazine.com/2014/03/introduction-to-custom-elements/
+    - title: "2013"
+      links:
+      - title: A future called Web Components
+        description: ""
+        url: https://speakerdeck.com/zenorocha/a-future-called-web-components
+      - title: Building Mobile Web Applications With Brick
+        description: ""
+        url: https://youtu.be/dW2ib0bkxGQ
+      - title: "Polymer: declarative, encapsulated, and reusable components for the web"
+        description: ""
+        url: https://youtu.be/DH1vTVkqCDQ
+      - title: "Web Components: Why you're already an expert"
+        description: ""
+        url: https://youtu.be/s1PTPZwzQA4
+      - title: "Yo Polymer: a new way of building web apps"
+        description: ""
+        url: https://youtu.be/booRxAJblwM
+      - title: Performance and Custom Elements
+        description: ""
+        url: https://www.stevesouders.com/blog/2013/11/26/performance-and-custom-elements/
+      - title: Web Components Revolution
+        description: ""
+        url: https://robdodson.github.io/webcomponents-revolution/
+      - title: A Guide to Web Components
+        description: ""
+        url: https://css-tricks.com/modular-future-web-components/
+      - title: "Return of Inspector Web: Web Components a Year Later"
+        description: ""
+        url: https://vimeo.com/78899868
+      - title: Working with Custom Elements
+        description: ""
+        url: https://web.dev/customelements/
+      - title: Creating Reusable Markup with The HTML Template Element
+        description: ""
+        url: https://blog.teamtreehouse.com/creating-reusable-markup-with-the-html-template-element
+      - title: Working with Shadow DOM
+        description: ""
+        url: https://blog.teamtreehouse.com/working-with-shadow-dom
+      - title: "Breaking Development: Web Components"
+        description: ""
+        url: https://www.lukew.com/ff/entry.asp?1752
+      - title: "Web Components: A Tectonic Shift for Web Development - Google I/O 2013"
+        description: ""
+        url: https://youtu.be/fqULJBBEVQE
+      - title: Shadow DOM 101
+        description: ""
+        url: https://web.dev/shadowdom/
+      - title: Shadow DOM 201
+        description: ""
+        url: https://web.dev/shadowdom-201/
+      - title: Shadow DOM 301
+        description: ""
+        url: https://web.dev/shadowdom-301/
+      - title: Visualizing shadow DOM concepts
+        description: ""
+        url: https://developer.chrome.com/blog/visualizing-shadow-dom-concepts/
+      - title: Web components and the future of web development
+        description: ""
+        url: https://youtu.be/pb6DsPNdoXk
+      - title: HTML's New Template Tag
+        description: ""
+        url: https://web.dev/webcomponents-template/
+    - title: "2012"
+      links:
+      - title: The Basics of the Shadow DOM
+        description: ""
+        url: https://www.sitepoint.com/the-basics-of-the-shadow-dom/
+      - title: Notes on Web Components + ARIA
+        description: ""
+        url: https://stevefaulkner.github.io/Articles/Notes%20on%20Web%20Components%20+%20ARIA.html
+      - title: "Google I/O 2012 - The Web Platform's Cutting Edge"
+        description: ""
+        url: https://youtu.be/2txPYQOWBtg
+      - title: Introduction to Web Components
+        description: ""
+        url: https://www.w3.org/TR/2012/WD-components-intro-20120522/
+    - title: "2011"
+      links:
+      - title: Web Components and Model Driven Views by Alex Russell
+        description: ""
+        url: https://fronteers.nl/congres/2011/sessions/web-components-and-model-driven-views-alex-russell
+      - title: What the Heck is Shadow DOM?
+        description: ""
+        url: https://glazkov.com/2011/01/14/what-the-heck-is-shadow-dom/

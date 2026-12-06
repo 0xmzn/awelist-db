@@ -1,0 +1,729 @@
+- title: General
+  links:
+  - title: Uno Platform Website
+    description: Supported platforms, features and product overview.
+    url: https://platform.uno/platforms/
+  - title: Uno Platform Documentation
+    description: Guides, tutorials and API reference.
+    url: https://platform.uno/docs/articles/intro.html
+  - title: Live Wizard
+    description: Browser-based wizard that configures a new project and generates the matching `dotnet new` command.
+    url: https://new.platform.uno/
+  - title: Get Started Guide
+    description: Environment setup for each OS, IDE and AI agent, leading into the first-app tutorials.
+    url: https://platform.uno/docs/articles/get-started.html
+- title: Community
+  links:
+  - title: Discord
+    description: Official chat server for questions, help and announcements.
+    url: https://platform.uno/discord
+  - title: GitHub Discussions
+    description: Q&A, ideas and show-and-tell forum on the main repository.
+    url: https://github.com/unoplatform/uno/discussions
+  - title: Stack Overflow
+    description: Q&A tag for framework and tooling questions.
+    url: https://stackoverflow.com/questions/tagged/uno-platform
+  - title: X (Twitter)
+    description: Official account for release news and community highlights.
+    url: https://x.com/UnoPlatform
+  - title: LinkedIn
+    description: Official company page with product and release updates.
+    url: https://www.linkedin.com/company/uno-platform/
+  - title: r/unoplatform
+    description: Official subreddit for news, tutorials and questions.
+    url: https://www.reddit.com/r/unoplatform/
+  - title: Uno Platform Newsletter
+    description: Email newsletter with release news, blog posts, tutorials and Uno Tech Bites videos.
+    url: https://platform.uno/newsletter-sign-up/
+- title: Repositories
+  links:
+  - title: Uno Platform
+    description: Main repository of Uno Platform, including the full API surface of UWP/WinUI, the best place to submit issues and contribute.
+    url: https://github.com/unoplatform/uno
+  - title: Uno Themes
+    description: Material and Cupertino theme library for Uno Platform apps. In addition, includes advanced controls based on Android/iOS developer guidelines.
+    url: https://github.com/unoplatform/Uno.Themes
+  - title: Uno Toolkit
+    description: Multiplatform-first UI component library to speed up application development. Also provides Material and Cupertino styles for the included components.
+    url: https://github.com/unoplatform/uno.toolkit.ui
+  - title: Uno Gallery
+    description: Controls and API gallery app. Includes live examples of most built-in controls and features along with easy to use code snippets.
+    url: https://github.com/unoplatform/Uno.Gallery
+  - title: Uno Samples
+    description: A growing collection of code samples and snippets.
+    url: https://github.com/unoplatform/Uno.Samples
+  - title: Uno Core
+    description: Provides a set of reusable utilities and helpers. Used by the main Uno Platform repository.
+    url: https://github.com/unoplatform/Uno.Core
+  - title: Uno UI Test
+    description: Xamarin.UITest-style UI testing, using Selenium for WebAssembly and Xamarin.UITest for Android and iOS.
+    url: https://github.com/unoplatform/Uno.UITest
+- title: Tools
+  subcategories:
+  - title: IDE and Design
+    links:
+    - title: Uno Platform Extension for Visual Studio
+      description: Project templates, Hot Reload and Hot Design tooling for Visual Studio 2022 and 2026.
+      url: https://marketplace.visualstudio.com/items?itemName=unoplatform.uno-platform-addin-2022
+    - title: Uno Platform Extension for Visual Studio Code
+      description: Adds a range of productivity boosters to Visual Studio Code, including XAML IntelliSense, Hot Reload, and mobile target debugging support.
+      url: https://marketplace.visualstudio.com/items?itemName=unoplatform.vscode
+    - title: Uno Platform for Figma
+      description: "Figma plugin that generates responsive XAML or C# Markup from high-fidelity designs."
+      url: https://www.figma.com/community/plugin/1045528009520465828/uno-platform-figma-to-c-or-xaml
+    - title: Uno Material Toolkit
+      description: Figma file to use with the Figma plugin.
+      url: https://www.figma.com/community/file/1110792522046146058/Uno-Platform-Material-Toolkit
+    - title: Uno Platform Studio
+      description: Productivity suite bundling Hot Reload, Hot Design, design-to-code, MCP servers and an AI agent, usable from any IDE or OS.
+      url: https://platform.uno/studio/
+    - title: Hot Design
+      description: Agentic visual designer that turns the running app into an editable design surface, from Visual Studio, VS Code or Rider.
+      url: https://platform.uno/hot-design/
+    - title: Hot Reload
+      description: "Applies XAML and C# changes to the running app on every target without rebuilding, free in the Community tier."
+      url: https://platform.uno/hot-reload/
+    - title: Uno Platform Plugin for JetBrains Rider
+      description: Rider plugin adding project templates, Hot Reload and Hot Design support.
+      url: https://plugins.jetbrains.com/plugin/24653-uno-platform
+    - title: DevToolsUno
+      description: In-app diagnostics for inspecting the live visual tree, bindings, resources, styles, events and memory.
+      url: https://github.com/wieslawsoltes/DevToolsUno
+    - title: XAML Styler
+      description: XAML formatter for Visual Studio, Rider and the command line, used to enforce markup style in the official repositories.
+      url: https://github.com/Xavalon/XamlStyler
+  - title: AI
+    links:
+    - title: Uno Platform MCP
+      description: Free remote MCP server that grounds AI agents in the current documentation and API references.
+      url: https://platform.uno/mcp/
+    - title: Uno App MCP
+      description: Local MCP server that lets AI agents inspect and drive a running app through its visual tree, properties, clicks, typing and screenshots.
+      url: "https://platform.uno/docs/articles/features/using-the-uno-mcps.html#app-mcp-local"
+    - title: Uno Platform Studio Agent Plugin
+      description: Agent plugin with an app-building agent, topic skills (MVUX, navigation, Toolkit, themes, testing) and Hot Reload hooks for Claude Code, GitHub Copilot and Codex.
+      url: https://github.com/unoplatform/studio
+    - title: Uno Platform Studio App
+      description: Browser-based AI app builder (Pro) that generates a project from a prompt, previews it live and exports it to your IDE.
+      url: https://studio.platform.uno/
+    - title: dotnet-agentic-engineering (dna)
+      description: "Agent directives, skills and tooling that detect a repo's stack (MVUX or MVVM, C# Markup, design system, SDK version) and install a matching skill set."
+      url: https://github.com/VincentH-Net/dotnet-agentic-engineering
+    - title: Uno Platform Skills
+      description: "Claude Code skills covering MVUX, navigation, Toolkit, Material theming, C# Markup, WebAssembly and WPF migration."
+      url: https://github.com/noknowscode/UnoPlatformSkills
+    - title: Uno DevServer CLI
+      description: Dev Server CLI that registers the MCPs with AI agents, diagnoses the environment and drives a running app from scripts or CI.
+      url: https://www.nuget.org/packages/Uno.DevServer
+  - title: Build and Deployment
+    links:
+    - title: Uno.Check
+      description: CLI that checks and installs the SDKs, workloads and tooling needed for each target platform.
+      url: https://github.com/unoplatform/uno.check
+    - title: Uno.Templates and Uno.Sdk
+      description: The `dotnet new` app and library templates plus the single-project MSBuild SDK they build on.
+      url: https://github.com/unoplatform/uno.templates
+    - title: Uno.Wasm.Bootstrap
+      description: MSBuild package that builds and hosts .NET code in the browser via WebAssembly, with AOT and PWA support.
+      url: https://github.com/unoplatform/Uno.Wasm.Bootstrap
+    - title: Uno.XamlMerge.Task
+      description: MSBuild task that merges a control library's resource dictionaries into a single file for faster resource lookup.
+      url: https://github.com/unoplatform/uno.xamlmerge.task
+    - title: DependencyPropertyGenerator
+      description: Source generator for dependency properties, routed events and weak events, with automatic Uno detection.
+      url: https://github.com/HavenDV/DependencyPropertyGenerator
+    - title: Velopack
+      description: Installer and auto-update framework for desktop apps, with an official Uno sample and setup guide.
+      url: https://github.com/velopack/velopack
+    - title: Uno.Resizetizer
+      description: Build-time generation of app icons, splash screens and scaled images from SVG or PNG sources.
+      url: https://github.com/unoplatform/uno.resizetizer
+  - title: Testing
+    links:
+    - title: Uno.UI.RuntimeTests.Engine
+      description: In-app MSTest runner for UI tests on devices, desktop and the browser, with NUnit reports and CI sharding.
+      url: https://github.com/unoplatform/uno.ui.runtimetests.engine
+- title: Libraries
+  subcategories:
+  - title: Toolkits
+    links:
+    - title: Uno Extensions
+      description: NuGet packages for navigation, DI, configuration, HTTP, localization and the MVUX reactive pattern.
+      url: https://github.com/unoplatform/uno.extensions
+    - title: Telerik UI for Uno
+      description: Community port of the open-source Telerik UI for UWP controls.
+      url: https://github.com/unoplatform/Uno.Telerik.UI-For-UWP
+    - title: MZikmund Toolkit
+      description: Reusable app services such as preferences storage and a ContentDialog coordinator, with a gallery sample app, by Martin Zikmund.
+      url: https://github.com/MartinZikmund/mzikmund-toolkit
+    - title: Windows Community Toolkit
+      description: Microsoft-backed collection of WinUI controls, helpers and extensions that ships builds for every target.
+      url: https://github.com/CommunityToolkit/Windows
+    - title: dt (搬运工)
+      description: Chinese-language framework for rapid line-of-business apps, with reusable client controls and backend microservices.
+      url: https://github.com/Daoting/dt
+    - title: Infragistics Ultimate UI for Uno Platform
+      description: Commercial (beta) charts, data grid, geographic maps, gauges and dashboard components, with a samples browser.
+      url: https://github.com/Infragistics/uno-samples
+    - title: Flowery.Uno
+      description: Over 100 DaisyUI-inspired themed controls, localized in 12 languages.
+      url: https://github.com/tobitege/Flowery.Uno
+    - title: CherylUI.Uno
+      description: Mobile-styled controls and styles ported from the CherylUI library.
+      url: https://github.com/kikipoulet/CherylUI.Uno
+    - title: Uno.Fonts
+      description: Font packages with Fluent and MDL2 icon fonts as drop-in Segoe replacements, plus Roboto, Open Sans and Inter.
+      url: https://github.com/unoplatform/uno.fonts
+  - title: Controls
+    links:
+    - title: Uno Monaco Editor
+      description: Monaco (VS Code) code editor control with language providers, diff view and two-way text binding for WebAssembly and desktop.
+      url: https://github.com/unoplatform/uno.monaco.editor
+    - title: Uno ColorCode
+      description: Syntax highlighting library that renders source code into a RichTextBlock or HTML.
+      url: https://github.com/unoplatform/Uno.ColorCode-Universal
+    - title: LiveCharts2
+      description: Interactive, animated charts, maps and gauges drawn with SkiaSharp.
+      url: https://github.com/Live-Charts/LiveCharts2
+    - title: ScottPlot
+      description: Interactive plotting library built for large scientific and high-density datasets.
+      url: https://github.com/ScottPlot/ScottPlot
+    - title: Mapsui
+      description: Map component with tile layers, vector data and touch interaction.
+      url: https://github.com/Mapsui/Mapsui
+    - title: WinUI.TableView
+      description: Lightweight, fast DataGrid control with Excel-like column filtering, sorting, editing and export.
+      url: https://github.com/w-ahmad/WinUI.TableView
+    - title: WinUI.Dock
+      description: Visual Studio-style docking controls, with limited floating-window support.
+      url: https://github.com/qian-o/WinUI.Dock
+    - title: UnoDock
+      description: IDE-style docking with documents, tool windows, auto-hide, floating windows and themes.
+      url: https://github.com/wieslawsoltes/UnoDock
+    - title: RibbonSpace
+      description: Office-style ribbon with adaptive layouts, contextual tabs, backstage, Quick Access Toolbar and KeyTips.
+      url: https://github.com/wieslawsoltes/RibbonSpace
+    - title: UnoEdit
+      description: Code editor control with syntax highlighting, ported from AvalonEdit.
+      url: https://github.com/lextudio/UnoEdit
+    - title: ScreenKeyboard
+      description: Themable on-screen keyboard with glide typing, gestures, emoji and 90+ layouts.
+      url: https://github.com/wieslawsoltes/ScreenKeyboardControl
+    - title: UnoKeyboard
+      description: On-screen virtual keyboard for touch-screen desktop, Windows and WebAssembly apps.
+      url: https://github.com/mcNets/UnoKeyboard
+    - title: Broadside
+      description: Fully managed PDF library for reading, writing, editing and rendering, with an embeddable viewer.
+      url: https://github.com/michaelstonis/Broadside
+    - title: CSharpMath
+      description: LaTeX math typesetting and rendering, ported from iosMath.
+      url: https://github.com/verybadcat/CSharpMath
+    - title: Pysar
+      description: Report engine for paginated documents with an in-app report view, PDF export, printing and sharing.
+      url: https://github.com/MriyaLab/Pysar
+    - title: FluentIcons
+      description: Fluent UI System Icons as icon controls, icon sources and markup extensions.
+      url: https://github.com/davidxuang/FluentIcons
+    - title: DesktopFlyouts
+      description: Desktop flyouts shown from tray icons or programmatically, including on Linux with X11.
+      url: https://github.com/0x5bfa/DesktopFlyouts
+  - title: Graphics
+    links:
+    - title: SkiaSharp
+      description: Cross-platform 2D graphics API based on Google's Skia, with XAML canvas views.
+      url: https://github.com/mono/SkiaSharp
+    - title: Svg.Skia
+      description: SVG rendering library with animated SVG controls and inline SVG authoring in XAML.
+      url: https://github.com/wieslawsoltes/Svg.Skia
+    - title: ProGPU
+      description: WebGPU-based rendering, composition, vector and text engine with an embeddable host control.
+      url: https://github.com/wieslawsoltes/ProGPU
+    - title: Zenith.NET
+      description: GPU graphics and compute abstraction over DirectX 12, Metal and Vulkan, with a rendering view control.
+      url: https://github.com/qian-o/Zenith.NET
+    - title: Ab4d.SharpEngine
+      description: Commercial cross-platform 3D rendering engine built on Vulkan, free for non-commercial open-source projects.
+      url: https://www.ab4d.com/SharpEngine.aspx
+    - title: SKCanvasElement
+      description: Hardware-accelerated SkiaSharp drawing hosted directly in the XAML visual tree.
+      url: https://platform.uno/docs/articles/controls/SKCanvasElement.html
+    - title: GLCanvasElement
+      description: OpenGL rendering through Silk.NET inside the XAML visual tree, with WebGL on WebAssembly.
+      url: https://platform.uno/docs/articles/controls/GLCanvasElement.html
+    - title: Lottie Animations
+      description: Built-in Lottie playback through AnimatedVisualPlayer, rendered with Skottie or a managed engine.
+      url: https://platform.uno/docs/articles/features/Lottie.html
+  - title: Media
+    links:
+    - title: VisioForge Media Framework
+      description: Commercial SDKs for video capture, playback, editing and streaming, including a cross-platform video view control.
+      url: https://www.visioforge.com/
+    - title: LibVLCSharp
+      description: VLC-based media playback bindings with a MediaPlayerElement control for Windows, Android and iOS.
+      url: https://github.com/videolan/libvlcsharp
+  - title: MVVM
+    links:
+    - title: MVx.Observable
+      description: A (mostly) unopinionated, light-weight alternative to ReactiveUI provided as a library _not a framework_.
+      url: https://www.nuget.org/packages/MVx.Observable/
+    - title: Prism
+      description: Framework for building loosely coupled, modular, maintainable, and testable XAML applications.
+      url: https://prismlibrary.com/
+    - title: Microsoft MVVM Toolkit
+      description: Modern, fast, and modular MVVM library.
+      url: https://learn.microsoft.com/dotnet/communitytoolkit/mvvm/
+    - title: Microsoft.UI.Reactor for Uno
+      description: "Experimental port of Microsoft's React-style framework for building UI from C# components and hooks without XAML."
+      url: https://github.com/unoplatform/Uno.microsoft-ui-reactor
+    - title: XAML Behaviors for Uno
+      description: Port of XAML Behaviors with triggers, actions and InvokeCommandAction for non-Windows targets.
+      url: https://github.com/unoplatform/Uno.XamlBehaviors
+    - title: ReactiveUI.Uno
+      description: ReactiveUI integration with view bases, activation, routing, bindings and schedulers.
+      url: https://github.com/reactiveui/ReactiveUI.Uno
+    - title: R3
+      description: Modern reimplementation of Reactive Extensions, with an extension package for dispatcher-timer and rendering-frame providers.
+      url: https://github.com/Cysharp/R3
+    - title: Singulink UI Toolkit
+      description: Strongly typed, deep-linkable MVVM navigation plus a task runner, XAML helpers and trimmed Fluent icon packs.
+      url: https://github.com/Singulink/Singulink.UI
+    - title: Chinook.DynamicMvvm
+      description: Declarative and extensible ViewModels, properties and commands, by nventive.
+      url: https://github.com/nventive/Chinook.DynamicMvvm
+    - title: Chinook.Navigation
+      description: ViewModel-first stack, sections and modal navigation, by nventive.
+      url: https://github.com/nventive/Chinook.Navigation
+    - title: Shiny Mediator
+      description: Mediator pattern library with app middleware for caching, offline, resilience and main-thread dispatch.
+      url: https://github.com/shinyorg/mediator
+  - title: Dependency Injection
+    links:
+    - title: Pure.DI
+      description: Generates dependency injection object graphs at compile time without requiring a runtime container by [Nikolay Pianikov](https://github.com/NikolayPianikov).
+      url: https://github.com/DevTeam/Pure.DI
+  - title: Integrations
+    links:
+    - title: Uno.AdMob
+      description: Google AdMob banner, interstitial, rewarded and app open ads with UMP consent on Android and iOS.
+      url: https://github.com/MartinZikmund/Uno.AdMob
+    - title: Uno.RevenueCat
+      description: RevenueCat in-app purchases and subscriptions for Android and iOS.
+      url: https://github.com/MartinZikmund/Uno.RevenueCat
+    - title: Uno.SQLitePCLRaw.Wasm
+      description: SQLitePCLRaw provider that brings SQLite, sqlite-net and EF Core to WebAssembly apps.
+      url: https://github.com/unoplatform/Uno.SQLitePCLRaw.Wasm
+    - title: Shiny
+      description: Device and background services such as jobs, Bluetooth LE, push notifications, geofencing and GPS.
+      url: https://github.com/shinyorg/shiny
+    - title: 32feet.NET
+      description: Bluetooth Classic, Bluetooth LE and NFC library with an API modeled on Web Bluetooth.
+      url: https://github.com/inthehand/32feet
+    - title: Datasync Community Toolkit
+      description: Offline-capable data synchronization between client apps and an ASP.NET Core backend.
+      url: https://github.com/CommunityToolkit/Datasync
+  - title: Compatibility
+    links:
+    - title: SignalR
+      description: "[Cross-Platform Real-Time Communication with Uno & SignalR](https://ian.bebbs.co.uk/posts/UnoChat) - Integration example for the SignalR framework."
+      url: https://learn.microsoft.com/aspnet/core/signalr/introduction
+    - title: Elmish.Uno
+      description: "Half-Elmish framework for apps written in F#."
+      url: https://github.com/xperiandri/Elmish.Uno
+    - title: "C# Markup"
+      description: "Fluent C# API for declaring UI, including bindings, styles and resources, as an alternative to XAML."
+      url: https://platform.uno/docs/articles/external/uno.extensions/doc/Learn/Markup/Overview.html
+    - title: .NET MAUI Embedding
+      description: Hosts .NET MAUI controls, including third-party vendor suites, inside apps on iOS, Android, macOS and Windows.
+      url: https://platform.uno/docs/articles/external/uno.extensions/doc/Learn/Maui/MauiOverview.html
+    - title: "C# Markup 2"
+      description: "Concise, declarative C# UI markup with Uno Toolkit, Navigation and MVUX support and `dotnet new` templates."
+      url: https://github.com/VincentH-Net/CSharpForMarkup
+    - title: Majorsilence.Forms
+      description: Cross-platform Windows Forms API that runs WinForms-style apps on desktop, mobile and WebAssembly.
+      url: https://github.com/majorsilence/Majorsilence.Forms
+- title: Samples
+  links:
+  - title: Wayfarer
+    description: Travel journal sample showcasing LinedFlowLayout, RichEditBox, Composition animations, multi-window and tvOS support.
+    url: https://github.com/MartinZikmund/Wayfarer
+  - title: Fun with SkiaSharp
+    description: Nineteen SkiaSharp visual demos and minigames from the SkiaSharp 4 launch event, with a live WebAssembly gallery.
+    url: https://github.com/MartinZikmund/fun-with-skiasharp
+  - title: Uno App Template
+    description: Opinionated app template with MVVM, DI, navigation, localization, versioning and multi-store release pipelines.
+    url: https://github.com/MartinZikmund/uno-app-template
+  - title: Uno Chefs
+    description: Official recipe reference app demonstrating MVUX, navigation, Material theming and Toolkit controls.
+    url: https://github.com/unoplatform/uno.chefs
+  - title: League of Legends Client
+    description: Recreation of the League of Legends client UI showing custom controls and a modular architecture for large XAML apps.
+    url: https://github.com/JamesnetGroup/leagueoflegends-uno
+  - title: nventive Uno Application Template
+    description: Production-grade dotnet new mobile app template with MVVM, dependency injection, logging and built-in diagnostic tools.
+    url: https://github.com/nventive/UnoApplicationTemplate
+  - title: DevTKSS Uno Sample Apps
+    description: Bilingual German and English sample apps and step-by-step tutorials covering MVUX, navigation and other Uno.Extensions features.
+    url: https://github.com/DevTKSS/DevTKSS.Uno.SampleApps
+- title: Live apps
+  links:
+  - title: Uno Playground
+    description: "Experiment with C# and XAML right from the browser."
+    url: https://playground.platform.uno
+  - title: Uno Calculator
+    description: WebAssembly port of the Windows Calculator app.
+    url: https://calculator.platform.uno/
+  - title: NuGet.info
+    description: Modernized version of NuGet Package Explorer application.
+    url: https://nuget.info/
+  - title: Windows Community Toolkit Gallery
+    description: Live gallery of Windows Community Toolkit controls and helpers, including experimental Labs components.
+    url: https://toolkitlabs.dev/
+  - title: Unexpected APIs in Uno Platform
+    description: Demo app including various UI and non-UI APIs that you can use in Uno Platform.
+    url: https://unexpectedapis.uno/
+  - title: Uno Gallery
+    description: Browser version of the control and theme gallery with live samples and code snippets.
+    url: https://gallery.platform.uno/
+  - title: Uno Space
+    description: Seventeen local-first desktop-class apps, from a word processor and spreadsheet to PDF, CAD and Git tools, running in the browser.
+    url: https://wieslawsoltes.github.io/UnoSpace/
+  - title: Fluent Stopwatch
+    description: Stopwatch with multiple timers, laps and history, by Martin Zikmund.
+    url: https://fluentstopwatch.uno/
+  - title: XAML-MAN
+    description: Arcade-accurate Pac-Man clone rendered entirely in XAML, by Martin Zikmund.
+    url: https://martinzikmund.github.io/XamlMan/
+  - title: UnoDOOM
+    description: Playable cross-platform DOOM port based on ManagedDoom, with a bundled Freedoom WAD, by Martin Zikmund.
+    url: https://happy-tree-0e73b8e10.3.azurestaticapps.net/
+  - title: Roslyn Quoter
+    description: "Shows the Roslyn SyntaxFactory API calls that construct any given C# program."
+    url: https://roslynquoter-wasm.platform.uno/
+  - title: SQLite + Entity Framework Core in WebAssembly
+    description: "In-browser C# editor that compiles code with Roslyn and runs Entity Framework Core against SQLite."
+    url: https://sqliteefcore-wasm.platform.uno/
+- title: Open-source apps
+  links:
+  - title: UADO
+    description: Azure DevOps backlog viewer.
+    url: https://github.com/unoplatform/uado
+  - title: Uno Playground
+    description: Source code of the in-browser playground, with UI samples.
+    url: https://github.com/unoplatform/Uno.Playground
+  - title: Uno Calculator
+    description: "Port of the open-source Windows Calculator to C# for iOS, macOS, Android, WebAssembly and Linux."
+    url: https://github.com/unoplatform/calculator
+  - title: NuGet Package Explorer
+    description: Source code of the Uno Platform version of NuGet Package Explorer.
+    url: https://github.com/NuGetPackageExplorer/NuGetPackageExplorer/tree/main/Uno
+  - title: Ch9
+    description: Channel 9 browser app.
+    url: https://github.com/unoplatform/Uno.Ch9
+  - title: CODuo
+    description: Visualizing the environmental impact of current and forecast energy generation in the UK. Designed for use on both single and dual-screen devices.
+    url: https://github.com/ibebbs/CODuo
+  - title: Eppie
+    description: Encrypted peer-to-peer email client that also works with regular IMAP/SMTP accounts.
+    url: https://github.com/Eppie-io/Eppie-App
+  - title: Daily Plants
+    description: Private checklist for Dr. Greger's Daily Dozen and Twenty-One Tweaks, with streaks, statistics and 21 languages.
+    url: https://github.com/MartinZikmund/daily-plants
+  - title: Fluent Stopwatch
+    description: Stopwatch with multiple timers, laps and history, also usable in the browser.
+    url: https://github.com/MartinZikmund/stopwatch
+  - title: MZikmund.dev
+    description: Personal website and blog platform with an ASP.NET Core backend and a cross-platform reader and admin app.
+    url: https://github.com/MartinZikmund/mzikmund
+  - title: Uno Cockpit
+    description: WebAssembly dashboard for in-car browsers with a trip HUD, gamepad arcade game, photo booth and sensor lab.
+    url: https://github.com/MartinZikmund/UnoCockpit
+  - title: Sefirah
+    description: Phone Link alternative that syncs clipboard, notifications, files and media between Android and the desktop.
+    url: https://github.com/shrimqy/Sefirah
+  - title: 2fast
+    description: Two-factor TOTP authenticator for Windows, Android, iOS, Linux and macOS.
+    url: https://github.com/2fast-team/2fast
+  - title: SecureFolderFS
+    description: File encryption app that protects folders as vaults with on-the-fly encryption.
+    url: https://github.com/securefolderfs-community/SecureFolderFS
+  - title: Strix Music
+    description: Alpha-stage music player and SDK that merges multiple music sources into a single reskinnable library.
+    url: https://github.com/Arlodotexe/strix-music
+  - title: Azure Key Vault Explorer
+    description: Desktop app for finding, filtering and reading secrets, keys and certificates across Azure Key Vaults.
+    url: https://github.com/cricketthomas/AzureKeyVaultExplorer
+  - title: asERP
+    description: Self-hosted retail ERP toolkit with a REST API and cross-platform desktop, web and mobile clients.
+    url: https://github.com/andrich-software/asERP
+  - title: Emerald
+    description: Minecraft launcher for Windows, macOS and Linux with multi-instance profiles.
+    url: https://github.com/RiversideValley/Emerald
+  - title: StoryCAD
+    description: Free outlining tool that helps fiction writers plan characters, plots and settings.
+    url: https://github.com/storybuilder-org/StoryCAD
+  - title: Scrubbler 2
+    description: Plugin-based manual scrobbler for listens that a player or service failed to submit.
+    url: https://github.com/Scrubbler-Dev/Scrubbler-2
+  - title: Sentry Desktop Crash Reporter
+    description: Sentry's cross-platform crash reporter that asks users for feedback and consent before submitting a report.
+    url: https://github.com/getsentry/sentry-desktop-crash-reporter
+  - title: Celbridge
+    description: Workbench for building HTML-based tools for game dev teams, with Python scripting and spreadsheet support.
+    url: https://github.com/celbridge-org/celbridge
+  - title: SubZero Framework Edition
+    description: Fan control and thermal telemetry app for Framework laptops on Windows and Linux.
+    url: https://github.com/TekuSP/SubZeroFramework
+  - title: DotUninstall
+    description: Graphical front end for the dotnet-core-uninstall tool that removes old .NET SDKs and runtimes on Windows and macOS.
+    url: https://github.com/lextudio/DotUninstall
+  - title: Matroska Batch Flow
+    description: Batch editor for Matroska (MKV) container and track properties across many files.
+    url: https://github.com/TimGels/Matroska-Batch-Flow
+  - title: Recurrents
+    description: Subscription tracker with payment reminders and spending overview.
+    url: https://github.com/morning4coffe-dev/recurrents
+  - title: Pāli Practice
+    description: Flashcard app that uses spaced repetition to drill Pāli noun declensions and verb conjugations.
+    url: https://github.com/DhammaBytes/PaliPractice
+  - title: Elapsed
+    description: Desktop and mobile client for Hack Club's Lapse timelapse programme, with a companion CLI.
+    url: https://github.com/hackclub/elapsed
+  - title: PixlPunkt
+    description: Pixel art editor with animation and a plugin SDK, with builds for Windows, macOS and Linux.
+    url: https://github.com/ChadRoesler/PixlPunkt
+  - title: HouzLinc
+    description: Local-network configuration app for Insteon home automation devices and scenes.
+    url: https://github.com/Lakeside-Apps/HouzLinc
+  - title: RoMi
+    description: Calculator for the SysEx MIDI messages that remote-control Roland keyboards and synthesizers.
+    url: https://github.com/DrHardReset/RoMi
+  - title: Daily Reflection
+    description: Reader for the A.A. Daily Reflections, migrated in place from Xamarin.Forms and live on Google Play and the App Store.
+    url: https://github.com/kazo0/DailyReflection
+  - title: TextSpace
+    description: Local-first word processor with paginated editing, a ribbon and DOCX/PDF export, running on desktop and in the browser.
+    url: https://github.com/wieslawsoltes/TextSpace
+  - title: Salmon Egg
+    description: Desktop client for AI agents over the Agent Client Protocol, with session history, tool-call review and terminal workflows.
+    url: https://github.com/salmonloop/salmon-egg
+- title: Games
+  links:
+  - title: XAML-MAN
+    description: Faithful Pac-Man clone with arcade-accurate ghost AI, drawn entirely with XAML shapes and playable in the browser.
+    url: https://github.com/MartinZikmund/XamlMan
+  - title: UnoDOOM
+    description: DOOM port built on ManagedDoom with touch, keyboard and gamepad controls, playable in the browser.
+    url: https://github.com/MartinZikmund/UnoDoom
+  - title: Astro Odyssey
+    description: Browser space shooter where you destroy meteors and enemies and battle level bosses.
+    url: https://github.com/asadullah-refat-89/astro-odyssey-uno-platform
+- title: Case Studies
+  links:
+  - title: Case Studies
+    description: Official success stories from companies such as Toyota, Kahua, Air Canada, TradeZero and Microsoft.
+    url: https://platform.uno/case-studies/
+  - title: Toyota Migrates Mobile App to Uno Platform
+    description: How Toyota moved its North American plant line-of-business apps off Xamarin.Forms.
+    url: https://platform.uno/blog/toyota-migrates-mobile-app-to-uno-platform/
+  - title: "Windows Community Toolkit - How Microsoft Uses Uno Platform to Ship Fast"
+    description: Guest post by Michael Hawker on how the Windows Community Toolkit ships WinUI 2, WinUI 3 and WebAssembly from one codebase.
+    url: https://platform.uno/blog/windows-community-toolkit-how-microsoft-uses-uno-platform-to-ship-fast/
+  - title: Sentry Chooses Uno Platform
+    description: How Sentry built its open-source desktop crash reporter for Windows, macOS and Linux.
+    url: https://platform.uno/blog/sentry-chooses-uno-platform-a-success-story/
+- title: Blogs
+  links:
+  - title: Official Uno Platform blog
+    description: Lists latest release notes, tutorials, and articles by Uno Platform maintainers as well as external contributors.
+    url: https://platform.uno/blog/
+  - title: Jerome Laban's blog
+    description: Blog of the CTO of Uno Platform.
+    url: https://jaylee.org/
+  - title: Martin Zikmund blog
+    description: Posts on WebAssembly, device APIs, sample apps and fun projects like DOOM, by Martin Zikmund.
+    url: https://mzikmund.dev/blog/categories/uno-platform
+  - title: Nick's .NET Travels
+    description: Uno Platform blog posts by Nick Randolph.
+    url: https://nicksnettravels.builttoroam.com/tag/uno/
+  - title: "IObservable\\<Opinion\\>"
+    description: Uno Platform blog posts by Ian Bebbington.
+    url: https://ian.bebbs.co.uk/tags/uno-platform
+  - title: InfoQ Uno Platform News
+    description: Independent release-by-release news coverage, mostly by Almir Vuk and Edin Kapić.
+    url: https://www.infoq.com/uno-platform/
+  - title: Steve Bilogan's Blog
+    description: Toolkit Tuesdays, Uno Tidbits and AI agent posts by Uno Toolkit maintainer Steve Bilogan.
+    url: https://kazo0.dev/
+  - title: lindexi's Blog (ZH)
+    description: Chinese posts on WPF migration, Linux desktop quirks (UOS, Kylin, X11) and framework internals by lindexi.
+    url: https://www.cnblogs.com/lindexi/tag/UNO/
+- title: Articles
+  links:
+  - title: WPF and Legacy App Migration Guides
+    description: Official article series on migrating WPF and Xamarin.Forms apps, covering scoping, XAML mapping, triggers, resources, testing and incremental adoption.
+    url: https://platform.uno/blog/article_tags/migration/
+  - title: How Uno Platform Uses .NET, MCP, and AI to Build High Quality Apps
+    description: Tour of the docs and app MCP servers, agent skills and Studio, by Sam Basu on the .NET Blog.
+    url: https://devblogs.microsoft.com/dotnet/how-uno-platform-uses-dotnet-mcp-ai-to-build-high-quality-apps/
+- title: Courses and Tutorials
+  links:
+  - title: Counter App Tutorial
+    description: "Step-by-step first app in XAML or C# Markup with MVVM or MVUX, plus a Hot Design variant."
+    url: https://platform.uno/docs/articles/getting-started/counterapp/get-started-counter.html
+  - title: SimpleCalc Workshop
+    description: "Hands-on workshop building a calculator with XAML or C# Markup, MVVM or MVUX and runtime theme switching."
+    url: https://platform.uno/docs/articles/external/workshops/simple-calc/README.html
+  - title: TubePlayer Workshop
+    description: "Multi-module workshop building a YouTube search and playback app with C# Markup, MVUX, navigation and optional Figma import."
+    url: https://platform.uno/docs/articles/external/workshops/tube-player/README.html
+  - title: Uno Platform From Start to Finish
+    description: Paid 66-lesson video course covering setup, MVUX, Uno Toolkit, Hot Design, Figma to code and MCPs. By Tim Corey.
+    url: https://www.devforge.com/courses/uno-from-start-to-finish/
+- title: Live coding
+  links:
+  - title: Jerome Laban's Twitch
+    description: Weekly Uno Platform live coding sessions (Tuesdays).
+    url: https://www.twitch.tv/jeromelaban
+  - title: Martin Zikmund's Twitch
+    description: Mostly Uno Platform-themed live coding sessions.
+    url: https://www.twitch.tv/martinzikmund
+  - title: Martin Zikmund's Live Coding Archive
+    description: Recorded streams porting WinUI APIs into the framework, plus walkthroughs on contributing to it.
+    url: https://www.youtube.com/playlist?list=PLC0wF4Qw6SDNu61eMpdGCw-c5RR2Tk2R6
+  - title: Uno Platform Live Coding Archive
+    description: Recordings of CTO Jérôme Laban's weekly streams debugging and building the framework.
+    url: https://www.youtube.com/playlist?list=PLl_OlDcUya9pRqt9A0vpyi89Vl-uq3nSb
+- title: Talks
+  links:
+  - title: Introduction to open source Uno Platform
+    description: Introductory talk by Jérôme Laban about Uno Platform and what it offers.
+    url: https://youtu.be/vRzTr8XYau0
+  - title: "Uno Platform - Your Apps Everywhere"
+    description: Overview of the Uno Platform ecosystem by Martin Zikmund at NDC Porto 2022.
+    url: https://youtu.be/dX69x-D6COI
+  - title: Building Multi-Platform Applications with the Uno Platform
+    description: "Introduction to creating apps for multiple platforms and form factors, all while reusing your existing XAML and C# skills by Nick Randolph."
+    url: https://youtu.be/0zvzfCGO0gI
+  - title: "Разработка кросс-платформенных приложений с Uno Platform и Elmish-подходом на F# (RU)"
+    description: Introduction to Uno, Blend and Elmish.
+    url: https://www.youtube.com/watch?v=ApNGATu9RSo
+  - title: "Uno Platform - Your Apps Everywhere (NDC London 2023)"
+    description: Overview of the ecosystem by Martin Zikmund at NDC London 2023.
+    url: https://www.youtube.com/watch?v=BTgp9VyZSs8
+  - title: How We Build an Open-Source Cross-Platform Framework in .NET
+    description: Engineering behind the framework, from source generators and the custom MSBuild SDK to CI and C++ porting, by Martin Zikmund at Monkey Conf 2024.
+    url: https://www.youtube.com/watch?v=ns9EiKLlxsQ
+  - title: UnoConf
+    description: Recordings from the 2019 to 2021 developer conferences, including Miguel de Icaza's keynote and sessions on Extensions, styling, testing and WPF migration.
+    url: https://www.youtube.com/playlist?list=PLl_OlDcUya9rp-ZbLkFHWtp2-9V-xGYFu
+  - title: Announcing Uno Platform Studio and Hot Design
+    description: Launch of Studio and the Hot Design runtime visual designer, by Jérôme Laban and Nick Randolph at .NET Conf 2024.
+    url: https://www.youtube.com/watch?v=sJPyieyt1Rc
+  - title: Uno Platform. Now with AI
+    description: Generating full-stack apps with AI on top of Hot Design, by Jérôme Laban at .NET Conf 2025.
+    url: https://www.youtube.com/watch?v=g4A_3ZCwwWg
+  - title: Best Practices for Cross-Platform .NET 8 Applications
+    description: Bootstrapping a well-architected app with Extensions for navigation and localization and the MVUX reactive pattern, at .NET Conf 2023.
+    url: https://www.youtube.com/watch?v=yVYhZsu7gso
+  - title: Build Modern .NET Apps with Uno Platform, AI, and Visual Tools
+    description: Hot Design, AI agents grounded by the docs and app MCP servers, and SkiaSharp rendering, by Sam Basu at Microsoft Build 2026.
+    url: https://www.youtube.com/watch?v=t_cKjNtB2aU
+  - title: Write Uno Time, Run Everywhere with the Uno Platform
+    description: Getting started from machine setup to a contacts app backed by an existing REST API, by Joseph Guadagno at NDC London 2025.
+    url: https://www.youtube.com/watch?v=vyR38vxo4ug
+  - title: Let's Build a .NET YouTube Player! For Which Platform? All of Them!
+    description: Building a YouTube player from its original Figma designs with Toolkit and Material, by Steve Bilogan at Copenhagen Developers Festival 2024.
+    url: https://www.youtube.com/watch?v=Vfzdr0TRYCs
+  - title: Figma Meets .NET Developers
+    description: Smoothing the designer-developer handoff by exporting Figma designs straight into the app, by Nick Randolph at NDC Sydney 2024.
+    url: https://www.youtube.com/watch?v=lxo5TTK1Bfw
+  - title: .NET Apps Everywhere
+    description: Under-the-hood tour of how a single codebase renders on every platform, by Steve Bilogan at JetBrains .NET Days Online 2025.
+    url: https://www.youtube.com/watch?v=inD_3SD0G80
+  - title: Build Beautiful .NET Apps Faster with Uno Platform
+    description: "Building cross-platform apps in C# with full UI control, device APIs, Hot Reload and Figma integration, by Martin Zikmund at the BASTA! conference."
+    url: https://www.youtube.com/watch?v=u8Fkb7pjqwQ
+  - title: Design, Build and Publish Cross-Platform .NET Applications with Uno Platform
+    description: Workshop from project creation to publishing, covering the Figma plugin, Hot Reload and Hot Design, by Nick Randolph at Indy .NET Consortium 2025.
+    url: https://www.youtube.com/watch?v=gUubBX9xhdA
+  - title: Migrating WPF Apps to Web
+    description: Architecture and implementation considerations for moving WPF apps to the web, by Daren May at UnoConf 2021.
+    url: https://www.youtube.com/watch?v=doomI2bEBno
+  - title: Martin Zikmund's Talks
+    description: Recordings of Martin Zikmund's Uno talks at NDC, Visual Studio Toolbox, .NET Oxford and other events.
+    url: https://www.youtube.com/playlist?list=PLC0wF4Qw6SDMCHrbo9PlNC4OrJ_rV5i1U
+  - title: Building Linux Desktop Apps with .NET and Uno Platform
+    description: James Montemagno and Jérôme Laban build, debug and deploy Linux desktop apps from VS Code on Ubuntu.
+    url: https://www.youtube.com/watch?v=OxyJYF2HgBM
+  - title: "Uno Platform - Now With AI! (Visual Studio Toolbox)"
+    description: Sam Basu and Jérôme Laban demo MCP-driven development, Hot Design and the Hot Design agent on Visual Studio Toolbox.
+    url: https://www.youtube.com/watch?v=xGJ0U_E9LC8
+- title: Videos
+  links:
+  - title: Uno Platform's YouTube
+    description: Official YouTube channel of Uno Platform, includes new release highlights, live sessions, and tutorials.
+    url: https://www.youtube.com/@unoplatform
+  - title: Uno Tech Bites
+    description: Uno Platform development learnings in bite-sized lessons.
+    url: https://www.youtube.com/playlist?list=PLl_OlDcUya9rP_fDcFrHWV3DuP7KhQKRA
+  - title: Martin Zikmund's YouTube
+    description: Various Uno Platform-related videos and tutorials.
+    url: https://www.youtube.com/@mzikmund
+  - title: Definitive Guide to Uno Platform Contributions
+    description: Two-hour walkthrough of setting up, building, debugging and contributing to the framework repository by Martin Zikmund.
+    url: https://www.youtube.com/watch?v=GIboa7CZXaw
+  - title: Get Started with AI-Assisted Development
+    description: Official series on agent-driven development with Claude Code, Copilot CLI, Codex, Cursor, Antigravity, MCPs and Studio.
+    url: https://www.youtube.com/playlist?list=PLl_OlDcUya9rizyD8smQFO45G1Q-meutb
+  - title: "Intro to Uno Platform - Full Cross-Platform C# Development"
+    description: In-depth introduction to building and deploying a single-project cross-platform app, by Tim Corey.
+    url: https://www.youtube.com/watch?v=Cm2FRfiAzSU
+  - title: Uno Platform Webinars
+    description: Release webinars, product launch streams and AMA sessions from the core team.
+    url: https://www.youtube.com/playlist?list=PLl_OlDcUya9qeKZEF3HCFdqXuys0-RwIp
+  - title: VectoArt's Uno Platform Tutorials
+    description: Community tutorials on Figma-to-XAML apps, animations and the Hot Design agent, by VectoArt.
+    url: https://www.youtube.com/playlist?list=PLqT49gV-eqe6t-sdQpW0BaJIpo8Zxuiwz
+- title: Podcasts
+  links:
+  - title: "The Modern .NET Show: One UI to Rule Them All"
+    description: Martin Zikmund on WinUI everywhere, Linux support and designer-developer tooling, with Jamie Taylor in 2024.
+    url: https://dotnetcore.show/season-6/s06e18-uno-platform-one-ui-to-rule-them-all-with-martin-zikmund/
+  - title: ".NET Rocks! 1984: Uno and .NET 10 with Sam Basu and Jérôme Laban"
+    description: Jérôme Laban and Sam Basu on .NET 10, the MAUI collaboration, WebAssembly and MCP-based AI tooling.
+    url: https://www.dotnetrocks.com/details/1984
+  - title: ".NET Rocks! 1938: Uno Hot Design with Francois Tanguay and Sasha Krsmanovic"
+    description: Co-founders Francois Tanguay and Sasha Krsmanovic on Hot Design and how the framework has evolved.
+    url: https://www.dotnetrocks.com/details/1938
+  - title: ".NET Rocks! 1882: Uno Platform Update with Nick Randolph"
+    description: Nick Randolph on the Figma plugin, design-to-code workflow and CI integration.
+    url: https://www.dotnetrocks.com/details/1882
+  - title: ".NET Rocks! 1552: Open Sourcing Uno with Francois Tanguay and Jérôme Laban"
+    description: Francois Tanguay and Jérôme Laban on open-sourcing the UWP-based framework in 2018.
+    url: https://www.dotnetrocks.com/details/1552
+  - title: "Hanselminutes 820: Multi-Platform Apps with Uno Platform's Jérôme Laban"
+    description: Jérôme Laban on the importance and flexibility of write-once-run-everywhere, with Scott Hanselman.
+    url: https://hanselminutes.com/820/multi-platform-apps-with-uno-platforms-jrme-laban
+  - title: "Software Engineering Radio 508: Jérôme Laban on Cross-Platform UI"
+    description: Jérôme Laban on native fidelity versus consistent design, rendering approaches and platform differences in cross-platform UI.
+    url: https://se-radio.net/2022/04/episode-508-jerome-laban-on-cross-platform-ui/
+  - title: "The Unhandled Exception Podcast 74: The Uno Platform and Hot Design with Jérôme Laban"
+    description: Jérôme Laban on the framework and its Hot Design visual designer, with Dan Clarke.
+    url: https://unhandledexceptionpodcast.com/posts/0074-unoplatformandhotdesign/
+  - title: "Betatalks the Podcast 92: The Uno Platform: Unlocking Cross-Platform Potential with Martin Zikmund"
+    description: Martin Zikmund on cross-platform development, contributing to the framework and how it compares with alternatives.
+    url: https://www.buzzsprout.com/1622272/episodes/15826598-92-the-uno-platform-unlocking-cross-platform-potential-with-martin-zikmund
+  - title: "Blue Blazes S04E01: Uno Platform featuring Sam Basu"
+    description: Sam Basu on native and Skia rendering paths and how the framework compares with MAUI, React Native and Flutter, with Jonathan Tower.
+    url: https://www.youtube.com/watch?v=rqm_54Y8h8U
+- title: Books
+  links:
+  - title: Getting Started with the Uno Platform and WinUI 3 (2022/09)
+    description: Hands-on building of cross-platform desktop, mobile, and web applications that can run anywhere. By Skye Hoefling.
+    url: https://link.springer.com/book/10.1007/978-1-4842-8248-9
+  - title: "Creating Cross-Platform C# Applications with Uno Platform (2021/08)"
+    description: "Build apps with C# and XAML that run on Windows, macOS, iOS, Android, and WebAssembly. By Matt Lacey and Marcel Alexander Wagner."
+    url: https://www.packtpub.com/en-us/product/creating-cross-platform-c-applications-with-uno-platform-9781801078498
+  - title: Uno Platform Succinctly
+    description: Free introductory ebook by Ed Freitas, published by Syncfusion.
+    url: https://www.syncfusion.com/succinctly-free-ebooks/uno-platform-succinctly

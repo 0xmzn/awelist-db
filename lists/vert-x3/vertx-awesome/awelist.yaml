@@ -1,0 +1,758 @@
+- title: Books
+  links:
+  - title: Building Reactive Microservices in Java
+    description: by Clément Escoffier
+    url: https://www.oreilly.com/library/view/building-reactive-microservices/9781491986295/
+  - title: Vert.x in Action
+    description: by Julien Ponge
+    url: https://www.manning.com/books/vertx-in-action
+- title: Build tools
+  links:
+  - title: Vert.x Maven plugin
+    description: ""
+    url: https://github.com/reactiverse/vertx-maven-plugin
+  - title: Vert.x Gradle plugin
+    description: ""
+    url: https://plugins.gradle.org/plugin/io.vertx.vertx-plugin
+  - title: Vert.x Codegen Gradle plugin
+    description: A Gradle plugin to facilitate the codegen usage for Vert.x Java projects.
+    url: https://github.com/bulivlad/vertx-codegen-plugin
+- title: Web Frameworks
+  links:
+  - title: Vert.x Web
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Full featured web toolkit for Vert.x."
+    url: https://github.com/vert-x3/vertx-web
+  - title: Vert.x Jersey
+    description: Create JAX-RS [Jersey](https://eclipse-ee4j.github.io/jersey/) resources in Vert.x.
+    url: https://github.com/englishtown/vertx-jersey
+  - title: Kovert
+    description: Invisible REST framework for Kotlin + Vert.x Web.
+    url: https://github.com/kohesive/kovert
+  - title: Handlers
+    description: Open web framework for Vert.x.
+    url: https://github.com/spriet2000/vertx-handlers-http
+  - title: QBit
+    description: REST and WebSocket method call marshaling and reactive library.
+    url: https://github.com/advantageous/qbit
+  - title: vertx-rest-storage
+    description: Persistence for REST resources in the filesystem or a redis database.
+    url: https://github.com/swisspush/vertx-rest-storage
+  - title: Jubilee
+    description: A rack compatible Ruby HTTP server built on Vert.x 3.
+    url: https://github.com/isaiah/jubilee
+  - title: Knot.x
+    description: Efficient & high-performance integration platform for modern websites built on Vert.x 3.
+    url: https://github.com/Cognifide/knotx
+  - title: Irked
+    description: Annotations-based configuration for Vert.x Web, with a controller framework and expressive APIs for REST.
+    url: https://github.com/GreenfieldTech/irked
+  - title: REST.VertX
+    description: Lightweight JAX-RS (RestEasy) like annotation processor for Vert.x verticals.
+    url: https://github.com/zandero/rest.vertx
+  - title: Atmosphere Vert.x
+    description: Realtime Client Server Framework for the JVM, supporting WebSockets and Server Sent Events with Cross-Browser Fallbacks.
+    url: https://github.com/Atmosphere/atmosphere-vertx
+  - title: Vert.x Vaadin
+    description: Run Vaadin applications on Vert.x.
+    url: https://github.com/mcollovati/vertx-vaadin
+  - title: Serverx
+    description: Allows you to quickly and easily set up a Vert.x-powered server using only route handler annotations.
+    url: https://github.com/lukehutch/serverx
+  - title: Cloudopt Next
+    description: Cloudopt Next is a very lightweight and modern, JVM-based, full stack kotlin framework designed for building modular, easily testable JVM applications with support for Java, Kotlin language, crafted from the best of breed Java libraries and standards.
+    url: https://github.com/cloudoptlab/cloudopt-next
+  - title: Donkey
+    description: Modern Clojure HTTP server and client built for ease of use and performance.
+    url: https://github.com/AppsFlyer/donkey
+  - title: SCX
+    description: An open and easy-to-use web framework, most functions are based on annotations.
+    url: https://github.com/scx567888/scx
+  - title: vertx-rest
+    description: Abstraction over resteasy-vertx to simplify writing a Vert.x REST application based on JAX-RS annotations.
+    url: https://github.com/dream11/vertx-rest
+- title: Authentication Authorisation
+  links:
+  - title: Vert.x Auth SQL
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x authentication/authorisation based on the Vert.x SQL client and a relational database."
+    url: https://github.com/eclipse-vertx/vertx-auth
+  - title: Vert.x Auth JWT
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x Authorisation based on JSON Web Tokens."
+    url: https://github.com/eclipse-vertx/vertx-auth/tree/master/vertx-auth-jwt
+  - title: Vert.x Auth htdigest
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x Authorisation/Authentication based on [Apache htdigest](https://httpd.apache.org/docs/2.4/programs/htdigest.html)."
+    url: https://github.com/eclipse-vertx/vertx-auth/tree/master/vertx-auth-htdigest
+  - title: Vert.x Auth Mongo
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x Authorisation/Authentication based on [MongoDB](https://www.mongodb.com/)."
+    url: https://github.com/vert-x3/vertx-auth/tree/master/vertx-auth-mongo
+  - title: Vert.x Auth OAuth2
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x Authorisation/Authentication based on [OAuth 2](https://oauth.net/2/)."
+    url: https://github.com/eclipse-vertx/vertx-auth/tree/master/vertx-auth-oauth2
+  - title: Vert.x Auth htpasswd
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x Authorisation/Authentication based on [htpasswd](https://httpd.apache.org/docs/2.4/programs/htpasswd.html)."
+    url: https://github.com/eclipse-vertx/vertx-auth/tree/master/vertx-auth-htpasswd
+  - title: Vert.x-Pac4j
+    description: Vert.x authentication/authorisation implemented using [pac4j](http://www.pac4j.org/).
+    url: https://github.com/pac4j/vertx-pac4j
+- title: Database Clients
+  description: Clients for connecting to databases
+  links:
+  - title: Reactive SQL Client
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - High performance reactive SQL client."
+    url: https://github.com/eclipse-vertx/vertx-sql-client
+  - title: JDBC
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Asynchronous interface around a JDBC datasource."
+    url: https://github.com/vert-x3/vertx-jdbc-client
+  - title: MySQL / PostgreSQL
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Asynchronous Client for MySQL/PostgreSQL."
+    url: https://github.com/vert-x3/vertx-mysql-postgresql-client
+  - title: PostgreSQL
+    description: Reactive PostgreSQL Client.
+    url: https://github.com/vietj/reactive-pg-client
+  - title: database
+    description: Client for Oracle, PostgreSQL, SQL Server, HyperSQL, etc. designed for security, correctness, and ease of use.
+    url: https://github.com/susom/database
+  - title: jOOQ
+    description: Doing typesafe, asynchronous SQL and generate code using jOOQ.
+    url: https://github.com/jklingsporn/vertx-jooq
+  - title: jOOQx
+    description: Leverages the power of typesafe SQL from `jOOQ DSL` and uses the reactive and non-blocking SQL driver from Vert.x.
+    url: https://github.com/zero88/jooqx
+  - title: Exposed Vert.x SQL Client
+    description: Kotlin's [Exposed](https://github.com/JetBrains/Exposed) on top of [Vert.x Reactive SQL Client](https://github.com/eclipse-vertx/vertx-sql-client).
+    url: https://github.com/huanshankeji/exposed-vertx-sql-client
+  - title: MongoDB
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - An asynchronous client for interacting with a MongoDB database."
+    url: https://github.com/vert-x3/vertx-mongo-client
+  - title: Redis
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Asynchronous API to interact with Redis."
+    url: https://github.com/vert-x3/vertx-redis-client
+  - title: Cassandra
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - A Vert.x client allowing applications to interact with a Cassandra service."
+    url: https://github.com/vert-x3/vertx-cassandra-client
+  - title: Cassandra
+    description: Asynchronous API to interact with Cassandra and Cassandra Mapping.
+    url: https://github.com/englishtown/vertx-cassandra
+  - title: Neo4j Java Driver Vert.x
+    description: Vert.x wrapper around the Neo4j Java Driver.
+    url: https://github.com/romanbsd/neo4j-java-driver-vertx
+  - title: OrientDB
+    description: Non-blocking OrientDB server integration.
+    url: https://github.com/cstamas/vertx-orientdb
+  - title: Bitsy
+    description: Non-blocking Bitsy Graph server integration.
+    url: https://github.com/cstamas/vertx-bitsy
+  - title: MarkLogic
+    description: Asynchronous client for Marklogic Database Server.
+    url: https://github.com/etourdot/vertx-marklogic
+  - title: SirixDB
+    description: Non-blocking SirixDB HTTP-server.
+    url: https://github.com/sirixdb/sirix/tree/master/bundles/sirix-rest-api
+  - title: DGraph
+    description: An example on how to build a Vert.x gRPC compliant client. Here targeting [dgraph](https://docs.dgraph.io)
+    url: https://github.com/aesteve/vertx-dgraph-client
+  - title: RxFirestore
+    description: Non-blocking Firestore SDK written in a reactive way.
+    url: https://github.com/pjgg/rxfirestore
+  - title: MongoDB
+    description: Pure functional and reactive MongoDB client on top of [Vert.x Effect](https://github.com/imrafaelmerino/vertx-mongo-effect). Full support for retry, fallback and recovery operations.
+    url: https://github.com/imrafaelmerino/vertx-mongo-effect
+  - title: Aerospike
+    description: Asynchronous and non-blocking API to interact with Aerospike server. Uses [AerospikeClient's](https://github.com/aerospike/aerospike-client-java) async commands internally and handles the result on the Vert.x Context.
+    url: https://github.com/dream11/vertx-aerospike-client
+  - title: vertx-pojo-mapper
+    description: Non-blocking POJO mapping for MySQL and MongoDB.
+    url: https://github.com/BraintagsGmbH/vertx-pojo-mapper
+  - title: vertx-mysql-binlog-client
+    description: A Vert.x client for tapping into MySQL replication stream.
+    url: https://github.com/guoyu511/vertx-mysql-binlog-client
+- title: Integration
+  links:
+  - title: jEaSSE
+    description: Java Easy SSE. A simple, lightweight implementation of SSE.
+    url: https://github.com/mariomac/jeasse
+  - title: vertx-sse
+    description: Vert.x SSE implementation + event-bus SSE bridge.
+    url: https://github.com/aesteve/vertx-sse
+  - title: SMTP
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Async SMTP client."
+    url: https://github.com/vert-x3/vertx-mail-client
+  - title: Retrofit adapter for Vert.x
+    description: A highly scalable adapter for Retrofit with Vert.x.
+    url: https://github.com/vietj/retrofit-vertx
+  - title: openapi4j adapter for Vert.x
+    description: OpenAPI 3 request validator and router factory alternative.
+    url: https://github.com/openapi4j/openapi4j/tree/master/openapi-operation-adapters/openapi-operation-vertx
+  - title: Vert.x Effect HTTP client
+    description: Pure functional and reactive HTTP client using [Vert.x Effect](https://github.com/imrafaelmerino/vertx-effect) with OAuth support and retry, fallback and recovery operations.
+    url: https://github.com/imrafaelmerino/vertx-effect
+  - title: Vert.x TFTP Client
+    description: TFTP client for Vert.x support download/upload files.
+    url: https://github.com/OneManCrew/vertx-tftp-client
+  - title: AMQP 1.0
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Interact with AMQP 1.0 servers using the Vert.x Producer and Consumer APIs."
+    url: https://github.com/vert-x3/vertx-amqp-bridge
+  - title: MQTT
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Provides two different components: an MQTT server for handling all the MQTT communication and messages exchanges with clients and an MQTT client for sending and receiving messages against an MQTT broker."
+    url: https://github.com/vert-x3/vertx-mqtt
+  - title: RabbitMQ
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - A RabbitMQ client (AMQP 0.9.1)."
+    url: https://github.com/vert-x3/vertx-rabbitmq-client
+  - title: Kafka Client
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - A Kafka client."
+    url: https://github.com/vert-x3/vertx-kafka-client
+  - title: kafka
+    description: Kafka client for consuming and producing messages.
+    url: https://github.com/cyngn/vertx-kafka
+  - title: STOMP
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - A Kafka client and server."
+    url: https://github.com/vert-x3/vertx-stomp
+  - title: ZeroMQ
+    description: ZeroMQ Event Bus bridge.
+    url: https://github.com/dano/vertx-zeromq
+  - title: Azure ServiceBus
+    description: Azure [ServiceBus](https://azure.microsoft.com/en-us/products/service-bus/) producer and consumer (fully async, doesn't use Microsoft Azure SDK).
+    url: https://github.com/TextBack/vertx-azure-servicebus
+  - title: "AMQP 1.0 - Kafka bridge"
+    description: Bridge for sending/receiving messages to/from Apache Kafka using the AMQP 1.0 protocol.
+    url: https://github.com/rhiot/amqp-kafka-bridge
+  - title: Vert.x Kafka Client
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Apache Kafka client for reading and sending messages from/to an Apache Kafka cluster."
+    url: https://github.com/vert-x3/vertx-kafka-client
+  - title: The White Rabbit
+    description: An asynchronous RabbitMQ (AMQP) client based on Kotlin coroutines.
+    url: https://github.com/viartemev/the-white-rabbit
+  - title: WAMP Broker
+    description: A WAMP broker you can embed into your Vert.x application.
+    url: https://github.com/i22-digitalagentur/vertx-wamp
+  - title: JCA adaptor
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Java Connector Architecture Adaptor for the Vert.x event bus."
+    url: https://github.com/vert-x3/vertx-jca
+  - title: Weld
+    description: Brings the CDI programming model into the Vert.x ecosystem (register CDI observer methods as Vert.x message consumers, CDI-powered Verticles, define routes in a declarative way, etc.).
+    url: https://github.com/weld/weld-vertx
+  - title: Meteor
+    description: Meteor integration support through Vert.x event bus.
+    url: https://github.com/jmusacchio/vertxbus/
+  - title: Hawkular metrics
+    description: "[Hawkular](http://www.hawkular.org/) implementation of the Vert.x Metrics SPI."
+    url: https://github.com/tsegismont/vertx-monitor
+  - title: DropWizard metrics
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Metrics implementation using DropWizard metrics."
+    url: https://github.com/vert-x3/vertx-dropwizard-metrics
+  - title: Micrometer metrics
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Metrics implementation using Micrometer metrics."
+    url: https://github.com/vert-x3/vertx-micrometer-metrics
+  - title: OpenTsDb Metrics
+    description: "[OpenTsDb](http://opentsdb.net/) metrics client for Vert.x."
+    url: https://github.com/cyngn/vertx-opentsdb
+  - title: Bosun Monitoring
+    description: "[Bosun](https://bosun.org/) client library for Vert.x."
+    url: https://github.com/cyngn/vertx-bosun
+  - title: Hystrix Metrics Stream
+    description: Emits metrics for Hystrix Dashboard from a Vert.x application with [Hystrix](https://github.com/Netflix/Hystrix).
+    url: https://github.com/kennedyoliveira/hystrix-vertx-metrics-stream.git
+  - title: Vert.x Dart SockJS
+    description: "[Dart](https://www.dartlang.org/) integration for [Vert.x SockJS bridge](http://vertx.io/docs/vertx-web/java/#_sockjs_event_bus_bridge) and plain SockJS with use of dart:js."
+    url: https://github.com/wem/vertx-dart-sockjs
+  - title: Onesignal
+    description: Send push notifications to (mobile/web) apps from your Vert.x application with [OneSignal](https://onesignal.com/).
+    url: https://github.com/jklingsporn/vertx-push-onesignal
+  - title: CloudEvents.io Java SDK
+    description: Send and receive [CloudEvents](https://cloudevents.io/) using the [Vert.x HTTP Transport](https://github.com/cloudevents/sdk-java/blob/master/http/vertx/README.md) for CloudEvents.
+    url: https://github.com/cloudevents/sdk-java
+- title: Middleware
+  links:
+  - title: Apache Camel
+    description: "[Apache Camel](http://camel.apache.org/) component for bridging Camel with the Vert.x event bus."
+    url: https://camel.apache.org/components/vertx-component.html
+  - title: Gateleen
+    description: Middleware library based on Vert.x to build advanced JSON/REST communication servers.
+    url: https://github.com/swisspush/gateleen
+  - title: Gravitee.io
+    description: An OSS API Platform including an API Gateway and an OAuth2 / OIDC authorization server based on Vert.x Core / Vert.x Web and other modules.
+    url: https://gravitee.io
+  - title: API Framework
+    description: Vert.x and Glue based microservice framework removing distinction between standalone and serveless application. All services can run in standalone server, but, if required, same codebase can be used to run any service as serverless application.
+    url: https://github.com/vinscom/api-framework
+- title: Language Support
+  description: Programming language support for Vert.x
+  links:
+  - title: Ceylon
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Ceylon support."
+    url: https://github.com/vert-x3/vertx-lang-ceylon
+  - title: Groovy
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Groovy support."
+    url: https://github.com/vert-x3/vertx-lang-groovy
+  - title: Java
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x main repository (including the Java API)."
+    url: https://github.com/eclipse/vert.x
+  - title: JavaScript
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - JavaScript support."
+    url: https://github.com/vert-x3/vertx-lang-js
+  - title: Python
+    description: Python support.
+    url: https://github.com/vert-x3/vertx-lang-python
+  - title: Ruby
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Ruby support."
+    url: https://github.com/vert-x3/vertx-lang-ruby
+  - title: Scala
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Scala support."
+    url: https://github.com/vert-x3/vertx-lang-scala
+  - title: Kotlin
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Kotlin support."
+    url: https://github.com/vert-x3/vertx-lang-kotlin
+  - title: EcmaScript
+    description: EcmaScript >=6 (JavaScript) support.
+    url: https://github.com/reactiverse/es4x
+  - title: Php
+    description: Php support.
+    url: https://github.com/vert-x-cn/vertx-lang-jphp
+  - title: Grooveex
+    description: Syntactic sugar + utilities (DSL builders, etc.) on top of [vertx-lang-groovy](https://github.com/vert-x3/vertx-lang-groovy).
+    url: https://github.com/aesteve/grooveex
+- title: Reactive
+  links:
+  - title: Reactive Streams
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x Reactive Streams."
+    url: https://github.com/vert-x3/vertx-reactive-streams
+  - title: Vert.x Rx
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x Reactive Extensions."
+    url: https://github.com/vert-x3/vertx-rx
+  - title: Vert.x Sync
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x fiber support."
+    url: https://github.com/vert-x3/vertx-sync
+  - title: Kotlin coroutines
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x support for Kotlin coroutines."
+    url: https://github.com/vert-x3/vertx-lang-kotlin/tree/master/vertx-lang-kotlin-coroutines
+  - title: vertx-util
+    description: Light weight promises & latches for Vert.x.
+    url: https://github.com/cyngn/vertx-util
+  - title: QBit
+    description: Async typed actor-like lib that runs easily in Vert.x Async Callbacks. Callback management.
+    url: https://github.com/advantageous/qbit
+  - title: VxRifa
+    description: Utility library for Vert.X that allows using strong-typed interfaces in communication through EventBus.
+    url: https://nsforth.github.io/vxrifa
+  - title: Vert.x Effect
+    description: Pure functional and reactive library based on the IO Monad to implement any complex flow. Full support for retry, fallback and recovery operations.
+    url: https://github.com/imrafaelmerino/vertx-effect
+  - title: SmallRye Mutiny
+    description: Intuitive event-driven reactive programming library for Java with [bindings for Vert.x](https://smallrye.io/smallrye-mutiny-vertx-bindings/).
+    url: https://smallrye.io/smallrye-mutiny/
+- title: Sync Thread Non Block
+  links:
+  - title: Sync
+    description: Synchronous but non-OS-thread-blocking verticles.
+    url: https://github.com/vert-x3/vertx-sync
+- title: Vert.x Event Bus Clients
+  description: Clients to connect applications to the Vert.x event bus
+  links:
+  - title: C++11
+    description: C++11 event bus client.
+    url: https://github.com/julien3/vertxbuspp
+  - title: Java
+    description: Java implementation of vertxbus.js.
+    url: https://github.com/saffron-technology/vertx-eventbusbridge
+  - title: Java
+    description: Java and Android Event Bus Client.
+    url: https://github.com/abdlquadri/vertx-eventbus-java
+  - title: Java
+    description: Simple Java Event Bus Client using plain TCP socket I/O.
+    url: https://github.com/danielstieger/javaxbus
+  - title: CLI
+    description: "Command-line binary client for Vert.x event bus - pipe in JSON, emit JSON."
+    url: https://github.com/cinterloper/vxc
+  - title: Swift
+    description: Event bus client for [Apple's Swift](https://swift.org) using the [TCP-based protocol](https://github.com/vert-x3/vertx-tcp-eventbus-bridge).
+    url: https://github.com/tobias/vertx-swift-eventbus
+  - title: Python
+    description: Event bus client for Python using the [TCP-based protocol](https://github.com/vert-x3/vertx-tcp-eventbus-bridge).
+    url: https://github.com/jaymine/TCP-eventbus-client-Python
+  - title: "C#"
+    description: "Event bus client for C# using the [TCP-based protocol](https://github.com/vert-x3/vertx-tcp-eventbus-bridge)."
+    url: https://github.com/jaymine/TCP-eventbus-client-C-Sharp
+  - title: C
+    description: Event bus client for C99 using the [TCP-based protocol](https://github.com/vert-x3/vertx-tcp-eventbus-bridge).
+    url: https://github.com/jaymine/TCP-eventbus-client-C
+  - title: Go
+    description: Event bus client for Go-lang using the [TCP-based protocol](https://github.com/vert-x3/vertx-tcp-eventbus-bridge).
+    url: https://github.com/jponge/vertx-go-tcp-eventbus-bridge
+  - title: Smalltalk
+    description: Event bus client for [Pharo Smalltalk](http://pharo.org/) using the [TCP-based protocol](https://github.com/vert-x3/vertx-tcp-eventbus-bridge).
+    url: https://github.com/mumez/VerStix
+  - title: Java
+    description: Event bus support in JavaScript through Java code.
+    url: https://github.com/nielsbaloe/vertxui/tree/master/vertxui-core/src/main/java/live/connector/vertxui/client/transport
+  - title: Elixir
+    description: Event bus support for Elixir apps using TCP socket.
+    url: https://github.com/PharosProduction/ExVertx
+  - title: Rust
+    description: Event bus client for Rust applications through TCP.
+    url: https://github.com/aesteve/vertx-eventbus-client-rs
+- title: Vert.x Event Bus Extensions
+  links:
+  - title: Eventbus Service
+    description: Code generator for type-safe event bus communication via simple Kotlin interfaces.
+    url: https://github.com/wowselim/eventbus-service
+- title: Cluster Managers
+  description: Implementations of the Vert.x cluster manager SPI
+  links:
+  - title: Hazelcast Cluster Manager
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Hazelcast cluster manager."
+    url: https://github.com/vert-x3/vertx-hazelcast
+  - title: Ignite Cluster Manager
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Ignite cluster manager."
+    url: https://github.com/vert-x3/vertx-ignite
+  - title: JGroups Cluster Manager
+    description: JGroups cluster manager.
+    url: https://github.com/vert-x3/vertx-jgroups
+  - title: Zookeeper Cluster Manager
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Zookeeper cluster manager."
+    url: https://github.com/vert-x3/vertx-zookeeper
+  - title: Infinispan Cluster Manager
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Infinispan cluster manager."
+    url: https://github.com/vert-x3/vertx-infinispan
+  - title: Consul Cluster Manager
+    description: Consul cluster manager.
+    url: https://github.com/reactiverse/consul-cluster-manager
+- title: Cloud Support
+  links:
+  - title: OpenShift DIY cartridge
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - OpenShift DIY Cartridge using Vert.x."
+    url: https://github.com/vert-x3/vertx-openshift-diy-quickstart
+  - title: OpenShift Vert.x cartridge
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - OpenShift Vert.x Cartridge using Vert.x."
+    url: https://github.com/vert-x3/vertx-openshift-cartridge
+  - title: AWS SDK
+    description: Use AWS Java SDK v2 (async) with Vert.x
+    url: https://github.com/reactiverse/aws-sdk
+- title: Microservices
+  links:
+  - title: Service Discovery
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Service Discovery\" height=\"16px\"> - Vert.x Service Discovery."
+    url: https://github.com/vert-x3/vertx-service-discovery
+  - title: Circuit Breaker
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Circuit Breaker\" height=\"16px\"> - Vert.x Circuit Breaker."
+    url: https://github.com/vert-x3/vertx-circuit-breaker
+  - title: "Service Discovery - Consul"
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Service Discovery - Consul\" height=\"16px\"> - [Consul](https://www.consul.io/) extension to Vert.x Service Discovery."
+    url: https://github.com/vert-x3/vertx-service-discovery
+  - title: "Service Discovery - Docker links"
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Service Discovery - Docker Links\" height=\"16px\"> - [Docker](https://www.docker.com/) extension to Vert.x Service Discovery."
+    url: https://github.com/vert-x3/vertx-service-discovery
+  - title: "Service Discovery - Kubernetes"
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Service Discovery - Kubernetes\" height=\"16px\"> - [Kubernetes](http://kubernetes.io/) extension to Vert.x Service Discovery."
+    url: https://github.com/vert-x3/vertx-service-discovery
+  - title: "Service Discovery - Redis backend"
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Service Discovery - Redis backend\" height=\"16px\"> - [Redis](http://redis.io/) storage backend for Vert.x Service Discovery."
+    url: https://github.com/vert-x3/vertx-service-discovery
+  - title: Vert.x GraphQL Service Discovery
+    description: "[GraphQL](http://graphql.org/) service discovery and querying for your Vert.x microservices."
+    url: https://github.com/engagingspaces/vertx-graphql-service-discovery
+  - title: Resilience4j
+    description: Resilience4j is a fault tolerance library designed for Java8 and functional programming. Resilience4j provides modules for Circuit Breaking, Rate Limiting, Bulkheading, Automatic retrying, Response caching and Metric measuring.
+    url: https://github.com/resilience4j/resilience4j
+  - title: Failsafe
+    description: Failsafe is a lightweight, *zero-dependency* library for handling failures in Java 8+. Concise API. Integration with libraries that use their own schedulers for async executions, such as Akka or Vert.x. [Vert.x example](https://github.com/failsafe-lib/failsafe/blob/master/examples/src/main/java/dev/failsafe/examples/VertxExample.java)
+    url: https://failsafe.dev/
+  - title: Autonomous Services
+    description: A toolkit for creating autonomous services. An architecture that leverages vert.x and nannoq-tools to provide an event-based reactive architecure without centralized components, neither for communication or data, providing a theoretically linear scalability across the architecture.
+    url: https://github.com/mikand13/autonomous-services
+  - title: Apache ServiceComb Java Chassis
+    description: ServiceComb Java Chassis is a Software Development Kit (SDK) for rapid development of microservices in Java, providing service registration, service discovery, dynamic routing, and service management features.
+    url: https://github.com/apache/servicecomb-java-chassis
+  - title: SmallRye Fault Tolerance
+    description: "SmallRye Fault Tolerance is an implementation of Eclipse MicroProfile Fault Tolerance with additional features not defined by the specification. Native support of [Vert.x](https://smallrye.io/docs/smallrye-fault-tolerance/6.2.6/integration/event-loop.html) and [Mutiny](https://smallrye.io/docs/smallrye-fault-tolerance/6.2.6/reference/asynchronous.html#async-types)."
+    url: https://github.com/smallrye/smallrye-fault-tolerance
+  - title: GuicedEE
+    description: JPMS-first Java platform built on Guice and Vert.x 5 for modular, reactive, enterprise applications. Provides MicroProfile Config, Health, Metrics, OpenAPI, REST, persistence, and more out of the box.
+    url: https://guicedee.com
+- title: Game development
+  links:
+  - title: Orbital
+    description: Vert.x based reactive distributed game server and battle-royale multiplayers development tool. Orbital contains basic extensible matchmaker, game/game room management, websocket integration and game lifecycle management features. Closest to "Colyseus" game engine competitor. [Docs](https://tfkfan.github.io/orbital).
+    url: https://github.com/tfkfan/orbital
+- title: Search Engines
+  links:
+  - title: Vert.x Elasticsearch Service
+    description: Vert.x 3 [Elasticsearch](https://www.elastic.co/) service with event bus proxying.
+    url: https://github.com/englishtown/vertx-elasticsearch-service
+  - title: Vert.x Solr Service
+    description: Vert.x 3 Solr service with event bus proxying.
+    url: https://github.com/englishtown/vertx-solr-service
+- title: Service Factory
+  links:
+  - title: Service Factory
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x Service Factory."
+    url: https://github.com/vert-x3/vertx-service-factory
+  - title: Maven Service Factory
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Maven Vert.x Service Factory."
+    url: https://github.com/vert-x3/vertx-maven-service-factory
+  - title: HTTP Service Factory
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x HTTP Service Factory."
+    url: https://github.com/vert-x3/vertx-http-service-factory
+  - title: Node.js Service Factory
+    description: Vert.x Node.js Service Factory.
+    url: https://github.com/mellster2012/vertx-nodejs-service-factory
+  - title: Eclipse SISU Service Factories
+    description: Vert.x integration with [Eclipse SISU](https://www.eclipse.org/sisu/) DI container offering alternatives for `vertx-service-factory` and `vertx-maven-service-factory`.
+    url: https://github.com/cstamas/vertx-sisu
+- title: Config
+  links:
+  - title: Vert.x Config AWS SSM Store
+    description: A [config store](http://vertx.io/docs/vertx-config/java/) implementation for retrieving configuration values from the [AWS EC2 SSM Parameter Store](https://aws.amazon.com/ec2/systems-manager/parameter-store/).
+    url: https://github.com/Finovertech/vertx-config-aws-ssm
+  - title: Vert.x Boot
+    description: Deploying verticles from a HOCON configuration.
+    url: https://github.com/jponge/vertx-boot
+- title: Dependency Injection
+  links:
+  - title: Vert.x Guice
+    description: Vert.x verticle factory for Guice dependency injection.
+    url: https://github.com/englishtown/vertx-guice
+  - title: Vert.x HK2
+    description: Vert.x verticle factory for HK2 dependency injection.
+    url: https://github.com/englishtown/vertx-hk2
+  - title: Spring Vert.x Extension
+    description: Vert.x verticle factory for Spring DI injection.
+    url: https://github.com/amoAHCP/spring-vertx-ext
+  - title: Vert.x Beans
+    description: Inject Vert.x objects as beans into your Spring application.
+    url: https://github.com/rworsnop/vertx-beans
+  - title: QBit
+    description: QBit works with Spring DI and Spring Boot (and of course Vert.x). Allows you to use QBit, Vert.x, Spring DI and Spring Boot in the same application.
+    url: https://github.com/advantageous/qbit
+  - title: Vert.x Eclipse SISU
+    description: Vert.x integration with [Eclipse SISU](https://www.eclipse.org/sisu/) DI container.
+    url: https://github.com/cstamas/vertx-sisu
+  - title: Vert.x Spring Verticle Factory
+    description: A Vert.x Verticle Factory that makes use of Spring to obtain and configure Verticles.
+    url: https://github.com/juanavelez/vertx-spring-verticle-factory
+  - title: Glue
+    description: Proven and opinionated programming, and configuration model for Java and Vert.x based applications. Inspired from ATG Nucleus, provides powerful layer base configuration management using simple properties file.
+    url: https://github.com/vinscom/glue
+- title: Testing
+  links:
+  - title: Vert.x Unit
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Async polyglot unit testing for Vert.x."
+    url: https://github.com/vert-x3/vertx-unit
+  - title: Vert.x JUnit5
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Async unit testing for Vert.x with junit5."
+    url: https://github.com/vert-x3/vertx-junit5
+  - title: Vert.x WireMongo
+    description: Lightweight MongoDB mocking for Vert.x
+    url: https://github.com/noenv/vertx-wiremongo
+- title: Development Tools
+  links:
+  - title: Vert.x shell
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Allows for interaction with Vert.x from the command line."
+    url: https://github.com/vert-x3/vertx-shell
+  - title: Vert.x health check
+    description: Allows for remote health checking in Vert.x projects.
+    url: https://github.com/vert-x3/vertx-health-check
+  - title: Vert.x Hot
+    description: A Maven plugin for the hot-deploy of Maven Vert.x projects.
+    url: https://github.com/dazraf/vertx-hot
+  - title: Vert.x for Visual Studio Code
+    description: A Visual Studio Code (polyglot) plugin for Vert.x. Also available from the [Marketplace](https://marketplace.visualstudio.com/items?itemName=pmlopes.vertxsnippet).
+    url: https://github.com/pmlopes/VertxSnippet
+  - title: Vert.x Starter
+    description: A browser-based project starter and project templates for Vert.x applications.
+    url: http://www.jetdrone.xyz/vertx-starter/
+  - title: Vert.x LiveReload
+    description: A simple livereload server for Vert.x applications.
+    url: https://github.com/ybonnel/vertx-livereload
+  - title: openapi-generator
+    description: OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3).
+    url: https://github.com/OpenAPITools/openapi-generator
+- title: Miscellaneous
+  links:
+  - title: Vert.x Child Process
+    description: Spawn child process from Vert.x.
+    url: https://github.com/vietj/vertx-childprocess
+  - title: vertx-redisques
+    description: A highly scalable redis-persistent queuing system for Vert.x.
+    url: https://github.com/swisspush/vertx-redisques
+  - title: Simple File Server
+    description: An OpenStack Swift compatible distributed object storage server that can serve and securely store billions of large and small files using minimal resources implemented using Vert.x.
+    url: https://github.com/pitchpoint-solutions/sfs
+  - title: Vert.x Boot
+    description: Deploying verticles from a HOCON configuration.
+    url: https://github.com/jponge/vertx-boot
+  - title: GDH
+    description: Generalized Diffie-Hellman key exchange Java library built on top of Vert.x.
+    url: https://github.com/maxamel/GDH
+  - title: vertx-values
+    description: Send immutable and persistent JSON from [json-values](https://github.com/imrafaelmerino/json-values) across the event bus.
+    url: https://github.com/imrafaelmerino/vertx-values
+- title: Distribution
+  links:
+  - title: Vert.x Stack
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - Vert.x + the endorsed modules."
+    url: https://github.com/vert-x3/vertx-stack
+- title: Examples
+  links:
+  - title: "Vert.x blueprint - Microservice application"
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - The official Vert.x blueprint showing how to build a complex microservice application."
+    url: https://github.com/sczyh30/vertx-blueprint-microservice
+  - title: "Vert.x blueprint - Job Queue"
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - The official Vert.x blueprint showing how to build a distributed job processing application."
+    url: https://github.com/sczyh30/vertx-blueprint-job-queue
+  - title: "Vert.x blueprint - TODO backend"
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - The official Vert.x blueprint showing how to build a backend for a TODO application."
+    url: https://github.com/sczyh30/vertx-blueprint-todo-backend
+  - title: Vert.x examples
+    description: "<img src=\"vertx-favicon.svg\" alt=\"(stack)\" title=\"Vert.x Stack\" height=\"16px\"> - The official Vert.x examples including web examples, how to use the official database clients, etc."
+    url: https://github.com/vert-x3/vertx-examples
+  - title: Vert.x feeds
+    description: Example of an RSS aggregator built using Vert.x, Gradle, MongoDB, Redis, Handlebars templates, AngularJS, the event bus and SockJS.
+    url: https://github.com/aesteve/vertx-feeds
+  - title: Vert.x Markdown service
+    description: Example on how to use [service-proxy](https://github.com/vert-x3/vertx-service-proxy) with Gradle.
+    url: https://github.com/aesteve/vertx-markdown-service
+  - title: Example using event bus and service proxies to connect vertx and node
+    description: Step by step example with wiki description showing how to connect Vert.x and Node using event bus and service proxies.
+    url: https://github.com/advantageous/vertx-node-ec2-eventbus-example
+  - title: Vert.x Todo-Backend implementation
+    description: Pure Java 8 implementation of the Todo MVC backend. Uses a Vert.x LocalMap for storage.
+    url: https://github.com/aesteve/todo-backend-vertx
+  - title: Kotlin Todo-Backend implementation
+    description: Kotlin implementation of the Todo MVC backend.
+    url: https://github.com/aesteve/vertx-kotlin-todomvc
+  - title: Scala Todo-Backend implementation
+    description: Scala implementation of the Todo MVC backend.
+    url: https://github.com/aesteve/vertx-scala-todomvc
+  - title: Grooveex Todo-Backend implementation
+    description: Todo MVC backend implementation with Vert.x + Groovy + some syntactic sugar + DSL routing facilities.
+    url: https://github.com/aesteve/todo-backend-grooveex
+  - title: Vert.x Gradle Starter
+    description: Java 8 starter application with example of using Vert.x with Gradle build system, profiles configuration and SLF4J.
+    url: https://github.com/yyunikov/vertx-gradle-starter
+  - title: Vert.x Gentics Mesh Example
+    description: Example on how to build a template-based web server with Gentics Mesh and handlebars.
+    url: https://github.com/gentics/mesh-vertx-example
+  - title: HTTP/2 showcase
+    description: A simple demo, showing how HTTP/2 can drastically improve user experience when a huge latency is involved.
+    url: https://github.com/aesteve/http2-showcase
+  - title: Vert.x Music Store
+    description: An example application on how to build Vert.x applications with RxJava.
+    url: https://github.com/tsegismont/vertx-musicstore
+  - title: Crabzilla
+    description: Yet another Event Sourcing experiment. A project exploring Vert.x to develop Event Sourcing / CQRS applications.
+    url: https://github.com/crabzilla/crabzilla
+  - title: Vert.x PostgreSQL Starter
+    description: A starter to build a monolithic CRUD RESTful Web Service with Vert.x stack and PostgreSQL.
+    url: https://github.com/BillyYccc/vertx-postgresql-starter
+  - title: Cloud Foundry
+    description: An example Vert.x for deploying to a [Cloud Foundry](https://www.cloudfoundry.org/) service provider.
+    url: https://github.com/amdelamar/vertx-cloudfoundry
+  - title: Knative
+    description: An example application on how to use [Reactive Extensions Vert.x](https://github.com/vert-x3/vertx-rx) with [Knative](https://github.com/knative).
+    url: https://github.com/knative/docs/tree/main/code-samples/community/serving/helloworld-vertx
+  - title: Starter Single Verticle API
+    description: REST API Starter and Project Template ready to deploy with lots of plumbing code, examples, and documentation to quickly develope an API with almost no knowledge of vert.x and without any waste of time.
+    url: https://github.com/jgarciasm/ssv-api
+  - title: AI model output API based on PMML with Vert.x
+    description: High performance PMML evaluator API based on Vert.x. Supports dynamic routing configuration for multiple PMML models via JSON.
+    url: https://github.com/immusen/vertx-pmml
+- title: Deployment
+  links:
+  - title: Vert.x Deploy Application
+    description: (Seamless) deploy to AWS based Vert.x application clusters.
+    url: https://github.com/msoute/vertx-deploy-tools
+- title: Utilities
+  links:
+  - title: Chime
+    description: Time scheduler working on Vert.x event bus allowing for scheduling with *cron-style* and *interval* timers.
+    url: https://github.com/LisiLisenok/Chime
+  - title: Vert.x Cron
+    description: Schedule events with cron specifications. Has event bus and Observable versions.
+    url: https://github.com/diabolicallabs/vertx-cron
+  - title: Vert.x CronUtils
+    description: An abstraction of cron-utils for the vertx scheduler. Unix, Cron4j and Quartz style expressions are supported.
+    url: https://github.com/NoEnv/vertx-cronutils
+  - title: Vert.x Scheduler
+    description: A lightweight plugable scheduler based on plain Vert.x core without any external libs for scheduling with *cron-style* and *interval* timers with a detail *monitor* on both sync and async task.
+    url: https://github.com/zero88/vertx-scheduler
+  - title: Vert.x POJO config
+    description: Allows for mapping between standard JSON configuration and a (type-safe) configuration Java bean. Also allows the configuration bean to be validated through JSR 303.
+    url: https://github.com/aesteve/vertx-pojo-config
+  - title: Vert.x Async
+    description: Portage of caolan/async nodejs module to Vert.x framework that provides helpers methods for common async patterns.
+    url: https://github.com/gchauvet/vertx-async
+  - title: Vert.x JOLT
+    description: JSON to JSON transformation tool based on the original bazaarvoice JOLT project. Helpful to transform different json structure into an expected json format.
+    url: https://github.com/lusoalex/vertx-jolt
+  - title: Vert.x Dependent Verticle Deployer
+    description: A Vert.x Verticle intended to deploy verticles and their dependent verticles.
+    url: https://github.com/juanavelez/vertx-dependent-verticle-deployer
+  - title: Vert.x Dataloader
+    description: Java port of Facebook Dataloader for Vert.x. Efficient batching and caching for your data layer.
+    url: https://github.com/engagingspaces/vertx-dataloader
+  - title: Vert.x Util
+    description: A collection of Vert.x utility methods.
+    url: https://github.com/juanavelez/vertx-util
+  - title: Vert.x Web Accesslog
+    description: Just a simple handler to be used in Vert.x Web to generate access logs.
+    url: https://github.com/romanpierson/vertx-web-accesslog
+  - title: Vert.x GraphQL Utils
+    description: A route handler and Vert.x compatible interfaces to handle GraphQL queries in Vert.x and Vert.x Web.
+    url: http://github.com/tibor-kocsis/vertx-graphql-utils
+  - title: Nannoq-Tools
+    description: Nannoq-Tools is a toolkit for constructing robust, scalable and distributed applications leveraging Vert.x including modules for authentication, cluster management, Firebase Cloud Messaging, DynamoDB, fully generic queries, REST, and more.
+    url: https://noriginmedia.github.io/nannoq-tools/
+  - title: Contextual logging
+    description: Mapped Diagnostic Context (MDC) that works with the Vert.x event-loop model.
+    url: https://github.com/reactiverse/reactiverse-contextual-logging
+  - title: Vert.x JsonPath
+    description: A very basic implementation of JsonPath using Vert.x’s JsonObject and JsonArray, mimicking their getX, containsKey, put and remove methods.
+    url: https://github.com/NoEnv/vertx-jsonpath
+- title: Presentations
+  links:
+  - title: Vert.x Youtube channel
+    description: ""
+    url: https://www.youtube.com/channel/UCGN6L3tRhs92Uer3c6VxOSA
+- title: Community
+  links:
+  - title: User Group
+    description: Discuss all user issues related to *using* Vert.x.
+    url: "https://groups.google.com/forum/?fromgroups#!forum/vertx"
+  - title: Developer Group
+    description: A group for Vert.x core *developers* and *contributors*.
+    url: "https://groups.google.com/forum/?fromgroups#!forum/vertx-dev"
+  - title: Discord Server
+    description: Chat about any Vert.x-related topic.
+    url: https://discord.gg/KzEMwP2
+  - title: Issues
+    description: Vert.x core issue tracker.
+    url: https://github.com/vert-x3/issues/issues
+  - title: Wiki
+    description: Contains useful information about Vert.x.
+    url: https://github.com/vert-x3/wiki/wiki
+  - title: Blog
+    description: The official Vert.x blog containing many tutorials and other information.
+    url: http://vertx.io/blog/
+- title: Articles
+  links:
+  - title: "Embracing Reactive Applications on JVM: a Deep Dive into Modern I/O Models and Vert.x"
+    description: ""
+    url: https://www.infoq.com/articles/reactive-java-vertx-deep-dive/
+  - title: Going reactive with Eclipse Vert.x and RX Java
+    description: ""
+    url: https://blogs.oracle.com/javamagazine/post/going-reactive-with-eclipse-vertx-and-rxjava
+  - title: Vert.x 3.3.0 Features Enhanced Networking Microservices, Testing and More
+    description: ""
+    url: https://www.infoq.com/news/2016/06/Vert.x-3.3.0-release-features
+  - title: Interview with Tim Fox About Vert.x 3, the Original Reactive, Microservice Toolkit for the JVM
+    description: ""
+    url: http://www.infoq.com/articles/vertx-3-tim-fox
+- title: Tutorials
+  links:
+  - title: Introduction to Vert.x
+    description: ""
+    url: https://vertx.io/get-started/
+- title: Front-End
+  links:
+  - title: VertxUI
+    description: A pure Java front-end toolkit with descriptive fluent views-on-models, POJO traffic, JUnit testing on the virtual DOM or mixed-language on a real DOM, and more.
+    url: https://github.com/nielsbaloe/vertxui

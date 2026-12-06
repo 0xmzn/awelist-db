@@ -1,0 +1,233 @@
+- title: Tools
+  links:
+  - title: NimbleText/Live
+    description: Use patterns to manipulate CSV; the world's simplest code generator *.
+    url: https://NimbleText.com/Live
+  - title: PapaParse
+    description: A powerful in-browser CSV parser.
+    url: https://www.papaparse.com
+  - title: d3-dsv
+    description: d3.js parser and formatter module for delimiter-separated values.
+    url: https://github.com/d3/d3-dsv
+  - title: CSVKit
+    description: CSV utilities that includes csvsql / csvgrep / csvstat and more.
+    url: https://csvkit.readthedocs.io/
+  - title: QSV
+    description: A fast CSV command-line toolkit written in Rust, (an update to xsv).
+    url: https://github.com/dathere/qsv
+  - title: sed (gnu tool)
+    description: Stream editor.
+    url: https://www.gnu.org/software/sed/manual/sed.html
+  - title: gawk (gnu tool)
+    description: Text processing and data extraction using [awk](http://pubs.opengroup.org/onlinepubs/009695399/utilities/awk.html).
+    url: https://www.gnu.org/software/gawk/manual/gawk.html
+  - title: awk by example
+    description: Comprehensive examples of using awk.
+    url: "https://github.com/learnbyexample/Command-line-text-processing/blob/master/gnu_awk.md#default-field-separation"
+  - title: Miller
+    description: Like sed / awk / cut / join / sort etc for name-indexed data such as CSV.
+    url: http://johnkerl.org/miller/doc/
+  - title: ParaText
+    description: CSV parsing at 2.5 GB per second.
+    url: https://github.com/wiseio/paratext
+  - title: CSVGet
+    description: Get structured data from sites as CSV.
+    url: http://github.com/fizx/csvget/tree/master
+  - title: CSVfix
+    description: A tool for manipulating CSV data.
+    url: https://code.google.com/p/csvfix/
+  - title: Tad
+    description: A fast free cross-platform CSV viewer.
+    url: https://www.tadviewer.com
+  - title: csvtodashboard
+    description: "Convert, clean, query (SQL) and visualize CSV entirely in the browser - local-first, nothing is uploaded."
+    url: https://csvtodashboard.com
+  - title: Nvd3-tags
+    description: A tiny library for making charts from csv data.
+    url: http://blog.tryolabs.com/2015/02/27/nvd3-tags-a-tiny-library-for-making-charts-from-csv-data/
+  - title: "Powershell: Import-CSV"
+    description: Powerful in-built facility for dealing with CSV ([example](https://gist.github.com/dfinke/786ba9edae1b0265ada10b36a7a11ba9)).
+    url: https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/import-csv
+  - title: CSV Tools
+    description: A collection of useful CSV utilities.
+    url: https://onlinecsvtools.com/
+  - title: graph-cli
+    description: Flexible command line tool to create graphs from CSV data.
+    url: https://github.com/mcastorina/graph-cli
+  - title: CSV to SQL
+    description: Online tool to create insert/update/delete etc from CSV data.
+    url: http://www.convertcsv.com/csv-to-sql.htm
+  - title: "C#: kbCSV"
+    description: An efficient, easy to use .NET parsing and writing library for CSV.
+    url: https://github.com/kentcb/KBCsv/blob/master/README.md
+  - title: csvprintf
+    description: UNIX command line utility for parsing and formatting output based on CSV files.
+    url: https://github.com/archiecobbs/csvprintf
+  - title: Ron's Data Edit
+    description: "(new modern version of [Ron's CSV Editor](https://www.ronsplace.eu/products/ronseditor)) - Handles big files, does miraculous things. A timeless editor for a timeless format."
+    url: https://www.ronsplace.eu/Products/RonsDataEdit
+  - title: Rainbow CSV plugins
+    description: Collection of text editor plugins for CSV/TSV syntax highlighting. Available for [Vim](https://github.com/mechatroner/rainbow_csv), [VS Code](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv), [Atom](https://atom.io/packages/rainbow-csv), [Sublime Text](https://packagecontrol.io/packages/rainbow_csv) and other editors.
+    url: "https://github.com/mechatroner/rainbow_csv#rainbow-csv-in-other-editors"
+  - title: ExtendsClass
+    description: A simple CSV comparator.
+    url: https://extendsclass.com/csv-diff.html
+  - title: Mighty Merge
+    description: join/union csv files.
+    url: https://mightymerge.io/
+  - title: Modern CSV
+    description: A tool for editing CSV files and viewing large files.
+    url: https://www.moderncsv.com/
+  - title: Data Wrangler
+    description: Data Wrangler is a code-centric data cleaning tool that is integrated into VS Code and VS Code Jupyter Notebooks.
+    url: https://github.com/microsoft/vscode-data-wrangler
+  - title: CSV to SQL
+    description: Upload a CSV file, set a table name, and generate SQL inserts instantly.
+    url: https://monapdx.github.io/Frontend-Widgets/csv-to-sql.html
+  - title: SmoothCSV
+    description: A fast, powerful, and intuitive CSV editor for Mac, Windows, and Linux.
+    url: https://smoothcsv.com
+  subcategories:
+  - title: Repair or Validate CSV
+    links:
+    - title: Csvlint.go
+      description: Command line tool for validating CSV files against RFC 4180.
+      url: https://github.com/Clever/csvlint
+    - title: csvstudio
+      description: A smart app to repair syntax errors in very large CSV files.
+      url: http://www.csvstudio.com/
+    - title: scrubcsv
+      description: Remove bad records from a CSV file and normalize (requires rust)
+      url: https://github.com/faradayio/scrubcsv
+    - title: reconcile-csv
+      description: Find relationships between a set of related CSVs
+      url: https://github.com/OpenRefine/reconcile-csv/blob/master/README.md
+- title: Generate Table Schema
+  links:
+  - title: CSV Schema
+    description: "&mdash; Analyzes a CSV file and generates database table schema, all within the browser"
+    url: https://csv-schema.surge.sh/
+  subcategories:
+  - title: Treat CSV as SQL
+    links:
+    - title: TextQL
+      description: Execute SQL against CSV or TSV.
+      url: http://dinedal.github.io/textql/
+    - title: Datasette Facets
+      description: Faceted browse and a JSON API for any CSV File or SQLite DB.
+      url: https://simonwillison.net/2018/May/20/datasette-facets/
+    - title: q
+      description: Run SQL Directly on CSV Files
+      url: https://harelba.github.io/q/
+    - title: RBQL
+      description: Rainbow Query Language, a SQL-like language with JavaScript or Python backend.
+      url: https://rbql.org
+    - title: PSKit Query
+      description: "&mdash; Powershell module lets you run simple queries over objects, including imported with csv"
+      url: "https://github.com/dfinke/PSKit#sql-query"
+  - title: Convert to or from CSV
+    links:
+    - title: CSV to Table
+      description: Convert CSV files to searchable and sortable HTML table.
+      url: https://github.com/vividvilla/csvtotable
+  - title: CSV <-> JSON
+    links:
+    - title: Agnes
+      description: Two way Csv to Json **.
+      url: http://www.secretgeek.net/agnes/twoWay.html
+    - title: csv2json
+      description: online tool to convert your CSV or TSV formatted data to JSON and [vice versa](https://www.csvjson.com/json2csv).
+      url: https://www.csvjson.com/csv2json
+    - title: csv-to-json
+      description: Easy, privacy-friendly and offline-first online csv to json converter.
+      url: https://mango-is.com/tools/csv-to-json/
+- title: Essays
+  links:
+  - title: Thinking about CSV
+    description: Martin Fenner.
+    url: https://blog.datacite.org/thinking-about-csv/
+  - title: In Praise of CSV
+    description: Waldo Jaquith.
+    url: https://usopendata.org/2015/03/10/csv
+  - title: Stop Rolling Your Own CSV Parser!
+    description: Leon Bambrick ***.
+    url: http://www.secretgeek.net/csv_trouble
+  - title: So You Want To Write Your Own CSV code?
+    description: Thomas Burette.
+    url: http://thomasburette.com/blog/2014/05/25/so-you-want-to-write-your-own-CSV-code/
+  - title: Falsehoods Programmers Believe About CSVs
+    description: Jesse Donat.
+    url: https://donatstudios.com/Falsehoods-Programmers-Believe-About-CSVs
+  - title: "ASCII Delimited Text - Not CSV or TAB delimited text"
+    description: Ronald Duncan.
+    url: https://ronaldduncan.wordpress.com/2009/10/31/text-file-formats-ascii-delimited-text-not-csv-or-tab-delimited-text/
+- title: Generate Data
+  links:
+  - title: Fake Name Generator
+    description: Generate fake names with other identity data in bulk for testing.
+    url: https://www.fakenamegenerator.com/order.php
+  - title: Mockium
+    description: Test data generator for CSV / JSON / SQL / XML.
+    url: https://softwium.com/mockium/
+  - title: Mockaroo
+    description: Random data generator for CSV / JSON / SQL / Excel.
+    url: https://www.mockaroo.com/
+- title: Data
+  links:
+  - title: US Data.gov
+    description: 18789+ CSV datasets.
+    url: https://catalog.data.gov/dataset?res_format=CSV
+  - title: Australian Government Open Data
+    description: 2715+ CSV datasets.
+    url: https://data.gov.au/dataset?res_format=CSV
+  - title: Reference data in csv
+    description: Easy-to-use reference data in CSV and JSON formats.
+    url: https://datahub.io/collections/reference-data
+  - title: awesome-public-datasets
+    description: A topic-centric list of high-quality open datasets in public domains.
+    url: https://github.com/awesomedata/awesome-public-datasets
+  - title: United Nations data
+    description: Data from the UN
+    url: https://data.un.org
+- title: Conferences
+  links:
+  - title: csv,conf
+    description: A community conference for data makers everywhere.
+    url: https://csvconf.com/
+- title: Standards
+  links:
+  - title: RFC 4180
+    description: "([html version](http://www.faqs.org/rfcs/rfc4180.html)) - \"*Common format and MIME Type for Comma-Separated Values (CSV) Files*\"."
+    url: https://tools.ietf.org/html/rfc4180
+  - title: Definition of the CSV Format
+    description: ""
+    url: "https://tools.ietf.org/html/rfc4180#section-2"
+  - title: MIME Type Registration of text/csv
+    description: ""
+    url: "https://tools.ietf.org/html/rfc4180#section-3"
+  - title: "W3C: Model for Tabular Data and Metadata on the Web"
+    description: ""
+    url: https://www.w3.org/TR/tabular-data-model/
+  - title: CSV Schema Language
+    description: A language for defining and validating CSV data.
+    url: http://digital-preservation.github.io/csv-schema/csv-schema-1.2.html
+  - title: csv,specs
+    description: Comma-Separated Values (CSV) Format Specifications (and Tests) incl. CSV v1.0, CSV v1.1, CSV Strict, CSV <3 Numerics, CSV<3 JSON, CSV <3 YAML.
+    url: https://github.com/csvspecs
+  - title: Tabular Data Resource
+    description: A [Data Resource](http://frictionlessdata.io/specs/data-resource/) specialized for describing tabular data like CSV files or spreadsheets
+    url: http://frictionlessdata.io/specs/tabular-data-resource/
+  - title: CSVY
+    description: A standard for adding a YAML header to CSV files to describe their format
+    url: https://github.com/csvy/csvy.github.io/blob/master/index.md
+- title: "META: Other similar lists"
+  links:
+  - title: structured-text-tools
+    description: List of command line tools for manipulating CSV / XML / HTML / JSON / INI etc.
+    url: https://github.com/dbohdan/structured-text-tools
+  - title: META-META
+    description: "**This list as CSV**."
+    url: https://raw.githubusercontent.com/secretGeek/AwesomeCSV/master/awesomecsv.csv
+  - title: META-META-META
+    description: A NimbleText pattern that produces this markdown page from this list as a CSV.
+    url: https://nimbletext.com/Live/-971009575/

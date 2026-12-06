@@ -1,0 +1,497 @@
+- title: Core Components
+  links:
+  - title: Cosmos Hub
+    description: ""
+    url: https://github.com/cosmos/gaia
+  - title: Cosmos SDK
+    description: ""
+    url: https://github.com/cosmos/cosmos-sdk/
+  - title: IBC Go
+    description: ""
+    url: https://github.com/cosmos/ibc-go
+  - title: CometBFT
+    description: ""
+    url: https://github.com/cometbft/cometbft
+  - title: CosmWasm
+    description: ""
+    url: https://github.com/CosmWasm/cosmwasm
+  - title: CosmJS
+    description: ""
+    url: https://github.com/cosmos/cosmjs
+  - title: Protobuf
+    description: ""
+    url: https://buf.build/cosmos
+  - title: IAVL
+    description: ""
+    url: https://github.com/cosmos/iavl
+  - title: ICS23
+    description: ""
+    url: https://github.com/cosmos/ics23
+- title: Documentation
+  links:
+  - title: Cosmos Developer Portal
+    description: ""
+    url: https://tutorials.cosmos.network
+  - title: Interchain Developer Academy
+    description: ""
+    url: https://ida.interchain.io/
+  - title: Cosmos SDK
+    description: ""
+    url: https://docs.cosmos.network/
+  - title: IBC
+    description: ""
+    url: https://ibc.cosmos.com/
+  - title: CometBFT
+    description: ""
+    url: https://docs.cometbft.com/
+  - title: Cosmos Hub
+    description: ""
+    url: https://hub.cosmos.network/
+  - title: CosmWasm
+    description: ""
+    url: https://docs.cosmwasm.com/docs/1.0/
+  - title: Cosmology
+    description: ""
+    url: https://cosmology.tech/learn
+- title: Client Libraries
+  subcategories:
+  - title: Go
+    links:
+    - title: Ignite CLI
+      description: All-in-one platform to build, launch, and maintain any crypto application on a sovereign and secured blockchain. Quickly bootstraps a new Cosmos SDK blockchain with UI and support to create new and work conveniently with existing Cosmos SDK modules.
+      url: https://github.com/ignite/cli
+  - title: JavaScript
+    links:
+    - title: cosmos/cosmjs
+      description: The Cosmos JavaScript library.
+      url: https://github.com/cosmos/cosmjs
+    - title: telescope
+      description: Typescript library generator built on top of CosmJS.
+      url: https://github.com/osmosis-labs/telescope
+    - title: chainapsis/cosmosjs
+      description: Chainapsis Signing & API Library.
+      url: https://github.com/chainapsis/cosmosjs
+    - title: cosmos-client/cosmos-client-ts
+      description: JavaScript / TypeScript client for Cosmos SDK blockchains.
+      url: https://github.com/cosmos-client/cosmos-client-ts
+    - title: cosmology-tech/chain-registry
+      description: A npm package for the official Cosmos Chain Registry.
+      url: https://github.com/cosmology-tech/chain-registry
+    - title: strangelove-ventures/graz
+      description: Collection of React hooks to interact with wallets, signers, signing clients, etc.
+      url: https://github.com/strangelove-ventures/graz
+    - title: cosmology-tech/create-cosmos-app
+      description: A npm package to bootstrap a Cosmos Web UI.
+      url: https://github.com/cosmology-tech/create-cosmos-app
+    - title: cosmology-tech/cosmos-kit
+      description: A wallet connector for the Cosmos.
+      url: https://github.com/cosmology-tech/cosmos-kit
+    - title: nabla-studio/quirks
+      description: A universal wallet adapter for your Cosmos dApps, that works on both mobile and browser.
+      url: https://github.com/nabla-studio/quirks
+    - title: toschdev/bip44
+      description: Cosmos BIP44 implementation in JavaScript for development and education learning.
+      url: https://github.com/toschdev/cosmos-bip44
+  - title: Python
+    links:
+    - title: cosmpy
+      description: A Python client library for interacting with blockchains based on the Cosmos SDK.
+      url: https://github.com/fetchai/cosmpy
+    - title: pyCosmicWrap
+      description: A python3 wrapper around Cosmos API/RPC.
+      url: https://github.com/ChihuahuaChain/pyCosmicWrap/
+    - title: mospy
+      description: A Python library to create and sign transactions for Cosmos SDK based coins.
+      url: https://github.com/ctrl-Felix/mospy
+    - title: cosmospy-protobuf
+      description: A Python library containing all compiled protobuf files (works very good for grpc).
+      url: https://github.com/ctrl-Felix/cosmospy-protobuf
+    - title: fx-py-sdk
+      description: The Cosmos Python client library.
+      url: https://github.com/functionx/fx-py-sdk
+  - title: Rust
+    links:
+    - title: CosmWasm/cosmwasm
+      description: WebAssembly Smart Contracts for the Cosmos SDK.
+      url: https://github.com/CosmWasm/cosmwasm
+    - title: iqlusioninc/stdtx
+      description: A collection of open source Rust crates from iqlusion.
+      url: https://github.com/iqlusioninc/crates
+    - title: peggyjv/ocular
+      description: A client library for Cosmos SDK chains focusing on pleasant UX.
+      url: https://github.com/peggyjv/ocular
+- title: Block Explorers
+  links:
+  - title: ATOMScan
+    description: ""
+    url: https://atomscan.com
+  - title: Big Dipper
+    description: "[Source](https://github.com/forbole/big-dipper-2.0-cosmos)"
+    url: https://bigdipper.live
+  - title: IOBScan
+    description: ""
+    url: https://ibc.iobscan.io/
+  - title: Mintscan
+    description: ""
+    url: https://www.mintscan.io
+  - title: Mintscan for Cosmos Hub Testnet
+    description: ""
+    url: https://cosmoshub-testnet.mintscan.io/cosmoshub-testnet
+  - title: NG Explorers
+    description: ""
+    url: https://explorers.guru/
+  - title: Ping.pub
+    description: "[Source](https://github.com/ping-pub/explorer)"
+    url: https://ping.pub
+  - title: Stake ID
+    description: ""
+    url: https://stake.id
+  subcategories:
+  - title: Visual Block Explorers
+    description: View Inter-Blockchain Communication (IBC) transfer activity. The map traces IBC transactions between different blockchains (called zones in the Cosmos Hub) to display accurate aggregate information about the pulse of the entire Cosmos ecosystem.
+    links:
+    - title: Map of Zones
+      description: "[Source](https://github.com/mapofzones)"
+      url: https://mapofzones.com/?period=24
+    - title: Mintscan
+      description: Interchain Explorer by Cosmostation.
+      url: https://hub.mintscan.io
+  - title: Terminal Block Explorers
+    description: Explore Cosmos SDK blockchains via a terminal.
+    links:
+    - title: gex
+      description: GEX In-Terminal Explorer.
+      url: https://github.com/cosmos/gex
+    - title: cshtop
+      description: Cosmos htop , Blocks visualizer on terminal.
+      url: https://github.com/gsk967/cshtop
+    - title: pvtop
+      description: Consensus visualizer on terminal.
+      url: https://github.com/blockpane/pvtop
+    - title: tmtop
+      description: Htop-like visualiser of consensus inspired by pvtop that allows showing upgrade info, working with consumer chains and non-Cosmos chains and way more.
+      url: https://github.com/quokkastake/tmtop
+- title: Chain Registry
+  description: A registry containing standardized metadata from most Cosmos chains.
+  links:
+  - title: cosmos/chain-registry
+    description: ""
+    url: https://github.com/cosmos/chain-registry/
+  - title: Cosmos directory
+    description: "[Source](https://github.com/eco-stake/cosmos-directory)"
+    url: https://cosmos.directory
+  - title: cosmology-tech/chain-registry
+    description: A npm package for the official Cosmos Chain Registry.
+    url: https://github.com/cosmology-tech/chain-registry
+- title: Validators
+  description: "Popular block explorers provide a list of active validators. The easiest entry point to view validator profiles is from a block explorer:"
+  links:
+  - title: List on Mintscan
+    description: ""
+    url: https://www.mintscan.io/cosmos/validators
+  - title: List on ATOMScan
+    description: ""
+    url: https://atomscan.com/validators
+  - title: List on BigDipper
+    description: ""
+    url: https://cosmos.bigdipper.live/validators
+  - title: List on Kujira POD
+    description: ""
+    url: https://pod.kujira.app/cosmoshub-4
+- title: Monitoring
+  links:
+  - title: PANIC Monitoring and Alerting For Blockchains
+    description: An open source monitoring and alerting solution for Cosmos SDK, Substrate, and Chainlink-based nodes.
+    url: https://github.com/SimplyVC/panic
+  - title: Prometheus Exporter
+    description: An integrated Prometheus exporter for the Cosmos SDK.
+    url: https://github.com/node-a-team/Cosmos-IE
+  - title: Cosmos Chains Dashboard
+    description: A Grafana dashboard to monitor Cosmos SDK and Tendermint-based blockchain nodes.
+    url: https://github.com/zhangyelong/cosmos-dashboard
+  - title: Chain Pulse
+    description: Relayed IBC packets monitor with Prometheus exporter.
+    url: https://github.com/informalsystems/chainpulse
+  - title: missed-blocks-checker
+    description: Monitor validators' missed blocks on multiple Cosmos chains and send its notifications to Telegram.
+    url: https://github.com/QuokkaStake/missed-blocks-checker
+  - title: Nodes Checker
+    description: Check your nodes status online, receive instant notification if something is wrong with your validator node.
+    url: https://t.me/NodesGuru_bot
+  - title: Cosmon
+    description: Observability tool for Cosmos and other Tendermint applications.
+    url: https://github.com/iqlusioninc/cosmon
+  - title: Tenderduty
+    description: Comprehensive monitoring tool for Tendermint chains. Its primary function is to alert a validator if they are missing blocks, and more.
+    url: https://github.com/blockpane/tenderduty
+  - title: UpgradesWatchdog
+    description: SoftwareUpgradeProposal & GitHub Releases telegram monitoring tool.
+    url: https://github.com/ChihuahuaChain/UpgradesWatchdog
+  - title: cosmos-node-exporter
+    description: A Prometheus exporter to scrape data on your node sync status, Cosmovisor upgrades and GitHub version mismatches, useful for node operators and validators.
+    url: https://github.com/QuokkaStake/cosmos-node-exporter.git
+  - title: cosmos-wallets-exporter
+    description: A Prometheus exporter to scrape data on wallets balance, useful to get notified if your wallet balance is too low.
+    url: https://github.com/QuokkaStake/cosmos-wallets-exporter.git
+  - title: cosmos-validators-exporter
+    description: A Prometheus exporter to scrape data about a validator (missed blocks, delegators count, total staked amount, rankings, etc.)
+    url: https://github.com/QuokkaStake/cosmos-validators-exporter.git
+  - title: cosmos-validator-monitoring-service(CVMS)
+    description: Integrated monitoring system for validators in the Cosmos app chain ecosystem.
+    url: https://github.com/cosmostation/cvms
+  - title: cosmos-proposals-checker
+    description: A bot that sends you a notification on multiple Cosmos chains if your wallet hasn't voted on any proposal.
+    url: https://github.com/QuokkaStake/cosmos-proposals-checker.git
+  - title: cosmos-transactions-bot
+    description: A bot that sends you notifications on any transactions you want to be subscribed to on multiple Cosmos chains.
+    url: https://github.com/QuokkaStake/cosmos-transactions-bot.git
+- title: Indexers
+  links:
+  - title: Cosmscan
+    description: An indexer engine for Cosmos chains.
+    url: https://github.com/cosmscan/cosmscan-go
+  - title: interchain-indexer
+    description: A cosmos blockchain indexer in Python.
+    url: https://github.com/Reecepbcups/interchain-indexer
+  - title: Cosmos Indexer
+    description: A generalized DB schema indexer with correlation and direct database indexing in Go.
+    url: https://github.com/DefiantLabs/cosmos-indexer
+  - title: BDJuno
+    description: All the chains' data that are queried from the RPC and gRPC endpoints are stored inside a PostgreSQL database on top of which GraphQL APIs can then be created using Hasura.
+    url: https://github.com/forbole/bdjuno
+- title: Frameworks
+  links:
+  - title: Cosmos SDK
+    description: A Framework for Building High Value Public Blockchains in Go.
+    url: https://github.com/cosmos/cosmos-sdk/
+  - title: Orga
+    description: ABCI framework for state machine transitions in Rust.
+    url: https://github.com/nomic-io/orga
+  - title: CosmosSwift
+    description: Build blockchain applications in Swift on top of the Tendermint consensus.
+    url: https://github.com/CosmosSwift
+  - title: ABCI-RS
+    description: Rust crate for creating ABCI applications.
+    url: https://github.com/devashishdxt/abci-rs
+  - title: CosmRS
+    description: Framework for building Cosmos blockchain applications in Rust.
+    url: https://github.com/cosmos/cosmos-rust/tree/main/cosmrs
+- title: Virtual Machines
+  description: Modules or frameworks for virtual machines that run in the Cosmos SDK
+  links:
+  - title: Agoric SDK
+    description: Agoric JavaScript Smart Contract Platform.
+    url: https://github.com/Agoric/agoric-sdk
+  - title: CosmWasm
+    description: WASM Virtual Machine & Rust Smart Contracts.
+    url: https://github.com/CosmWasm/cosmwasm
+  - title: Ethermint
+    description: Ethereum Virtual Machine.
+    url: https://github.com/evmos/ethermint
+  - title: Polaris
+    description: Modular Ethereum Virtual Machine.
+    url: https://github.com/berachain/polaris
+- title: IBC
+  links:
+  - title: IBCprotocol.dev
+    description: IBC Protocol website.
+    url: https://ibcprotocol.dev/
+  - title: Interchain Standards
+    description: Interchain Standards (ICS) for the Cosmos network & interchain ecosystem.
+    url: https://github.com/cosmos/ibc/
+  - title: cosmos/ibc-go
+    description: Inter-Blockchain Communication protocol (IBC) implementation in Go.
+    url: https://github.com/cosmos/ibc-go
+  - title: cosmos/ibc-rs
+    description: Rust implementation of the Inter-Blockchain Communication (IBC) protocol.
+    url: https://github.com/cosmos/ibc-rs
+  - title: interchaintest
+    description: E2E testing framework for IBC Chains.
+    url: https://github.com/strangelove-ventures/interchaintest
+  - title: cosmos/relayer
+    description: IBC Relayer in Go.
+    url: https://github.com/cosmos/relayer
+  - title: informalsystems/hermes
+    description: IBC Relayer in Rust.
+    url: https://github.com/informalsystems/hermes
+  - title: confio/ts-relayer
+    description: IBC Relayer in TypeScript.
+    url: https://github.com/confio/ts-relayer
+  - title: local-interchain
+    description: Quickly spin up a local IBC development environment on any operating system.
+    url: https://github.com/Reecepbcups/local-interchain
+  - title: IBC-escrow-auditor
+    description: Standalone tool to check and report on-chain token amounts against the IBC lockup account on counterparty chain.
+    url: https://github.com/Cordtus/ibc-escrow
+- title: Testing
+  links:
+  - title: interchaintest
+    description: E2E testing framework for IBC Chains.
+    url: https://github.com/strangelove-ventures/interchaintest
+  - title: atomkraft
+    description: E2E testing framework of Cosmos SDK blockchains.
+    url: https://github.com/informalsystems/atomkraft-cosmos
+  - title: python-iavl
+    description: IAVL inspection tool implemented in Python.
+    url: https://github.com/crypto-com/python-iavl
+  - title: cosmos-sdk-codeql
+    description: CodeQL queries for common Cosmos SDK bugs.
+    url: https://github.com/crypto-com/cosmos-sdk-codeql
+  - title: tm-load-test
+    description: CometBFT load test application.
+    url: https://github.com/informalsystems/tm-load-test
+  - title: cosmosloadtester
+    description: Load tester for Cosmos SDK blockchains.
+    url: https://github.com/orijtech/cosmosloadtester
+  - title: CometMock
+    description: Drop-in replacement for CometBFT in end-to-end tests.
+    url: https://github.com/informalsystems/CometMock
+  - title: quint
+    description: Executable specification language with delightful tooling.
+    url: https://github.com/informalsystems/quint
+  - title: apalache
+    description: "APALACHE: symbolic model checker for TLA+ and Quint."
+    url: https://github.com/informalsystems/apalache
+- title: Templates
+  description: Templates to help you get started with building a Cosmos SDK blockchain.
+  links:
+  - title: ignite
+    description: Quickly bootstrap a new Cosmos SDK blockchain with UI and support to create new and work conveniently with existing Cosmos SDK modules.
+    url: https://github.com/cli
+  - title: cosmosregistry/example
+    description: Template and example repository of a Cosmos SDK module.
+    url: https://github.com/cosmosregistry/example
+  - title: cosmosregistry/chain-minimal
+    description: Template and example of a minimal Cosmos SDK blockchain.
+    url: https://github.com/cosmosregistry/chain-minimal
+  - title: spawn
+    description: Generate a new Cosmos SDK blockchain with testing, GitHub integrations, and easy instant testnets.
+    url: https://github.com/rollchains/spawn
+- title: Tools
+  subcategories:
+  - title: CLI
+    links:
+    - title: tmkms
+      description: Key Management System for Tendermint validators.
+      url: https://github.com/iqlusioninc/tmkms
+    - title: cosmosvisor
+      description: Automates Cosmos SDK application binary upgrades.
+      url: "https://github.com/cosmos/cosmos-sdk/tree/main/cosmovisor#readme"
+    - title: cosmosvanity
+      description: CLI tool for generating Cosmos vanity addresses.
+      url: https://github.com/hukkinj1/cosmosvanity
+    - title: findaccount
+      description: Helps identify if an account exists on multiple Cosmos chains with the same address.
+      url: https://github.com/blockpane/findaccount
+    - title: lens
+      description: CLI tool to interact with any Cosmos chain supporting the core Cosmos-SDK modules.
+      url: https://github.com/strangelove-ventures/lens
+    - title: cosmology
+      description: CLI tool for making cryptocurrency trades, joining liquidity pools, and stake rewards on Osmosis.
+      url: https://github.com/cosmology-tech/cosmology
+    - title: multisig
+      description: CLI tool for managing multisig accounts on Cosmos SDK chains.
+      url: https://github.com/informalsystems/multisig
+    - title: cosmos-genesis-tinkerer
+      description: CLI tool for modifying Cosmos genesis files.
+      url: https://github.com/hyphacoop/cosmos-genesis-tinkerer
+    - title: airdrop-tools
+      description: CLI scripts to help distribute a variety of tokens from multiple formats.
+      url: https://github.com/Reecepbcups/airdrop-tools
+    - title: cosmos.nix
+      description: "[Nix](https://nixos.org/) support for Cosmos and CosmWasm."
+      url: https://github.com/informalsystems/cosmos.nix
+  - title: GUI
+    links:
+    - title: REStake
+      description: Auto-compounder app for Cosmos blockchains using Authz ([source](https://github.com/eco-stake/restake)).
+      url: https://restake.app
+    - title: Cosmfaucet
+      description: Self-hosted faucet service for Cosmos based blockchain.
+      url: https://github.com/scalalang2/cosmfaucet
+    - title: Cosmos Notifier
+      description: Governance notification tool for Telegram and Discord ([source](https://github.com/shifty11/cosmos-notifier)).
+      url: https://cosmos-notifier.decrypto.online
+    - title: Skip:Go
+      description: IBC token transfers, automated swapping and multi-hop routing ([source](https://github.com/skip-mev/skip-go-app)).
+      url: https://go.skip.build
+  - title: Bots
+    links:
+    - title: Cosmos Discord Faucet
+      description: A configurable Discord faucet for Cosmos SDK blockchains.
+      url: https://github.com/0x4139/cosmos-discord-faucet
+    - title: Cosmos Discord Bot
+      description: A general-purpose Discord bot for Cosmos SDK blockchains.
+      url: https://github.com/okp4/discord-bot
+    - title: cosmos-proposals-checker
+      description: A bot to notify you if your wallets didn't vote on proposal on multiple Cosmos SDK chains.
+      url: https://github.com/QuokkaStake/cosmos-proposals-checker.git
+    - title: cosmos-transactions-bot
+      description: Get notified about transactions matching the filters you want on multiple Cosmos SDK chains.
+      url: https://github.com/QuokkaStake/cosmos-transactions-bot.git
+    - title: cosmos-balance-bot
+      description: Get notified about your wallet balance on multiple Cosmos SDK chains at a set interval.
+      url: https://github.com/Reecepbcups/cosmos-balance-bot
+    - title: validator-stats-notifications
+      description: Discord announcements including ranking, delegations over time, and unique delegators.
+      url: https://github.com/Reecepbcups/validator-stats-notifs
+    - title: Secret Stashh NFT Bot
+      description: A discord bot to get notified of sales, auctions, and purchases for a Secret Network NFT collection.
+      url: https://github.com/Reecepbcups/stashh-bot
+    - title: DAODAO Treasury Bot
+      description: A discord bot that keeps up with a DAO's treasury fiat value.
+      url: https://github.com/Reecepbcups/dao-treasury-bot
+    - title: Cosmos Price Bot
+      description: A discord bot that nicknames to the USD price of any cosmos token via a DEX.
+      url: https://github.com/Reecepbcups/cosmos-price-bot
+- title: Node Operations
+  subcategories:
+  - title: Utilities
+    links:
+    - title: Cosmos Cache
+      description: Optimize Cosmos queries by caching responses for predefined sets of time (regex).
+      url: https://github.com/Reecepbcups/cosmos-endpoint-cache
+    - title: cosmos-operator
+      description: Cosmos Operator is a kubernetes operator for managing cosmos nodes.
+      url: https://github.com/strangelove-ventures/cosmos-operator
+    - title: Wallet-generator
+      description: Manually generate a keypair + wallet addresses from mnemonic, pubkey + wallet addresses from privkey, or wallet addresses from pubkey. Accepts arbitrary HDpath (incl. cointype)
+      url: https://github.com/Cordtus/wallet_generator
+- title: Blogs
+  description: As the ecosystem grows, so does the content. DYOR and follow the projects you find interesting.
+  links:
+  - title: What is Cosmos?
+    description: ""
+    url: https://cosmos.network/intro/
+  - title: Cosmos Blog
+    description: ""
+    url: https://blog.cosmos.network/
+  - title: Interchain Foundation Blog
+    description: ""
+    url: https://interchain-io.medium.com
+  subcategories:
+  - title: Articles
+    links:
+    - title: "Cosmos Dev Series: Cosmos Blockchain Upgrade"
+      description: ""
+      url: https://zerofruit.medium.com/cosmos-dev-series-cosmos-sdk-based-blockchain-upgrade-b5e99181554c
+    - title: Hardening guides
+      description: ""
+      url: https://cyber.orijtech.com/scsec/cosmos-hardening
+    - title: How to connect your frontend to Cosmos blockchain
+      description: ""
+      url: https://dev.to/kikiding/how-to-connect-your-frontend-to-cosmos-blockchain-5fcn
+    - title: (Not So) Smart Cosmos, examples of common Cosmos app vulnerabilities
+      description: ""
+      url: https://github.com/crytic/building-secure-contracts/tree/master/not-so-smart-contracts/cosmos
+    - title: Go coding guide
+      description: ""
+      url: https://cyber.orijtech.com/scsec/cosmos-go-coding-guide
+    - title: "The Cosmos Security Handbook - Part 1"
+      description: ""
+      url: https://www.faulttolerant.xyz/2024-01-16-cosmos-security-1
+- title: Related
+  links:
+  - title: Awesome CosmWasm
+    description: ""
+    url: https://github.com/InterWasm/cw-awesome

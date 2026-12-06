@@ -1,0 +1,356 @@
+- title: Articles
+  links:
+  - title: Small focused modules
+    description: ""
+    url: "https://github.com/sindresorhus/ama/issues/10#issuecomment-117766328"
+  - title: Unix philosophy and Node.js
+    description: Write programs that do one thing and do it well.
+    url: http://blog.izs.me/post/48281998870/unix-philosophy-and-nodejs
+  - title: Writing small modules
+    description: ""
+    url: https://web.archive.org/web/20180302125059/https://substack.net/how_I_write_modules
+  - title: "Semver: A Primer"
+    description: "*(Must read!)*"
+    url: https://nodesource.com/blog/semver-a-primer/
+  - title: "Semver: Tilde and Caret"
+    description: ""
+    url: https://nodesource.com/blog/semver-tilde-and-caret/
+  - title: Offline installation of npm packages
+    description: ""
+    url: https://addyosmani.com/blog/using-npm-offline/
+  - title: Task automation with npm run
+    description: ""
+    url: https://web.archive.org/web/20180302164842/http://substack.net/task_automation_with_npm_run
+  - title: How to use npm as a build tool
+    description: ""
+    url: https://www.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/
+  - title: Install npm packages globally without sudo on macOS and Linux
+    description: ""
+    url: https://github.com/sindresorhus/guides/blob/main/npm-global-without-sudo.md
+  - title: Optimizing the footprint of an npm package
+    description: ""
+    url: https://medium.com/@goldglovecb/npm-needs-a-personal-trainer-537e0f8859c6
+  - title: The Art of Node
+    description: An introduction to Node.js and client-side development with npm.
+    url: "https://github.com/maxogden/art-of-node#modules"
+  - title: Why npm scripts?
+    description: An introduction to npm scripts with common packages and scripts, as well as a boilerplate project.
+    url: https://css-tricks.com/why-npm-scripts/
+- title: Tools
+  subcategories:
+  - title: Web
+    links:
+    - title: npms
+      description: Superb package search with deep analysis of package quality using a [myriad of metrics](https://npms.io/about).
+      url: https://npms.io
+    - title: NodeICO
+      description: Package badges.
+      url: https://nodei.co/
+    - title: Libraries.io
+      description: Package discovery.
+      url: https://libraries.io/npm
+    - title: npm-stat
+      description: Statistics charts for packages.
+      url: http://npm-stat.com
+    - title: npmgraph
+      description: Visualization of dependencies.
+      url: http://npm.anvaka.com
+    - title: npm trends
+      description: Compare package download counts over time.
+      url: http://www.npmtrends.com
+    - title: npm-top
+      description: npm users by downloads.
+      url: https://gist.github.com/bcoe/dcc961b869bbf6685002
+    - title: npm semver calculator
+      description: Visually explore what versions of a package a semver range matches.
+      url: http://semver.npmjs.com
+    - title: ghub.io
+      description: Redirects to the GitHub repo of an npm package.
+      url: https://ghub.io
+    - title: moiva
+      description: Discover and compare packages.
+      url: https://moiva.io
+    - title: npmx.dev
+      description: Fast and modern viewer for the npm registry.
+      url: https://npmx.dev
+  - title: Browser extensions
+    links:
+    - title: Octo-Linker
+      description: Chrome extension to navigate across npm packages on GitHub with ease.
+      url: https://chrome.google.com/webstore/detail/octo-linker/jlmafbaeoofdegohdhinkhilhclaklkp
+    - title: npm-hub
+      description: Chrome extension to explore npm dependencies on GitHub repos.
+      url: https://chrome.google.com/webstore/detail/npm-hub/kbbbjimdjbjclaebffknlabpogocablj
+    - title: github-npm-stats
+      description: View npm download stats on GitHub.
+      url: https://chrome.google.com/webstore/detail/github-npm-stats/oomfflokggoffaiagenekchfnpighcef
+    - title: npm-search-update
+      description: Chrome extension to quickly search for dependencies and monitor changes from the npm registry.
+      url: https://chrome.google.com/webstore/detail/npm-search-update/kagpoplamlmaonpddimnnigiojimihnh
+  - title: CLI
+    links:
+    - title: zsh-better-npm-completion
+      description: Better ZSH completion for npm.
+      url: https://github.com/lukechilds/zsh-better-npm-completion
+    - title: npkill
+      description: Easily find and remove old and heavy node_modules folders.
+      url: https://github.com/voidcosmos/npkill
+- title: Packages
+  subcategories:
+  - title: Publishing
+    links:
+    - title: np
+      description: A better `npm publish`.
+      url: https://github.com/sindresorhus/np
+    - title: publish-please
+      description: Publish packages safely and gracefully.
+      url: https://github.com/inikulin/publish-please
+    - title: npm-release
+      description: Making releasing to npm so easy a kitten could probably do it™.
+      url: https://github.com/phuu/npm-release
+    - title: pkgfiles
+      description: List all files which would be published in a package.
+      url: https://github.com/timoxley/pkgfiles
+    - title: release-it
+      description: Automate releases for Git repositories and/or npm packages. Changelog generation, GitHub/GitLab releases, etc.
+      url: https://github.com/webpro/release-it
+    - title: semantic-release
+      description: Fully automated package publishing.
+      url: https://github.com/semantic-release/semantic-release
+  - title: Registry
+    links:
+    - title: npm-name
+      description: Check whether a package name is available on npm.
+      url: https://github.com/sindresorhus/npm-name-cli
+    - title: package-json
+      description: Get the package.json of a package from the npm registry.
+      url: https://github.com/sindresorhus/package-json
+    - title: latest-version
+      description: Get the latest version of an npm package.
+      url: https://github.com/sindresorhus/latest-version-cli
+    - title: npm-keyword
+      description: Get a list of npm packages with a certain keyword.
+      url: https://github.com/sindresorhus/npm-keyword
+    - title: npm-user
+      description: Get user info of an npm user.
+      url: https://github.com/sindresorhus/npm-user
+    - title: npm-email
+      description: Get the email of an npm user.
+      url: https://github.com/sindresorhus/npm-email
+    - title: npm-user-packages
+      description: Get packages by an npm user.
+      url: https://github.com/kevva/npm-user-packages-cli
+    - title: dpn
+      description: Get the dependents of a user's npm packages.
+      url: https://github.com/gillstrom/dpn
+    - title: npm-stats
+      description: Get data from an npm registry.
+      url: https://github.com/hughsk/npm-stats
+    - title: npm-cli-login
+      description: Log in to npm.
+      url: https://github.com/postmanlabs/npm-cli-login
+    - title: nrm
+      description: Registry manager.
+      url: https://github.com/Pana/nrm
+    - title: npm-register
+      description: Easy to set up and maintain npm registry and proxy.
+      url: https://github.com/dickeyxxx/npm-register
+    - title: verdaccio
+      description: Lightweight private npm proxy registry.
+      url: https://github.com/verdaccio/verdaccio
+    - title: cloudsmith
+      description: A fully managed package management SaaS with support for public and private npm registries (and many others).
+      url: https://cloudsmith.io/l/npm-registry/
+    - title: RepoFlow
+      description: A simple and easy-to-use package management platform, available for both cloud and self-hosted deployments.
+      url: https://www.repoflow.io
+  - title: Other
+    links:
+    - title: npm-home
+      description: Open the npm page of a package.
+      url: https://github.com/sindresorhus/npm-home
+    - title: gh-home
+      description: Open the GitHub page of a package.
+      url: https://github.com/sindresorhus/gh-home
+    - title: david
+      description: Check if your package dependencies are out of date.
+      url: https://github.com/alanshaw/david
+    - title: npm-check
+      description: Check for outdated, incorrect, and unused dependencies, as well as interactive update.
+      url: https://github.com/dylang/npm-check
+    - title: npm-upgrade
+      description: Update outdated npm dependencies interactively.
+      url: https://github.com/th0r/npm-upgrade
+    - title: npm-shrinkwrap
+      description: A consistent shrinkwrap tool.
+      url: https://github.com/uber/npm-shrinkwrap
+    - title: npm-windows-upgrade
+      description: Upgrade npm on Windows.
+      url: https://github.com/felixrieseberg/npm-windows-upgrade
+    - title: generator-nm
+      description: Scaffold out an npm package.
+      url: https://github.com/sindresorhus/generator-nm
+    - title: package-up
+      description: Find the closest package.json file.
+      url: https://github.com/sindresorhus/package-up
+    - title: read-package-up
+      description: Read the closest package.json file.
+      url: https://github.com/sindresorhus/read-package-up
+    - title: normalize-package-data
+      description: Normalize package metadata.
+      url: https://github.com/npm/normalize-package-data
+    - title: package-config
+      description: Get namespaced config from the closest package.json.
+      url: https://github.com/sindresorhus/package-config
+    - title: npm-run-path
+      description: Run locally installed binaries in the terminal by name like with global ones.
+      url: https://github.com/sindresorhus/npm-run-path
+    - title: local-npm
+      description: Use npm [offline](https://addyosmani.com/blog/using-npm-offline/).
+      url: https://github.com/nolanlawson/local-npm
+    - title: npe
+      description: CLI for inspecting and editing properties in package.json.
+      url: https://github.com/zeke/npe
+    - title: engine-deps
+      description: Manage Node.js version specific dependencies with ease.
+      url: https://github.com/samccone/engine-deps
+    - title: enpeem-search
+      description: Search packages by scraping the npm web search.
+      url: https://github.com/amovah/enpeem-search
+    - title: npm-issues
+      description: Search known issues of all your packages at once.
+      url: https://github.com/seanzarrin/npm-issues
+    - title: john
+      description: Make npm3's flat dependencies easier to find and sort.
+      url: https://github.com/davej/john
+    - title: ntl
+      description: Interactive CLI menu to list & run npm tasks.
+      url: https://github.com/ruyadorno/ntl
+    - title: decheck
+      description: Explore dependencies of npm packages in the command-line.
+      url: https://github.com/egoist/decheck
+    - title: shrinkpack
+      description: Lock down your dependencies and install offline.
+      url: https://github.com/JamieMason/shrinkpack
+    - title: redrun
+      description: Expand scripts from package.json to improve execution speed.
+      url: https://github.com/coderaiser/redrun
+    - title: package-size
+      description: Get the bundle size of an npm package.
+      url: https://github.com/egoist/package-size
+    - title: synp
+      description: Convert yarn.lock to package-lock.json and vice versa.
+      url: https://github.com/imsnif/synp
+    - title: npm-run-all
+      description: CLI tool to run multiple npm-scripts in parallel or serial.
+      url: https://github.com/mysticatea/npm-run-all
+    - title: onchange
+      description: Watch files and folders and run a command when something changed.
+      url: https://github.com/Qard/onchange
+    - title: cli-error-notifier
+      description: Sends native desktop notifications when npm scripts fail.
+      url: https://github.com/micromata/cli-error-notifier
+    - title: luna
+      description: App to manage npm dependencies.
+      url: https://github.com/rvpanoz/luna
+    - title: emma-cli
+      description: Interactive CLI package search utility.
+      url: https://github.com/maticzav/emma-cli
+    - title: lockfile-lint
+      description: Lint lockfiles for improved security and trust policies to mitigate malicious package injection and insecure lockfile resources.
+      url: https://github.com/lirantal/lockfile-lint
+- title: Clients
+  links:
+  - title: yarn
+    description: Fast, reliable, and secure dependency management.
+    url: https://github.com/yarnpkg/yarn
+  - title: npm
+    description: The official client.
+    url: https://github.com/npm/cli
+  - title: pnpm
+    description: Fast, disk space efficient package manager.
+    url: https://github.com/pnpm/pnpm
+- title: Tips
+  subcategories:
+  - title: Standalone version of a package
+    description: Quickly get a standalone version of a package that is browserified and usable in the browser.
+    links:
+    - title: https://wzrd.in/standalone/object-assign
+      description: ""
+      url: https://wzrd.in/standalone/object-assign
+    - title: https://wzrd.in/standalone/object-assign@4.0.0
+      description: ""
+      url: https://wzrd.in/standalone/object-assign@4.0.0
+- title: FAQ
+  links:
+  - title: Check in node_modules vs. shrinkwrap
+    description: ""
+    url: http://stackoverflow.com/questions/11459733/check-in-node-modules-vs-shrinkwrap
+  - title: What is the difference between Bower and npm?
+    description: ""
+    url: http://stackoverflow.com/questions/18641899/what-is-the-difference-between-bower-and-npm
+  - title: What does `^` mean in package.json versioning?
+    description: ""
+    url: http://stackoverflow.com/questions/22137778/what-does-mean-in-package-json-versioning
+  - title: Find the version of an installed npm package
+    description: ""
+    url: http://stackoverflow.com/questions/10972176/find-the-version-of-an-installed-npm-package
+  - title: What's the difference between dependencies, devDependencies, and peerDependencies in package.json?
+    description: ""
+    url: http://stackoverflow.com/questions/18875674/whats-the-difference-between-dependencies-devdependencies-and-peerdependencies
+- title: Community
+  links:
+  - title: "`#npm` on Freenode"
+    description: ""
+    url: http://webchat.freenode.net/?channels=npm
+  - title: Stack Overflow
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/npm
+  - title: Reddit
+    description: ""
+    url: https://www.reddit.com/r/npm
+  - title: Twitter
+    description: ""
+    url: https://twitter.com/npmjs
+  - title: Blog
+    description: ""
+    url: https://blog.npmjs.org
+- title: Documentation
+  links:
+  - title: Official
+    description: ""
+    url: https://docs.npmjs.com
+  - title: Troubleshooting
+    description: ""
+    url: https://github.com/npm/npm/wiki/Troubleshooting
+  - title: Semantic versioning
+    description: ""
+    url: https://docs.npmjs.com/getting-started/semantic-versioning
+  - title: Fixing npm permissions
+    description: ""
+    url: https://docs.npmjs.com/getting-started/fixing-npm-permissions
+  - title: package.json
+    description: ""
+    url: https://docs.npmjs.com/files/package.json
+  - title: npm run script
+    description: ""
+    url: https://docs.npmjs.com/cli/run-script
+  - title: Stats API
+    description: ""
+    url: https://github.com/npm/download-counts
+- title: Support
+  links:
+  - title: npm.community
+    description: ""
+    url: https://npm.community/c/support
+  - title: Twitter
+    description: ""
+    url: https://twitter.com/npm_support
+  - title: Contact form
+    description: ""
+    url: https://www.npmjs.com/support
+- title: Related
+  links:
+  - title: awesome-nodejs
+    description: ""
+    url: https://github.com/sindresorhus/awesome-nodejs

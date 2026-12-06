@@ -1,0 +1,671 @@
+- title: Third-Party Extensions
+  subcategories:
+  - title: Admin
+    links:
+    - title: FastAdmin
+      description: Easy-to-use admin dashboard for FastAPI (also Flask and Django), inspired by Django Admin.
+      url: https://github.com/vsdudakov/fastadmin
+    - title: FastAPI Admin
+      description: Functional admin panel that provides a user interface for performing CRUD operations on your data. Currently only works with the Tortoise ORM.
+      url: https://github.com/fastapi-admin/fastapi-admin
+    - title: FastAPI Amis Admin
+      description: A high-performance, efficient and easily extensible FastAPI admin framework.
+      url: https://github.com/amisadmin/fastapi-amis-admin
+    - title: Piccolo Admin
+      description: A powerful and modern admin GUI, using the Piccolo ORM.
+      url: https://github.com/piccolo-orm/piccolo_admin
+    - title: SQLAlchemy Admin
+      description: Admin Panel for FastAPI/Starlette that works with SQLAlchemy models.
+      url: https://github.com/smithyhq/sqladmin
+    - title: Starlette Admin
+      description: Admin framework for FastAPI/Starlette, supporting SQLAlchemy, SQLModel, MongoDB, and ODMantic.
+      url: https://github.com/jowilf/starlette-admin
+  - title: Auth
+    links:
+    - title: AuthX
+      description: Customizable Authentications and Oauth2 management for FastAPI.
+      url: https://github.com/yezz123/AuthX
+    - title: FastAPI Auth
+      description: Pluggable auth that supports the OAuth2 Password Flow with JWT access and refresh tokens.
+      url: https://github.com/dmontagu/fastapi-auth
+    - title: FastAPI Azure Auth
+      description: Azure AD authentication for your APIs with single and multi tenant support.
+      url: https://github.com/Intility/fastapi-azure-auth
+    - title: FastAPI Casbin Auth
+      description: Authorization which supports various access control models like RBAC, ReBAC and ABAC through Casbin.
+      url: https://github.com/apache/casbin-python-fastapi-casbin-auth
+    - title: FastAPI Cloud Auth
+      description: Simple integration between FastAPI and cloud authentication services (AWS Cognito, Auth0, Firebase Authentication).
+      url: https://github.com/tokusumi/fastapi-cloudauth
+    - title: FastAPI Login
+      description: Account management and authentication (based on [Flask-Login](https://github.com/maxcountryman/flask-login)).
+      url: https://github.com/maxrdu/fastapi_login
+    - title: FastAPI JWT Auth
+      description: JWT auth (based on [Flask-JWT-Extended](https://github.com/vimalloc/flask-jwt-extended)).
+      url: https://github.com/IndominusByte/fastapi-jwt-auth
+    - title: FastAPI Permissions
+      description: Row-level permissions.
+      url: https://github.com/holgi/fastapi-permissions
+    - title: FastAPI Security
+      description: Implements authentication and authorization as dependencies in FastAPI.
+      url: https://github.com/jacobsvante/fastapi-security
+    - title: FastAPI Simple Security
+      description: Out-of-the-box API key security manageable through path operations.
+      url: https://github.com/mrtolkien/fastapi_simple_security
+    - title: FastAPI Users
+      description: Account management, authentication, authorization.
+      url: https://github.com/fastapi-users/fastapi-users
+    - title: FastAPI Zitadel Auth
+      description: OAuth2 using the IAM platform [Zitadel](https://github.com/zitadel/zitadel).
+      url: https://github.com/cleanenergyexchange/fastapi-zitadel-auth
+  - title: CyberSecurity
+    links:
+    - title: FastAPI Guard
+      description: Rate Limiting, Automatically Ban IPs, Penetration Attack Detection, Whitelist/blacklist (countries, IPs, Cloud Providers), User Agent Filtering, Geolocation, Redis integration for persistence, and more.
+      url: https://github.com/rennf93/fastapi-guard
+    - title: secure
+      description: Define and apply HTTP security headers consistently in FastAPI apps using ASGI middleware and a single configuration object.
+      url: https://github.com/TypeError/secure
+  - title: Databases
+    subcategories:
+    - title: ORMs
+      links:
+      - title: Edgy ORM
+        description: Complex databases made simple.
+        url: https://github.com/dymmond/edgy
+      - title: FastAPI SQLAlchemy
+        description: Simple integration between FastAPI and [SQLAlchemy](https://www.sqlalchemy.org/).
+        url: https://github.com/mfreeborn/fastapi-sqlalchemy
+      - title: Fastapi-SQLA
+        description: SQLAlchemy extension for FastAPI with support for pagination, asyncio, and pytest.
+        url: https://github.com/dialoguemd/fastapi-sqla
+      - title: FastAPIwee
+        description: A simple way to create REST API based on [PeeWee](https://github.com/coleifer/peewee) models.
+        url: https://github.com/Ignisor/FastAPIwee
+      - title: FastSQLA
+        description: Async SQLAlchemy 2.0+ extension for FastAPI with SQLModel support, built-in pagination & more.
+        url: https://github.com/hadrien/FastSQLA
+      - title: GINO
+        description: A lightweight asynchronous ORM built on top of SQLAlchemy core for Python asyncio.
+        url: https://github.com/python-gino/gino
+      - title: FastAPI Example
+        description: ""
+        url: https://github.com/leosussan/fastapi-gino-arq-uvicorn
+      - title: ORM
+        description: An async ORM.
+        url: https://github.com/encode/orm
+      - title: ormar
+        description: Ormar is an async ORM that uses Pydantic validation and can be used directly in FastAPI requests and responses so you are left with only one set of models to maintain. Alembic migrations included.
+        url: https://collerek.github.io/ormar/
+      - title: FastAPI Example
+        description: Using FastAPI with ormar.
+        url: https://collerek.github.io/ormar/latest/fastapi/
+      - title: Piccolo
+        description: An async ORM and query builder, supporting Postgres and SQLite, with batteries (migrations, security, etc).
+        url: https://github.com/piccolo-orm/piccolo
+      - title: FastAPI Examples
+        description: Using FastAPI with Piccolo.
+        url: https://github.com/piccolo-orm/piccolo_examples
+      - title: Tortoise ORM
+        description: An easy-to-use asyncio ORM (Object Relational Mapper) inspired by Django.
+        url: https://tortoise.github.io
+      - title: FastAPI Example
+        description: An example of the Tortoise-ORM FastAPI integration.
+        url: https://tortoise.github.io/examples/fastapi.html
+      - title: "Tutorial: Setting up Tortoise ORM with FastAPI"
+        description: ""
+        url: https://web.archive.org/web/20200523174158/https://robwagner.dev/tortoise-fastapi-setup/
+      - title: Aerich
+        description: Tortoise ORM migrations tools.
+        url: https://github.com/tortoise/aerich
+      - title: Saffier ORM
+        description: The only Python ORM you will ever need.
+        url: https://github.com/tarsil/saffier
+      - title: SQLModel
+        description: SQLModel (which is powered by Pydantic and SQLAlchemy) is a library for interacting with SQL databases from Python code, with Python objects.
+        url: https://sqlmodel.tiangolo.com/
+    - title: Query Builders
+      links:
+      - title: asyncpgsa
+        description: A wrapper around [asyncpg](https://github.com/MagicStack/asyncpg) for use with [SQLAlchemy Core](https://docs.sqlalchemy.org/en/latest/core/).
+        url: https://github.com/CanopyTax/asyncpgsa
+      - title: Databases
+        description: Async SQL query builder that works on top of the [SQLAlchemy Core](https://docs.sqlalchemy.org/en/latest/core/) expression language.
+        url: https://github.com/encode/databases
+      - title: PyPika
+        description: A SQL query builder that exposes the full richness of the SQL language.
+        url: https://github.com/kayak/pypika
+    - title: ODMs
+      links:
+      - title: Beanie
+        description: Asynchronous Python ODM for MongoDB, based on [Motor](https://motor.readthedocs.io/en/stable/) and [Pydantic](https://pydantic.dev/docs/), which supports data and schema migrations out of the box.
+        url: https://github.com/BeanieODM/beanie
+      - title: MongoEngine
+        description: A Document-Object Mapper (think ORM, but for document databases) for working with MongoDB from Python.
+        url: https://github.com/MongoEngine/mongoengine
+      - title: Motor
+        description: Asynchronous Python driver for MongoDB.
+        url: https://motor.readthedocs.io/
+      - title: ODMantic
+        description: AsyncIO MongoDB ODM integrated with [Pydantic](https://pydantic.dev/docs/).
+        url: https://art049.github.io/odmantic/
+      - title: PynamoDB
+        description: A pythonic interface to Amazon's DynamoDB.
+        url: https://github.com/pynamodb/PynamoDB
+    - title: Other Tools
+      links:
+      - title: Pydantic-SQLAlchemy
+        description: Convert SQLAlchemy models to [Pydantic](https://pydantic.dev/docs/) models.
+        url: https://github.com/tiangolo/pydantic-sqlalchemy
+      - title: FastAPI-CamelCase
+        description: CamelCase JSON support for FastAPI utilizing [Pydantic](https://pydantic.dev/docs/).
+        url: https://nf1s.github.io/fastapi-camelcase/
+      - title: CamelCase Models with FastAPI and Pydantic
+        description: Accompanying blog post from the author of the extension.
+        url: https://medium.com/analytics-vidhya/camel-case-models-with-fast-api-and-pydantic-5a8acb6c0eee
+  - title: Dependency Injection
+    links:
+    - title: modern-di
+      description: Dependency injection framework with IoC container and scopes, with a [FastAPI integration](https://github.com/modern-python/modern-di-fastapi).
+      url: https://github.com/modern-python/modern-di
+    - title: Wireup
+      description: Inject dependencies with zero runtime overhead in FastAPI; Share dependencies across web, cli or other interfaces.
+      url: https://github.com/maldoinc/wireup
+  - title: Developer Tools
+    links:
+    - title: FastAPI Code Generator
+      description: Create a FastAPI app from an OpenAPI file, enabling schema-driven development.
+      url: https://github.com/koxudaxi/fastapi-code-generator
+    - title: FastAPI Client Generator
+      description: "Generate a mypy- and IDE-friendly API client from an OpenAPI spec."
+      url: https://github.com/dmontagu/fastapi_client
+    - title: FastAPI Cruddy Framework
+      description: A companion library to FastAPI designed to bring the development productivity of Ruby on Rails, Ember.js or Sails.js to the FastAPI ecosystem.
+      url: https://github.com/mdconaway/fastapi-cruddy-framework
+    - title: FastAPI MVC
+      description: Developer productivity tool for making high-quality FastAPI production-ready APIs.
+      url: https://github.com/fastapi-mvc/fastapi-mvc
+    - title: FastAPI Profiler
+      description: A FastAPI Middleware of joerick/pyinstrument to check your service performance.
+      url: https://github.com/sunhailin-Leo/fastapi_profiler
+    - title: FastAPI Versioning
+      description: API versioning.
+      url: https://github.com/DeanWay/fastapi-versioning
+    - title: Jupyter Notebook REST API
+      description: Run your Jupyter notebooks as RESTful API endpoints.
+      url: https://github.com/Invictify/Jupter-Notebook-REST-API
+    - title: Manage FastAPI
+      description: CLI tool for generating and managing FastAPI projects.
+      url: https://github.com/ycd/manage-fastapi
+    - title: msgpack-asgi
+      description: Automatic [MessagePack](https://msgpack.org/) content negotiation.
+      url: https://github.com/florimondmanca/msgpack-asgi
+    - title: python-cqrs
+      description: Event-Driven Architecture Framework with CQRS, Transaction Outbox, Saga orchestration, seamless FastAPI/FastStream integration.
+      url: https://github.com/pypatterns/python-cqrs
+  - title: Email
+    links:
+    - title: FastAPI Mail
+      description: Lightweight mail system for sending emails and attachments (individual and bulk).
+      url: https://github.com/sabuhish/fastapi-mail
+  - title: Utils
+    links:
+    - title: Apitally
+      description: API analytics, monitoring, and request logging for FastAPI.
+      url: https://github.com/apitally/apitally-py
+    - title: ASGI Correlation ID
+      description: Request ID logging middleware.
+      url: https://github.com/snok/asgi-correlation-id
+    - title: chanx
+      description: Typed WebSocket handlers with Pydantic validation, groups and broadcasting, AsyncAPI 3.0 docs and generated Python and TypeScript clients.
+      url: https://github.com/chanx-dev/chanx
+    - title: FastAPI Cache
+      description: A simple lightweight cache system.
+      url: https://github.com/comeuplater/fastapi_cache
+    - title: FastAPI Cache
+      description: A tool to cache FastAPI response and function results, with support for Redis, Memcached, DynamoDB, and in-memory backends.
+      url: https://github.com/long2ice/fastapi-cache
+    - title: FastAPI Chameleon
+      description: Adds integration of the Chameleon template language to FastAPI.
+      url: https://github.com/mikeckennedy/fastapi-chameleon
+    - title: FastAPI CloudEvents
+      description: "[CloudEvents](https://cloudevents.io/) integration for FastAPI."
+      url: https://github.com/sasha-tkachev/fastapi-cloudevents
+    - title: FastAPI Contrib
+      description: "Opinionated set of utilities: pagination, auth middleware, permissions, custom exception handlers, MongoDB support, and Opentracing middleware."
+      url: https://github.com/identixone/fastapi_contrib
+    - title: FastAPI FastCRUD
+      description: ") - Robust async CRUD operations and flexible endpoint creation utilities."
+      url: https://github.com/benavlabs/fastcrud
+    - title: FastAPI Events
+      description: Asynchronous event dispatching/handling library for FastAPI and Starlette.
+      url: https://github.com/melvinkcx/fastapi-events
+    - title: FastAPI FeatureFlags
+      description: Simple implementation of feature flags for FastAPI.
+      url: https://github.com/Pytlicek/fastapi-featureflags
+    - title: FastAPI Injectable
+      description: Use FastAPI's dependency injection outside route handlers in CLI tools, background tasks, workers, and more.
+      url: https://github.com/JasperSui/fastapi-injectable
+    - title: FastAPI Jinja
+      description: Adds integration of the Jinja template language to FastAPI.
+      url: https://github.com/AGeekInside/fastapi-jinja
+    - title: FastAPI Lazy
+      description: Lazy package to start your project using FastAPI.
+      url: https://github.com/yezz123/fastango
+    - title: FastAPI Limiter
+      description: A request rate limiter for FastAPI.
+      url: https://github.com/long2ice/fastapi-limiter
+    - title: FastAPI Listing
+      description: A library to design/build listing APIs using component-based architecture, inbuilt query paginator, sorter, django-admin like filters & much more.
+      url: https://github.com/danielhasan1/fastapi-listing
+    - title: FastAPI MQTT
+      description: An extension for the MQTT protocol.
+      url: https://github.com/sabuhish/fastapi-mqtt
+    - title: FastAPI Opentracing
+      description: Opentracing middleware and database tracing support for FastAPI.
+      url: https://github.com/wesdu/fastapi-opentracing
+    - title: FastAPI Pagination
+      description: Pagination for FastAPI.
+      url: https://github.com/uriyyo/fastapi-pagination
+    - title: FastAPI Plugins
+      description: Redis and Scheduler plugins.
+      url: https://github.com/madkote/fastapi-plugins
+    - title: FastAPI ServiceUtils
+      description: Generator for creating API services.
+      url: https://github.com/skallfass/fastapi_serviceutils
+    - title: FastAPI Shield
+      description: General FastAPI library for writing any generic endpoint decorators capable of lazy dependencies injection.
+      url: https://github.com/jymchng/fastapi-shield
+    - title: FastAPI SocketIO
+      description: Easy integration for FastAPI and SocketIO.
+      url: https://github.com/pyropy/fastapi-socketio
+    - title: FastAPI Utilities
+      description: "Reusable utilities: class-based views, response inferring router, periodic tasks, timing middleware, SQLAlchemy session, OpenAPI spec simplification."
+      url: https://github.com/fastapiutils/fastapi-utils
+    - title: FastAPI Viewsets
+      description: Django REST Framework-inspired ViewSets for FastAPI, enabling class-based CRUD endpoint organization with automatic route registration.
+      url: https://github.com/svalench/fastapi_viewsets
+    - title: FastAPI Websocket Pub/Sub
+      description: The classic pub/sub pattern made easily accessible and scalable over the web and across your cloud in realtime.
+      url: https://github.com/authorizon/fastapi_websocket_pubsub
+    - title: FastAPI Websocket RPC
+      description: RPC (bidirectional JSON RPC) over Websockets made easy, robust, and production ready.
+      url: https://github.com/authorizon/fastapi_websocket_rpc
+    - title: OpenTelemetry FastAPI Instrumentation
+      description: Library provides automatic and manual instrumentation of FastAPI web frameworks, instrumenting http requests served by applications utilizing the framework.
+      url: https://github.com/open-telemetry/opentelemetry-python-contrib/tree/main/instrumentation/opentelemetry-instrumentation-fastapi
+    - title: Prerender Python Starlette
+      description: Starlette middleware for Prerender.
+      url: https://github.com/BeeMyDesk/prerender-python-starlette
+    - title: Prometheus FastAPI Instrumentator
+      description: A configurable and modular Prometheus Instrumentator for your FastAPI application.
+      url: https://github.com/trallnag/prometheus-fastapi-instrumentator
+    - title: SlowApi
+      description: Rate limiter (based on [Flask-Limiter](https://flask-limiter.readthedocs.io)).
+      url: https://github.com/laurents/slowapi
+    - title: Starlette Context
+      description: Allows you to store and access the request data anywhere in your project, useful for logging.
+      url: https://github.com/tomwojcik/starlette-context
+    - title: Starlette Exporter
+      description: One more prometheus integration for FastAPI and Starlette.
+      url: https://github.com/stephenhillier/starlette_exporter
+    - title: Starlette OpenTracing
+      description: Opentracing support for Starlette and FastAPI.
+      url: https://github.com/acidjunk/starlette-opentracing
+    - title: Starlette Prometheus
+      description: Prometheus integration for FastAPI and Starlette.
+      url: https://github.com/perdy/starlette-prometheus
+    - title: Strawberry GraphQL
+      description: Python GraphQL library based on dataclasses.
+      url: https://github.com/strawberry-graphql/strawberry
+    - title: Pydantic Resolve
+      description: Turns pydantic class into a powerful composable computing container by introducing resolve and post-process hooks.
+      url: https://github.com/KLR-Pattern/pydantic-resolve
+- title: Resources
+  subcategories:
+  - title: Official Resources
+    links:
+    - title: Documentation
+      description: Comprehensive documentation.
+      url: https://fastapi.tiangolo.com/
+    - title: Tutorial
+      description: Official tutorial showing you how to use FastAPI with most of its features, step by step.
+      url: https://fastapi.tiangolo.com/tutorial/
+    - title: Source Code
+      description: Hosted on GitHub.
+      url: https://github.com/fastapi/fastapi
+    - title: Discord
+      description: Chat with other FastAPI users.
+      url: https://discord.com/invite/VQjSZaeJmf
+  - title: External Resources
+    links:
+    - title: TestDriven.io FastAPI
+      description: Multiple FastAPI-specific articles that focus on developing and testing production-ready RESTful APIs, serving up machine learning models, and more.
+      url: https://testdriven.io/blog/topics/fastapi/
+  - title: Podcasts
+    links:
+    - title: Build The Next Generation Of Python Web Applications With FastAPI
+      description: In this episode of [Podcast Init](https://www.pythonpodcast.com/), the creator of FastAPI, [Sebastián Ramirez](https://tiangolo.com/), shares his motivations for building FastAPI and how it works under the hood.
+      url: https://www.pythonpodcast.com/fastapi-web-application-framework-episode-259/
+    - title: FastAPI on PythonBytes
+      description: Nice overview of the project.
+      url: https://pythonbytes.fm/episodes/show/123/time-to-right-the-py-wrongs?time_in_sec=855
+  - title: Articles
+    links:
+    - title: FastAPI has Ruined Flask Forever for Me
+      description: ""
+      url: https://medium.com/data-science/fastapi-has-ruined-flask-forever-for-me-73916127da
+    - title: Why we switched from Flask to FastAPI for production machine learning
+      description: In-depth look at why you may want to move from Flask to FastAPI.
+      url: https://medium.com/@calebkaiser/why-we-switched-from-flask-to-fastapi-for-production-machine-learning-765aab9b3679
+  - title: Tutorials
+    links:
+    - title: Async SQLAlchemy with FastAPI
+      description: Learn how to use SQLAlchemy asynchronously.
+      url: https://stribny.name/posts/fastapi-asyncalchemy/
+    - title: Deploy Machine Learning Models with Keras, FastAPI, Redis and Docker
+      description: ""
+      url: https://medium.com/analytics-vidhya/deploy-machine-learning-models-with-keras-fastapi-redis-and-docker-4940df614ece
+    - title: Developing and Testing an Asynchronous API with FastAPI and Pytest
+      description: Develop and test an asynchronous API with FastAPI, Postgres, Pytest, and Docker using Test-Driven Development.
+      url: https://testdriven.io/blog/fastapi-crud/
+    - title: FastAPI for Flask Users
+      description: Learn FastAPI with a side-by-side code comparison to Flask.
+      url: https://amitness.com/posts/fastapi-vs-flask
+    - title: FastAPI Session Leak Detection
+      description: Diagnose and fix long-running SQLAlchemy sessions and connection pool exhaustion in production.
+      url: https://www.logiclooptech.dev/fastapi-session-leak-detection-sqlalchemy-long-running/
+    - title: Implementing FastAPI Services – Abstraction and Separation of Concerns
+      description: FastAPI application and service structure for a more maintainable codebase.
+      url: https://camillovisini.com/coding/abstracting-fastapi-services
+    - title: "Introducing FARM Stack - FastAPI, React, and MongoDB"
+      description: Getting started with a complete FastAPI web application stack.
+      url: https://www.mongodb.com/docs/languages/python/pymongo-driver/current/integrations/fastapi-integration/
+    - title: Multitenancy with FastAPI, SQLAlchemy and PostgreSQL
+      description: Learn how to make FastAPI applications multi-tenant ready.
+      url: https://mergeboard.com/blog/6-multitenancy-fastapi-sqlalchemy-postgresql/
+    - title: Real-time data streaming using FastAPI and WebSockets
+      description: Learn how to stream data from FastAPI directly into a real-time chart.
+      url: https://stribny.name/posts/real-time-data-streaming-using-fastapi-and-websockets/
+    - title: Running FastAPI applications in production
+      description: Use Gunicorn with systemd for production deployments.
+      url: https://stribny.name/posts/fastapi-production/
+    - title: Serving Machine Learning Models with FastAPI in Python
+      description: Use FastAPI to quickly and easily deploy and serve machine learning models in Python as a RESTful API.
+      url: https://medium.com/@8B_EC/tutorial-serving-machine-learning-models-with-fastapi-in-python-c1a27319c459
+    - title: Streaming video with FastAPI
+      description: Learn how to serve video streams.
+      url: https://stribny.name/posts/fastapi-video/
+    - title: Using Hypothesis and Schemathesis to Test FastAPI
+      description: Apply property-based testing to FastAPI.
+      url: https://testdriven.io/blog/fastapi-hypothesis/
+  - title: Talks
+    links:
+    - title: "PyConBY 2020: Serve ML models easily with FastAPI"
+      description: From the talk by Sebastian Ramirez you will learn how to easily build a production-ready web (JSON) API for your ML models with FastAPI, including best practices by default.
+      url: https://www.youtube.com/watch?v=z9K5pwb0rt8
+    - title: "PyCon UK 2019: FastAPI from the ground up"
+      description: This talk shows how to build a simple REST API for a database from the ground up using FastAPI.
+      url: https://www.youtube.com/watch?v=3DLwPcrE5mA
+  - title: Videos
+    links:
+    - title: Building a Stock Screener with FastAPI
+      description: A you build a web-based stock screener with FastAPI, you'll be introduced to many of FastAPI's features, including Pydantic models, dependency injection, background tasks, and SQLAlchemy integration.
+      url: https://www.youtube.com/watch?v=5GorMC2lPpk
+    - title: Building Web APIs Using FastAPI
+      description: Use FastAPI to build a web application programming interface (RESTful API).
+      url: https://www.youtube.com/watch?v=Pe66M8mn-wA
+    - title: "FastAPI - A Web Framework for Python"
+      description: See how to do numeric validations with FastAPI.
+      url: https://www.youtube.com/watch?v=PUhio8CprhI&list=PL5gdMNl42qynpY-o43Jk3evfxEKSts3HS
+    - title: FastAPI vs. Django vs. Flask
+      description: Which framework is best for Python in 2020? Which uses async/await the best? Which is the fastest?
+      url: https://www.youtube.com/watch?v=9YBAOYQOzWs
+    - title: Serving Machine Learning Models As API with FastAPI
+      description: Build a machine learning API with FastAPI.
+      url: https://www.youtube.com/watch?v=mkDxuRvKUL8
+  - title: Courses
+    links:
+    - title: Test-Driven Development with FastAPI and Docker
+      description: Learn how to build, test, and deploy a text summarization microservice with Python, FastAPI, and Docker.
+      url: https://testdriven.io/courses/tdd-fastapi/
+    - title: Modern APIs with FastAPI and Python
+      description: A course designed to get you creating new APIs running in the cloud with FastAPI quickly.
+      url: https://training.talkpython.fm/courses/modern-fastapi-apis
+    - title: Full Web Apps with FastAPI Course
+      description: You'll learn to build full web apps with FastAPI, equivalent to what you can do with Flask or Django.
+      url: https://training.talkpython.fm/courses/full-html-web-applications-with-fastapi
+    - title: The Definitive Guide to Celery and FastAPI
+      description: Learn how to add Celery to a FastAPI application to provide asynchronous task processing.
+      url: https://testdriven.io/courses/fastapi-celery/
+  - title: Best Practices
+    links:
+    - title: FastAPI Best Practices
+      description: Collection of best practices in a GitHub repo.
+      url: https://github.com/zhanymkanov/fastapi-best-practices
+    - title: FastAPI-Dishka-FastStream
+      description: Combines FastAPI, dishka, faststream, sqlalchemy, pydantic.
+      url: https://github.com/faststream-community/fastapi-dishka-faststream
+    - title: FastAPI Clean Example
+      description: Clean Architecture backend example built with FastAPI.
+      url: https://github.com/ivan-borovets/fastapi-clean-example
+- title: Hosting
+  subcategories:
+  - title: PaaS
+    description: (Platforms-as-a-Service)
+    links:
+    - title: AWS Elastic Beanstalk
+      description: ""
+      url: https://aws.amazon.com/elasticbeanstalk/
+    - title: Fly
+      description: ([tutorial](https://fly.io/docs/python/frameworks/fastapi/), [Deploy from a Git repo](https://github.com/fly-apps/hello-fastapi))
+      url: https://fly.io
+    - title: Google App Engine
+      description: ""
+      url: https://cloud.google.com/appengine
+    - title: Heroku
+      description: ([Step-by-step tutorial](https://tutlinks.com/create-and-deploy-fastapi-app-to-heroku/), [ML model on Heroku tutorial](https://testdriven.io/blog/fastapi-machine-learning/))
+      url: https://www.heroku.com/
+    - title: Microsoft Azure App Service
+      description: ""
+      url: https://azure.microsoft.com/en-us/products/app-service/
+  - title: IaaS
+    description: (Infrastructure-as-a-Service)
+    links:
+    - title: AWS EC2
+      description: ""
+      url: https://aws.amazon.com/ec2/
+    - title: Google Compute Engine
+      description: ""
+      url: https://cloud.google.com/compute
+    - title: Digital Ocean
+      description: ""
+      url: https://www.digitalocean.com/
+    - title: Linode
+      description: ""
+      url: https://www.linode.com/
+  - title: Serverless
+    description: "Frameworks:"
+    links:
+    - title: Chalice
+      description: ""
+      url: https://github.com/aws/chalice
+    - title: Mangum
+      description: Adapter for running ASGI applications with AWS Lambda and API Gateway.
+      url: https://mangum.io/
+    - title: Vercel
+      description: (formerly Zeit) ([example](https://github.com/Snailedlt/Markdown-Videos)).
+      url: https://vercel.com/
+    - title: AWS Lambda
+      description: ([example](https://github.com/iwpnd/fastapi-aws-lambda-example))
+      url: https://aws.amazon.com/lambda/
+    - title: Google Cloud Functions
+      description: ""
+      url: https://cloud.google.com/functions
+    - title: Azure Functions
+      description: ""
+      url: https://azure.microsoft.com/en-us/products/functions/
+    - title: Google Cloud Run
+      description: ([example](https://github.com/anthonycorletti/cloudrun-fastapi))
+      url: https://cloud.google.com/run
+- title: Projects
+  subcategories:
+  - title: Boilerplate
+    links:
+    - title: "Full Stack FastAPI and PostgreSQL - Base Project Generator"
+      description: Full Stack FastAPI Template , which includes FastAPI, React, SQLModel, PostgreSQL, Docker, GitHub Actions, automatic HTTPS, and more (developed by the creator of FastAPI, [Sebastián Ramírez](https://github.com/tiangolo)).
+      url: https://github.com/fastapi/full-stack-fastapi-template
+    - title: FastAPI and Tortoise ORM
+      description: Powerful but simple template for web APIs w/ FastAPI (as web framework) and Tortoise-ORM (for working via database without headache).
+      url: https://github.com/prostomarkeloff/fastapi-tortoise
+    - title: FastAPI + SQLAlchemy 2 + PostgreSQL Template
+      description: Dockerized starter with dependency injection (modern-di), Alembic migrations, and a justfile workflow.
+      url: https://github.com/modern-python/fastapi-sqlalchemy-template
+    - title: FastAPI Model Server Skeleton
+      description: Skeleton app to serve machine learning models production-ready.
+      url: https://github.com/eightBEC/fastapi-ml-skeleton
+    - title: cookiecutter-spacy-fastapi
+      description: Quick deployments of spaCy models with FastAPI.
+      url: https://github.com/microsoft/cookiecutter-spacy-fastapi
+    - title: cookiecutter-fastapi
+      description: "Cookiecutter template for FastAPI projects using: Machine Learning, Poetry, Azure Pipelines and pytest."
+      url: https://github.com/arthurhenrique/cookiecutter-fastapi
+    - title: openapi-python-client
+      description: Generate modern FastAPI Python clients (via FastAPI) from OpenAPI.
+      url: https://github.com/openapi-generators/openapi-python-client
+    - title: Pywork
+      description: "[Yeoman](https://yeoman.io/) generator to scaffold a FastAPI app."
+      url: https://github.com/vutran1710/YeomanPywork
+    - title: fastapi-gino-arq-uvicorn
+      description: Template for a high-performance async REST API, in Python. FastAPI + GINO + Arq + Uvicorn (w/ Redis and PostgreSQL).
+      url: https://github.com/leosussan/fastapi-gino-arq-uvicorn
+    - title: FastAPI and React Template
+      description: Full stack cookiecutter boilerplate using FastAPI, TypeScript, Docker, PostgreSQL, and React.
+      url: https://github.com/Buuntu/fastapi-react
+    - title: FastAPI Nano
+      description: Simple FastAPI template with factory pattern architecture.
+      url: https://github.com/rednafi/fastapi-nano
+    - title: FastAPI template
+      description: Flexible, lightweight FastAPI project generator. It includes support for SQLAlchemy, multiple databases, CI/CD, Docker, and Kubernetes.
+      url: https://github.com/s3rius/FastAPI-template
+    - title: FastAPI on Google Cloud Run
+      description: Boilerplate for API building with FastAPI, SQLModel, and Google Cloud Run.
+      url: https://github.com/anthonycorletti/cloudrun-fastapi
+    - title: FastAPI with Firestore
+      description: Boilerplate for API building with FastAPI and Google Cloud Firestore.
+      url: https://github.com/anthonycorletti/firestore-fastapi
+    - title: fastapi-alembic-sqlmodel-async
+      description: This is a project template which uses FastAPI, Alembic, and async SQLModel as ORM.
+      url: https://github.com/vargasjona/fastapi-alembic-sqlmodel-async
+    - title: fastapi-starter-project
+      description: A project template which uses FastAPI, SQLModel, Alembic, Pytest, Docker, GitHub Actions CI.
+      url: https://github.com/mirzadelic/fastapi-starter-project
+    - title: "Full Stack FastAPI and MongoDB - Base Project Generator"
+      description: Full stack, modern web application generator, which includes FastAPI, MongoDB, Docker, Celery, React frontend, automatic HTTPS and more.
+      url: https://github.com/mongodb-labs/full-stack-fastapi-mongodb
+    - title: Uvicorn Poetry FastAPI Project Template
+      description: Cookiecutter project template for starting a FastAPI application. Runs in a Docker container with Uvicorn ASGI server on Kubernetes. Supports AMD64 and ARM64 CPU architectures.
+      url: https://github.com/max-pfeiffer/uvicorn-poetry-fastapi-project-template
+    - title: FastAPI Agent Blueprint
+      description: DDD layered template where generic base classes give async CRUD with no boilerplate, domains self-register on discovery, and pre-commit hooks block cross-layer imports at commit time.
+      url: https://github.com/Mr-DooSun/fastapi-agent-blueprint
+  - title: Docker Images
+    links:
+    - title: inboard
+      description: Docker images to power your FastAPI apps and help you ship faster.
+      url: https://github.com/br3ndonland/inboard
+    - title: uvicorn-gunicorn-fastapi-docker
+      description: Docker image with Uvicorn managed by Gunicorn for high-performance FastAPI web applications in Python 3.7 and 3.6 with performance auto-tuning.
+      url: https://github.com/tiangolo/uvicorn-gunicorn-fastapi-docker
+    - title: uvicorn-gunicorn-poetry
+      description: Docker image with Gunicorn using Uvicorn workers for running Python web applications. Uses Poetry for managing dependencies and setting up a virtual environment. Supports AMD64 and ARM64 CPU architectures.
+      url: https://github.com/max-pfeiffer/uvicorn-gunicorn-poetry
+    - title: uvicorn-poetry
+      description: Docker image with Uvicorn ASGI server for running Python web applications on Kubernetes. Uses Poetry for managing dependencies and setting up a virtual environment. Supports AMD64 and ARM64 CPU architectures.
+      url: https://github.com/max-pfeiffer/uvicorn-poetry
+  - title: Open Source Projects
+    links:
+    - title: Astrobase
+      description: Simple, fast, and secure deployments anywhere.
+      url: https://github.com/anthonycorletti/astrobase
+    - title: Awesome FastAPI Projects
+      description: Organized list of projects that use FastAPI.
+      url: https://github.com/Kludex/awesome-fastapi-projects
+    - title: Bitcart
+      description: Platform for merchants, users and developers which offers easy setup and use.
+      url: https://github.com/bitcart/bitcart
+    - title: Bali
+      description: Simplify Cloud Native Microservices development base on FastAPI and gRPC.
+      url: https://github.com/bali-framework/bali
+    - title: Bunnybook
+      description: A tiny social network built with FastAPI, React+RxJs, Neo4j, PostgreSQL, and Redis.
+      url: https://github.com/pietrobassi/bunnybook
+    - title: Coronavirus-tg-api
+      description: API for tracking the global coronavirus (COVID-19, SARS-CoV-2) outbreak.
+      url: https://github.com/egbakou/coronavirus-tg-api
+    - title: Dispatch
+      description: Manage security incidents.
+      url: https://github.com/Netflix/dispatch
+    - title: Async flavor
+      description: ""
+      url: https://github.com/testdrivenio/fastapi-crud-async
+    - title: Sync Flavor
+      description: ""
+      url: https://github.com/testdrivenio/fastapi-crud-sync
+    - title: FastAPI with Observability
+      description: "Observe FastAPI app with three pillars of observability: Traces (Tempo), Metrics (Prometheus), Logs (Loki) on Grafana through OpenTelemetry and OpenMetrics."
+      url: https://github.com/Blueswen/fastapi-observability
+    - title: FastAPI Websocket Broadcast
+      description: Websocket 'broadcast' demo.
+      url: https://github.com/kthwaite/fastapi-websocket-broadcast
+    - title: FastAPI with Celery, RabbitMQ, and Redis
+      description: Minimal example utilizing FastAPI and Celery with RabbitMQ for task queue, Redis for Celery backend, and Flower for monitoring the Celery tasks.
+      url: https://github.com/GregaVrbancic/fastapi-celery
+    - title: FuturamaAPI
+      description: A REST and GraphQL playground built with best practices, providing WebSockets, SSE, callbacks, secret messages, and more.
+      url: https://github.com/koldakov/futuramaapi
+    - title: JeffQL
+      description: Simple authentication and login API using GraphQL and JWT.
+      url: https://github.com/yezz123/JeffQL/
+    - title: JSON-RPC Server
+      description: JSON-RPC server based on FastAPI.
+      url: https://github.com/smagafurov/fastapi-jsonrpc
+    - title: Mailer
+      description: Dead-simple mailer micro-service for static websites.
+      url: https://github.com/rclement/mailer
+    - title: Markdown-Videos
+      description: API for generating thumbnails to embed into your markdown content.
+      url: https://github.com/Snailedlt/Markdown-Videos
+    - title: Nemo
+      description: Be productive with Nemo.
+      url: https://github.com/harshitsinghai77/nemo-backend
+    - title: OPAL (Open Policy Administration Layer)
+      description: Real-time authorization updates on top of Open-Policy; built with FastAPI, Typer, and FastAPI WebSocket pub/sub.
+      url: https://github.com/authorizon/opal
+    - title: OSBot-Fast-API
+      description: Type-safe FastAPI wrapper that provides middleware, HTTP event tracking, AWS Lambda integration, test utilities, and auto-conversion between Type_Safe, Pydantic, and dataclasses.
+      url: https://github.com/owasp-sbot/OSBot-Fast-API
+    - title: Polar
+      description: A funding and monetization platform for developers, built with FastAPI, SQLAlchemy, Alembic, and Arq.
+      url: https://github.com/polarsource/polar
+    - title: "RealWorld Example App - mongo"
+      description: ""
+      url: https://github.com/markqiu/fastapi-mongodb-realworld-example-app
+    - title: "RealWorld Example App - postgres"
+      description: ""
+      url: https://github.com/nsidnev/fastapi-realworld-example-app
+    - title: redis-streams-fastapi-chat
+      description: A simple Redis Streams backed chat app using Websockets, Asyncio and FastAPI/Starlette.
+      url: https://github.com/leonh/redis-streams-fastapi-chat
+    - title: Sprites as a service
+      description: Generate your personal 8-bit avatars using Cellular Automata.
+      url: https://github.com/ljvmiranda921/sprites-as-a-service
+    - title: Slackers
+      description: Slack webhooks API.
+      url: https://github.com/uhavin/slackers
+    - title: TermPair
+      description: View and control terminals from your browser with end-to-end encryption.
+      url: https://github.com/cs01/termpair
+    - title: Universities
+      description: API service for obtaining information about +9600 universities worldwide.
+      url: https://github.com/ycd/universities

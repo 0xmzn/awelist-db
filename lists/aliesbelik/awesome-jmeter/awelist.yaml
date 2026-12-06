@@ -1,0 +1,773 @@
+- title: Official Resources
+  links:
+  - title: Apache JMeter Project
+    description: Apache JMeter official website.
+    url: https://jmeter.apache.org/
+  - title: GitHub Repository
+    description: Apache JMeter source code repository.
+    url: https://github.com/apache/jmeter
+  - title: JMeter Wiki
+    description: Apache JMeter official documentation.
+    url: https://cwiki.apache.org/confluence/display/jmeter
+  - title: Issue Tracking
+    description: Apache JMeter issue tracking system.
+    url: https://jmeter.apache.org/issues.html
+  - title: Mailing Lists
+    description: Apache JMeter mailing lists.
+    url: https://jmeter.apache.org/mail2.html
+- title: Distributions
+  links:
+  - title: Download Apache JMeter
+    description: "Apache JMeter: Official downloads."
+    url: https://jmeter.apache.org/download_jmeter.cgi
+  - title: JMeter for Windows
+    description: Package for installation JMeter with plugins.
+    url: https://sourceforge.net/projects/jmeterforwindows/
+  - title: JMeter Bootstrap
+    description: Solution to setup JMeter and JMeter plugins, suitable to be used as a submodule.
+    url: https://github.com/cfpb/jmeter-bootstrap
+- title: Getting Started
+  links:
+  - title: Getting Started with Apache JMeter
+    description: ""
+    url: https://dzone.com/refcardz/getting-started-with-apache-jmeter
+  - title: The Beginner's Guide to Performance Testing with Apache JMeter
+    description: ""
+    url: https://medium.com/better-programming/the-beginners-guide-to-performance-testing-with-apache-jmeter-5cc52c327ff6
+  - title: JMeter
+    description: "Performance and Load Testing: Beginner's Guide: [part 1](https://ekremkurt1907.medium.com/jmeter-performance-and-load-testing-beginners-guide-part-i-5121604bf97a), [part 2](https://ekremkurt1907.medium.com/jmeter-performance-and-load-testing-beginners-guide-part-ii-7edb98b0d2c3)"
+    url: https://ekremkurt1907.medium.com/jmeter-performance-and-load-testing-beginners-guide-part-i-5121604bf97a
+- title: Tutorials
+  links:
+  - title: JMeter Tutorial
+    description: By ArtOfTesting.
+    url: https://artoftesting.com/jmeter-tutorial
+  - title: JMeter Tutorial
+    description: By Tutorials Point.
+    url: https://www.tutorialspoint.com/jmeter/
+  - title: "JMeter Tutorial for Load Testing: The Ultimate Guide"
+    description: By Daniel Gutierrez Diez.
+    url: https://www.javacodegeeks.com/2014/11/jmeter-tutorial-load-testing.html
+  - title: "JMeter: Load Development Lifecycle"
+    description: By DataCadamia.
+    url: https://datacadamia.com/jmeter/lifecycle
+  - title: Load Testing with Apache JMeter
+    description: By Mitchell Anicas @ DigitalOcean.
+    url: https://www.digitalocean.com/community/tutorial-series/load-testing-with-apache-jmeter
+  - title: JMeter Tutorial for Beginners
+    description: By Guru99.
+    url: https://www.guru99.com/jmeter-tutorials.html
+  - title: JMeter Tutorials
+    description: By QA Automation Expert.
+    url: https://qaautomation.expert/2023/12/07/jmeter-tutorials/
+  - title: Web App Load Testing Using Maven Plugins for Apache JMeter, and Analyzing the Results
+    description: By Vincent DABURON.
+    url: https://dzone.com/articles/running-load-test-web-app-using-maven-plugins
+  - title: Performance Testing with JMeter
+    description: A step-by-step guide to designing and running load tests with Apache JMeter.
+    url: https://qapractices.com/documentation/performance-testing-with-jmeter/
+- title: Best Practices
+  links:
+  - title: JMeter Official Best Practices
+    description: ""
+    url: https://jmeter.apache.org/usermanual/best-practices.html
+  - title: Optimize JMeter for Large Scale Tests
+    description: ""
+    url: https://blog.octoperf.com/optimize-jmeter-for-large-scale-tests/
+  - title: Concurrent, High Throughput Performance Testing with JMeter
+    description: ""
+    url: https://howtojboss.wordpress.com/2012/07/31/concurrent-high-throughput-performance-testing-with-jmeter/
+- title: Scripting
+  links:
+  - title: Beanshell vs JSR223 vs Java JMeter Scripting
+    description: Most popular scripting mechanisms performance comparison.
+    url: https://www.blazemeter.com/blog/beanshell-vs-jsr223-vs-jmeter
+  - title: Testing with Groovy
+    description: Using JMeter and Groovy for load testing.
+    url: https://static.packt-cdn.com/downloads/Testingwithgroovy.pdf
+- title: Automation
+  subcategories:
+  - title: DSL
+    links:
+    - title: jmeter-java-dsl
+      description: Simple Java API to run JMeter performance tests in an VCS and programmers friendly way.
+      url: https://abstracta.github.io/jmeter-java-dsl/
+    - title: jmeter-dotnet-dsl
+      description: Simple .Net API to run JMeter performance tests in an VCS and programmers friendly way.
+      url: https://abstracta.github.io/jmeter-dotnet-dsl/
+    - title: jmeter-groovy-dsl
+      description: The Groovy-JMeter project is simple DSL to write JMeter test plans.
+      url: https://github.com/smicyk/groovy-jmeter
+    - title: jmeter-as-code
+      description: Simple wrapper for JMeter to write and execute JMeter tests with Java.
+      url: https://github.com/anasoid/jmeter-as-code
+    - title: pymeter
+      description: Simple JMeter performance tests API for Python.
+      url: https://github.com/eldaduzman/pymeter
+  - title: Packages
+    links:
+    - title: loadtest
+      description: An R package for load testing using JMeter.
+      url: https://github.com/tmobile/loadtest
+  - title: Frameworks
+    links:
+    - title: Taurus
+      description: Automation-friendly framework for Continuous Testing.
+      url: https://gettaurus.org/
+    - title: Performance testing framework
+      description: Framework both for backend load testing with Apache JMeter and frontend load testing with sitespeed.io + webpagetest private instance.
+      url: https://github.com/serputko/performance-testing-framework
+    - title: JMeter Load Testing Center
+      description: Online web-application/dashboard to run, monitor and analyze results of load tests using JMeter.
+      url: https://github.com/innogames/ltc
+    - title: MeterSphere
+      description: One-stop open-source enterprise-class continuous testing platform, compatible with open-source standards such as JMeter :cn:.
+      url: https://github.com/metersphere/metersphere
+    - title: Carrier
+      description: Continuous test execution platform with ability to perform load testing using customized JMeter and Gatling containers.
+      url: https://github.com/carrier-io
+  - title: Conversion
+    links:
+    - title: swaggerjmx
+      description: Tool to convert Swagger UI specification into JMeter test plans.
+      url: https://github.com/Pactortester/swaggerjmx
+    - title: postman2jmx
+      description: Postman collection to JMeter jmx file converter.
+      url: https://github.com/Loadium/postman2jmx
+    - title: convert-postman-jmeter
+      description: Convert Postman projects to JMeter.
+      url: https://github.com/sercheo87/convert-postman-jmeter
+    - title: fiddler2jmeter
+      description: Fiddler or Charles to JMeter script convertor.
+      url: https://github.com/dperfly/fiddler2jmeter
+    - title: har-convertor-jmeter-tool
+      description: Apache JMeter Plugin to convert a HAR file to a JMeter script and Record XML file.
+      url: https://github.com/vdaburon/har-convertor-jmeter-plugin
+    - title: JMeter HAR Importer Plugin
+      description: JMeter plugin to import HTTP Archive (HAR) files into Apache JMeter.
+      url: https://github.com/Qytera-Gmbh/JMeterHARImporterPlugin
+- title: CI
+  subcategories:
+  - title: Tools & Plugins
+    links:
+    - title: JMeter Ant Task
+      description: Ant task to automate running JMeter test plans.
+      url: https://github.com/jfifield/ant-jmeter
+    - title: JMeter Maven Plugin
+      description: Maven plugin that provides the ability to run JMeter tests as part of the build.
+      url: https://github.com/jmeter-maven-plugin/jmeter-maven-plugin
+    - title: JMeter Gradle Plugin
+      description: Gradle plugin to execute JMeter tests.
+      url: https://github.com/jmeter-gradle-plugin/jmeter-gradle-plugin
+    - title: Jenkins Performance Plugin
+      description: Jenkins plugin to capture reports from JMeter and generate graphic charts with the trend report of performance and robustness.
+      url: https://plugins.jenkins.io/performance/
+    - title: TeamCity Performance Tests Analysis Plugin
+      description: TeamCity plugin to organize simplest performance testing in CI 💀.
+      url: https://github.com/jtorgan/jmeter_plugin
+    - title: Bamboo JMeter Aggregator Plugin
+      description: Bamboo plugin to collect, assert and graph JMeter test results.
+      url: https://marketplace.atlassian.com/apps/5902/jmeter-aggregator-for-bamboo
+    - title: Sonar JMeter Plugin
+      description: Plugin to collect JMeter performance tests results and display in Sonar dashboard 💀.
+      url: https://github.com/SonarQubeCommunity/sonar-jmeter
+    - title: Lightning
+      description: Framework to integrate JMeter non-functional tests with CI/CD server.
+      url: https://deliverymind.github.io/lightning/
+    - title: Taurus JMeter Executor
+      description: JMeter Executor in Taurus automation framework.
+      url: https://gettaurus.org/docs/JMeter/
+    - title: PerfAction for JMeter
+      description: GitHub Action to run performance tests using Apache JMeter and its plugins.
+      url: https://github.com/marketplace/actions/perfaction-for-jmeter
+    - title: Apache JMeter GitHub Action
+      description: A GitHub Action for carrying out Apache JMeter performance tests.
+      url: https://github.com/marketplace/actions/apache-jmeter
+  - title: Tutorials & Demo
+    links:
+    - title: Performance Tests with JMeter, Maven and Hudson
+      description: ""
+      url: https://medium.com/the-server-labs/performance-tests-with-jmeter-maven-and-hudson-d1cbdb3ffad8
+    - title: CI with Jenkins, Git, Maven, Grunt, and JMeter
+      description: ""
+      url: https://github.com/dzuluagaapigee/apigee-ci-jenkins-git-maven-jmeter
+    - title: Continuous automated web tests using Jenkins and JMeter
+      description: ""
+      url: https://www.linkedin.com/pulse/continuous-automated-web-tests-using-jenkins-jmeter-mahanta
+    - title: Automating JMeter tests with Maven and Jenkins
+      description: ""
+      url: https://www.codecentric.de/en/knowledge-hub/blog/automating-jmeter-tests-maven-jenkins
+    - title: "Continuous Integration 101: How to Run JMeter with Jenkins"
+      description: ""
+      url: https://dzone.com/articles/continuous-integration-101-how-to-run-jmeter-with
+    - title: How to Run JMeter in a Continuous Integration Environment with Bamboo
+      description: ""
+      url: https://dzone.com/articles/how-to-run-jmeter-in-a-continuous-integration-envi
+    - title: How to Run JMeter Tests with TeamCity for Continuous Integration
+      description: ""
+      url: https://web.archive.org/web/20211204112944/https://www.blazemeter.com/blog/how-run-jmeter-tests-teamcity-continuous-integration/
+    - title: How to integrate JMeter into CircleCI
+      description: ""
+      url: https://www.blazemeter.com/blog/circleci-jmeter
+    - title: JMeter with Sonar
+      description: ""
+      url: https://testersinaction.blogspot.com/2013/05/v-behaviorurldefaultvmlo_24.html
+- title: Distributed Testing
+  links:
+  - title: JMeter Distributed Testing Step-by-step
+    description: ""
+    url: https://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.pdf
+  - title: JMeter Remote Testing
+    description: ""
+    url: https://jmeter.apache.org/usermanual/remote-test.html
+  - title: Setting up a JMeter Cluster for web server load testing
+    description: ""
+    url: https://www.howtoforge.com/setting-up-jmeter-cluster-for-load-testing/
+  - title: Dockerized JMeter
+    description: Distributed load testing workflow with Docker and JMeter.
+    url: https://gist.github.com/hhcordero/abd1dcaf6654cfe51d0b
+  - title: JMeter Docker Images
+    description: ""
+    url: https://hub.docker.com/search/?isAutomated=0&isOfficial=0&page=1&pullCount=0&q=jmeter&starCount=0
+  - title: Distributed JMeter testing using Docker
+    description: ""
+    url: https://srivaths.blogspot.com/2014/08/distrubuted-jmeter-testing-using-docker.html
+  - title: A Docker solution to JMeter + InfluxDB + Grafana performance testing
+    description: ""
+    url: https://medium.com/@ellenhuang523/a-docker-solution-to-jmeter-influxdb-grafana-performance-testing-568848de7a0f
+  - title: AutoMeter
+    description: An automation tool for scaling load tests using distributed slaves, based on JMeter master-slave architecture.
+    url: https://github.com/intuit/autometer
+  - title: JMeter Docker Extension
+    description: Docker extension to run JMeter tests from Docker Desktop.
+    url: https://hub.docker.com/extensions/qainsights/jmeter-docker-extension
+  - title: jmeter-kubernetes
+    description: JMeter cluster support for Kubernetes and OpenShift.
+    url: https://github.com/kubernauts/jmeter-kubernetes
+  - title: jmeter-k8s-starterkit
+    description: JMeter Kubernetes starter kit, with live test reporting, JMeter monitoring, Kubernetes monitoring and mock as a service.
+    url: https://github.com/Rbillon59/jmeter-k8s-starterkit
+  - title: kangal
+    description: Kubernetes and Go Automatic Loader solution to run performance tests in Kubernetes cluster using multiple load generators.
+    url: https://github.com/hellofresh/kangal
+  - title: aks_testing_fwk
+    description: AKS-based scalable JMeter test framework with Grafana reporting.
+    url: https://github.com/petegrimsdale/aks_testing_fwk
+  - title: jmeter-ec2
+    description: Automates running Apache JMeter on Amazon EC2.
+    url: https://github.com/oliverlloyd/jmeter-ec2/
+  - title: gee
+    description: A modified version of JMeter-EC2 project.
+    url: https://github.com/kowalcj0/gee
+  - title: os-jmeter-aws
+    description: Run JMeter on multiple Amazon EC2 instances, view results in ELK.
+    url: https://github.com/Aptimyze/os-jmeter-aws
+  - title: Load Testing with JMeter and Amazon EC2
+    description: ""
+    url: https://medium.com/@alttaf/load-testing-with-jmeter-and-amazon-ec2-e143a7350596
+  - title: Performance Testing in the Cloud with JMeter & AWS
+    description: ""
+    url: https://web.archive.org/web/20190526033436/http://www.artofsoftwaredevelopment.com/performance/performance-testing-in-the-cloud-with-jmeter-aws
+  - title: JMeter distributed testing with Amazon EC2
+    description: ""
+    url: https://vedovini.net/2009/08/17/jmeter-distributed-testing-with-amazon-ec2/
+  - title: jmeter-ecs
+    description: JMeter Docker image for distributed testing on EC2 Container Service (ECS).
+    url: https://github.com/smithmicro/jmeter-ecs
+  - title: Lightweight JMeter Cloud
+    description: Building your own JMeter Cloud using DigitalOcean, JMeter and Docker.
+    url: https://docs.google.com/presentation/d/1Yi5C27C3Q0AnT-uw9SRnMeEqXSKLQ8h9O9Jqo1gQiyI/
+  - title: Load Testing Pipeline with JMeter, ACI and Terraform
+    description: Scalable cloud load/stress testing pipeline solution with Apache JMeter and Terraform to dynamically provision and destroy the required infrastructure on Azure.
+    url: https://github.com/Azure-Samples/jmeter-aci-terraform
+- title: Cloud Services / SaaS
+  description: List of cloud-based load testing services with support of JMeter test plans execution.
+  links:
+  - title: Perforce BlazeMeter
+    description: Performance engineering platform with JMeter and Selenium support.
+    url: https://www.blazemeter.com/
+  - title: OctoPerf
+    description: SaaS and On-Premise Load Testing Tool with JMeter and Selenium support.
+    url: https://octoperf.com/
+  - title: RedLine13
+    description: AWS-based load testing service with JMeter, Gatling and Selenium scenarios support.
+    url: https://redline13.com/
+  - title: OpenText Core Performance Engineering
+    description: OpenText cloud-based solution for web and mobile performance testing with JMeter and Gatling support (formerly Micro Focus LoadRunner Cloud, formerly HP StormRunner Load).
+    url: https://www.opentext.com/products/saas/core-performance-engineering
+  - title: Loadium
+    description: AWS-based load testing service with JMeter and Selenium support.
+    url: https://loadium.com/
+  - title: Azure Microsoft
+    description: Azure Load Testing Service use Apache JMeter.
+    url: https://azure.microsoft.com/en-us/products/app-testing/
+- title: Results Processing
+  links:
+  - title: JMeter Report Dashboard
+    description: JMeter supports dashboard report generation to get graphs and statistics from a test plan.
+    url: https://jmeter.apache.org/usermanual/generating-dashboard.html
+  - title: Latency Lingo
+    description: Publish test results to generate hosted, interactive dashboards containing insights.
+    url: https://latencylingo.com
+  subcategories:
+  - title: Results Analysis
+    links:
+    - title: JMeter Log Analysis
+      description: Suggestions and recipes for JMeter log analysis.
+      url: https://cwiki.apache.org/confluence/display/jmeter/LogAnalysis
+    - title: Analyzing JMeter Results
+      description: ""
+      url: https://www.datazoo.de/articles/158/performance-testing-analyzing-jmeter-results
+    - title: "JMeter Result Analysis: The Ultimate Guide"
+      description: ""
+      url: https://blog.octoperf.com/jmeter-result-analysis-the-ultimate-guide/
+    - title: JtlReporter
+      description: Online reporting application to generate reports by uploading JTL file.
+      url: https://github.com/ludeknovy/jtl-reporter
+    - title: JMeter Result Analysis Plugin
+      description: Maven plugin that parses JMeter test results and generates detailed reports with charts.
+      url: https://github.com/afranken/jmeter-analysis-maven-plugin
+    - title: JMeter Results Analyser
+      description: Web-based application for collating, analysing and reporting JMeter test results.
+      url: https://sourceforge.net/projects/jmstats/
+    - title: JMeter Graph Tool Maven Plugin
+      description: "Maven plugin to create graphs and filter results using CMDRunner and Filter Results Tools from [JMeter Plugins](#plugins); usually used along with the [JMeter Maven Plugin](#tools--plugins) and set of [companion plugins](https://github.com/vdaburon/jmeter-graph-tool-maven-plugin#compagnion-tools)."
+      url: https://github.com/vdaburon/jmeter-graph-tool-maven-plugin
+    - title: JMeterHub
+      description: Browser-based JMeter `.jtl` analyzer with interactive throughput charts, slowest transactions breakdown, error grouping, and client-ready PDF reports.
+      url: https://www.jmeterhub.com
+    - title: JMeter DBCollector Plugin
+      description: Plugin to enable results logging into a database for more effective reporting.
+      url: https://sourceforge.net/projects/jmeterdbcollect/
+    - title: JMeter MySQLCollector Plugin
+      description: Patch to configure listener to log into MySQL database.
+      url: https://cwiki.apache.org/confluence/display/jmeter/MysqlCollectorPlugin
+    - title: JMeter SLA Report
+      description: JMeter HTML report generator based on JAMon.
+      url: https://github.com/sgoeschl/jmeter-sla-report
+    - title: JMeter JUnit Reporter
+      description: Apache JMeter plugin for generating JUnit Reports in XML format, based on custom KPIs (Key Performance Indicators).
+      url: https://github.com/tilln/jmeter-junit-reporter
+    - title: JUnit KPI Reporter from JMeter CSV Report
+      description: Tool to generate JUnit Report based on custom KPIs applied to the JMeter Report CSV file.
+      url: https://github.com/vdaburon/JUnitReportKpiJMeterReportCsv
+    - title: JUnit KPI Reporter from JMeter Dashboard Statistics JSON File
+      description: Tool to generate JUnit Report based on custom KPIs applied to the JMeter Dashboard Statistics JSON file.
+      url: https://github.com/vdaburon/JUnitReportKpiJMeterDashboardStats
+    - title: JUnit Report Compare 2 JMeter Report CSV Files
+      description: Tool to compare 2 load tests using JMeter Report CSV files and create a JUnit Report based on custom KPIs.
+      url: https://github.com/vdaburon/JUnitReportKpiCompareJMeterReportCsv
+  - title: Reporting & Visualization
+    links:
+    - title: Using JMeter with InfluxDB & Grafana
+      description: Collection of guides to collect and visualize real-time test results and server monitoring stats using InfluxDB & Grafana.
+      url: https://blog.vinsguru.com/category/influxdb/
+    - title: How to Use Grafana to Monitor JMeter Non-GUI Results
+      description: ""
+      url: https://dzone.com/articles/how-to-use-grafana-to-monitor-jmeter-non-gui-resul
+    - title: jmeterReports
+      description: Autogenerated JMeter test-run results reported into Confluence, using Grafana custom dashboards :ru:.
+      url: https://github.com/kirillyu/jmeterReports
+    - title: InfluxDB Community Template for JMeter
+      description: Prepackaged InfluxDB configurations that contain everything from dashboards and Telegraf configurations to notifications and alerts in a single manifest file.
+      url: https://github.com/influxdata/community-templates/tree/master/apache_jmeter
+    - title: JMeter Load Test Dashboard
+      description: Grafana dashboard shows live load test metrics provided by JMeter (by NovaTec-APM).
+      url: https://grafana.com/grafana/dashboards/1152-jmeter-load-test/
+    - title: JMeter Dashboard using Core InfluxdbBackendListenerClient
+      description: Monitor your Apache JMeter load test in real time with InfluxDB and Grafana (by Philippe M).
+      url: https://grafana.com/grafana/dashboards/5496-apache-jmeter-dashboard-by-ubikloadpack/
+    - title: JMeter Dashboard (3.2 and up)
+      description: Monitor JMeter load test in real time with InfluxDB and Grafana (by adrianbanu).
+      url: https://grafana.com/grafana/dashboards/3351-jmeter-3-3/
+    - title: JMeter (via prometheus exporter)
+      description: A Grafana dashboard to inspect JMeter metrics via Prometheus exporter (by chiabre).
+      url: https://grafana.com/grafana/dashboards/2492-jmeter/
+    - title: JMeter-InfluxBD-Writer Plugin
+      description: JMeter plugin to write load test data on-the-fly into InfluxDB.
+      url: https://github.com/NovatecConsulting/JMeter-InfluxDB-Writer
+    - title: JMeter Results to InfluxDB
+      description: Read JMeter results from csv file and put into InfluxDB database.
+      url: https://github.com/soprasteria/jmeter2influxdb
+    - title: Using ELK
+      description: Using Elasticsearch, Logstash, and Kibana to visualize JMeter test results.
+      url: https://ecmarchitect.com/archives/2014/09/09/3932
+    - title: JMeter + Elasticsearch Live Monitoring
+      description: Using the Elasticsearch Backend listener and Grafana/Kibana to monitor results in real time.
+      url: https://medium.com/@anthony.gauthier325/jmeter-elasticsearch-live-monitoring-c895c843c51e
+    - title: jmeter-logstash
+      description: Parse JTL result with Docker and Logstash in real time or after test end, and send data to Elasticsearch or InfluxDB, to have a nice dashboard and compare different tests.
+      url: https://github.com/anasoid/jmeter-logstash
+    - title: jmeter-prometheus-plugin
+      description: A Prometheus Listener for Apache JMeter that exposes results in HTTP API.
+      url: https://github.com/johrstrom/jmeter-prometheus-plugin
+    - title: jmeter-prometheus-listener
+      description: Apache JMeter Backend Listener implementation for Prometheus metrics exporting.
+      url: https://github.com/kolesnikovm/jmeter-prometheus-listener
+    - title: ulp-observability-plugin
+      description: Allows you to monitor your JMeter CLI performance test from your favorite browser without having to start JMeter in GUI mode.
+      url: https://github.com/ubikingenierie/ulp-observability-plugin
+    - title: JMeter Results from ClickHouse
+      description: Using the [JMeter Listener pack](https://gitlab.com/testload/jmeter-listener/-/wikis/3.3-ClickHouse-usage), ClickHouse and Grafana to collect and monitor test results.
+      url: https://grafana.com/grafana/dashboards/9561-jmeter-results-from-clickhouse-eng/
+    - title: jmeter-clickhouse-listener
+      description: JMeter plugin allows to write load test data on-the-fly to ClickHouse.
+      url: https://gitlab.com/testload-group/jmeter-clickhouse-listener
+    - title: jmeter-elasticsearch-backend-listener
+      description: JMeter plugin to send test results to an Elasticsearch engine.
+      url: https://github.com/anthonygauthier/jmeter-elasticsearch-backend-listener
+    - title: jmeter-backend-azure
+      description: JMeter plugin to send test results to Azure Application Insights.
+      url: https://github.com/adrianmo/jmeter-backend-azure
+    - title: jmeter-backend-listener-kafka
+      description: JMeter plugin to send test results to a Kafka server.
+      url: https://github.com/veeranalyticsltd/jmeter-backend-listener-kafka
+    - title: jmeter-listener
+      description: JMeter plugin to write load test data on-the-fly to ClickHouse, InfluxDB, Elasticsearch.
+      url: https://gitlab.com/testload/jmeter-listener
+    - title: jmeter-influxdb2-listener-plugin
+      description: InfluxDB v2.0 listener plugin for Apache JMeter.
+      url: https://github.com/mderevyankoaqa/jmeter-influxdb2-listener-plugin
+    - title: jmeter-datadog-backend-listener
+      description: Send JMeter test results to Datadog.
+      url: https://github.com/DataDog/jmeter-datadog-backend-listener
+    - title: jmeter-dynatrace-plugin
+      description: A JMeter Backend listener implementation to send the recorded load test metrics via the Dynatrace MINT metric ingest to the configured Dynatrace monitoring environment.
+      url: https://github.com/dynatrace-oss/jmeter-dynatrace-plugin
+    - title: jmeter-backend-newrelic
+      description: A JMeter plugin to send test results to New Relic Metrics API.
+      url: https://github.com/darrensmithwtc/jmeter-backend-newrelic
+    - title: perfana-jmeter-timescaledb
+      description: JMeter backend listener plugin that writes test results directly to TimescaleDB for real-time performance analysis.
+      url: https://github.com/perfana/perfana-jmeter-timescaledb
+    - title: jmeter-cw-logs
+      description: CloudFormation template for publishing JMeter test results to AWS CloudWatch Logs.
+      url: https://github.com/concurrencylabs/jmeter-cw-logs
+    - title: Using Matplotlib & Python
+      description: Plotting JMeter load test results with Matplotlib plotting tool and Python.
+      url: https://www.metaltoad.com/blog/plotting-your-load-test-jmeter
+    - title: Statistical Aggregate Report
+      description: Custom Statistical Aggregate Report listener for enhanced results visualization.
+      url: https://rubenlaguna.com/post/2007-01-02-better-jmeter-graphs/
+    - title: JChav
+      description: JMeter Chart History and Visualization library.
+      url: https://github.com/d6y/jchav
+    - title: Using CMDRunner & Powershell
+      description: Create JMeter graphs with CMDRunner with powershell parallel execution.
+      url: https://performancewebautoamtionother.blogspot.com/2015/12/jmeter-create-graphs-with-cmdrunner.html
+- title: Performance Testing
+  subcategories:
+  - title: Streaming Protocols
+    links:
+    - title: Easy and realistic Load Testing of HTTP Live Streaming (HLS) with Apache JMeter
+      description: ""
+      url: https://ubik-ingenierie.com/blog/easy-and-realistic-load-testing-of-http-live-streaming-hls-with-apache-jmeter/
+    - title: Using JMeter to Load Test Live HLS Concurrency of Wowza Streaming Engine
+      description: ""
+      url: https://web.archive.org/web/20210918113142/https://www.realeyes.com/blog/wowza-streaming/
+    - title: How to Test Video Streaming with JMeter
+      description: ""
+      url: https://www.blazemeter.com/blog/video-streaming-testing
+    - title: HLS JMeter Plugin
+      description: ""
+      url: https://github.com/Blazemeter/HLSPlugin
+  - title: Mobile Apps
+    links:
+    - title: Record iOS application HTTP requests
+      description: ""
+      url: https://www.testautomationguru.com/jmeter-record-ios-application-http-requests/
+    - title: Load Testing Mobile Apps Made Easy
+      description: ""
+      url: https://www.blazemeter.com/blog/mobile-app-load-testing
+  - title: Mainframe Environments
+    links:
+    - title: JMeter RTE Plugin
+      description: JMeter RTE (Remote Terminal Emulator protocol) plugin for testing Mainframe applications.
+      url: https://github.com/Blazemeter/RTEPlugin
+  - title: RPC Frameworks
+    links:
+    - title: JMeter gRPC Plugin
+      description: JMeter plugin supports load test gRPC.
+      url: https://github.com/zalopay-oss/jmeter-grpc-plugin
+    - title: JMeter gRPC Request
+      description: JMeter sampler to send an gRPC request to a server.
+      url: https://github.com/zalopay-oss/jmeter-grpc-request
+    - title: JMeter Dubbo Plugin
+      description: JMeter plugin for Apache Dubbo.
+      url: https://github.com/thubbo/jmeter-plugins-for-apache-dubbo
+  - title: RESTful API
+    links:
+    - title: REST API Testing with JMeter. Step by Step Guide
+      description: ""
+      url: https://blog.octoperf.com/rest-api-testing-with-jmeter-step-by-step-guide/
+- title: Tools
+  subcategories:
+  - title: Plugins
+    links:
+    - title: JMeter Plugins
+      description: Independent set of plugins for Apache JMeter, with plugin manager references many plugins and simplifies installation.
+      url: https://jmeter-plugins.org/
+    - title: Ubik Load Pack
+      description: Productivity extensions for Apache JMeter.
+      url: https://ubikloadpack.com/
+  - title: Correlation
+    links:
+    - title: Correlation Recorder Plugin
+      description: JMeter plugin that simplifies the process of recording for applications with Dynamic Variables by providing automatic correlations of variables at recording time.
+      url: https://github.com/Blazemeter/CorrelationRecorder
+    - title: Siebel CRM Plugin
+      description: JMeter plugin to simplify the scripting of Siebel CRM applications by providing automatic correlations of variables at recording time ❄️.
+      url: https://github.com/Blazemeter/SiebelPlugin
+    - title: ULP Auto-correlator Plugin
+      description: "Commercial plugin for Oracle and Vaadin-based applications from [Ubik Load Pack](#plugins)."
+      url: https://ubik-ingenierie.com/blog/ubikloadpack-autocorrelator-plugin-help/
+  - title: Extending JMeter
+    links:
+    - title: JMeter Developer Manual
+      description: ""
+      url: https://cwiki.apache.org/confluence/display/jmeter/DeveloperManual
+    - title: How to write a plugin for JMeter
+      description: ""
+      url: https://jmeter.apache.org/usermanual/jmeter_tutorial.html
+    - title: How to build a JMeter plugin utilizing Groovy
+      description: ""
+      url: https://web.archive.org/web/20180225144718/http://artur.ejsmont.org/blog/content/how-to-build-a-jmeter-plugin-utilising-groovy
+    - title: How to create a plugin in JMeter
+      description: ""
+      url: https://stackoverflow.com/questions/20422640/how-to-create-a-plugin-in-jmeter
+    - title: Custom JMeter Samplers and Config Elements
+      description: ""
+      url: https://codyaray.com/2014/07/custom-jmeter-samplers-and-config-elements
+    - title: Implement Custom JMeter Samplers
+      description: ""
+      url: https://dzone.com/articles/implement-custom-jmeter-samplers
+    - title: Hello JMeter plugin
+      description: A brief, clear & fast guide to create your first JMeter plugin.
+      url: https://github.com/Bugazelle/hello-jmeter-plugin
+  - title: IDE Integration
+    links:
+    - title: IntelliJ IDEA IDE Plugin
+      description: Create run configurations and run JMeter tests from IntelliJ IDEA.
+      url: https://plugins.jetbrains.com/plugin/7013-jmeter-plugin
+    - title: JMeter Viewer
+      description: Open JMeter test plans inside IntelliJ IDE.
+      url: https://github.com/anboralabs/intellij-jmeter
+    - title: JMeter + Eclipse HOWTO
+      description: Develop the JMeter project with Eclipse IDE.
+      url: https://cwiki.apache.org/confluence/display/jmeter/JMeterAndEclipseHowTo
+    - title: Using a Load Generator in NetBeans IDE
+      description: ""
+      url: https://netbeans.apache.org/tutorial/main/kb/docs/java/profile-loadgenerator/
+  - title: Editors
+    description: Alternative editors for JMX files, in addition to standard JMeter GUI and XML editors.
+    links:
+    - title: BlocklyJMX Editor
+      description: "A web-based viewer and editor for JMeter test plan files (part of [JMeter Plugins](#plugins) project)."
+      url: https://jmeter-plugins.org/editor/
+    - title: JEval
+      description: A Python-based utility which evaluates JMeter test plan and provides recommendations and best practices by analyzing each element.
+      url: https://github.com/QAInsights/JEval
+    - title: JMX Enhancer
+      description: A solution to expedite preparation of JMeter test plans.
+      url: https://www.jmxenhancer.com/
+    - title: jmx.js
+      description: Web-based editor for JMeter JMX files 💀.
+      url: https://www.vinodkd.org/jmx.js/
+  - title: Utilities
+    links:
+    - title: Hamster
+      description: Swiftly launch your JMeter test plans from Mac menubar.
+      url: https://github.com/QAInsights/hamster
+  - title: AI
+    links:
+    - title: Feather Wand
+      description: An AI agent in JMeter with Claude Code, Codex, OpenCode, and Gemini integration.
+      url: https://jmeter.ai
+- title: APM Integration
+  description: Integration with Application Performance Monitoring (APM) tools to analyze the performance of application servers, database servers, and web services.
+  links:
+  - title: Servers Performance Monitoring Plugin
+    description: "Server monitoring plugin from [JMeter Plugins](#plugins) project."
+    url: https://jmeter-plugins.org/wiki/PerfMon/
+  - title: DX App Synthetic Monitor
+    description: Transaction monitoring & testing solution with JMeter support.
+    url: https://techdocs.broadcom.com/us/en/ca-enterprise-software/it-operations-management/app-synthetic-monitor/SaaS/using/use-jmeter-scripts-to-test-web-servers.html
+  - title: Elastic APM integration
+    description: Manages the integration of Elastic Application Performance Monitoring API in Apache JMeter script.
+    url: https://github.com/vdaburon/jmeter-elastic-apm
+- title: JMeter Performance
+  links:
+  - title: JMeter Performance
+    description: Evolution of JMeter performance across versions.
+    url: https://cwiki.apache.org/confluence/display/jmeter/JMeterPerformance
+  - title: JMeter Performance and Tuning Tips
+    description: By Ubik Ingenierie.
+    url: https://ubik-ingenierie.com/blog/jmeter_performance_tuning_tips/
+- title: Tips & Tricks
+  links:
+  - title: JMeter tips
+    description: Scratchpad for JMeter tips and tricks.
+    url: https://web.archive.org/web/20221126233834/https://www.webwob.com/html/jmeter_tips.html
+- title: Books
+  links:
+  - title: "Apache JMeter: A Practical Beginner's Guide to Automated Testing and Performance Measurement for Your Websites"
+    description: By Emily H. Halili (Packt Publishing).
+    url: https://books.google.com/books?id=nX8oKIEvUcYC
+  - title: Performance Testing with JMeter 2.9
+    description: By Bayo Erinle ([Packt Publishing](https://www.packtpub.com/product/performance-testing-with-jmeter-29/9781782165842)); guide to test web applications using Apache JMeter with practical, hands-on examples.
+    url: https://books.google.com/books?id=fpWmv3wPT64C
+  - title: Performance Testing with JMeter, 2nd Edition
+    description: By Bayo Erinle ([Packt Publishing](https://www.packtpub.com/product/performance-testing-with-jmeter/9781784394813)).
+    url: https://books.google.com/books?id=6ditCAAAQBAJ
+  - title: Performance Testing with JMeter 3, 3rd Edition
+    description: By Bayo Erinle ([Packt Publishing](https://www.packtpub.com/product/performance-testing-with-jmeter-3-third-edition/9781787285774)).
+    url: https://books.google.com/books?id=BedDDwAAQBAJ
+  - title: JMeter Cookbook
+    description: By Bayo Erinle ([Packt Publishing](https://www.packtpub.com/product/jmeter-cookbook/9781783988280)); 70 insightful and practical recipes to help successfully use Apache JMeter.
+    url: https://books.google.com/books?id=gJUeBQAAQBAJ
+  - title: JMeter by Example
+    description: By Sai Matam and Jagdeep Jain ([Leanpub](https://leanpub.com/jmeterbyexample)); a simple, practical, step-by-step tutorial to measure the performance of websites.
+    url: https://books.google.com/books?id=iWeJDAEACAAJ
+  - title: "Pro Apache JMeter: Web Application Performance Testing"
+    description: By Sai Matam and Jagdeep Jain ([Apress](https://link.springer.com/book/10.1007/978-1-4842-2961-3)).
+    url: https://books.google.com/books?id=YJ4xDwAAQBAJ
+  - title: "Master Apache JMeter: From load testing to DevOps"
+    description: By Antonio Gomes Rodrigues, Bruno Demion (Milamber) and Philippe Mouawad ([Leanpub](https://leanpub.com/master-jmeter-from-load-test-to-devops), [Packt Publishing](https://www.packtpub.com/product/master-apache-jmeter-from-load-testing-to-devops/9781839217647)).
+    url: https://books.google.com/books?id=D_amDwAAQBAJ
+  - title: Advanced JMeter Testing
+    description: By Penny Curich ([Leanpub](https://leanpub.com/advanced_jmeter_testing)), guide to write custom components for Apache JMeter 5.0.
+    url: https://leanpub.com/advanced_jmeter_testing
+- title: Trainings & Courses
+  links:
+  - title: "JMeter: Performance and Load Testing (Feb 2019)"
+    description: By LinkedIn Learning.
+    url: https://www.linkedin.com/learning/jmeter-performance-and-load-testing
+  - title: Advanced JMeter (Jul 2020)
+    description: By LinkedIn Learning.
+    url: https://www.linkedin.com/learning/advanced-jmeter
+  - title: JMeter Training Courses
+    description: By NobleProg.
+    url: https://www.nobleprog.co.uk/cc/apachejmetertesting
+  - title: BlazeMeter University
+    description: By BlazeMeter.
+    url: https://www.blazemeter.com/university
+  - title: JMeter Courses collection
+    description: By Udemy.
+    url: https://www.udemy.com/topic/jmeter/
+  - title: Web Applications (and Mobile Apps) Performance Testing with JMeter
+    description: By Pragmatic Test Labs.
+    url: http://pragmatictestlabs.com/web-applications-mobile-apps-performance-testing-jmeter/
+  - title: Training courses on Load Testing with Apache JMeter
+    description: By Ubik Ingenierie.
+    url: https://ubik-ingenierie.com/blog/jmeter-trainings-by-contributors-and-committers/
+  - title: Apache JMeter Training
+    description: By QAInsights.
+    url: https://qainsights.com/apache-jmeter-training/
+  - title: JMeter Getting Started Course (Apr 2019)
+    description: By Pluralsight.
+    url: https://www.pluralsight.com/courses/jmeter-getting-started
+- title: Videos
+  links:
+  - title: JMeter Tutorials
+    description: By Automation Step by Step.
+    url: https://www.youtube.com/c/AutomationStepByStep/search?query=jmeter
+  - title: Learn Apache JMeter Series
+    description: By QAInsights.
+    url: https://www.youtube.com/playlist?list=PLJ9A48W0kpRIjLkZ32Do9yDZXnnm7_uj_
+  - title: JMeter / Devops/ CI-CD / Cloud
+    description: By xavki :fr:.
+    url: https://www.youtube.com/c/xavki-linux/search?query=jmeter
+- title: Community
+  subcategories:
+  - title: Blogs
+    links:
+    - title: BlazeMeter Blog
+      description: BlazeMeter's blog about JMeter and performance testing.
+      url: https://www.blazemeter.com/blog
+    - title: Ubik Load Pack Blog
+      description: Ubik Ingenierie blog.
+      url: https://ubik-ingenierie.com/blog/category/jmeter/
+    - title: TestAutomationGuru Blog
+      description: Technical blog on test automation.
+      url: https://www.testautomationguru.com/category/jmeter/
+    - title: RedLine13 Blog
+      description: JMeter articles in RedLine13 blog.
+      url: https://www.redline13.com/blog/tag/jmeter/
+    - title: JMeter Blog
+      description: Another blog for performance & automation testing using JMeter.
+      url: https://shantonusarker.blogspot.com/p/jmeter.html
+    - title: OctoPerf Blog
+      description: OctoPerf's blog about JMeter and load testing.
+      url: https://blog.octoperf.com/categories/jmeter/
+    - title: Abstracta JMeter Archives
+      description: Abstracta blog about JMeter.
+      url: https://abstracta.us/blog/tag/jmeter/
+    - title: JMeter Basics
+      description: By João Farias.
+      url: https://thatsabug.com/tags/jmeter-series/
+  - title: Forums
+    links:
+    - title: JMeterPlugins Google Group
+      description: ""
+      url: https://groups.google.com/g/jmeter-plugins
+  - title: Twitter
+    links:
+    - title: "@ApacheJMeter"
+      description: Official Twitter account of the Apache JMeter load testing tool.
+      url: https://x.com/apachejmeter
+    - title: "@jmeter_plugins"
+      description: Twitter account of custom plugins project for JMeter load testing tool.
+      url: https://x.com/jmeter_plugins
+    - title: "@BlazeMeter"
+      description: Official Twitter account of Blazemeter, performance engineering platform for DevOps, based on JMeter.
+      url: https://x.com/BlazeMeter
+    - title: "@masterjmeter"
+      description: "Official account of the [Master Apache JMeter from Load Testing to DevOps](#books) book."
+      url: https://x.com/masterjmeter
+    - title: "@ubikloadpack"
+      description: "Twitter account of [Ubik Load Pack](#plugins), custom JMeter plugins for Video Streaming & complex protocols load testing."
+      url: https://x.com/ubikloadpack
+  - title: Q&A
+    links:
+    - title: "`jmeter` on Stack Overflow"
+      description: ""
+      url: https://stackoverflow.com/questions/tagged/jmeter
+    - title: "`jmeter` on Gitter"
+      description: ""
+      url: "https://app.gitter.im/#/room/#aliesbelik_jmeter-chat:gitter.im"
+    - title: "`#jmeter` on Slack"
+      description: ""
+      url: https://jmeterusers.slack.com/
+    - title: "`r/jmeter` on Reddit"
+      description: ""
+      url: https://www.reddit.com/r/jmeter/
+- title: Related
+  subcategories:
+  - title: Awesome Lists
+    links:
+    - title: Awesome Software Quality
+      description: A list of free software testing and verification resources.
+      url: https://github.com/ligurio/sqa-wiki
+    - title: Awesome Testing
+      description: A curated list of testing resources.
+      url: https://github.com/TheJambo/awesome-testing
+    - title: Awesome Tsung
+      description: Open-source multi-protocol distributed load testing tool, developed in Erlang.
+      url: https://github.com/aliesbelik/awesome-tsung
+    - title: Awesome Gatling
+      description: Open-source load and performance testing framework based on Scala, Akka and Netty.
+      url: https://github.com/aliesbelik/awesome-gatling
+    - title: Awesome k6
+      description: Open-source, developer-centric performance monitoring and load testing solution.
+      url: https://github.com/grafana/awesome-k6
+    - title: Awesome Locust
+      description: Open-source scalable load testing framework written in Python.
+      url: https://github.com/aliesbelik/awesome-locust
+  - title: Other
+    links:
+    - title: How They Load Test
+      description: A curated collection of publicly available resources on how companies around the world perform load testing.
+      url: https://github.com/aliesbelik/how-they-load
+    - title: Load Testing Toolkit
+      description: Collection of open-source tools for debugging, benchmarking, load and stress testing your code or services.
+      url: https://github.com/aliesbelik/load-testing-toolkit

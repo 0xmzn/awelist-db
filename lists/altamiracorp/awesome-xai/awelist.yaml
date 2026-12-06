@@ -1,0 +1,325 @@
+- title: Papers
+  subcategories:
+  - title: Landmarks
+    description: These are some of our favorite papers. They are helpful to understand the field and critical aspects of it. We believe this papers are worth reading in their entirety.
+    links:
+    - title: "Explanation in Artificial Intelligence: Insights from the Social Sciences"
+      description: "This paper provides an introduction to the social science research into explanations. The author provides 4 major findings: (1) explanations are constrastive, (2) explanations are selected, (3) probabilities probably don't matter, (4) explanations are social. These fit into the general theme that explanations are -contextual-."
+      url: https://arxiv.org/abs/1706.07269
+    - title: Sanity Checks for Saliency Maps
+      description: "An important read for anyone using saliency maps. This paper proposes two experiments to determine whether saliency maps are useful: (1) model parameter randomization test compares maps from trained and untrained models, (2) data randomization test compares maps from models trained on the original dataset and models trained on the same dataset with randomized labels. They find that \"some widely deployed saliency methods are independent of both the data the model was trained on, and the model parameters\"."
+      url: https://arxiv.org/abs/1810.03292
+  - title: Surveys
+    links:
+    - title: "Explainable Deep Learning: A Field Guide for the Uninitiated"
+      description: An in-depth description of XAI focused on technqiues for deep learning.
+      url: https://arxiv.org/abs/2004.14545
+  - title: Evaluations
+    links:
+    - title: Quantifying Explainability of Saliency Methods in Deep Neural Networks
+      description: An analysis of how different heatmap-based saliency methods perform based on experimentation with a generated dataset.
+      url: https://arxiv.org/abs/2009.02899
+  - title: XAI Methods
+    links:
+    - title: Ada-SISE
+      description: Adaptive semantice inpute sampling for explanation.
+      url: https://arxiv.org/abs/2102.07799
+    - title: ALE
+      description: Accumulated local effects plot.
+      url: https://rss.onlinelibrary.wiley.com/doi/abs/10.1111/rssb.12377
+    - title: ALIME
+      description: Autoencoder Based Approach for Local Interpretability.
+      url: https://link.springer.com/chapter/10.1007/978-3-030-33607-3_49
+    - title: Anchors
+      description: High-Precision Model-Agnostic Explanations.
+      url: https://ojs.aaai.org/index.php/AAAI/article/view/11491
+    - title: Auditing
+      description: Auditing black-box models.
+      url: https://link.springer.com/article/10.1007/s10115-017-1116-3
+    - title: BayLIME
+      description: Bayesian local interpretable model-agnostic explanations.
+      url: https://arxiv.org/abs/2012.03058
+    - title: Break Down
+      description: Break down plots for additive attributions.
+      url: "http://ema.drwhy.ai/breakDown.html#BDMethod"
+    - title: CAM
+      description: Class activation mapping.
+      url: https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Zhou_Learning_Deep_Features_CVPR_2016_paper.pdf
+    - title: CDT
+      description: Confident interpretation of Bayesian decision tree ensembles.
+      url: https://ieeexplore.ieee.org/abstract/document/4167900
+    - title: CICE
+      description: Centered ICE plot.
+      url: https://christophm.github.io/interpretable-ml-book/ice.html
+    - title: CMM
+      description: Combined multiple models metalearner.
+      url: https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.40.2710&rep=rep1&type=pdf
+    - title: Conj Rules
+      description: Using sampling and queries to extract rules from trained neural networks.
+      url: https://www.sciencedirect.com/science/article/pii/B9781558603356500131
+    - title: CP
+      description: Contribution propogation.
+      url: https://ieeexplore.ieee.org/abstract/document/6597214
+    - title: DecText
+      description: Extracting decision trees from trained neural networks.
+      url: https://dl.acm.org/doi/abs/10.1145/775047.775113
+    - title: DeepLIFT
+      description: Deep label-specific feature learning for image annotation.
+      url: https://ieeexplore-ieee-org.ezproxy.libraries.wright.edu/abstract/document/9352498
+    - title: DTD
+      description: Deep Taylor decomposition.
+      url: https://www.sciencedirect.com/science/article/pii/S0031320316303582
+    - title: ExplainD
+      description: Explanations of evidence in additive classifiers.
+      url: https://www.aaai.org/Papers/IAAI/2006/IAAI06-018.pdf
+    - title: FIRM
+      description: Feature importance ranking measure.
+      url: https://link.springer.com/chapter/10.1007/978-3-642-04174-7_45
+    - title: Fong, et. al.
+      description: Meaninful perturbations model.
+      url: https://openaccess.thecvf.com/content_iccv_2017/html/Fong_Interpretable_Explanations_of_ICCV_2017_paper.html
+    - title: G-REX
+      description: Rule extraction using genetic algorithms.
+      url: https://www.academia.edu/download/51462700/s0362-546x_2896_2900267-220170122-9600-1njrpyx.pdf
+    - title: Gibbons, et. al.
+      description: Explain random forest using decision tree.
+      url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3977175/
+    - title: GoldenEye
+      description: Exploring classifiers by randomization.
+      url: https://link-springer-com.ezproxy.libraries.wright.edu/article/10.1007/s10618-014-0368-8
+    - title: GPD
+      description: Gaussian process decisions.
+      url: https://arxiv.org/abs/0912.1128
+    - title: GPDT
+      description: Genetic program to evolve decision trees.
+      url: https://ieeexplore.ieee.org/abstract/document/4938655
+    - title: GradCAM
+      description: Gradient-weighted Class Activation Mapping.
+      url: https://openaccess.thecvf.com/content_iccv_2017/html/Selvaraju_Grad-CAM_Visual_Explanations_ICCV_2017_paper.html
+    - title: GradCAM++
+      description: Generalized gradient-based visual explanations.
+      url: https://ieeexplore.ieee.org/abstract/document/8354201/
+    - title: Hara, et. al.
+      description: Making tree ensembles interpretable.
+      url: https://arxiv.org/abs/1606.05390
+    - title: ICE
+      description: Individual conditional expectation plots.
+      url: https://www.tandfonline.com/doi/abs/10.1080/10618600.2014.907095
+    - title: IG
+      description: Integrated gradients.
+      url: http://proceedings.mlr.press/v70/sundararajan17a/sundararajan17a.pdf
+    - title: inTrees
+      description: Interpreting tree ensembles with inTrees.
+      url: https://link.springer.com/article/10.1007/s41060-018-0144-8
+    - title: IOFP
+      description: Iterative orthoganol feature projection.
+      url: https://arxiv.org/abs/1611.04967
+    - title: IP
+      description: Information plane visualization.
+      url: https://arxiv.org/abs/1703.00810
+    - title: KL-LIME
+      description: Kullback-Leibler Projections based LIME.
+      url: https://arxiv.org/abs/1810.02678
+    - title: Krishnan, et. al.
+      description: Extracting decision trees from trained neural networks.
+      url: https://www.sciencedirect.com/science/article/abs/pii/S0031320398001812
+    - title: Lei, et. al.
+      description: Rationalizing neural predictions with generator and encoder.
+      url: https://arxiv.org/abs/1606.04155
+    - title: LIME
+      description: Local Interpretable Model-Agnostic Explanations.
+      url: https://dl.acm.org/doi/abs/10.1145/2939672.2939778
+    - title: LOCO
+      description: Leave-one covariate out.
+      url: "https://amstat.tandfonline.com/doi/abs/10.1080/01621459.2017.1307116#.YEkdZ7CSmUk"
+    - title: LORE
+      description: Local rule-based explanations.
+      url: https://arxiv.org/abs/1805.10820
+    - title: Lou, et. al.
+      description: Accurate intelligibile models with pairwise interactions.
+      url: https://dl.acm.org/doi/abs/10.1145/2487575.2487579
+    - title: LRP
+      description: Layer-wise relevance propogation.
+      url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140
+    - title: MCR
+      description: Model class reliance.
+      url: https://www.jmlr.org/papers/volume20/18-760/18-760.pdf
+    - title: MES
+      description: Model explanation system.
+      url: https://ieeexplore.ieee.org/abstract/document/7738872
+    - title: MFI
+      description: Feature importance measure for non-linear algorithms.
+      url: https://arxiv.org/abs/1611.07567
+    - title: NID
+      description: Neural interpretation diagram.
+      url: https://www.sciencedirect.com/science/article/abs/pii/S0304380002000649
+    - title: OptiLIME
+      description: Optimized LIME.
+      url: https://arxiv.org/abs/2006.05714
+    - title: PALM
+      description: Partition aware local model.
+      url: https://dl.acm.org/doi/abs/10.1145/3077257.3077271
+    - title: PDA
+      description: "Prediction Difference Analysis: Visualize deep neural network decisions."
+      url: https://arxiv.org/abs/1702.04595
+    - title: PDP
+      description: Partial dependence plots.
+      url: https://projecteuclid.org/download/pdf_1/euclid.aos/1013203451
+    - title: POIMs
+      description: Positional oligomer importance matrices for understanding SVM signal detectors.
+      url: https://academic.oup.com/bioinformatics/article/24/13/i6/233341
+    - title: ProfWeight
+      description: Transfer information from deep network to simpler model.
+      url: https://arxiv.org/abs/1807.07506
+    - title: Prospector
+      description: Interactive partial dependence diagnostics.
+      url: https://dl.acm.org/doi/abs/10.1145/2858036.2858529
+    - title: QII
+      description: Quantitative input influence.
+      url: https://ieeexplore.ieee.org/abstract/document/7546525
+    - title: REFNE
+      description: Extracting symbolic rules from trained neural network ensembles.
+      url: https://content.iospress.com/articles/ai-communications/aic272
+    - title: RETAIN
+      description: Reverse time attention model.
+      url: https://arxiv.org/abs/1608.05745
+    - title: RISE
+      description: Randomized input sampling for explanation.
+      url: https://arxiv.org/abs/1806.07421
+    - title: RxREN
+      description: Reverse engineering neural networks for rule extraction.
+      url: https://link.springer.com/article/10.1007%2Fs11063-011-9207-8
+    - title: SHAP
+      description: A unified approach to interpretting model predictions.
+      url: https://arxiv.org/abs/1705.07874
+    - title: SIDU
+      description: Similarity, difference, and uniqueness input perturbation.
+      url: https://arxiv.org/abs/2101.10710
+    - title: Simonynan, et. al
+      description: Visualizing CNN classes.
+      url: https://arxiv.org/abs/1312.6034
+    - title: Singh, et. al
+      description: Programs as black-box explanations.
+      url: https://arxiv.org/abs/1611.07579
+    - title: STA
+      description: Interpreting models via Single Tree Approximation.
+      url: https://arxiv.org/abs/1610.09036
+    - title: Strumbelj, et. al.
+      description: Explanation of individual classifications using game theory.
+      url: https://www.jmlr.org/papers/volume11/strumbelj10a/strumbelj10a.pdf
+    - title: SVM+P
+      description: Rule extraction from support vector machines.
+      url: https://www.academia.edu/download/2471122/3uecwtv9xcwxg6r.pdf
+    - title: TCAV
+      description: Testing with concept activation vectors.
+      url: https://openreview.net/forum?id=S1viikbCW
+    - title: Tolomei, et. al.
+      description: Interpretable predictions of tree-ensembles via actionable feature tweaking.
+      url: https://dl.acm.org/doi/abs/10.1145/3097983.3098039
+    - title: Tree Metrics
+      description: Making sense of a forest of trees.
+      url: https://www.researchgate.net/profile/Edward-George-2/publication/2610587_Making_Sense_of_a_Forest_of_Trees/links/55b1085d08aec0e5f430eb40/Making-Sense-of-a-Forest-of-Trees.pdf
+    - title: TreeSHAP
+      description: Consistent feature attribute for tree ensembles.
+      url: https://arxiv.org/abs/1706.06060
+    - title: TreeView
+      description: Feature-space partitioning.
+      url: https://arxiv.org/abs/1611.07429
+    - title: TREPAN
+      description: Extracting tree-structured representations of trained networks.
+      url: http://www.inf.ufrgs.br/~engel/data/media/file/cmp121/TREPAN_craven.nips96.pdf
+    - title: TSP
+      description: Tree space prototypes.
+      url: https://dl.acm.org/doi/abs/10.1145/3412815.3416893
+    - title: VBP
+      description: Visual back-propagation.
+      url: http://www.columbia.edu/~aec2163/NonFlash/Papers/VisualBackProp.pdf
+    - title: VEC
+      description: Variable effect characteristic curve.
+      url: https://ieeexplore.ieee.org/abstract/document/5949423
+    - title: VIN
+      description: Variable interaction network.
+      url: https://dl.acm.org/doi/abs/10.1145/1014052.1014122
+    - title: X-TREPAN
+      description: Adapted etraction of comprehensible decision tree in ANNs.
+      url: https://arxiv.org/abs/1508.07551
+    - title: Xu, et. al.
+      description: Show, attend, tell attention model.
+      url: http://proceedings.mlr.press/v37/xuc15
+  - title: Interpretable Models
+    links:
+    - title: Decision List
+      description: Like a decision tree with no branches.
+      url: https://christophm.github.io/interpretable-ml-book/rules.html
+    - title: Decision Trees
+      description: The tree provides an interpretation.
+      url: https://en.wikipedia.org/wiki/Decision_tree
+    - title: Explainable Boosting Machine
+      description: Method that predicts based on learned vector graphs of features.
+      url: https://www.youtube.com/watch?v=MREiHgHgl0k
+    - title: k-Nearest Neighbors
+      description: The prototypical clustering method.
+      url: https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm
+    - title: Linear Regression
+      description: Easily plottable and understandable regression.
+      url: https://en.wikipedia.org/wiki/Linear_regression
+    - title: Logistic Regression
+      description: Easily plottable and understandable classification.
+      url: https://en.wikipedia.org/wiki/Logistic_regression
+    - title: Naive Bayes
+      description: Good classification, poor estimation using conditional probabilities.
+      url: https://en.wikipedia.org/wiki/Naive_Bayes_classifier
+    - title: RuleFit
+      description: Sparse linear model as decision rules including feature interactions.
+      url: https://christophm.github.io/interpretable-ml-book/rulefit.html
+  - title: Critiques
+    links:
+    - title: Attention is not Explanation
+      description: Authors perform a series of NLP experiments which argue attention does not provide meaningful explanations. They also demosntrate that different attentions can generate similar model outputs.
+      url: https://arxiv.org/abs/1902.10186
+    - title: "Attention is not --not-- Explanation"
+      description: "This is a rebutal to the above paper. Authors argue that multiple explanations can be valid and that the and that attention can produce *a* valid explanation, if not -the- valid explanation."
+      url: https://arxiv.org/abs/1908.04626
+    - title: Do Not Trust Additive Explanations
+      description: Authors argue that addditive explanations (e.g. LIME, SHAP, Break Down) fail to take feature ineractions into account and are thus unreliable.
+      url: https://arxiv.org/abs/1903.11420
+    - title: Please Stop Permuting Features An Explanation and Alternatives
+      description: Authors demonstrate why permuting features is misleading, especially where there is strong feature dependence. They offer several previously described alternatives.
+      url: https://arxiv.org/abs/1905.03151
+    - title: Stop Explaining Black Box Machine Learning Models for High States Decisions and Use Interpretable Models Instead
+      description: "Authors present a number of issues with explainable ML and challenges to interpretable ML: (1) constructing optimal logical models, (2) constructing optimal sparse scoring systems, (3) defining interpretability and creating methods for specific methods. They also offer an argument for why interpretable models might exist in many different domains."
+      url: https://www.nature.com/articles/s42256-019-0048-x?fbclid=IwAR3156gP-ntoAyw2sHTXo0Z8H9p-2wBKe5jqitsMCdft7xA0P766QvSthFs
+    - title: The (Un)reliability of Saliency Methods
+      description: Authors demonstrate how saliency methods vary attribution when adding a constant shift to the input data. They argue that methods should fulfill *input invariance*, that a saliency method mirror the sensistivity of the model with respect to transformations of the input.
+      url: https://link.springer.com/chapter/10.1007/978-3-030-28954-6_14
+- title: Repositories
+  links:
+  - title: EthicalML/xai
+    description: A toolkit for XAI which is focused exclusively on tabular data. It implements a variety of data and model evaluation techniques.
+    url: https://github.com/EthicalML/xai
+  - title: MAIF/shapash
+    description: SHAP and LIME-based front-end explainer.
+    url: https://github.com/MAIF/shapash
+  - title: PAIR-code/what-if-tool
+    description: A tool for Tensorboard or Notebooks which allows investigating model performance and fairness.
+    url: https://github.com/PAIR-code/what-if-tool
+  - title: slundberg/shap
+    description: A Python module for using Shapley Additive Explanations.
+    url: https://github.com/slundberg/shap
+- title: Videos
+  links:
+  - title: "Debate: Interpretability is necessary for ML"
+    description: A debate on whether interpretability is necessary for ML with Rich Caruana and Patrice Simard for and Kilian Weinberger and Yann LeCun against.
+    url: https://www.youtube.com/watch?v=93Xv8vJ2acI
+- title: Follow
+  description: "Their views aren't necessarily our views. :wink:"
+  links:
+  - title: The Institute for Ethical AI & Machine Learning
+    description: A UK-based research center that performs research into ethical AI/ML, which frequently involves XAI.
+    url: https://ethical.institute/index.html
+  - title: Tim Miller
+    description: One of the preeminent researchers in XAI.
+    url: https://twitter.com/tmiller_unimelb
+  - title: Rich Caruana
+    description: The man behind Explainable Boosting Machines.
+    url: https://www.microsoft.com/en-us/research/people/rcaruana/

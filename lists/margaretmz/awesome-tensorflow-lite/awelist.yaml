@@ -1,0 +1,234 @@
+- title: "Past announcements:"
+  description: "Here are some past feature annoucements of TensorFlow Lite:"
+  links:
+  - title: Announcement of the new converter
+    description: "[MLIR](https://medium.com/tensorflow/mlir-a-new-intermediate-representation-and-compiler-framework-beba999ed18d)-based and enables conversion of new classes of models such as Mask R-CNN and Mobile BERT etc., supports functional control flow and better error handling during conversion. Enabled by default in the nightly builds\\."
+    url: https://groups.google.com/a/tensorflow.org/d/msg/tflite/Z_h7706dt8Q/sNrjPj4yGgAJ
+  - title: Android Support Library
+    description: Makes mobile development easier ([Android](https://github.com/tensorflow/examples/blob/master/lite/examples/image_classification/android/EXPLORE_THE_CODE.md) sample code).
+    url: https://github.com/tensorflow/tflite-support/tree/master/tensorflow_lite_support/java
+  - title: Model Maker
+    description: Create your custom [image & text](https://github.com/tensorflow/examples/tree/master/tensorflow_examples/lite/model_maker) classification models easily in a few lines of code. See below the Icon Classifier for a tutorial by the community.
+    url: https://www.tensorflow.org/lite/guide/model_maker
+  - title: On-device training
+    description: It is finally here! Currently limited to transfer learning for image classification only but it's a great start. See the official [Android](https://github.com/tensorflow/examples/blob/master/lite/examples/model_personalization/README.md) sample code and another one from the community ([Blog](https://aqibsaeed.github.io/on-device-activity-recognition) | [Android](https://github.com/aqibsaeed/on-device-activity-recognition)).
+    url: https://blog.tensorflow.org/2019/12/example-on-device-model-personalization.html
+  - title: Hexagon delegate
+    description: How to use the Hexagon Delegate to speed up model inference on mobile and edge devices. Also see blog post [Accelerating TensorFlow Lite on Qualcomm Hexagon DSPs](https://blog.tensorflow.org/2019/12/accelerating-tensorflow-lite-on-qualcomm.html).
+    url: https://github.com/tensorflow/tensorflow/blob/master/tensorflow/lite/g3doc/performance/hexagon_delegate.md
+  - title: Model Metadata
+    description: Provides a standard for model descriptions which also enables [Code Gen and Android Studio ML Model Binding](https://www.tensorflow.org/lite/inference_with_metadata/codegen).
+    url: https://www.tensorflow.org/lite/convert/metadata
+- title: Model zoo
+  subcategories:
+  - title: TensorFlow Lite models
+    description: "These are the TensorFlow Lite models that could be implemented in apps and things:"
+    links:
+    - title: MobileNet
+      description: Pretrained MobileNet v2 and v3 models.
+      url: https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet/README.md
+    - title: TensorFlow Lite models
+      description: With official Android and iOS examples.
+      url: https://www.tensorflow.org/lite/models
+    - title: Pretrained models
+      description: Quantized and floating point variants.
+      url: https://www.tensorflow.org/lite/guide/hosted_models
+    - title: TensorFlow Hub
+      description: Set "Model format = TFLite" to find TensorFlow Lite models.
+      url: https://tfhub.dev/
+  - title: TensorFlow models
+    description: "These are TensorFlow models that could be converted to .tflite and then implemented in apps and things:"
+    links:
+    - title: TensorFlow models
+      description: Official TensorFlow models.
+      url: https://github.com/tensorflow/models/tree/master/official
+    - title: Tensorflow detection model zoo
+      description: Pre-trained on COCO, KITTI, AVA v2.1, iNaturalist Species datasets.
+      url: https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/tf2_detection_zoo.md
+- title: Ideas and Inspiration
+  links:
+  - title: E2E TFLite Tutorials
+    description: Checkout this repo for sample app ideas and seeking help for your tutorial projects. Once a project gets completed, the links of the TensorFlow Lite model(s), sample code and tutorial will be added to this awesome list.
+    url: https://github.com/ml-gde/e2e-tflite-tutorials
+- title: ML Kit examples
+  description: "[ML Kit](https://developers.google.com/ml-kit) is a mobile SDK that brings Google's ML expertise to mobile developers."
+  links:
+  - title: ML Kit Translate demo
+    description: "2019-10-01 A tutorial with material design [Android](https://github.com/googlecodelabs/mlkit-android/tree/master/translate) (Kotlin) sample - recognize, identify Language and translate text from live camera with ML Kit for Firebase."
+    url: "https://codelabs.developers.google.com/codelabs/mlkit-android-translate/#0"
+  - title: "Computer Vision with ML Kit - Flutter In Focus"
+    description: 2019-03-13 .
+    url: https://youtu.be/ymyYUCrJnxU
+  - title: "Flutter + MLKit: Business Card Mail Extractor"
+    description: 2019-02-09 A blog post with a [Flutter](https://github.com/DaemonLoki/Business-Card-Mail-Extractor) sample code.
+    url: https://medium.com/flutter-community/flutter-mlkit-8039ec66b6a
+  - title: "From TensorFlow to ML Kit: Power your Android application with machine learning"
+    description: 2019-02-08 A talk with [Android](https://github.com/xebia-france/magritte) (Kotlin) sample code.
+    url: https://speakerdeck.com/jinqian/from-tensorflow-to-ml-kit-power-your-android-application-with-machine-learning
+  - title: Building a Custom Machine Learning Model on Android with TensorFlow Lite
+    description: 2018-08-07 .
+    url: https://medium.com/over-engineering/building-a-custom-machine-learning-model-on-android-with-tensorflow-lite-26447e53abf2
+  - title: ML Kit and Face Detection in Flutter
+    description: 2018-07-20 .
+    url: https://flatteredwithflutter.com/ml-kit-and-face-detection-in-flutter/
+  - title: "ML Kit on Android 4: Landmark Detection"
+    description: 2018-07-27 .
+    url: https://medium.com/google-developer-experts/exploring-firebase-mlkit-on-android-landmark-detection-part-four-5e86b8deac3a
+  - title: "ML Kit on Android 3: Barcode Scanning"
+    description: 2018-07-28 .
+    url: https://medium.com/google-developer-experts/exploring-firebase-mlkit-on-android-barcode-scanning-part-three-cc6f5921a108
+  - title: "ML Kit on Android 2: Face Detection"
+    description: 2018-05-31 .
+    url: https://medium.com/google-developer-experts/exploring-firebase-mlkit-on-android-face-detection-part-two-de7e307c52e0
+  - title: "ML Kit on Android 1: Intro"
+    description: 2018-05-22 .
+    url: https://medium.com/google-developer-experts/exploring-firebase-mlkit-on-android-introducing-mlkit-part-one-98fcfedbeee0
+- title: Plugins and SDKs
+  links:
+  - title: Edge Impulse
+    description: Created by [@EdgeImpulse](https://twitter.com/EdgeImpulse) to help you to train TensorFlow Lite models for embedded devices in the cloud.
+    url: https://www.edgeimpulse.com/
+  - title: MediaPipe
+    description: A cross platform (mobile, desktop and Edge TPUs) AI pipeline by Google AI. (PM [Ming Yong](https://twitter.com/realmgyong)) | [MediaPipe examples](https://mediapipe.readthedocs.io/en/latest/examples.html).
+    url: https://github.com/google/mediapipe
+  - title: Coral Edge TPU
+    description: Edge hardware by Google. [Coral Edge TPU examples](https://coral.ai/examples/).
+    url: https://coral.ai/
+  - title: TensorFlow Lite Flutter Plugin
+    description: Provides a dart API similar to the TensorFlow Lite Java API for accessing TensorFlow Lite interpreter and performing inference in flutter apps. [tflite_flutter on pub.dev](https://pub.dev/packages/tflite_flutter).
+    url: https://github.com/am15h/tflite_flutter_plugin/
+- title: Helpful links
+  links:
+  - title: Netron
+    description: A tool for visualizing models.
+    url: https://github.com/lutzroeder/netron
+  - title: AI benchmark
+    description: A website for benchmarking computer vision models on smartphones.
+    url: http://ai-benchmark.com/tests.html
+  - title: Performance measurement
+    description: How to measure model performance on Android and iOS.
+    url: https://www.tensorflow.org/lite/performance/measurement
+  - title: Material design guidelines for ML
+    description: "How to design machine learning powered features. A good example: [ML Kit Showcase App](https://github.com/firebase/mlkit-material-android)."
+    url: https://material.io/collections/machine-learning/patterns-for-machine-learning-powered-features.html
+  - title: The People + AI Guide book
+    description: Learn how to design human-centered AI products.
+    url: https://pair.withgoogle.com/
+  - title: Adventures in TensorFlow Lite
+    description: A repository showing non-trivial conversion processes and general explorations in TensorFlow Lite.
+    url: https://github.com/sayakpaul/Adventures-in-TensorFlow-Lite
+  - title: TFProfiler
+    description: An Android-based app to profile TensorFlow Lite models and measure its performance on smartphone.
+    url: https://github.com/iglaweb/TFProfiler
+  - title: TensorFlow Lite for Microcontrollers
+    description: ""
+    url: https://www.tensorflow.org/lite/microcontrollers
+  - title: "TensorFlow Lite Examples - Android"
+    description: A repository refactors and rewrites all the TensorFlow Lite Android examples which are included in the TensorFlow official website.
+    url: https://github.com/dailystudio/tensorflow-lite-examples-android
+  - title: Tensorflow-lite-kotlin-samples
+    description: A collection of Tensorflow Lite Android example Apps in Kotlin, to show different kinds of kotlin implementation of the [example apps](https://www.tensorflow.org/lite/examples)
+    url: https://github.com/SunitRoy2703/Tensorflow-lite-kotlin-samples
+- title: Learning resources
+  description: Interested but not sure how to get started? Here are some learning resources that will help you whether you are a beginner or a practitioner in the field for a while.
+  subcategories:
+  - title: Blog posts
+    links:
+    - title: On-device training in TensorFlow Lite
+      description: "2021-11-09"
+      url: https://blog.tensorflow.org/2021/11/on-device-training-in-tensorflow-lite.html
+    - title: "Optical character recognition with TensorFlow Lite: A new example app"
+      description: "2021-09-27"
+      url: https://blog.tensorflow.org/2021/09/blog.tensorflow.org202109optical-character-recognition.html
+    - title: https://blog.tensorflow.org/2021/06/easier-object-detection-on-mobile-with-tf-lite.html
+      description: "2021-06-16"
+      url: https://blog.tensorflow.org/2021/11/on-device-training-in-tensorflow-lite.html
+    - title: YOLOv3 to TensorFlow Lite Conversion
+      description: 2020-12-29 By Nitin Tiwari.
+      url: https://medium.com/analytics-vidhya/yolov3-to-tensorflow-lite-conversion-4602cec5c239
+    - title: What is new in TensorFlow Lite
+      description: 2020-04-20 By Khanh LeViet.
+      url: https://blog.tensorflow.org/2020/04/whats-new-in-tensorflow-lite-from-devsummit-2020.html
+    - title: Optimizing style transfer to run on mobile with TFLite
+      description: 2020-04-17 By Khanh LeViet and Luiz Gustavo Martins.
+      url: https://blog.tensorflow.org/2020/04/optimizing-style-transfer-to-run-on-mobile-with-tflite.html
+    - title: How TensorFlow Lite helps you from prototype to product
+      description: 2020-04-14 By Khanh LeViet.
+      url: https://blog.tensorflow.org/2020/04/how-tensorflow-lite-helps-you-from-prototype-to-product.html
+    - title: Getting  Started with ML on MCUs with TensorFlow
+      description: 2019-11-08 By Brandon Satrom.
+      url: https://blog.particle.io/2019/11/08/particle-machine-learning-101/
+    - title: TensorFlow Model Optimization Toolkit — float16 quantization halves model size
+      description: 2019-08-05 By the TensorFlow team.
+      url: https://blog.tensorflow.org/2019/08/tensorflow-model-optimization-toolkit_5.html
+    - title: Training and serving a real-time mobile object detector in 30 minutes with Cloud TPUs
+      description: 2018-07-13 By Sara Robinson, Aakanksha Chowdhery, and Jonathan Huang.
+      url: https://blog.tensorflow.org/2018/07/training-and-serving-realtime-mobile-object-detector-cloud-tpus.html
+    - title: Why the Future of Machine Learning is Tiny
+      description: 2018-06-11 By Pete Warden.
+      url: https://petewarden.com/2018/06/11/why-the-future-of-machine-learning-is-tiny/
+    - title: Using TensorFlow Lite on Android
+      description: "2018-03-30 ) - By Laurence Moroney."
+      url: https://blog.tensorflow.org/2018/03/using-tensorflow-lite-on-android.html
+  - title: Books
+    links:
+    - title: AI and Machine Learning On-Device Development
+      description: "2021-12-01 (early access) - By Laurence Moroney ([@lmoroney](https://twitter.com/lmoroney))."
+      url: https://learning.oreilly.com/library/view/ai-and-machine/9781098101732/
+    - title: AI and Machine Learning for Coders
+      description: 2020-10-01 By Laurence Moroney ([@lmoroney](https://twitter.com/lmoroney)).
+      url: https://learning.oreilly.com/library/view/ai-and-machine/9781492078180/
+    - title: Mobile Deep Learning with TensorFlow Lite, ML Kit and Flutter
+      description: "2020-04-06 Build scalable real-world projects to implement end-to-end neural networks on Android and iOS ([GitHub](https://github.com/PacktPublishing/Mobile-Deep-Learning-Projects)) - By Anubhav Singh ([@xprilion](https://github.com/xprilion)) and Rimjhim Bhadani ([@Rimjhim28](https://github.com/Rimjhim28))."
+      url: https://www.packtpub.com/product/mobile-deep-learning-with-tensorflow-lite-ml-kit-and-flutter/9781789611212
+    - title: TinyML
+      description: 2019-12-01 By Pete Warden ([@petewarden](https://twitter.com/petewarden)) and Daniel Situnayake ([@dansitu](https://twitter.com/dansitu)).
+      url: http://shop.oreilly.com/product/0636920254508.do
+    - title: Practical Deep Learning for Cloud, Mobile, and Edge
+      description: 2019-10-01 By Anirudh Koul ([@AnirudhKoul](https://twitter.com/AnirudhKoul)), Siddha Ganju ([@SiddhaGanju](https://twitter.com/SiddhaGanju)), and Meher Kasam ([@MeherKasam](https://twitter.com/MeherKasam)).
+      url: https://www.practicaldeeplearning.ai/
+  - title: Videos
+    links:
+    - title: Contributing to TensorFlow Lite with Sunit Roy
+      description: 2021-10-06 (Hacktoberfest 2021)
+      url: https://youtu.be/sZayUoWW6nE
+    - title: Android ML by Hoi Lam
+      description: 2020-07-25 (GDG Kolkata meetup).
+      url: https://youtu.be/m_bEh8YifnQ
+    - title: Easy on-device ML from prototype to production
+      description: 2020-04-01 (TF Dev Summit 2020).
+      url: https://youtu.be/ALxWJoh_BHw
+    - title: "TensorFlow Lite: ML for mobile and IoT devices"
+      description: 2020-03-11 (TF Dev Summit 2020).
+      url: https://youtu.be/27Zx-4GOQA8
+    - title: "Keynote - TensorFlow Lite: ML for mobile and IoT devices"
+      description: 2019-10-31 .
+      url: https://youtu.be/zjDGAiLqGk8
+    - title: "TensorFlow Lite: Solution for running ML on-device"
+      description: 2019-10-31 .
+      url: https://youtu.be/0SpZy7iouFU
+    - title: "TensorFlow model optimization: Quantization and pruning"
+      description: 2019-10-31 .
+      url: https://youtu.be/3JWRVx1OKQQ
+    - title: "Inside TensorFlow: TensorFlow Lite"
+      description: 2019-10-29 .
+      url: https://youtu.be/gHN0jDbJz8E
+    - title: TensorFlow Lite for Android (Coding TensorFlow)
+      description: 2018-04-18 .
+      url: https://youtu.be/JnhW5tQ_7Vo
+  - title: Podcasts
+    links:
+    - title: Talking Machine Learning with Hoi Lam
+      description: 2020-08-08 .
+      url: https://anchor.fm/talkingwithapples/episodes/Talking-Machine-Learning-with-Hoi-Lam-eiaj7v
+  - title: MOOCs
+    links:
+    - title: Introduction to TensorFlow Lite
+      description: Udacity course by Daniel Situnayake (@dansitu), Paige Bailey ([@DynamicWebPaige](https://twitter.com/DynamicWebPaige)), and Juan Delgado.
+      url: https://www.udacity.com/course/intro-to-tensorflow-lite--ud190
+    - title: Device-based Models with TensorFlow Lite
+      description: Coursera course by Laurence Moroney ([@lmoroney](https://twitter.com/lmoroney)).
+      url: https://www.coursera.org/learn/device-based-models-tensorflow
+    - title: The Future of ML is Tiny and Bright
+      description: "A series of edX courses created by Harvard in collaboration with Google. Instructors - Vijay Janapa Reddi, Laurence Moroney, and Pete Warden."
+      url: https://www.edx.org/professional-certificate/harvardx-tiny-machine-learning

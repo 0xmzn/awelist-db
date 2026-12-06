@@ -1,0 +1,337 @@
+- title: Learn
+  description: Recommended reading for learning DTrace.
+  subcategories:
+  - title: Books
+    links:
+    - title: Dynamic Tracing Guide
+      description: Illumos.org DTrace guide.
+      url: http://dtrace.org/guide/preface.html
+    - title: "DTrace: Dynamic Tracing in Oracle Solaris, Mac OS X, and FreeBSD"
+      description: Official DTrace book.
+      url: http://www.dtracebook.com/index.php/Main_Page
+    - title: Dynamic Tracing with DTrace & SystemTap
+      description: A book introduces both DTrace and SystemTap.
+      url: http://myaut.github.io/dtrace-stap-book/
+  - title: Other
+    links:
+    - title: dtrace(1m) man page
+      description: DTrace manual page.
+      url: https://illumos.org/man/1m/dtrace
+    - title: DTrace cheatsheet
+      description: DTrace cheatsheet by Brendan Gregg.
+      url: http://www.brendangregg.com/DTrace/DTrace-cheatsheet.pdf
+    - title: DTrace one-liners
+      description: DTrace one liners. Handy commands.
+      url: http://www.brendangregg.com/DTrace/dtrace_oneliners.txt
+    - title: DTrace one-liners (FreeBSD)
+      description: DTrace one liners from FreeBSD.
+      url: https://wiki.freebsd.org/DTrace/One-Liners
+    - title: DTrace QuickStart
+      description: DTrace quick starting guide.
+      url: http://www.tablespace.net/quicksheet/dtrace-quickstart.html
+    - title: Using DTrace stories
+      description: A collection of using DTrace to debug system stories.
+      url: https://github.com/NanXiao/using-dtrace-stories
+    - title: Advanced DTrace Tips, Tricks and Gotchas
+      description: A collection of advanced tips for using DTrace.
+      url: http://dtrace.org/resources/bmc/dtrace_tips.pdf
+- title: Articles
+  description: Interesting articles about DTrace and real-world use cases.
+  subcategories:
+  - title: PID Provider
+    links:
+    - title: "pid provider: entry probe"
+      description: DTrace PID Provider.
+      url: http://dtrace.org/blogs/brendan/2011/02/09/dtrace-pid-provider/
+    - title: "pid provider: entry arguments"
+      description: DTrace PID Provider Arguments.
+      url: http://dtrace.org/blogs/brendan/2011/02/11/dtrace-pid-provider-arguments/
+    - title: "pid provider: return"
+      description: DTrace PID Provider return.
+      url: http://dtrace.org/blogs/brendan/2011/02/14/dtrace-pid-provider-return/
+    - title: "pid provider: instructions"
+      description: DTrace PID Provider Instructions.
+      url: http://dtrace.org/blogs/brendan/2011/02/16/dtrace-pid-provider-instructions/
+    - title: "pid provider: overhead"
+      description: DTrace PID Provider Overhead.
+      url: http://dtrace.org/blogs/brendan/2011/02/18/dtrace-pid-provider-overhead/
+    - title: pid provider exposed
+      description: PID providers internals by Adam Leventhal.
+      url: http://dtrace.org/blogs/ahl/2005/03/01/pid-provider-exposed/
+    - title: When magic collides
+      description: PID provider bug deep dive by Bryan Cantrill.
+      url: http://dtrace.org/blogs/bmc/2011/03/09/when-magic-collides/
+  - title: USDT provider
+    links:
+    - title: Understanding DTrace ustack helpers
+      description: DTrace ustack helpers.
+      url: http://dtrace.org/blogs/dap/2013/11/20/understanding-dtrace-ustack-helpers/
+    - title: USDT Providers Redux
+      description: Reference for building USDT providers in custom applications.
+      url: http://dtrace.org/blogs/dap/2011/12/13/usdt-providers-redux/
+  - title: Sysevent provider
+    links:
+    - title: DTrace sysevent provider
+      description: Solaris/illumos sysevent provider for DTrace.
+      url: https://blogs.oracle.com/eschrock/entry/dtrace_sysevent_provider
+  - title: Ruby and DTrace
+    links:
+    - title: Using DTrace to measure mutex contention in Ruby
+      description: Mutex contention measuring in Ruby.
+      url: https://vaneyckt.io/posts/using_dtrace_to_measure_mutex_contention_in_ruby/
+  - title: Visualization methods
+    links:
+    - title: Flamegraphs
+      description: A visualization of profiled software, allowing the most frequent code-paths to be identified quickly and accurately.
+      url: http://www.brendangregg.com/flamegraphs.html
+    - title: Heat Maps
+      description: Heat maps allow three dimensions of data to be visualized, similar to weather radar maps where color is used as a dimension.
+      url: http://brendangregg.com/heatmaps.html
+- title: Videos
+  description: Interesting videos about DTrace.
+  links:
+  - title: DTrace review
+    description: Bryan Cantrill explains how to significantly improve debugging both for development and live systems with DTrace.
+    url: https://www.youtube.com/watch?v=TgmA48fILq8
+  subcategories:
+  - title: dtrace.conf
+    links:
+    - title: dtrace.conf 2008
+      description: ""
+      url: https://youtu.be/RvyP61WeFdM?list=PL8516982CBF9FADCC
+    - title: NFSv3 and iSCSI providers
+      description: ""
+      url: https://www.youtube.com/watch?v=sgBCz7bXkSo&index=4&list=PL8516982CBF9FADCC
+    - title: DTrace for hardware
+      description: ""
+      url: https://www.youtube.com/watch?v=1Bc2Dz8aS6s&list=PL8516982CBF9FADCC&index=5
+    - title: Zones & DTrace
+      description: ""
+      url: https://www.youtube.com/watch?v=D8_onK0pSvA&index=8&list=PL8516982CBF9FADCC
+    - title: DTracing a Solaris build
+      description: ""
+      url: https://www.youtube.com/watch?v=e55iXXYj-74&index=10&list=PL8516982CBF9FADCC
+    - title: War Stories
+      description: ""
+      url: https://www.youtube.com/watch?v=yR39YqVXQOM&index=11&list=PL8516982CBF9FADCC
+    - title: Sun Benchmarks
+      description: ""
+      url: https://www.youtube.com/watch?v=uK0DjEXo99w&list=PL8516982CBF9FADCC&index=12
+    - title: Erlang
+      description: ""
+      url: https://www.youtube.com/watch?v=PXIGE5GFAkE&index=13&list=PL8516982CBF9FADCC
+    - title: Erlang (continued)
+      description: ""
+      url: https://www.youtube.com/watch?v=YTNiCv9Za2Y&index=14&list=PL8516982CBF9FADCC
+    - title: Instrumenting Adobe AIR
+      description: ""
+      url: https://www.youtube.com/watch?v=4astU1_X5xM&index=15&list=PL8516982CBF9FADCC
+    - title: HotSpot Runtime & Java
+      description: ""
+      url: https://www.youtube.com/watch?v=8kdJDHqiByI&list=PL8516982CBF9FADCC&index=16
+    - title: "PostgreSQL: Looking Under the Hood with Solaris"
+      description: ""
+      url: https://www.youtube.com/watch?v=p5NKcxDny_4&list=PL8516982CBF9FADCC&index=17
+    - title: PostgreSQL Provider
+      description: ""
+      url: https://www.youtube.com/watch?v=SJykRURWgeU&list=PL8516982CBF9FADCC&index=18
+    - title: Distributed DTrace
+      description: ""
+      url: https://www.youtube.com/watch?v=oYK1kgFwxk4&index=19&list=PL8516982CBF9FADCC
+    - title: Apple Port of DTrace
+      description: ""
+      url: https://www.youtube.com/watch?v=OKSuox4eFrk&list=PL8516982CBF9FADCC&index=21
+    - title: dtrace.conf 2012
+      description: ""
+      url: https://www.youtube.com/watch?v=l_7v7Fn7uMQ&list=PL973D48F273EB0360
+    - title: DTrace State of the Union
+      description: ""
+      url: https://www.youtube.com/watch?v=l_7v7Fn7uMQ&list=PL973D48F273EB0360
+    - title: User-Level CTF
+      description: ""
+      url: https://www.youtube.com/watch?v=0QF04ivO_WE&list=PL973D48F273EB0360&index=3
+    - title: Dynamic Translators
+      description: ""
+      url: https://www.youtube.com/watch?v=CqLcj0lVnp4&index=4&list=PL973D48F273EB0360
+    - title: Clang Parser for DTrace
+      description: ""
+      url: https://www.youtube.com/watch?v=6NqV_Uj8Ba4&index=7&list=PL973D48F273EB0360
+    - title: Visualizations
+      description: ""
+      url: https://www.youtube.com/watch?v=XD5hdaWnQM4&index=8&list=PL973D48F273EB0360
+    - title: Visualizations, Enabling Toolchain for Seamless USDT
+      description: ""
+      url: https://www.youtube.com/watch?v=3Sqa8mmtnMM&index=9&list=PL973D48F273EB0360
+    - title: More Visualizations
+      description: ""
+      url: https://www.youtube.com/watch?v=-B6u6wY3Iro&index=10&list=PL973D48F273EB0360
+    - title: DTrace in Node.js
+      description: ""
+      url: https://www.youtube.com/watch?v=0ZMvSh7lUdM&list=PL973D48F273EB0360&index=11
+    - title: DTrace and Erlang
+      description: ""
+      url: https://www.youtube.com/watch?v=4Si-7nAic2c&list=PL973D48F273EB0360&index=12
+    - title: DTrace on Linux
+      description: ""
+      url: https://www.youtube.com/watch?v=NElog3MvUC8&list=PL973D48F273EB0360&index=13
+    - title: ZFS Provider
+      description: ""
+      url: https://www.youtube.com/watch?v=m_V7yrrn49Y&index=14&list=PL973D48F273EB0360
+    - title: DTrace on FreeBSD
+      description: ""
+      url: https://www.youtube.com/watch?v=s5PpSiPfSNI&index=15&list=PL973D48F273EB0360
+    - title: Barriers to DTrace Adoption
+      description: ""
+      url: https://www.youtube.com/watch?v=P95LHZ-WOWw&index=16&list=PL973D48F273EB0360
+    - title: dtrace.conf 2016
+      description: ""
+      url: https://www.joyent.com/about/events/2016/dtrace-conf
+    - title: Introduction
+      description: ""
+      url: https://player.vimeo.com/video/173346406
+    - title: (Useful!) DTrace intro
+      description: ""
+      url: https://player.vimeo.com/video/173346405
+    - title: CTF Everywhere!
+      description: ""
+      url: https://player.vimeo.com/video/173346404
+    - title: Distributed DTrace
+      description: ""
+      url: https://player.vimeo.com/video/173346403
+    - title: DTracign Apps
+      description: ""
+      url: https://player.vimeo.com/video/173346402
+    - title: "DTrace and JSON: Together at last!"
+      description: ""
+      url: https://player.vimeo.com/video/173346401
+    - title: ASSERT() as a DTrace probe (and why I need some help)
+      description: ""
+      url: https://player.vimeo.com/video/173346400
+    - title: Implementing (or not) fds[] in FreeBSD
+      description: ""
+      url: https://player.vimeo.com/video/173346399
+    - title: OpenDTrace
+      description: ""
+      url: https://player.vimeo.com/video/173346398
+    - title: DTrace Performance Improvements with Always-on Instrumentation
+      description: ""
+      url: https://player.vimeo.com/video/173300658
+    - title: D language improvements
+      description: ""
+      url: https://player.vimeo.com/video/173300657
+    - title: D Syntactic Sugar
+      description: ""
+      url: https://player.vimeo.com/video/173300656
+    - title: DTrace and Go
+      description: ""
+      url: https://player.vimeo.com/video/173300655
+    - title: DTrace and Postgres
+      description: ""
+      url: https://player.vimeo.com/video/173300654
+    - title: DTrace in the Zone
+      description: ""
+      url: https://player.vimeo.com/video/173300653
+    - title: DTrace ustack() performance improvements
+      description: ""
+      url: https://player.vimeo.com/video/173300651
+    - title: DTrace Exploitation
+      description: ""
+      url: https://player.vimeo.com/video/173300650
+- title: Software
+  description: List of software with DTrace support.
+  subcategories:
+  - title: Programming languages
+    subcategories:
+    - title: Erlang
+      links:
+      - title: Erlang
+        description: DTrace and Erlang/OTP.
+        url: http://erlang.org/doc/apps/runtime_tools/DTRACE.html
+    - title: Lua
+      links:
+      - title: lua-usdt
+        description: Libusdt bindings for Lua.
+        url: https://github.com/chrisa/lua-usdt
+    - title: Node.js
+      links:
+      - title: node-dtrace-provider
+        description: Native DTrace probes for Node.js apps.
+        url: https://github.com/chrisa/node-dtrace-provider
+    - title: Perl
+      links:
+      - title: perl-Devel-DTrace-Provider
+        description: Perl wrapper for libusdt.
+        url: https://github.com/chrisa/perl-Devel-DTrace-Provider
+    - title: PHP
+      links:
+      - title: PHP
+        description: Using PHP and DTrace.
+        url: https://secure.php.net/manual/en/features.dtrace.dtrace.php
+    - title: Python
+      links:
+      - title: Python
+        description: DTrace patch for Python 2.7.x and 3.x.
+        url: https://www.jcea.es/artic/python_dtrace.htm
+      - title: python-usdt
+        description: Libusdt bindings for Python.
+        url: https://github.com/nshalman/python-usdt
+    - title: Ruby
+      links:
+      - title: Ruby
+        description: Ruby DTrace probes.
+        url: http://ruby-doc.org/core-2.3.1/doc/dtrace_probes_rdoc.html
+      - title: ruby-usdt
+        description: Native DTrace probes for ruby apps.
+        url: https://github.com/kevinykchan/ruby-usdt
+  - title: Databases
+    links:
+    - title: MySQL
+      description: MySQL DTrace probes.
+      url: https://dev.mysql.com/doc/refman/5.7/en/dba-dtrace-mysqld-ref.html
+    - title: PostgreSQL
+      description: PostgreSQL DTrace probes.
+      url: https://www.postgresql.org/docs/current/static/dynamic-trace.html
+  - title: Webservers
+    links:
+    - title: mod_usdt
+      description: "\"httpd\" DTrace provider."
+      url: https://github.com/davepacheco/mod_usdt
+  - title: Visualization
+    links:
+    - title: FlameGraph
+      description: Stack trace visualizer.
+      url: https://github.com/brendangregg/FlameGraph
+    - title: node-stackvis
+      description: Stack trace visualizer.
+      url: https://github.com/joyent/node-stackvis
+- title: Tools
+  links:
+  - title: DTraceToolkit
+    description: A collection of useful documented DTrace scripts.
+    url: http://www.brendangregg.com/dtracetoolkit.html
+  - title: dtrace-cloud-tools
+    description: DTrace tools written for the SmartOS/SmartDataCenter cloud (illumos-based).
+    url: https://github.com/brendangregg/dtrace-cloud-tools
+  - title: pgsql tools
+    description: Report top-level PostgreSQL stats.
+    url: https://github.com/joyent/pgsqlstat
+  - title: portsnoop
+    description: Trace event port activity.
+    url: https://github.com/davepacheco/portsnoop
+  - title: storage tools
+    description: Report NFS, CIFS and iSCSI stats.
+    url: https://github.com/richardelling/tools
+- title: Community
+  links:
+  - title: Community site
+    description: DTrace community site.
+    url: http://dtrace.org
+  - title: Mailing list
+    description: DTrace community mailing list.
+    url: http://dtrace.org/blogs/mailing-list/
+  - title: FreeBSD DTrace mailing list
+    description: FreeBSD DTrace community mailing list.
+    url: https://lists.freebsd.org/mailman/listinfo/freebsd-dtrace
+  - title: China DTrace
+    description: A Chinese DTrace site.
+    url: http://chinadtrace.org/

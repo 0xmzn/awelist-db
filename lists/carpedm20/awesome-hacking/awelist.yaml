@@ -1,0 +1,653 @@
+- title: System
+  subcategories:
+  - title: Tutorials
+    links:
+    - title: Roppers Computing Fundamentals
+      description: ""
+      url: https://www.roppers.org/courses/fundamentals
+    - title: Corelan Team's Exploit writing tutorial
+      description: ""
+      url: https://www.corelan.be/index.php/2009/07/19/exploit-writing-tutorial-part-1-stack-based-overflows/
+    - title: Exploit Writing Tutorials for Pentesters
+      description: ""
+      url: http://web.archive.org/web/20140916085343/http://www.punter-infosec.com/exploit-writing-tutorials-for-pentesters/
+    - title: Understanding the basics of Linux Binary Exploitation
+      description: ""
+      url: https://github.com/r0hi7/BinExp
+    - title: Shells
+      description: ""
+      url: https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J
+    - title: Missing Semester
+      description: ""
+      url: https://missing.csail.mit.edu/2020/course-shell/
+  - title: Tools
+    links:
+    - title: Metasploit
+      description: A computer security project that provides information about security vulnerabilities and aids in penetration testing and IDS signature development.
+      url: https://github.com/rapid7/metasploit-framework
+    - title: mimikatz
+      description: A little tool to play with Windows security
+      url: https://github.com/gentilkiwi/mimikatz
+    - title: Hackers tools
+      description: Tutorial on tools.
+      url: https://www.youtube.com/playlist?list=PLyzOVJj3bHQuiujH1lpn8cA9dsyulbYRv
+    subcategories:
+    - title: Docker Images for Penetration Testing & Security
+      links:
+      - title: official OWASP ZAP
+        description: "`docker pull owasp/zap2docker-stable`"
+        url: https://github.com/zaproxy/zaproxy
+      - title: official WPScan
+        description: "`docker pull wpscanteam/wpscan`"
+        url: https://hub.docker.com/r/wpscanteam/wpscan/
+      - title: Official Metasploit
+        description: "`docker pull metasploitframework/metasploit-framework `"
+        url: https://hub.docker.com/r/metasploitframework/metasploit-framework/
+      - title: Damn Vulnerable Web Application (DVWA)
+        description: "`docker pull citizenstig/dvwa`"
+        url: https://hub.docker.com/r/citizenstig/dvwa/
+      - title: Vulnerable WordPress Installation
+        description: "`docker pull wpscanteam/vulnerablewordpress`"
+        url: https://hub.docker.com/r/wpscanteam/vulnerablewordpress/
+      - title: "Vulnerability as a service: Shellshock"
+        description: "`docker pull hmlio/vaas-cve-2014-6271`"
+        url: https://hub.docker.com/r/hmlio/vaas-cve-2014-6271/
+      - title: "Vulnerability as a service: Heartbleed"
+        description: "`docker pull hmlio/vaas-cve-2014-0160`"
+        url: https://hub.docker.com/r/hmlio/vaas-cve-2014-0160/
+      - title: Security Ninjas
+        description: "`docker pull opendns/security-ninjas`"
+        url: https://hub.docker.com/r/opendns/security-ninjas/
+      - title: Arch Linux Penetration Tester
+        description: "`docker pull noncetonic/archlinux-pentest-lxde`"
+        url: https://hub.docker.com/r/noncetonic/archlinux-pentest-lxde
+      - title: Docker Bench for Security
+        description: "`docker pull diogomonica/docker-bench-security`"
+        url: https://hub.docker.com/r/diogomonica/docker-bench-security/
+      - title: OWASP Security Shepherd
+        description: "`docker pull ismisepaul/securityshepherd`"
+        url: https://hub.docker.com/r/ismisepaul/securityshepherd/
+      - title: OWASP WebGoat Project docker image
+        description: "`docker pull danmx/docker-owasp-webgoat`"
+        url: https://hub.docker.com/r/danmx/docker-owasp-webgoat/
+      - title: OWASP NodeGoat
+        description: "`docker pull vulnerables/web-owasp-nodegoat`"
+        url: "https://github.com/owasp/nodegoat#option-3---run-nodegoat-on-docker"
+      - title: OWASP Mutillidae II Web Pen-Test Practice Application
+        description: "`docker pull citizenstig/nowasp`"
+        url: https://hub.docker.com/r/citizenstig/nowasp/
+      - title: OWASP Juice Shop
+        description: "`docker pull bkimminich/juice-shop`"
+        url: "https://github.com/bkimminich/juice-shop#docker-container--"
+      - title: Docker Metasploit
+        description: "`docker pull phocean/msf`"
+        url: https://hub.docker.com/r/phocean/msf/
+  - title: General
+    links:
+    - title: Exploit database
+      description: An ultimate archive of exploits and vulnerable software
+      url: https://www.exploit-db.com/
+- title: Reverse Engineering
+  subcategories:
+  - title: Tutorials
+    links:
+    - title: "Begin RE: A Reverse Engineering Tutorial Workshop"
+      description: ""
+      url: https://www.begin.re/the-workshop
+    - title: "Malware Analysis Tutorials: a Reverse Engineering Approach"
+      description: ""
+      url: http://fumalwareanalysis.blogspot.kr/p/malware-analysis-tutorials-reverse.html
+    - title: Malware Unicorn Reverse Engineering Tutorial
+      description: ""
+      url: "https://malwareunicorn.org/workshops/re101.html#0"
+    - title: "Lena151: Reversing With Lena"
+      description: ""
+      url: https://archive.org/details/lena151
+  - title: Tools
+    subcategories:
+    - title: Disassemblers and debuggers
+      links:
+      - title: IDA
+        description: IDA is a Windows, Linux or Mac OS X hosted multi-processor disassembler and debugger
+        url: https://www.hex-rays.com/products/ida/
+      - title: OllyDbg
+        description: A 32-bit assembler level analysing debugger for Windows
+        url: http://www.ollydbg.de/
+      - title: x64dbg
+        description: An open-source x64/x32 debugger for Windows
+        url: https://github.com/x64dbg/x64dbg
+      - title: radare2
+        description: A portable reversing framework
+        url: https://github.com/radare/radare2
+      - title: plasma
+        description: Interactive disassembler for x86/ARM/MIPS. Generates indented pseudo-code with colored syntax code.
+        url: https://github.com/joelpx/plasma
+      - title: ScratchABit
+        description: Easily retargetable and hackable interactive disassembler with IDAPython-compatible plugin API
+        url: https://github.com/pfalcon/ScratchABit
+      - title: Capstone
+        description: ""
+        url: https://github.com/aquynh/capstone
+      - title: Ghidra
+        description: A software reverse engineering (SRE) suite of tools developed by NSA's Research Directorate in support of the Cybersecurity mission
+        url: https://ghidra-sre.org/
+    - title: Decompilers
+      links:
+      - title: Krakatau
+        description: the best decompiler I have used. Is able to decompile apps written in Scala and Kotlin into Java code. JD-GUI and Luyten have failed to do it fully.
+        url: https://github.com/Storyyeller/Krakatau
+      - title: JD-GUI
+        description: ""
+        url: https://github.com/java-decompiler/jd-gui
+      - title: procyon
+        description: ""
+        url: https://bitbucket.org/mstrobel/procyon/wiki/Java%20Decompiler
+      - title: Luyten
+        description: one of the best, though a bit slow, hangs on some binaries and not very well maintained.
+        url: https://github.com/deathmarine/Luyten
+      - title: JAD
+        description: JAD Java Decompiler (closed-source, unmaintained)
+        url: http://varaneckas.com/jad/
+      - title: JADX
+        description: a decompiler for Android apps. Not related to JAD.
+        url: https://github.com/skylot/jadx
+      - title: dotPeek
+        description: a free-of-charge .NET decompiler from JetBrains
+        url: https://www.jetbrains.com/decompiler/
+      - title: ILSpy
+        description: an open-source .NET assembly browser and decompiler
+        url: https://github.com/icsharpcode/ILSpy/
+      - title: dnSpy
+        description: .NET assembly editor, decompiler, and debugger
+        url: https://github.com/0xd4d/dnSpy
+      - title: Hopper
+        description: A OS X and Linux Disassembler/Decompiler for 32/64-bit Windows/Mac/Linux/iOS executables.
+        url: https://www.hopperapp.com
+      - title: cutter
+        description: a decompiler based on radare2.
+        url: https://github.com/radareorg/cutter
+      - title: retdec
+        description: ""
+        url: https://github.com/avast-tl/retdec
+      - title: snowman
+        description: ""
+        url: https://github.com/yegord/snowman
+      - title: Hex-Rays
+        description: ""
+        url: https://www.hex-rays.com/products/decompiler/
+      - title: uncompyle6
+        description: decompiler for the over 20 releases and 20 years of CPython.
+        url: https://github.com/rocky/python-uncompyle6
+    - title: Deobfuscators
+      links:
+      - title: de4dot
+        description: .NET deobfuscator and unpacker.
+        url: https://github.com/0xd4d/de4dot
+      - title: JS Beautifier
+        description: ""
+        url: https://github.com/beautify-web/js-beautify
+      - title: JS Nice
+        description: a web service guessing JS variables names and types based on the model derived from open source.
+        url: http://jsnice.org/
+    - title: Other
+      links:
+      - title: nudge4j
+        description: Java tool to let the browser talk to the JVM
+        url: https://github.com/lorenzoongithub/nudge4j
+      - title: dex2jar
+        description: Tools to work with Android .dex and Java .class files
+        url: https://github.com/pxb1988/dex2jar
+      - title: androguard
+        description: Reverse engineering, malware and goodware analysis of Android applications
+        url: https://code.google.com/p/androguard/
+      - title: antinet
+        description: .NET anti-managed debugger and anti-profiler code
+        url: https://github.com/0xd4d/antinet
+      - title: UPX
+        description: the Ultimate Packer (and unpacker) for eXecutables
+        url: http://upx.sourceforge.net/
+    - title: Execution logging and tracing
+      links:
+      - title: Wireshark
+        description: A free and open-source packet analyzer
+        url: https://www.wireshark.org/
+      - title: tcpdump
+        description: A powerful command-line packet analyzer; and libpcap, a portable C/C++ library for network traffic capture
+        url: http://www.tcpdump.org/
+      - title: mitmproxy
+        description: An interactive, SSL-capable man-in-the-middle proxy for HTTP with a console interface
+        url: https://github.com/mitmproxy/mitmproxy
+      - title: Charles Proxy
+        description: A cross-platform GUI web debugging proxy to view intercepted HTTP and HTTPS/SSL live traffic
+        url: https://charlesproxy.com
+      - title: usbmon
+        description: USB capture for Linux.
+        url: https://www.kernel.org/doc/Documentation/usb/usbmon.txt
+      - title: USBPcap
+        description: USB capture for Windows.
+        url: https://github.com/desowin/usbpcap
+      - title: dynStruct
+        description: structures recovery via dynamic instrumentation.
+        url: https://github.com/ampotos/dynStruct
+      - title: drltrace
+        description: shared library calls tracing.
+        url: https://github.com/mxmssh/drltrace
+    - title: Binary files examination and editing
+      subcategories:
+      - title: Hex editors
+        links:
+        - title: HxD
+          description: A hex editor which, additionally to raw disk editing and modifying of main memory (RAM), handles files of any size
+          url: http://mh-nexus.de/en/hxd/
+        - title: WinHex
+          description: A hexadecimal editor, helpful in the realm of computer forensics, data recovery, low-level data processing, and IT security
+          url: http://www.winhex.com/winhex/
+        - title: wxHexEditor
+          description: ""
+          url: https://github.com/EUA/wxHexEditor
+        - title: Synalize It
+          description: /[Hexinator](https://hexinator.com/) -
+          url: https://www.synalysis.net/
+      - title: Other
+        links:
+        - title: Binwalk
+          description: Detects signatures, unpacks archives, visualizes entropy.
+          url: https://github.com/ReFirmLabs/binwalk
+        - title: Veles
+          description: a visualizer for statistical properties of blobs.
+          url: https://github.com/codilime/veles
+        - title: Kaitai Struct
+          description: a DSL for creating parsers in a variety of programming languages. The Web IDE is particularly useful for reverse-engineering.
+          url: https://github.com/kaitai-io/kaitai_struct
+        - title: Protobuf inspector
+          description: ""
+          url: https://github.com/jmendeth/protobuf-inspector
+        - title: DarunGrim
+          description: executable differ.
+          url: https://github.com/ohjeongwook/DarunGrim
+        - title: DBeaver
+          description: a DB editor.
+          url: https://github.com/dbeaver/dbeaver
+        - title: Dependencies
+          description: a FOSS replacement to Dependency Walker.
+          url: https://github.com/lucasg/Dependencies
+        - title: PEview
+          description: A quick and easy way to view the structure and content of 32-bit Portable Executable (PE) and Component Object File Format (COFF) files
+          url: http://wjradburn.com/software/
+        - title: BinText
+          description: A small, very fast and powerful text extractor that will be of particular interest to programmers.
+          url: https://web.archive.org/web/http://www.mcafee.com/kr/downloads/free-tools/bintext.aspx
+  - title: General
+    links:
+    - title: Open Malware
+      description: ""
+      url: http://www.offensivecomputing.net/
+- title: Web
+  subcategories:
+  - title: Tools
+    links:
+    - title: Spyse
+      description: "Data gathering service that collects web info using OSINT. Provided info: IPv4 hosts, domains/whois, ports/banners/protocols, technologies, OS, AS, maintains huge SSL/TLS DB, and more... All the data is stored in its own database allowing get the data without scanning."
+      url: https://spyse.com/
+    - title: sqlmap
+      description: Automatic SQL injection and database takeover tool
+      url: https://github.com/sqlmapproject/sqlmap
+    - title: NoSQLMap
+      description: Automated NoSQL database enumeration and web application exploitation tool.
+      url: https://github.com/codingo/NoSQLMap
+    - title: tools.web-max.ca
+      description: base64 base85 md4,5 hash, sha1 hash encoding/decoding
+      url: http://tools.web-max.ca/encode_decode.php
+    - title: VHostScan
+      description: A virtual host scanner that performs reverse lookups, can be used with pivot tools, detect catch-all scenarios, aliases and dynamic default pages.
+      url: https://github.com/codingo/VHostScan
+    - title: SubFinder
+      description: SubFinder is a subdomain discovery tool that discovers valid subdomains for any target using passive online sources.
+      url: https://github.com/subfinder/subfinder
+    - title: Findsubdomains
+      description: A subdomains discovery tool that collects all possible subdomains from open source internet and validates them through various tools to provide accurate results.
+      url: https://findsubdomains.com/
+    - title: badtouch
+      description: Scriptable network authentication cracker
+      url: https://github.com/kpcyrd/badtouch
+    - title: PhpSploit
+      description: Full-featured C2 framework which silently persists on webserver via evil PHP oneliner
+      url: https://github.com/nil0x42/phpsploit
+    - title: Git-Scanner
+      description: A tool for bug hunting or pentesting for targeting websites that have open `.git` repositories available in public
+      url: https://github.com/HightechSec/git-scanner
+    - title: CSP Scanner
+      description: Analyze a site's Content-Security-Policy (CSP) to find bypasses and missing directives.
+      url: https://cspscanner.com/
+    - title: Shodan
+      description: A web-crawling search engine that lets users search for various types of servers connected to the internet.
+      url: https://www.shodan.io/
+    - title: masscan
+      description: Internet scale portscanner.
+      url: https://github.com/robertdavidgraham/masscan
+    - title: Keyscope
+      description: an extensible key and secret validation tool for auditing active secrets against multiple SaaS vendors
+      url: https://github.com/SpectralOps/keyscope
+    - title: Decompiler.com
+      description: "Java, Android, Python, C# online decompiler."
+      url: https://www.decompiler.com/
+  - title: General
+    links:
+    - title: Strong node.js
+      description: An exhaustive checklist to assist in the source code security analysis of a node.js web service.
+      url: https://github.com/jesusprubio/strong-node
+- title: Network
+  subcategories:
+  - title: Tools
+    links:
+    - title: NetworkMiner
+      description: A Network Forensic Analysis Tool (NFAT)
+      url: http://www.netresec.com/?page=NetworkMiner
+    - title: Paros
+      description: A Java-based HTTP/HTTPS proxy for assessing web application vulnerability
+      url: http://sourceforge.net/projects/paros/
+    - title: pig
+      description: A Linux packet crafting tool
+      url: https://github.com/rafael-santiago/pig
+    - title: findsubdomains
+      description: really fast subdomains scanning service that has much greater opportunities than simple subs finder(works using OSINT).
+      url: https://findsubdomains.com
+    - title: cirt-fuzzer
+      description: A simple TCP/UDP protocol fuzzer.
+      url: http://www.cirt.dk/
+    - title: ASlookup
+      description: a useful tool for exploring autonomous systems and all related info (CIDR, ASN, Org...)
+      url: https://aslookup.com/
+    - title: ZAP
+      description: The Zed Attack Proxy (ZAP) is an easy to use integrated penetration testing tool for finding vulnerabilities in web applications
+      url: https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
+    - title: mitmsocks4j
+      description: Man-in-the-middle SOCKS Proxy for Java
+      url: https://github.com/Akdeniz/mitmsocks4j
+    - title: ssh-mitm
+      description: An SSH/SFTP man-in-the-middle tool that logs interactive sessions and passwords.
+      url: https://github.com/jtesta/ssh-mitm
+    - title: nmap
+      description: Nmap (Network Mapper) is a security scanner
+      url: https://nmap.org/
+    - title: Aircrack-ng
+      description: An 802.11 WEP and WPA-PSK keys cracking program
+      url: http://www.aircrack-ng.org/
+    - title: Nipe
+      description: A script to make Tor Network your default gateway.
+      url: https://github.com/GouveaHeitor/nipe
+    - title: Habu
+      description: Python Network Hacking Toolkit
+      url: https://github.com/portantier/habu
+    - title: Wifi Jammer
+      description: Free program to jam all wifi clients in range
+      url: https://n0where.net/wifijammer/
+    - title: Firesheep
+      description: Free program for HTTP session hijacking attacks.
+      url: https://codebutler.github.io/firesheep/
+    - title: Scapy
+      description: A Python tool and library for low level packet creation and manipulation
+      url: https://github.com/secdev/awesome-scapy
+    - title: Amass
+      description: In-depth subdomain enumeration tool that performs scraping, recursive brute forcing, crawling of web archives, name altering and reverse DNS sweeping
+      url: https://github.com/OWASP/Amass
+    - title: sniffglue
+      description: Secure multithreaded packet sniffer
+      url: https://github.com/kpcyrd/sniffglue
+    - title: Netz
+      description: Discover internet-wide misconfigurations, using zgrab2 and others.
+      url: https://github.com/spectralops/netz
+    - title: RustScan
+      description: Extremely fast port scanner built with Rust, designed to scan all ports in a couple of seconds and utilizes nmap to perform port enumeration in a fraction of the time.
+      url: https://github.com/rustscan/rustscan
+    - title: PETEP
+      description: Extensible TCP/UDP proxy with GUI for traffic analysis & modification with SSL/TLS support.
+      url: https://github.com/Warxim/petep
+- title: Forensic
+  subcategories:
+  - title: Tools
+    links:
+    - title: Autopsy
+      description: A digital forensics platform and graphical interface to [The Sleuth Kit](http://www.sleuthkit.org/sleuthkit/index.php) and other digital forensics tools
+      url: http://www.sleuthkit.org/autopsy/
+    - title: sleuthkit
+      description: A library and collection of command-line digital forensics tools
+      url: https://github.com/sleuthkit/sleuthkit
+    - title: EnCase
+      description: The shared technology within a suite of digital investigations products by Guidance Software
+      url: https://www.guidancesoftware.com/products/Pages/encase-forensic/overview.aspx
+    - title: malzilla
+      description: Malware hunting tool
+      url: http://malzilla.sourceforge.net/
+    - title: "IPED - Indexador e Processador de Evidências Digitais"
+      description: Brazilian Federal Police Tool for Forensic Investigation
+      url: https://servicos.dpf.gov.br/ferramentas/IPED/
+    - title: CyLR
+      description: NTFS forensic image collector
+      url: https://github.com/orlikoski/CyLR
+    - title: CAINE
+      description: CAINE is a Ubuntu-based app that offers a complete forensic environment that provides a graphical interface. This tool can be integrated into existing software tools as a module. It automatically extracts a timeline from RAM.
+      url: https://www.caine-live.net/
+- title: Cryptography
+  subcategories:
+  - title: Tools
+    links:
+    - title: xortool
+      description: A tool to analyze multi-byte XOR cipher
+      url: https://github.com/hellman/xortool
+    - title: John the Ripper
+      description: A fast password cracker
+      url: http://www.openwall.com/john/
+    - title: Aircrack
+      description: Aircrack is 802.11 WEP and WPA-PSK keys cracking program.
+      url: http://www.aircrack-ng.org/
+    - title: Ciphey
+      description: Automated decryption tool using artificial intelligence & natural language processing.
+      url: https://github.com/ciphey/ciphey
+- title: Wargame
+  subcategories:
+  - title: System
+    links:
+    - title: "OverTheWire - Semtex"
+      description: ""
+      url: http://overthewire.org/wargames/semtex/
+    - title: "OverTheWire - Vortex"
+      description: ""
+      url: http://overthewire.org/wargames/vortex/
+    - title: "OverTheWire - Drifter"
+      description: ""
+      url: http://overthewire.org/wargames/drifter/
+    - title: pwnable.kr
+      description: Provide various pwn challenges regarding system security
+      url: http://pwnable.kr/
+    - title: "Exploit Exercises - Nebula"
+      description: ""
+      url: https://exploit-exercises.com/nebula/
+    - title: SmashTheStack
+      description: ""
+      url: http://smashthestack.org/
+    - title: HackingLab
+      description: ""
+      url: https://www.hacking-lab.com/
+  - title: Reverse Engineering
+    links:
+    - title: Reversing.kr
+      description: This site tests your ability to Cracking & Reverse Code Engineering
+      url: http://www.reversing.kr/
+    - title: CodeEngn
+      description: (Korean)
+      url: http://codeengn.com/challenges/
+    - title: simples.kr
+      description: (Korean)
+      url: http://simples.kr/
+    - title: Crackmes.de
+      description: The world first and largest community website for crackmes and reversemes.
+      url: http://crackmes.de/
+  - title: Web
+    links:
+    - title: Hack This Site!
+      description: a free, safe and legal training ground for hackers to test and expand their hacking skills
+      url: https://www.hackthissite.org/
+    - title: Hack The Box
+      description: a free site to perform pentesting in a variety of different systems.
+      url: https://www.hackthebox.eu
+    - title: Webhacking.kr
+      description: ""
+      url: http://webhacking.kr/
+    - title: 0xf.at
+      description: a website without logins or ads where you can solve password-riddles (so called hackits).
+      url: https://0xf.at/
+    - title: fuzzy.land
+      description: Website by an Austrian group. Lots of challenges taken from CTFs they participated in.
+      url: https://fuzzy.land/
+    - title: Gruyere
+      description: ""
+      url: https://google-gruyere.appspot.com/
+    - title: Others
+      description: ""
+      url: "https://www.owasp.org/index.php/OWASP_Vulnerable_Web_Applications_Directory_Project#tab=On-Line_apps"
+    - title: TryHackMe
+      description: Hands-on cyber security training through real-world scenarios.
+      url: https://tryhackme.com/
+  - title: Cryptography
+    links:
+    - title: "OverTheWire - Krypton"
+      description: ""
+      url: http://overthewire.org/wargames/krypton/
+  - title: Bug bounty
+    links:
+    - title: Awesome bug bounty resources by EdOverflow
+      description: ""
+      url: https://github.com/EdOverflow/bugbounty-cheatsheet
+  - title: "Bug bounty -  Earn Some Money"
+    links:
+    - title: Bugcrowd
+      description: ""
+      url: https://www.bugcrowd.com/
+    - title: Hackerone
+      description: ""
+      url: https://www.hackerone.com/start-hacking
+    - title: Intigriti
+      description: "Europe's #1 ethical hacking and bug bounty program."
+      url: https://www.intigriti.com/
+- title: CTF
+  subcategories:
+  - title: Competition
+    links:
+    - title: DEF CON
+      description: ""
+      url: https://legitbs.net/
+    - title: CSAW CTF
+      description: ""
+      url: https://ctf.isis.poly.edu/
+    - title: hack.lu CTF
+      description: ""
+      url: http://hack.lu/
+    - title: Pliad CTF
+      description: ""
+      url: http://www.plaidctf.com/
+    - title: RuCTFe
+      description: ""
+      url: http://ructf.org/e/
+    - title: Ghost in the Shellcode
+      description: ""
+      url: http://ghostintheshellcode.com/
+    - title: PHD CTF
+      description: ""
+      url: http://www.phdays.com/
+    - title: SECUINSIDE CTF
+      description: ""
+      url: http://secuinside.com/
+    - title: Codegate CTF
+      description: ""
+      url: http://ctf.codegate.org/html/Main.html?lang=eng
+    - title: Boston Key Party CTF
+      description: ""
+      url: http://bostonkeyparty.net/
+    - title: ZeroDays CTF
+      description: ""
+      url: https://zerodays.ie/
+    - title: Insomni’hack
+      description: ""
+      url: https://insomnihack.ch/
+    - title: Pico CTF
+      description: ""
+      url: https://picoctf.com/
+    - title: prompt(1) to win
+      description: XSS Challenges
+      url: http://prompt.ml/
+    - title: HackTheBox
+      description: ""
+      url: https://www.hackthebox.eu/
+  - title: General
+    links:
+    - title: Hack+
+      description: An Intelligent network of bots that fetch the latest InfoSec content.
+      url: http://hack.plus
+    - title: CTFtime.org
+      description: All about CTF (Capture The Flag)
+      url: https://ctftime.org/
+    - title: WeChall
+      description: ""
+      url: http://www.wechall.net/
+    - title: CTF archives (shell-storm)
+      description: ""
+      url: http://shell-storm.org/repo/CTF/
+    - title: Rookit Arsenal
+      description: OS RE and rootkit development
+      url: https://amzn.com/144962636X
+    - title: Pentest Cheat Sheets
+      description: Collection of cheat sheets useful for pentesting
+      url: https://github.com/coreb1t/awesome-pentest-cheat-sheets
+    - title: Movies For Hackers
+      description: A curated list of movies every hacker & cyberpunk must watch.
+      url: https://github.com/k4m4/movies-for-hackers
+    - title: Roppers CTF Fundamentals Course
+      description: Free course designed to get a student crushing CTFs as quickly as possible. Teaches the mentality and skills required for crypto, forensics, and more. Full text available as a [gitbook](https://www.hoppersroppers.org/ctf/).
+      url: https://www.roppers.org/courses/ctf
+- title: OS
+  subcategories:
+  - title: Online resources
+    links:
+    - title: Security related Operating Systems @ Rawsec
+      description: Complete list of security related operating systems
+      url: https://inventory.raw.pm/operating_systems.html
+    - title: Best Linux Penetration Testing Distributions @ CyberPunk
+      description: Description of main penetration testing distributions
+      url: https://n0where.net/best-linux-penetration-testing-distributions/
+    - title: Security @ Distrowatch
+      description: Website dedicated to talking about, reviewing and keeping up to date with open source operating systems
+      url: http://distrowatch.com/search.php?category=Security
+- title: Post exploitation
+  subcategories:
+  - title: tools
+    links:
+    - title: empire
+      description: A post exploitation framework for powershell and python.
+      url: https://github.com/EmpireProject/Empire
+    - title: silenttrinity
+      description: A post exploitation tool that uses iron python to get past powershell restrictions.
+      url: https://github.com/byt3bl33d3r/SILENTTRINITY
+    - title: PowerSploit
+      description: A PowerShell post exploitation framework
+      url: https://github.com/PowerShellMafia/PowerSploit
+    - title: ebowla
+      description: Framework for Making Environmental Keyed Payloads
+      url: https://github.com/Genetic-Malware/Ebowla
+- title: ETC
+  links:
+  - title: SecTools
+    description: Top 125 Network Security Tools
+    url: http://sectools.org/
+  - title: Roppers Security Fundamentals
+    description: Free course that teaches a beginner how security works in the real world. Learn security theory and execute defensive measures so that you are better prepared against threats online and in the physical world. Full text available as a [gitbook](https://www.hoppersroppers.org/security/).
+    url: https://www.roppers.org/courses/security
+  - title: Roppers Practical Networking
+    description: A hands-on, wildly practical introduction to networking and making packets dance. No wasted time, no memorizing, just learning the fundamentals.
+    url: https://www.roppers.org/courses/networking
+  - title: Rawsec's CyberSecurity Inventory
+    description: An open-source inventory of tools, resources, CTF platforms and Operating Systems about CyberSecurity. ([Source](https://gitlab.com/rawsec/rawsec-cybersecurity-list))
+    url: https://inventory.raw.pm/
+  - title: The Cyberclopaedia
+    description: The open-source encyclopedia of cybersecurity. [GitHub Repository](https://github.com/cr0mll/cyberclopaedia)
+    url: https://cr0mll.github.io/cyberclopaedia/

@@ -1,0 +1,142 @@
+- title: Protips
+  subcategories:
+  - title: Use a CSS Reset
+    description: "CSS resets help enforce style consistency across different browsers with a clean slate for styling elements. There are plenty of reset patterns to find, or you can use a more simplified reset approach:"
+    links:
+    - title: Demo
+      description: "[!TIP] If you follow the [Inherit `box-sizing`](#inherit-box-sizing) tip below you might opt to not include the `box-sizing` property in your CSS reset."
+      url: https://codepen.io/AllThingsSmitty/pen/kkrkLL
+  - title: Inherit `box-sizing`
+    description: "Let `box-sizing` be inherited from `html`:"
+    links:
+    - title: Demo
+      description: ""
+      url: https://css-tricks.com/inheriting-box-sizing-probably-slightly-better-best-practice/
+  - title: Use `:not()` to Apply/Unapply Borders on Navigation
+    description: Instead of putting on the border...
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/LkymvO
+  - title: Add `line-height` to `body`
+    description: "You don't need to add `line-height` to each `<p>`, `<h*>`, _et al_. separately. Instead, add it to `body`:"
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/VjbdYd
+  - title: Set `:focus` for Form Elements
+    description: "Sighted keyboard users rely on focus to determine where keyboard events go in the page. Make focus for form elements stand out and consistent than a browser's default implementation:"
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/ePzoOP/
+  - title: Vertically-Center Anything
+    description: No, it's not black magic, you really can center elements vertically. You can do this with flexbox...
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/GqmGqZ
+  - title: Use `aspect-ratio` Instead of Height/Width
+    description: The `aspect-ratio` property allows you to easily size elements and maintain consistent width-to-height ratio. This is incredibly useful in responsive web design to prevent layout shift. Use `object-fit` with it to prevent disrupting the layout if the height/width values of images changes.
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/MWxwoNx/
+  - title: Select Items Using Negative `nth-child`
+    description: Use negative `nth-child` in CSS to select items 1 through n.
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/WxjKZp
+  - title: Use the "Lobotomized Owl" Selector
+    description: "It may have a strange name but using the universal selector (`*`) with the adjacent sibling selector (`+`) can provide a powerful CSS capability:"
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/grRvWq
+  - title: Equal-Width Table Cells
+    description: "Tables can be a pain to work with. Try using `table-layout: fixed` to keep cells at equal width:"
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/jALALm
+  - title: Use Attribute Selectors with Empty Links
+    description: "Display links when the `<a>` element has no text value but the `href` attribute has a link:"
+    links:
+    - title: Demo
+      description: "[!NOTE] This tip may not be ideal for accessibility, specifically screen readers. And copy/paste from the browser doesn't work with CSS-generated content. Proceed with caution."
+      url: https://codepen.io/AllThingsSmitty/pen/zBzXRx
+  - title: Control Specificity Better with `:is()`
+    description: The `:is()` pseudo-class is used to target multiple selectors at once, reducing redundancy and enhancing code readability. This is incredibly useful for writing large selectors in a more compact form.
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/rNRVxdx
+  - title: Intrinsic Ratio Boxes
+    description: "To create a box with an intrinsic ratio, all you need to do is apply top or bottom padding to a div:"
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/jALZvE
+  - title: Use `:root` for Flexible Type
+    description: "The type font size in a responsive layout should be able to adjust with each viewport. You can calculate the font size based on the viewport height and width using `:root`:"
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/XKgOkR
+- title: Support
+  description: Current versions of Chrome, Firefox, Safari, and Edge.
+  subcategories:
+  - title: Use `margin-inline` instead of `margin`
+    description: "`margin-inline` defines the inline start and end margins of an element. So instead of using `margin-left` and `margin-right` we can use the inline property to define both."
+    links:
+    - title: Demo
+      description: ""
+      url: https://codepen.io/AllThingsSmitty/pen/PwoOQGB
+- title: Translations
+  links:
+  - title: 简体中文
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/zh-CN
+  - title: 正體中文
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/zh-TW
+  - title: Deutsch
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/de-DE
+  - title: Español
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/es-ES
+  - title: Français
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/fr-FR
+  - title: λληνικά
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/gr-GR
+  - title: ગુજરાતી
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/gu-IND
+  - title: Italiano
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/it-IT
+  - title: 日本語
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/ja-JP
+  - title: 한국어
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/ko-KR
+  - title: Polskie
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/pl-PL
+  - title: Português do Brasil
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/pt-BR
+  - title: Português do Europe
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/pt-PT
+  - title: Русский
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/ru-RU
+  - title: Tiếng Việt
+    description: ""
+    url: https://github.com/AllThingsSmitty/css-protips/tree/master/translations/vn-VN

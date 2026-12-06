@@ -1,0 +1,257 @@
+- title: Communities
+  description: If you need help with anything, there are some highly active communities.
+  links:
+  - title: Slack Chat
+    description: ""
+    url: https://wpgql-slack.herokuapp.com/
+  - title: Spectrum Chat
+    description: ""
+    url: https://spectrum.chat/wpgraphql
+  - title: Twitter
+    description: ""
+    url: https://twitter.com/wpgraphql
+  - title: Discord Chat
+    description: ""
+    url: https://gatsby.dev/discord
+  - title: Reddit
+    description: ""
+    url: https://www.reddit.com/r/gatsbyjs/
+  - title: Stack Overflow
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/gatsby
+- title: Articles and Talks
+  description: List of articles and talks that elaborate on the technology stack in general.
+  links:
+  - title: Announcing Gatsby’s New WordPress Integration
+    description: "2021.02"
+    url: https://www.gatsbyjs.com/blog/wordpress-integration
+  - title: Jason Bahl of WPGraphQL's role in the operating system for the web
+    description: "2021.02"
+    url: https://www.youtube.com/watch?v=Me_A0HBYXx8
+  - title: "Torque News Drop: Jason Bahl and WPGraphQL"
+    description: "2021.02"
+    url: https://www.youtube.com/watch?v=8SAdtU8HAwM
+  - title: Gatsby Launches New WordPress Integration, Expanding Support for Headless Architecture
+    description: "2021.02"
+    url: https://wptavern.com/gatsby-launches-new-wordpress-integration-expanding-support-for-headless-architecture
+  - title: Announcing WPGraphQL v1.0
+    description: "2020.11"
+    url: https://www.wpgraphql.com/2020/11/16/announcing-wpgraphql-v1/
+  - title: My Long Journey to a Decoupled WordPress Gatsby Site
+    description: "2020.07"
+    url: https://css-tricks.com/my-long-journey-to-a-decoupled-wordpress-gatsby-site/
+  - title: Modern Web Development on the JAMstack
+    description: 2019.06 A report from Netlify about Modern Web Development on the JAMStack, published by O'REILLY.
+    url: https://www.netlify.com/oreilly-jamstack/
+- title: Plugins
+  description: List of useful plugins to make WordPress and Gatsby work together. Ordered alphabetically.
+  subcategories:
+  - title: WordPress
+    subcategories:
+    - title: Essential Plugins
+      links:
+      - title: WPGraphQL
+        description: "[Documentation](https://docs.wpgraphql.com/) - WPGraphQL brings the power of GraphQL to your WordPress site."
+        url: https://github.com/wp-graphql/wp-graphql
+      - title: WPGatsby
+        description: This plugin configures your WordPress site to be an optimized source for Gatsby.
+        url: https://wordpress.org/plugins/wp-gatsby/
+    - title: WPGraphQL Extensions
+      links:
+      - title: WPGraphQL Cors
+        description: This FREE plugin from @kidunot89 and @byfunkhaus claims to enable authentication with WPGraphQL to “just work” by allowing you to set CORS headers that GraphQL will accept, which means WordPress default auth cookies can be accepted.
+        url: https://github.com/funkhaus/wp-graphql-cors
+      - title: Total Counts for WPGraphQL
+        description: This FREE plugin from @builtbycactus exposes total counts to connections in the WPGraphQL Schema.
+        url: https://github.com/builtbycactus/total-counts-for-wp-graphql
+      - title: WPGraphQL Gutenberg
+        description: Exposes Gutenberg blocks to the WPGraphQL API.
+        url: https://github.com/pristas-peter/wp-graphql-gutenberg
+      - title: WPGraphQL JWT Authentication
+        description: Extends the WPGraphQL plugin to provide authentication using JWT (JSON Web Tokens).
+        url: https://github.com/wp-graphql/wp-graphql-jwt-authentication
+      - title: WPGraphQL Lock
+        description: Enables query locking for WPGraphQL by implementing persisted GraphQL queries.
+        url: https://github.com/valu-digital/wp-graphql-lock
+      - title: WPGraphQL Meta
+        description: This FREE plugin from @robertorourke exposes meta registered via the WordPress register_meta API to WPGraphQL.
+        url: https://github.com/roborourke/wp-graphql-meta
+      - title: WPGraphQL Meta Query
+        description: Adds Meta_Query support to the WPGraphQL Plugin for postObject query args.
+        url: https://github.com/wp-graphql/wp-graphql-meta-query
+      - title: WPGraphQL Persisted Queries
+        description: This FREE plugin from @qz adds the ability to use Persisted Queries with WPGraphQL.
+        url: https://github.com/Quartz/wp-graphql-persisted-queries
+      - title: WPGraphQL Offset Pagination
+        description: This FREE plugin from @enshrined adds basic offset pagination as opposed to the standard Cursor based pagination that ships with WPGraphQL.
+        url: https://github.com/darylldoyle/wp-graphql-offset-pagination
+      - title: WPGraphQL Send Email
+        description: This FREE plugin from @Ash_Hitchcock allows you to send emails via a simple mutation. Includes the abilitty to restrict sending to trusted origins.
+        url: https://github.com/ashhitch/wp-graphql-send-mail
+      - title: QL Search
+        description: An extension that integrates SearchWP into WPGraphQL.
+        url: https://github.com/funkhaus/ql-search
+      - title: WPGraphQL Content Blocks
+        description: This FREE plugin from the folks at QZ.com exposes a way to query HTML content from WordPress Posts and Pages as “Blocks” (not related to Gutenberg) to bring more structure to your queried content.
+        url: https://github.com/Quartz/wp-graphql-content-blocks
+      - title: WPGraphQL Enable All Post Types (DalkMania)
+        description: This FREE plugin from @DalkMania automatically adds ALL registered post types to the WPGraphQL Schema.
+        url: https://github.com/DalkMania/wp-graphql-cpt
+      - title: WPGraphQL Enable All Post Types (TylerBarnes)
+        description: This FREE plugin from @tylbar automatically adds ALL registered post types to the WPGraphQL Schema.
+        url: https://github.com/TylerBarnes/wp-graphql-enable-all-post-types
+      - title: WPGraphQL Google Schema
+        description: This FREE plugin from @izzygld261 adds Google Schema support to WPGraphQL.
+        url: https://github.com/izzygld/wp-graphql-google-schema
+      - title: WPGraphQL Gutenberg ACF
+        description: Exposes ACF blocks through GraphQL
+        url: https://github.com/pristas-peter/wp-graphql-gutenberg-acf
+      - title: WPGraphQL MB (MetaBox)
+        description: This FREE plugin from @DalkMania adds all registered metaboxes using [metabox.io](https://metabox.io/) to the WPGraphQL Schema.
+        url: https://github.com/DalkMania/wp-graphql-mb
+      - title: WPGraphQL MetaBox Relationships
+        description: This FREE plugin from @hsimah adds support for the [metabox.io](https://metabox.io/) Relationships field to WPGraphQL (when also using his wp-graphql-metabox plugin).
+        url: https://github.com/hsimah-services/wp-graphql-mb-relationships
+      - title: WPGraphQL Polls
+        description: This FREE plugin from @andrenosouza allows you to interact with data from the WP-Polls plugin via GraphQL Queries and Mutations.
+        url: https://github.com/andrenoberto/wp-graphql-polls
+      - title: WPGraphQL Polylang Extension
+        description: Extends WPGraphQL schema with language data from the Polylang plugin.
+        url: https://github.com/valu-digital/wp-graphql-polylang
+      - title: WPGraphQL Tax Query
+        description: Adds Tax_Query support to the WPGraphQL Plugin for postObject query args (WP_Query).
+        url: https://github.com/wp-graphql/wp-graphql-tax-query
+      - title: WPGraphQL WPML
+        description: This FREE plugin from @rburgst extends the WPGraphQL schema with language data from the WPML plugin. In addition it turns off WPML default filters in order to be able to iterate over all posts regardless of language.
+        url: https://github.com/rburgst/wp-graphql-wpml
+      - title: WPGraphQL for Advanced Custom Fields
+        description: Exposes Advanced Custom Fields to the WPGraphQL Schema.
+        url: https://github.com/wp-graphql/wp-graphql-acf
+      - title: WPGraphQL for BuddyPress
+        description: This FREE plugin from @RenatoNascAlves exposes BuddyPress data to WPGraphQL.
+        url: https://github.com/wp-graphql/wp-graphql-buddypress
+      - title: WPGraphQL for Carbon Fields
+        description: This FREE plugin from @matepaiva exposes fields registered using Carbon Fields to the WPGraphQL Schema.
+        url: https://github.com/matepaiva/wp-graphql-crb
+      - title: WPGraphQL for Custom Post Type UI
+        description: This FREE plugin adds settings to Custom Post Type UI allowing you to set which Post Types and Taxonomies registered by CPTUI should display in the WPGraphQL Schema.
+        url: https://github.com/wp-graphql/wp-graphql-custom-post-type-ui
+      - title: WPGraphQL for FacetWP
+        description: This FREE plugin from @hsimah exposes filters on WPGraphQL queries to allow for faceted search with FacetWP.
+        url: https://github.com/hsimah-services/wp-graphql-facetwp
+      - title: WPGraphQL for Gravity Forms
+        description: This FREE plugin from @KellenMace of @harness_up exposes @gravityforms data to WPGraphQL, allowing you to query for forms, fields, entries, and more.
+        url: https://github.com/harness-software/wp-graphql-gravity-forms
+      - title: WPGraphQL for Metabox
+        description: This FREE plugin from @hsimah exposes fields registered using the popular http://MetaBox.io to the WPGraphQL Schema.
+        url: https://github.com/hsimah-services/wp-graphql-metabox
+      - title: WPGraphQL for Ninja Forms
+        description: This free plugin exposes forms created by the Ninja Forms plugin to the WPGraphQL Schema and allows for the forms to be submitted via GraphQL Mutations.
+        url: https://github.com/toriphes/wp-graphql-ninja-forms
+      - title: WPGraphQL for Posts 2 Posts
+        description: This FREE plugin from @KellenMace of @harness_up automatically creates GraphQL connections for all of your Posts 2 Posts connections.
+        url: https://github.com/harness-software/wp-graphql-posts-to-posts
+      - title: WPGraphQL for SEOPress
+        description: This FREE plugin from @moon_meister exposes data managed by SEOPress to the WPGraphQL Schema, allowing for SEO data to be used in your headless applications.
+        url: https://github.com/ashhitch/wp-graphql-yoast-seo
+      - title: WPGraphQL for WooCommerce
+        description: This FREE plugin exposes WooCommerce data to WPGraphQL allowing you to interact with your store’s data via GraphQL Queries and mutations.
+        url: https://github.com/wp-graphql/wp-graphql-woocommerce
+      - title: WPGraphQl Yoast SEO Plugin
+        description: Exposes Yoast SEO data to the WPGraphQL Plugin.
+        url: https://github.com/ashhitch/wp-graphql-yoast-seo
+    - title: Other helpful Plugins
+      links:
+      - title: Advanced Custom Fields
+        description: "[ACF PRO](https://www.advancedcustomfields.com/pro/)"
+        url: https://wordpress.org/plugins/advanced-custom-fields/
+      - title: Headless Mode
+        description: Headless mode sets up a redirect for all users trying to access the site. The only requests that are granted admission are ones that are either trying to access the REST API, the WP GraphQL API, or any logged-in user looking to access the headless install to edit or create posts.
+        url: https://wordpress.org/plugins/headless-mode/
+      - title: Polylang
+        description: ""
+        url: https://wordpress.org/plugins/polylang/
+      - title: WP JAMstack Deployments
+        description: WordPress plugin for JAMstack deployments on Netlify (and other platforms).
+        url: https://github.com/crgeary/wp-jamstack-deployments
+  - title: Gatsby Plugins
+    links:
+    - title: gatsby-image
+      description: ""
+      url: https://www.gatsbyjs.org/packages/gatsby-image
+    - title: gatsby-source-filesystem
+      description: ""
+      url: https://www.gatsbyjs.org/packages/gatsby-source-filesystem
+    - title: gatsby-source-wordpress
+      description: ""
+      url: https://www.gatsbyjs.org/packages/gatsby-source-wordpress
+- title: Free Tutorials / Courses
+  description: "**Note:** Since the release of gatsby-source-wordpress V4, it is the preferred over gatsby-source-graphql and therefore I will only list tutorials related to that approach."
+  subcategories:
+  - title: Written Tutorials
+    links:
+    - title: Guide to Gatsby WordPress Starter Advanced with Previews, i18n and more
+      description: 2019.11 A tutorial series starting with the basic setup of WordPress and Gatsby with WPGraphQL and then dives into more advanced subjects like deployments, previews, i18n and a page-builder like setup with ACF flexible cotent fields.
+      url: https://dev.to/nevernull/overview-guide-to-gatsby-wordpress-starter-advanced-with-previews-i18n-and-more-583l
+    - title: Live Previews with WordPress and Gatsby
+      description: 2019.08 Tutorial showing how to use the theme’s higher order component to facilitate previews for WordPress posts and custom post types.
+      url: https://justinwhall.com/live-previews-with-wordpress-gatsby/
+    - title: Gatsby with WPGraphQL, ACF and Gatbsy-Image
+      description: 2019.08 A guide, that shows how to implement gatsby-image, so it can be used for WordPress media files.
+      url: https://dev.to/nevernull/gatsby-with-wpgraphql-acf-and-gatbsy-image-72m
+    - title: Headless WordPress + Gatsby + Netlify continuous deployment
+      description: 2018.08 Guide showing how to create a WordPress + Gatsby + Netlify setup in a few simple steps.
+      url: https://justinwhall.com/headless-wordpress-gatsby-netlify-continous-deployment/
+  - title: Video Tutorials
+    links:
+    - title: "25+ Videos - Gatsby + WordPress (2019) Complete Course"
+      description: 2019.11 The series focuses on how we can use WordPress as a headless CMS with a GraphQL schema to interface with. After setting up our WordPress site and theme, we'll move onto Gatsby and how we can use our new schema to generate content for our Gatsby site, programmatically generating pages, converting Gutenberg blocks to React components and finishing off the chapter with a focus on SEO in Gatsby.
+      url: https://whatjackhasmade.co.uk/series/gatsby-wordpress-2019/
+    - title: Gatsby + WordPress with WPGraphQL (with Jason Bahl) — Learn With Jason
+      description: 2019.07 In this stream, Jason Bahl teaches how to use WordPress with Advanced Custom Fields and WPGraphQL to create an powerful, flexible admin dashboard, then query and display that data in a Gatsby site.
+      url: https://www.youtube.com/watch?v=DH7I1xRrbxs
+    - title: "Crash Course: Headless WordPress with WPGraphQL, ACF, and React"
+      description: 2019.07 In this video, Alex Young (WPCasts) goes over how to get a simple headless WordPress setup with WPGraphQL and React.
+      url: https://www.youtube.com/watch?v=9KGuI0UmpMw
+    - title: Using WordPress with WPGraphQL
+      description: 2019.06 In this video you will learn how to use GraphQL with WordPress using an awesome plugin named WPGraphQL and some extra cool stuff like GraphQL + Advanced Custom Fields.
+      url: https://www.youtube.com/watch?v=aqEfEuVWqws
+    - title: WPGraphQL for ACF
+      description: 2019.04 Jason Bahl shows how to use WPGraphQL for Advanced Custom Fields.
+      url: https://www.youtube.com/watch?v=rIg4MHc8elg
+    - title: "GraphQL with WordPress and Gutenberg - Jason Bahl - 2018 JavaScript for WordPress Conference"
+      description: 2018.07 In this talk from the 2018 JavaScript for WordPress Conference, the Developer of the WP GraphQL Plugin, Jason Bahl, gives updated examples of how you can use GraphQL with WordPress and Gutenberg.
+      url: https://www.youtube.com/watch?v=6CuM1PY9ESQ
+- title: Paid Tutorials / Courses
+  description: List of paid courses.
+  links:
+  - title: Building a Headless WordPress Site with Gatsby
+    description: 2021.01 This course is a step-by-step walk through using gatsby-source-wordpress plugin to create a fully functional headless Gatsby WordPress site with posts, pages, categories, tags, post navigation and other features.
+    url: https://www.linkedin.com/learning/building-a-headless-wordpress-site-with-gatsby
+- title: Starters
+  description: List of project starters, that you can clone and start building upon.
+  links:
+  - title: "Gatsby Starter - WordPress Twenty Twenty"
+    description: A port of the WordPress Twenty Twenty theme to Gatsby using the new gatsby-source-wordpress@v4.
+    url: https://github.com/henrikwirth/gatsby-starter-wordpress-twenty-twenty
+  - title: Gatsby + WPGraphQL Blog Example
+    description: Demo showing how to use WPGraphQL as the source for Gatsby Sites.
+    url: https://github.com/wp-graphql/gatsby-wpgraphql-blog-example
+  - title: Gatsby + Headless WordPress + Netlify Starter
+    description: A Gatsby + WordPress starter for continuous deployment to Netlify.
+    url: https://github.com/justinwhall/gatsby-wordpress-netlify-starter
+  - title: Gatsby WordPress Starter Advanced
+    description: An advanced Gatsby + WordPress starter, that is built along a tutorial series and works with ACF flexible content fields to create content blocks/layouts.
+    url: https://github.com/henrikwirth/gatsby-starter-wordpress-advanced
+  - title: Gatsby Starter Blog
+    description: Blog starter with enough features to be production ready out of the box.
+    url: https://github.com/zeevo/gatsby-starter-wordpress-blog
+- title: Themes
+  description: List of gatsby-themes that work with WordPress as a source, which you can use in your Gatsby setup.
+  links:
+  - title: Twenty Nineteen Gatsby Theme
+    description: A port of the Twenty Nineteen WordPress Theme over to Gatsby.
+    url: https://github.com/zgordon/twentynineteen-gatsby-theme
+  - title: Gatsby WordPress Publisher Theme
+    description: The Gatsby Publisher Theme allows you to create a headless (or decoupled) WordPress site. This theme will display all of your pages and posts in a static front-end built on React and Gatsby.
+    url: https://github.com/staticfuse/gatsby-theme-publisher

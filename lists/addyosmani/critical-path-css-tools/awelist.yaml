@@ -1,0 +1,104 @@
+- title: Node modules
+  links:
+  - title: Penthouse
+    description: by Jonas Ohlsson generates critical-path CSS
+    url: https://github.com/pocketjoso/penthouse
+  - title: Critical
+    description: by Addy Osmani generates & inlines critical-path CSS (uses Penthouse, [Oust](https://github.com/addyosmani/oust) and inline-styles)
+    url: https://github.com/addyosmani/critical
+  - title: CriticalCSS
+    description: by FilamentGroup finds & outputs critical CSS
+    url: https://github.com/filamentgroup/criticalcss
+- title: Server-side modules
+  links:
+  - title: mod_pagespeed
+    description: Apache module for automatic PageSpeed optimization
+    url: https://github.com/pagespeed/mod_pagespeed
+  - title: ngx_pagespeed
+    description: Nginx module for automatic PageSpeed optimization
+    url: https://github.com/pagespeed/ngx_pagespeed
+- title: Grunt tasks
+  links:
+  - title: grunt-penthouse
+    description: ""
+    url: https://github.com/fatso83/grunt-penthouse
+  - title: grunt-critical-css
+    description: ""
+    url: https://github.com/filamentgroup/grunt-criticalcss
+  - title: grunt-critical
+    description: ""
+    url: https://github.com/bezoerb/grunt-critical
+- title: CasperJS
+  links:
+  - title: critical-css-casperjs
+    description: CasperJS script to pull critical CSS information from pages
+    url: https://github.com/ibrennan/critical-css-casperjs
+- title: PhantomJS
+  links:
+  - title: dr-css-inliner
+    description: PhantomJS script to inline above-the-fold CSS on a page.
+    url: https://github.com/drdk/dr-css-inliner
+- title: Inline sources (styles, scripts)
+  links:
+  - title: inline-styles
+    description: by Max Ogden, replaces `<link>` tags with inline `<style>` tags + inlines CSS url() calls with data URIs
+    url: https://github.com/maxogden/inline-styles
+  - title: gulp-inline-source
+    description: by Filip Malinowski, replaces `<link>` tags with inline `<style>` tags, and replaces `<script src="">` tags with their inline content
+    url: https://github.com/fmal/gulp-inline-source
+  - title: inline-critical
+    description: by Ben Zörb, inline critical path CSS and load existing stylesheets with `loadCSS`
+    url: https://github.com/bezoerb/inline-critical
+  - title: isomorphic-style-loader
+    description: "for Webpack - allows to extract critical CSS for any given page/screen in React apps and inline it into HTML during server-side rendering (SSR). See [React Starter Kit](https://github.com/kriasoft/react-starter-kit) as an example."
+    url: https://github.com/kriasoft/isomorphic-style-loader/
+- title: Async load CSS
+  description: Async loading should be used to fetch the rest of your site-wide styles after you've inlined your critical-path CSS.
+  links:
+  - title: loadCSS
+    description: loads CSS asynchronously using JS. [Research](https://gist.github.com/scottjehl/87176715419617ae6994) that led to this is also available.
+    url: https://github.com/filamentgroup/loadCSS
+  - title: async & conditional loading
+    description: POC script for loading CSS files asynchronously and conditionally based on body tag classes
+    url: https://gist.github.com/matt-bailey/602b40c77a5d3381ff26
+  - title: asyncLoader
+    description: async script/stylesheet loader
+    url: https://github.com/n0mad01/asyncLoader
+  - title: basket.js
+    description: async script/resource loader with support for localStorage caching. Can be [extended](https://github.com/andrewwakeling/basket-css-example) to load stylesheets.
+    url: http://addyosmani.github.io/basket.js/
+- title: Online tools
+  links:
+  - title: Penthouse online
+    description: ""
+    url: https://jonassebastianohlsson.com/criticalpathcssgenerator/
+- title: Bookmarklets/Extensions
+  links:
+  - title: Snippet
+    description: by Paul Kinlan. Patrick Hamann has an [exercise](http://patrickhamann.com/workshops/performance/tasks/2_Critical_Path/2_2.html) using the snippet you can try out.
+    url: https://gist.github.com/PaulKinlan/6284142
+  - title: Snippet
+    description: by Scott Jehl
+    url: https://gist.github.com/scottjehl/b6129da04733e4e0f9a4
+  - title: CSSVacuum
+    description: by ndreckshage
+    url: https://github.com/ndreckshage/CSSVacuum
+- title: Render-blocking issues detection
+  links:
+  - title: PageSpeed Insights
+    description: Online tool that measures the performance of a page for mobile devices and desktop devices. It fetches the url twice, once with a mobile user-agent, and once with a desktop-user agent.
+    url: https://developers.google.com/speed/pagespeed/insights/
+  - title: PSI
+    description: Node module for PageSpeed Insights reporting as part of your build process. Use directly with Gulp or use [grunt-pagespeed](https://github.com/jrcryer/grunt-pagespeed) if a Grunt user. For local testing, a write-up using this task and [ngrok](http://www.jamescryer.com/2014/06/12/grunt-pagespeed-and-ngrok-locally-testing/) is available.
+    url: https://github.com/addyosmani/psi
+  - title: PageSpeed Insights DevTools extension
+    description: Chrome extension for running PageSpeed tests from inside the browser.
+    url: https://chrome.google.com/webstore/detail/pagespeed-insights-by-goo/gplegfbjlmmehdoakndmohflojccocli?hl=en
+  - title: PageSpeed Insights Checker for mobile extension
+    description: checks Mobile PageSpeed score for every page and gives you a handy preview.
+    url: https://chrome.google.com/webstore/detail/pagespeed-insights-checke/mkjmodmicmpjedhoekkmafdgpocdkbna?hl=en
+- title: Supplementary tools
+  links:
+  - title: UnCSS
+    description: removes unused CSS from pages, allowing you to reduce the global CSS you may need to load in for your site. Tasks are available for [Grunt](https://github.com/addyosmani/grunt-uncss), [Gulp](https://github.com/ben-eb/gulp-uncss) and [other](https://addyosmani.com/blog/removing-unused-css/) build tools.
+    url: https://github.com/giakki/uncss

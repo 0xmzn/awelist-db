@@ -1,0 +1,866 @@
+- title: Agent Skills
+  links:
+  - title: web-quality-audit
+    description: Comprehensive quality review across all categories.
+    url: "https://github.com/addyosmani/web-quality-skills#web-quality-audit"
+  - title: core-web-vitals
+    description: LCP, INP, and CLS specific optimizations.
+    url: "https://github.com/addyosmani/web-quality-skills#core-web-vitals"
+  - title: accessibility
+    description: WCAG compliance, screen reader support, and keyboard navigation.
+    url: "https://github.com/addyosmani/web-quality-skills#accessibility"
+  - title: performance
+    description: Loading speed, runtime efficiency, and resource optimization.
+    url: "https://github.com/addyosmani/web-quality-skills#performance"
+  - title: best-practices
+    description: Security, modern APIs, and code quality patterns.
+    url: "https://github.com/addyosmani/web-quality-skills#best-practices"
+- title: Books
+  links:
+  - title: HTTP/2 in Action by Barry Pollard
+    description: Barry Pollard.
+    url: https://www.manning.com/books/http2-in-action
+  - title: Web Performance in Action by Jeremy Wagner
+    description: Jeremy L. Wagner.
+    url: https://www.manning.com/books/web-performance-in-action
+  - title: Book of Speed
+    description: Stoyan Stefanov.
+    url: https://www.bookofspeed.com/
+  - title: "Designing for Performance: Weighing Aesthetics and Speed"
+    description: Lara Hogan.
+    url: https://designingforperformance.com/
+  - title: "Even Faster Web Sites: Performance Best Practices for Web Developers"
+    description: Steve Souders.
+    url: https://www.oreilly.com/library/view/even-faster-web/9780596803773/
+  - title: "High Performance Browser Networking: What every web developer should know about networking and web performance"
+    description: Ilya Grigorik.
+    url: https://www.oreilly.com/library/view/high-performance-browser/9781449344757/
+  - title: High Performance JavaScript
+    description: Nicholas C. Zakas.
+    url: https://www.oreilly.com/library/view/high-performance-javascript/9781449382308/
+  - title: "High Performance Web Sites: Essential Knowledge for frontend Engineers"
+    description: Steve Souders.
+    url: https://www.oreilly.com/library/view/high-performance-web/9780596529307/
+  - title: "High Performance Responsive Design: Building Faster Sites Across Devices"
+    description: Tom Barker.
+    url: https://www.oreilly.com/library/view/high-performance-responsive/9781491949979/
+  - title: Lean sites
+    description: Barbara Bermes.
+    url: https://www.sitepoint.com/premium/books/lean-websites/
+  - title: "Time Is Money: The Business Value of Web Performance"
+    description: Tammy Everts.
+    url: https://www.oreilly.com/library/view/time-is-money/9781491928783/
+  - title: Using WebPagetest
+    description: Rick Viscomi, Andy Davies, Marcel Duran.
+    url: https://www.oreilly.com/library/view/using-webpagetest/9781491902783/
+  - title: Web Performance Daybook Volume 2
+    description: Stoyan Stefanov.
+    url: https://www.amazon.com/Web-Performance-Daybook-Stoyan-Stefanov-ebook/dp/B008CQA8BA/
+  - title: Web Performance Tuning
+    description: Patrick Killelea.
+    url: https://www.oreilly.com/library/view/web-performance-tuning/059600172X/
+  - title: "You Don't Know JS: Async & Performance"
+    description: Kyle Simpson.
+    url: https://www.oreilly.com/library/view/you-dont-know/9781491905197/
+  - title: Linux, Apache, MySQL, PHP Performance end-to-end
+    description: Colin McKinnon.
+    url: https://play.google.com/store/books/details/Colin_McKinnon_Linux_Apache_MySQL_PHP_Performance?id=Z3ciBgAAQBAJ
+  - title: Web Components in Action
+    description: Ben Farrell.
+    url: https://www.manning.com/books/web-components-in-action
+  - title: Image Optimization
+    description: Addy Osmani.
+    url: https://www.smashingmagazine.com/printed-books/image-optimization/
+  - title: Performance Engineering in Practice
+    description: Den Odell.
+    url: https://www.manning.com/books/performance-engineering-in-practice
+  - title: Web Performance Engineering in the Age of AI
+    description: Addy Osmani.
+    url: https://www.oreilly.com/library/view/web-performance-engineering/9798341660182/
+- title: Case studies
+  links:
+  - title: WPOStats
+    description: Case studies and experiments demonstrating the impact of web performance optimization (WPO) on user experience and business metrics.
+    url: https://wpostats.com/
+  - title: Google Developers Case Studies
+    description: Learn why and how other developers have used the web to create amazing web experiences for their users.
+    url: https://web.dev/case-studies
+- title: Documentation
+  links:
+  - title: PageSpeed Insights Rules
+    description: A guide created by PageSpeed Team. Deprecated. This is deprecated and will be shut down in May 2019. Version 5 is the latest and provides both real-world data from the Chrome User Experience Report and lab data from Lighthouse.
+    url: https://developers.google.com/speed/docs/insights/v5/get-started
+  - title: Best Practices for Speeding Up Your site
+    description: The list includes 35 best practices divided into 7 categories, created by Yahoo! Exceptional Performance team.
+    url: https://developer.yahoo.com/performance/rules.html
+  - title: "Chrome Developers: Performance"
+    description: Deep guides on rendering, loading, and runtime performance.
+    url: https://developer.chrome.com/docs/performance/
+  - title: Lighthouse Docs
+    description: Audit methodology, scoring details, and usage guidance.
+    url: https://developer.chrome.com/docs/lighthouse/
+  - title: Code Splitting (Webpack)
+    description: Official guide to splitting JavaScript bundles for faster initial load and on-demand loading.
+    url: https://webpack.js.org/guides/code-splitting/
+  - title: Navigation Timing API (MDN)
+    description: Page navigation and load milestone metrics.
+    url: https://developer.mozilla.org/en-US/docs/Web/API/Navigation_timing_API
+  - title: Navigation Timing Level 2 (W3C)
+    description: Use `responseStart` and `requestStart` to derive Time to First Byte (TTFB).
+    url: https://www.w3.org/TR/navigation-timing-2/
+  - title: Resource Timing API (MDN)
+    description: Detailed network timing for assets.
+    url: https://developer.mozilla.org/en-US/docs/Web/API/Performance_API/Resource_timing
+  - title: Long Tasks API (MDN)
+    description: Detect main-thread blocking work.
+    url: https://developer.mozilla.org/en-US/docs/Web/API/Long_Tasks_API
+  - title: Paint Timing API (MDN)
+    description: First paint and first contentful paint signals.
+    url: https://developer.mozilla.org/en-US/docs/Web/API/Paint_Timing_API
+  - title: Largest Contentful Paint API (MDN)
+    description: Programmatic access to LCP entries.
+    url: https://developer.mozilla.org/en-US/docs/Web/API/LargestContentfulPaint
+  - title: Layout Instability API (MDN)
+    description: Measure and inspect layout shifts (CLS).
+    url: https://developer.mozilla.org/en-US/docs/Web/API/LayoutShift
+- title: Events
+  subcategories:
+  - title: Conferences
+    links:
+    - title: We Love Speed
+      description: Born from the desire to share knowledge and experiences in web performance as widely as possible.
+      url: https://www.welovespeed.com/2024/
+    - title: PWA Summit
+      description: A free, online, single-track conference focused on helping everyone succeed with Progressive Web Apps.
+      url: https://pwasummit.org/
+    - title: performance.now()
+      description: The performance.now() conference will return to Amsterdam! We're a single-track conference with fourteen world-class speakers, covering today’s most important web performance insights.
+      url: https://perfnow.nl/
+    - title: PerfMatters
+      description: Conference is the ONLINE web performance conference by internationally renowned performance developers.
+      url: https://perfmattersconf.com/
+- title: Tools
+  links:
+  - title: Speculation Rules Generator
+    description: Build speculation rules JSON for prefetch and prerender configurations.
+    url: https://www.corewebvitals.io/tools/speculation-rules-generator
+  - title: Critical CSS Generator
+    description: Generate critical-path CSS for above-the-fold rendering.
+    url: https://www.corewebvitals.io/tools/critical-css-generator
+  - title: Core Web Vitals Report
+    description: Generate a Core Web Vitals report using CrUX historical data.
+    url: https://www.corewebvitals.io/core-web-vitals-report
+- title: Analyzers
+  links:
+  - title: Request Map
+    description: "Visualize first- and third-party request dependencies as an interactive map."
+    url: https://requestmap.webperf.tools/
+  - title: Web.dev
+    description: Get the web's modern capabilities on your own sites and apps with useful guidance and analysis from web.dev.
+    url: https://web.dev/
+  - title: PageSpeed Insights
+    description: Lab and field CWV diagnostics for any URL.
+    url: https://pagespeed.web.dev/
+  - title: PageGym
+    description: Advanced page speed analysis and optimization tool for experienced users and technical SEO professionals.
+    url: https://pagegym.com
+  - title: DebugBear
+    description: Site monitoring based on Lighthouse. See how your scores and metrics changed over time, with a focus on understanding what caused each change. Paid product with a free 30-day trial.
+    url: https://www.debugbear.com/
+  - title: Page Speed
+    description: The PageSpeed family of tools is designed to help you optimize the performance of your site. PageSpeed Insights products will help you identify performance best practices that can be applied to your site, and PageSpeed optimization tools can help you automate the process.
+    url: https://developers.google.com/speed
+  - title: Dareboost
+    description: "[Multi-audit] Website quality testing across performance, accessibility, SEO, and security best practices."
+    url: https://www.dareboost.com/
+  - title: Screpy
+    description: "[Multi-audit] AI-based performance, SEO, uptime, and quality monitoring."
+    url: https://screpy.com
+  - title: YSlow
+    description: Analyzes web pages and suggests ways to improve their performance based on a set of rules for high-performance web pages.
+    url: https://github.com/marcelduran/yslow
+  - title: Grunt-WebPageTest
+    description: Grunt plugin for continuous measurement of WebPageTest. ([Demo](http://sideroad.github.io/sample-wpt-page/))
+    url: https://github.com/sideroad/grunt-wpt
+  - title: Grunt-perfbudget
+    description: A Grunt.js task for enforcing a performance budget ([more on performance budgets](https://timkadlec.com/2013/01/setting-a-performance-budget/)).
+    url: https://github.com/tkadlec/grunt-perfbudget
+  - title: Web Tracing Framework
+    description: Libraries, tools, and visualizers for tracing and investigating complex web applications.
+    url: https://github.com/google/tracing-framework
+  - title: Yandex.Tank
+    description: An extensible open-source load testing tool for advanced Linux users which is especially good as a part of an automated load testing suite.
+    url: https://github.com/yandex/yandex-tank
+  - title: Yellow Lab Tools
+    description: Online quick and easy tool that audits frontend bad practices, reveals performance issues, and profiles JavaScript.
+    url: https://yellowlab.tools/
+  - title: Pagelocity
+    description: A web performance optimization and analysis tool.
+    url: https://pagelocity.com/
+  - title: Speed Racer
+    description: Collect performance metrics for your library/application using Chrome headless.
+    url: https://github.com/speedracer/speedracer
+  - title: Lightest App
+    description: Webpage load time is extremely important for conversion and revenue. Visualize web performance against competitors.
+    url: https://lightest.app/
+  - title: Redirect Checker
+    description: Analyze HTTP redirect chains, detect loops, and measure performance impact on page load times.
+    url: https://github.com/brancogao/redirect-checker
+  - title: Third Party Analysis Tool
+    description: Analyze third-party request risk, render-blocking impact, and potential single points of failure from WebPageTest runs.
+    url: https://tools.paulcalvano.com/wpt-third-party-analysis/
+  - title: Web Font Analyzer
+    description: Inspect font loading timing, payload, and glyph usage using WebPageTest data.
+    url: https://tools.paulcalvano.com/wpt-font-analysis/
+  - title: Webfont Usage Analyzer
+    description: Bookmarklet script to map loaded web fonts to visible DOM usage and help spot font optimization opportunities.
+    url: https://github.com/paulcalvano/webfont-usage-analyzer
+  - title: Waterfall Tools
+    description: Advanced client-side network request waterfall viewer for HAR, WPT JSON, Chrome traces/netlogs, and tcpdump captures.
+    url: https://waterfall-tools.com/
+- title: "Analyzers - API"
+  links:
+  - title: PSI
+    description: "PageSpeed Insights for Node.js - with reporting."
+    url: https://github.com/GoogleChromeLabs/psi
+- title: Application Performance Monitoring
+  links:
+  - title: Datadog APM
+    description: End-to-end distributed tracing and APM at scale, correlated to all telemetry.
+    url: https://www.datadoghq.com/product/apm/
+  - title: BetterUptime
+    description: A good website monitoring tool (bundling status page, incident notification).
+    url: https://betteruptime.com
+  - title: Pingdom
+    description: A tool to get the uptime of your website (with probes from different locations).
+    url: https://www.pingdom.com/
+  - title: UptimeRobot
+    description: Another uptime monitoring tool (with a generous free plan).
+    url: https://uptimerobot.com
+  - title: StatusList
+    description: Uptime, performance monitoring with debug details, and hosted status page in one simple dashboard.
+    url: https://statuslist.app
+- title: Real User Monitoring
+  links:
+  - title: Catchpoint Real User Monitoring
+    description: RUM for web and native mobile apps with Core Web Vitals, third-party impact, and correlation with synthetic monitoring (OpenTelemetry-based).
+    url: https://www.catchpoint.com/real-user-monitoring
+  - title: Atatus
+    description: Full-stack observability including RUM, APM, synthetic uptime, session replay, and OpenTelemetry.
+    url: https://www.atatus.com/
+  - title: Datadog Real User Monitoring
+    description: Browser and mobile RUM with session replay, Core Web Vitals, and correlation with traces and logs.
+    url: https://www.datadoghq.com/product/real-user-monitoring/
+  - title: New Relic Browser Monitoring
+    description: Real-user browser monitoring with Core Web Vitals, distributed tracing to backend, and deployment markers.
+    url: https://newrelic.com/platform/browser-monitoring
+  - title: SpeedCurve
+    description: Web performance monitoring combining synthetic testing, RUM, Lighthouse, Core Web Vitals, performance budgets, and competitive benchmarking.
+    url: https://www.speedcurve.com/features/performance-monitoring/
+  - title: Boomerang (Open Source)
+    description: Documentation for the Open Source version of Boomerang, which is maintained by Akamai employees with contributions from the OSS community.
+    url: https://akamai.github.io/boomerang/oss/
+  - title: Akamai mPulse Boomerang
+    description: Documentation for the Akamai mPulse version of Boomerang, which includes additions specific to interacting with mPulse.
+    url: https://techdocs.akamai.com/mpulse-boomerang/docs/welcome-to-mpulse-boomerang
+- title: Bundle Analyzer
+  links:
+  - title: Bundlesize
+    description: Keep your bundle size in check.
+    url: https://github.com/siddharthkp/bundlesize
+  - title: source-map-explorer
+    description: Analyze and debug bundle space usage through source maps.
+    url: https://github.com/danvk/source-map-explorer
+  - title: Bundlephobia
+    description: Helps you find the performance impact of adding an npm package to your frontend bundle.
+    url: https://bundlephobia.com/
+  - title: bundle.js.org
+    description: Quick online npm package size checker.
+    url: https://bundle.js.org/
+  - title: Webpack bundle analyzer
+    description: Webpack plugin and CLI utility that represents bundle content as a convenient interactive zoomable treemap.
+    url: https://github.com/webpack/webpack-bundle-analyzer
+  - title: Disc
+    description: Visualise the module tree of browserify project bundles and track down bloat.
+    url: http://hughsk.io/disc/
+  - title: Lasso-analyzer
+    description: Analyze and visualise project bundles created by Lasso.
+    url: https://github.com/pajaydev/lasso-analyzer
+  - title: Compression Webpack plugin
+    description: Prepare compressed versions of assets to serve them with Content-Encoding.
+    url: https://github.com/webpack/compression-webpack-plugin
+  - title: BundleStats
+    description: Generate bundle report(bundle size, assets, modules, packages) and compare the results between different builds.
+    url: https://github.com/relative-ci/bundle-stats
+- title: Benchmarks
+  links:
+  - title: CSS-perf
+    description: Completely unscientific way of testing CSS performance. Most of these tests will revolve around methodologies and techniques for determining effective CSS architecture. Put another way, I want to know what works best given a particular comparison of CSS strategies.
+    url: https://github.com/mdo/css-perf
+  - title: JSBench
+    description: A modern browser-based JavaScript benchmarking tool for quickly creating and sharing performance tests.
+    url: https://jsbench.me/
+  - title: Benchmark.js
+    description: A robust benchmarking library that works on nearly all JavaScript platforms, supports high-resolution timers, and returns statistically significant results.
+    url: https://benchmarkjs.com/
+  - title: JSlitmus
+    description: Lightweight tool for creating ad-hoc JavaScript benchmark tests.
+    url: https://github.com/broofa/jslitmus
+  - title: Matcha
+    description: Lets you design experiments that measure the performance of your code. Each bench should focus on a specific point of impact in your application.
+    url: https://github.com/logicalparadox/matcha
+  - title: Timing.js
+    description: Small helpers for working with the Navigation Timing API to identify where your application is spending its time. Useful as a standalone script, DevTools snippet, or bookmarklet.
+    url: https://github.com/addyosmani/timing.js
+  - title: Stats.js
+    description: This class provides a simple info box that will help you monitor your code performance.
+    url: https://github.com/mrdoob/stats.js
+  - title: PerfTests
+    description: Performance tests of JavaScript inheritance models.
+    url: https://github.com/kogarashisan/PerfTests
+  - title: Memory-stats.js
+    description: Minimal monitor for JS Heap Size via performance memory.
+    url: https://github.com/paulirish/memory-stats.js
+  - title: JSPerf
+    description: "Create and share test cases comparing JavaScript snippet performance via benchmarks. `Follow this issue for updates: https://github.com/jsperf/jsperf.com/issues/537`."
+    url: https://github.com/jsperf/jsperf.com
+  - title: PHPench
+    description: "Graphical output for PHP benchmarks: plot any function's runtime in real time with GnuPlot and export an image of the result."
+    url: https://github.com/mre/PHPench
+  - title: php-bench
+    description: Benchmark and profile PHP code blocks whilst measuring the performance footprint.
+    url: https://github.com/jacobbednarz/php-bench
+- title: Bookmarklets
+  links:
+  - title: Yahoo YSlow for Mobile/Bookmarklet
+    description: YSlow analyzes web pages and suggests ways to improve their performance based on a set of rules for high-performance web pages.
+    url: https://developer.yahoo.com/yslow/
+  - title: PerfMap
+    description: A bookmarklet to create a frontend performance heatmap of resources loaded in the browser using the Resource Timing API.
+    url: https://github.com/zeman/perfmap
+  - title: DOM Monster
+    description: A cross-platform, cross-browser bookmarklet that will analyze the DOM & other features of the page you're on, and give you its bill of health.
+    url: https://github.com/madrobby/dom-monster
+  - title: CSS Stress
+    description: Stress testing and performance profiling for CSS.
+    url: https://andy.edinborough.org/CSS-Stress-Testing-and-Performance-Profiling
+  - title: Performance-Bookmarklet
+    description: "Analyze the current page through the Resource Timing API, Navigation Timing API and User-Timing - Sort of a light live WebPageTest. As [Firefox Add-on](https://addons.mozilla.org/en-US/firefox/addon/performance-analyser/?src=cb-dl-created) under the name Performance-Analyser."
+    url: https://github.com/micmro/performance-bookmarklet
+- title: CDN
+  links:
+  - title: Cloudflare CDN
+    description: A content delivery network that uses next-gen tech to deliver fast, reliable, CDN services.
+    url: https://www.cloudflare.com/products/cdn/
+  - title: PageCDN
+    description: A state-of-the-art opensource CDN with aggressive content optimization using brotli-11 compression, HTTP/2 server push, better HTTP/2 multiplexing, and more. Supports 100s of libraries and 2000+ WordPress themes already. Easy to use, easy to link, and very fast.
+    url: https://pagecdn.com/lib
+  - title: jsDelivr
+    description: Similar to Google Hosted Libraries, jsDelivr is an open-source CDN that allows developers to host their own projects and anyone to link to our hosted files on their sites.
+    url: https://github.com/jsdelivr/jsdelivr
+  - title: Google Hosted Libraries
+    description: Google-run CDN for the most popular open-source JavaScript libraries.
+    url: https://developers.google.com/speed/libraries/
+  - title: CDNjs
+    description: An open-source CDN for JavaScript and CSS sponsored by Cloudflare that hosts everything from jQuery and Modernizr to Bootstrap.
+    url: https://cdnjs.com/
+  - title: Amazon CloudFront
+    description: A content delivery network by Amazon that integrates nicely with other Amazon services or can be used standalone.
+    url: https://aws.amazon.com/cloudfront/
+  - title: jQuery
+    description: Official CDN for the latest stable releases, powered by MaxCDN.
+    url: https://releases.jquery.com/
+  - title: CDNperf
+    description: Finds you fast and reliable JavaScript CDNs that make your sites snappy and happy.
+    url: https://www.cdnperf.com/
+  - title: Gulp-google-cdn
+    description: Replaces script references with Google CDN ones.
+    url: https://github.com/sindresorhus/gulp-google-cdn
+- title: Core Web Vitals
+  links:
+  - title: web-vitals
+    description: Small library to accurately measure Core Web Vitals (LCP, FID, CLS, INP, TTFB) in the browser.
+    url: https://github.com/GoogleChrome/web-vitals
+  - title: Lighthouse
+    description: "Audits Core Web Vitals in lab conditions (see [Analyzers](#analyzers))."
+    url: https://github.com/GoogleChrome/lighthouse
+  - title: Lighthouse CI
+    description: Run Lighthouse in CI to enforce Core Web Vitals budgets on every commit.
+    url: https://github.com/GoogleChrome/lighthouse-ci
+- title: Extensions
+  links:
+  - title: Browser Calories
+    description: The easiest way to measure your performance budget.
+    url: https://github.com/zenorocha/browser-calories
+- title: Generators
+  links:
+  - title: AtBuild
+    description: JavaScript code generation tool that lets you write JavaScript that outputs JavaScript. Good for unrolling loops and writing libraries that compile away the runtime.
+    url: https://github.com/jarred-sumner/atbuild
+  - title: Glue
+    description: A simple command-line tool to generate CSS sprites.
+    url: https://github.com/jorgebastida/glue
+  - title: Pitomba-spriter
+    description: Spriter is a simple and flexible dynamic sprite generator for CSS, using Python. It can process CSS both synchronous and asynchronous as it provides classes to be used in your Python code and also a watcher that listens to your filesystem and changes CSS and sprite as soon as a static is changed.
+    url: https://github.com/pitomba/spriter
+  - title: Grunt-spritesmith
+    description: Grunt task for converting a set of images into a sprite sheet and corresponding CSS variables.
+    url: https://github.com/twolfson/grunt-spritesmith
+  - title: Grunt-sprite-css-replace
+    description: Grunt task that generates a sprite from images referenced in a style sheet and then updates the references with the new sprite image and positions.
+    url: https://www.npmjs.com/package/grunt-sprite-css-replace
+  - title: Grunt-svg-sprite
+    description: SVG sprites & stacks galore — Grunt plugin wrapping around svg-sprite that reads in a bunch of SVG files, optimizes them and creates SVG sprites and CSS resources in various flavors.
+    url: https://www.npmjs.com/package/grunt-svg-sprite
+  - title: Gulp-sprite
+    description: Gulp task for creating an image sprite and the corresponding style sheets for Gulp.
+    url: https://github.com/aslansky/gulp-sprite
+  - title: Gulp-svg-sprites
+    description: Gulp task for creating SVG sprites.
+    url: https://github.com/shakyShane/gulp-svg-sprites
+  - title: SvgToCSS
+    description: Optimizes and renders SVG files in CSS / Sass sprites.
+    url: https://github.com/kajyr/SvgToCSS
+  - title: Assetgraph-sprite
+    description: Assetgraph transform for auto-generating sprites based on the CSS dependency graph.
+    url: https://github.com/assetgraph/assetgraph-sprite
+  - title: Sprite Cow
+    description: Get the background-position, width, and height of sprites within a spritesheet as copyable CSS.
+    url: http://www.spritecow.com/
+  - title: CSS Sprite Generator
+    description: CSS sprites allow you to combine multiple images into a single file.
+    url: https://css.spritegen.com/
+  - title: Sprity
+    description: "A modular image sprite generator with a lot of features: supports retina sprites, supports different output formats, generates sprites and proper style files out of a directory of images, etc..."
+    url: https://github.com/sprity/sprity
+  - title: Sprite Factory
+    description: The sprite factory is a ruby library that can be used to generate CSS sprites. It combines individual image files from a directory into a single unified sprite image and creates an appropriate CSS style sheet for use in your web application.
+    url: https://github.com/jakesgordon/sprite-factory
+- title: Image Optimizers
+  links:
+  - title: Shortpixel
+    description: Compress Your Image by removing unnecessary bytes of the image and Convert it into WebP/AVIF.
+    url: https://shortpixel.com/online-image-compression
+  - title: Grunt-smushit
+    description: Grunt plugin to remove unnecessary bytes of PNG and JPG using Yahoo Smushit.
+    url: https://github.com/heldr/grunt-smushit
+  - title: Gulp-smushit
+    description: Gulp plugin to optimize PNG and JPG using Yahoo Smushit. Made on top of smosh.
+    url: https://github.com/heldr/gulp-smushit
+  - title: Smush it
+    description: "Uses format-specific optimization to remove unnecessary bytes from image files. Lossless: optimizes images without changing their look or visual quality."
+    url: https://www.imgopt.com/
+  - title: Imagemin
+    description: Minify images seamlessly with Node.js.
+    url: https://github.com/imagemin/imagemin
+  - title: Sharp
+    description: The typical use case for this high-speed Node.js module is to convert large images of many formats to smaller, web-friendly JPEG, PNG, and WebP images of varying dimensions.
+    url: https://github.com/lovell/sharp
+  - title: Gm
+    description: GraphicsMagick and ImageMagick for Node.js.
+    url: https://github.com/aheckmann/gm
+  - title: ExifCleaner
+    description: GUI app to remove EXIF metadata from images and video files with drag and drop. Free and open source.
+    url: https://exifcleaner.com
+  - title: OptiPNG
+    description: PNG optimizer that recompresses image files to a smaller size without losing information.
+    url: https://optipng.sourceforge.net/
+  - title: Grunt-contrib-imagemin
+    description: Minify PNG and JPEG images for Grunt.
+    url: https://github.com/gruntjs/grunt-contrib-imagemin
+  - title: Gulp-imagemin
+    description: Minify PNG, JPEG, GIF and SVG images with imagemin for Gulp.
+    url: https://github.com/sindresorhus/gulp-imagemin
+  - title: Grunt-WebP
+    description: Convert your images to WebP format.
+    url: https://github.com/somerandomdude/grunt-webp
+  - title: Gulp-WebP
+    description: Convert images to WebP for Gulp.
+    url: https://github.com/sindresorhus/gulp-webp
+  - title: Imageoptim
+    description: Free app that makes images take up less disk space and load faster, without sacrificing quality. It optimizes compression parameters, and removes junk metadata and unnecessary color profiles.
+    url: https://imageoptim.com/mac
+  - title: Imager
+    description: Automated image compression for efficiently distributing images on the web.
+    url: http://github.com/imager-io/imager
+  - title: Grunt-imageoptim
+    description: Make ImageOptim, ImageAlpha, and JPEGmini part of your automated build process.
+    url: https://github.com/JamieMason/grunt-imageoptim
+  - title: ImageOptim-CLI
+    description: Automates ImageOptim, ImageAlpha, and JPEGmini for Mac to make batch optimization of images part of your automated build process.
+    url: https://github.com/JamieMason/ImageOptim-CLI
+  - title: Tapnesh-CLI
+    description: Tapnesh is a CLI tool that will optimize all your images in parallel easily and efficiently!
+    url: https://github.com/JafarAkhondali/Tapnesh
+  - title: Tinypng
+    description: Advanced lossy compression for PNG images that preserves full alpha transparency.
+    url: https://tinypng.com/
+  - title: Kraken Web-interface
+    description: Optimize your images and will be available for download for 12 hours.
+    url: https://kraken.io/web-interface
+  - title: Compressor
+    description: Online image compressor for JPG, PNG, SVG and GIF.
+    url: https://compressor.io/
+  - title: mozjpeg
+    description: Improved JPEG encoder.
+    url: https://github.com/mozilla/mozjpeg
+  - title: Jpegoptim
+    description: Utility to optimize/compress JPEG files.
+    url: https://github.com/tjko/jpegoptim
+  - title: AdvPNG
+    description: Recompress PNG files to get the smallest possible size.
+    url: http://www.advancemame.it/doc-advpng.html
+  - title: Leanify
+    description: Lightweight lossless file minifier/optimizer.
+    url: https://github.com/JayXon/Leanify
+  - title: Trimage
+    description: A cross-platform tool for losslessly optimizing PNG and JPG files.
+    url: https://trimage.org/
+  - title: ImageEngine
+    description: Cloud service for optimizing, resizing and caching images on the fly with great mobile support.
+    url: https://imageengine.io
+  - title: ImageKit.io
+    description: Intelligent real-time image optimizations, image transformations with a global delivery network and storage.
+    url: https://imagekit.io
+  - title: Optimizt
+    description: CLI image optimization tool. It can compress PNG, JPEG, GIF and SVG lossy and lossless, and also create AVIF and WebP versions for raster images.
+    url: https://github.com/343dev/optimizt
+  - title: ResponsiveImage
+    description: Generate optimized images (WebP, AVIF) and LQIP placeholders using Vite or Webpack plugins and render responsive image markup with an image component for multiple frameworks.
+    url: https://responsive-image.dev/
+  - title: Adaptive Images
+    description: Server-side PHP tool that detects screen size and automatically creates, caches, and delivers device-appropriate resized images from existing `<img>` markup.
+    url: https://adaptive-images.com/
+- title: Lazyloaders
+  links:
+  - title: lazyload
+    description: Defer images, iframes, and widgets with a standalone JavaScript lazyloader (~1kb).
+    url: https://github.com/vvo/lazyload
+  - title: lozad.js
+    description: Highly performant, light ~0.9kb, and configurable lazy loader in pure JS with no dependencies for responsive images, iframes, and more.
+    url: https://github.com/ApoorvSaxena/lozad.js
+  - title: quicklink
+    description: Prefetch links in the viewport (via Intersection Observer) to make future navigations faster.
+    url: https://github.com/GoogleChromeLabs/quicklink
+- title: Loaders
+  links:
+  - title: HeadJS
+    description: The only script in your HEAD. for Responsive Design, Feature Detections, and Resource Loading.
+    url: https://github.com/headjs/headjs
+  - title: RequireJS
+    description: JavaScript file and module loader. It is optimized for in-browser use, but it can be used in other JavaScript environments, like Rhino and Node.js.
+    url: https://requirejs.org/
+  - title: Labjs
+    description: An open-source (MIT license) project supported by Getify Solutions. The core purpose of LABjs is to be an all-purpose, on-demand JavaScript loader, capable of loading any JavaScript resource, from any location, into any page, at any time.
+    url: https://github.com/getify/LABjs
+  - title: Defer.js
+    description: "Async Everything: Make the meat of your pages load faster with this JS morsel."
+    url: https://github.com/wessman/defer.js
+  - title: InstantClick
+    description: Preloads pages on hover so in-site links feel instant.
+    url: https://github.com/dieulot/instantclick
+  - title: prerender.js
+    description: Preloads pages and assets ahead of navigation for faster page transitions.
+    url: https://github.com/genderev/prerender.js
+  - title: JIT
+    description: A JIT (Just In Time) plugin loader for Grunt. The load time of Grunt does not slow down even if there are many plugins.
+    url: https://github.com/shootaroo/jit-grunt
+  - title: Guess.js
+    description: Predictive prefetching and performance optimization using analytics and machine learning.
+    url: https://github.com/guess-js/guess
+- title: Metrics Monitor
+  links:
+  - title: Phantomas
+    description: PhantomJS-based web performance metrics collector and monitoring tool.
+    url: https://github.com/macbre/phantomas
+  - title: Bench
+    description: Using Phantomas (a PhantomJS-backed client performance metrics scrapper). Benchmark a page, store results in MongoDB, and display results via the built-in server.
+    url: https://github.com/jmervine/bench
+  - title: Keepfast
+    description: Tool to monitor indicators related to the performance of a web page.
+    url: https://github.com/keepfast/keepfast
+  - title: GTmetrix
+    description: Free tool to test and monitor your page's performance. Uses Lighthouse to score your pages and offers actionable recommendations on how to optimize them.
+    url: https://gtmetrix.com/
+  - title: Pingbreak.com
+    description: Free site and SSL Monitoring with response time alerting (on Slack, Twitter, Mattermost, Discord or custom Webhook).
+    url: https://pingbreak.com/
+  - title: Pingdom site Speed Test
+    description: Test the load time of that page, analyze it, and find bottlenecks.
+    url: https://tools.pingdom.com/
+  - title: Dotcom-tools
+    description: Analyze your website's speed in real browsers from 20 locations worldwide.
+    url: https://www.dotcom-tools.com/website-speed-test
+  - title: WebPageTest
+    description: Run a free site speed test from multiple locations around the globe using real browsers (IE and Chrome) and at real consumer connection speeds. You can run simple tests or perform advanced testing including multi-step transactions, video capture, content blocking and much more. Your results will provide rich diagnostic information including resource-loading waterfall charts, Page Speed optimization checks and suggestions for improvements.
+    url: https://www.catchpoint.com/webpagetest
+  - title: Sitespeed.io
+    description: Open-source tool that checks your site against web performance best practices and uses the Navigation Timing API to collect metrics. Outputs XML and HTML reports.
+    url: https://www.sitespeed.io/
+  - title: Grunt-phantomas
+    description: Grunt plugin wrapping phantomas to measure frontend performance.
+    url: https://github.com/stefanjudis/grunt-phantomas
+  - title: Perfjankie
+    description: Runtime Browser Performance regression suite ([Demo](https://github.com/asciidisco/perfjankie-test)).
+    url: https://www.npmjs.com/package/perfjankie
+  - title: BrowserView Monitoring
+    description: Continually checks web page load times in Internet Explorer, Chrome and Firefox from multiple points around the world.
+    url: https://www.dotcom-monitor.com/products/web-page-monitoring/
+  - title: DareBoost
+    description: Real Browser Monitoring. Offers complete reports about web performance and quality using YSlow, Page Speed and numerous custom tips.
+    url: https://www.dareboost.com/en
+  - title: Perfume.js
+    description: Tiny library to collect Core Web Vitals and other performance metrics from real users.
+    url: https://github.com/Zizzamia/perfume.js
+  - title: puppeteer-webperf
+    description: Collect web performance metrics in Puppeteer scripts.
+    url: https://github.com/addyosmani/puppeteer-webperf
+  - title: Telescope
+    description: Cross-browser web performance testing CLI and library built on Playwright; collects HAR, Web Vitals, resource timing, console logs, screenshots, and filmstrip across Chrome, Firefox, Safari, and Edge.
+    url: https://github.com/cloudflare/telescope
+  - title: WebPageTest API Wrapper for Node.js
+    description: WebPageTest API Wrapper is an npm package that wraps WebPageTest API for Node.js as a module and a command-line tool.
+    url: https://github.com/catchpoint/WebPageTest.api-nodejs
+  - title: WebPerformance Report
+    description: Web performance report every week in your inbox. Get a Personalized Report on the Status of the E-commerce or Website that you want to monitor in terms of Web performance and Web optimization, Core Web Vitals are included.
+    url: https://webperformancereport.com/
+- title: Minifiers
+  links:
+  - title: HTMLCompressor
+    description: Small, fast Java library that minifies HTML or XML by removing extra whitespace, comments, and unneeded characters without breaking structure. Includes a command-line build.
+    url: https://code.google.com/archive/p/htmlcompressor/
+  - title: Django-htmlmin
+    description: HTML minifier for Python with full support for HTML 5. Supports Django, Flask, and any other Python web framework, plus a command-line tool for static sites or deployment scripts.
+    url: https://github.com/cobrateam/django-htmlmin
+  - title: HTMLMinifier
+    description: Highly configurable, well-tested, JavaScript-based HTML minifier with lint-like capabilities.
+    url: https://github.com/kangax/html-minifier
+  - title: Grunt-contrib-htmlmin
+    description: A grunt plugin to minify HTML that uses HTMLMinifier.
+    url: https://github.com/gruntjs/grunt-contrib-htmlmin
+  - title: Gulp-htmlmin
+    description: A gulp plugin to minify HTML that uses HTMLMinifier.
+    url: https://github.com/jonschlinkert/gulp-htmlmin
+  - title: Grunt-htmlcompressor
+    description: Grunt plugin for HTML compression, using htmlcompressor.
+    url: https://github.com/jney/grunt-htmlcompressor
+  - title: HTML_minifier
+    description: Ruby wrapper for kangax html-minifier.
+    url: https://github.com/stereobooster/html_minifier
+  - title: HTML_press
+    description: Ruby gem for compressing html, that removes all whitespace junk, and leaves only HTML.
+    url: https://github.com/stereobooster/html_press
+  - title: Koa HTML Minifier
+    description: Middleware that minifies your HTML responses using html-minifier. It uses html-minifier's default options which are all turned off by default, so you have to set the options otherwise it's not going to do anything.
+    url: https://github.com/koajs/html-minifier
+  - title: HTML Minifier Online
+    description: A HTML min tool by kangax (HTMLMinifier Creator).
+    url: http://kangax.github.io/html-minifier/
+  - title: Minimize
+    description: HTML minifier based on node-htmlparser; currently server-side only. Client-side minification is planned.
+    url: https://github.com/Swaagie/minimize
+  - title: Html-minifier
+    description: A simple Windows command-line tool to minify your HTML, Razor views & Web Forms views.
+    url: https://github.com/deanhume/html-minifier
+  - title: UglifyJS2
+    description: UglifyJS is a JavaScript parser, minifier, compressor or beautifier toolkit, written in JavaScript.
+    url: https://github.com/mishoo/UglifyJS
+  - title: Terser
+    description: Modern JavaScript minifier and compressor; successor to UglifyJS with ES6+ support.
+    url: https://github.com/terser/terser
+  - title: SWC
+    description: Fast JavaScript and TypeScript compiler and minifier; significantly faster than Babel/Terser for transpilation.
+    url: https://swc.rs/
+  - title: CSSO
+    description: CSS minimizer unlike others. In addition to usual minification techniques, it can perform structural optimization of CSS files, resulting in smaller file size compared to other minifiers.
+    url: https://github.com/css/csso
+  - title: Grunt-contrib-concat
+    description: A Grunt plugin to concatenate files.
+    url: https://github.com/gruntjs/grunt-contrib-concat
+  - title: Grunt-contrib-uglify
+    description: A Grunt plugin to concatenate and minify JavaScript files.
+    url: https://github.com/gruntjs/grunt-contrib-uglify
+  - title: Clean-css
+    description: A fast, efficient, and well-tested CSS minifier for node.js.
+    url: https://github.com/clean-css/clean-css
+  - title: Django-compressor
+    description: Compresses linked and inline JavaScript or CSS into a single cached file.
+    url: https://github.com/django-compressor/django-compressor
+  - title: Django-pipeline
+    description: Pipeline is an asset packaging library for Django, providing both CSS and JavaScript concatenation and compression, built-in JavaScript template support, and optional data-URI image and font embedding.
+    url: https://github.com/jazzband/django-pipeline
+  - title: JShrink
+    description: PHP class that minifies JavaScript for faster delivery to the client.
+    url: https://github.com/tedious/JShrink
+  - title: JSCompress
+    description: The most minimalistic online JS Compress tool.
+    url: http://jscompress.com/
+  - title: CSSshrink
+    description: Because CSS is ospon the critical path to rendering pages. It must be small! Or else!
+    url: https://github.com/stoyan/cssshrink
+  - title: Grunt-cssshrink
+    description: This is just a grunt wrapper for CSS Shrink.
+    url: https://github.com/JohnCashmore/grunt-cssshrink
+  - title: Gulp-cssshrink
+    description: Shrinks CSS files using cssshrink for Gulp.
+    url: https://github.com/torrottum/gulp-cssshrink
+  - title: Prettyugly
+    description: Uglify (strip spaces) or prettify (add consistent spaces) CSS code.
+    url: https://github.com/stoyan/prettyugly
+  - title: Grunt-contrib-cssmin
+    description: CSS Minifier for Grunt.
+    url: https://github.com/gruntjs/grunt-contrib-cssmin
+  - title: Grunt-uncss
+    description: A grunt task for removing unused CSS from your projects.
+    url: https://github.com/uncss/grunt-uncss
+  - title: Gulp-uncss
+    description: A gulp task for removing unused CSS from your projects.
+    url: https://github.com/ben-eb/gulp-uncss
+- title: Miscellaneous
+  links:
+  - title: Fontaine
+    description: Automatic font fallback based on font metrics to reduce Cumulative Layout Shift (CLS) caused by web font loading.
+    url: https://github.com/unjs/fontaine
+  - title: Socialite.js
+    description: Socialite provides a very easy way to implement and activate a plethora of social sharing buttons — any time you wish. On document load, on article hover, on any event.
+    url: http://socialitejs.com/
+  - title: uCSS
+    description: Crawls large sites to find unused CSS selectors (does not remove unused CSS).
+    url: https://github.com/oyvindeh/ucss
+  - title: HTTPinvoke
+    description: A no-dependencies HTTP client library for browsers and Node.js with a promise-based or Node.js-style callback-based API to progress events, text, and binary file upload and download, partial response body, request and response headers, status code.
+    url: https://github.com/jakutis/httpinvoke
+  - title: Critical
+    description: Extract & Inline Critical-path CSS in HTML pages (alpha).
+    url: https://github.com/addyosmani/critical
+  - title: Csscolormin
+    description: "Utility that minifies CSS colors, example: min(\"white\"); // minifies to \"#fff\"."
+    url: https://github.com/stoyan/csscolormin
+  - title: Lazysizes
+    description: High-performance lazy loader for images (responsive and normal), iframes, and scripts, that detects any visibility changes triggered through user interaction, CSS or JavaScript without configuration.
+    url: https://github.com/aFarkas/lazysizes
+  - title: react-virtualized
+    description: React components for efficiently rendering large lists and tabular data by virtualizing visible rows.
+    url: https://github.com/bvaughn/react-virtualized
+  - title: TMI
+    description: "Too Many Images: discover your image weight on the web."
+    url: https://github.com/addyosmani/tmi
+- title: SVG
+  links:
+  - title: SVGO
+    description: Node.js-based optimizer for SVG vector graphics.
+    url: https://github.com/svg/svgo
+  - title: SVG OMG
+    description: SVGOMG is SVGO's Missing GUI, aiming to expose the majority, if not all the configuration options of SVGO.
+    url: https://jakearchibald.github.io/svgomg/
+  - title: Grunt-svgmin
+    description: Minify SVG using SVGO for Grunt.
+    url: https://github.com/sindresorhus/grunt-svgmin
+  - title: Gulp-svgmin
+    description: Minify SVG with SVGO for Gulp.
+    url: https://www.npmjs.com/package/gulp-svgmin
+  - title: Scour
+    description: Open-source Python script that aggressively cleans SVG files, stripping cruft that tools or authors embed in documents.
+    url: http://www.codedread.com/scour/
+  - title: SVG Cleaner
+    description: Cleans SVG files of unnecessary data with batch mode, many cleanup options, and threaded processing on multicore CPUs.
+    url: https://github.com/RazrFalcon/SVGCleaner
+- title: Web Components
+  links:
+  - title: Polymer Bundler
+    description: Polymer-bundler is a library for packaging project assets for production to minimize network round-trips.
+    url: https://github.com/Polymer/tools/tree/master/packages/bundler
+  - title: Gulp-vulcanize
+    description: Concatenate a set of Web Components into one file that use Vulcanize.
+    url: https://github.com/sindresorhus/gulp-vulcanize
+- title: Web server Benchmarks
+  links:
+  - title: HTTPerf
+    description: Measures web server performance with flexible generation of HTTP workloads and server metrics.
+    url: https://github.com/httperf/httperf
+  - title: Apache JMeter
+    description: "Open source load testing tool: It is a Java platform application."
+    url: https://jmeter.apache.org/download_jmeter.cgi
+  - title: Locust
+    description: An open-source load testing tool. Define user behaviour with Python code, and swarm your system with millions of simultaneous users.
+    url: https://locust.io/
+  - title: Autoperf
+    description: Ruby driver for httperf to automate load and performance testing for a single endpoint or via log replay.
+    url: https://github.com/igrigorik/autoperf
+  - title: HTTPerf.rb
+    description: Simple Ruby interface for httperf, written in Ruby.
+    url: https://github.com/jmervine/httperfrb
+  - title: PHP-httperf
+    description: PHP Port of HTTPerf.rb.
+    url: https://github.com/jmervine/php-httperf
+  - title: HTTPerf.js
+    description: JS Port of HTTPerf.rb.
+    url: https://github.com/jmervine/httperfjs
+  - title: HTTPerf.py
+    description: Python Port of HTTPerf.rb.
+    url: https://github.com/jmervine/httperfpy
+  - title: Gohttperf
+    description: Go Port of HTTPerf.rb.
+    url: https://github.com/jmervine/gohttperf
+  - title: wrk
+    description: A HTTP benchmarking tool (with optional Lua scripting for request generation, response processing, and custom reporting).
+    url: https://github.com/wg/wrk
+  - title: beeswithmachineguns
+    description: A utility for arming (creating) many bees (micro EC2 instances) to attack (load test) targets (web applications).
+    url: https://github.com/newsapps/beeswithmachineguns
+  - title: k6
+    description: An open-source load testing tool built for developers. Easy to integrate into CI pipelines. Tests are written in ES6 JS and you can test APIs, microservices and sites using HTTP/1.1, HTTP/2 and WebSocket.
+    url: https://k6.io/
+- title: Web server Modules
+  links:
+  - title: PageSpeed Module
+    description: PageSpeed speeds up your site and reduces page load time. This open-source web server module automatically applies web performance best practices to pages and associated assets (CSS, JavaScript, images) without requiring that you modify your existing content or workflow. PageSpeed is available as a module for Apache 2.x and Nginx 1.x.
+    url: https://modpagespeed.com/docs/getting-started/
+  - title: WebP-detect
+    description: WebP with Accept negotiation.
+    url: https://github.com/igrigorik/webp-detect
+- title: Specs
+  links:
+  - title: Web Performance Working Group
+    description: The mission of the Web Performance Working Group, part of the Rich Web Client Activity, is to provide methods to measure aspects of application performance of user agent features and APIs.
+    url: https://www.w3.org/webperf/
+  - title: Page Visibility
+    description: This specification defines a means for site developers to programmatically determine the current visibility state of the page in order to develop power and CPU-efficient web applications.
+    url: "https://html.spec.whatwg.org/multipage/interaction.html#page-visibility"
+  - title: Navigation Timing
+    description: This specification defines a unified interface to store and retrieve high resolution performance metric data related to the navigation of a document.
+    url: https://w3c.github.io/navigation-timing/
+  - title: Resource Timing
+    description: This specification defines an interface for web applications to access the complete timing information for resources in a document.
+    url: https://www.w3.org/TR/resource-timing/
+  - title: User Timing
+    description: This specification defines an interface to help web developers measure the performance of their applications by giving them access to high-precision timestamps.
+    url: https://www.w3.org/TR/user-timing/
+  - title: Performance Timeline
+    description: This specification defines a unified interface to store and retrieve performance metric data. This specification does not cover individual performance metric interfaces.
+    url: https://www.w3.org/TR/performance-timeline/
+  - title: CSS will-change
+    description: This specification defines the `will-change` CSS property which allows an author to declare ahead-of-time what properties are likely to change in the future, so the UA can set up the appropriate optimizations some time before they’re needed. This way, when the actual change happens, the page updates in a snappy manner.
+    url: https://drafts.csswg.org/css-will-change/
+  - title: Resource Hints
+    description: This specification defines the dns-prefetch, preconnect, prefetch, and prerender relationships of the HTML Link Element (&lt;link&gt;). These primitives enable the developer, and the server generating or delivering the resources, to assist the user agent in the decision process of which origins it should connect to, and which resources it should fetch and preprocess to improve page performance.
+    url: https://www.w3.org/TR/2023/DISC-resource-hints-20230314/
+  - title: "RFC 9218: HTTP Prioritization"
+    description: Protocol-level prioritization mechanisms for HTTP.
+    url: https://www.rfc-editor.org/rfc/rfc9218.html
+- title: Stats
+  links:
+  - title: HTTP Archive
+    description: It's a permanent repository of web performance information such as size of pages, failed requests, and technologies utilized. This performance information allows us to see trends in how the Web is built and provides a common data set from which to conduct web performance research.
+    url: https://httparchive.org/
+  - title: Chrome User Experience Report (CrUX)
+    description: Origin-level real-user performance data from Chrome users.
+    url: https://developer.chrome.com/docs/crux/
+- title: Other Awesome Lists
+  links:
+  - title: iamakulov/awesome-webpack-perf
+    description: A curated list of Webpack tools for web performance.
+    url: https://github.com/iamakulov/awesome-webpack-perf
+  - title: imteekay/web-performance-research
+    description: Research in Web Performance.
+    url: https://github.com/imteekay/web-performance-research

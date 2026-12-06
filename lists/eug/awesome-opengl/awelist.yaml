@@ -1,0 +1,282 @@
+- title: Articles
+  description: OpenGL articles (non-tutorials)
+  links:
+  - title: (2014) Ray tracing with OpenGL Compute Shaders
+    description: "by **Kai Burjack** - Detailed tutorial series about ray tracing using OpenGL (LWJGL)."
+    url: https://github.com/LWJGL/lwjgl3-wiki/wiki/2.6.1.-Ray-tracing-with-OpenGL-Compute-Shaders-%28Part-I%29
+  - title: (2014) Things that drive me nuts about OpenGL
+    description: "by **Rich Geldreich** - Constructive (or not) criticism of GL API."
+    url: http://richg42.blogspot.com.au/2014/05/things-that-drive-me-nuts-about-opengl.html
+  - title: (2011) A trip through the graphics pipeline
+    description: "by **Fabian Giesen** - Comprehensive and rich series about the D3D/OpenGL graphics pipeline."
+    url: https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index
+  - title: (2010) What is OpenGL?
+    description: "by **Joe Groff** - Brief introduction to the building blocks of OpenGL."
+    url: http://duriansoftware.com/joe/An-intro-to-modern-OpenGL.-Chapter-1:-The-Graphics-Pipeline.html
+- title: Books
+  description: Popular books about OpenGL
+  links:
+  - title: A Trip Down the Graphics Pipeline
+    description: "by **Jim Blinn** - Popular book that contains wealth information about the graphics pipeline, and of the best sources to learn the core concepts of Computer Graphics."
+    url: http://www.amazon.com/dp/1558603875
+  - title: Computer Graphics
+    description: "by **John F. Hughes, et al.** - Computer Graphics is indeed a must for anyone being involved in the design and implementation of Computer Graphics algorithms. However, this is not a OpenGL focused book, but contains valuable demonstrations of the technology."
+    url: http://www.amazon.com/dp/0321399528
+  - title: Interactive Computer Graphics
+    description: "by **Edward Angel and Dave Shreiner** - It provides several examples using OpenGL and it covers several aspects at once, but if you are trying to learn OpenGL on your own you might not find this helpful."
+    url: http://www.amazon.com/dp/0132545233
+  - title: OpenGL ES 3.0 Programming Guide
+    description: "by **Dan Ginsburg, et al.** - It presents all the necessary information to use the OpenGL ES 3.0 API in a clear manner."
+    url: http://www.amazon.com/dp/0321933885
+  - title: OpenGL Insights
+    description: "by **Patrick Cozzi, Christophe Riccio** - Rich and comprehensive resource to learn techniques and tips, covering several advanced topics of OpenGL."
+    url: http://www.amazon.com/dp/1439893764
+  - title: OpenGL Programming Guide
+    description: "by **Dave Shreiner, et al.** - It does a good job covering the basics and providing clear reference of the API."
+    url: http://www.amazon.com/dp/0321773039
+  - title: OpenGL Shading Language
+    description: "by **Randi J. Rost, et al.** - Very clear and well written book about Shading Language. Also, it provides several explanations of writing shaders."
+    url: http://www.amazon.com/dp/0321637631
+  - title: OpenGL SuperBible
+    description: "by **Richard S. Wright, et al.** - It covers the basic concepts of computer graphics and provides clear examples using OpenGL. Definitely, it is a must for beginners."
+    url: http://www.amazon.com/dp/0321712617
+  - title: Real-Time Rendering
+    description: "by **Tomas Akenine-Moller, Eric Haines and Naty Hoffman** - It does a good job at explaining concepts for game engine, basis for game client programming as well as the necessary knowledge for understanding DirectX and OpenGL."
+    url: http://www.amazon.com/dp/1568814240
+- title: Debug
+  description: Debugging and profiling libraries
+  links:
+  - title: apitrace
+    description: Tools for tracing OpenGL, Direct3D, and other graphics APIs.
+    url: http://apitrace.github.io
+  - title: CodeXL
+    description: AMD's tool suite that includes debugger, profiler and frame/shader analysis.
+    url: https://github.com/GPUOpen-Tools/CodeXL
+  - title: GL-SL Debugger
+    description: Tool for debugging OpenGL programs.
+    url: http://glsl-debugger.github.io
+  - title: GLIntercept
+    description: OpenGL function call interceptor for Windows.
+    url: https://github.com/dtrebilco/glintercept
+  - title: Intel-GPA
+    description: Intel's OpenGL Graphics Performance Analyzer.
+    url: https://software.intel.com/en-us/gpa
+  - title: NVIDIA® Nsight™
+    description: Development platform for graphics applications.
+    url: https://developer.nvidia.com/nvidia-nsight-visual-studio-edition
+  - title: RenderDoc
+    description: RenderDoc is a stand-alone graphics debugging tool.
+    url: https://github.com/baldurk/renderdoc
+  - title: tracy
+    description: A real time remote telemetry frame profiler for games and other applications.
+    url: https://github.com/wolfpld/tracy
+  - title: vogl
+    description: OpenGL capture and playback debugger developed by Valve.
+    url: https://github.com/ValveSoftware/vogl
+- title: GLSL Editors
+  description: Online GLSL Editors
+  links:
+  - title: GLSL Sandbox
+    description: Online live editor for fragment shaders.
+    url: http://glslsandbox.com
+  - title: GLSLbin
+    description: Fragment shader sandbox supporting [glslify](https://github.com/stackgl/glslify).
+    url: http://glslb.in
+  - title: SHDR Editor
+    description: Live GLSL shader editor, viewer and validator.
+    url: http://shdr.bkcore.com
+  - title: Shader Toy
+    description: Most popular live editor for fragment shaders.
+    url: https://www.shadertoy.com
+  - title: ShaderFrog
+    description: WebGL Shader Editor and Composer
+    url: http://shaderfrog.com/
+- title: Libraries
+  description: Useful libraries for OpenGL applications
+  links:
+  - title: assimp
+    description: Portable library to import 3D models in a uniform manner.
+    url: https://github.com/assimp/assimp
+  - title: Bullet
+    description: It provides state of the art collision detection, soft body and rigid body dynamics.
+    url: http://bulletphysics.org/wordpress
+  - title: fltk
+    description: C++ Toolkit to generate UI widgets portably. [LGPLv2](https://www.fltk.org/COPYING.php)
+    url: https://www.fltk.org/
+  - title: freeGLUT
+    description: Mature library that allows to create/manage windows containing OpenGL contexts.
+    url: http://freeglut.sourceforge.net
+  - title: GLFW
+    description: Modern library for creating/interact windows with OpenGL contexts.
+    url: http://www.glfw.org
+  - title: GLFM
+    description: Supplies an OpenGL ES context and input events for mobile devices and the web.
+    url: https://github.com/brackeen/glfm
+  - title: glm
+    description: Mathematics library for graphics software based on the GLSL specifications.
+    url: http://glm.g-truc.net/0.9.6/index.html
+  - title: Magnum
+    description: It is a 2D/3D graphics engine for modern OpenGL.
+    url: https://github.com/mosra/magnum
+  - title: MathFu
+    description: C++ math library developed primarily for games focused on simplicity and efficiency.
+    url: http://google.github.io/mathfu/
+  - title: Newton
+    description: It is a cross-platform life-like physics.
+    url: http://newtondynamics.com/forum/newton.php
+  - title: OGLplus
+    description: Collection of libraries which implement an object-oriented facade over OpenGL.
+    url: http://oglplus.org
+  - title: SDL
+    description: Designed to provide low level access to multimedia and graphics hardware.
+    url: http://www.libsdl.org
+  - title: SFML
+    description: Simple interface to ease the development of games and multimedia applications.
+    url: http://www.sfml-dev.org
+  - title: SOIL
+    description: Tiny C library used primarily for uploading textures into OpenGL. (see [SOIL2](https://bitbucket.org/SpartanJ/soil2))
+    url: http://www.lonesock.net/soil.html
+  - title: Pangolin
+    description: Lightweight portable rapid development library for managing OpenGL display / interaction and abstracting video input.
+    url: https://github.com/stevenlovegrove/Pangolin
+  - title: morphologica
+    description: OpenGL graphics engine for data visualization, especially of numerical simulations.
+    url: https://github.com/ABRG-Models/morphologica
+  - title: raylib
+    description: A simple and easy-to-use library to enjoy videogames programming.
+    url: https://github.com/raysan5/raylib
+- title: Profile Loaders
+  description: Profile loaders for OpenGL
+  links:
+  - title: gl3w
+    description: Simple OpenGL core profile loader.
+    url: https://github.com/skaslev/gl3w
+  - title: glad
+    description: Multi profile loader-generator based on the official specs.
+    url: https://github.com/Dav1dde/glad
+  - title: glbindify
+    description: Command line tool to generate C bindings for OpenGL, wgl, and glX.
+    url: https://github.com/nnesse/glbindify
+  - title: glbinding
+    description: Profile loader leveraging C++11 features to provide type safety.
+    url: https://github.com/cginternals/glbinding
+  - title: GLEW
+    description: Mature cross-platform library to load OpenGL extensions.
+    url: http://glew.sourceforge.net
+- title: References
+  description: OpenGL references
+  links:
+  - title: docs.GL
+    description: It is an alternative documentation for OpenGL.
+    url: http://docs.gl
+  - title: OpenGL API Tables
+    description: Quick reference of API's for several OpenGL and GLSL versions.
+    url: http://web.eecs.umich.edu/~sugih/courses/eecs487/common/notes/APITables.xml
+  - title: OpenGL Cheat Sheet
+    description: Quick reference card of OpenGL 4.3 commands and syntax.
+    url: https://www.khronos.org/files/opengl43-quick-reference-card.pdf
+  - title: OpenGL Docs
+    description: Official documentation website.
+    url: https://www.opengl.org/sdk/docs
+  - title: OpenGL Wiki
+    description: Official OpenGL wiki.
+    url: https://www.opengl.org/wiki/Main_Page
+- title: Talks
+  description: OpenGL related talks
+  links:
+  - title: Approaching Zero Driver Overhead in OpenGL
+    description: "[Slides](http://www.slideshare.net/CassEveritt/approaching-zero-driver-overhead) - [AMA Reddit](https://www.reddit.com/r/gamedev/comments/21mbo8/we_are_the_authors_of_approaching_zero_driver) by **Cass Everitt, Tim Foley, John McDonald, Graham Sellers** [1:15:54]"
+    url: http://gdcvault.com/play/1020791/
+  - title: How Modern OpenGL Can Radically Reduce Driver Overhead
+    description: by **Cass Everitt, John McDonald** [51:13]
+    url: https://www.youtube.com/watch?v=-bCeNzgiJ8I
+  - title: Moving Your Games to OpenGL
+    description: by **Rich Geldreich, Dan Ginsburg, Peter Lohrmann, Jason Mitchell** [54:45]
+    url: https://www.youtube.com/watch?v=45O7WTc6k2Y
+- title: Videos
+  description: OpenGL video tutorials
+  links:
+  - title: Jamie King
+    description: Comprehensive tutorials about modern OpenGL and Qt.
+    url: https://www.youtube.com/playlist?list=PLRwVmtr-pp06qT6ckboaOhnm9FxmzHpbY
+  - title: MakingGamesWithBen
+    description: Video tutorials (step-by-step) about OpenGL and game development.
+    url: https://www.youtube.com/playlist?list=PLSPw4ASQYyymu3PfG9gxywSPghnSMiOAW
+  - title: SIGGRAPH
+    description: Popular conference about computer graphics.
+    url: https://www.youtube.com/user/ACMSIGGRAPH/playlists
+  - title: TheChernoProject
+    description: Introduction to OpenGL in C++
+    url: https://www.youtube.com/playlist?list=PLlrATfBNZ98foTJPJ_Ev03o2oq3-GGOS2
+  - title: thebennybox
+    description: Videos tutorials about OpenGL and game development.
+    url: https://www.youtube.com/user/thebennybox/playlists
+  - title: ThinMatrix
+    description: Video tutorials about OpenGL and game development using Java.
+    url: https://www.youtube.com/user/ThinMatrix/playlists
+  - title: sentdex
+    description: Videos tutorials about OpenGL (immediate mode) using Python.
+    url: https://www.youtube.com/playlist?list=PLQVvvaa0QuDdfGpqjkEJSeWKGCP31__wD
+  - title: Sonar Systems
+    description: Learn about the new and modern OpenGL 3.0+.
+    url: https://www.youtube.com/playlist?list=PLRtjMdoYXLf6zUMDJVRZYV-6g6n62vet8
+  - title: Introduction to OpenGL
+    description: Video tutorials about OpenGL in C++ by Mike Shah.
+    url: https://www.youtube.com/playlist?list=PLvv0ScY6vfd9zlZkIIqGDeG5TUWswkMox
+- title: Websites
+  description: OpenGL tutorial websites
+  links:
+  - title: 3D Game Shaders For Beginners
+    description: by **David Lettier**
+    url: https://github.com/lettier/3d-game-shaders-for-beginners
+  - title: Learn OpenGL
+    description: by **Joey de Vries**
+    url: https://learnopengl.com
+  - title: Learning Modern 3D Graphics Programming
+    description: by **Jason L. McKesson**
+    url: https://bitbucket.org/alfonse/gltut/wiki/Home
+  - title: Light House 3D
+    description: by **Light House 3D**
+    url: http://www.lighthouse3d.com/tutorials/glsl-core-tutorial
+  - title: Modern OpenGL
+    description: by **Tom Dalling**
+    url: http://www.tomdalling.com/blog/category/modern-opengl
+  - title: OpenGL Examples
+    description: by **Norbert Nopper**
+    url: https://github.com/McNopper/OpenGL
+  - title: OpenGL Step by Step
+    description: by **Etay Meiri**
+    url: http://ogldev.atspace.co.uk
+  - title: OpenGL Tutorial
+    description: by **Alexander Overvoorde**
+    url: https://open.gl
+  - title: OpenGL Tutorial
+    description: by **Anton Gerdelan**
+    url: http://antongerdelan.net/opengl/index.html
+  - title: OpenGL Tutorial
+    description: by **Bonder Wu**
+    url: http://www.opengl-tutorial.org
+  - title: OpenGL Tutorial
+    description: by **Song Ho Ahn**
+    url: http://www.songho.ca/opengl
+- title: Related lists
+  description: Similar awesome lists
+  links:
+  - title: awesome
+    description: A curated list of awesome lists.
+    url: https://github.com/sindresorhus/awesome
+  - title: awesome-computer-vision
+    description: A curated list of awesome computer vision resources.
+    url: https://github.com/jbhuang0604/awesome-computer-vision
+  - title: awesome-webgl
+    description: A curated list of awesome WebGL libraries, resources and much more.
+    url: https://github.com/sjfricke/awesome-webgl
+  - title: awesome-vulkan
+    description: A curated list of awesome Vulkan projects and ecosystem.
+    url: https://github.com/vinjn/awesome-vulkan
+  - title: gamedev
+    description: A awesome list about game development.
+    url: https://github.com/ellisonleao/magictools
+  - title: graphics-resources
+    description: A list of graphic programming resources.
+    url: https://github.com/mattdesl/graphics-resources

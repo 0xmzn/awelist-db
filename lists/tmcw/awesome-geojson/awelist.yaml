@@ -1,0 +1,391 @@
+- title: operations
+  links:
+  - title: CoGran
+    description: Resample statistics from one set of GeoJSON polygons to another
+    url: https://github.com/berlinermorgenpost/cogran
+  - title: geo_assigner
+    description: Copy a property to all intersecting features
+    url: https://github.com/stadt-karlsruhe/geo_assigner
+  - title: geojson-coords
+    description: Extract coordinates from GeoJSON
+    url: https://github.com/mapbox/geojson-coords
+  - title: geojson-extent
+    description: compute the bounding box of geojson features
+    url: https://www.npmjs.com/package/geojson-extent
+  - title: geojson-flatten
+    description: flatten multi geometries into normal geometries
+    url: https://github.com/tmcw/geojson-flatten
+  - title: geojson-multiply
+    description: merge normal geojson features into one multi geometry type feature
+    url: https://github.com/haoliangyu/geojson-multiply
+  - title: geojson-js-utils
+    description: JavaScript helper functions for manipulating GeoJSON
+    url: https://github.com/maxogden/geojson-js-utils
+  - title: geojson-merge
+    description: Merge multiple GeoJSON files into one FeatureCollection.
+    url: https://github.com/mapbox/geojson-merge
+  - title: geojson-normalize
+    description: normalize any geojson object into a geojson featurecollection
+    url: https://github.com/mapbox/geojson-normalize
+  - title: geojson-pick
+    description: remove all but specified properties from features in a geojson featurecollection
+    url: https://www.npmjs.com/package/geojson-pick
+  - title: geojson-random
+    description: generate random geojson points, lines, and polygons
+    url: https://github.com/tmcw/geojson-random
+  - title: geojson-rewind
+    description: enforce ring winding order
+    url: https://github.com/mapbox/geojson-rewind
+  - title: rfc7946-to-d3
+    description: "Converts polygon winding order between rfc7946 and [d3 compatible](https://github.com/d3/d3-geo#d3-geo) conventions."
+    url: https://github.com/tyrasd/rfc7946-to-d3
+  - title: geojson-summary
+    description: get a plain-english summary of what's in a geojson file
+    url: https://github.com/mapbox/geojson-summary
+  - title: point-grouper
+    description: group geojson points into containing polygons
+    url: https://github.com/substack/point-grouper
+  - title: geojson-join
+    description: join geojson against json, dbf, and csv files
+    url: https://github.com/tmcw/geojson-join
+  - title: simplify-geojson
+    description: apply the ramer-douglas-peucker line simplification to geojson features or feature collections in JS or on the CLI
+    url: https://github.com/maxogden/simplify-geojson
+  - title: turf
+    description: collection of functions for spatial operations and analysi
+    url: https://github.com/Turfjs/turf
+  - title: turf_dart
+    description: a turf.js port for Dart and Flutter
+    url: https://github.com/dartclub/turf_dart
+  - title: de9im
+    description: collection of fast functions for spatial javascript operations
+    url: https://github.com/dpmcmlxxvi/de9im
+  - title: winnow
+    description: run sql queries against geojson with javascript
+    url: https://github.com/dmfenton/winnow
+  - title: geojson-id-streaming
+    description: Add a unique id to each Feature
+    url: https://github.com/andrewharvey/geojson-id-streaming
+  - title: geojson-mesh
+    description: extract shared borders of Polygons in a GeoJSON
+    url: https://github.com/andrewharvey/geojson-mesh
+  - title: geojson-polygon-labels
+    description: generate point labels from GeoJSON polygons
+    url: https://github.com/andrewharvey/geojson-polygon-labels
+  - title: geojsontools
+    description: Python tools for manipulating GeoJSON files
+    url: https://github.com/micolous/geojsontools
+  - title: geojson-indoor-tools
+    description: "Python tools for editing indoor GeoJSON features: adding room heights, building walls and creating doors"
+    url: https://github.com/armanjr/geojson-indoor-tools
+  - title: geojson-shave
+    description: a Python command-line tool for reducing the size of GeoJSON files.
+    url: https://github.com/ben-n93/geojson-shave
+- title: editors & viewers
+  links:
+  - title: play.placemark.io
+    description: web-based editor, supports many filetype imports & exports, operations
+    url: https://play.placemark.io/
+  - title: geojson.io
+    description: web-based editor, supports many filetype imports & exports, operations, sharing via GitHub
+    url: http://geojson.io/
+  - title: umap
+    description: web-based editor, supports sharing on-site
+    url: http://umap.openstreetmap.fr/en/
+  - title: geojson formatter
+    description: Validate & Analyze Geographic Data Online
+    url: https://formatjsononline.com/geojson-formatter
+  - title: geojson.tools
+    description: web-based editor from HERE XYZ
+    url: http://geojson.tools/
+  - title: mapstarter
+    description: helps generate svg, images, and code from GeoJSON
+    url: http://mapstarter.com/
+  - title: gjv
+    description: electron app enables viewing GeoJSON locally and hack on it with turf; works offline
+    url: https://github.com/anandthakker/gjv
+  - title: GeoJSON editor
+    description: a modified version of Google's simple geojson editor
+    url: https://tomscholz.github.io/geojson-editor/
+  - title: geojson2image
+    description: library for generating images from GeoJSON
+    url: https://github.com/brycejohnston/geojson2image
+  - title: dropchop
+    description: browser-based GIS based on Turf.js
+    url: http://dropchop.io/
+  - title: Web GIS
+    description: tools to view, inspect, and manipulate geospatial data
+    url: https://drewweth.github.io/geodebugger
+  - title: img2geojson
+    description: digitize images by overlaying on a web map and drawing
+    url: https://caseymm.github.io/img2geojson/
+  - title: point_ed
+    description: click on map to add points, download those as GeoJSON file
+    url: https://zverik.github.io/point_ed/
+  - title: geojson.io-for-vscode
+    description: create, edit, and preview GeoJSON data in VSCode, just like [geojson.io](http://geojson.io/)
+    url: https://marketplace.visualstudio.com/items?itemName=swallow.geojson-io-for-vscode
+  - title: Vector Tile Lab
+    description: An interactive sandbox to tune vector tiles
+    url: https://github.com/spider-hand/vector-tile-lab
+  - title: MapDraw
+    description: web-based editor, imports & exports GeoJSON, GPX & KML, routing & elevation profiles, sharing via URL
+    url: https://www.mapdraw.net/
+  - title: Mapforge
+    description: web-based editor, imports & exports GeoJSON, GPX & KML, real-time sharing
+    url: https://mapforge.org
+  - title: GeoJSON Viewer & Validator
+    description: web-based viewer, checks the declared bbox against the data, ring winding, coordinate ranges and swapped lat/lng, runs entirely in the browser
+    url: https://9revolution9.com/tools/geo/geojson-viewer
+- title: validation
+  links:
+  - title: geojsonhint
+    description: find errors in your geojson files
+    url: https://github.com/mapbox/geojsonhint
+  - title: check-geojson
+    description: alternative to geojsonhint
+    url: https://github.com/placemark/check-geojson
+  - title: geojson-validation
+    description: many validation functions, plus simple gjv command line tool
+    url: https://www.npmjs.com/package/geojson-validation
+  - title: gjf
+    description: A tool to fix invalid GeoJSON objects
+    url: https://github.com/yazeed44/gjf
+  - title: Jest-GeoJSON
+    description: an extended set of matcher functions for the Jest Javascript unit testing framework tailored to evaluating GeoJSON data
+    url: https://github.com/M-Scott-Lassiter/jest-geojson
+  - title: antimeridian
+    description: Fix GeoJSON polygons that cross the antimeridian (Python package)
+    url: https://github.com/gadomski/antimeridian
+  - title: geojson-pydantic
+    description: "[Pydantic](https://docs.pydantic.dev/latest/) models for GeoJSON"
+    url: https://github.com/developmentseed/geojson-pydantic
+  - title: eudr-geojson-fixtures
+    description: "test fixtures for EUDR geolocation data: valid plot examples plus common failure modes like axis swaps and self-intersecting rings"
+    url: https://github.com/vancebw/eudr-geojson-fixtures
+- title: services
+  links:
+  - title: geojsonio-cli
+    description: send geojson features to geojson.io from your command line
+    url: https://github.com/mapbox/geojsonio-cli
+  - title: geojsonio-extension
+    description: chrome extension for editing github files in geojson.io
+    url: https://github.com/mapbox/geojsonio-extension
+  - title: geojsonlint
+    description: REST interface for GeoJSON validation
+    url: http://geojsonlint.com/
+  - title: mapshaper
+    description: Simple interface for simplification and conversion of GeoJSON and TopoJSON
+    url: http://mapshaper.org/
+  - title: koop
+    description: Server with plugins that recast Esri, GitHub, Socrata and other services as GeoJSON endpoints
+    url: https://koopjs.github.io
+  - title: featureserver
+    description: An open source Esri-Style Feature Server
+    url: https://github.com/featureserver/featureserver
+  - title: geojson minify
+    description: Minifier (compressor) to reduce file sizes
+    url: https://open-innovations.github.io/geojson-minify/
+  - title: Stopwatch Transit
+    description: Open public transit timetables, stop lookups, and GeoJSON route shapes across 120+ transit networks
+    url: https://transit.shivrajsinh.in
+- title: conversion
+  links:
+  - title: csv2geojson
+    description: convert CSV to geojson
+    url: https://github.com/mapbox/csv2geojson
+  - title: geojson2dsv
+    description: convert geojson to CSV and TSV
+    url: https://github.com/tmcw/geojson2dsv
+  - title: geojson-mapnikify
+    description: Transform GeoJSON objects into Mapnik XML stylesheets with embedded GeoJSON data and simplestyle-spec-derived styles.
+    url: https://github.com/mapbox/geojson-mapnikify
+  - title: geojson-vt
+    description: Slice GeoJSON into vector tiles on the fly in the browser
+    url: https://github.com/mapbox/geojson-vt
+  - title: vt-geojson
+    description: Extract GeoJSON from Mapbox vector tiles
+    url: https://github.com/developmentseed/vt-geojson
+  - title: geojson2rtree
+    description: generate a static rtree (using terraformer) from a set of geojson features
+    url: https://github.com/maxogden/geojson2rtree
+  - title: ogr2ogr
+    description: convert anything to anything
+    url: http://www.gdal.org/ogr2ogr.html
+  - title: fiona
+    description: nice python interface on top of ogr
+    url: https://github.com/toblerity/fiona
+  - title: shp2json
+    description: convert shapefile zip archives to streaming GeoJSON
+    url: https://github.com/substack/shp2json
+  - title: togeojson
+    description: convert GPX & KML to geojson
+    url: https://github.com/tmcw/togeojson
+  - title: tokml
+    description: convert GeoJSON to KML
+    url: https://github.com/mapbox/tokml
+  - title: topojson
+    description: convert GeoJSON to & from TopoJSON, join data from CSV
+    url: https://github.com/topojson/topojson
+  - title: wellknown
+    description: convert WKT to GeoJSON
+    url: https://github.com/mapbox/wellknown
+  - title: betterknown
+    description: convert WKT to GeoJSON (successor to wellknown)
+    url: https://github.com/placemark/betterknown
+  - title: esri2open
+    description: converts proprietary Esri formats to GeoJSON
+    url: https://github.com/project-open-data/esri2open
+  - title: gtfs2geojson
+    description: convert GTFS transit data to GeoJSON
+    url: https://github.com/tmcw/gtfs2geojson
+  - title: geoxform
+    description: convert any size stream of geojson into a streaming CSV, Shapefile or KML, etc.
+    url: https://github.com/koopjs/geoxform
+  - title: supercluster
+    description: A fast GeoJSON clustering library for browsers and Node.
+    url: https://github.com/mapbox/supercluster
+  - title: geojson2svg
+    description: Converts GeoJSON to SVG string given SVG view port size and maps extent.
+    url: https://github.com/gagan-bansal/geojson2svg
+  - title: geojson-svgify
+    description: Convert GeoJSON geometry paths to SVG polyline elements.
+    url: https://github.com/juliuste/geojson-svgify
+  - title: geojson-to-svg-cli
+    description: Command line tool to convert GeoJSON to SVG.
+    url: https://github.com/derhuerst/geojson-to-svg-cli
+  - title: svg-to-geojson
+    description: Drag and drop SVG on the map and it returns GeoJSON back to you.
+    url: https://github.com/mapbox/svg-to-geojson
+  - title: geojson2ndjson
+    description: convert GeoJSON to/from newline-delimited GeoJSON
+    url: https://www.npmjs.com/package/geojson2ndjson
+  - title: geobuf
+    description: convert GeoJSON to/from GeoBuf
+    url: https://www.npmjs.com/package/geobuf/v/0.2.1
+  - title: osmtogeojson
+    description: convert OpenStreetMap data to GeoJSON
+    url: https://github.com/tyrasd/osmtogeojson
+  - title: osm2geojson
+    description: converts OSM XML to GeoJSON
+    url: https://github.com/rclark/osm2geojson
+  - title: osm2geojson
+    description: (Python) converts OSM XML and Overpass XML/JSON to GeoJSON
+    url: https://github.com/aspectumapp/osm2geojson
+  - title: minjur
+    description: converts OpenStreetMap data to GeoJSON faster than anything else
+    url: https://github.com/mapbox/minjur
+  - title: geojsontoosm
+    description: convert GeoJSON to OSM XML
+    url: https://github.com/tyrasd/geojsontoosm
+  - title: geojson2osm
+    description: convert GeoJSON to OSM XML
+    url: https://github.com/Rub21/geojson2osm
+  - title: osm-and-geojson
+    description: convert GeoJSON to OSM XML and OSM XML to GeoJSON
+    url: https://github.com/aaronlidman/osm-and-geojson
+  - title: geojson2osm-es6
+    description: convert GeoJSON to OSM XML
+    url: https://github.com/DenisCarriere/geojson2osm-es6/
+  - title: query-overpass
+    description: CLI to make Overpass query and transform result to GeoJSON. Based on [osmtogeojson](https://github.com/tyrasd/osmtogeojson)
+    url: https://github.com/perliedman/query-overpass
+  - title: topojson for Python
+    description: Topojson is a library that is capable of creating a topojson encoded format of merely any spatial object in Python.
+    url: https://github.com/mattijn/topojson
+  - title: geomet
+    description: Pure Python conversion library for common geospatial data formats
+    url: https://github.com/geomet/geomet
+- title: data
+  links:
+  - title: natural earth
+    description: country, province, and geographical data
+    url: http://www.naturalearthdata.com/
+  - title: geojson.xyz
+    description: natural earth data in web-friendly sizes with hotlinking
+    url: http://geojson.xyz/
+  - title: world-atlas
+    description: customizable simplified versions of natural earth data
+    url: https://github.com/topojson/world-atlas
+  - title: geo-maps
+    description: High Quality GeoJSON maps programmatically generated.
+    url: https://github.com/simonepri/geo-maps
+  - title: openflights-geojson
+    description: "[openflights](http://openflights.org/) airports & airplane routes"
+    url: https://github.com/tmcw/openflights-geojson
+  - title: us-atlas
+    description: geojson & topojson for United States features
+    url: https://github.com/topojson/us-atlas
+  - title: metro-extracts
+    description: regional OpenStreetMap data as GeoJSON
+    url: https://mapzen.com/data/metro-extracts/
+  - title: whereonearth-airport
+    description: outlines of every airport
+    url: https://github.com/straup/whereonearth-airport
+  - title: whereonearth-building
+    description: building outlines
+    url: https://github.com/straup/whereonearth-building/
+  - title: whereonearth repos
+    description: other features output from GeoPlanet by Aaron Straup Cope
+    url: https://github.com/search?q=user%3Astraup+whereonearth
+  - title: tgn-geojson
+    description: The Getty Thesaurus of Geographic Names (TGN) As GeoJSON.
+    url: https://github.com/straup/tgn-geojson
+  - title: strava-to-geojsonio
+    description: export runs & rides from Strava to GeoJSON
+    url: https://github.com/taketime/strava-to-geojsonio
+  - title: strava-geojson
+    description: export _all_ strava data to geojson, in node & [on the web](http://www.macwright.org/strava-geojson/)
+    url: https://github.com/tmcw/strava-geojson
+  - title: gimme OSM
+    description: Fetch geojson file by openstreetmap id
+    url: http://ustroetz.github.io/gimmeOSM/
+  - title: country-levels
+    description: Full planet GeoJSON extracts, based on ISO and FIPS codes.
+    url: https://github.com/hyperknot/country-levels-export
+  - title: historical-basemaps
+    description: Collection of georeferenced boundaries of world countries and cultural regions for use in mapping historical data on the world scale.
+    url: https://github.com/aourednik/historical-basemaps
+  - title: 99boundaries
+    description: Generate any maritime & land boundary in GeoJSON and other file formats or [download directly from the web](https://99boundaries.com)
+    url: https://github.com/TimMcCauley/nintynine-boundaries
+  - title: france-geojson
+    description: Outlines of regions, departments, arrondissements, cantons and communes of France (mainland and overseas departments) in GeoJSON format
+    url: https://github.com/gregoiredavid/france-geojson
+  - title: zg3d
+    description: 3D models of existing buildings in the City of Zagreb, Croatia in GeoJSON (CSV and Excel also available).
+    url: https://data.zagreb.hr/dataset/zg3d-2022-3d-model-gz
+- title: serialization
+  links:
+  - title: python-geojson
+    description: serialize geojson to/from python datatypes
+    url: https://github.com/frewsxcv/python-geojson
+  - title: rgeo-geojson
+    description: serialize geojson to/from ruby RGeo datatypes
+    url: https://github.com/rgeo/rgeo-geojson
+  - title: rust-geojson
+    description: serialize geojson to/from rust datatypes
+    url: https://github.com/georust/rust-geojson
+  - title: geojson-jackson
+    description: serialize GeoJSON to and from Java datatypes (based on [Jackson](http://wiki.fasterxml.com/JacksonHome))
+    url: https://github.com/opendatalab-de/geojson-jackson
+  - title: mapbox-java
+    description: serialize GeoJSON to and from Java datatypes (based on [Gson](https://github.com/google/gson))
+    url: https://github.com/mapbox/mapbox-java
+  - title: geojson-serializer
+    description: serialize Java with annotations as GeoJSON
+    url: https://github.com/ancore/geojson-serializer
+- title: resources
+  links:
+  - title: RFC 7946 – The GeoJSON Format
+    description: the current GeoJSON standard by IETF
+    url: https://tools.ietf.org/html/rfc7946
+  - title: GeoJSON.org
+    description: the first specification, defining all the rules for GeoJSON structures
+    url: http://geojson.org/
+  - title: More than you ever wanted to know about GeoJSON
+    description: a review of the concepts behind the specification in a more narrative format.
+    url: http://www.macwright.org/2015/03/23/geojson-second-bite.html
+  - title: geojson-invalid-geometry
+    description: List of GeoJSON invalid geometry issues with example files.
+    url: https://github.com/chrieke/geojson-invalid-geometry

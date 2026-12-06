@@ -1,0 +1,542 @@
+- title: Utilities
+  links:
+  - title: Nigiri
+    description: CLI to quickly fire up a a Bitcoin regtest box along with Electrs and Esplora. Includes faucet and push commands.
+    url: https://github.com/vulpemventures/nigiri/
+  - title: hal
+    description: Bitcoin CLI swiss-army-knife (based on rust-bitcoin).
+    url: https://github.com/stevenroose/hal
+  - title: BitKey
+    description: Live USB for airgapped transactions and Bitcoin swiss army knife.
+    url: https://bitkey.io
+  - title: PaperVault
+    description: Offline paper-based secret storage using AES-256-GCM and Shamir's Secret Sharing. Create printable encrypted backups of seed phrases with threshold key splitting.
+    url: https://github.com/boazeb/papervault
+  - title: Pycoin
+    description: Python-based Bitcoin and alt-coin utility library.
+    url: https://github.com/richardkiss/pycoin
+  - title: bx
+    description: Bitcoin Command Line Tool.
+    url: https://github.com/libbitcoin/libbitcoin-explorer
+  - title: txwatcher
+    description: A little Python utility that lets you monitor Bitcoin addresses through Blockchain Websocket API and perform custom callbacks.
+    url: https://github.com/tsileo/txwatcher
+  - title: hellobitcoin
+    description: A collection of simple programs which can generate bitcoin wallets, create and sign transactions, and send transactions over the bitcoin network.
+    url: https://github.com/prettymuchbryce/hellobitcoin
+  - title: Mining visualization
+    description: ""
+    url: https://yogh.io/landing/
+  - title: HD Wallet Scanner
+    description: Find all used addresses in your Bitcoin HD wallets bypassing gap limits.
+    url: https://github.com/alexk111/HD-Wallet-Scanner
+  - title: "`<qr-code>`"
+    description: A no-framework, no-dependencies, customizable, animate-able, SVG-based `<qr-code>` web component.
+    url: https://github.com/bitjson/qr-code
+  - title: Bitcoin Serverless Donations
+    description: Self-custodial serverless donation widget with address rotation derived from an XPUB.
+    url: https://github.com/tombennet/bitcoin-serverless-donations
+  - title: BTC Tooling
+    description: Bitcoin dashboard with real-time price data, a chart, orderbook, market summary, Twitter/X insights, and halving countdown data. [Live Demo](https://www.btctooling.com/)
+    url: https://github.com/douvy/btc-tooling
+  - title: Chartscout
+    description: Real-time BTC chart pattern detection and trading alerts across multiple exchanges.
+    url: https://chartscout.io
+  - title: Bitcoin Bottom Score
+    description: Real-time Bitcoin cycle bottom probability tracker. Aggregates 25 on-chain and macro signals (MVRV Z-Score, Puell Multiple, Hash Ribbon, ETF flows) into a daily P(bottom) score. Free, updated twice daily.
+    url: https://bitcoinbottom.app
+  - title: BTC Airgap Bridge
+    description: 100% client-side tool for broadcasting signed Bitcoin transactions from air-gapped wallets.
+    url: https://github.com/paranoid-qrypto/btc-airgap-bridge
+  - title: SuperScalar MCP
+    description: MCP server for SuperScalar Bitcoin Lightning channel factories — onboard N users in one shared UTXO, no soft fork required.
+    url: https://github.com/8144225309/superscalar-mcp
+  - title: Lightning Memory
+    description: Open-source memory layer for AI agents in the Bitcoin/Lightning economy. L402 payment gateway, vendor reputation, spending anomaly detection.
+    url: https://github.com/singularityjason/lightning-memory
+  - title: CryptoCalk
+    description: "Bitcoin profitability and on-chain calculators: ASIC/GPU mining ROI, hash rate converter, halving countdown, Mayer Multiple, Stock-to-Flow (S2F), Rainbow chart, profit/loss, DCA simulator, tax estimator, liquidation price. Client-side, no signup, available in 6 languages."
+    url: https://cryptocalk.com
+  - title: Freedom Clock
+    description: Bitcoin-aware FIRE calculator with sell, borrow, and borrow-then-sell spend models. Converts savings and BTC holdings into years of financial freedom. Fully local, no account, MIT. Also an open-source e-ink desk device (~$30).
+    url: https://freedomclock.io
+  - title: dont-trust-verify
+    description: "Bitcoin-only client-side tools and self-custody education: 22 calculators, validators and decoders (BIP-39 validator, tx-stuck checker, fee estimator, wallet installer SHA-256 verifier, self-custody score quiz), plus primary-sourced guides and hardware wallet reviews. No signup, no tracking, EN + TH."
+    url: https://dont-trust-verify.com
+  - title: BackPoW
+    description: Solo block odds, cost of production and break-even electricity per rig, from live difficulty.
+    url: https://backpow.com/Bitcoin
+  - title: btc-toolkit
+    description: "Zero-dependency Python CLI to read and verify Bitcoin from the terminal: OP_RETURN messages and inscriptions, raw transaction decoding, offline address validation, and Merkle-proof verification against the block's proof of work. Install with pip, pipx, uv or Homebrew."
+    url: https://github.com/devdavidejesus/btc-toolkit
+  - title: Kandle
+    description: Open-source browser charting app for Bitcoin and other crypto, stocks and forex, with live exchange data, indicators, drawing tools, alerts, bar replay and scripted strategy backtests.
+    url: https://github.com/Kernel-Hunter/kandle
+  - title: Iris
+    description: "Bitcoin address investigation: who funded an address, its counterparties and where the coins went, including through Wasabi, Whirlpool and JoinMarket CoinJoins, with a cited source for each label."
+    url: https://iriscan.app/
+- title: Blockchain API and Web services
+  links:
+  - title: 3xpl.com
+    description: Fastest ad-free universal block explorer.
+    url: https://3xpl.com/
+  - title: Bitquery.io
+    description: Bitquery provides blockchain data, offering real-time streaming APIs for 40+ chains, NFT APIs, and a money flow investigation tool.
+    url: https://bitquery.io/
+  - title: block.io
+    description: ""
+    url: https://block.io
+  - title: blockchair.com
+    description: Universal blockchain explorer and search engine.
+    url: https://blockchair.com/
+  - title: BlockCypher
+    description: ""
+    url: https://www.blockcypher.com
+  - title: Esplora
+    description: Self-hosted blockchain explorer.
+    url: https://github.com/Blockstream/esplora
+  - title: Insight
+    description: ""
+    url: https://github.com/bitpay/insight
+  - title: Chain.com
+    description: ""
+    url: https://chain.com
+  - title: Coinbase Wallet
+    description: ""
+    url: https://wallet.coinbase.com/
+  - title: Chainradar API
+    description: Blockchain Explorer API for Chainradar.
+    url: https://github.com/yasaricli/chainradar-api
+  - title: One-Time Address
+    description: A better way to share your Bitcoin address.
+    url: https://github.com/alexk111/One-Time-Address
+  - title: Cryptocurrency Alerting
+    description: Bitcoin wallet monitoring and blockchain alerts.
+    url: https://cryptocurrencyalerting.com/blockchain-alerts.html
+  - title: BTC Connect
+    description: Unified Bitcoin Layer-1 and Layer-2 wallet connection and account abstraction.
+    url: https://particlenetwork.readme.io/reference/introduction-to-btc-connect
+  - title: Tatum
+    description: The blockchain development platform to build Web3 application. The go-to blockchain data API for Web3 developers.
+    url: https://tatum.io/blockchain-api
+  - title: mempool.space
+    description: Open source and self hostable REST, WebSocket and Electrum RPC API
+    url: https://mempool.space/docs/api/rest
+  - title: Bitview
+    description: An open source Bitcoin Core data extractor and visualizer (aka FOSS Glassnode)
+    url: https://bitview.space/
+  - title: Maestro
+    description: A high-performance Bitcoin RPC and UTXO indexer API that powers applications with real-time blockchain data, mempool monitoring, and event notifications.
+    url: https://www.gomaestro.org/
+  - title: OnFinality
+    description: Bitcoin RPC endpoints and API access for dApps, wallets, analytics, and backend services.
+    url: https://onfinality.io/en/networks/bitcoin
+  - title: Luganodes RPC
+    description: Bitcoin Core JSON-RPC endpoints on dedicated bare-metal infrastructure with a free tier.
+    url: https://rpc.luganodes.com
+- title: Market Data API
+  links:
+  - title: CoinGapRadar
+    description: Real-time crypto premium tracker across 9 countries. Monitor kimchi premium and regional price gaps. Free, no signup.
+    url: https://coingapradar.com
+  - title: CoinMetrics.io
+    description: JSON REST API (free as well as paid) with access to market data. Also CSV data file download available.
+    url: https://docs.coinmetrics.io/
+  - title: CoinPaprika
+    description: Free crypto market data API. 12,000+ coins, 350+ exchanges, tickers, OHLCV, historical prices. No API key for free tier.
+    url: https://api.coinpaprika.com
+  - title: Messari.io
+    description: JSON REST API (free as well as paid) with access to market data, news, metrics, profile, etc.
+    url: https://messari.io/api
+  - title: PreReason
+    description: "Financial market context for AI agents across asset classes and regions, Bitcoin among them: briefings reasoned in advance, and the dated figures behind them, over MCP and REST."
+    url: https://www.prereason.com
+- title: Wallets API
+  links:
+  - title: BitGo
+    description: ""
+    url: https://developers.bitgo.com
+  - title: Coinbase
+    description: ""
+    url: https://developers.coinbase.com
+  - title: Blockchain.com
+    description: ""
+    url: https://www.blockchain.com/api
+  - title: BIP32
+    description: ""
+    url: http://bip32.org
+- title: Open Source Wallets
+  links:
+  - title: Blue Wallet
+    description: ""
+    url: https://bluewallet.io/
+  - title: CoPay by BitPay
+    description: ""
+    url: https://copay.io/
+  - title: Coinb.in
+    description: ""
+    url: https://coinb.in
+  - title: Coin Wallet
+    description: ""
+    url: https://coin.space/
+  - title: Electrum
+    description: ""
+    url: https://electrum.org/
+  - title: Green
+    description: ""
+    url: https://blockstream.com/green/
+  - title: Sparrow
+    description: ""
+    url: https://sparrowwallet.com/
+  - title: Wasabi Wallet
+    description: ""
+    url: https://wasabiwallet.io/
+- title: Privacy projects
+  links:
+  - title: Joinmarket
+    description: Decentralized CoinJoin implementation
+    url: https://github.com/JoinMarket-Org/joinmarket-clientserver
+  - title: Jam
+    description: User friendly frontend for Joinmarket
+    url: https://jamapp.org/
+- title: Blockchain Explorers
+  links:
+  - title: 3xpl.com
+    description: Fastest ad-free universal block explorer.
+    url: https://3xpl.com/bitcoin
+  - title: SoChain
+    description: Block explorer and API for Bitcoin, Litecoin, Dogecoin and Zcash.
+    url: https://sochain.com/btc
+  - title: Blockchain.com
+    description: ""
+    url: https://blockchain.com
+  - title: Blockchair.com
+    description: Universal blockchain explorer and search engine.
+    url: https://blockchair.com/bitcoin
+  - title: Blockstream.info
+    description: Blockchain explorer with API (mainnet, testnet and Liquid).
+    url: https://blockstream.info
+  - title: Bitcoin Transaction Explorer
+    description: ""
+    url: https://github.com/JornC/bitcoin-transaction-explorer
+  - title: Blockexplorer.com
+    description: ""
+    url: https://blockexplorer.com
+  - title: Smartbit
+    description: ""
+    url: https://www.smartbit.com.au
+  - title: mempool.space
+    description: Open source, self hostable blockchain, mempool and lightning network explorer
+    url: https://mempool.space/
+- title: C Libraries
+  links:
+  - title: libsecp256k1
+    description: ""
+    url: https://github.com/bitcoin-core/secp256k1
+  - title: UltrafastSecp256k1
+    description: High-performance `secp256k1` engine with a stable C ABI, CPU, CUDA, OpenCL, embedded, and WebAssembly targets.
+    url: https://github.com/shrec/UltrafastSecp256k1
+- title: C++ Libraries
+  links:
+  - title: Libbitcoin
+    description: ""
+    url: https://libbitcoin.org/
+  - title: Libbitcoin
+    description: A set of cross platform C++ libraries for building bitcoin applications
+    url: https://libbitcoin.info/
+  - title: libwally-core
+    description: ""
+    url: https://github.com/ElementsProject/libwally-core
+- title: JavaScript Libraries
+  links:
+  - title: Awesome CryptoCoinJS
+    description: ""
+    url: https://github.com/cryptocoinjs/awesome-cryptocoinjs
+  - title: Bitcore Library
+    description: ""
+    url: https://github.com/bitpay/bitcore/tree/v8.0.0/packages/bitcore-lib
+  - title: Bitcoinjs-lib
+    description: ""
+    url: https://github.com/bitcoinjs/bitcoinjs-lib
+  - title: Cryptocoin
+    description: ""
+    url: "http://cryptocoinjs.com/#modules"
+  - title: BlockTrail SDK NodeJS
+    description: ""
+    url: https://github.com/blocktrail/blocktrail-sdk-nodejs
+  - title: bcoin
+    description: Javascript bitcoin library for node.js and browsers.
+    url: https://github.com/bcoin-org/bcoin
+  - title: Libauth
+    description: A lightweight, zero-dependency, JavaScript/TypeScript bitcoin library.
+    url: https://libauth.org/
+  - title: noble-curves
+    description: audited implementation of secp256k1 + schnorr in pure typescript
+    url: https://github.com/paulmillr/noble-curves
+  - title: noble-secp256k1
+    description: "alternative implementation of secp256k1: size is only 4KB gzipped; lots of comments, very valuable for learning how algorithms work"
+    url: https://github.com/paulmillr/noble-secp256k1
+  - title: scure-btc-signer
+    description: audited & minimal library for creating, signing & decoding Bitcoin transactions. With Schnorr, Taproot, UTXO & PSBT.
+    url: https://github.com/paulmillr/scure-btc-signer
+  - title: bitcoin-sdk-js
+    description: Bitcoin TypeScript/JavaScript Library for NodeJS, Browser and Mobile. Segwit & Taproot support.
+    url: https://github.com/ChrisCho-H/bitcoin-sdk-js
+  - title: toll-booth
+    description: HTTP 402 payment middleware for Node.js; gates any API behind Lightning, Cashu, or stablecoin payments with five backend options.
+    url: https://github.com/forgesworn/toll-booth
+- title: PHP Libraries
+  links:
+  - title: PHP-OP_RETURN
+    description: ""
+    url: https://github.com/coinspark/php-OP_RETURN
+  - title: BlockTrail PHP SDK
+    description: ""
+    url: https://github.com/blocktrail/blocktrail-sdk-php
+- title: Ruby Libraries
+  links:
+  - title: Bitcoin-ruby
+    description: ""
+    url: https://github.com/lian/bitcoin-ruby
+  - title: bitcoinrb
+    description: Ruby bitcoin library including script interpreter.
+    url: https://github.com/chaintope/bitcoinrb
+  - title: bech32rb
+    description: Bech32 and Bech32m encode/decode library.
+    url: https://github.com/azuchi/bech32rb
+  - title: bip-schnorrrb
+    description: Schnorr signature library for Bitcoin.
+    url: https://github.com/chaintope/bip-schnorrrb
+- title: Rust Libraries
+  links:
+  - title: Bitcoin Dev Kit (BDK)
+    description: With BDK, you can seamlessly build cross platform mobile wallets
+    url: https://bitcoindevkit.org/
+  - title: Rust Bitcoin
+    description: support for de/serialization, parsing and executing on data-structures and network messages.
+    url: https://github.com/rust-bitcoin/rust-bitcoin
+  - title: Lightning Dev Kit (LDK)
+    description: Complete Lightning implementation packaged as an SDK
+    url: https://lightningdevkit.org/
+  - title: Bithoven
+    description: A High-Level, Imperative Language for Bitcoin Smart Contracts, featuring an LR(1) parser with static analysis for compile-time safety.
+    url: https://github.com/ChrisCho-H/bithoven
+- title: Python Libraries
+  links:
+  - title: BlockTrail SDK Python
+    description: ""
+    url: https://github.com/blocktrail/blocktrail-sdk-python
+  - title: btctxstore
+    description: Simple library to store/retrieve information in bitcoin transactions using OP_RETURN.
+    url: https://github.com/F483/btctxstore
+  - title: pybitcointools
+    description: Python library for Bitcoin signatures and transactions from Vitalik Buterin. Project discontinued.
+    url: https://github.com/vbuterin/pybitcointools
+  - title: pycoin
+    description: Python library for Bitcoin keys, signatures, transactions. Includes full VM implementation and tools for manipulating keys (ku) and transactions (tx).
+    url: https://github.com/richardkiss/pycoin
+  - title: bitcoin_tools
+    description: Python library for building and analyzing transactions and scripts (both standard and custom). Comes along with a UTXO set analysis tool. Includes several examples and exhaustive documentation.
+    url: https://github.com/sr-gi/bitcoin_tools
+  - title: pybtc
+    description: Python BTC is an experimental project that aims to provide human-friendly interfaces for common BTC operations.
+    url: https://github.com/mohanson/pybtc
+- title: Java Libraries
+  links:
+  - title: BitcoinJ
+    description: ""
+    url: https://bitcoinj.github.io
+  - title: XChange
+    description: Library that provides a simple and consistent API for interacting with 50+ Bitcoin currency exchanges.
+    url: https://github.com/knowm/XChange
+  - title: Bitcoin Spring Boot Starter
+    description: Bitcoin integration for Spring Boot applications.
+    url: https://github.com/theborakompanioni/bitcoin-spring-boot-starter
+  - title: bech32
+    description: Bech32 and Bech32m encode/decode library.
+    url: https://github.com/NostrGameEngine/bech32
+- title: Scala libraries
+  links:
+  - title: Bitcoin-S
+    description: Scala/JVM toolkit for Bitcoin applications, includes Bitcoin data structures, transaction signing, strongly typed `bitcoind`/Eclair RPC clients, and more.
+    url: https://bitcoin-s.org
+- title: Swift libraries
+  links:
+  - title: secp256k1.swift
+    description: Swift package for secp256k1 applications, includes Elliptic Curve operations, Schnorr, ZKP and more for Bitcoin.
+    url: https://github.com/GigaBitcoin/secp256k1.swift
+- title: .Net Libraries
+  links:
+  - title: NBitcoin
+    description: Comprehensive Bitcoin library for the .NET framework.
+    url: https://github.com/MetacoSA/NBitcoin
+  - title: BitcoinLib
+    description: "The most complete, up-to-date, battle-tested .net Library and RPC Wrapper for Bitcoin and Altcoins in C#."
+    url: https://github.com/cryptean/bitcoinlib
+- title: Haskell Libraries
+  links:
+  - title: Haskoin-core
+    description: Haskoin Core is a library of Bitcoin and Bitcoin Cash functions written in Haskell.
+    url: https://github.com/haskoin/haskoin-core
+- title: Playgrounds
+  links:
+  - title: Script Playground
+    description: ""
+    url: https://www.crmarsh.com/script-playground/
+  - title: Bitcoin IDE
+    description: Bitcoin Script for dummies.
+    url: https://github.com/siminchen/bitcoinIDE
+  - title: Script Debugger
+    description: ""
+    url: https://github.com/kallewoof/btcdeb
+  - title: Bitcore Playground
+    description: ""
+    url: https://bitpay.github.io/bitcore-playground/app/
+  - title: Mnemonic Code generator
+    description: ""
+    url: https://iancoleman.io/bip39/
+  - title: blockchain-demo
+    description: A web-based demonstration of blockchain concepts.
+    url: https://github.com/anders94/blockchain-demo/
+  - title: Bitcoin Script Debugger
+    description: Visualize Bitcoin script execution for real transactions.
+    url: https://github.com/liuhongchao/bitcoin4s
+  - title: Bitauth IDE
+    description: An interactive development environment for Bitcoin contracts.
+    url: https://ide.bitauth.com/
+  - title: ChainQuery Bitcoin RPC
+    description: Run select bitcoin RPC API calls and read full RPC docs in your browser.
+    url: https://chainquery.com
+  - title: Bithoven IDE
+    description: Web IDE for Bithoven, A High-Level, Imperative Language for Bitcoin Smart Contracts.
+    url: https://bithoven-lang.github.io/bithoven/ide/
+  - title: Raw transaction decoder
+    description: "Paste a raw Bitcoin transaction (legacy, SegWit or Taproot) and see every byte named: scripts disassembled, addresses derived, witness and sequence fields explained. Runs in the browser, no server."
+    url: https://808bits.com/tools/raw-transaction-decoder/
+- title: Blockchain dump
+  links:
+  - title: BitcoinDatabaseGenerator
+    description: A high performance data transfer tool that can be used to copy data from Bitcoin Core blockchain files to a SQL Server database.
+    url: https://github.com/ladimolnar/BitcoinDatabaseGenerator
+  - title: Blockparser+SQL
+    description: Fast, quick and dirty bitcoin blockchain parser.
+    url: https://github.com/mcdee/blockparser
+  - title: BitcoinABE
+    description: "Abe: block browser for Bitcoin and similar currencies."
+    url: https://github.com/bitcoin-abe/bitcoin-abe
+  - title: Chaingraph
+    description: A multi-node blockchain indexer and GraphQL API.
+    url: https://github.com/bitauth/chaingraph/
+  - title: nodsig
+    description: "Turns your node's blocks into sealed local artifacts: chain questions become offline lookups, and every answer carries a fingerprint anyone can recompute. Python stdlib only."
+    url: https://github.com/amenano/nodsig
+- title: Full nodes
+  links:
+  - title: btcd
+    description: Go-based full node since 2013.
+    url: https://github.com/btcsuite/btcd/
+  - title: Bitcoin-ruby-node
+    description: bitcoin node based on bitcoin-ruby-blockchain.
+    url: https://github.com/mhanne/bitcoin-ruby-node
+  - title: Fullnode
+    description: Javascript implementation of bitcoin.
+    url: https://github.com/moneybutton/yours-bitcoin
+  - title: Bitcore Node
+    description: bitcoind linked to node.js by BitPay.
+    url: https://github.com/bitpay/bitcore-node
+  - title: Bitcore
+    description: Formerly just a Nodejs library, now a full node.
+    url: https://github.com/bitpay/bitcore
+  - title: Bitcoin Core
+    description: direct descendant of the original Bitcoin implementation in C++
+    url: https://bitcoincore.org/
+- title: Read
+  links:
+  - title: A Gentle Introduction to Bitcoin Core Development
+    description: ""
+    url: https://medium.com/bitcoin-tech-talk/a-gentle-introduction-to-bitcoin-core-development-fdc95eaee6b8
+  - title: Mastering Bitcoin
+    description: ""
+    url: https://github.com/bitcoinbook/bitcoinbook
+  - title: Grokking Bitcoin
+    description: An in-depth technical book with rich illustrations.
+    url: https://www.manning.com/books/grokking-bitcoin
+  - title: Bitcoin Book of BIPs
+    description: Deployed and complete [BIPs](https://github.com/bitcoin/bips), grouped by theme. PDF, ePUB, and web.
+    url: https://adamdecaf.github.io/bitcoin-bips-book/
+  - title: Bitcoin Stackexchange
+    description: ""
+    url: https://bitcoin.stackexchange.com
+  - title: Elliptic Curve Cryptography A Gentle Introduction
+    description: .
+    url: https://andrea.corbellini.name/2015/05/17/elliptic-curve-cryptography-a-gentle-introduction/
+  - title: Bitcoin Programming with BitcoinJS and Bitcoin Core CLI
+    description: .
+    url: https://github.com/bitcoin-studio/Bitcoin-Programming-with-BitcoinJS
+  - title: "Bitcoin Protocol Development Curriculum - Chaincode Labs"
+    description: .
+    url: https://github.com/chaincodelabs/bitcoin-curriculum
+  - title: "Lightning Network Protocol Development Curriculum - Chaincode Labs"
+    description: .
+    url: https://github.com/chaincodelabs/lightning-curriculum
+  - title: btcinformation.org / Developer Documentation
+    description: Find useful resources, guides and reference material for developers.
+    url: https://btcinformation.org/en/developer-documentation
+- title: Course
+  links:
+  - title: Bitcoin & Cryptocurrency
+    description: .
+    url: http://bitcoinbook.cs.princeton.edu/
+- title: Additional Resources
+  links:
+  - title: "@lopp / Bitcoin Developers"
+    description: Software developers who have experience working on Bitcoin implementations or applications.
+    url: https://twitter.com/lopp/lists/bitcoin-developers
+  - title: "@lopp / Lightning Developers"
+    description: Software developers with experience working on LN implementations / applications.
+    url: https://twitter.com/i/lists/981976067551490048
+  - title: "Practical Bitcoin Info - Google Sheets"
+    description: .
+    url: https://docs.google.com/spreadsheets/d/1Z3Ofa4P8097VWV70Z_bMqIMladngvm-Ck24ot9TDNmw/
+  - title: A brief history of Bitcoin development...
+    description: ""
+    url: https://www.youtube.com/watch?v=ZfFNce6CVsE
+  - title: bitcoin-resources.com
+    description: Meta-list of Bitcoin resources, from books, articles, to podcasts.
+    url: https://bitcoin-resources.com/
+  - title: Jameson Lopp Bitcoin Resource List
+    description: Very detailed curated Bitcoin resource list and meta-list by J. Lopp
+    url: https://www.lopp.net/bitcoin-information.html
+  - title: "Svrgnty.com: Everything Bitcoin"
+    description: A curated list of the best Bitcoin resources.
+    url: https://svrgnty.com/
+  - title: River Learn
+    description: A collection of educational resources to learn about Bitcoin basics, investing, technology, and more.
+    url: https://river.com/learn
+  - title: BitcoinCompanies
+    description: Corporate Bitcoin treasury map and leaderboard with claimed vs verified holdings.
+    url: https://bitcoincompanies.co/
+  - title: "Learn me a Bitcoin - Greg Walker"
+    description: extensive learning resource for bitcoin developers
+    url: https://learnmeabitcoin.com/
+  - title: Bennet.org
+    description: Interactive technical guides for bitcoiners.
+    url: https://bennet.org/
+  - title: Knowing Bitcoin
+    description: Comprehensive Bitcoin education with 214+ in-depth guides on Lightning Network, wallets, security, privacy, and nodes.
+    url: https://knowingbitcoin.com/
+  - title: Bitcoin.diy
+    description: Bitcoin-only education and hardware wallet reviews, focused on self-custody for beginners and intermediate users.
+    url: https://bitcoin.diy
+  - title: LearnBitcoin.com
+    description: "Bitcoin-only education: a guided six-chapter journey, 17 long-form rabbit holes, and a ~470-entry glossary, CC-BY-SA with no ads or affiliates."
+    url: https://www.learnbitcoin.com/
+  - title: Bitcoin Institute
+    description: "Bilingual (EN/JP) archive of Satoshi Nakamoto primary sources: forum posts, emails, and mailing-list messages, each linked to its original source."
+    url: https://bitcoin-institute.pages.dev
+  - title: IoT Financial
+    description: "Free guides and open-formula tools for small companies holding bitcoin: allocation sizing, custody options and a treasury policy generator (UK and US)."
+    url: https://iotfinancial.net/
+  - title: Hardware Wallet Security Incident Tracker
+    description: Dated record of hardware wallet security incidents (vulnerabilities, supply-chain tampering, vendor data breaches), each with its sources, the affected models and whether it is fixed. Open data under CC BY 4.0.
+    url: https://walletinsights.io/en/security-incidents/

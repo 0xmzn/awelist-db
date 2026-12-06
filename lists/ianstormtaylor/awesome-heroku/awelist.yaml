@@ -1,0 +1,122 @@
+- title: Analytics
+  description: Analytics for Heroku...
+  links:
+  - title: Metabase
+    description: "`tool` a beta of Metadata as an app that can be deployed directly to Heroku."
+    url: http://www.metabase.com/docs/v0.13.3/operations-guide/running-metabase-on-heroku.html
+- title: Architecture
+  description: How to architect your Heroku projects...
+  links:
+  - title: Exploring Microservices Architecure on Heroku
+    description: "`article` explores why Heroku eliminates a lot of the tooling you need to worry about when working with microservices."
+    url: http://blog.codeship.com/exploring-microservices-architecture-on-heroku/
+  - title: Heroku and SOA
+    description: "`article` discusses why Heroku is perfectly suited to building a service-oriented architecture for your projects."
+    url: https://www.rdegges.com/2014/heroku-and-soa/
+  - title: Split Frontend from Backend on Heroku with npm and NodeJS
+    description: "`article` hands-on guide to deploy a microservices web application in Heroku using npm and NodeJS."
+    url: https://medium.com/@spygi/scalable-cost-effective-web-architectures-for-heroku-eb8f1f55a4b6
+- title: Blogs
+  description: Blogs around the internet that often (or exclusively) write about Heroku...
+  links:
+  - title: Heroku Blog
+    description: "`blog` the official Heroku blog."
+    url: https://blog.heroku.com
+- title: Deployment
+  description: Resources that help with deploying on Heroku...
+  links:
+  - title: Preboot
+    description: "`official` explains how to use the \"Preboot\" feature to enable zero-downtime deployments, which can be tricky to get right."
+    url: https://devcenter.heroku.com/articles/preboot
+  - title: Automating our Heroku deployments from Jenkins
+    description: "`article` explains how you'd go about automating certain parts of deployment like enabling maintenance mode, copying your database from production to staging, running migrations against staging, etc."
+    url: https://www.paulfurley.com/automating-heroku-deployments-from-jenkins/
+  - title: How do you ignore files when deploying to Heroku?
+    description: "`question` the answer to a common question about `.gitignore` like functionality."
+    url: http://stackoverflow.com/questions/12523435/how-do-i-ignore-folders-and-files-when-pushing-to-heroku-with-a-rails-app
+  - title: Six Tips for Mastering your Procfile
+    description: "`article` improvements for how you run your Heroku processes."
+    url: https://medium.com/@adam_41691/six-tips-for-mastering-your-procfile-64ea1207b779
+  - title: Deploying Django to Heroku With Docker
+    description: "`article` looks at how to deploy a Django app to Heroku with Docker via the Heroku Container Runtime"
+    url: https://testdriven.io/blog/deploying-django-to-heroku-with-docker/
+- title: Development
+  links:
+  - title: Managing Multiple Environments for an App
+    description: "`official` a good primer on how to think about managing the different pieces of each environment."
+    url: https://devcenter.heroku.com/articles/multiple-environments
+- title: Domains
+  description: Tips for using custom domain names on Heroku...
+  links:
+  - title: Configuring CloudFlare DNS for a Heroku app
+    description: "`article` a walkthrough of how to use CloudFlare as your DNS provider."
+    url: http://www.higherorderheroku.com/articles/cloudflare-dns-heroku/
+  - title: Hosting multiple Heroku apps on a single domain
+    description: "`article` an article on how to share the same domain between multiple Heroku applications."
+    url: https://pilot.co/blog/hosting-multiple-heroku-apps-on-a-single-domain/
+  - title: How do you host multiple Heroku apps on a single domain?
+    description: "`question` a StackOverflow question with a few responses to a the common question of how to serve multiple Heroku apps from different paths instead of subdomains."
+    url: http://stackoverflow.com/questions/19119164/multiple-heroku-apps-on-a-single-domain
+- title: General
+  description: General resources that cover lots of different things about Heroku...
+  links:
+  - title: The Heroku Hacker's Guide
+    description: "`book` an ebook that covers a lot of the basics in maintaining and scaling a project on Heroku."
+    url: http://www.theherokuhackersguide.com/
+  - title: Heroku Cookbook
+    description: "`book` step-by-step recipes to solve the challenges of administering and scaling a real-world production web application on Heroku."
+    url: http://www.amazon.com/Heroku-Cookbook-Mike-Coutermarsh/dp/1782177949
+- title: Meta
+  description: Information about the company itself...
+  links:
+  - title: The big kickoff
+    description: "`official` the first ever Heroku blog article."
+    url: https://blog.heroku.com/archives/2007/10/30/the_big_kickoff
+  - title: Heroku isn't for idiots
+    description: "`article` explains Heroku's advantages and why it's not just for side projects."
+    url: https://www.rdegges.com/2012/heroku-isnt-for-idiots/
+  - title: My Heroku values
+    description: "`article` a great series of takeaways from [Brandur Leach](https://twitter.com/brandur) when he left Heroku."
+    url: https://brandur.org/heroku-values
+  - title: Buildpack Adventure
+    description: "`talk` a cool slideshow about Heroku's buildpacks, and what the open-source community is hacking together with them."
+    url: http://buildpack-adventure.herokuapp.com/
+- title: Postgres
+  description: Anything dealing with [Heroku Postgres](https://www.heroku.com/postgres)...
+  links:
+  - title: Heroku Postgres
+    description: "`official` the landing page explaining with it is."
+    url: https://www.heroku.com/postgres
+  - title: heroku-buildpack-pgbouncer
+    description: "`plugin` a buildpack that allows for transaction pooling using [`stunnel`](https://www.stunnel.org/index.html) and [`pgbouncer`](https://wiki.postgresql.org/wiki/PgBouncer) to avoid hitting connection limits."
+    url: https://github.com/heroku/heroku-buildpack-pgbouncer
+- title: Scaling
+  description: Resources that help you scale your Heroku projects...
+  links:
+  - title: HireFire
+    description: "`tool` a SaaS tool that automatically scales your Heroku dynos up and down as load requires."
+    url: https://www.hirefire.io/
+- title: Security
+  description: How to secure your Heroku applications...
+  links:
+  - title: Set up CloudFlare's free SSL on Heroku
+    description: "`article` walks you through the exact steps to setting up free SSL via Cloudflare."
+    url: https://robots.thoughtbot.com/set-up-cloudflare-free-ssl-on-heroku
+- title: Toolbelt
+  description: Helpful resources for the [Heroku Toolbelt](https://toolbelt.heroku.com/)...
+  links:
+  - title: Toolbelt Download
+    description: "`official` where to download the Heroku toolbelt."
+    url: https://toolbelt.heroku.com/
+  - title: heroku-accounts
+    description: "`plugin` makes it easy to work with multiple accounts at once from the command line."
+    url: https://github.com/ddollar/heroku-accounts
+  - title: heroku-pg-extras
+    description: "`plugin` a toolbelt plugin that adds extra useful plugins for working with Postgres. Things like analyzing cache hit rates, outlier queries, unused indexes, table sizes, etc."
+    url: https://github.com/heroku/heroku-pg-extras
+- title: Goodbye...
+  description: Things to check out if you decide to migrate off of Heroku for some reason...
+  links:
+  - title: dokku
+    description: "`tool` a self-hosted, docker-based, Heroku-compliant platform."
+    url: http://dokku.viewdocs.io/dokku/

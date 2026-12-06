@@ -1,0 +1,1362 @@
+- title: Digests
+  links:
+  - title: CTF Field Guide
+    description: Written by [Trail of Bits](https://www.trailofbits.com/).
+    url: https://trailofbits.github.io/ctf/
+  - title: Hacker101
+    description: Written by [hackerone](http://web.archive.org/web/20200630164946/https://www.hackerone.com/start-hacking).
+    url: https://www.hacker101.com/
+  - title: Infosec Newbie
+    description: Written by [Mark Robinson](https://www.sneakymonkey.net/).
+    url: https://www.sneakymonkey.net/2017/04/23/infosec-newbie/
+  - title: PayloadsAllTheThings
+    description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+    url: https://github.com/swisskyrepo/PayloadsAllTheThings/
+  - title: "The Daily Swig - Web security digest"
+    description: Written by [PortSwigger](https://portswigger.net/).
+    url: https://portswigger.net/daily-swig
+  - title: The Magic of Learning
+    description: Written by [@bitvijays](http://web.archive.org/web/20230519134723/https://bitvijays.github.io/aboutme.html).
+    url: https://bitvijays.github.io/
+  - title: Web Application Security Zone by Netsparker
+    description: Written by [Netsparker](https://www.netsparker.com/).
+    url: https://www.netsparker.com/blog/web-security/
+  - title: tl;dr sec
+    description: Weekly summary of top security tools, blog posts, and security research.
+    url: https://tldrsec.com/
+- title: Forums
+  links:
+  - title: Dark Reading
+    description: Connecting The Information Security Community.
+    url: https://www.darkreading.com/Default.asp
+  - title: HackDig
+    description: Dig high-quality web security articles for hacker.
+    url: http://en.hackdig.com/
+  - title: Phrack Magazine
+    description: Ezine written by and for hackers.
+    url: https://www.phrack.org/
+  - title: Security Weekly
+    description: The security podcast network.
+    url: https://securityweekly.com/
+  - title: The Hacker News
+    description: Security in a serious way.
+    url: https://thehackernews.com/
+  - title: The Register
+    description: Biting the hand that feeds IT.
+    url: https://www.theregister.co.uk/
+- title: Introduction
+  description: <a name="xss"></a>
+  subcategories:
+  - title: "XSS - Cross-Site Scripting"
+    links:
+    - title: C.XSS Guide
+      description: Written by [@JakobKallin](https://github.com/JakobKallin) and [Irene Lobo Valbuena](https://www.linkedin.com/in/irenelobovalbuena/).
+      url: https://excess-xss.com/
+    - title: Cross-Site Scripting – Application Security – Google
+      description: Written by [Google](https://www.google.com/).
+      url: https://www.google.com/intl/sw/about/appsecurity/learning/xss/
+    - title: H5SC
+      description: Written by [@cure53](https://github.com/cure53).
+      url: https://github.com/cure53/H5SC
+    - title: "THE BIG BAD WOLF - XSS AND MAINTAINING ACCESS"
+      description: Written by [Paulos Yibelo](https://www.paulosyibelo.com/).
+      url: https://www.paulosyibelo.com/2018/06/the-big-bad-wolf-xss-and-maintaining.html
+    - title: AwesomeXSS
+      description: Written by [@s0md3v](https://github.com/s0md3v).
+      url: https://github.com/s0md3v/AwesomeXSS
+    - title: XSS.png
+      description: Written by @jackmasa.
+      url: https://github.com/LucaBongiorni/XSS.png
+    - title: "PayloadsAllTheThings - XSS Injection"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XSS%20Injection
+    - title: "Laravel Content Security Policy: Complete Implementation Guide"
+      description: Hands-on guide to implementing Content Security Policy in Laravel — nonce lifecycle, Vite and Livewire integration, violation reporting, and a pre-enforcement checklist, by [@itxshakil](https://github.com/itxshakil).
+      url: https://blog.shakiltech.com/laravel-content-security-policy-guide/
+  - title: Prototype Pollution
+    links:
+    - title: Prototype pollution attack in NodeJS application
+      description: Written by [@HoLyVieR](https://github.com/HoLyVieR).
+      url: https://github.com/HoLyVieR/prototype-pollution-nsec18/blob/master/paper/JavaScript_prototype_pollution_attack_in_NodeJS.pdf
+  - title: CSV Injection
+    links:
+    - title: CSV Injection -> Meterpreter on Pornhub
+      description: Written by [Andy](https://blog.zsec.uk/).
+      url: https://news.webamooz.com/wp-content/uploads/bot/offsecmag/147.pdf
+    - title: The Absurdly Underestimated Dangers of CSV Injection
+      description: Written by [George Mauer](https://georgemauer.net/).
+      url: https://georgemauer.net/2017/10/07/csv-injection.html
+    - title: "PayloadsAllTheThings - CSV Injection"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/CSV%20Injection
+  - title: SQL Injection
+    links:
+    - title: SQL Injection Cheat Sheet
+      description: Written by [@netsparker](https://twitter.com/netsparker).
+      url: https://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/
+    - title: SQL Injection Pocket Reference
+      description: Written by [@LightOS](https://twitter.com/LightOS).
+      url: https://websec.ca/kb/sql_injection
+    - title: SQL Injection Wiki
+      description: Written by [NETSPI](https://www.netspi.com/).
+      url: https://sqlwiki.netspi.com/
+    - title: "PayloadsAllTheThings - SQL Injection"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SQL%20Injection
+  - title: Command Injection
+    links:
+    - title: Potential command injection in resolv.rb
+      description: Written by [@drigg3r](https://github.com/drigg3r).
+      url: https://github.com/ruby/ruby/pull/1777
+    - title: "PayloadsAllTheThings - Command Injection"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Command%20Injection
+  - title: ORM Injection
+    links:
+    - title: "HQL : Hyperinsane Query Language (or how to access the whole SQL API within a HQL injection ?)"
+      description: Written by [@_m0bius](https://twitter.com/_m0bius).
+      url: https://www.synacktiv.com/ressources/hql2sql_sstic_2015_en.pdf
+    - title: HQL for pentesters
+      description: Written by [@h3xstream](https://twitter.com/h3xstream/).
+      url: https://blog.h3xstream.com/2014/02/hql-for-pentesters.html
+    - title: ORM Injection
+      description: Written by [Simone Onofri](https://onofri.org/).
+      url: https://www.slideshare.net/simone.onofri/orm-injection
+    - title: "ORM2Pwn: Exploiting injections in Hibernate ORM"
+      description: Written by [Mikhail Egorov](https://0ang3el.blogspot.tw/).
+      url: https://www.slideshare.net/0ang3el/orm2pwn-exploiting-injections-in-hibernate-orm
+  - title: FTP Injection
+    links:
+    - title: "Advisory: Java/Python FTP Injections Allow for Firewall Bypass"
+      description: Written by [Timothy Morgan](https://plus.google.com/105917618099766831589).
+      url: http://blog.blindspotsecurity.com/2017/02/advisory-javapython-ftp-injections.html
+    - title: SMTP over XXE − how to send emails using Java's XML parser
+      description: Written by [Alexander Klink](https://shiftordie.de/).
+      url: https://shiftordie.de/blog/2017/02/18/smtp-over-xxe/
+  - title: "XXE - XML eXternal Entity"
+    links:
+    - title: XXE
+      description: Written by [@phonexicum](https://twitter.com/phonexicum).
+      url: https://phonexicum.github.io/infosec/xxe.html
+    - title: "PayloadsAllTheThings - XXE Injection"
+      description: Written by various contributors.
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/XXE%20Injection
+    - title: XML external entity (XXE) injection
+      description: Written by [portswigger](https://portswigger.net/).
+      url: https://portswigger.net/web-security/xxe
+  - title: "CSRF - Cross-Site Request Forgery"
+    links:
+    - title: Wiping Out CSRF
+      description: Written by [@jrozner](https://medium.com/@jrozner).
+      url: https://medium.com/@jrozner/wiping-out-csrf-ded97ae7e83f
+    - title: "PayloadsAllTheThings - CSRF Injection"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Cross-Site%20Request%20Forgery
+  - title: Clickjacking
+    links:
+    - title: Clickjacking
+      description: Written by [Imperva](https://www.imperva.com/).
+      url: https://www.imperva.com/learn/application-security/clickjacking/
+    - title: "X-Frame-Options: All about Clickjacking?"
+      description: Written by [Mario Heiderich](https://www.slideshare.net/x00mario).
+      url: https://github.com/cure53/Publications/blob/master/xfo-clickjacking.pdf?raw=true
+  - title: "SSRF - Server-Side Request Forgery"
+    links:
+    - title: SSRF bible. Cheatsheet
+      description: Written by [Wallarm](https://wallarm.com/).
+      url: https://docs.google.com/document/d/1v1TkWZtrhzRLy0bYXBcdLUedXGb9njTNIJXa3u9akHM/edit
+    - title: "PayloadsAllTheThings - Server-Side Request Forgery"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Server%20Side%20Request%20Forgery
+  - title: Web Cache Poisoning
+    links:
+    - title: Practical Web Cache Poisoning
+      description: Written by [@albinowax](https://twitter.com/albinowax).
+      url: https://portswigger.net/blog/practical-web-cache-poisoning
+    - title: "PayloadsAllTheThings - Web Cache Deception"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Web%20Cache%20Deception
+  - title: Relative Path Overwrite
+    links:
+    - title: Large-scale analysis of style injection by relative path overwrite
+      description: Written by [The Morning Paper](https://blog.acolyer.org/).
+      url: https://blog.acolyer.org/2018/05/28/large-scale-analysis-of-style-injection-by-relative-path-overwrite/
+    - title: "MBSD Technical Whitepaper - A few RPO exploitation techniques"
+      description: Written by [Mitsui Bussan Secure Directions, Inc.](https://www.mbsd.jp/).
+      url: https://www.mbsd.jp/Whitepaper/rpo.pdf
+  - title: Open Redirect
+    links:
+    - title: Open Redirect Vulnerability
+      description: Written by [s0cket7](https://s0cket7.com/).
+      url: https://s0cket7.com/open-redirect-vulnerability/
+    - title: "PayloadsAllTheThings - Open Redirect"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Open%20Redirect
+  - title: Security Assertion Markup Language (SAML)
+    links:
+    - title: "How to Hunt Bugs in SAML; a Methodology - Part I"
+      description: Written by [epi](https://epi052.gitlab.io/notes-to-self/).
+      url: https://epi052.gitlab.io/notes-to-self/blog/2019-03-07-how-to-test-saml-a-methodology/
+    - title: "How to Hunt Bugs in SAML; a Methodology - Part II"
+      description: Written by [epi](https://epi052.gitlab.io/notes-to-self/).
+      url: https://epi052.gitlab.io/notes-to-self/blog/2019-03-13-how-to-test-saml-a-methodology-part-two/
+    - title: "How to Hunt Bugs in SAML; a Methodology - Part III"
+      description: Written by [epi](https://epi052.gitlab.io/notes-to-self/).
+      url: https://epi052.gitlab.io/notes-to-self/blog/2019-03-16-how-to-test-saml-a-methodology-part-three/
+    - title: "PayloadsAllTheThings - SAML Injection"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/SAML%20Injection
+  - title: Upload
+    links:
+    - title: File Upload Restrictions Bypass
+      description: Written by [Haboob Team](https://www.exploit-db.com/author/?a=9381).
+      url: https://www.exploit-db.com/docs/english/45074-file-upload-restrictions-bypass.pdf
+    - title: "PayloadsAllTheThings - Upload Insecure Files"
+      description: Written by [@swisskyrepo](https://github.com/swisskyrepo).
+      url: https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Upload%20Insecure%20Files
+  - title: Rails
+    links:
+    - title: "Rails Security - First part"
+      description: Written by [@qazbnm456](https://github.com/qazbnm456).
+      url: https://hackmd.io/s/SkuTVw5O-
+    - title: Official Rails Security Guide
+      description: Written by [Rails team](https://rubyonrails.org/).
+      url: https://guides.rubyonrails.org/security.html
+    - title: Rails SQL Injection
+      description: Written by [@presidentbeef](https://github.com/presidentbeef).
+      url: https://rails-sqli.org
+    - title: Zen Rails Security Checklist
+      description: Written by [@brunofacca](https://github.com/brunofacca).
+      url: https://github.com/brunofacca/zen-rails-security-checklist
+  - title: AngularJS
+    links:
+    - title: DOM based Angular sandbox escapes
+      description: Written by [@garethheyes](https://twitter.com/garethheyes).
+      url: https://portswigger.net/research/dom-based-angularjs-sandbox-escapes
+    - title: "XSS without HTML: Client-Side Template Injection with AngularJS"
+      description: Written by [Gareth Heyes](https://www.blogger.com/profile/10856178524811553475).
+      url: https://portswigger.net/research/xss-without-html-client-side-template-injection-with-angularjs
+  - title: ReactJS
+    links:
+    - title: XSS via a spoofed React element
+      description: Written by [Daniel LeCheminant](http://danlec.com/).
+      url: http://danlec.com/blog/xss-via-a-spoofed-react-element
+  - title: SSL/TLS
+    links:
+    - title: SSL & TLS Penetration Testing
+      description: Written by [APTIVE](https://www.aptive.co.uk/).
+      url: https://www.aptive.co.uk/blog/tls-ssl-security-testing/
+    - title: Practical introduction to SSL/TLS
+      description: Written by [@Hakky54](https://github.com/Hakky54).
+      url: https://github.com/Hakky54/mutual-tls-ssl
+    - title: State of TLS on the public web
+      description: "Live-data research across thousands of scanned hosts: protocol adoption, the TLS-versus-headers maturity gap, ECDSA drawing even with RSA, certificate lifetimes against the CA/B Forum 47-day schedule, and the end of OCSP stapling. Figures recompute from the scan corpus on each load."
+      url: https://securemonk.io/insights/state-of-tls
+  - title: NFS
+    links:
+    - title: NFS | PENETRATION TESTING ACADEMY
+      description: Written by [PENETRATION ACADEMY](https://pentestacademy.wordpress.com/).
+      url: https://pentestacademy.wordpress.com/2017/09/20/nfs/?t=1&cn=ZmxleGlibGVfcmVjc18y&refsrc=email&iid=b34422ce15164e99a193fea0ccc7a02f&uid=1959680352&nid=244+289476616
+  - title: AWS
+    links:
+    - title: "PENETRATION TESTING AWS STORAGE: KICKING THE S3 BUCKET"
+      description: Written by Dwight Hohnstein from [Rhino Security Labs](https://rhinosecuritylabs.com/).
+      url: https://rhinosecuritylabs.com/penetration-testing/penetration-testing-aws-storage/
+    - title: AWS PENETRATION TESTING PART 1. S3 BUCKETS
+      description: Written by [VirtueSecurity](https://www.virtuesecurity.com/).
+      url: https://www.virtuesecurity.com/aws-penetration-testing-part-1-s3-buckets/
+    - title: AWS PENETRATION TESTING PART 2. S3, IAM, EC2
+      description: Written by [VirtueSecurity](https://www.virtuesecurity.com/).
+      url: https://www.virtuesecurity.com/aws-penetration-testing-part-2-s3-iam-ec2/
+  - title: Azure
+    links:
+    - title: "Cloud Security Risks (Part 1): Azure CSV Injection Vulnerability"
+      description: Written by [@spengietz](https://twitter.com/spengietz).
+      url: https://rhinosecuritylabs.com/azure/cloud-security-risks-part-1-azure-csv-injection-vulnerability/
+    - title: Common Azure Security Vulnerabilities and Misconfigurations
+      description: Written by [@rhinobenjamin](https://twitter.com/rhinobenjamin).
+      url: https://rhinosecuritylabs.com/cloud-security/common-azure-security-vulnerabilities/
+  - title: Fingerprint
+    links:
+    - title: "Passive OS Fingerprinting: TCP Fingerprint, p0f and JA4T"
+      description: How the first TCP SYN gives away the operating system family, why a proxy shows up as a mismatch with the OS the browser reports, and how p0f and JA4T record the same packet. Written by [packet.guru](https://packet.guru/).
+      url: https://packet.guru/blog/passive-os-fingerprinting
+  - title: Crypto
+    links:
+    - title: Applied Crypto Hardening
+      description: Written by [The bettercrypto.org Team](https://bettercrypto.org/).
+      url: https://bettercrypto.org/
+    - title: What is a Side-Channel Attack ?
+      description: Written by [J.M Porup](https://www.csoonline.com/author/J.M.-Porup/).
+      url: https://www.csoonline.com/article/567149/what-is-a-side-channel-attack-how-these-end-runs-around-encryption-put-everyone-at-risk.html
+  - title: Web Shell
+    links:
+    - title: Hacking with JSP Shells
+      description: Written by [@_nullbind](https://twitter.com/_nullbind).
+      url: https://blog.netspi.com/hacking-with-jsp-shells/
+    - title: Hunting for Web Shells
+      description: Written by [Jacob Baines](https://www.tenable.com/profile/jacob-baines).
+      url: https://www.tenable.com/blog/hunting-for-web-shells
+  - title: OSINT
+    links:
+    - title: Hacking Cryptocurrency Miners with OSINT Techniques
+      description: Written by [@s3yfullah](https://medium.com/@s3yfullah).
+      url: https://medium.com/@s3yfullah/hacking-cryptocurrency-miners-with-osint-techniques-677bbb3e0157
+    - title: OSINT x UCCU Workshop on Open Source Intelligence
+      description: Written by [Philippe Lin](https://www.slideshare.net/miaoski).
+      url: https://www.slideshare.net/miaoski/osint-x-uccu-workshop-on-open-source-intelligence
+    - title: 102 Deep Dive in the Dark Web OSINT Style Kirby Plessas
+      description: Presented by [@kirbstr](https://twitter.com/kirbstr).
+      url: https://www.youtube.com/watch?v=fzd3zkAI_o4
+    - title: The most complete guide to finding anyone’s email
+      description: Written by [Timur Daudpota](https://www.blurbiz.io/).
+      url: https://www.blurbiz.io/blog/the-most-complete-guide-to-finding-anyones-email
+  - title: DNS Rebinding
+    links:
+    - title: Attacking Private Networks from the Internet with DNS Rebinding
+      description: Written by [@brannondorsey](https://medium.com/@brannondorsey).
+      url: https://medium.com/@brannondorsey/attacking-private-networks-from-the-internet-with-dns-rebinding-ea7098a2d325
+    - title: Hacking home routers from the Internet
+      description: Written by [@radekk](https://medium.com/@radekk).
+      url: https://medium.com/@radekk/hackers-can-get-access-to-your-home-router-1ddadd12a7a7
+  - title: Deserialization
+    links:
+    - title: What Do WebLogic, WebSphere, JBoss, Jenkins, OpenNMS, and Your Application Have in Common? This Vulnerability.
+      description: Written by [@breenmachine](https://twitter.com/breenmachine).
+      url: https://foxglovesecurity.com/2015/11/06/what-do-weblogic-websphere-jboss-jenkins-opennms-and-your-application-have-in-common-this-vulnerability/
+    - title: ".NET Roulette: Exploiting Insecure Deserialization in Telerik UI"
+      description: Written by [@noperator](https://twitter.com/noperator).
+      url: https://www.youtube.com/watch?v=--6PiuvBGAU
+    - title: Attacking .NET deserialization
+      description: Written by [@pwntester](https://twitter.com/pwntester).
+      url: https://www.youtube.com/watch?v=eDfGpu3iE4Q
+    - title: How to exploit the DotNetNuke Cookie Deserialization
+      description: Written by [CRISTIAN CORNEA](https://pentest-tools.com/blog/author/pentest-cristian/).
+      url: https://pentest-tools.com/blog/exploit-dotnetnuke-cookie-deserialization/
+    - title: "HOW TO EXPLOIT LIFERAY CVE-2020-7961 : QUICK JOURNEY TO POC"
+      description: Written by [@synacktiv](https://twitter.com/synacktiv).
+      url: https://www.synacktiv.com/en/publications/how-to-exploit-liferay-cve-2020-7961-quick-journey-to-poc.html
+    - title: Altus iX Developer XAML Deserialization RCE
+      description: Root-cause analysis and reproducible PoC for a XAML deserialization RCE (CVSS 7.3) in a SCADA HMI engineering IDE, including affected versions and a self-contained exploit script, published by [0day Rubbish](https://github.com/Exploit-Garbage/0day-Rubbish).
+      url: https://0day-rubbish.com/blog/altus-ix-developer-xaml-rce
+  - title: OAuth
+    links:
+    - title: What is going on with OAuth 2.0? And why you should not use it for authentication.
+      description: Written by [@damianrusinek](https://medium.com/@damianrusinek).
+      url: https://medium.com/securing/what-is-going-on-with-oauth-2-0-and-why-you-should-not-use-it-for-authentication-5f47597b2611
+    - title: Introduction to OAuth 2.0 and OpenID Connect
+      description: Written by [@PhilippeDeRyck](https://twitter.com/PhilippeDeRyck).
+      url: https://pragmaticwebsecurity.com/courses/introduction-oauth-oidc.html
+  - title: JWT
+    links:
+    - title: Hardcoded secrets, unverified tokens, and other common JWT mistakes
+      description: Written by [@ermil0v](https://twitter.com/ermil0v).
+      url: https://semgrep.dev/blog/2020/hardcoded-secrets-unverified-tokens-and-other-common-jwt-mistakes/
+    - title: How to revoke a JWT, from a system that does it
+      description: "A per-user revocation cut-off from a production multi-tenant app: why it compares against `auth_time` rather than `iat`, the whole-seconds rounding bug it shipped with, and the routes that trusted the token. Written by [Ridam Agrawal](https://ridamagrawal.com)."
+      url: https://easinvy.com/notes/revoke-a-jwt
+- title: Evasions
+  description: <a name="evasions-xxe"></a>
+  subcategories:
+  - title: XXE
+    links:
+    - title: Bypass Fix of OOB XXE Using Different encoding
+      description: Written by [@SpiderSec](https://twitter.com/SpiderSec).
+      url: https://twitter.com/SpiderSec/status/1191375472690528256
+  - title: CSP
+    links:
+    - title: "CSP: bypassing form-action with reflected XSS"
+      description: Written by [Detectify Labs](https://labs.detectify.com/).
+      url: https://labs.detectify.com/2016/04/04/csp-bypassing-form-action-with-reflected-xss/
+    - title: TWITTER XSS + CSP BYPASS
+      description: Written by [Paulos Yibelo](https://www.paulosyibelo.com/).
+      url: https://www.paulosyibelo.com/2017/05/twitter-xss-csp-bypass.html
+    - title: Neatly bypassing CSP
+      description: Written by [Wallarm](https://wallarm.com/).
+      url: https://lab.wallarm.com/how-to-trick-csp-in-letting-you-run-whatever-you-want-73cb5ff428aa
+    - title: Evading CSP with DOM-based dangling markup
+      description: Written by [portswigger](https://portswigger.net/).
+      url: https://portswigger.net/blog/evading-csp-with-dom-based-dangling-markup
+    - title: GitHub's CSP journey
+      description: Written by [@ptoomey3](https://github.com/ptoomey3).
+      url: https://github.blog/2016-04-12-githubs-csp-journey/
+    - title: GitHub's post-CSP journey
+      description: Written by [@ptoomey3](https://github.com/ptoomey3).
+      url: https://github.blog/2017-01-19-githubs-post-csp-journey/
+    - title: Any protection against dynamic module import?
+      description: Written by [@shhnjk](https://twitter.com/@shhnjk).
+      url: https://github.com/w3c/webappsec-csp/issues/243
+  - title: WAF
+    links:
+    - title: Airbnb – When Bypassing JSON Encoding, XSS Filter, WAF, CSP, and Auditor turns into Eight Vulnerabilities
+      description: Written by [@Brett Buerhaus](https://twitter.com/bbuerhaus).
+      url: https://buer.haus/2017/03/08/airbnb-when-bypassing-json-encoding-xss-filter-waf-csp-and-auditor-turns-into-eight-vulnerabilities/
+    - title: How to bypass libinjection in many WAF/NGWAF
+      description: Written by [@d0znpp](https://medium.com/@d0znpp).
+      url: https://medium.com/@d0znpp/how-to-bypass-libinjection-in-many-waf-ngwaf-1e2513453c0f
+    - title: Web Application Firewall (WAF) Evasion Techniques
+      description: Written by [@secjuice](https://twitter.com/secjuice).
+      url: https://medium.com/secjuice/waf-evasion-techniques-718026d693d8
+    - title: "Web Application Firewall (WAF) Evasion Techniques #2"
+      description: Written by [@secjuice](https://twitter.com/secjuice).
+      url: https://medium.com/secjuice/web-application-firewall-waf-evasion-techniques-2-125995f3e7b0
+  - title: JSMVC
+    links:
+    - title: JavaScript MVC and Templating Frameworks
+      description: Written by [Mario Heiderich](https://www.slideshare.net/x00mario).
+      url: https://www.slideshare.net/x00mario/jsmvcomfg-to-sternly-look-at-javascript-mvc-and-templating-frameworks
+  - title: Authentication
+    links:
+    - title: "Trend Micro Threat Discovery Appliance - Session Generation Authentication Bypass (CVE-2016-8584)"
+      description: Written by [@malerisch](https://twitter.com/malerisch) and [@steventseeley](https://twitter.com/steventseeley).
+      url: https://blog.malerisch.net/2017/04/trend-micro-threat-discovery-appliance-session-generation-authentication-bypass-cve-2016-8584.html
+- title: Tricks
+  description: <a name="tricks-csrf"></a>
+  subcategories:
+  - title: CSRF
+    links:
+    - title: Neat tricks to bypass CSRF-protection
+      description: Written by [Twosecurity](https://twosecurity.io/).
+      url: https://zhuanlan.zhihu.com/p/32716181
+    - title: Stealing CSRF tokens with CSS injection (without iFrames)
+      description: Written by [@dxa4481](https://github.com/dxa4481).
+      url: https://github.com/dxa4481/cssInjection
+    - title: If HttpOnly You Could Still CSRF… Of CORS you can!
+      description: Written by [@GraphX](https://twitter.com/GraphX).
+      url: https://medium.com/@_graphx/if-httponly-you-could-still-csrf-of-cors-you-can-5d7ee2c7443
+  - title: Clickjacking
+    links:
+    - title: Clickjackings in Google worth 14981.7$
+      description: Written by [@raushanraj_65039](https://medium.com/@raushanraj_65039).
+      url: https://medium.com/@raushanraj_65039/google-clickjacking-6a04132b918a
+  - title: Remote Code Execution
+    links:
+    - title: DRUPAL 7.X SERVICES MODULE UNSERIALIZE() TO RCE
+      description: Written by [Ambionics Security](https://www.ambionics.io/).
+      url: https://www.ambionics.io/blog/drupal-services-module-rce
+    - title: Exploiting Node.js deserialization bug for Remote Code Execution
+      description: Written by [OpSecX](https://opsecx.com/index.php/author/ajinabraham/).
+      url: https://opsecx.com/index.php/2017/02/08/exploiting-node-js-deserialization-bug-for-remote-code-execution/
+    - title: GitHub Enterprise Remote Code Execution
+      description: Written by [@iblue](https://github.com/iblue).
+      url: https://bounty.github.com/researchers/iblue.html
+    - title: How I Chained 4 vulnerabilities on GitHub Enterprise, From SSRF Execution Chain to RCE!
+      description: Written by [Orange](https://blog.orange.tw/).
+      url: https://blog.orange.tw/posts/2017-07-how-i-chained-4-vulnerabilities-on/
+    - title: How we exploited a remote code execution vulnerability in math.js
+      description: Written by [@capacitorset](https://github.com/capacitorset).
+      url: https://capacitorset.github.io/mathjs/
+    - title: $36k Google App Engine RCE
+      description: Written by [Ezequiel Pereira](https://sites.google.com/site/testsitehacking/).
+      url: https://sites.google.com/site/testsitehacking/-36k-google-app-engine-rce
+    - title: Poor RichFaces
+      description: Written by [CODE WHITE](https://www.code-white.com/).
+      url: https://codewhitesec.blogspot.com/2018/05/poor-richfaces.html
+    - title: Remote Code Execution on a Facebook server
+      description: Written by [@blaklis_](https://twitter.com/blaklis_).
+      url: https://blog.scrt.ch/2018/08/24/remote-code-execution-on-a-facebook-server/
+    - title: WebLogic RCE (CVE-2019-2725) Debug Diary
+      description: Written by Badcode@Knownsec 404 Team.
+      url: https://paper.seebug.org/910/
+    - title: What Do WebLogic, WebSphere, JBoss, Jenkins, OpenNMS, and Your Application Have in Common? This Vulnerability.
+      description: Written by [@breenmachine](https://twitter.com/@breenmachine).
+      url: https://foxglovesecurity.com/2015/11/06/what-do-weblogic-websphere-jboss-jenkins-opennms-and-your-application-have-in-common-this-vulnerability/
+    - title: "CVE-2019-1306: ARE YOU MY INDEX?"
+      description: Written by [@yu5k3](https://twitter.com/yu5k3).
+      url: https://www.thezdi.com/blog/2019/10/23/cve-2019-1306-are-you-my-index
+  - title: XSS
+    links:
+    - title: "DON'T TRUST THE DOM: BYPASSING XSS MITIGATIONS VIA SCRIPT GADGETS"
+      description: Written by [Sebastian Lekies](https://twitter.com/slekies), [Krzysztof Kotowicz](https://twitter.com/kkotowicz), and [Eduardo Vela](https://twitter.com/sirdarckcat).
+      url: https://www.blackhat.com/docs/us-17/thursday/us-17-Lekies-Dont-Trust-The-DOM-Bypassing-XSS-Mitigations-Via-Script-Gadgets.pdf
+    - title: "ECMAScript 6 from an Attacker's Perspective - Breaking Frameworks, Sandboxes, and everything else"
+      description: Written by [Mario Heiderich](https://www.slideshare.net/x00mario).
+      url: https://www.slideshare.net/x00mario/es6-en
+    - title: How I found a $5,000 Google Maps XSS (by fiddling with Protobuf)
+      description: Written by [@marin_m](https://medium.com/@marin_m).
+      url: "https://medium.com/@marin_m/how-i-found-a-5-000-google-maps-xss-by-fiddling-with-protobuf-963ee0d9caff#.u50nrzhas"
+    - title: Query parameter reordering causes redirect page to render unsafe URL
+      description: Written by [kenziy](https://hackerone.com/kenziy).
+      url: https://hackerone.com/reports/293689
+    - title: Uber XSS via Cookie
+      description: Written by [zhchbin](https://zhchbin.github.io/).
+      url: https://zhchbin.github.io/2017/08/30/Uber-XSS-via-Cookie/
+    - title: Stored XSS on Facebook
+      description: Written by [Enguerran Gillier](https://opnsec.com/).
+      url: https://opnsec.com/2018/03/stored-xss-on-facebook/
+    - title: Another XSS in Google Colaboratory
+      description: Written by [Michał Bentkowski](https://blog.bentkowski.info/).
+      url: https://blog.bentkowski.info/2018/09/another-xss-in-google-colaboratory.html
+    - title: XSS in Google Colaboratory + CSP bypass
+      description: Written by [Michał Bentkowski](https://blog.bentkowski.info/).
+      url: https://blog.bentkowski.info/2018/06/xss-in-google-colaboratory-csp-bypass.html
+    - title: XSS-Auditor — the protector of unprotected and the deceiver of protected.
+      description: Written by [@terjanq](https://medium.com/@terjanq).
+      url: https://medium.com/bugbountywriteup/xss-auditor-the-protector-of-unprotected-f900a5e15b7b
+    - title: XSS without parentheses and semi-colons
+      description: Written by [@garethheyes](https://twitter.com/garethheyes).
+      url: https://portswigger.net/blog/xss-without-parentheses-and-semi-colons
+  - title: SQL Injection
+    links:
+    - title: GitHub Enterprise SQL Injection
+      description: Written by [Orange](https://blog.orange.tw/).
+      url: https://blog.orange.tw/posts/2017-01-bug-bounty-github-enterprise-sql-injection/
+    - title: Making a Blind SQL Injection a little less blind
+      description: Written by [TomNomNom](https://twitter.com/TomNomNom).
+      url: https://medium.com/@tomnomnom/making-a-blind-sql-injection-a-little-less-blind-428dcb614ba8
+    - title: "Red Team Tales 0x01: From MSSQL to RCE"
+      description: Written by [Tarlogic](https://www.tarlogic.com/en/cybersecurity-blog/).
+      url: https://www.tarlogic.com/en/blog/red-team-tales-0x01/
+    - title: MySQL Error Based SQL Injection Using EXP
+      description: Written by [@osandamalith](https://twitter.com/osandamalith).
+      url: https://www.exploit-db.com/docs/english/37953-mysql-error-based-sql-injection-using-exp.pdf
+    - title: "SQL INJECTION AND POSTGRES - AN ADVENTURE TO EVENTUAL RCE"
+      description: Written by [@denandz](https://github.com/denandz).
+      url: https://pulsesecurity.co.nz/articles/postgres-sqli
+  - title: NoSQL Injection
+    links:
+    - title: GraphQL NoSQL Injection Through JSON Types
+      description: Written by [Pete](https://www.petecorey.com/work/).
+      url: https://www.petecorey.com/blog/2017/06/12/graphql-nosql-injection-through-json-types/
+  - title: FTP Injection
+    links:
+    - title: XML Out-Of-Band Data Retrieval
+      description: Written by [@a66at](https://twitter.com/a66at) and Alexey Osipov.
+      url: https://media.blackhat.com/eu-13/briefings/Osipov/bh-eu-13-XML-data-osipov-slides.pdf
+  - title: XXE
+    links:
+    - title: Evil XML with two encodings
+      description: Written by [Arseniy Sharoglazov](https://mohemiv.com/).
+      url: https://mohemiv.com/all/evil-xml/
+    - title: Automating local DTD discovery for XXE exploitation
+      description: Written by [Philippe Arteau](https://twitter.com/h3xstream).
+      url: https://gosecure.ai/blog/2019/07/16/automating-local-dtd-discovery-for-xxe-exploitation
+    - title: Exploiting XXE with local DTD files
+      description: Written by [Arseniy Sharoglazov](https://twitter.com/_mohemiv).
+      url: https://mohemiv.com/all/exploiting-xxe-with-local-dtd-files/
+    - title: Forcing XXE Reflection through Server Error Messages
+      description: Written by [Antti Rantasaari](https://blog.netspi.com/author/antti-rantasaari/).
+      url: https://blog.netspi.com/forcing-xxe-reflection-server-error-messages/
+    - title: Pre-authentication XXE vulnerability in the Services Drupal module
+      description: Written by [Renaud Dubourguais](https://twitter.com/_m0bius).
+      url: https://www.synacktiv.com/ressources/synacktiv_drupal_xxe_services.pdf
+    - title: XML Out-Of-Band Data Retrieval
+      description: Written by Timur Yunusov and Alexey Osipov.
+      url: https://media.blackhat.com/eu-13/briefings/Osipov/bh-eu-13-XML-data-osipov-slides.pdf
+    - title: XXE in WeChat Pay Sdk ( WeChat leave a backdoor on merchant websites)
+      description: Written by [Rose Jackcode](https://twitter.com/codeshtool).
+      url: https://seclists.org/fulldisclosure/2018/Jul/3
+    - title: XXE OOB extracting via HTTP+FTP using single opened port
+      description: Written by [skavans](https://skavans.ru/).
+      url: https://skavans.ru/en/2017/12/02/xxe-oob-extracting-via-httpftp-using-single-opened-port/
+  - title: SSRF
+    links:
+    - title: "A New Era of SSRF - Exploiting URL Parser in Trending Programming Languages!"
+      description: Written by [Orange](https://blog.orange.tw/).
+      url: https://www.blackhat.com/docs/us-17/thursday/us-17-Tsai-A-New-Era-Of-SSRF-Exploiting-URL-Parser-In-Trending-Programming-Languages.pdf
+    - title: SSRF in https://imgur.com/vidgif/url
+      description: Written by [aesteral](https://hackerone.com/aesteral).
+      url: https://hackerone.com/reports/115748
+    - title: PHP SSRF Techniques
+      description: Written by [@themiddleblue](https://medium.com/@themiddleblue).
+      url: https://medium.com/secjuice/php-ssrf-techniques-9d422cb28d51
+    - title: SSRF in Exchange leads to ROOT access in all instances
+      description: Written by [@0xacb](https://twitter.com/0xacb).
+      url: https://hackerone.com/reports/341876
+    - title: Into the Borg – SSRF inside Google production network
+      description: Written by [opnsec](https://opnsec.com/).
+      url: https://opnsec.com/2018/07/into-the-borg-ssrf-inside-google-production-network/
+    - title: "Piercing the Veil: Server Side Request Forgery to NIPRNet access"
+      description: Written by [Alyssa Herrera](https://medium.com/@alyssa.o.herrera).
+      url: https://medium.com/bugbountywriteup/piercing-the-veil-server-side-request-forgery-to-niprnet-access-c358fd5e249a
+    - title: All you need to know about SSRF and how may we write tools to do auto-detect
+      description: Written by [@Auxy233](https://twitter.com/Auxy233).
+      url: https://www.auxy.xyz/web%20security/2017/07/06/all-ssrf-knowledge.html
+    - title: AWS takeover through SSRF in JavaScript
+      description: Written by [Gwen](https://10degres.net/).
+      url: https://10degres.net/aws-takeover-through-ssrf-in-javascript/
+    - title: Instance Metadata Abuse
+      description: Shows how a server-side request forgery bug becomes cloud credential theft through the instance metadata service, and why requiring IMDSv2 session tokens with a response hop limit in the instance configuration closes the whole class of forging bugs rather than one code path, by [RansomLeak](https://ransomleak.com/).
+      url: https://ransomleak.com/exercises/instance-metadata-abuse/
+  - title: Web Cache Poisoning
+    links:
+    - title: Bypassing Web Cache Poisoning Countermeasures
+      description: Written by [@albinowax](https://twitter.com/albinowax).
+      url: https://portswigger.net/blog/bypassing-web-cache-poisoning-countermeasures
+    - title: Cache poisoning and other dirty tricks
+      description: Written by [Wallarm](https://wallarm.com/).
+      url: https://lab.wallarm.com/cache-poisoning-and-other-dirty-tricks-120468f1053f
+  - title: Header Injection
+    links:
+    - title: Java/Python FTP Injections Allow for Firewall Bypass
+      description: Written by [Timothy Morgan](https://plus.google.com/105917618099766831589).
+      url: http://blog.blindspotsecurity.com/2017/02/advisory-javapython-ftp-injections.html
+  - title: URL
+    links:
+    - title: "[dev.twitter.com] XSS"
+      description: Written by [Sergey Bobrov](https://blog.blackfan.ru/).
+      url: https://blog.blackfan.ru/2017/09/devtwittercom-xss.html
+    - title: Phishing with Unicode Domains
+      description: Written by [Xudong Zheng](https://www.xudongz.com/).
+      url: https://www.xudongz.com/blog/2017/idn-phishing/
+    - title: Some Problems Of URLs
+      description: Written by [Chris Palmer](https://noncombatant.org/about/).
+      url: https://noncombatant.org/2017/11/07/problems-of-urls/
+    - title: Unicode Domains are bad and you should feel bad for supporting them
+      description: Written by [VRGSEC](https://www.vgrsec.com/).
+      url: https://www.vgrsec.com/post20170219.html
+  - title: Others
+    links:
+    - title: Inducing DNS Leaks in Onion Web Services
+      description: Written by [@epidemics-scepticism](https://github.com/epidemics-scepticism).
+      url: https://github.com/epidemics-scepticism/writing/blob/master/onion-dns-leaks.md
+    - title: Stored XSS, and SSRF in Google using the Dataset Publishing Language
+      description: Written by [@signalchaos](https://twitter.com/signalchaos).
+      url: https://s1gnalcha0s.github.io/dspl/2018/03/07/Stored-XSS-and-SSRF-Google.html
+    - title: How I hacked Google’s bug tracking system itself for $15,600 in bounties
+      description: Written by [@alex.birsan](https://medium.com/@alex.birsan).
+      url: https://medium.com/free-code-camp/messing-with-the-google-buganizer-system-for-15-600-in-bounties-58f86cc9f9a5
+    - title: Some Tricks From My Secret Group
+      description: Written by [phithon](https://www.leavesongs.com/).
+      url: https://www.leavesongs.com/SHARE/some-tricks-from-my-secret-group.html
+- title: Browser Exploitation
+  subcategories:
+  - title: Frontend (like SOP bypass, URL spoofing, and something like that)
+    links:
+    - title: "IE11 Information disclosure - local file detection"
+      description: Written by James Lee.
+      url: https://www.facebook.com/ExploitWareLabs/photos/a.361854183878462.84544.338832389513975/1378579648872572/?type=3&theater
+    - title: JSON hijacking for the modern web
+      description: Written by [portswigger](https://portswigger.net/).
+      url: https://portswigger.net/research/json-hijacking-for-the-modern-web
+    - title: Особенности Safari в client-side атаках
+      description: Written by [Bo0oM](https://bo0om.ru/author/admin).
+      url: https://bo0om.ru/safari-client-side
+    - title: How do we Stop Spilling the Beans Across Origins?
+      description: Written by [aaj at google.com](mailto:aaj@google.com) and [mkwst at google.com](mailto:mkwst@google.com).
+      url: https://docs.google.com/document/d/1cbL-X0kV_tQ5rL8XJ3lXkV-j0pt_CfTu5ZSzYrncPDc/
+    - title: Setting arbitrary request headers in Chromium via CRLF injection
+      description: Written by [Michał Bentkowski](https://blog.bentkowski.info/).
+      url: https://blog.bentkowski.info/2018/06/setting-arbitrary-request-headers-in.html
+    - title: "The inception bar: a new phishing method"
+      description: Written by [jameshfisher](https://jameshfisher.com/).
+      url: https://jameshfisher.com/2019/04/27/the-inception-bar-a-new-phishing-method/
+    - title: Bypassing Mobile Browser Security For Fun And Profit
+      description: Written by [@rafaybaloch](https://twitter.com/@rafaybaloch).
+      url: https://www.blackhat.com/docs/asia-16/materials/asia-16-Baloch-Bypassing-Browser-Security-Policies-For-Fun-And-Profit-wp.pdf
+    - title: The Cookie Monster in Your Browsers
+      description: Written by [@filedescriptor](https://twitter.com/filedescriptor).
+      url: https://speakerdeck.com/filedescriptor/the-cookie-monster-in-your-browsers
+    - title: The world of Site Isolation and compromised renderer
+      description: Written by [@shhnjk](https://twitter.com/shhnjk).
+      url: https://speakerdeck.com/shhnjk/the-world-of-site-isolation-and-compromised-renderer
+    - title: Sending arbitrary IPC messages via overriding Function.prototype.apply
+      description: Written by [@kinugawamasato](https://twitter.com/kinugawamasato).
+      url: https://hackerone.com/reports/188086
+  - title: Backend (core of Browser implementation, and often refers to C or C++ part)
+    links:
+    - title: SSD Advisory – Chrome Turbofan Remote Code Execution
+      description: Written by [SecuriTeam Secure Disclosure (SSD)](https://blogs.securiteam.com/).
+      url: https://blogs.securiteam.com/index.php/archives/3379
+    - title: PUSHING WEBKIT'S BUTTONS WITH A MOBILE PWN2OWN EXPLOIT
+      description: Written by [@wanderingglitch](https://twitter.com/wanderingglitch).
+      url: https://www.zerodayinitiative.com/blog/2018/2/12/pushing-webkits-buttons-with-a-mobile-pwn2own-exploit
+    - title: A Methodical Approach to Browser Exploitation
+      description: Written by [RET2 SYSTEMS, INC](https://blog.ret2.io/).
+      url: https://blog.ret2.io/2018/06/05/pwn2own-2018-exploit-development/
+    - title: CVE-2017-2446 or JSC::JSGlobalObject::isHavingABadTime.
+      description: Written by [Diary of a reverse-engineer](https://doar-e.github.io/).
+      url: https://doar-e.github.io/blog/2018/07/14/cve-2017-2446-or-jscjsglobalobjectishavingabadtime/
+    - title: Breaking UC Browser
+      description: Written by [Доктор Веб](https://www.drweb.ru/).
+      url: https://habr.com/en/company/drweb/blog/452076/
+- title: PoCs
+  description: <a name="pocs-database"></a>
+  subcategories:
+  - title: Database
+    links:
+    - title: awesome-cve-poc
+      description: Curated list of CVE PoCs by [@qazbnm456](https://github.com/qazbnm456).
+      url: https://github.com/qazbnm456/awesome-cve-poc
+    - title: js-vuln-db
+      description: Collection of JavaScript engine CVEs with PoCs by [@tunz](https://github.com/tunz).
+      url: https://github.com/tunz/js-vuln-db
+    - title: Some-PoC-oR-ExP
+      description: 各种漏洞poc、Exp的收集或编写 by [@coffeehb](https://github.com/coffeehb).
+      url: https://github.com/coffeehb/Some-PoC-oR-ExP
+    - title: uxss-db
+      description: Collection of UXSS CVEs with PoCs by [@Metnew](https://github.com/Metnew).
+      url: https://github.com/Metnew/uxss-db
+    - title: SPLOITUS
+      description: Exploits & Tools Search Engine by [@i_bo0om](https://twitter.com/i_bo0om).
+      url: https://sploitus.com/
+    - title: Exploit Database
+      description: ultimate archive of Exploits, Shellcode, and Security Papers by [Offensive Security](https://www.offensive-security.com/).
+      url: https://www.exploit-db.com/
+- title: Cheetsheets
+  links:
+  - title: Capture the Flag CheatSheet
+    description: Written by [@uppusaikiran](https://github.com/uppusaikiran).
+    url: https://github.com/uppusaikiran/awesome-ctf-cheatsheet
+  - title: "XSS Cheat Sheet - 2018 Edition"
+    description: Written by [@brutelogic](https://twitter.com/brutelogic).
+    url: https://leanpub.com/xss
+- title: Tools
+  description: <a name="tools-auditing"></a>
+  subcategories:
+  - title: Auditing
+    links:
+    - title: A2SV
+      description: Auto Scanning to SSL Vulnerability by [@hahwul](https://github.com/hahwul).
+      url: https://github.com/hahwul/a2sv
+    - title: prowler
+      description: Tool for AWS security assessment, auditing and hardening by [@Alfresco](https://github.com/Alfresco).
+      url: https://github.com/Alfresco/prowler
+    - title: slurp
+      description: Evaluate the security of S3 buckets by [@hehnope](https://github.com/hehnope).
+      url: https://github.com/hehnope/slurp
+  - title: Command Injection
+    links:
+    - title: commix
+      description: Automated All-in-One OS command injection and exploitation tool by [@commixproject](https://github.com/commixproject).
+      url: https://github.com/commixproject/commix
+  - title: Reconnaissance
+    description: <a name="tools-osint"></a>
+    subcategories:
+    - title: "OSINT - Open-Source Intelligence"
+      links:
+      - title: Censys
+        description: Censys is a search engine that allows computer scientists to ask questions about the devices and networks that compose the Internet by [University of Michigan](https://umich.edu/).
+        url: https://censys.io/
+      - title: FOCA
+        description: FOCA (Fingerprinting Organizations with Collected Archives) is a tool used mainly to find metadata and hidden information in the documents its scans by [ElevenPaths](https://www.elevenpaths.com/index.html).
+        url: https://github.com/ElevenPaths/FOCA
+      - title: FOFA
+        description: Cyberspace Search Engine by [BAIMAOHUI](https://baimaohui.net/).
+        url: https://fofa.so/?locale=en
+      - title: gitrob
+        description: Reconnaissance tool for GitHub organizations by [@michenriksen](https://github.com/michenriksen).
+        url: https://github.com/michenriksen/Gitrob
+      - title: GSIL
+        description: Github Sensitive Information Leakage（Github敏感信息泄露）by [@FeeiCN](https://github.com/FeeiCN).
+        url: https://github.com/FeeiCN/GSIL
+      - title: NSFOCUS
+        description: THREAT INTELLIGENCE PORTAL by NSFOCUS GLOBAL.
+        url: https://nti.nsfocus.com/
+      - title: raven
+        description: raven is a Linkedin information gathering tool that can be used by pentesters to gather information about an organization employees using Linkedin by [@0x09AL](https://github.com/0x09AL).
+        url: https://github.com/0x09AL/raven
+      - title: Shodan
+        description: Shodan is the world's first search engine for Internet-connected devices by [@shodanhq](https://twitter.com/shodanhq).
+        url: https://www.shodan.io/
+      - title: SpiderFoot
+        description: Open source footprinting and intelligence-gathering tool by [@binarypool](https://twitter.com/binarypool).
+        url: https://github.com/smicallef/spiderfoot
+      - title: urlscan.io
+        description: Service which analyses websites and the resources they request by [@heipei](https://twitter.com/heipei).
+        url: https://urlscan.io/
+      - title: xray
+        description: XRay is a tool for recon, mapping and OSINT gathering from public networks by [@evilsocket](https://github.com/evilsocket).
+        url: https://github.com/evilsocket/xray
+      - title: ZoomEye
+        description: Cyberspace Search Engine by [@zoomeye_team](https://twitter.com/zoomeye_team).
+        url: https://www.zoomeye.org/
+      - title: "Databases - start.me"
+        description: Various databases which you can use for your OSINT research by [@technisette](https://twitter.com/technisette).
+        url: https://start.me/p/QRENnO/databases
+      - title: peoplefindThor
+        description: the easy way to find people on Facebook by [postkassen](mailto:postkassen@oejvind.dk?subject=peoplefindthor.dk%20comments).
+        url: https://peoplefindthor.dk/
+      - title: tinfoleak
+        description: The most complete open-source tool for Twitter intelligence analysis by [@vaguileradiaz](https://github.com/vaguileradiaz).
+        url: https://github.com/vaguileradiaz/tinfoleak
+      - title: Photon
+        description: Incredibly fast crawler designed for OSINT by [@s0md3v](https://github.com/s0md3v).
+        url: https://github.com/s0md3v/Photon
+      - title: ReconDog
+        description: Reconnaissance Swiss Army Knife by [@s0md3v](https://github.com/s0md3v).
+        url: https://github.com/s0md3v/ReconDog
+      - title: espi0n/Dockerfiles
+        description: Dockerfiles for various OSINT tools by [@espi0n](https://github.com/espi0n).
+        url: https://github.com/espi0n/Dockerfiles
+      - title: Raccoon
+        description: High performance offensive security tool for reconnaissance and vulnerability scanning by [@evyatarmeged](https://github.com/evyatarmeged).
+        url: https://github.com/evyatarmeged/Raccoon
+      - title: Social Mapper
+        description: Social Media Enumeration & Correlation Tool by [Jacob Wilkin (Greenwolf)](https://github.com/Greenwolf).
+        url: https://github.com/Greenwolf/social_mapper
+      - title: Marshall Extensions
+        description: OSINT and security extensions for the Marshall privacy browser, providing reconnaissance and security-testing plugins by [@bad-antics](https://github.com/bad-antics).
+        url: https://github.com/bad-antics/marshall-extensions
+      - title: OpenBuckets
+        description: Search engine for misconfigured public cloud storage buckets across any provider.
+        url: https://openbuckets.io/
+    - title: Sub Domain Enumeration
+      links:
+      - title: AQUATONE
+        description: Tool for Domain Flyovers by [@michenriksen](https://github.com/michenriksen).
+        url: https://github.com/michenriksen/aquatone
+      - title: Certificate Search
+        description: Enter an Identity (Domain Name, Organization Name, etc), a Certificate Fingerprint (SHA-1 or SHA-256) or a crt.sh ID to search certificate(s) by [@crtsh](https://github.com/crtsh).
+        url: https://crt.sh/
+      - title: Certificate Transparency
+        description: Google's Certificate Transparency project fixes several structural flaws in the SSL certificate system by [@google](https://github.com/google).
+        url: https://github.com/google/certificate-transparency
+      - title: domain_analyzer
+        description: Analyze the security of any domain by finding all the information possible by [@eldraco](https://github.com/eldraco).
+        url: https://github.com/eldraco/domain_analyzer
+      - title: EyeWitness
+        description: EyeWitness is designed to take screenshots of websites, provide some server header info, and identify default credentials if possible by [@ChrisTruncer](https://github.com/ChrisTruncer).
+        url: https://github.com/ChrisTruncer/EyeWitness
+      - title: GSDF
+        description: Domain searcher named GoogleSSLdomainFinder by [@We5ter](https://github.com/We5ter).
+        url: https://github.com/We5ter/GSDF
+      - title: subDomainsBrute
+        description: A simple and fast sub domain brute tool for pentesters by [@lijiejie](https://github.com/lijiejie).
+        url: https://github.com/lijiejie/subDomainsBrute
+      - title: VirusTotal domain information
+        description: Searching for domain information by [VirusTotal](https://www.virustotal.com/).
+        url: "https://www.virustotal.com/en/documentation/searching/#getting-domain-information"
+      - title: Sublist3r
+        description: Sublist3r is a multi-threaded sub-domain enumeration tool for penetration testers by [@aboul3la](https://github.com/aboul3la).
+        url: https://github.com/aboul3la/Sublist3r
+  - title: Code Generating
+    links:
+    - title: VWGen
+      description: Vulnerable Web applications Generator by [@qazbnm456](https://github.com/qazbnm456).
+      url: https://github.com/qazbnm456/VWGen
+  - title: Fuzzing
+    links:
+    - title: charsetinspect
+      description: Script that inspects multi-byte character sets looking for characters with specific user-defined properties by [@hack-all-the-things](https://github.com/hack-all-the-things).
+      url: https://github.com/hack-all-the-things/charsetinspect
+    - title: IPObfuscator
+      description: Simple tool to convert the IP to a DWORD IP by [@OsandaMalith](https://github.com/OsandaMalith).
+      url: https://github.com/OsandaMalith/IPObfuscator
+    - title: wfuzz
+      description: Web application bruteforcer by [@xmendez](https://github.com/xmendez).
+      url: https://github.com/xmendez/wfuzz
+    - title: domato
+      description: DOM fuzzer by [@google](https://github.com/google).
+      url: https://github.com/google/domato
+    - title: FuzzDB
+      description: Dictionary of attack patterns and primitives for black-box application fault injection and resource discovery.
+      url: https://github.com/fuzzdb-project/fuzzdb
+    - title: dirhunt
+      description: Web crawler optimized for searching and analyzing the directory structure of a site by [@nekmo](https://github.com/Nekmo).
+      url: https://github.com/Nekmo/dirhunt
+    - title: ssltest
+      description: Online service that performs a deep analysis of the configuration of any SSL web server on the public internet. Provided by [Qualys SSL Labs](https://www.ssllabs.com).
+      url: https://www.ssllabs.com/ssltest/
+    - title: fuzz.txt
+      description: Potentially dangerous files by [@Bo0oM](https://github.com/Bo0oM).
+      url: https://github.com/Bo0oM/fuzz.txt
+    - title: wayparam
+      description: Cross-platform Python CLI that fetches historical URLs from the Wayback CDX API and outputs normalized parameterized URLs for fuzzing, by [@aleff-github](https://github.com/aleff-github).
+      url: https://github.com/aleff-github/wayparam
+    - title: SpiderSuite
+      description: Cross-platform web security crawler supporting standard, headless, interactive, brute-force, and archive crawling modes, for attack-surface mapping and endpoint discovery, by [@3nock](https://github.com/3nock).
+      url: https://github.com/spidersuite/SpiderSuite
+  - title: Scanning
+    links:
+    - title: JoomlaScan
+      description: Free software to find the components installed in Joomla CMS, built out of the ashes of Joomscan by [@drego85](https://github.com/drego85).
+      url: https://github.com/drego85/JoomlaScan
+    - title: wpscan
+      description: WPScan is a black box WordPress vulnerability scanner by [@wpscanteam](https://github.com/wpscanteam).
+      url: https://github.com/wpscanteam/wpscan
+    - title: Nuclei
+      description: Nuclei is a fast tool for configurable targeted scanning based on templates offering massive extensibility and ease of use by [@projectdiscovery](https://github.com/projectdiscovery).
+      url: https://github.com/projectdiscovery/nuclei
+    - title: Vigolium
+      description: High-fidelity vulnerability scanner fusing agentic AI with native speed, modularity, and precision, maintained by [@j3ssie](https://github.com/j3ssie).
+      url: https://github.com/vigolium/vigolium
+    - title: ZAP by Checkmarx
+      description: Open-source web application security scanner maintained by the ZAP Core Team.
+      url: https://zaproxy.org
+    - title: Trust Scan
+      description: URL security scanner combining threat intelligence (URLhaus, PhishTank, Spamhaus) with 40+ scam and phishing pattern detection by [@undeadlist](https://github.com/undeadlist).
+      url: https://github.com/undeadlist/trust-scan
+    - title: ZeroTrust
+      description: Privacy-first Chrome extension that analyzes website security locally with on-device AI (WebGPU), producing trust scores from HTTPS, phishing, malicious-script, and cookie-compliance signals, by [@sattyamjjain](https://github.com/sattyamjjain).
+      url: https://github.com/sattyamjjain/zerotrust
+    - title: SecuriTool
+      description: "Free online collection of 29 client-side web security tools: web auditor, JWT attacker/decoder, CVE search, CSP evaluator, email security checker (SPF/DKIM/DMARC), subdomain scanner, and more. 100% client-side, privacy-first, open source by [@ReplikanteK](https://github.com/ReplikanteK)."
+      url: https://securitool.js.org/
+    - title: ONUS
+      description: Web vulnerability assessment platform that orchestrates multiple scanners, applies deterministic CVSS v3.1 scoring, and provides AI-assisted vulnerability analysis and remediation guidance.
+      url: https://github.com/maverickaayush/ONUS
+    - title: Crossfyre Toolchain
+      description: Recon and vulnerability scanning engines in Rust for subdomains, ports, content discovery, fingerprinting, injection testing and nuclei-style templates, with one CLI and newline-delimited JSON output by [@clickswave](https://github.com/clickswave).
+      url: https://github.com/clickswave/crossfyre-toolchain
+  - title: Penetration Testing
+    links:
+    - title: Burp Suite
+      description: Burp Suite is an integrated platform for performing security testing of web applications by [portswigger](https://portswigger.net/).
+      url: https://portswigger.net/burp/
+    - title: Astra
+      description: Automated Security Testing For REST API's by [@flipkart-incubator](https://github.com/flipkart-incubator).
+      url: https://github.com/flipkart-incubator/astra
+    - title: aws_pwn
+      description: A collection of AWS penetration testing junk by [@dagrz](https://github.com/dagrz).
+      url: https://github.com/dagrz/aws_pwn
+    - title: grayhatwarfare
+      description: Public buckets by [grayhatwarfare](https://www.grayhatwarfare.com/).
+      url: https://buckets.grayhatwarfare.com/
+    - title: TIDoS-Framework
+      description: A comprehensive web application audit framework to cover up everything from Reconnaissance and OSINT to Vulnerability Analysis by [@_tID](https://github.com/theInfectedDrake).
+      url: https://github.com/theInfectedDrake/TIDoS-Framework
+    - title: numasec
+      description: AI-driven penetration-testing platform that coordinates 10 agents and 38 vulnerability scanners covering OWASP Top 10, by [@FrancescoStabile](https://github.com/FrancescoStabile).
+      url: https://github.com/FrancescoStabile/numasec
+    - title: ARS3NAL
+      description: "Offline-first, self-hosted pentest & bug-bounty arsenal - searchable payloads, a click-to-build command generator, GTFOBins, wordlists, an embedded CyberChef, reverse shells and per-vulnerability checklists, with a live static demo - by [@inflictx](https://github.com/inflictx)."
+      url: https://github.com/inflictx/Arsenal
+    - title: Darkmoon
+      description: Open source autonomous AI penetration testing platform that orchestrates 80+ offensive tools via Markdown playbooks and MCP across web, cloud, Active Directory and Kubernetes, with an evidence trail per finding by [@ASCIT31](https://github.com/ASCIT31).
+      url: https://github.com/ASCIT31/Dark-Moon
+  - title: Offensive
+    description: <a name="tools-xss"></a>
+    subcategories:
+    - title: "XSS - Cross-Site Scripting"
+      links:
+      - title: xssor2
+        description: "XSS'OR - Hack with JavaScript by [@evilcos](https://github.com/evilcos)."
+        url: https://github.com/evilcos/xssor2
+      - title: XSStrike
+        description: XSStrike is a program which can fuzz and bruteforce parameters for XSS. It can also detect and bypass WAFs by [@s0md3v](https://github.com/s0md3v).
+        url: https://github.com/s0md3v/XSStrike
+      - title: beef
+        description: The Browser Exploitation Framework Project by [beefproject](https://beefproject.com).
+        url: https://github.com/beefproject/beef
+      - title: JShell
+        description: Get a JavaScript shell with XSS by [@s0md3v](https://github.com/s0md3v).
+        url: https://github.com/s0md3v/JShell
+      - title: csp evaluator
+        description: A tool for evaluating content-security-policies by [Csper](https://csper.io).
+        url: https://csper.io/evaluator
+    - title: SQL Injection
+      links:
+      - title: sqlmap
+        description: Automatic SQL injection and database takeover tool.
+        url: https://github.com/sqlmapproject/sqlmap
+    - title: Template Injection
+      links:
+      - title: tplmap
+        description: Code and Server-Side Template Injection Detection and Exploitation Tool by [@epinna](https://github.com/epinna).
+        url: https://github.com/epinna/tplmap
+    - title: XXE
+      links:
+      - title: dtd-finder
+        description: List DTDs and generate XXE payloads using those local DTDs by [@GoSecure](https://github.com/GoSecure).
+        url: https://github.com/GoSecure/dtd-finder
+    - title: Cross Site Request Forgery
+      links:
+      - title: XSRFProbe
+        description: The Prime CSRF Audit & Exploitation Toolkit by [@0xInfection](https://github.com/0xinfection).
+        url: https://github.com/0xInfection/XSRFProbe
+  - title: Leaking
+    links:
+    - title: CSS-Keylogging
+      description: Chrome extension and Express server that exploits keylogging abilities of CSS by [@maxchehab](https://github.com/maxchehab).
+      url: https://github.com/maxchehab/CSS-Keylogging
+    - title: DVCS-Pillage
+      description: Pillage web accessible GIT, HG and BZR repositories by [@evilpacket](https://github.com/evilpacket).
+      url: https://github.com/evilpacket/DVCS-Pillage
+    - title: dvcs-ripper
+      description: "Rip web accessible (distributed) version control systems: SVN/GIT/HG... by [@kost](https://github.com/kost)."
+      url: https://github.com/kost/dvcs-ripper
+    - title: gitleaks
+      description: Searches full repo history for secrets and keys by [@zricethezav](https://github.com/zricethezav).
+      url: https://github.com/zricethezav/gitleaks
+    - title: GitMiner
+      description: Tool for advanced mining for content on Github by [@UnkL4b](https://github.com/UnkL4b).
+      url: https://github.com/UnkL4b/GitMiner
+    - title: HTTPLeaks
+      description: All possible ways, a website can leak HTTP requests by [@cure53](https://github.com/cure53).
+      url: https://github.com/cure53/HTTPLeaks
+    - title: pwngitmanager
+      description: Git manager for pentesters by [@allyshka](https://github.com/allyshka).
+      url: https://github.com/allyshka/pwngitmanager
+    - title: snallygaster
+      description: Tool to scan for secret files on HTTP servers by [@hannob](https://github.com/hannob).
+      url: https://github.com/hannob/snallygaster
+    - title: LinkFinder
+      description: Python script that finds endpoints in JavaScript files by [@GerbenJavado](https://github.com/GerbenJavado).
+      url: https://github.com/GerbenJavado/LinkFinder
+    - title: keyFinder
+      description: Chrome extension that passively scans web pages for leaked API keys, tokens, and credentials across 10 attack surfaces using 80+ detection patterns and Shannon-entropy analysis, by [@momenbasel](https://github.com/momenbasel).
+      url: https://github.com/momenbasel/keyFinder
+  - title: Detecting
+    links:
+    - title: bXSS
+      description: bXSS is a simple Blind XSS application adapted from [cure53.de/m](https://cure53.de/m) by [@LewisArdern](https://github.com/LewisArdern).
+      url: https://github.com/LewisArdern/bXSS
+    - title: malware-jail
+      description: Sandbox for semi-automatic Javascript malware analysis, deobfuscation and payload extraction by [@HynekPetrak](https://github.com/HynekPetrak).
+      url: https://github.com/HynekPetrak/malware-jail
+    - title: repo-supervisor
+      description: Scan your code for security misconfiguration, search for passwords and secrets.
+      url: https://github.com/auth0/repo-supervisor
+    - title: retire.js
+      description: Scanner detecting the use of JavaScript libraries with known vulnerabilities by [@RetireJS](https://github.com/RetireJS).
+      url: https://github.com/RetireJS/retire.js
+    - title: sqlchop
+      description: SQL injection detection engine by [chaitin](https://chaitin.com).
+      url: https://sqlchop.chaitin.cn/
+    - title: xsschop
+      description: XSS detection engine by [chaitin](https://chaitin.com).
+      url: https://xsschop.chaitin.cn/
+    - title: OpenRASP
+      description: An open source RASP solution actively maintained by Baidu Inc. With context-aware detection algorithm the project achieved nearly no false positives. And less than 3% performance reduction is observed under heavy server load.
+      url: https://github.com/baidu/openrasp
+    - title: GuardRails
+      description: A GitHub App that provides security feedback in Pull Requests.
+      url: https://github.com/apps/guardrails
+  - title: Preventing
+    links:
+    - title: js-xss
+      description: Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist by [@leizongmin](https://github.com/leizongmin).
+      url: https://github.com/leizongmin/js-xss
+    - title: Acra
+      description: Client-side encryption engine for SQL databases, with strong selective encryption, SQL injections prevention and intrusion detection by [@cossacklabs](https://www.cossacklabs.com/).
+      url: https://github.com/cossacklabs/acra
+    - title: DOMPurify
+      description: DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG by [Cure53](https://cure53.de/).
+      url: https://github.com/cure53/DOMPurify
+    - title: Csper
+      description: A set of tools for building/evaluating/monitoring content-security-policy to prevent/detect cross site scripting by [Csper](https://csper.io).
+      url: https://csper.io
+    - title: UUSEC WAF
+      description: An open-source web application firewall and API security gateway maintained by [UUCORP](https://github.com/Safe3/).
+      url: https://github.com/Safe3/uusec-waf/
+    - title: BunkerWeb
+      description: A next-generation open-source Web Application Firewall built on nginx, maintained by [Bunkerity](https://github.com/bunkerity).
+      url: https://www.bunkerweb.io
+    - title: FCaptcha
+      description: Self-hosted CAPTCHA with behavioral analysis, vision-AI agent detection, headless-browser fingerprinting, and SHA-256 proof-of-work, maintained by [WebDecoy](https://github.com/WebDecoy).
+      url: https://github.com/WebDecoy/FCaptcha
+    - title: Pompelmi
+      description: In-process file-upload security middleware for Node.js that scans untrusted uploads before storage to detect malware, MIME spoofing, and risky archives, maintained by [pompelmi](https://github.com/pompelmi).
+      url: https://github.com/pompelmi/pompelmi
+    - title: WebDecoy
+      description: Zero-configuration WordPress bot-detection plugin combining WebDriver detection, headless-browser fingerprinting, behavioral analysis, and SHA-256 proof-of-work, maintained by [WebDecoy](https://github.com/WebDecoy).
+      url: https://github.com/WebDecoy/wordpress-plugin
+    - title: CrowdSec
+      description: Open-source collaborative IPS written in Go that analyzes visitor behavior and shares threat signals across a community of operators, maintained by [CrowdSec](https://github.com/crowdsecurity).
+      url: https://www.crowdsec.net/
+    - title: Laravel CSP Generator
+      description: Interactive Content Security Policy builder for Laravel that outputs ready-to-use PHP middleware with nonce support and violation reporting, by [@itxshakil](https://github.com/itxshakil).
+      url: https://csp-generator.shakiltech.com
+    - title: verifyfetch
+      description: Browser-side integrity verification and resumable downloads for large files using SRI hashes, defending against CDN compromise and supply-chain attacks, by [@hamzaydia](https://github.com/hamzaydia).
+      url: https://github.com/hamzaydia/verifyfetch
+  - title: Proxy
+    links:
+    - title: Charles
+      description: HTTP proxy / HTTP monitor / Reverse Proxy that enables a developer to view all of the HTTP and SSL / HTTPS traffic between their machine and the Internet.
+      url: https://www.charlesproxy.com/
+    - title: mitmproxy
+      description: Interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers by [@mitmproxy](https://github.com/mitmproxy).
+      url: https://github.com/mitmproxy/mitmproxy
+    - title: Proxelar
+      description: Single-binary intercepting proxy for HTTP, HTTPS, and WebSocket traffic that pauses and edits requests in flight, replays them, rewrites traffic with Lua hooks, and exports captures as HAR, curl, or raw HTTP, available as a terminal UI, web GUI, or headless REST API, by [@emanuele-em](https://github.com/emanuele-em).
+      url: https://github.com/emanuele-em/proxelar
+  - title: Webshell
+    links:
+    - title: reverse-shell
+      description: Reverse Shell as a Service by [@lukechilds](https://github.com/lukechilds).
+      url: https://github.com/lukechilds/reverse-shell
+    - title: Reverse-Shell-Manager
+      description: Reverse Shell Manager via Terminal [@WangYihang](https://github.com/WangYihang).
+      url: https://github.com/WangYihang/Reverse-Shell-Manager
+    - title: webshell
+      description: This is a webshell open source project by [@tennc](https://github.com/tennc).
+      url: https://github.com/tennc/webshell
+    - title: Webshell-Sniper
+      description: Manage your website via terminal by [@WangYihang](https://github.com/WangYihang).
+      url: https://github.com/WangYihang/Webshell-Sniper
+    - title: Weevely
+      description: Weaponized web shell by [@epinna](https://github.com/epinna).
+      url: https://github.com/epinna/weevely3
+    - title: nano
+      description: Family of code golfed PHP shells by [@s0md3v](https://github.com/s0md3v).
+      url: https://github.com/s0md3v/nano
+    - title: PhpSploit
+      description: Full-featured C2 framework which silently persists on webserver via evil PHP oneliner by [@nil0x42](https://github.com/nil0x42).
+      url: https://github.com/nil0x42/phpsploit
+  - title: Disassembler
+    links:
+    - title: Iaitō
+      description: Qt and C++ GUI for radare2 reverse engineering framework by [@hteso](https://github.com/hteso).
+      url: https://github.com/hteso/iaito
+    - title: plasma
+      description: Plasma is an interactive disassembler for x86/ARM/MIPS by [@plasma-disassembler](https://github.com/plasma-disassembler).
+      url: https://github.com/plasma-disassembler/plasma
+    - title: radare2
+      description: Unix-like reverse engineering framework and commandline tools by [@radare](https://github.com/radare).
+      url: https://github.com/radare/radare2
+  - title: Decompiler
+    links:
+    - title: CFR
+      description: Another java decompiler by [@LeeAtBenf](https://twitter.com/LeeAtBenf).
+      url: https://www.benf.org/other/cfr/
+    - title: Wakaru
+      description: JavaScript decompiler that splits production bundles from webpack, esbuild, Browserify, and Metro into modules and turns minified and transpiled code back into readable JavaScript, without executing it, by [@pionxzh](https://github.com/pionxzh).
+      url: https://github.com/pionxzh/wakaru
+  - title: DNS Rebinding
+    links:
+    - title: DNS Rebind Toolkit
+      description: DNS Rebind Toolkit is a frontend JavaScript framework for developing DNS Rebinding exploits against vulnerable hosts and services on a local area network (LAN) by [@brannondorsey](https://github.com/brannondorsey).
+      url: https://github.com/brannondorsey/dns-rebind-toolkit
+    - title: dref
+      description: DNS Rebinding Exploitation Framework. Dref does the heavy-lifting for DNS rebinding by [@mwrlabs](https://github.com/mwrlabs).
+      url: https://github.com/mwrlabs/dref
+    - title: Singularity of Origin
+      description: It includes the necessary components to rebind the IP address of the attack server DNS name to the target machine's IP address and to serve attack payloads to exploit vulnerable software on the target machine by [@nccgroup](https://github.com/nccgroup).
+      url: https://github.com/nccgroup/singularity
+    - title: Whonow DNS Server
+      description: A malicious DNS server for executing DNS Rebinding attacks on the fly by [@brannondorsey](https://github.com/brannondorsey).
+      url: https://github.com/brannondorsey/whonow
+  - title: Others
+    links:
+    - title: CyberChef
+      description: "The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis - by [@GCHQ](https://github.com/gchq)."
+      url: https://github.com/gchq/CyberChef
+    - title: cefdebug
+      description: Minimal code to connect to a CEF debugger by [@taviso](https://github.com/taviso).
+      url: https://github.com/taviso/cefdebug
+    - title: ctftool
+      description: Interactive CTF Exploration Tool by [@taviso](https://github.com/taviso).
+      url: https://github.com/taviso/ctftool
+    - title: ntlm_challenger
+      description: Parse NTLM over HTTP challenge messages by [@b17zr](https://github.com/b17zr).
+      url: https://github.com/b17zr/ntlm_challenger
+- title: Social Engineering Database
+  links:
+  - title: haveibeenpwned
+    description: Check if you have an account that has been compromised in a data breach by [Troy Hunt](https://www.troyhunt.com/).
+    url: https://haveibeenpwned.com/
+  - title: Hudson Rock
+    description: Check if your email or domain was compromised by infostealer malware, maintained by [Hudson Rock](https://www.hudsonrock.com/).
+    url: https://www.hudsonrock.com/threat-intelligence-cybercrime-tools
+- title: Blogs
+  links:
+  - title: BRETT BUERHAUS
+    description: Vulnerability disclosures and rambles on application security.
+    url: https://buer.haus/
+  - title: Broken Browser
+    description: Fun with Browser Vulnerabilities.
+    url: https://www.brokenbrowser.com/
+  - title: James Kettle
+    description: Head of Research at [PortSwigger Web Security](https://portswigger.net/).
+    url: http://albinowax.skeletonscribe.net/
+  - title: leavesongs
+    description: China's talented web penetrator.
+    url: https://www.leavesongs.com/
+  - title: n0tr00t
+    description: "~# n0tr00t Security Team."
+    url: https://www.n0tr00t.com/
+  - title: OpnSec
+    description: Open Mind Security!.
+    url: https://opnsec.com/
+  - title: Orange
+    description: Taiwan's talented web penetrator.
+    url: https://blog.orange.tw/
+  - title: Scrutiny
+    description: Internet Security through Web Browsers by Dhiraj Mishra.
+    url: https://datarift.blogspot.tw/
+  - title: 0Day Labs
+    description: Awesome bug-bounty and challenges writeups.
+    url: https://blog.0daylabs.com/
+  - title: Blog of Osanda
+    description: Security Researching and Reverse Engineering.
+    url: https://osandamalith.com/
+- title: Twitter Users
+  links:
+  - title: "@cure53berlin"
+    description: "[Cure53](https://cure53.de/) is a German cybersecurity firm."
+    url: https://twitter.com/cure53berlin
+  - title: "@filedescriptor"
+    description: Active penetrator often tweets and writes useful articles.
+    url: https://twitter.com/filedescriptor
+  - title: "@garethheyes"
+    description: English web penetrator.
+    url: https://twitter.com/garethheyes
+  - title: "@h3xstream"
+    description: Security Researcher, interested in web security, crypto, pentest, static analysis but most of all, samy is my hero.
+    url: https://twitter.com/h3xstream/
+  - title: "@HackwithGitHub"
+    description: Initiative to showcase open source hacking tools for hackers and pentesters.
+    url: https://twitter.com/HackwithGithub
+  - title: "@hasegawayosuke"
+    description: Japanese javascript security researcher.
+    url: https://twitter.com/hasegawayosuke
+  - title: "@kinugawamasato"
+    description: Japanese web penetrator.
+    url: https://twitter.com/kinugawamasato
+  - title: "@XssPayloads"
+    description: The wonderland of JavaScript unexpected usages, and more.
+    url: https://twitter.com/XssPayloads
+  - title: "@shhnjk"
+    description: Web and Browsers Security Researcher.
+    url: https://twitter.com/shhnjk
+- title: Practices
+  description: <a name="practices-application"></a>
+  subcategories:
+  - title: Application
+    links:
+    - title: SELinux Game
+      description: "Learn SELinux by doing. Solve Puzzles, show skillz - Written by [@selinuxgame](https://twitter.com/selinuxgame)."
+      url: https://selinuxgame.org/
+    - title: BadLibrary
+      description: "Vulnerable web application for training - Written by [@SecureSkyTechnology](https://github.com/SecureSkyTechnology)."
+      url: https://github.com/SecureSkyTechnology/BadLibrary
+    - title: Hackxor
+      description: "Realistic web application hacking game - Written by [@albinowax](https://twitter.com/albinowax)."
+      url: https://hackxor.net/
+    - title: OWASP Juice Shop
+      description: "Probably the most modern and sophisticated insecure web application - Written by [@bkimminich](https://github.com/bkimminich) and the [@owasp_juiceshop](https://twitter.com/owasp_juiceshop) team."
+      url: https://github.com/juice-shop/juice-shop
+    - title: Portswigger Web Security Academy
+      description: "Free trainings and labs - Written by [PortSwigger](https://portswigger.net/)."
+      url: https://portswigger.net/web-security
+    - title: OopsSec Store
+      description: "Intentionally vulnerable e-commerce application built with Next.js - Written by [@kOaDT](https://github.com/kOaDT)."
+      url: https://github.com/kOaDT/oss-oopssec-store
+    - title: The Next.js security-headers pitfall
+      description: Shows how a correct-looking Next.js headers() block can overwrite route-specific rules or differ from final CDN responses, with an inventory, merge, preview, deployed-route verification, and rollback workflow.
+      url: https://poszo.com/security/nextjs-headers-pitfall
+    - title: "Where the LLM Stops: Deterministic Scoring in an AI-Assisted VAPT Pipeline"
+      description: Technical write-up on designing an AI-assisted VAPT pipeline with deterministic CVSS scoring, passive confidence verification, and LLM-generated vulnerability explanations and remediation.
+      url: https://aayushyadav.hashnode.dev/where-the-llm-stops-deterministic-scoring-in-an-ai-assisted-vapt-pipeline
+    - title: The 200 That Proved Nothing
+      description: "Why a 200 OK is not proof of an access-control bug: a seeded BOLA benchmark where a model asked to confirm a secure endpoint 79 times and a downgrade-only code gate refused every one, plus the similarity thresholds, a deterministic check that failed the same way, and a plausible fix measured and rejected for making results worse."
+      url: https://aivist.dev/the-200-that-proved-nothing
+  - title: AWS
+    links:
+    - title: FLAWS
+      description: "Amazon AWS CTF challenge - Written by [@0xdabbad00](https://twitter.com/0xdabbad00)."
+      url: http://flaws.cloud/
+    - title: CloudGoat
+      description: "Rhino Security Labs' \"Vulnerable by Design\" AWS infrastructure setup tool - Written by [@RhinoSecurityLabs](https://github.com/RhinoSecurityLabs)."
+      url: https://github.com/RhinoSecurityLabs/cloudgoat
+  - title: XSS
+    links:
+    - title: alert(1) to win
+      description: "Series of XSS challenges - Written by [@steike](https://twitter.com/steike)."
+      url: https://alf.nu/alert1
+    - title: XSS Challenges
+      description: "Series of XSS challenges - Written by yamagata21."
+      url: http://xss-quiz.int21h.jp/
+    - title: XSS game
+      description: "Google XSS Challenge - Written by Google."
+      url: https://xss-game.appspot.com/
+  - title: ModSecurity / OWASP ModSecurity Core Rule Set
+    links:
+    - title: ModSecurity / OWASP ModSecurity Core Rule Set
+      description: "Series of tutorials to install, configure and tune ModSecurity and the Core Rule Set - Written by [@ChrFolini](https://twitter.com/ChrFolini)."
+      url: https://www.netnea.com/cms/apache-tutorials/
+- title: Community
+  links:
+  - title: Reddit
+    description: ""
+    url: https://www.reddit.com/r/websecurity/
+  - title: Stack Overflow
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/security
+- title: Miscellaneous
+  links:
+  - title: A glimpse into GitHub's Bug Bounty workflow
+    description: Written by [@gregose](https://github.com/gregose).
+    url: https://github.blog/2017-02-22-githubs-bug-bounty-workflow/
+  - title: awesome-bug-bounty
+    description: Comprehensive curated list of available Bug Bounty & Disclosure Programs and write-ups by [@djadmin](https://github.com/djadmin).
+    url: https://github.com/djadmin/awesome-bug-bounty
+  - title: Brute Forcing Your Facebook Email and Phone Number
+    description: Written by [PwnDizzle](https://pwndizzle.blogspot.jp/).
+    url: https://pwndizzle.blogspot.jp/2014/02/brute-forcing-your-facebook-email-and.html
+  - title: bug-bounty-reference
+    description: List of bug bounty write-up that is categorized by the bug nature by [@ngalongc](https://github.com/ngalongc).
+    url: https://github.com/ngalongc/bug-bounty-reference
+  - title: Cybersecurity Campaign Playbook
+    description: Written by [Belfer Center for Science and International Affairs](https://www.belfercenter.org/).
+    url: https://www.belfercenter.org/publication/cybersecurity-campaign-playbook
+  - title: EQGRP
+    description: Decrypted content of eqgrp-auction-file.tar.xz by [@x0rz](https://github.com/x0rz).
+    url: https://github.com/x0rz/EQGRP
+  - title: Google VRP and Unicorns
+    description: Written by [Daniel Stelter-Gliese](https://www.linkedin.com/in/daniel-stelter-gliese-170a70a2/).
+    url: https://sites.google.com/site/bughunteruniversity/behind-the-scenes/presentations/google-vrp-and-unicorns
+  - title: Infosec_Reference
+    description: Information Security Reference That Doesn't Suck by [@rmusser01](https://github.com/rmusser01).
+    url: https://github.com/rmusser01/Infosec_Reference
+  - title: notes
+    description: Some public notes by [@ChALkeR](https://github.com/ChALkeR).
+    url: https://github.com/ChALkeR/notes
+  - title: Pentest + Exploit dev Cheatsheet wallpaper
+    description: Penetration Testing and Exploit Dev CheatSheet.
+    url: https://i.imgur.com/Mr9pvq9.jpg
+  - title: The Definitive Security Data Science and Machine Learning Guide
+    description: Written by JASON TROS.
+    url: https://www.covert.io/the-definitive-security-datascience-and-machinelearning-guide/
+  - title: $7.5k Google services mix-up
+    description: Written by [Ezequiel Pereira](https://sites.google.com/site/testsitehacking/).
+    url: https://sites.google.com/site/testsitehacking/-7-5k-Google-services-mix-up
+  - title: The Bug Hunters Methodology v2.1
+    description: Written by [@jhaddix](https://twitter.com/jhaddix).
+    url: https://docs.google.com/presentation/d/1VpRT8dFyTaFpQa9jhehtmGaC7TqQniMSYbUdlHN6VrY/edit?usp=sharing
+  - title: How I exploited ACME TLS-SNI-01 issuing Let's Encrypt SSL-certs for any domain using shared hosting
+    description: Written by [@fransrosen](https://twitter.com/fransrosen).
+    url: https://labs.detectify.com/2018/01/12/how-i-exploited-acme-tls-sni-01-issuing-lets-encrypt-ssl-certs-for-any-domain-using-shared-hosting/
+  - title: "TL:DR: VPN leaks users’ IPs via WebRTC. I’ve tested seventy VPN providers and 16 of them leaks users’ IPs via WebRTC (23%)"
+    description: Written by [voidsec](https://voidsec.com/).
+    url: https://voidsec.com/vpn-leak/
+  - title: "Be careful what you copy: Invisibly inserting usernames into text with Zero-Width Characters"
+    description: Written by [@umpox](https://medium.com/@umpox).
+    url: https://medium.com/@umpox/be-careful-what-you-copy-invisibly-inserting-usernames-into-text-with-zero-width-characters-18b4e6f17b66
+  - title: Escape and Evasion Egressing Restricted Networks
+    description: Written by [Chris Patten, Tom Steele](mailto:info@optiv.com).
+    url: https://www.optiv.com/blog/escape-and-evasion-egressing-restricted-networks
+  - title: Introduction to Web Application Security
+    description: Written by [@itsC0rg1](https://twitter.com/itsC0rg1), [@jmkeads](https://twitter.com/jmkeads) and [@matir](https://twitter.com/matir).
+    url: https://www.slideshare.net/nragupathy/introduction-to-web-application-security-blackhoodie-us-2018
+  - title: Finding The Real Origin IPs Hiding Behind CloudFlare or TOR
+    description: Written by [Paul Dannewitz](https://www.secjuice.com/author/paul-dannewitz/).
+    url: https://www.secjuice.com/finding-real-ips-of-origin-servers-behind-cloudflare-or-tor/
+  - title: An example why NAT is NOT security
+    description: Written by [@0daywork](https://twitter.com/@0daywork).
+    url: https://0day.work/an-example-why-nat-is-not-security/
+  - title: WEB APPLICATION PENETRATION TESTING NOTES
+    description: Written by [Jayson](https://techvomit.net/).
+    url: https://techvomit.net/web-application-penetration-testing-notes/
+  - title: List of bug bounty writeups
+    description: Written by [Mariem](https://pentester.land/).
+    url: https://pentester.land/list-of-bug-bounty-writeups.html
+  - title: The bug bounty program that changed my life
+    description: Written by [Gwen](https://10degres.net/).
+    url: https://10degres.net/the-bug-bounty-program-that-changed-my-life/
+  - title: Why Facebook's api starts with a for loop
+    description: Written by [@AntoGarand](https://twitter.com/AntoGarand).
+    url: https://dev.to/antogarand/why-facebooks-api-starts-with-a-for-loop-1eob
+  - title: "WCTF2019: Gyotaku The Flag"
+    description: Written by [@t0nk42](https://twitter.com/t0nk42).
+    url: https://westerns.tokyo/wctf2019-gtf/wctf2019-gtf-slides.pdf
+  - title: How we abused Slack's TURN servers to gain access to internal services
+    description: Written by [@sandrogauci](https://twitter.com/sandrogauci).
+    url: https://www.enablesecurity.com/blog/slack-webrtc-turn-compromise-and-bug-bounty/
+  - title: DOS File Path Magic Tricks
+    description: Written by [@clr2of8](https://medium.com/@clr2of8).
+    url: https://medium.com/walmartglobaltech/dos-file-path-magic-tricks-5eda7a7a85fa
+  - title: How I got my first big bounty payout with Tesla
+    description: Written by [@cj.fairhead](https://medium.com/@cj.fairhead).
+    url: https://medium.com/heck-the-packet/how-i-got-my-first-big-bounty-payout-with-tesla-8d28b520162d
+  - title: Grokking Web Application Security
+    description: Hands-on introduction to web application security fundamentals by Malcolm McDonald (Manning).
+    url: https://www.manning.com/books/grokking-web-application-security
+  - title: htb-writeups
+    description: Comprehensive Hack The Box writeup collection covering 75+ web challenges including XSS, SQLi, SSTI, SSRF, and deserialization, by [@momenbasel](https://github.com/momenbasel).
+    url: https://github.com/momenbasel/htb-writeups
+  - title: "From DNS Evidence to a Finding: DNS and Mail Security Methodology"
+    description: How DNSSEC, DANE, SPF/DKIM/DMARC and SMTP transport evidence becomes a finding, with the decision logic for each, the `dig` invocations to reproduce it independently, and the false positives to expect.
+    url: https://admintoolkit.io/guides/dns-mail-security-methodology/

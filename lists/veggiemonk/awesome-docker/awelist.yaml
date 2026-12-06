@@ -1,0 +1,1337 @@
+- title: Projects
+  subcategories:
+  - title: Official Projects
+    links:
+    - title: Moby
+      description: ""
+      url: https://github.com/moby/moby
+    - title: Docker Hub
+      description: ""
+      url: https://hub.docker.com
+    - title: Docker Compose
+      description: Define and run multi-container applications with Docker.
+      url: https://github.com/docker/compose/
+    - title: Docker Registry
+      description: The Docker toolset to pack, ship, store, and deliver content
+      url: https://github.com/docker/distribution
+  - title: Engine & Runtime
+    links:
+    - title: colima
+      description: Container runtimes on macOS (and Linux) with minimal setup.
+      url: https://github.com/abiosoft/colima
+    - title: containerd
+      description: An open and reliable container runtime.
+      url: https://github.com/containerd/containerd
+    - title: cri-o
+      description: Open Container Initiative-based implementation of Kubernetes Container Runtime Interface.
+      url: https://github.com/cri-o/cri-o
+    - title: gVisor
+      description: Application Kernel for Containers.
+      url: https://github.com/google/gvisor
+    - title: lxc
+      description: "LXC - Linux Containers."
+      url: https://github.com/lxc/lxc
+    - title: Mocker
+      description: Docker-compatible container CLI for macOS, built on Apple's Containerization framework.
+      url: https://github.com/us/mocker
+    - title: podman
+      description: Libpod is a library used to create container pods. Home of Podman.
+      url: https://github.com/containers/libpod
+    - title: runc
+      description: CLI tool for spawning and running containers according to the OCI specification.
+      url: https://github.com/opencontainers/runc
+    - title: runtime-tools
+      description: Oci-runtime-tool is a collection of tools for working with the OCI runtime specification.
+      url: https://github.com/opencontainers/runtime-tools
+    - title: youki
+      description: Container runtime written in Rust, implementing the OCI runtime specification.
+      url: https://github.com/youki-dev/youki
+  - title: Building Images
+    subcategories:
+    - title: Builder
+      description: Applications designed to help or simplify building **new** images
+      links:
+      - title: ansible-bender
+        description: A tool utilising `ansible` and `buildah`.
+        url: https://github.com/ansible-community/ansible-bender
+      - title: apko
+        description: Declarative OCI image builder from apk packages; reproducible by design.
+        url: https://github.com/chainguard-dev/apko
+      - title: buildah
+        description: A tool that facilitates building OCI images.
+        url: https://github.com/containers/buildah
+      - title: BuildKit
+        description: Concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit.
+        url: https://github.com/moby/buildkit
+      - title: buildx
+        description: Official Docker CLI plugin for multi-platform builds backed by BuildKit.
+        url: https://github.com/docker/buildx
+      - title: cekit
+        description: A tool used by openshift to build base images using different build engines.
+        url: https://github.com/cekit/cekit
+      - title: dlayer
+        description: Docker layer analyzer.
+        url: https://github.com/orisano/dlayer
+      - title: docker-companion
+        description: A command line tool written in Golang to squash and unpack docker images.
+        url: https://github.com/mudler/docker-companion
+      - title: docker-repack
+        description: Repacks a Docker image into a smaller, more efficient version that makes it significantly faster to pull.
+        url: https://github.com/orf/docker-repack
+      - title: DockerSlim
+        description: shrinks fat Docker images creating the smallest possible images.
+        url: https://github.com/docker-slim/docker-slim
+      - title: earthly
+        description: Containerized build automation with Dockerfile-meets-Makefile syntax.
+        url: https://github.com/earthly/earthly
+      - title: essex
+        description: "Boilerplate for Docker Based Projects: Essex is a CLI utility written in bash to quickly setup clean and consistent Docker projects with Makefile driven workflows."
+        url: https://github.com/utensils/essex
+      - title: HPC Container Maker
+        description: Generates Dockerfiles from a high level Python recipe, including building blocks for High-Performance Computing components.
+        url: https://github.com/NVIDIA/hpc-container-maker
+      - title: img
+        description: Standalone, daemon-less, unprivileged Dockerfile and OCI compatible container image builder.
+        url: https://github.com/genuinetools/img
+      - title: ko
+        description: Build and deploy Go applications as container images without a Dockerfile.
+        url: https://github.com/ko-build/ko
+      - title: nix2container
+        description: Build OCI images with Nix without `docker load` round-trips.
+        url: https://github.com/nlewo/nix2container
+      - title: packer
+        description: Hashicorp tool to build machine images including docker image integrated with configuration management tools like chef, puppet, ansible.
+        url: https://developer.hashicorp.com/packer/integrations/hashicorp/docker/latest/components/builder/docker
+      - title: Production-Ready Python Containers
+        description: ":yen: A template for creating production-ready Docker images for Python applications."
+        url: https://pythonspeed.com/products/pythoncontainer/
+      - title: RAUDI
+        description: A tool to automatically update (and optionally push to Docker Hub) Docker Images for 3rd party software whenever theres is a new release/update/commit.
+        url: https://github.com/cybersecsi/RAUDI
+      - title: runlike
+        description: Generate `docker run`command and options from running containers.
+        url: https://github.com/lavie/runlike
+      - title: Whaler
+        description: Program to reverse Docker images into Dockerfiles.
+        url: https://github.com/P3GLEG/Whaler
+    - title: Base Images
+      description: Minimal, hardened, or purpose-built container base images.
+      links:
+      - title: Chainguard Images
+        description: Minimal, signed, SBOM-attested container images built on Wolfi.
+        url: https://github.com/chainguard-images/images
+      - title: distroless
+        description: Language focused docker images, minus the operating system.
+        url: https://github.com/GoogleContainerTools/distroless
+      - title: melange
+        description: Build apk packages from declarative YAML for use with apko.
+        url: https://github.com/chainguard-dev/melange
+      - title: nginx-lua
+        description: Latest Nginx with LuaJIT on six base distros (Alma, Alpine, Amazon, Debian, Fedora, Ubuntu).
+        url: https://github.com/fabiocicerchia/nginx-lua
+      - title: pglayers
+        description: Pre-built PostgreSQL extensions as composable Docker layers. 50+ extensions, ready-to-use combined images (full, Azure-compatible).
+        url: https://github.com/pglayers/pglayers
+      - title: Wolfi
+        description: Undistro Linux designed for containers; glibc-based, signed, daily SBOMs.
+        url: https://github.com/wolfi-dev/os
+    - title: Dockerfile
+      links:
+      - title: Dockerfile Generator
+        description: "`dfg` is both a Go library and an executable that produces valid Dockerfiles using various input channels."
+        url: https://github.com/ozankasikci/dockerfile-generator
+      - title: Dockershelf
+        description: A repository that serves as a collector for docker recipes that are universal, efficient and slim. Images are updated, tested and published daily via a Travis cron job.
+        url: https://github.com/Dockershelf/dockershelf
+      - title: Dofigen
+        description: A Dockerfile generator using a simplified description in YAML or JSON format.
+        url: https://github.com/lenra-io/dofigen
+      - title: Trsuted Builds
+        description: Trusted Automated Docker Builds. Dockerfile Project maintains a central repository of Dockerfile for various popular open source software services runnable on a Docker container.
+        url: https://dockerfile.github.io/
+    - title: Linter
+      links:
+      - title: Dockadvisor
+        description: Lightweight Dockerfile linter with 60+ rules, quality scoring, and security checks.
+        url: https://github.com/deckrun/dockadvisor
+      - title: docker-image-size-limit
+        description: A tool to keep an eye on your docker images size.
+        url: https://github.com/wemake-services/docker-image-size-limit
+      - title: Hadolint
+        description: A Dockerfile linter that checks for best practices, common mistakes, and is also able to lint any bash written in `RUN` instructions;.
+        url: https://github.com/hadolint/hadolint
+  - title: Image Lifecycle
+    subcategories:
+    - title: Registry
+      description: Services to securely store your Docker images.
+      links:
+      - title: Amazon Elastic Container Registry
+        description: ":yen: Amazon Elastic Container Registry (ECR) is a fully-managed Docker container registry that makes it easy for developers to store, manage, and deploy Docker container images."
+        url: https://aws.amazon.com/ecr/
+      - title: Azure Container Registry
+        description: ":yen: Manage a Docker private registry as a first-class Azure resource."
+        url: "https://azure.microsoft.com/en-us/products/container-registry/#overview"
+      - title: Cloudsmith
+        description: ":yen: A fully managed package management SaaS, with first-class support for public and private Docker registries (and many others, incl. Helm charts for the Kubernetes ecosystem). Has a generous free-tier and is also completely free for open-source."
+        url: https://cloudsmith.com/product/formats/docker-registry
+      - title: Container Registry Service
+        description: ":yen: Harbor based Container Management Solution as a Service for teams and organizations. Free tier offers 1 GB storage for private repositories."
+        url: https://container-registry.com/
+      - title: Cycle.io
+        description: ":yen: Bare-metal container hosting."
+        url: https://cycle.io/
+      - title: DigitalOcean
+        description: ":yen: DigitalOcean Container Registry."
+        url: https://www.digitalocean.com/products/container-registry
+      - title: Docker Hub
+        description: provided by Docker Inc.
+        url: https://hub.docker.com/
+      - title: Docker Registry v2
+        description: The Docker toolset to pack, ship, store, and deliver content
+        url: https://github.com/docker/distribution
+      - title: Dragonfly
+        description: Provide efficient, stable and secure file distribution and image acceleration based on p2p technology.
+        url: https://github.com/dragonflyoss/Dragonfly2
+      - title: GCP Artifact Registry
+        description: ":yen: Fast, private Docker image storage on Google Cloud Platform."
+        url: https://docs.cloud.google.com/artifact-registry/docs
+      - title: Gitea Container Registry
+        description: Integrated Docker registry in Gitea, ideal for private, small-scale image hosting.
+        url: https://docs.gitea.com/usage/packages/container
+      - title: GitHub Container Registry
+        description: GitHub's solution for storing and managing Docker images, with tight integration into GitHub Actions.
+        url: https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry
+      - title: GitLab Container Registry
+        description: Registry focused on using its images in GitLab CI.
+        url: https://docs.gitlab.com/user/packages/container_registry/
+      - title: Granite Registry
+        description: ":yen: Store private Docker images alongside the workloads that pull them, with scoped read-only and read-write keys."
+        url: https://granite.so/products/docker-registry
+      - title: Harbor
+        description: An open source trusted cloud native registry project that stores, signs, and scans content. Supports replication, user management, access control and activity auditing.
+        url: https://github.com/goharbor/harbor
+      - title: JFrog Artifactory
+        description: ":yen: Artifact Repository Manager, can be used as private Docker Registry as well."
+        url: https://jfrog.com/artifactory/
+      - title: kontain.me
+        description: On-demand container image registry that builds and serves images when they are pulled.
+        url: https://github.com/imjasonh/kontain.me
+      - title: Kraken
+        description: Uber's Highly scalable P2P docker registry, capable of distributing TBs of data in seconds.
+        url: https://github.com/uber/kraken
+      - title: NORA
+        description: Lightweight multi-protocol artifact registry supporting Docker, Maven, npm, Cargo and PyPI in a single 32MB binary. Pull-through cache, Web UI, Prometheus metrics, RBAC auth.
+        url: https://github.com/getnora-io/nora
+      - title: nscr
+        description: A light-weight, self-contained container registry that's easy to run and maintain.
+        url: https://github.com/jhstatewide/nscr
+      - title: Quay.io
+        description: ":yen: Secure hosting for private Docker repositories."
+        url: https://quay.io/
+      - title: Registryo
+        description: UI and token based authentication server for onpremise docker registry.
+        url: https://github.com/inmagik/registryo
+      - title: RepoFlow
+        description: A simple and easy-to-use package management platform with Docker support alongside other formats like PyPI, Maven, npm, and Helm. Includes smart search, built-in Docker image scanning, and a great free option for both self-hosted and cloud use.
+        url: https://www.repoflow.io
+      - title: Sonatype Nexus Repository
+        description: Manage binaries and build artifacts across your software supply chain.
+        url: https://www.sonatype.com/products/sonatype-nexus-repository
+    - title: Registry CLI
+      description: Daemonless command-line tools for inspecting, copying, and manipulating images in OCI/Docker registries.
+      links:
+      - title: crane
+        description: Lightweight CLI to manipulate registry images, from `go-containerregistry`.
+        url: https://github.com/google/go-containerregistry/tree/main/cmd/crane
+      - title: go-containerregistry
+        description: Go library and CLI tools (`crane`, `gcrane`, `registry`) for working with container registries.
+        url: https://github.com/google/go-containerregistry
+      - title: oras
+        description: Push and pull arbitrary OCI artifacts to and from any OCI registry.
+        url: https://github.com/oras-project/oras
+      - title: regctl
+        description: Daemonless registry client; copy, inspect, modify, and sign OCI images.
+        url: https://github.com/regclient/regclient
+      - title: skopeo
+        description: "Work with remote image registries: retrieve information, copy images, sign content."
+        url: https://github.com/containers/skopeo
+    - title: Image Scanning & SBOM
+      description: Image vulnerability scanners, SBOM generators, and digest pinning tools. Commercial entries marked `:yen:`.
+      links:
+      - title: Anchor
+        description: A tool to ensure reproducible builds by pinning dependencies inside your Dockerfiles.
+        url: https://github.com/SongStitch/anchor/
+      - title: Anchor Enterprise
+        description: ":yen: Analyze images for CVE vulnerabilities and against custom security policies."
+        url: https://anchore.com/
+      - title: BomLens
+        description: Scan container images (plus source, binaries, and firmware) into CycloneDX SBOMs with vulnerability, license, and notice reports. Ships as a single Docker image with a web UI.
+        url: https://github.com/sktelecom/bomlens
+      - title: Clair
+        description: Clair is an open source project for the static analysis of vulnerabilities in appc and docker containers.
+        url: https://github.com/quay/clair
+      - title: Docker Scout
+        description: Official Docker CLI for SBOM generation, vulnerability analysis, and policy evaluation.
+        url: https://github.com/docker/scout-cli
+      - title: Grype
+        description: A vulnerability scanner for container images, filesystems and SBOMs.
+        url: https://github.com/anchore/grype
+      - title: oscap-docker
+        description: OpenSCAP provides oscap-docker tool which is used to scan Docker containers and images.
+        url: https://github.com/OpenSCAP/openscap
+      - title: pindock
+        description: Pin and update Docker image digests in Dockerfiles and compose files.
+        url: https://github.com/deadnews/pindock
+      - title: Syft
+        description: CLI tool and library for generating a Software Bill of Materials (SBOM) from container images and filesystems.
+        url: https://github.com/anchore/syft
+      - title: Trivy
+        description: Aqua Security's open source simple and comprehensive vulnerability scanner for containers (suitable for CI).
+        url: https://github.com/aquasecurity/trivy
+    - title: Supply Chain
+      description: Signing, attestation, and provenance for container images.
+      links:
+      - title: cosign
+        description: Container signing, verification, and transparency log for OCI artifacts.
+        url: https://github.com/sigstore/cosign
+      - title: in-toto
+        description: Framework for supply chain attestations; underpins SLSA and cosign provenance.
+        url: https://github.com/in-toto/in-toto
+      - title: policy-controller
+        description: Kubernetes admission controller enforcing cosign signatures on container images.
+        url: https://github.com/sigstore/policy-controller
+      - title: witness
+        description: Generate and verify in-toto attestations across the build pipeline.
+        url: https://github.com/in-toto/witness
+  - title: Running Containers
+    subcategories:
+    - title: Composition
+      links:
+      - title: Composerize
+        description: Convert docker run commands into docker-compose files.
+        url: https://github.com/magicmark/composerize
+      - title: ctk
+        description: Visual composer for container based workloads.
+        url: https://github.com/ctk-hq/ctk
+      - title: kompose
+        description: Go from Docker Compose to Kubernetes.
+        url: https://github.com/kubernetes/kompose
+      - title: plash
+        description: "A container run and build engine - runs inside docker."
+        url: https://github.com/ihucos/plash
+      - title: podman-compose
+        description: A script to run docker-compose.yml using podman.
+        url: https://github.com/containers/podman-compose
+      - title: Smalte
+        description: Dynamically configure applications that require static configuration in docker container.
+        url: https://github.com/roquie/smalte
+    - title: Orchestration
+      links:
+      - title: CloudSlang
+        description: CloudSlang is a workflow engine to create Docker process automation.
+        url: https://github.com/CloudSlang/cloud-slang
+      - title: docker rollout
+        description: Zero downtime deployment for Docker Compose services.
+        url: https://github.com/Wowu/docker-rollout
+      - title: Kubernetes
+        description: Open source orchestration system for Docker containers by Google.
+        url: https://github.com/kubernetes/kubernetes
+      - title: Mesos
+        description: Resource/Job scheduler for containers, VM's and physical hosts.
+        url: https://github.com/apache/mesos
+      - title: Nebula
+        description: A Docker orchestration tool designed to manage massive scale distributed clusters.
+        url: https://github.com/nebula-orchestrator
+      - title: Nomad
+        description: Easily deploy applications at any scale. A Distributed, Highly Available, Datacenter-Aware Scheduler.
+        url: https://github.com/hashicorp/nomad
+      - title: Rancher
+        description: An open source project that provides a complete platform for operating Docker in production.
+        url: https://github.com/rancher/rancher
+      - title: Swarm-cronjob
+        description: Create jobs on a time-based schedule on Swarm.
+        url: https://github.com/crazy-max/swarm-cronjob
+    - title: Deployment & Platforms
+      description: Self-hosted and managed cloud platforms (PaaS/CaaS, deployment automation). Commercial entries marked `:yen:`.
+      links:
+      - title: Amazon ECS
+        description: ":yen: A management service on EC2 that supports Docker containers."
+        url: https://aws.amazon.com/ecs/
+      - title: Appfleet
+        description: ":yen: Edge platform to deploy and manage containerized services globally; routes traffic to the closest location for low latency."
+        url: https://appfleet.com/
+      - title: Azure AKS
+        description: ":yen: Fully managed Kubernetes container orchestration service."
+        url: https://azure.microsoft.com/en-us/products/kubernetes-service/
+      - title: blackfish
+        description: A CoreOS VM to build swarm clusters for Dev & Production.
+        url: https://gitlab.com/blackfish/blackfish
+      - title: BosnD
+        description: "BosnD, the boatswain daemon - A dynamic configuration file writer & service reloader for dynamically changing container environments."
+        url: https://gitlab.com/n0r1sk/bosnd
+      - title: caprover
+        description: "[Previously known as CaptainDuckDuck] Automated Scalable Webserver Package (automated Docker+nginx) - Heroku on Steroids."
+        url: https://github.com/caprover/caprover
+      - title: Cloud 66
+        description: ":yen: Full-stack hosted container management as a service."
+        url: https://www.cloud66.com
+      - title: Cloud Run Compose
+        description: ":yen: Deploy `docker-compose.yaml` files directly to Google Cloud Run as a managed service."
+        url: https://docs.cloud.google.com/run/docs/deploy-run-compose
+      - title: Convox Rack
+        description: Convox Rack is open source PaaS built on top of expert infrastructure automation and devops best practices.
+        url: https://github.com/convox/rack
+      - title: docker-to-iac
+        description: Translate docker run and commit into Infrastructure as Code templates for AWS, Render.com and DigitalOcean.
+        url: https://github.com/deploystackio/docker-to-iac
+      - title: doco-cd
+        description: Lightweight GitOps and Continuous Deployment tool to deploy Docker Compose projects and Swarm stacks using polling and webhooks.
+        url: https://github.com/kimdre/doco-cd
+      - title: Dokku
+        description: Docker powered mini-Heroku that helps you build and manage the lifecycle of applications.
+        url: https://github.com/dokku/dokku
+      - title: Exoframe
+        description: A self-hosted tool that allows simple one-command deployments using Docker.
+        url: https://github.com/exoframejs/exoframe
+      - title: Giant Swarm
+        description: ":yen: Simple microservice infrastructure. Deploy your containers in seconds."
+        url: https://www.giantswarm.io/
+      - title: Google Container Engine
+        description: ":yen: Docker containers on Google Cloud Computing powered by [Kubernetes][kubernetes]."
+        url: https://docs.cloud.google.com/kubernetes-engine/docs
+      - title: Grafeas
+        description: A common API for metadata about containers, from image and build details to security vulnerabilities.
+        url: https://github.com/grafeas/grafeas
+      - title: Mesosphere DC/OS Platform
+        description: ":yen: Integrated platform for data and containers built on Apache Mesos."
+        url: https://d2iq.com/products/dcos
+      - title: OpenRun
+        description: Builds, deploys, proxies, authenticates and auto-pauses web apps with Docker or Kubernetes.
+        url: https://github.com/openrundev/openrun
+      - title: OpenShift
+        description: An open source PaaS built on [Kubernetes][kubernetes] and optimized for Dockerized app development and deployment by [Red Hat](https://www.redhat.com/en)
+        url: https://okd.io/
+      - title: Red Hat OpenShift Dedicated
+        description: ":yen: Fully-managed Red Hat® OpenShift® service on Amazon Web Services and Google Cloud."
+        url: https://www.redhat.com/en/technologies/cloud-computing/openshift/dedicated
+      - title: swarm-ansible
+        description: Swarm-Ansible bootstraps a production-ready swarm cluster using ansible. Comes with tools to automate CI, help monitoring and traefik pre-configured for SSL certificates and simple-auth. Comes with a private registry and more!.
+        url: https://github.com/LombardiDaniel/swarm-ansible?tab=readme-ov-file
+      - title: SwarmManagement
+        description: Swarm Management is a python application, installed with pip. The application makes it easy to manage a Docker Swarm by configuring a single yaml file describing which stacks to deploy, and which networks, configs or secrets to create.
+        url: https://github.com/hansehe/SwarmManagement
+      - title: Triton
+        description: ":yen: Elastic container-native infrastructure."
+        url: https://www.joyent.com/
+      - title: Tsuru
+        description: Tsuru is an extensible and open source Platform as a Service software.
+        url: https://github.com/tsuru/tsuru
+      - title: werf
+        description: Werf is a CI/CD tool for building Docker images efficiently and deploying them to Kubernetes using GitOps.
+        url: https://github.com/werf/werf
+    - title: Garbage Collection
+      links:
+      - title: docker-custodian
+        description: Keep docker hosts tidy.
+        url: https://github.com/Yelp/docker-custodian
+      - title: Docuum
+        description: Least recently used (LRU) eviction of Docker images.
+        url: https://github.com/stepchowfun/docuum
+  - title: Networking & Proxies
+    subcategories:
+    - title: Networking
+      description: Container networking, overlay networks, DNS/service-discovery bridges.
+      links:
+      - title: Calico
+        description: Calico is a pure layer 3 virtual network that allows containers over multiple docker-hosts to talk to each other.
+        url: https://github.com/projectcalico/calico
+      - title: docker-dns
+        description: Lightweight DNS forwarder for Docker containers, resolves container names with custom suffixes (e.g. `.docker`) on the host to simplify service discovery.
+        url: https://github.com/bytesharky/docker-dns
+      - title: Flannel
+        description: Flannel is a virtual network that gives a subnet to each host for use with container runtimes.
+        url: https://github.com/coreos/flannel/
+      - title: netshoot
+        description: The netshoot container has a powerful set of networking tools to help troubleshoot Docker networking issues.
+        url: https://github.com/nicolaka/netshoot
+      - title: Pipework
+        description: Software-Defined Networking for Linux Containers, Pipework works with "plain" LXC containers, and with the awesome Docker.
+        url: https://github.com/jpetazzo/pipework
+      - title: registrator
+        description: Service registry bridge for Docker.
+        url: https://github.com/gliderlabs/registrator
+    - title: Reverse Proxy
+      description: Container-aware reverse proxies, ingress, and TLS-terminating front-ends with auto-discovery.
+      links:
+      - title: BunkerWeb
+        description: Open-source and next-gen Web Application Firewall (WAF).
+        url: https://github.com/bunkerity/bunkerweb
+      - title: caddy-docker-proxy
+        description: Caddy-based reverse proxy, configured with service or container labels.
+        url: https://github.com/lucaslorentz/caddy-docker-proxy
+      - title: caddy-docker-upstreams
+        description: Docker upstreams module for Caddy, configured with container labels.
+        url: https://github.com/invzhi/caddy-docker-upstreams
+      - title: Docker Dnsmasq Updater
+        description: Update a remote dnsmasq server with Docker container hostnames.
+        url: https://github.com/moonbuggy/docker-dnsmasq-updater
+      - title: docker-flow-proxy
+        description: Reconfigures proxy every time a new service is deployed, or when a service is scaled.
+        url: https://github.com/docker-flow/docker-flow-proxy
+      - title: Let's Encrypt Nginx-proxy Companion
+        description: A lightweight companion container for the nginx-proxy. It allow the creation/renewal of Let's Encrypt certificates automatically.
+        url: https://github.com/nginx-proxy/docker-letsencrypt-nginx-proxy-companion
+      - title: mesh-router
+        description: Free domain(nsl.sh) provider for Docker containers with automatic HTTPS routing. Uses Wireguard VPN to securely route subdomain requests across networks. Ideal for self-hosted NAS and cloud deployments.
+        url: https://github.com/Yundera/mesh-router
+      - title: Nginx Proxy Manager
+        description: A beautiful web interface for proxying web based services with SSL.
+        url: https://github.com/jc21/nginx-proxy-manager
+      - title: nginx-proxy
+        description: Automated nginx proxy for Docker containers using docker-gen.
+        url: https://github.com/nginx-proxy/nginx-proxy
+      - title: OpenResty Manager
+        description: The easiest using, powerful and beautiful OpenResty Manager(Nginx Enhanced Version), open source alternative to OpenResty Edge.
+        url: https://github.com/Safe3/openresty-manager
+      - title: Swarm Router
+        description: A zero config service name based router for docker swarm mode with a fresh and more secure approach.
+        url: https://github.com/flavioaiello/swarm-router
+      - title: Træfɪk
+        description: Automated reverse proxy and load-balancer for Docker, Mesos, Consul, Etcd.
+        url: https://github.com/containous/traefik
+  - title: Storage & Data
+    links:
+    - title: Docker Volume Backup
+      description: Backup Docker volumes locally or to any S3 compatible storage.
+      url: https://github.com/offen/docker-volume-backup
+    - title: Label Backup
+      description: A lightweight, Docker-aware backup agent that automatically discovers and backs up containerized databases (PostgreSQL, MySQL, MongoDB, Redis) based on Docker labels. Supports local storage and S3-compatible destinations with flexible scheduling via cron expressions.
+      url: https://github.com/resulgg/label-backup
+    - title: Netshare
+      description: Docker NFS, AWS EFS, Ceph & Samba/CIFS Volume Plugin.
+      url: https://github.com/ContainX/docker-volume-netshare
+    - title: portworx
+      description: ":yen: Decentralized storage solution for persistent, shared and replicated volumes."
+      url: https://portworx.com
+    - title: quobyte
+      description: ":yen: Fully fault-tolerant distributed file system with a docker volume driver."
+      url: https://www.quobyte.com/
+    - title: resq
+      description: Restic-powered Docker backups for volumes, databases, and .env files, with or without stopping containers. Works with local, SSH, or any S3 compatible storage.
+      url: https://github.com/mashb1t/resq
+    - title: REX-Ray
+      description: provides a vendor agnostic storage orchestration engine. The primary design goal is to provide persistent storage for Docker, Kubernetes, and Mesos.
+      url: https://github.com/rexray/rexray
+  - title: Observability
+    description: Monitor Docker hosts, containers, and the services running inside them. Self-hosted and SaaS together; commercial entries marked `:yen:`.
+    links:
+    - title: ADRG
+      description: Dynamic Docker resource governor using cgroups v2 to manage system load.
+      url: https://github.com/jaldertech/adrg
+    - title: AppDynamics
+      description: ":yen: Docker Monitoring extension gathers metrics from the Docker Remote API, either using Unix Socket or TCP."
+      url: https://github.com/Appdynamics/docker-monitoring-extension
+    - title: Autoheal
+      description: Monitor and restart unhealthy docker containers automatically.
+      url: https://github.com/willfarrell/docker-autoheal
+    - title: Better Stack
+      description: ":yen: A Docker-compatible observability stack that delivers log aggregation and uptime monitoring for containerized apps."
+      url: https://betterstack.com/community/guides/scaling-docker/
+    - title: cAdvisor
+      description: Analyzes resource usage and performance characteristics of running containers.
+      url: https://github.com/google/cadvisor
+    - title: Datadog
+      description: ":yen: Full-stack monitoring service with first-class Docker, Kubernetes, and Mesos support."
+      url: https://www.datadoghq.com/
+    - title: DLIA
+      description: DLIA is an AI-powered Docker log monitoring agent that uses Large Language Models (LLMs) to intelligently analyze container logs, detect anomalies, and provide contextual insights over time.
+      url: https://github.com/zorak1103/dlia
+    - title: docker-exporter
+      description: Lightweight Prometheus exporter for Docker container metrics written in Rust. Correct cgroup v2 memory working set on ARM64 (Raspberry Pi 5), runs non-root with a read-only socket, ~7 MiB idle RAM.
+      url: https://github.com/dlepaux/docker-exporter
+    - title: Docker-Sentinel
+      description: Automated container updates with per-container policies, rollback safety, and a real-time web dashboard.
+      url: https://github.com/Will-Luck/Docker-Sentinel
+    - title: DockProbe
+      description: Lightweight Docker monitoring dashboard in a single container. Real-time metrics, 6 anomaly detection rules, Telegram alerts, and 16 automated security scans. Zero config, ~50MB RAM.
+      url: https://github.com/deep-on/dockprobe
+    - title: DockProc
+      description: I/O monitoring for containers on processlevel.
+      url: https://gitlab.com/n0r1sk/dockproc
+    - title: dockprom
+      description: Docker hosts and containers monitoring with Prometheus, Grafana, cAdvisor, NodeExporter and AlertManager.
+      url: https://github.com/stefanprodan/dockprom
+    - title: Doku
+      description: Doku is a simple web-based application that allows you to monitor Docker disk usage.
+      url: https://github.com/amerkurev/doku
+    - title: Dozzle
+      description: Monitor container logs in real-time with a browser or mobile device.
+      url: dozzle
+    - title: Drydock
+      description: Container update monitoring with web dashboard, 23 registry providers, 20 notification triggers, and distributed agent architecture.
+      url: https://github.com/CodesWhat/drydock
+    - title: Dynatrace
+      description: ":yen: Monitor containerized applications without installing agents or modifying your Run commands."
+      url: https://docs.dynatrace.com/docs/observe/infrastructure-observability/container-platform-monitoring
+    - title: Grafana Docker Dashboard Template
+      description: A template for your Docker, Grafana and Prometheus stack.
+      url: https://grafana.com/grafana/dashboards/179-docker-prometheus-monitoring/
+    - title: groundcover
+      description: ":yen: Monitor Docker containers via an eBPF host sensor — logs, metrics, traces, and APM, deployed inside the user's own cloud (BYOC)."
+      url: https://www.groundcover.com/
+    - title: InfraCanvas
+      description: Live visual map of containers, pods, volumes, and networks on any Linux server. Single binary, WebSocket-powered live updates.
+      url: https://github.com/bytestrix/InfraCanvas
+    - title: Maintenant
+      description: Self-discovering infrastructure monitoring for Docker and Kubernetes. Auto-detects containers via labels, with endpoint monitoring, heartbeats, TLS certificates, resource metrics, update intelligence, and a built-in status page. Single binary with embedded SPA.
+      url: https://github.com/kolapsis/maintenant
+    - title: metriclens
+      description: Auto-discovers Prometheus metrics endpoints across Docker Compose services and visualizes them in a local web UI.
+      url: https://github.com/tyshkovskii/metriclens
+    - title: Middleware
+      description: ":yen: Monitor Docker hosts, containers, logs, and application performance from a unified observability platform."
+      url: https://middleware.io/
+    - title: Site24x7
+      description: ":yen: Docker Monitoring for DevOps and IT, SaaS Pay-per-Host model."
+      url: https://www.site24x7.com/docker-monitoring.html
+    - title: Sysdig Monitor
+      description: ":yen: Software or SaaS service that monitors, alerts, and troubleshoots containers using system calls; container-specific features for Docker and Kubernetes."
+      url: https://www.sysdig.com/products/monitor
+    - title: Wiremap
+      description: A self-hosted visual Docker network topology explorer with real-time log streaming, live stats, embedded terminal, and container inspection.
+      url: https://github.com/codeofmario/wiremap
+  - title: Security
+    description: Container hardening, runtime security, policy, compliance, and forensics. Self-hosted and commercial together; commercial entries marked `:yen:`.
+    links:
+    - title: Aqua Security
+      description: ":yen: Securing container-based applications from Dev to Production on any platform."
+      url: https://www.aquasec.com
+    - title: buildcage
+      description: Restricts outbound network access during Docker builds to prevent supply chain attacks, working as a drop-in BuildKit remote driver for Docker Buildx, with ready-to-use GitHub Actions.
+      url: https://github.com/dash14/buildcage
+    - title: CetusGuard
+      description: CetusGuard is a tool that protects the Docker daemon socket by filtering calls to its API endpoints.
+      url: https://github.com/hectorm/cetusguard
+    - title: Checkov
+      description: Static analysis for infrastructure as code manifests (Terraform, Kubernetes, Cloudformation, Helm, Dockerfile, Kustomize) find security misconfiguration and fix them.
+      url: https://github.com/bridgecrewio/checkov
+    - title: compose-lint
+      description: Lints Docker Compose files for security misconfigurations — privileged containers, unpinned images, Docker socket mounts, plaintext credentials — grounded in OWASP and the CIS Docker Benchmark.
+      url: https://github.com/tmatens/compose-lint
+    - title: container-explorer
+      description: Forensic utility to explore Docker and containerd container details from mounted disk images.
+      url: https://github.com/google/container-explorer
+    - title: Deepfence Threat Mapper
+      description: Powerful runtime vulnerability scanner for kubernetes, virtual machines and serverless.
+      url: https://github.com/deepfence/ThreatMapper
+    - title: Den
+      description: Self-hosted sandbox runtime for AI agents with Docker containers, security hardening, REST API and WebSocket support.
+      url: https://github.com/us/den
+    - title: docker-bench-security
+      description: Script that checks for dozens of common best-practices around deploying Docker containers in production.
+      url: https://github.com/docker/docker-bench-security
+    - title: docker-socket-proxy
+      description: HAProxy-based fine-grained filter for the Docker API socket; widely used to expose a restricted socket to reverse proxies and homelab stacks.
+      url: https://github.com/Tecnativa/docker-socket-proxy
+    - title: KICS
+      description: An infrastructure-as-code scanning tool, find security vulnerabilities, compliance issues, and infrastructure misconfigurations early in the development cycle. Can be extended for additional policies.
+      url: https://github.com/checkmarx/kics
+    - title: Prisma Cloud
+      description: ":yen: (Previously Twistlock Security Suite) detects vulnerabilities, hardens container images, and enforces security policies across the lifecycle of applications."
+      url: https://www.paloaltonetworks.com/prisma/cloud
+    - title: segspec
+      description: Extracts network dependencies from Docker Compose, Kubernetes manifests, Helm charts, and other config files to generate Kubernetes NetworkPolicies with evidence tracing.
+      url: https://github.com/dormstern/segspec
+    - title: Sysdig Falco
+      description: Sysdig Falco is an open source container security monitor. It can monitor application, container, host, and network activity and alert on unauthorized activity.
+      url: https://github.com/falcosecurity/falco
+    - title: Sysdig Secure
+      description: ":yen: Sysdig Secure addresses run-time security through behavioral monitoring and defense, and provides deep forensics based on open source Sysdig for incident response."
+      url: https://www.sysdig.com/solutions/cloud-detection-and-response-cdr
+    - title: Trend Micro DeepSecurity
+      description: ":yen: Trend Micro DeepSecurity offers runtime protection for container workloads and hosts as well as preruntime scanning of images to identify vulnerabilities, malware and content such as hardcoded secrets."
+      url: https://www.trendmicro.com/en_us/business/products/hybrid-cloud/deep-security.html
+  - title: User Interfaces
+    subcategories:
+    - title: Desktop
+      description: Native desktop applications for managing and monitoring docker hosts and clusters
+      links:
+      - title: Docker DB Manager
+        description: Desktop app for managing Docker database containers with visual interface and one-click operations.
+        url: https://github.com/AbianS/docker-db-manager
+      - title: Docker Desktop
+        description: Official native app. Only for Windows and MacOS.
+        url: https://www.docker.com/products/docker-desktop/
+      - title: Gantry (Desktop)
+        description: "Native macOS app (SwiftUI, no Electron) for managing and monitoring Docker hosts, local and over SSH: fleet dashboard, live logs and stats, exec terminal, file browser, and a bundled MCP server for AI agents."
+        url: https://github.com/getgantry/gantry
+      - title: Simple Docker UI
+        description: Built on Electron.
+        url: https://github.com/felixgborrego/simple-docker-ui
+      - title: Stevedore
+        description: Good Docker Desktop replacement for Windows. Both Linux and Windows Containers are supported. [slonopotamus](https://github.com/slonopotamus).
+        url: https://github.com/slonopotamus/stevedore
+    - title: Terminal
+      description: TUIs, CLI tools, and shell integrations for Docker.
+      links:
+      - title: bosun
+        description: A keyboard-driven terminal UI for Docker with compose project grouping, live logs, stats, and shell access.
+        url: https://github.com/psychedelicdevx/bosun
+      - title: d4s
+        description: A fast, keyboard-driven terminal UI to manage Docker containers, Compose stacks, and Swarm services with the ergonomics of K9s.
+        url: https://github.com/jr-k/d4s
+      - title: dcinja
+        description: The powerful and smallest binary size of template engine for docker command line environment.
+        url: https://github.com/Falldog/dcinja
+      - title: dctl
+        description: Dctl is a Cli tool that helps developers by allowing them to execute all docker compose commands anywhere in the terminal, and more.
+        url: https://github.com/FabienD/docker-stack
+      - title: decompose
+        description: Reverse-engineering tool for docker environments.
+        url: https://github.com/s0rg/decompose
+      - title: dive
+        description: A tool for exploring each layer in a docker image.
+        url: https://github.com/wagoodman/dive
+      - title: docker pushrm
+        description: A Docker CLI plugin that lets you push the README.md file from the current directory to Docker Hub. Also supports Quay and Harbor.
+        url: https://github.com/christian-korneck/docker-pushrm
+      - title: docker-captain
+        description: A friendly CLI to manage multiple Docker Compose deployments with style — powered by Typer, Rich, questionary, and sh.
+        url: https://github.com/lucabello/docker-captain
+      - title: dockerfile-mode
+        description: An Emacs mode for handling Dockerfiles.
+        url: https://github.com/spotify/dockerfile-mode
+      - title: dockerfilegraph
+        description: Visualize your multi-stage Dockerfiles.
+        url: https://github.com/patrickhoefler/dockerfilegraph
+      - title: dockly
+        description: An interactive shell UI for managing Docker containers.
+        url: https://github.com/lirantal/dockly
+      - title: DockMate
+        description: Lightweight terminal-based Docker and Podman manager with a text-based user interface,.
+        url: https://github.com/shubh-io/dockmate
+      - title: DockSTARTer
+        description: DockSTARTer helps you get started with home server apps running in Docker.
+        url: https://github.com/GhostWriters/DockSTARTer
+      - title: DockTUI
+        description: Fast, zero-dependency terminal dashboard for Docker and Compose.
+        url: https://github.com/strmax195-hue/docktui
+      - title: dockup
+        description: "TUI to install, harden and maintain container runtimes: Docker Engine + Compose v2, NVIDIA Container Toolkit, Podman and Apple container, with a CIS-inspired security audit."
+        url: https://github.com/paulo-amaral/dockup
+      - title: dprs
+        description: A developer-focused TUI for managing Docker containers with real-time log streaming and container management.
+        url: https://github.com/durableprogramming/dprs
+      - title: dry
+        description: An interactive CLI for Docker containers.
+        url: https://github.com/moncho/dry
+      - title: easydocker
+        description: A Terminal UI highly inpired by k9s levaraging beautiful BubbleTea graphics.
+        url: https://github.com/joao-zanutto/easydocker
+      - title: goManageDocker
+        description: TUI tool to view and manage your docker objects blazingly fast with sensible keybindings, also supports VIM navigation out of the box.
+        url: https://github.com/ajayd-san/gomanagedocker
+      - title: layerx
+        description: Inspect container image layers in a TUI — browse filesystem diffs, view file contents inline, sort by size, extract individual files, and gate CI on efficiency thresholds. Supports Docker, Podman, and OCI archives.
+        url: https://github.com/deveshctl/layerx
+      - title: lazydocker
+        description: The lazier way to manage everything docker. A simple terminal UI for both docker and docker-compose, written in Go with the gocui library.
+        url: https://github.com/jesseduffield/lazydocker
+      - title: lazyjournal
+        description: A interface for reading and filtering the logs output of Docker and Podman containers like [Dozzle](dozzle) but for the terminal with support for fuzzy find, regex and output coloring.
+        url: https://github.com/Lifailon/lazyjournal
+      - title: oxker
+        description: A simple tui to view & control docker containers.
+        url: https://github.com/mrjackwills/oxker
+      - title: proco
+        description: Proco will help you to organise and manage Docker, Docker-Compose, Kubernetes projects of any complexity using simple YAML config files to shorten the route from finding your project to initialising it in your local environment.
+        url: https://github.com/shiwaforce/poco
+      - title: scuba
+        description: Transparently use Docker containers to encapsulate software build environments,.
+        url: https://github.com/JonathonReinhart/scuba
+      - title: supdock
+        description: Allows for slightly more visual usage of Docker with an interactive prompt.
+        url: https://github.com/segersniels/supdock
+      - title: swarmcli
+        description: Swarm Management at the speed of thought — with real-time log streaming, instant shell access to containers, seamless port forwarding, and on-demand secret reveal capabilities, giving you full control over your Docker Swarm without breaking your flow.
+        url: https://github.com/Eldara-Tech/swarmcli
+      - title: tdocker
+        description: A `docker ps` replacement for everyday container operations.
+        url: https://github.com/pivovarit/tdocker
+      - title: wharf
+        description: A k9s-inspired TUI for Docker Compose with vim-style navigation, real-time CPU/MEM monitoring with braille charts, container file browser, SSH remote host support, and command mode.
+        url: https://github.com/idesyatov/wharf
+    - title: Web
+      links:
+      - title: Arcane
+        description: An easy and modern Docker management platform, built with everybody in mind.
+        url: https://github.com/getarcaneapp/arcane
+      - title: CASA
+        description: Outsource the administration of a handful of containers to your co-workers,.
+        url: https://github.com/knrdl/casa
+      - title: Container Web TTY
+        description: Connect your containers via a web-tty.
+        url: https://github.com/wrfly/container-web-tty
+      - title: Docker Commander
+        description: A self-hosted Docker management and monitoring UI with multi-host support, Compose management, aggregated logs, alerts, RBAC, vulnerability scanning, and MCP integration.
+        url: https://github.com/koduj-dev/docker-commander
+      - title: Docker Registry Browser
+        description: Web Interface for the Docker Registry HTTP API v2.
+        url: https://github.com/klausmeyer/docker-registry-browser
+      - title: docker-swarm-visualizer
+        description: Visualizes Docker services on a Docker Swarm (for running demos).
+        url: https://github.com/dockersamples/docker-swarm-visualizer
+      - title: dockge
+        description: Easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager.
+        url: https://github.com/louislam/dockge
+      - title: DockScope
+        description: Visualizes Docker containers in a 3D dependency graph with live metrics, logs, and an in-browser terminal.
+        url: https://github.com/ManuelR-T/dockscope
+      - title: Komodo
+        description: A tool to build and deploy software on many servers.
+        url: https://github.com/mbecker20/komodo
+      - title: Portainer
+        description: A lightweight management UI for managing your Docker hosts or Docker Swarm clusters.
+        url: https://github.com/portainer/portainer
+      - title: Swarmpit
+        description: Swarmpit provides simple and easy to use interface for your Docker Swarm cluster. You can manage your stacks, services, secrets, volumes, networks etc.
+        url: https://github.com/swarmpit/swarmpit
+      - title: usulnet
+        description: A complete and modern Docker management platform designed for sysadmin, devops with enterprise grade tools, cve scanner, ssh, rdp on web and much more.
+        url: https://github.com/fr4nsys/usulnet
+    - title: IDE Integrations
+      links:
+      - title: docker.el
+        description: Manage docker from Emacs.
+        url: https://github.com/Silex/docker.el
+  - title: Developer Workflow
+    subcategories:
+    - title: API Client
+      links:
+      - title: contajners
+        description: An idiomatic, data-driven, REPL friendly Clojure client for OCI container engines.
+        url: https://github.com/lispyclouds/contajners
+      - title: Docker Client for JVM
+        description: A Docker remote api client library for the JVM, written in Groovy.
+        url: https://github.com/gesellix/docker-client
+      - title: Docker Client TypeScript
+        description: Docker API client for JavaScript, automatically generated from Swagger API definition from moby repository.
+        url: https://gitlab.com/masaeedu/docker-client
+      - title: docker-controller-bot
+        description: Telegram bot to control docker containers.
+        url: https://github.com/dgongut/docker-controller-bot
+      - title: docker-maven-plugin
+        description: A Maven plugin for running and creating Docker images.
+        url: https://github.com/fabric8io/docker-maven-plugin
+      - title: Docker.DotNet
+        description: "C#/.NET HTTP client for the Docker remote API."
+        url: https://github.com/Microsoft/Docker.DotNet
+      - title: Docker.Registry.DotNet
+        description: ".NET (C#) Client Library for interacting with a Docker Registry API (v2)."
+        url: https://github.com/ChangemakerStudios/Docker.Registry.DotNet
+      - title: dockerode
+        description: Docker Remote API node.js module.
+        url: https://github.com/apocas/dockerode
+      - title: go-dockerclient
+        description: Go HTTP client for the Docker remote API.
+        url: https://github.com/fsouza/go-dockerclient/
+      - title: Gradle Docker plugin
+        description: A Docker remote api plugin for Gradle.
+        url: https://github.com/gesellix/gradle-docker-plugin
+      - title: Portainer stack utils
+        description: Bash script to deploy/update/undeploy Docker stacks in a Portainer instance from a docker-compose yaml file.
+        url: https://github.com/greenled/portainer-stack-utils
+      - title: sbt-docker
+        description: Create Docker images directly from sbt.
+        url: https://github.com/marcuslonnberg/sbt-docker
+    - title: CI/CD
+      description: Self-hosted CI engines, build accelerators, and hosted services that target Docker workflows. Commercial entries marked `:yen:`.
+      links:
+      - title: Buddy
+        description: ":yen: The best of Git, build & deployment tools combined into one powerful tool that supercharged our development."
+        url: https://buddy.works
+      - title: Captain
+        description: Convert your Git workflow to Docker containers ready for Continuous Delivery.
+        url: https://github.com/harbur/captain
+      - title: CircleCI
+        description: ":yen: Push or pull Docker images from your build environment, or build and run containers right on CircleCI."
+        url: https://circleci.com/
+      - title: CodeFresh
+        description: ":yen: End-to-end build, test, and share for Docker applications, with automated testing."
+        url: https://octopus.com/codefresh
+      - title: ConcourseCI
+        description: ":yen: Pipeline-oriented CI SaaS platform for DevOps teams."
+        url: https://concourse-ci.org
+      - title: Defang
+        description: Deploy Docker Compose to your favorite cloud in minutes.
+        url: https://github.com/DefangLabs/defang
+      - title: Depot
+        description: ":yen: Build Docker images fast, in the cloud. Blazing fast compute, automatic intelligent caching, and zero configuration."
+        url: https://depot.dev
+      - title: Diun
+        description: Receive notifications when an image or repository is updated on a Docker registry.
+        url: https://github.com/crazy-max/diun
+      - title: dockcheck
+        description: A script checking updates for docker images without pulling then auto-update selected/all containers. With notifications, pruning and more.
+        url: https://github.com/mag37/dockcheck
+      - title: Docker plugin for Jenkins
+        description: The aim of the docker plugin is to be able to use a docker host to dynamically provision a slave, run a single build, then tear-down that slave.
+        url: https://github.com/jenkinsci/docker-plugin/
+      - title: Drone
+        description: Continuous integration server built on Docker and configured using YAML files.
+        url: https://github.com/drone/drone
+      - title: Gantry
+        description: Automatically update selected Docker swarm services.
+        url: https://github.com/shizunge/gantry
+      - title: GitLab Runner
+        description: GitLab has integrated CI to test, build and deploy your code with the use of GitLab runners.
+        url: https://gitlab.com/gitlab-org/gitlab-runner
+      - title: Jaypore CI
+        description: Simple, very flexible, powerful CI / CD / automation system configured in Python. Offline and local first.
+        url: https://github.com/theSage21/jaypore_ci
+      - title: Kraken CI
+        description: Modern CI/CD, open-source, on-premise system that is highly scalable and focused on testing. One of its executors is Docker. Developed.
+        url: https://github.com/Kraken-CI/kraken
+      - title: Screwdriver
+        description: ":yen: Yahoo's OpenSource buildplatform designed for Continous Delivery."
+        url: https://screwdriver.cd/
+      - title: Self Hosted Runner
+        description: Dockerized solution for setting up a self-hosted GitHub Actions runner with support for Linux, macOS, and Windows.
+        url: https://github.com/youssefbrr/self-hosted-runner
+      - title: Semaphore CI
+        description: ":yen: High-performance cloud CI that builds, tests and ships containers to production."
+        url: https://semaphore.io/
+      - title: Skipper
+        description: Easily dockerize your Git repository.
+        url: https://github.com/Stratoscale/skipper
+      - title: Tekton CD
+        description: A cloud-native pipeline resource.
+        url: https://tekton.dev/
+      - title: TravisCI
+        description: ":yen: Hosted CI for GitHub projects with Docker support."
+        url: https://www.travis-ci.com/
+    - title: Development Environment
+      links:
+      - title: coder
+        description: Remote development machines powered by Terraform or Docker.
+        url: https://github.com/coder/coder
+      - title: dde
+        description: Local development environment toolset based on Docker.
+        url: https://github.com/whatwedo/dde
+      - title: DIP
+        description: CLI utility for straightforward provisioning and interacting with an application configured by docker-compose.
+        url: https://github.com/bibendi/dip
+      - title: EnvCLI
+        description: Replace your local installation of Node, Go, ... with project-specific docker containers.
+        url: https://github.com/EnvCLI/EnvCLI
+      - title: Gebug
+        description: A tool that makes debugging of Dockerized Go applications super easy by enabling Debugger and Hot-Reload features, seamlessly.
+        url: https://github.com/moshebe/gebug
+      - title: HarborPilot
+        description: Automated multi-platform Docker image builder for embedded Linux development (RK3588, RV1126, RK3568). Features three-layer config inheritance, PORT_SLOT-based port allocation, and cross-version Ubuntu support (20.04/22.04/24.04).
+        url: https://github.com/potterwhite/HarborPilot
+      - title: Lando
+        description: Lando is for developers who want to quickly specify and painlessly spin up the services and tools needed to develop their projects.
+        url: https://github.com/lando/lando
+      - title: Laradock
+        description: Full PHP development environment based on Docker, running Nginx/Apache, PHP, MySQL, Redis and more as swappable Compose services.
+        url: https://github.com/laradock/laradock
+      - title: uniget
+        description: Uni(versal)get, the installer and updater for container tools and beyond (formerly docker-setup).
+        url: https://github.com/uniget-org/cli
+      - title: Zsh-in-Docker
+        description: Install Zsh, Oh-My-Zsh and plugins inside a Docker container with one line!.
+        url: https://github.com/deluan/zsh-in-docker
+    - title: Serverless
+      links:
+      - title: Apache OpenWhisk
+        description: A serverless, open source cloud platform that executes functions in response to events at any scale.
+        url: https://github.com/apache/openwhisk
+      - title: Koyeb
+        description: ":yen: Koyeb is a developer-friendly serverless platform to deploy apps globally. Seamlessly run Docker containers, web apps, and APIs with git-based deployment, native autoscaling, a global edge network, and built-in service mesh and discovery."
+        url: https://www.koyeb.com/
+      - title: OpenFaaS
+        description: A complete serverless functions framework for Docker and Kubernetes.
+        url: https://github.com/openfaas/faas
+    - title: Testing
+      links:
+      - title: Container Structure Test
+        description: A framework to validate the structure of an image by checking the outputs of commands or the contents of the filesystem.
+        url: https://github.com/GoogleContainerTools/container-structure-test
+      - title: dgoss
+        description: A fast YAML based tool for validating docker containers.
+        url: https://github.com/goss-org/goss/tree/master/extras/dgoss
+      - title: Kurtosis
+        description: "A composable build system for multi-container test environments that provides developers with: a powerful Python-like SDK for environment configuration, a compile-time validator to verify environment behavior & setup, and a runtime for environment execution, monitoring, & debugging capabilities."
+        url: https://github.com/kurtosis-tech/kurtosis
+      - title: Pumba
+        description: Chaos testing tool for Docker. Can be deployed on kubernetes and CoreOS cluster.
+        url: https://github.com/alexei-led/pumba
+    - title: Wrappers
+      links:
+      - title: Hokusai
+        description: A Docker + Kubernetes CLI for application developers; used to containerize an application and to manage its lifecycle throughout development, testing, and release cycles. From [artsy](https://github.com/artsy).
+        url: https://github.com/artsy/hokusai
+      - title: Preevy
+        description: Preview environments for Docker and Docker Compose projects. Test your changes and get feedback from devs and non-devs (Product/Design) by deploying pull requests to the your cloud provider as part of your CI pipeline.
+        url: https://github.com/livecycle/preevy
+      - title: subuser
+        description: Makes it easy to securely and portably run graphical desktop applications in Docker.
+        url: https://github.com/subuser-security/subuser
+      - title: udocker
+        description: A tool to execute simple docker containers in batch or interactive systems without root privileges.
+        url: https://github.com/indigo-dc/udocker
+      - title: "Vagrant - Docker provider"
+        description: Good starting point is [vagrant-docker-example](https://github.com/bubenkoff/vagrant-docker-example).
+        url: https://developer.hashicorp.com/vagrant/docs/providers/docker/basics
+  - title: In-Container Tooling
+    description: Tools and applications that are either installed inside containers or designed to be run as a [sidecar](https://learn.microsoft.com/en-us/azure/architecture/patterns/sidecar)
+    links:
+    - title: cdebug
+      description: Swiss-army knife for debugging running containers via ephemeral sidecars; works with Docker, containerd, and Kubernetes.
+      url: https://github.com/iximiuz/cdebug
+    - title: ckron
+      description: A cron-style job scheduler for docker,.
+      url: https://github.com/nicomt/ckron
+    - title: CoreOS
+      description: Linux for Massive Server Deployments
+      url: https://github.com/coreos
+    - title: docker-gen
+      description: Generate files from docker container meta-data.
+      url: https://github.com/jwilder/docker-gen
+    - title: dockerize
+      description: Utility to simplify running applications in docker containers.
+      url: https://github.com/powerman/dockerize
+    - title: GoSu
+      description: Run this specific application as this specific user and get out of the pipeline (entrypoint script tool).
+      url: https://github.com/tianon/gosu
+    - title: is-docker
+      description: Check if the process is running inside a Docker container.
+      url: https://github.com/sindresorhus/is-docker
+    - title: microcheck
+      description: "Lightweight health check utilities for Docker containers (75 KB instead of 9.3 MB for httpcheck versus cURL) in pure C - http(s), port checks, and parallel execution are included."
+      url: https://github.com/tarampampam/microcheck
+    - title: Ofelia
+      description: Ofelia is a modern and low footprint job scheduler for docker environments, built on Go. Ofelia aims to be a replacement for the old fashioned cron. Supports configuration from container labels and/or configuration files.
+      url: https://github.com/mcuadros/ofelia/
+    - title: su-exec
+      description: This is a simple tool that will simply execute a program with different privileges. The program will be executed directly and not run as a child, like su and sudo does, which avoids TTY and signal issues. Why reinvent gosu? This does more or less exactly the same thing as gosu but it is only 10kb instead of 1.8MB.
+      url: https://github.com/ncopa/su-exec
+    - title: supercronic
+      description: Crontab-compatible job runner, designed specifically to run in containers.
+      url: https://github.com/aptible/supercronic
+- title: Learning Resources
+  subcategories:
+  - title: Where to Start
+    links:
+    - title: Benefits of using Docker
+      description: for development and delivery, with a practical roadmap for adoption.
+      url: https://semaphore.io/blog/docker-benefits
+    - title: Bootstrapping Microservices
+      description: A practical and project-based guide to building applications with microservices, starts by building a Docker image for a single microservice and publishing it to a private container registry, finishes by deploying a complete microservices application to a production Kubernetes cluster.
+      url: https://www.manning.com/books/bootstrapping-microservices-with-docker-kubernetes-and-terraform
+    - title: Docker Curriculum
+      description: A comprehensive tutorial for getting started with Docker. Teaches how to use Docker and deploy dockerized apps on AWS with Elastic Beanstalk and Elastic Container Service.
+      url: https://github.com/prakhar1989/docker-curriculum
+    - title: Docker Documentation
+      description: the official documentation.
+      url: https://docs.docker.com/
+    - title: Docker for beginners
+      description: A tutorial for beginners who need to learn the basics of Docker—from "Hello world!" to basic interactions with containers, with simple explanations of the underlying concepts.
+      url: https://github.com/groda/big_data/blob/master/docker_for_beginners.md
+    - title: Docker for novices
+      description: An introduction to Docker for developers and testers who have never used it. (Video 1h40, recorded linux.conf.au 2019 — Christchurch, New Zealand)
+      url: https://www.youtube.com/watch?v=xsjSadjKXns
+    - title: Docker katas
+      description: A series of labs that will take you from "Hello Docker" to deploying a containerized web application to a server.
+      url: https://github.com/eficode-academy/docker-katas
+    - title: Docker simplified in 55 seconds
+      description: An animated high-level introduction to Docker. Think of it as a visual tl;dr that makes it easier to dive into more complex learning materials.
+      url: https://www.youtube.com/watch?v=vP_4DlOH1G4
+    - title: Docker Terminal Simulator
+      description: Guided Docker lessons in a simulated terminal in the browser. Free and open source, no signup.
+      url: https://devops-daily.com/games/docker-terminal-simulator
+    - title: Docker Training
+      description: ":yen:"
+      url: https://training.mirantis.com
+    - title: Dockerlings
+      description: Learn docker from inside your terminal, with a modern TUI and bite sized exercises.
+      url: https://github.com/furkan/dockerlings
+    - title: Introduction à Docker
+      description: "A dedicated section to master Docker on a French site about DevSecOps: From the basics to best practices, including optimizing, securing your containers..."
+      url: https://blog.stephane-robert.info/docs/conteneurs/moteurs-conteneurs/docker/
+    - title: Learn Docker
+      description: step-by-step tutorial and more resources (video, articles, cheat sheets)
+      url: https://github.com/dwyl/learn-docker
+    - title: Learn Docker (Visually)
+      description: A beginner-focused high-level overview of all the major components of Docker and how they fit together. Lots of high-quality images, examples, and resources.
+      url: https://pagertree.com/learn/docker/overview
+    - title: Play With Docker
+      description: PWD is a great way to get started with Docker from beginner to advanced users. Docker runs directly in your browser.
+      url: https://training.play-with-docker.com/
+    - title: Practical Guide about Docker Commands in Spanish
+      description: This Spanish guide contains the use of basic docker commands with real life examples.
+      url: https://github.com/brunocascio/docker-espanol
+    - title: prepare.sh Docker Course
+      description: ":yen: Learn Docker in nine hands-on chapters that each run in a live Linux VM in the browser, from a first container to multi-stage builds, registries, volumes, networking, and image CVE scanning."
+      url: https://prepare.sh/course/docker-course
+    - title: Setting Python Development Environment with VScode and Docker
+      description: A step-by-step tutorial for setting up a dockerized Python development environment with VScode, Docker, and the Dev Container extension.
+      url: https://github.com/RamiKrispin/vscode-python
+    - title: The Docker Handbook
+      description: An open-source book that teaches you the fundamentals, best practices and some intermediate Docker functionalities. The book is hosted on [fhsinchy/the-docker-handbook](https://github.com/fhsinchy/the-docker-handbook) and the projects are hosted on [fhsinchy/docker-handbook-projects](https://github.com/fhsinchy/docker-handbook-projects) repository.
+      url: https://docker-handbook.farhan.dev/
+    - title: eon01
+      description: ""
+      url: https://github.com/eon01/DockerCheatSheet
+    - title: dimonomid
+      description: (PDF)
+      url: https://github.com/dimonomid/docker-quick-ref
+    - title: JensPiegsa
+      description: ""
+      url: https://github.com/JensPiegsa/docker-cheat-sheet
+    - title: wsargent
+      description: (Most popular)
+      url: https://github.com/wsargent/docker-cheat-sheet
+  - title: Where to Start (Windows)
+    links:
+    - title: Docker on Windows behind a firewall
+      description: ""
+      url: https://toedter.com/2015/05/11/docker-on-windows-behind-a-firewall/
+    - title: "Docker Reference Architecture: Modernizing Traditional .NET Framework Applications"
+      description: You will learn to identify the types of .NET Framework applications that are good candidates for containerization, the "lift-and-shift" approach to containerization.
+      url: https://docs.mirantis.com/containers/v3.0/dockeree-ref-arch/app-dev/modernize-dotnet-apps.html
+    - title: Docker with Microsoft SQL 2016 + ASP.NET
+      description: Demonstration running ASP.NET and SQL Server workloads in Docker
+      url: https://blog.alexellis.io/docker-does-sql2016-aspnet/
+    - title: Exploring ASP.NET Core with Docker in both Linux and Windows Containers
+      description: Running ASP.NET Core apps in Linux and Windows containers, using [Docker for Windows][docker-for-windows]
+      url: https://www.hanselman.com/blog/exploring-aspnet-core-with-docker-in-both-linux-and-windows-containers
+    - title: Running a Legacy ASP.NET App in a Windows Container
+      description: Steps for Dockerizing a legacy ASP.NET app and running as a Windows container
+      url: https://blog.sixeyed.com/dockerizing-nerd-dinner-part-1-running-a-legacy-asp-net-app-in-a-windows-container/
+    - title: "Windows Containers and Docker: The 101"
+      description: A 20-minute overview, using Docker to run PowerShell, ASP.NET Core and ASP.NET apps.
+      url: https://www.youtube.com/watch?v=N7SG2wEyQtM
+    - title: Windows Containers Quick Start
+      description: Overview of Windows containers, drilling down to Quick Starts for Windows 10 and Windows Server 2016
+      url: https://learn.microsoft.com/en-us/virtualization/windowscontainers/about/
+  - title: Books & Tutorials
+    links:
+    - title: Cloud Native Landscape
+      description: ""
+      url: https://github.com/cncf/landscape
+    - title: Docker Blog
+      description: Regular updates about Docker, the community and tools.
+      url: https://www.docker.com/blog/
+    - title: Docker Certification
+      description: ":yen: Will help you to will Learn Docker containerization, running Docker containers, Image creation, Dockerfile, Docker orchestration, security best practices, and more through hands-on projects and case studies and helps to clear Docker Certified Associate."
+      url: https://intellipaat.com/docker-training-course/?US
+    - title: Docker dev bookmarks
+      description: Use the tag [docker](https://www.codever.dev/bookmarks/t/docker).
+      url: https://www.codever.dev/search?q=docker
+    - title: Docker in Action, Second Edition
+      description: ""
+      url: https://www.manning.com/books/docker-in-action-second-edition
+    - title: Docker in Practice, Second Edition
+      description: ""
+      url: https://www.manning.com/books/docker-in-practice-second-edition
+    - title: Docker packaging guide for Python
+      description: A series of detailed articles on the specifics of Docker packaging for Python.
+      url: https://pythonspeed.com/docker/
+    - title: Learn Docker in a Month of Lunches
+      description: ""
+      url: https://www.manning.com/books/learn-docker-in-a-month-of-lunches
+    - title: Learn Docker
+      description: "Learn Docker - curated list of the top online docker tutorials and courses."
+      url: https://coursesity.com/blog/best-docker-tutorials/
+    - title: Programming Community Curated Resources for learning Docker
+      description: ""
+      url: https://hackr.io/tutorials/learn-docker
+  - title: Awesome Lists
+    links:
+    - title: Awesome Compose
+      description: Docker Compose samples.
+      url: https://github.com/docker/awesome-compose
+    - title: Awesome Kubernetes
+      description: ""
+      url: https://github.com/ramitsurana/awesome-kubernetes
+    - title: Awesome Linux Container
+      description: more general about container than this repo.
+      url: https://github.com/Friz-zy/awesome-linux-containers
+    - title: Awesome Selfhosted
+      description: list of Free Software network services and web applications which can be hosted locally by running in a classical way (setup local web server and run applications from there) or in a Docker container.
+      url: https://github.com/awesome-selfhosted/awesome-selfhosted
+    - title: Awesome Sysadmin
+      description: ""
+      url: https://github.com/n1trux/awesome-sysadmin
+    - title: ToolsOfTheTrade
+      description: a list of SaaS and On premise applications
+      url: https://github.com/cjbarber/ToolsOfTheTrade
+  - title: Demos and Examples
+    links:
+    - title: An Annotated Docker Config for Frontend Web Development
+      description: A local development environment with Docker allows you to shrink-wrap the devops your project needs as config, making onboarding frictionless.
+      url: https://nystudio107.com/blog/an-annotated-docker-config-for-frontend-web-development
+    - title: Local Docker DB
+      description: a list of docker-compose samples for a lot of databases
+      url: https://github.com/alexmacarthur/local-docker-db
+    - title: Webstack-micro
+      description: Demo web app showing how Docker Compose might be used to set up an API Gateway, centralized authentication, background workers, and WebSockets as containerized services.
+      url: https://github.com/ferbs/webstack-micro
+  - title: Good Tips
+    links:
+    - title: Docker Caveats
+      description: What You Should Know About Running Docker In Production (written 11 APRIL 2016).
+      url: https://docker-saigon.github.io/post/Docker-Caveats/
+    - title: Docker Containers on the Desktop
+      description: ""
+      url: https://blog.jessfraz.com/post/docker-containers-on-the-desktop/
+    - title: Docker vs. VMs? Combining Both for Cloud Portability Nirvana
+      description: ""
+      url: https://www.flexera.com/blog/finops/
+    - title: Don't Repeat Yourself with Anchors, Aliases and Extensions in Docker Compose Files
+      description: ""
+      url: https://medium.com/@kinghuang/docker-compose-anchors-aliases-extensions-a1e4105d70bd
+    - title: GUI Apps with Docker
+      description: ""
+      url: https://fabiorehm.com/blog/2014/09/11/running-gui-apps-with-docker/
+  - title: Raspberry Pi & ARM
+    links:
+    - title: Docker Pirates ARMed with explosive stuff
+      description: Huge resource on clustering, swarm, docker, pre-installed image for SD card on Raspberry Pi
+      url: https://blog.hypriot.com/
+    - title: Get Docker up and running on the RaspberryPi in three steps
+      description: ""
+      url: https://github.com/umiddelb/armhf/wiki/Get-Docker-up-and-running-on-the-RaspberryPi-%28ARMv6%29-in-three-steps
+    - title: git push docker containers to linux devices
+      description: Modern DevOps for IoT, leveraging git and Docker.
+      url: https://www.balena.io
+    - title: Installing, running, using Docker on armhf (ARMv7) devices
+      description: ""
+      url: https://github.com/umiddelb/armhf/wiki/Installing,-running,-using-docker-on-armhf-%28ARMv7%29-devices
+  - title: Security Articles
+    links:
+    - title: Bringing new security features to Docker
+      description: ""
+      url: https://opensource.com/business/14/9/security-for-docker
+    - title: CVE Scanning Alpine images with Multi-stage builds in Docker 17.05
+      description: ""
+      url: https://github.com/tomwillfixit/alpine-cvecheck
+    - title: Docker Secure Deployment Guidelines
+      description: ""
+      url: https://github.com/AonCyberLabs/Docker-Secure-Deployment-Guidelines
+    - title: "Docker Security - Quick Reference"
+      description: ""
+      url: https://binarymist.io/publication/docker-security/
+    - title: "Docker Security: Are Your Containers Tightly Secured to the Ship? SlideShare"
+      description: ""
+      url: https://www.slideshare.net/slideshow/docker-security-are-your-containers-tightly-secured-to-the-ship/43834790
+    - title: How CVE's are handled on Offical Docker Images
+      description: ""
+      url: https://github.com/docker-library/official-images/issues/1448
+    - title: Lynis is an open source security auditing tool including Docker auditing
+      description: ""
+      url: https://cisofy.com/lynis/
+    - title: Privileged Containers Exercise
+      description: Escape a privileged Docker container to the host in the browser, then fix it with a non-root user, dropped capabilities, and a read-only rootfs.
+      url: https://ransomleak.com/exercises/privileged-containers/
+    - title: Security Best Practices for Building Docker Images
+      description: ""
+      url: https://linux-audit.com/tags/docker/
+    - title: Software Engineering Radio interview of Docker Security Team Lead (Diogo Mónica)
+      description: ""
+      url: https://www.se-radio.net/2017/05/se-radio-episode-290-diogo-monica-on-docker-security/
+    - title: Ten Docker Image Security Best Practices Cheat Sheet
+      description: ""
+      url: https://snyk.io/blog/10-docker-image-security-best-practices/
+    - title: Top ten most popular docker images each contain at least 30 vulnerabilities
+      description: ""
+      url: https://snyk.io/blog/top-ten-most-popular-docker-images-each-contain-at-least-30-vulnerabilities/
+    - title: Tuning Docker with the newest security enhancements
+      description: ""
+      url: https://opensource.com/business/15/3/docker-security-tuning
+    - title: 10 best practices to containerize Node.js web applications with Docker
+      description: ""
+      url: https://snyk.io/blog/10-best-practices-to-containerize-nodejs-web-applications-with-docker/
+  - title: Videos
+    links:
+    - title: Deploying and scaling applications with Docker, Swarm, and a tiny bit of Python magic
+      description: (3:11:06)
+      url: https://www.youtube.com/watch?v=GpHMTR7P2Ms
+    - title: Docker Course
+      description: (Spanish)
+      url: https://www.youtube.com/watch?v=UZpyvK6UGFo
+    - title: Docker for Developers
+      description: (54:26)
+      url: https://www.youtube.com/watch?v=FdkNAjjO5yQ
+    - title: Docker from scratch
+      description: (1:22:01)
+      url: https://www.youtube.com/playlist?list=PLLhEJK7fQIxD-btrjrqdEfQHbkZnQrmqE
+    - title: "Docker: How to Use Your Own Private Registry"
+      description: (15:01)
+      url: https://www.youtube.com/watch?v=CAewZCBT4PI
+    - title: Docker in Production
+      description: (36:05)
+      url: https://www.youtube.com/watch?v=Glk5d5WP6MI
+    - title: Docker Primer to Docker Compose
+      description: (1:56:45)
+      url: https://www.youtube.com/watch?v=G-s2GXGAjTk
+    - title: Docker Registry from scratch
+      description: (44:40)
+      url: https://www.youtube.com/playlist?list=PLLhEJK7fQIxAz3d4Fj3edq7UcxEhdTCBm
+    - title: Docker Swarm from scratch
+      description: (1:41:28)
+      url: https://www.youtube.com/playlist?list=PLLhEJK7fQIxAY4gZd1Wl-GsLvg-e9Ap1e
+    - title: Extending Docker with Plugins
+      description: (15:21)
+      url: https://vimeo.com/110835013
+    - title: From Local Docker Development to Production Deployments
+      description: ""
+      url: https://www.youtube.com/watch?v=7CZFpHUPqXw
+    - title: Introduction to Docker and containers
+      description: (3:09:00)
+      url: https://www.youtube.com/watch?v=ZVaRK10HBjo
+    - title: "Logging on Docker: What You Need to Know"
+      description: (51:27)
+      url: https://vimeo.com/123341629
+    - title: "Performance Analysis of Docker - Jeremy Eder"
+      description: (1:36:58)
+      url: https://www.youtube.com/watch?v=6f2E6PKYb0w
+    - title: Scalable Microservices with Kubernetes
+      description: Free Udacity course
+      url: https://www.udacity.com/course/scalable-microservices-with-kubernetes--ud615
+    - title: "State of containers: a debate with CoreOS, VMware and Google"
+      description: (27:38)
+      url: https://www.youtube.com/watch?v=IiITP3yIRd8
+  - title: Communities and Meetups
+    subcategories:
+    - title: Brazilian
+      links:
+      - title: Docker BR on Telegram
+        description: ""
+        url: https://telegram.me/dockerbr
+    - title: English
+      links:
+      - title: Docker Community
+        description: ""
+        url: https://www.docker.com/community/
+      - title: Docker Events
+        description: ""
+        url: https://www.docker.com/events/
+      - title: Docker Online Meetup
+        description: ""
+        url: https://www.meetup.com/en-AU/Docker-Online-Meetup/
+      - title: Docker Reddit Community
+        description: ""
+        url: https://www.reddit.com/r/docker/
+    - title: Russian
+      links:
+      - title: Docker Russian-speaking Community
+        description: ""
+        url: https://t.me/docker_ru
+    - title: Spanish
+      links:
+      - title: Docker Tips
+        description: ""
+        url: https://dockertips.com/

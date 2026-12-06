@@ -1,0 +1,231 @@
+- title: Learning
+  links:
+  - title: Dev Tips
+    description: Large collection of tips as animated gifs.
+    url: https://umaar.com/dev-tips/
+  - title: DevTools Tips
+    description: Collection of illustrated tips as mini tutorials.
+    url: https://devtoolstips.org/
+  - title: Web cheatcodes
+    description: Browser developer tools for non-developers.
+    url: https://codepo8.github.io/web-cheatcodes/
+  - title: Dear Console
+    description: A collection of snippets to use in the browser console.
+    url: https://codepo8.github.io/dearconsole
+  - title: Chrome Secret Menus
+    description: Guide to Chrome's internal `chrome://` pages and diagnostic tools.
+    url: https://github.com/sparkyrider/chrome-secret-menus
+  - title: Front-end Debugging Tools Handbook
+    description: Practical guide to front-end debugging across DevTools, framework extensions, and IDEs.
+    url: https://github.com/lala-hakobyan/front-end-debugging-handbook
+- title: Tracing & Profiling
+  description: "DevTools Performance traces and V8 `.cpuprofile` logs are plain JSON under the hood, and a few standalone viewers do great things with them:"
+  links:
+  - title: trace.cafe
+    description: Share and view web performance traces directly in the DevTools Performance panel ([source](https://github.com/paulirish/trace.cafe)).
+    url: https://trace.cafe/
+  - title: speedscope
+    description: Fast, interactive flamegraph viewer that imports Chrome `.cpuprofile` and timeline traces.
+    url: https://github.com/jlfwong/speedscope
+  - title: cpupro
+    description: Deep V8/Chrome `.cpuprofile` analyzer with flamegraphs, call trees, and hot-spot diagnostics.
+    url: https://github.com/discoveryjs/cpupro
+  - title: Perfetto
+    description: System profiling and trace analysis suite ([ui.perfetto.dev](https://ui.perfetto.dev/)) with Chromium trace support and SQL trace querying.
+    url: https://github.com/google/perfetto
+- title: Chrome DevTools Protocol
+  description: "Pro-tip: flip on Chrome's built-in [Protocol Monitor](https://developer.chrome.com/docs/devtools/protocol-monitor) (`More tools > Protocol monitor`) to watch live CDP traffic and fire off raw commands right in the browser."
+  links:
+  - title: ChromeDevTools/devtools-protocol
+    description: "**Canonical location of the protocol JSON**, TypeScript types, and issue tracker for protocol bugs."
+    url: https://github.com/chromedevtools/devtools-protocol
+  - title: DevTools Protocol API Docs
+    description: Browsable UI for exploring the protocol's domains, methods, and events.
+    url: https://chromedevtools.github.io/devtools-protocol/
+  subcategories:
+  - title: Developing with the protocol
+    links:
+    - title: chrome-remote-interface Wiki
+      description: Handy recipes for common raw-CDP tasks.
+      url: https://github.com/cyrus-and/chrome-remote-interface/wiki
+    - title: Chrome Protocol Proxy
+      description: Proxy for inspecting and debugging CDP client traffic.
+      url: https://github.com/wendigo/chrome-protocol-proxy
+  - title: The big two automation libraries
+    links:
+    - title: Puppeteer
+      description: High-level Node.js API for controlling Chrome over CDP and WebDriver BiDi. See also [awesome-puppeteer](https://github.com/transitive-bullshit/awesome-puppeteer).
+      url: https://github.com/puppeteer/puppeteer
+    - title: Playwright
+      description: Cross-browser automation for Chromium, Firefox, and WebKit across Node.js, Python, .NET, and Java. See also [awesome-playwright](https://github.com/mxschmitt/awesome-playwright).
+      url: https://github.com/microsoft/playwright
+  - title: Libraries for driving the protocol (or a layer above)
+    links:
+    - title: chrome-remote-interface
+      description: JavaScript/Node.js Low-level CDP client
+      url: https://github.com/cyrus-and/chrome-remote-interface
+    - title: chromiumoxide
+      description: Rust Async/tokio library with generated types
+      url: https://github.com/mattsse/chromiumoxide
+    - title: Rust Headless Chrome
+      description: Rust High-level headless Chrome client
+      url: https://github.com/rust-headless-chrome/rust-headless-chrome
+    - title: chrome-devtools-java-client
+      description: Java Low-level protocol client
+      url: https://github.com/kklisura/chrome-devtools-java-client
+    - title: jvppeteer
+      description: Java Headless Chrome for Java
+      url: https://github.com/fanyong920/jvppeteer
+    - title: Zendriver
+      description: Python Async CDP browser automation
+      url: https://github.com/cdpdriver/zendriver
+    - title: PyCDP
+      description: Python Sans-IO wrappers (see also [Trio driver](https://github.com/hyperiongray/trio-chrome-devtools-protocol))
+      url: https://github.com/hyperiongray/python-chrome-devtools-protocol
+    - title: ChromeController
+      description: Python High-level browser mgmt
+      url: https://github.com/fake-name/ChromeController
+    - title: Puppeteer Sharp
+      description: "C#/.NET Puppeteer port"
+      url: https://github.com/hardkoded/puppeteer-sharp
+    - title: dotnet-chrome-protocol
+      description: "C#/.NET Runtime library and schema codegen"
+      url: https://github.com/seclerp/dotnet-chrome-protocol
+    - title: Ferrum
+      description: Ruby High-level API to control Chrome
+      url: https://github.com/rubycdp/ferrum
+    - title: Cuprite
+      description: Ruby Capybara driver
+      url: https://github.com/rubycdp/cuprite
+    - title: chrome-devtools-kotlin
+      description: Kotlin Coroutine-based client library
+      url: https://github.com/joffrey-bion/chrome-devtools-kotlin
+    - title: kdriver
+      description: Kotlin High-level coroutine-based automation
+      url: https://github.com/cdpdriver/kdriver
+    - title: clj-chrome-devtools
+      description: Clojure Autogenerated CDP wrapper
+      url: https://github.com/tatut/clj-chrome-devtools
+    - title: cuic
+      description: Clojure High-level UI test automation
+      url: https://github.com/milankinen/cuic
+    - title: chrome-devtools-protocol
+      description: PHP Client library
+      url: https://github.com/jakubkulhan/chrome-devtools-protocol
+  - title: Agentic Browser Automation
+    links:
+    - title: chrome-devtools-mcp
+      description: Official MCP server for Chrome DevTools, which also includes a [CLI](https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/skills/chrome-devtools-cli/SKILL.md).
+      url: https://github.com/ChromeDevTools/chrome-devtools-mcp
+    - title: Webcmd
+      description: Compiles site navigation into deterministic per-site CLI commands for AI agents.
+      url: https://github.com/agentrhq/webcmd
+    - title: Lumen
+      description: Vision-first browser agent with self-healing deterministic replay over CDP.
+      url: https://github.com/omxyz/lumen
+    - title: bdg
+      description: Persistent background CDP session exposing DOM, network, console, and raw protocol methods as shell commands.
+      url: https://github.com/szymdzum/browser-debugger-cli
+  - title: Browser Adapters
+    links:
+    - title: devtools-remote-debugger
+      description: Debug a webpage remotely via a CDP agent implemented in client-side JS.
+      url: https://github.com/Nice-PLQ/devtools-remote-debugger
+    - title: Inspect
+      description: Use DevTools against iOS and Android browsers and WebViews. **(closed source)**
+      url: https://inspect.dev/
+- title: Using DevTools frontend with other platforms
+  description: The DevTools UI is a web app speaking CDP over a WebSocket, so you can embed it or point it at Node, Ruby, mobile webviews, or custom runtimes (see `chrome://inspect` for built-in targets).
+  links:
+  - title: ChromeDevTools/devtools-frontend
+    description: Canonical source repo for the Chrome DevTools UI (published to npm as [chrome-devtools-frontend](https://www.npmjs.com/package/chrome-devtools-frontend)).
+    url: https://github.com/ChromeDevTools/devtools-frontend
+  - title: Chii
+    description: "& [Eruda](https://github.com/liriliri/eruda) - Remote debugging server using the real `devtools-frontend` UI (`Chii`, a modern Weinre replacement) and in-page mobile DevTools console (`Eruda`)."
+    url: https://github.com/liriliri/chii
+  - title: vscode-js-debug
+    description: Official DAP-compliant JavaScript and Chrome CDP debugger powering VS Code.
+    url: https://github.com/microsoft/vscode-js-debug
+  - title: "VS Code - Elements for Microsoft Edge"
+    description: Elements and Network panels embedded inside VS Code.
+    url: https://github.com/microsoft/vscode-edge-devtools
+  - title: Debugging Node.js with Chrome DevTools
+    description: Guide on debugging and profiling Node.js with `node --inspect`.
+    url: https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27
+  - title: ruby/debug
+    description: Ruby's official debugger, which supports connecting Chrome DevTools over CDP (`rdbg --open=chrome`).
+    url: https://github.com/ruby/debug
+- title: DevTools Extensions
+  links:
+  - title: React Developer Tools
+    description: Inspect React component hierarchies, props, and profiler flamegraphs.
+    url: https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi
+  - title: Vue.js Developer Tools
+    description: Inspect Vue.js components, state, and routing.
+    url: https://github.com/vuejs/devtools
+  - title: Angular DevTools
+    description: Component tree inspection and change-detection profiling for Angular.
+    url: https://chromewebstore.google.com/detail/angular-devtools/ienfalfjdbdpebioblfackkekamfmbnh
+  - title: Redux Devtools
+    description: Time-travel debugging and action history for Redux.
+    url: https://chromewebstore.google.com/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd
+  - title: Ember.js Inspector
+    description: Inspect Ember.js objects, routes, and data.
+    url: https://chromewebstore.google.com/detail/ember-inspector/bmdblncegkenkacieihfhpjfppoconhi
+  - title: Web Component DevTools
+    description: Inspect, modify, and observe custom elements and shadow DOM on the page.
+    url: https://chromewebstore.google.com/detail/web-component-devtools/gdniinfdlmmmjpnhgnkmfpffipenjljo
+  - title: Clockwork
+    description: PHP application profiling and request inspection in DevTools.
+    url: https://chromewebstore.google.com/detail/clockwork/dmggabnehkmmfmdffgajcflpdjlnoemp?hl=en
+  - title: RailsPanel
+    description: Ruby on Rails request and SQL profiling panel.
+    url: https://chromewebstore.google.com/detail/railspanel/gjpfobpafnhjhbajcjgccbbdofdckggg?hl=en-US
+- title: Alumni
+  description: Old projects, likely not maintained any longer… But still cool.
+  links:
+  - title: ndb
+    description: Improved Node.js debugging experience built on the DevTools frontend.
+    url: https://github.com/GoogleChromeLabs/ndb
+  - title: thetool
+    description: CPU, memory, coverage, and type profiling for Node.js.
+    url: https://github.com/sfninja/thetool
+  - title: Facebook Stetho
+    description: Native Android debugging with Chrome DevTools.
+    url: https://github.com/facebook/stetho
+  - title: PonyDebugger
+    description: Remote network and Core Data debugging for iOS apps via Chrome DevTools.
+    url: https://github.com/square/PonyDebugger
+  - title: betwixt
+    description: System-level network proxy inspected through a standalone DevTools Network panel.
+    url: https://github.com/kdzwinel/betwixt
+  - title: Dirac
+    description: ClojureScript debugging with a custom DevTools fork.
+    url: https://github.com/binaryage/dirac
+  - title: "VS Code - Debugger for Chrome"
+    description: Original Chrome debugger for VS Code (superseded by built-in [vscode-js-debug](https://github.com/microsoft/vscode-js-debug), which has a rich CDP/DAP implementation).
+    url: https://github.com/Microsoft/vscode-chrome-debug/
+  - title: noice-json-rpc
+    description: Proxy-based TypeScript/JS library exposing CDP domains directly as an API.
+    url: https://github.com/nojvek/noice-json-rpc
+  - title: PuPHPeteer
+    description: PHP bridge to Node Puppeteer.
+    url: https://github.com/rialto-php/puphpeteer
+  - title: Insight
+    description: WebGL debugging toolkit for Chrome DevTools.
+    url: https://github.com/3Dparallax/insight/
+  - title: Remote Debug Gateway
+    description: Connect a debugging client to multiple browsers at once.
+    url: https://github.com/RemoteDebug/remotedebug-gateway
+  - title: DevTools Backend
+    description: Standalone implementation of the Chrome DevTools backend to debug arbitrary web environments.
+    url: https://github.com/christian-bromann/devtools-backend
+  - title: ios-webkit-debug-proxy
+    description: Exposes Mobile Safari & UIWebView instances via CDP.
+    url: https://github.com/google/ios-webkit-debug-proxy
+  - title: Remote Debug iOS WebKit adapter
+    description: Builds on `ios-webkit-debug-proxy` and translates WebKit's Remote Debugging Protocol to CDP.
+    url: https://github.com/RemoteDebug/remotedebug-ios-webkit-adapter
+  - title: IE Diagnostics Adapter
+    description: Protocol adapter translating IE 11 to CDP.
+    url: https://github.com/Microsoft/IEDiagnosticsAdapter

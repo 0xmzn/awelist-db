@@ -1,0 +1,195 @@
+- title: How To Use
+  links:
+  - title: The Common Lisp Hyperspec
+    description: Bookmark the .
+    url: http://www.lispworks.com/documentation/common-lisp.html
+  - title: Exercism
+    description: Try out .
+    url: https://exercism.org/tracks/common-lisp
+  - title: Quicklisp
+    description: Learn about .
+    url: https://www.quicklisp.org/beta/
+- title: Lisp Environments
+  description: You can run a Lisp implementation directly, but an editing environment makes the experience easier.
+  links:
+  - title: Portacle
+    description: A portable and multiplatform Common Lisp environment. It ships a slightly customized Emacs with SLIME, SBCL (a popular Common Lisp implementation), Quicklisp and Git. No installation needed, so it's a very quick and easy way to get going.
+    url: https://shinmera.github.io/portacle/
+  - title: Lispbox
+    description: An IDE (Emacs + SLIME), Common Lisp implementation (Clozure Common Lisp) and library manager (Quicklisp), pre-packaged as archives for Windows, macOS and Linux. Descendant of "Lisp in a Box" [mentioned](http://www.gigamonkeys.com/book/lather-rinse-repeat-a-tour-of-the-repl.html) in Practical Common Lisp.
+    url: https://common-lisp.net/project/lispbox/
+  - title: Lispworks Personal Edition
+    description: A non-Emacs based IDE for LispWorks Lisp, with some restrictions.
+    url: http://www.lispworks.com/downloads/
+  - title: Allegro Common Lisp
+    description: Has a free [Express Edition](https://franz.com/downloads/clp/survey) IDE, and [training videos on YouTube](https://www.youtube.com/channel/UCN36UrxtyNBJPaG0kmBJNRw).
+    url: https://franz.com/products/allegrocl/
+  - title: Articulate Common Lisp
+    description: A HOWTO for putting together a Lisp environment, and has information on [useful libraries](http://articulate-lisp.com/project/abcs.html) and how to [structure projects](http://articulate-lisp.com/project/new-project.html).
+    url: http://articulate-lisp.com
+- title: Online References
+  links:
+  - title: The Common Lisp Hyperspec (CLHS)
+    description: "*The* language reference document for Common Lisp. Bookmark it now."
+    url: http://www.lispworks.com/documentation/common-lisp.html
+  - title: Chapter 7
+    description: Covers the Common Lisp Object System (CLOS).
+    url: http://www.lispworks.com/documentation/HyperSpec/Body/07_.htm
+  - title: The ANSI Common Lisp Standard Draft
+    description: The last draft version of the ANSI INCITS 226-1994 (previously ANSI X3.226-1994) standard.
+    url: http://cberr.us/tech_writings/notes/common_lisp_standard_draft.html
+  - title: The Common Lisp Cookbook
+    description: A list of useful Lisp recipes. Also contains a list of other online sources of CL information.
+    url: http://lispcookbook.github.io/cl-cookbook/
+  - title: Common Lisp the Language (2nd Edition) by Guy L. Steele
+    description: A description of the Common Lisp language from just before it was standardized by ANSI. Don't use it as a reference.
+    url: https://www.cs.cmu.edu/Groups/AI/html/cltl/cltl2.html
+  - title: Cliki on CLtL2
+    description: "Claims it has more useful descriptions of [LOOP](http://www.cs.cmu.edu/afs/cs.cmu.edu/project/ai-repository/ai/html/cltl/clm/node235.html#SECTION003000000000000000000) and [FORMAT](http://www.cs.cmu.edu/afs/cs.cmu.edu/project/ai-repository/ai/html/cltl/clm/node200.html) than the CLHS does."
+    url: https://cliki.net/Getting+Started
+  - title: Stack Overflow on CLtL2
+    description: Some recommend using CLtL2 for insight and inspiration, but to use the CLHS when programming.
+    url: https://stackoverflow.com/questions/108537/what-are-the-main-differences-between-cltl2-and-ansi-cl
+  - title: A list of differences between CLtL2 and the ANSI Common Lisp specification.
+    description: ""
+    url: "http://linuxfinances.info/info/commonlisp.html#AEN9679"
+  - title: Chapter 28
+    description: Covers the Common Lisp Object System.
+    url: "https://www.cs.cmu.edu/Groups/AI/html/cltl/clm/node260.html#SECTION003200000000000000000"
+- title: Online Books
+  description: "These books that are freely accessible online, arranged roughly in order from basic to advanced:"
+  links:
+  - title: "Common Lisp: A Gentle Introduction to Symbolic Computation by David S. Touretzky"
+    description: a good introduction for people new to programming. Contains code for really useful utilities like [DTRACE](http://www.cs.cmu.edu/~dst/Lisp/dtrace/) and [SDRAW](http://www.cs.cmu.edu/~dst/Lisp/sdraw/).
+    url: http://www.cs.cmu.edu/~dst/LispBook/
+  - title: "Common Lisp: An interactive approach by Stuart C. Shapiro"
+    description: A textbook that teaches mainly through the use of exercises.
+    url: https://www.cse.buffalo.edu/~shapiro/Commonlisp/
+  - title: Practical Common Lisp by Peter Seibel
+    description: A great introduction for experienced programmers, and tries to highlight from the very beginning what makes CL different to other languages.
+    url: http://www.gigamonkeys.com/book/
+  - title: Common Lisp Koans
+    description: Not exactly a book, but a set of koans to help you learn the language.
+    url: https://github.com/google/lisp-koans
+  - title: On Lisp by Paul Graham
+    description: A great book for intermediately experienced Lispers.
+    url: http://www.paulgraham.com/onlisp.html
+  - title: Let Over Lambda by Doug Hoyte
+    description: An advanced book on Lisp Macros.
+    url: https://letoverlambda.com
+  - title: Comments on Let Over Lambda
+    description: Several people recommend that you be comfortable with On Lisp before reading this book, and that the start is slow.
+    url: https://www.reddit.com/r/lisp/comments/3actsc/let_over_lambda/
+  - title: The chapter on closures
+    description: Has several non-trivial examples, and demonstrates the power of this feature.
+    url: https://letoverlambda.com/index.cl/guest/chap2.html
+  - title: Paradigms of Artificial Intelligence Programming by Peter Norvig
+    description: Has many interesting applications of Lisp, but is no longer a good reference for AI.
+    url: https://github.com/norvig/paip-lisp
+- title: Offline Books
+  description: These are books that you'll have to buy, or borrow from a library.
+  links:
+  - title: Land of Lisp by Conrad Barski, MD
+    description: A fun introduction to Lisp that uses comics and has you writing games.
+    url: http://landoflisp.com
+  - title: ANSI Common Lisp by Paul Graham
+    description: Good as a reference, covers CLOS, and has several example program implementations.
+    url: http://www.paulgraham.com/acl.html
+  - title: Common Lisp Recipes by Edmund Weitz
+    description: A great set of Common Lisp patterns.
+    url: http://weitz.de/cl-recipes/
+  - title: Object-Oriented Programming in Common Lisp by Sonya E. Keene
+    description: An in-depth description of the CLOS, and shows how to use it with example applications.
+    url: https://www.amazon.com/Object-Oriented-Programming-COMMON-LISP-Programmers/dp/0201175894
+  - title: The Art of the Metaobject Protocol by Gregor Kiczales, Jim des Rivieres, and Daniel G. Bobrow
+    description: Describes the CLOS Metaobject Protocol (MOP).
+    url: https://www.amazon.com/Art-Metaobject-Protocol-Gregor-Kiczales/dp/0262610744/
+  - title: Chapters 5 and 6 (available online)
+    description: The specification of a metaobject protocol extension to CLOS, by Robert Strandh.
+    url: http://metamodular.com/CLOS-MOP/
+  - title: Adam Tornhill on AMOP
+    description: Recommends reading Practical Common Lisp, then Object-Oriented Programming in Common Lisp, and then AMOP.
+    url: http://www.adamtornhill.com/reviews/amop.htm
+- title: Online Community
+  links:
+  - title: Lisp Subreddit
+    description: An active community, and has loads of useful links and reference documents in the sidebar.
+    url: http://www.reddit.com/r/lisp/
+  - title: Common Lisp Subreddit
+    description: The Subreddit for Common Lisp.
+    url: https://www.reddit.com/r/Common_Lisp
+  - title: Exercism's Common Lisp track
+    description: An excellent way to learn the language through practice, have your code reviewed, and to discuss solutions with other people.
+    url: https://exercism.org/tracks/common-lisp
+  - title: Lisp Discord server
+    description: Is a Discord for Lisp. Has a channel dedicated to Common Lisp and will happily answer questions.
+    url: https://discord.gg/7tSq5EaA6Z
+- title: Library Management
+  description: These aren't libraries, but can help you find and install other libraries.
+  links:
+  - title: Quicklisp
+    description: A package management platform for Lisp libraries.
+    url: https://www.quicklisp.org/beta
+  - title: Quickdocs
+    description: Documentation for projects in Quicklisp.
+    url: http://quickdocs.org
+  - title: State of the Common Lisp Ecosystem, 2015
+    description: Article about what libraries you should use, and why.
+    url: http://borretti.me/article/common-lisp-sotu-2015
+  - title: Articulate Common Lisp
+    description: Lists some useful libraries.
+    url: http://articulate-lisp.com/project/abcs.html
+- title: Common Lisp Implementations
+  description: This section lists some common CL implementations and their manuals in alphabetical order. Unless otherwise noted, these are free software implementations. See also the Cliki's list of [free software Common Lisp Implementations](https://www.cliki.net/Common%20Lisp%20implementation).
+  links:
+  - title: Allegro Common Lisp (ACL)
+    description: Commercial, but has a free [Express Edition](https://franz.com/downloads/clp/survey).
+    url: https://franz.com/products/allegrocl/
+  - title: ACL manual
+    description: ""
+    url: https://franz.com/support/documentation/
+  - title: Training videos on YouTube
+    description: ""
+    url: https://www.youtube.com/channel/UCN36UrxtyNBJPaG0kmBJNRw
+  - title: CLISP
+    description: ""
+    url: https://clisp.sourceforge.io
+  - title: CLISP Manual
+    description: ""
+    url: https://clisp.sourceforge.io/impnotes.html
+  - title: Clozure Common Lisp (CCL)
+    description: ""
+    url: https://ccl.clozure.com
+  - title: CCL manual
+    description: ""
+    url: https://ccl.clozure.com/manual/
+  - title: Carnegie Mellon University Common Lisp (CMUCL)
+    description: ""
+    url: https://www.cons.org/cmucl/
+  - title: CMUCL manual and other useful information
+    description: ""
+    url: https://www.cons.org/cmucl/doc/index.html
+  - title: Embeddable Common Lisp (ECL)
+    description: ""
+    url: https://common-lisp.net/project/ecl/
+  - title: ECL manual
+    description: ""
+    url: https://common-lisp.net/project/ecl/static/manual/
+  - title: LispWorks
+    description: Commercial, but as mentioned previously, has a [Personal Edition](http://www.lispworks.com/downloads/index.html) with minor limitations.
+    url: http://www.lispworks.com/products/index.html
+  - title: LispWorks manual
+    description: ""
+    url: http://www.lispworks.com/documentation/index.html
+  - title: Steel Bank Common Lisp (SBCL)
+    description: My personal favorite.
+    url: http://www.sbcl.org
+  - title: SBCL manual
+    description: ""
+    url: http://www.sbcl.org/manual/index.html
+  - title: Scieneer Common Lisp (SCL)
+    description: A commercial Linux and Unix implementation, but has an unrestricted free evaluation and non-commercial use version.
+    url: http://web.archive.org/web/20171014210404/http://www.scieneer.com/scl/
+  - title: SCL manual
+    description: ""
+    url: http://web.archive.org/web/20171014210404/http://www.scieneer.com/scl/doc/

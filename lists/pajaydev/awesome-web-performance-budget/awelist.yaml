@@ -1,0 +1,221 @@
+- title: Learn
+  subcategories:
+  - title: Articles
+    links:
+    - title: Performance budgets 101
+      description: What a budget is and how to start setting one.
+      url: https://web.dev/articles/performance-budgets-101
+    - title: Your first performance budget
+      description: Define your first performance budget in a few simple steps.
+      url: https://web.dev/articles/your-first-performance-budget
+    - title: Incorporate performance budgets into your build process
+      description: Enforce budgets with webpack, bundlesize and Lighthouse.
+      url: https://web.dev/articles/incorporate-performance-budgets-into-your-build-tools
+    - title: Start Performance Budgeting
+      description: Addy Osmani's guide to choosing metrics and setting budgets.
+      url: https://addyosmani.com/blog/performance-budgets/
+    - title: JavaScript Start-up Performance
+      description: Why JavaScript parse and compile cost matters, by Addy Osmani.
+      url: https://medium.com/reloading/javascript-start-up-performance-69200f43b201
+    - title: "Can You Afford It?: Real-world Web Performance Budgets"
+      description: Alex Russell on deriving budgets from real devices and networks.
+      url: https://infrequently.org/2017/10/can-you-afford-it-real-world-web-performance-budgets/
+    - title: How to Make a Performance Budget
+      description: Dan Mall's step-by-step approach to building a budget (archived).
+      url: https://web.archive.org/web/20230224133739/http://v3.danielmall.com/articles/how-to-make-a-performance-budget/
+    - title: Setting a Web Performance Budget
+      description: InVision's Inside Design guide to setting a budget (archived).
+      url: https://web.archive.org/web/20241110185738/https://www.invisionapp.com/inside-design/setting-a-web-performance-budget/
+    - title: "Web Performance Budget: How to Set Up, Calculate, and Apply"
+      description: End-to-end guide from choosing metrics to applying the budget.
+      url: https://uxify.com/blog/web-performance-budget-guide/
+    - title: Performance as Design
+      description: Brad Frost on treating performance as an essential design feature.
+      url: https://bradfrost.com/blog/post/performance-as-design/
+    - title: Front-end Performance for Web Designers and Front-end Developers
+      description: Harry Roberts' primer on front-end performance fundamentals.
+      url: https://csswizardry.com/2013/01/front-end-performance-for-web-designers-and-front-end-developers/
+    - title: How Angular CLI Budgets Saved My Day
+      description: Implementing performance budgets in Angular projects.
+      url: https://medium.com/dailyjs/how-did-angular-cli-budgets-save-my-day-and-how-they-can-save-yours-300d534aae7a
+    - title: Impact of Page Weight on Load Time
+      description: Paul Calvano's HTTP Archive analysis of how page weight affects load time.
+      url: https://paulcalvano.com/2018-07-02-impact-of-page-weight-on-load-time/
+  - title: Videos
+    links:
+    - title: Concept of Performance Budget
+      description: Performance budgets explained by Tim Kadlec.
+      url: https://www.youtube.com/watch?list=PLYo5nh8xQFpkwsu9QNlCpPGkmCCuTTWDJ&v=yqejmZrtmNg
+    - title: Implementing Performance Budgets
+      description: "#AskChrome Live session on using budgets to prevent regressions."
+      url: https://www.youtube.com/watch?v=vVlpCmK1l5k
+    - title: Design Decisions Through the Lens of a Performance Budget
+      description: Making smarter design decisions from the start of a project so the site performs well.
+      url: https://vimeo.com/108328247
+    - title: Revisiting Performance Budgets
+      description: Tammy Everts at performance.now() 2022 on what makes budgets work in practice.
+      url: https://www.youtube.com/watch?v=cnr3CJwpaps
+  - title: Books
+    links:
+    - title: Designing for Performance
+      description: Lara Hogan's book on weighing aesthetics and speed, free to read online.
+      url: https://designingforperformance.com/
+    - title: Web Performance Warrior
+      description: Andy Still on building performance into your development process.
+      url: https://www.oreilly.com/library/view/web-performance-warrior/9781492048114/
+  - title: Case Studies
+    links:
+    - title: WPO Stats
+      description: Case studies and experiments showing the impact of web performance on user experience and business metrics.
+      url: https://wpostats.com/
+    - title: Zillow's Performance Budget
+      description: How Zillow uses performance budgeting.
+      url: https://www.zillow.com/engineering/bigger-faster-more-engaging-budget/
+    - title: "Netflix: Shipping Less JavaScript"
+      description: A Netflix web performance case study.
+      url: https://medium.com/dev-channel/a-netflix-web-performance-case-study-c0bcde26a9d9
+    - title: Pinterest PWA
+      description: A Pinterest Progressive Web App performance case study.
+      url: https://medium.com/dev-channel/a-pinterest-progressive-web-app-performance-case-study-3bd6ed2e6154
+    - title: Tinder PWA
+      description: A Tinder Progressive Web App performance case study.
+      url: https://medium.com/@addyosmani/a-tinder-progressive-web-app-performance-case-study-78919d98ece0
+    - title: Twitter Lite
+      description: Building a high-performance React PWA at scale.
+      url: https://medium.com/@paularmstrong/twitter-lite-and-high-performance-react-progressive-web-apps-at-scale-d28a00e780a3
+    - title: Treebo PWA
+      description: A React and Preact PWA performance case study.
+      url: https://medium.com/dev-channel/treebo-a-react-and-preact-progressive-web-app-performance-case-study-5e4f450d5299
+    - title: "The Telegraph: Creating a Web Performance Culture"
+      description: Improving third-party performance at The Telegraph.
+      url: https://medium.com/the-telegraph-engineering/improving-third-party-web-performance-at-the-telegraph-a0a1000be5
+    - title: "Casper.com: Self-hosting Optimizely"
+      description: How Casper shaved 1.7 seconds off load time.
+      url: https://medium.com/caspertechteam/we-shaved-1-7-seconds-off-casper-com-by-self-hosting-optimizely-2704bcbff8ec
+    - title: Smashing Magazine
+      description: Improving Smashing Magazine's web performance.
+      url: https://www.smashingmagazine.com/2014/09/improving-smashing-magazine-performance-case-study/
+    - title: "BBC: Cutting the Mustard"
+      description: How BBC News served a lean core experience to every browser.
+      url: https://responsivenews.co.uk/post/18948466399/cutting-the-mustard
+  - title: Blogs
+    links:
+    - title: Web Performance Calendar
+      description: Yearly advent calendar of web performance articles, a favorite of speed geeks.
+      url: https://calendar.perfplanet.com/
+  - title: Podcasts
+    links:
+    - title: Chasing Waterfalls
+      description: Conversations with people making the web faster, hosted by [Tim Kadlec](https://timkadlec.com/) (archived).
+      url: https://web.archive.org/web/20241208004024/https://chasingwaterfalls.io/
+    - title: ShopTalk Show
+      description: A podcast about building websites that often covers performance.
+      url: https://shoptalkshow.com/
+- title: Tools
+  subcategories:
+  - title: Build and CI Tools
+    links:
+    - title: Lighthouse Budgets
+      description: Set a performance budget with [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) and automate it with [Lighthouse Bot](https://web.dev/articles/using-lighthouse-bot-to-set-a-performance-budget).
+      url: https://web.dev/articles/use-lighthouse-for-performance-budgets
+    - title: webpack Performance Hints
+      description: Built-in webpack warnings or errors when assets exceed size limits.
+      url: https://webpack.js.org/configuration/performance/
+    - title: Size Limit
+      description: Calculate the real cost to run your JS app or library and fail the pull request if it exceeds the limit.
+      url: https://github.com/ai/size-limit
+    - title: bundlesize
+      description: Keep your bundle size in check.
+      url: https://github.com/siddharthkp/bundlesize
+    - title: size-plugin
+      description: Track compressed webpack asset sizes over time.
+      url: https://github.com/GoogleChromeLabs/size-plugin
+    - title: pr-bot
+      description: Compare your base branch with a pull request and report size differences.
+      url: https://github.com/GoogleChromeLabs/pr-bot
+    - title: rollup-plugin-size-snapshot
+      description: Track Rollup bundle sizes and treeshakability.
+      url: https://github.com/TrySound/rollup-plugin-size-snapshot
+    - title: grunt-perfbudget
+      description: Grunt task for performance budgeting with WebPageTest.
+      url: https://github.com/tkadlec/grunt-perfbudget
+    - title: pwmetrics
+      description: CLI for collecting Lighthouse metrics and asserting budgets (no longer maintained).
+      url: https://github.com/paulirish/pwmetrics
+    - title: Import Cost
+      description: VS Code extension that shows the size of imported packages inline.
+      url: https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost
+  - title: Measurement Tools
+    links:
+    - title: Performance Budget Calculator
+      description: Calculate a performance budget for your site.
+      url: https://www.performancebudget.io/
+    - title: WebPageTest
+      description: Run lab tests from real browsers, devices and locations.
+      url: https://www.webpagetest.org/easy
+    - title: SpeedCurve
+      description: Synthetic and real-user monitoring with budget alerts.
+      url: https://www.speedcurve.com/
+    - title: sitespeed.io
+      description: Open source toolset to monitor and measure your site's performance.
+      url: https://www.sitespeed.io/
+    - title: Yellow Lab Tools
+      description: Online test to help speed up heavy web pages.
+      url: https://yellowlab.tools/
+    - title: lightest
+      description: Visualize your web performance against competitors.
+      url: https://lightest.app/
+    - title: Perf Track
+      description: Track framework performance at scale.
+      url: https://perf-track.web.app/
+  - title: Monitoring
+    links:
+    - title: Perfume.js
+      description: Tiny web performance monitoring library that reports field data to your analytics tool.
+      url: https://zizzamia.github.io/perfume/
+    - title: Falco
+      description: Open source dashboard to monitor, analyze and optimize your websites.
+      url: https://github.com/theodo/falco
+  - title: Bundle Analyzers
+    links:
+    - title: Bundlephobia
+      description: Find the cost of adding an npm package to your bundle.
+      url: https://bundlephobia.com/
+    - title: webpack-bundle-analyzer
+      description: Visualize webpack bundle contents as an interactive, zoomable treemap.
+      url: https://github.com/webpack/webpack-bundle-analyzer
+    - title: Rollup Visualizer
+      description: Visualize and analyze your Rollup bundle to see which modules take up space.
+      url: https://github.com/btd/rollup-plugin-visualizer
+    - title: bundle-buddy
+      description: Find source code duplication across your JavaScript chunks.
+      url: https://bundle-buddy.firebaseapp.com/
+    - title: Parcel Bundle Visualiser
+      description: Parcel plugin to visualise bundle contents.
+      url: https://github.com/gregtillbrook/parcel-plugin-bundle-visualiser
+    - title: Disc
+      description: Visualise the module tree of Browserify bundles and track down bloat.
+      url: http://hughsk.io/disc/
+    - title: lasso-analyzer
+      description: Analyze and visualise bundles created by Lasso.
+      url: https://github.com/pajaydev/lasso-analyzer
+    - title: analyze-css
+      description: CSS selector complexity and performance analyzer.
+      url: https://github.com/macbre/analyze-css
+  - title: Website Analyzers
+    links:
+    - title: Lighthouse Metrics
+      description: Run Lighthouse tests from multiple locations at once.
+      url: https://lighthouse-metrics.com/
+    - title: dxsrc Site Check
+      description: Test your website in more than 90 tools (web-based and free).
+      url: https://dxsrc.org/tools/check/
+    - title: PageGuard
+      description: Free website health scanner that measures Core Web Vitals and suggests action plans. No signup required.
+      url: https://pageguard.org
+    - title: Screpy
+      description: Track Core Web Vitals and page-speed changes across monitored pages.
+      url: https://screpy.com/
+    - title: Betterloop
+      description: Free website checker that ranks fixes and shows mobile and desktop PageSpeed Insights results. No signup required.
+      url: https://betterloopai.com/check

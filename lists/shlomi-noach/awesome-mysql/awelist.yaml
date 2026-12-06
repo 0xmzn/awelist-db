@@ -1,0 +1,406 @@
+- title: Analysis
+  description: Performance, structure & data analysis tools
+  links:
+  - title: Anemometer
+    description: Box SQL slow query monitor.
+    url: https://github.com/box/Anemometer
+  - title: innodb-ruby
+    description: A parser for InnoDB file formats, in Ruby.
+    url: https://github.com/jeremycole/innodb_ruby
+  - title: innotop
+    description: a 'top' clone for MySQL with many features and flexibility.
+    url: https://github.com/innotop/innotop
+  - title: MySQL Explain Analyzer
+    description: A web-based analyzer of `EXPLAIN FORMAT=JSON` output, providing comments, scalability analysis and permalinks for saved samples.
+    url: https://github.com/Preetam/explain-analyzer
+  - title: mysql-statsd
+    description: A Python daemon to collect information from MySQL and send it via StatsD to Graphite.
+    url: https://github.com/db-art/mysql-statsd
+  - title: MySQLTuner-perl
+    description: A script that allows you to review a MySQL installation quickly and make adjustments to increase performance and stability.
+    url: https://github.com/major/MySQLTuner-perl
+  - title: Prometheus
+    description: "/[mysqld_exporter](https://github.com/prometheus/mysqld_exporter) - Time series database for real-time monitoring and alerting."
+    url: https://github.com/prometheus/prometheus
+  - title: pstop
+    description: a top-like program for MySQL, collecting, aggregating and displaying information from performance_schema.
+    url: https://github.com/sjmudd/ps-top
+  - title: ReliaDB EXPLAIN Analyzer
+    description: a browser-based MySQL and MariaDB EXPLAIN visualizer with issue detection, index recommendations, and query rewrites. 100% client-side.
+    url: https://github.com/Mughees52/mysql-explain-analyzer
+  - title: Wireshark
+    description: a protocol analyzer that can decode the MySQL protocol.
+    url: https://gitlab.com/wireshark/wireshark/
+  - title: Dolphie
+    description: a modern terminal tool for real-time analytics into MySQL/MariaDB & ProxySQL
+    url: https://github.com/charles-001/dolphie
+  - title: sql-tap
+    description: Real-time SQL traffic viewer.
+    url: https://github.com/mickamy/sql-tap
+- title: Backup
+  description: Backup/restore/recovery tools
+  links:
+  - title: Databasus
+    description: tool for scheduled MySQL backups via web UI with external storages (local, S3, FTP, Google Drive, etc.), notifications (webhook, Discord, Slack, etc.) and team management.
+    url: https://github.com/databasus/databasus
+  - title: Dumpling
+    description: "Logical, parallel backup/dumper tool for MySQL/TiDB written in GoLang - support csv format output and integrated as library"
+    url: https://github.com/pingcap/tidb/tree/master/dumpling
+  - title: MyDumper
+    description: Logical, parallel backup/dumper tool for MySQL
+    url: https://github.com/mydumper/mydumper
+  - title: Percona Xtrabackup
+    description: "an open-source hot backup utility for MySQL - based servers that doesn’t lock your database during the backup."
+    url: https://github.com/percona/percona-xtrabackup
+  - title: Portabase
+    description: Agent-based platform for MySQL backups and restores with decentralized execution and centralized orchestration.
+    url: https://github.com/Portabase/portabase
+- title: Benchmarking
+  description: Tools to stress your servers
+  links:
+  - title: HammerDB
+    description: An open-source database benchmark for MySQL/MariaDB and other open source and commercial databases.
+    url: https://github.com/TPC-Council/HammerDB
+  - title: go-tpc
+    description: A golang port of [TPCC](http://www.tpc.org/tpcc/) and [TPCH](http://www.tpc.org/tpch/) benchmark for MySQL.
+    url: https://github.com/pingcap/go-tpc
+  - title: iibench-mysql
+    description: Java based version of the Index Insertion Benchmark for MySQL/Percona/MariaDB.
+    url: https://github.com/tmcallaghan/iibench-mysql
+  - title: Sysbench
+    description: a modular, cross-platform and multi-threaded benchmark tool.
+    url: https://github.com/akopytov/sysbench
+  - title: TPCC-MySQL
+    description: "(archived) - A port of the popular [TPCC](http://www.tpc.org/tpcc/) benchmark for MySQL."
+    url: https://github.com/Percona-Lab/tpcc-mysql
+- title: Binlog-Replication
+  links:
+  - title: dbtrail
+    description: "Analytical replica of MySQL: keeps tables as Parquet files fed from the binlog, queried with DuckDB"
+    url: https://github.com/dbtrail/dbtrail
+  - title: DM
+    description: A High-Availability data migration platform which supports migrating data from MySQL/MariaDB to TiDB and merging shard tables
+    url: https://github.com/pingcap/tiflow
+  - title: Kingbus
+    description: A distributed MySQL binlog storage system built on Raft
+    url: https://github.com/flike/kingbus
+  - title: mysql-ripple
+    description: "(archived) - Ripple, a server that can serve as a middleman in MySQL replication"
+    url: https://github.com/google/mysql-ripple
+  - title: OLake
+    description: Binlog-based CDC and full-load replication from MySQL to Apache Iceberg or Parquet, without Kafka or Spark
+    url: https://github.com/datazip-inc/olake-go
+- title: ChatOps
+  description: Scripts integrated into chat rooms
+  links:
+  - title: Hubot MySQL ChatOps
+    description: ""
+    url: https://github.com/samlambert/hubot-mysql-chatops
+- title: Configuration
+  description: MySQL sample configuration and advisors
+  links:
+  - title: mysql-compatibility-config
+    description: make MySQL configuration behave more like newer (or older) releases of MySQL.
+    url: https://github.com/morgo/mysql-compatibility-config
+- title: Connectors
+  description: MySQL connectors for various programming languages
+  links:
+  - title: ballerinax/mysql
+    description: Official Ballerina connector for MySQL.
+    url: https://github.com/ballerina-platform/module-ballerinax-mysql
+  - title: DBD::MariaDB
+    description: MariaDB and MySQL driver for the Perl5 Database Interface.
+    url: https://github.com/perl5-dbi/DBD-MariaDB
+  - title: DBD::mysql
+    description: MySQL driver for the Perl5 Database Interface.
+    url: https://github.com/perl5-dbi/DBD-mysql
+  - title: go-sql-driver
+    description: a lightweight and fast MySQL-Driver for Go's (golang) database/sql package.
+    url: https://github.com/go-sql-driver/mysql
+  - title: libAttachSQL
+    description: libAttachSQL is a lightweight, non-blocking C API for MySQL servers.
+    url: https://github.com/libattachsql/libattachsql
+  - title: MariaDB Connector/J
+    description: LGPL-licensed MariaDB Client Library for Java Applications.
+    url: https://github.com/mariadb-corporation/mariadb-connector-j
+  - title: mex-mariadb
+    description: MIT licensed MariaDB/MySQL Client Library for GNU Octave and Matlab.
+    url: https://github.com/markuman/mex-mariadb
+  - title: MySQL C API
+    description: Official C driver for MySQL.
+    url: https://dev.mysql.com/downloads/c-api/
+  - title: MySQL Connector/C++
+    description: Official C/C++ driver for MySQL.
+    url: https://github.com/mysql/mysql-connector-cpp
+  - title: MySQL Connector/J
+    description: a standardized database driver for the Java platforms and development.
+    url: https://github.com/mysql/mysql-connector-j
+  - title: MySQL Connector/NET
+    description: a standardized database driver for .Net platforms and development.
+    url: https://github.com/mysql/mysql-connector-net
+  - title: MySQL Connector/Node.js
+    description: Official Node.js driver for MySQL.
+    url: https://github.com/mysql/mysql-connector-nodejs
+  - title: MySQL Connector/Python
+    description: a standardized database driver for Python platforms and development.
+    url: https://github.com/mysql/mysql-connector-python
+  - title: mysqlclient-python
+    description: MySQL database connector for Python.
+    url: https://github.com/PyMySQL/mysqlclient
+  - title: node-mysql
+    description: A pure Nodejs Javascript client implementing the MySQL protocol.
+    url: https://github.com/mysqljs/mysql
+  - title: PHP mysqlnd
+    description: MySQL native driver for PHP.
+    url: https://www.php.net/manual/en/book.mysqlnd.php
+  - title: PyMySQL
+    description: MySQL database connector for Python.
+    url: https://github.com/PyMySQL/PyMySQL
+  - title: Ruby Mysql2 gem
+    description: MySQL driver for Ruby and Rails projects.
+    url: https://github.com/brianmario/mysql2
+  - title: MyZql
+    description: MySQL and MariaDB driver in native Zig.
+    url: https://github.com/speed2exe/myzql
+  - title: wtx
+    description: Client for MySQL/MariaDB/Percona written in Rust
+    url: https://github.com/c410-f3r/wtx
+- title: Deployment
+  description: MySQL deployment tools
+  links:
+  - title: dbdeployer
+    description: A tool that installs one or more MySQL servers within seconds, easily, securely, and with full control.
+    url: https://github.com/ProxySQL/dbdeployer
+  - title: MariaDB4j
+    description: A Java launcher to run MariaDB without installation or external dependencies.
+    url: https://github.com/MariaDB4j/MariaDB4j
+- title: Development
+  description: Tools to support MySQL-related development
+  links:
+  - title: Flywaydb
+    description: Database migrations; Evolve your database schema easily and reliably across all your instances
+    url: https://github.com/flyway/flyway
+  - title: dbsafe
+    description: Pre-execution safety analysis for MySQL DDL/DML operations
+    url: https://github.com/nethalo/dbsafe
+  - title: Liquibase
+    description: Source control for your database
+    url: https://github.com/liquibase/liquibase
+  - title: Shift
+    description: An application that helps you run schema migrations on MySQL databases
+    url: https://github.com/square/shift
+  - title: Skeema
+    description: Declarative pure-SQL schema management system for MySQL and MariaDB, with support for sharding and external online schema change tools
+    url: https://github.com/skeema/skeema
+  - title: SQLE
+    description: SQLE is a SQL audit platform for DBA or developer
+    url: https://github.com/actiontech/sqle/blob/main/README_en.md
+  - title: Test database
+    description: A sample MySQL database with an integrated test suite, used to test applications and servers
+    url: https://github.com/datacharmer/test_db
+  - title: cover_me
+    description: code coverage tool for mysql stored procedures and functions
+    url: https://github.com/verizonconnect/cover_me
+- title: GUI
+  description: GUI frontends & applications
+  links:
+  - title: Adminer
+    description: Database management in a single PHP file.
+    url: https://github.com/vrana/adminer/
+  - title: DBeaver
+    description: A cross-platform SQL and NoSQL database client.
+    url: https://github.com/dbeaver/dbeaver/
+  - title: StackRender
+    description: Free and open-source database schema design and SQL migration generator for MySQL.
+    url: https://github.com/stackrender/stackrender
+  - title: HeidiSQL
+    description: MySQL GUI frontend for Windows.
+    url: https://github.com/HeidiSQL/HeidiSQL
+  - title: ILLA Cloud
+    description: Low-code internal tool builder integrated with Mysql, can be used as GUI for Mysql.
+    url: https://github.com/illacloud/illa-builder
+  - title: LibreDB Studio
+    description: Browser-based SQL IDE for MySQL and nine other engines, deployed as a container or Helm chart next to the database.
+    url: https://github.com/libredb/libredb-studio
+  - title: mycli
+    description: A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.
+    url: https://github.com/dbcli/mycli
+  - title: MySQL Shell
+    description: Advanced client and code editor for MySQL that supports development and administration for the MySQL Server and MySQL InnoDB cluster (AdminAPI) with an interactive JavaScript, Python, or SQL interface.
+    url: https://github.com/mysql/mysql-shell/
+  - title: MySQL Workbench
+    description: provides DBAs and developers an integrated tools environment for database design & modeling; SQL devleopment; database administration.
+    url: https://github.com/mysql/mysql-workbench
+  - title: Ocelot GUI
+    description: GUI client for MySQL or MariaDB, including debugger.
+    url: https://github.com/ocelot-inc/ocelotgui
+  - title: "OmniDB: Web tool for database management"
+    description: ""
+    url: https://github.com/OmniDB/OmniDB
+  - title: Percona Monitoring and Management
+    description: An open-source platform for managing and monitoring MySQL performance.
+    url: https://github.com/percona/pmm
+  - title: phpMyAdmin
+    description: a free software tool written in PHP, intended to handle the administration of MySQL over the Web.
+    url: https://github.com/phpmyadmin/phpmyadmin
+  - title: pspg
+    description: provides a pager with enhanced visualization and navigation for tabular data. Originally implemented for PostgreSQL, but also supports MySQL.
+    url: https://github.com/okbob/pspg
+  - title: Sequel Ace
+    description: a Mac database management application for working with MySQL databases.
+    url: https://github.com/Sequel-Ace/Sequel-Ace
+  - title: TablePro
+    description: Native macOS client for MySQL and many other databases with inline editing, SSH tunneling, and AI assistant. Free and open-source.
+    url: https://github.com/TableProApp/TablePro
+  - title: SQLyog Community edition
+    description: SQLyog Community edition. For Windows, works fine under wine in Mac and Linux
+    url: https://github.com/webyog/sqlyog-community
+  - title: squix
+    description: SQL command-line client with query management and interactive results.
+    url: https://github.com/eduardofuncao/squix
+  - title: WebDB
+    description: Open Source and Efficient Database IDE. Featuring Easy server connection, Modern ERD, Intelligent data generator, AI assistant, NoSQL structure manager, Time machine and Powerful query editor
+    url: https://github.com/WebDB-App/app
+- title: HA
+  description: High availability solutions
+  links:
+  - title: Galera Cluster
+    description: a true Multimaster Cluster based on synchronous replication.
+    url: https://github.com/codership/galera
+  - title: mha4mysql-node
+    description: "and [mha4mysql-manager](https://github.com/yoshinorim/mha4mysql-manager) (both unmaintained) - Master High Availability Manager and tools for MySQL."
+    url: https://github.com/yoshinorim/mha4mysql-node
+  - title: Orchestrator
+    description: MySQL replication topology management and High Availability solution.
+    url: https://github.com/ProxySQL/orchestrator
+  - title: Percona Replication Manager
+    description: Asynchronous MySQL replication manager agent for Pacemaker. Supports file and GTID based replication, geo-distributed clusters using booth.
+    url: https://github.com/percona/replication-manager
+  - title: replication-manager
+    description: a high availability solution to manage MariaDB 10.x and MySQL & Percona Server 5.7 GTID replication topologies.
+    url: https://github.com/signal18/replication-manager
+- title: MCP
+  links:
+  - title: MCP MariaDB Server
+    description: the official MariaDB MCP server.
+    url: https://github.com/MariaDB/mcp
+  - title: MySQL MCP Server
+    description: Advanced MCP server exposing MySQL via the Model Context Protocol
+    url: https://github.com/askdba/mysql-mcp-server
+  - title: TiDB MCP Server
+    description: MCP Server for TiDB.
+    url: https://pingcap.github.io/ai/integrations/tidb-mcp-server/
+- title: Proxy
+  description: Proxies to MySQL
+  links:
+  - title: MySQL Router
+    description: MySQL Router is part of InnoDB cluster, and is a lightweight middleware that provides transparent routing between your application and back-end MySQL Servers.
+    url: https://dev.mysql.com/doc/mysql-router/en/
+  - title: ProxySQL
+    description: High performance proxy for MySQL.
+    url: https://github.com/sysown/proxysql
+- title: Replication
+  description: Replication related software
+  links:
+  - title: data-diff
+    description: "(archived) - Command-line tool and Python library to efficiently diff rows across two different databases."
+    url: https://github.com/datafold/data-diff
+- title: Schema
+  description: Add-on schemas
+  links:
+  - title: common_schema
+    description: DBA's framework for MySQL, providing a function library, views library and QueryScript interpreter.
+    url: https://github.com/shlomi-noach/common_schema
+  - title: sys
+    description: "(archived) - A collection of views, functions and procedures to help MySQL administrators get insight in to MySQL Database usage. See [sys schema docs](https://dev.mysql.com/doc/refman/8.4/en/sys-schema.html)"
+    url: https://github.com/mysql/mysql-sys
+- title: Security
+  description: Tools that prevents leaking of sensitive data from database (encryption, masking and tokenization, honey-pots, etc)
+  links:
+  - title: Acra
+    description: "SQL database protection suite: strong selective encryption, SQL injections prevention, intrusion detection system."
+    url: https://github.com/cossacklabs/acra
+  - title: myanon
+    description: Streaming anonymizer for MySQL dump files, reading mysqldump output from stdin and writing anonymized data to stdout. Supports deterministic hashing, fixed values, JSON field anonymization, and Python extensions.
+    url: https://github.com/ppomes/myanon
+  - title: myldapsync
+    description: Synchronize MySQL or MariaDB users with users in an LDAP directory.
+    url: https://github.com/6eh01der/myldapsync
+- title: Server
+  description: MySQL server flavors
+  links:
+  - title: MariaDB
+    description: Community developed fork of MySQL server.
+    url: https://github.com/MariaDB/server
+  - title: MySQL Server & MySQL Cluster
+    description: Official Oracle's MySQL server & MySQL Cluster distribution.
+    url: https://github.com/mysql/mysql-server
+  - title: MyVector
+    description: Native vector search plugin for MySQL, shipped as a server plugin.
+    url: https://github.com/askdba/myvector
+  - title: Percona Server
+    description: An enhanced, drop-in MySQL replacement.
+    url: https://github.com/percona/percona-server
+  - title: TiDB
+    description: A distributed HTAP database compatible with the MySQL protocol.
+    url: https://github.com/pingcap/tidb
+- title: Sharding
+  description: Sharding solutions/frameworks
+  links:
+  - title: Jetpants
+    description: An automation suite for managing large range sharding clusters, by Tumblr.
+    url: https://github.com/tumblr/jetpants
+  - title: Vitess
+    description: vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services.
+    url: https://github.com/vitessio/vitess
+- title: Toolkits
+  description: Toolkits, general purpose scripts
+  links:
+  - title: sqlaxe
+    description: CLI tool for searching, filtering, formatting, and splitting SQL files.
+    url: https://github.com/djberube/sqlaxe
+  - title: gh-ost
+    description: GitHub's online schema migration for MySQL.
+    url: https://github.com/github/gh-ost/
+  - title: go-mysql
+    description: A pure go library to handle MySQL network protocol and replication.
+    url: https://github.com/go-mysql-org/go-mysql
+  - title: MySQL Utilities
+    description: "(deprecated) - a collection of command-line utilities, written in Python, that are used for maintaining and administering MySQL servers, either individually, or within Replication hierarchies."
+    url: https://github.com/mysql/mysql-utilities
+  - title: Percona Toolkit
+    description: a collection of advanced command-line tools to perform a variety of MySQL server and system tasks that are too difficult or complex to perform manually.
+    url: https://github.com/percona/percona-toolkit
+  - title: sql-splitter
+    description: High-performance CLI for splitting, merging, converting, validating, and sampling mysqldump files.
+    url: https://github.com/HelgeSverre/sql-splitter
+  - title: Swoof
+    description: Ultra fast MySQL table importer that stages swaps through temporary tables and supports file/clipboard targets.
+    url: https://github.com/StirlingMarketingGroup/swoof
+  - title: UnDROP
+    description: "(archived) - a tool to recover data from dropped or corrupted InnoDB tables."
+    url: https://github.com/twindb/undrop-for-innodb
+- title: Resources
+  description: At this stage "resources" will not include websites, blogs, slides, presentation videos, etc. in fear of list size
+  subcategories:
+  - title: e-books
+    description: e-books as well as relevant materials on and around MySQL
+    links:
+    - title: Database Systems Lecture Notes
+      description: lecture notes on Database Systems (available in pdf, html, odt and markdown) including a Chapter on SQL that covers basic set-up, exercises and problems.
+      url: http://spots.augusta.edu/caubert/db/ln/
+    - title: SQL-exercise
+      description: contains several SQL exercises, including the schema description figure, SQL code to build schema, questions and solutions in SQL. Based on wikibook [SQL Exercises](https://en.wikibooks.org/wiki/SQL_Exercises).
+      url: https://github.com/XD-DENG/SQL-exercise
+  - title: Incubating
+    description: Projects that are known to be non-production and yet have either traction or substance that warrants exposure.
+    links:
+    - title: InnoDump
+      description: Offline dump utility for InnoDB, MyISAM and MyRocks.
+      url: https://github.com/PrzemekMalkowski/innodump
+    - title: masume
+      description: Keyboard-first terminal database client with AI chat and an MCP server.
+      url: https://github.com/masumedb/masume
+    - title: VillageSQL
+      description: A drop-in replacement for MySQL with extensions for the agentic AI era.
+      url: https://github.com/villagesql/villagesql-server

@@ -1,0 +1,614 @@
+- title: Books
+  links:
+  - title: "Hash Crack: Password Cracking Manual (v3)"
+    description: Password Cracking Manual v3 is an expanded reference guide for password recovery (cracking) methods, tools, and analysis techniques.
+    url: https://www.amazon.com/-/en/Joshua-Picolet/dp/1793458618
+- title: Cloud
+  links:
+  - title: Cloud_crack
+    description: Crack passwords using Terraform and AWS.
+    url: https://github.com/lordsaibat/Cloud_crack
+  - title: Cloudcat
+    description: A script to automate the creation of cloud infrastructure for hash cracking.
+    url: https://github.com/stormfleet/cloudcat
+  - title: Cloudstomp
+    description: Automated deployment of instances on EC2 via plugin for high CPU/GPU applications at the lowest price.
+    url: https://github.com/Fmstrat/cloudstomp
+  - title: Cloudtopolis
+    description: A tool that facilitates the installation and provisioning of Hashtopolis on the Google Cloud Shell platform, quickly and completely unattended (and also, free!).
+    url: https://github.com/JoelGMSec/Cloudtopolis
+  - title: NPK
+    description: NPK is a distributed hash-cracking platform built entirely of serverless components in AWS including Cognito, DynamoDB, and S3.
+    url: https://github.com/c6fc/npk
+  - title: Penglab
+    description: Abuse of Google Colab for cracking hashes.
+    url: https://github.com/mxrch/penglab
+  - title: Rook
+    description: Automates the creation of AWS p3 instances for use in GPU-based password cracking.
+    url: https://github.com/JumpsecLabs/Rook
+- title: Conversion
+  links:
+  - title: 7z2hashcat
+    description: Extract information from password-protected .7z archives (and .sfx files) such that you can crack these "hashes" with hashcat.
+    url: https://github.com/philsmd/7z2hashcat
+  - title: MacinHash
+    description: Convert macOS plist password file to hash file for password crackers.
+    url: https://github.com/jmagers/MacinHash
+  - title: NetNTLM-Hashcat
+    description: Converts John The Ripper/Cain format hashes (singular, or in bulk) to HashCat compatible hash format.
+    url: https://github.com/ins1gn1a/NetNTLM-Hashcat
+  - title: Rubeus-to-Hashcat
+    description: Converts / formats Rubeus kerberoasting output into hashcat readable format.
+    url: https://github.com/PwnDexter/Rubeus-to-Hashcat
+  - title: WINHELLO2hashcat
+    description: With this tool one can extract the "hash" from a WINDOWS HELLO PIN. This hash can be cracked with Hashcat.
+    url: https://github.com/Banaanhangwagen/WINHELLO2hashcat
+  - title: bitwarden2hashcat
+    description: A tool that converts Bitwarden's data into a hashcat-suitable hash.
+    url: https://github.com/0x6470/bitwarden2hashcat
+  - title: "hc\\_to\\_7z"
+    description: Convert 7-Zip hashcat hashes back to 7z archives.
+    url: https://github.com/philsmd/hc_to_7z
+  - title: hcxtools
+    description: Portable solution for conversion of cap/pcap/pcapng (gz compressed) WiFi dump files to hashcat formats.
+    url: https://github.com/ZerBea/hcxtools
+  - title: itunes_backup2hashcat
+    description: Extract the information needed from the Manifest.plist files to convert it to hashes compatible with hashcat.
+    url: https://github.com/philsmd/itunes_backup2hashcat
+  - title: mongodb2hashcat
+    description: "Extract hashes from the MongoDB database server to a hash format that hashcat accepts: -m 24100 (SCRAM-SHA-1) or -m 24200 (SCRAM-SHA-256)."
+    url: https://github.com/philsmd/mongodb2hashcat
+- title: Hashcat
+  description: "[Hashcat](https://github.com/hashcat/hashcat) is the \"World's fastest and most advanced password recovery utility.\" The following are projects directly related to Hashcat in one way or another."
+  links:
+  - title: Autocrack
+    description: A set of client and server tools for automatically, and lightly automatically cracking hashes.
+    url: https://github.com/pry0cc/autocrack
+  - title: docker-hashcat
+    description: Latest hashcat docker for Ubuntu 18.04 CUDA, OpenCL, and POCL.
+    url: https://github.com/dizcza/docker-hashcat
+  - title: Hashcat-Stuffs
+    description: Collection of hashcat lists and things.
+    url: https://github.com/xfox64x/Hashcat-Stuffs
+  - title: hashcat-utils
+    description: Small utilities that are useful in advanced password cracking.
+    url: https://github.com/hashcat/hashcat-utils/
+  - title: Hashfilter
+    description: Read a hashcat potfile and parse different types into a sqlite database.
+    url: https://github.com/bharshbarger/Hashfilter
+  - title: known_hosts-hashcat
+    description: A guide and tool for cracking ssh known_hosts files with hashcat.
+    url: https://github.com/chris408/known_hosts-hashcat
+  - title: pyhashcat
+    description: Python C API binding to libhashcat.
+    url: https://github.com/f0cker/pyhashcat
+  subcategories:
+  - title: Automation
+    links:
+    - title: autocrack
+      description: Hashcat wrapper to help automate the cracking process.
+      url: https://github.com/timbo05sec/autocrack
+    - title: hat
+      description: An Automated Hashcat Tool for common wordlists and rules to speed up the process of cracking hashes during engagements.
+      url: https://github.com/sp00ks-git/hat
+    - title: hate_crack
+      description: A tool for automating cracking methodologies through Hashcat from the TrustedSec team.
+      url: https://github.com/trustedsec/hate_crack
+    - title: Naive hashcat
+      description: Naive hashcat is a plug-and-play script that is pre-configured with naive, emperically-tested, "good enough" parameters/attack types.
+      url: https://github.com/brannondorsey/naive-hashcat
+  - title: Distributed cracking
+    links:
+    - title: CrackLord
+      description: Queue and resource system for cracking passwords.
+      url: https://github.com/jmmcatee/cracklord
+    - title: fitcrack
+      description: A hashcat-based distributed password cracking system.
+      url: https://github.com/nesfit/fitcrack
+    - title: Hashstation
+      description: Hashstation is a BOINC-based distributed password cracking system with a built-in web interface.
+      url: https://github.com/hashstation/hashstation
+    - title: Hashtopolis
+      description: A multi-platform client-server tool for distributing hashcat tasks to multiple computers.
+      url: https://github.com/hashtopolis/server
+    - title: Kraken
+      description: A multi-platform distributed brute-force password cracking system.
+      url: https://github.com/arcaneiceman/kraken
+  - title: Rules
+    links:
+    - title: clem9669 rules
+      description: Rule for hashcat or john.
+      url: https://github.com/clem9669/hashcat-rule
+    - title: hashcat rules collection
+      description: Probably the largest collection of hashcat rules out there.
+      url: https://github.com/narkopolo/hashcat-rules-collection
+    - title: Hob0Rules
+      description: Password cracking rules for Hashcat based on statistics and industry patterns.
+      url: https://github.com/praetorian-inc/Hob0Rules
+    - title: Kaonashi
+      description: Wordlist, rules and masks from Kaonashi project (RootedCON 2019).
+      url: https://github.com/kaonashi-passwords/Kaonashi
+    - title: nsa-rules
+      description: Password cracking rules and masks for hashcat generated from cracked passwords.
+      url: https://github.com/NSAKEY/nsa-rules
+    - title: nyxgeek-rules
+      description: Custom password cracking rules for Hashcat and John the Ripper.
+      url: https://github.com/nyxgeek/nyxgeek-rules
+    - title: OneRuleToRuleThemAll
+      description: "\"One rule to crack all passwords. or atleast we hope so.\""
+      url: https://github.com/NotSoSecure/password_cracking_rules
+    - title: OneRuleToRuleThemStill
+      description: "\"A revamped and updated version of my original OneRuleToRuleThemAll hashcat rule.\""
+      url: https://github.com/stealthsploit/OneRuleToRuleThemStill
+    - title: pantagrule
+      description: Large hashcat rulesets generated from real-world compromised passwords.
+      url: https://github.com/rarecoil/pantagrule
+  - title: Rule tools
+    links:
+    - title: duprule
+      description: Detect & filter duplicate hashcat rules.
+      url: https://github.com/mhasbini/duprule
+    - title: ruleprocessorY
+      description: A next-gen Rule processor with complex multibyte character support built to support Hashcat.
+      url: https://github.com/TheWorkingDeveloper/ruleprocessorY
+  - title: Web interfaces
+    links:
+    - title: crackerjack
+      description: CrackerJack is a Web GUI for Hashcat developed in Python.
+      url: https://github.com/ctxis/crackerjack
+    - title: CrackQ
+      description: A Python Hashcat cracking queue system.
+      url: https://github.com/f0cker/crackq
+    - title: hashpass
+      description: Hash cracking WebApp & Server for hashcat.
+      url: https://github.com/dj-zombie/hashpass
+    - title: Hashview
+      description: A web front-end for password cracking and analytics.
+      url: https://github.com/hashview/hashview
+    - title: Wavecrack
+      description: Wavestone's web interface for password cracking with hashcat.
+      url: https://github.com/wavestone-cdt/wavecrack
+    - title: WebHashCat
+      description: WebHashcat is a very simple but efficient web interface for hashcat password cracking tool.
+      url: https://github.com/hegusung/WebHashcat
+- title: John the Ripper
+  description: "[John the Ripper](https://github.com/openwall/john) is \"an Open Source password security auditing and password recovery tool available for many operating systems.\" The following are projects directly related to John the Ripper in one way or another."
+  links:
+  - title: BitCracker
+    description: BitCracker is the first open source password cracking tool for memory units encrypted with BitLocker.
+    url: https://github.com/e-ago/bitcracker
+  - title: johnny
+    description: GUI frontend to John the Ripper.
+    url: https://github.com/openwall/johnny
+- title: Misc
+  links:
+  - title: Hashes
+    description: Identify hashing algorithms (GUI frontend for Name That Hash).
+    url: https://github.com/zefr0x/hashes
+  - title: hashgen
+    description: Hashgen is a simple yet very fast CLI hash generator written in Go and cross compiled for Linux, Windows & Mac.
+    url: https://github.com/cyclone-github/hashgen
+  - title: hx
+    description: A domain-specific language for describing, computing and verifying cryptographic hash compositions.
+    url: https://github.com/Cynosureprime/hx
+  - title: Name That Hash
+    description: Don't know what type of hash it is? Name That Hash will name that hash type! Identify MD5, SHA256 and 300+ other hashes. Comes with a neat web app.
+    url: https://github.com/HashPals/Name-That-Hash
+  subcategories:
+  - title: Notable People
+    links:
+    - title: Clem9669
+      description: .
+      url: https://github.com/clem9669
+    - title: Coolbry95
+      description: / [Twitter](https://twitter.com/coolbry95).
+      url: https://github.com/coolbry95
+    - title: Dakykilla
+      description: / [Twitter](https://twitter.com/dakykilla).
+      url: https://github.com/dakykilla
+    - title: Dropdeadfu
+      description: / [Twitter](https://twitter.com/dropdeadfu).
+      url: https://github.com/dropdeadfu
+    - title: Epixoip
+      description: / [Mastodon](https://infosec.exchange/@epixoip) / [Twitter](https://twitter.com/jmgosney).
+      url: https://github.com/epixoip
+    - title: Evilmog
+      description: / [Mastodon](https://infosec.exchange/@evilmog) / [Twitter](https://twitter.com/Evil_Mog).
+      url: https://github.com/evilmog/
+    - title: Hydraze
+      description: / [Mastodon](https://infosec.exchange/@hydraze) / [Twitter](https://twitter.com/Hydraze).
+      url: https://github.com/Hydraze
+    - title: JakeWnuk
+      description: .
+      url: https://github.com/jakewnuk
+    - title: Kontrast23
+      description: / [Twitter](https://twitter.com/marco_preuss).
+      url: https://github.com/kontrast23
+    - title: Matrix
+      description: / [Twitter](https://twitter.com/gm4tr1x).
+      url: https://github.com/matrix
+    - title: N0kovo
+      description: / [Mastodon](https://infosec.exchange/@n0kovo) / [Twitter](https://twitter.com/n0kovos).
+      url: https://github.com/n0kovo
+    - title: NSAKEY
+      description: / [Twitter](https://twitter.com/_NSAKEY) / [Website](https://abigisp.com/).
+      url: https://github.com/NSAKEY
+    - title: NullMode
+      description: / [Mastodon](https://infosec.exchange/@nullmode_@twtr.plus) / [Twitter](https://twitter.com/nullmode_).
+      url: https://github.com/NullMode
+    - title: Philsmd
+      description: / [Twitter](https://twitter.com/philsmd).
+      url: https://github.com/philsmd
+    - title: Roycewilliams
+      description: / [Mastodon](https://infosec.exchange/@tychotithonus) / [Twitter](https://twitter.com/TychoTithonus).
+      url: https://github.com/roycewilliams
+    - title: RuraPenthe
+      description: / [Mastodon](https://infosec.exchange/@rurapenthe) / [Twitter](https://twitter.com/RuraPenthe0).
+      url: https://github.com/bitcrackcyber
+    - title: Tehnlulz
+      description: / [Twitter](https://twitter.com/tehnlulz).
+      url: https://github.com/tehnlulz
+    - title: Undeath
+      description: .
+      url: https://github.com/undeath
+    - title: Unix-ninja
+      description: / [Mastodon](https://infosec.exchange/@unix_ninja@twitterbridge.jannis.rocks) / [Twitter](https://twitter.com/unix_ninja).
+      url: https://github.com/unix-ninja
+    - title: Xan
+      description: / [Mastodon](https://infosec.exchange/@Xanadrel) / [Twitter](https://twitter.com/Xanadrel).
+      url: https://github.com/Xanadrel
+- title: Websites
+  subcategories:
+  - title: Communities
+    links:
+    - title: hashcat Forum
+      description: Forum by the developers of hashcat.
+      url: https://hashcat.net/forum/
+    - title: Hashmob
+      description: A growing password recovery community aimed towards being a center point of collaboration for cryptography enthusiasts. Huge wordlist collection and a lookup service too.
+      url: https://hashmob.net/
+    - title: Hashkiller Forum
+      description: A password cracking forum with over 20,000 registered users.
+      url: https://forum.hashkiller.io/
+  - title: Lookup services
+    links:
+    - title: CMD5
+      description: Provides online MD5 / sha1/ mysql / sha256 encryption and decryption services.
+      url: https://www.cmd5.org/
+    - title: CrackStation
+      description: Free hash lookup service supplying wordlists as well.
+      url: https://crackstation.net/
+    - title: gohashmob
+      description: Go CLI app to quickly lookup hashes using the HashMob API.
+      url: https://github.com/n0kovo/gohashmob
+    - title: Hashes.com
+      description: A hash lookup service with paid features.
+      url: https://hashes.com/
+    - title: Hashkiller
+      description: A hash lookup service with a forum.
+      url: https://hashkiller.io/
+    - title: Online Hash Crack
+      description: Cloud password recovery service.
+      url: https://www.onlinehashcrack.com/
+- title: Wordlist tools
+  description: Tools for analyzing, generating and manipulating wordlists.
+  subcategories:
+  - title: Analysis
+    links:
+    - title: PACK
+      description: A collection of utilities developed to aid in analysis of password lists in order to enhance password cracking through pattern detection of masks, rules, character-sets and other password characteristics.
+      url: https://github.com/iphelix/pack
+    - title: password-smelter
+      description: Ingests passwords from hashcat, etc. and outputs to HTML, Markdown, XLSX, PNG, JSON. Dark and light themes supported. Compliments password-stretcher.
+      url: https://github.com/TheTechromancer/password-smelter
+    - title: password-stretcher
+      description: Generate "disgusting quantities" of passwords from websites, files, or stdin. Compliments password-smelter.
+      url: https://github.com/thetechromancer/password-stretcher
+    - title: pcfg_cracker
+      description: This project uses machine learning to identify password creation habits of users.
+      url: https://github.com/lakiw/pcfg_cracker
+    - title: Pipal
+      description: THE password analyser.
+      url: https://github.com/digininja/pipal
+    - title: Graphcat
+      description: Generate graphs and charts based on password cracking result.
+      url: https://github.com/Orange-Cyberdefense/graphcat
+  - title: Generation/Manipulation
+    links:
+    - title: accent_permutator
+      description: A tool to transform characters from ASCII / UTF-8 to accented characters such as "o" to "ò".
+      url: https://github.com/cyclone-github/accent_permutator
+    - title: anew
+      description: Append lines from stdin to a file, but only if they don't already appear in the file. Outputs new lines to stdout too, making it a bit like a tee -a that removes duplicates.
+      url: https://github.com/tomnomnom/anew
+    - title: bopscrk
+      description: Generate smart and powerful wordlists for targeted attacks. Includes song lyrics fetching and different transforms.
+      url: https://github.com/r3nt0n/bopscrk
+    - title: common-substr
+      description: Simple tool to extract the most common substrings from an input text. Built for password cracking.
+      url: https://github.com/sensepost/common-substr
+    - title: Crunch
+      description: Crunch is a wordlist generator where you can specify a standard character set or a character set you specify. Crunch can generate all possible combinations and permutations.
+      url: https://sourceforge.net/projects/crunch-wordlist/
+    - title: CUPP
+      description: A tool that lets you generate wordlists by user profiling data such as birthday, nickname, address, name of a pet or relative etc.
+      url: https://github.com/Mebus/cupp
+    - title: duplicut
+      description: Remove duplicates from MASSIVE wordlist, without sorting it (for dictionary-based password cracking).
+      url: https://github.com/nil0x42/duplicut
+    - title: Gorilla
+      description: Tool for generating wordlists or extending an existing one using mutations.
+      url: https://github.com/d4rckh/gorilla
+    - title: Gramify
+      description: Create n-grams of wordlists based on words, characters, or charsets to use in offline password attacks and data analysis.
+      url: https://github.com/TheWorkingDeveloper/gramify
+    - title: Elpscrk
+      description: Elpscrk is like cupp, but it's based on permutations and statistics while being memory efficient.
+      url: https://github.com/D4Vinci/elpscrk
+    - title: Keyboard-Walk-Generators
+      description: Generate Keyboard Walk Dictionaries for cracking.
+      url: https://github.com/Rich5/Keyboard-Walk-Generators
+    - title: kwprocessor
+      description: Advanced keyboard-walk generator with configureable basechars, keymap and routes.
+      url: https://github.com/hashcat/kwprocessor
+    - title: maskprocessor
+      description: High-performance word generator with a per-position configureable charset.
+      url: https://github.com/hashcat/maskprocessor/
+    - title: maskuni
+      description: A standalone fast word generator in the spirit of hashcat's mask generator with unicode support.
+      url: https://github.com/flbdx/maskuni
+    - title: Mentalist
+      description: Mentalist is a graphical tool for custom wordlist generation. It utilizes common human paradigms for constructing passwords and can output the full wordlist as well as rules compatible with Hashcat and John the Ripper.
+      url: https://github.com/sc0tfree/mentalist
+    - title: PTT
+      description: The Password Transformation Tool (ptt) is a versatile utility designed for password cracking. It facilitates the creation of custom rules and transformations, as well as the generation of wordlists. This tool supports processing data from files, URLs, and standard input, streamlining cracking workflows.
+      url: https://github.com/JakeWnuk/ptt
+    - title: Phraser
+      description: Phraser is a phrase generator using n-grams and Markov chains to generate phrases for passphrase cracking.
+      url: https://github.com/Sparell/Phraser
+    - title: princeprocessor
+      description: Standalone password candidate generator using the PRINCE algorithm.
+      url: https://github.com/hashcat/princeprocessor
+    - title: Rephraser
+      description: A Python-based reimagining of Phraser using Markov-chains for linguistically-correct password cracking.
+      url: https://github.com/travco/rephraser
+    - title: Rling
+      description: RLI Next Gen (Rling), a faster multi-threaded, feature rich alternative to rli found in hashcat utilities.
+      url: https://github.com/Cynosureprime/rling
+    - title: statsprocessor
+      description: Word generator based on per-position markov-chains.
+      url: https://github.com/hashcat/statsprocessor/
+    - title: StringZilla
+      description: Fastest string sort, search, split, and shuffle for long strings and multi-gigabyte files in Python and C.
+      url: https://github.com/ashvardanian/StringZilla
+    - title: TTPassGen
+      description: Flexible and scriptable password dictionary generator which supportss brute-force, combination, complex rule modes etc.
+      url: https://github.com/tp7309/TTPassGen
+    - title: token-reverser
+      description: Words list generator to crack security tokens.
+      url: https://github.com/dariusztytko/token-reverser
+    - title: WikiRaider
+      description: WikiRaider enables you to generate wordlists based on country specific databases of Wikipedia.
+      url: https://github.com/NorthwaveSecurity/wikiraider
+- title: Wordlists
+  subcategories:
+  - title: Laguage specific
+    links:
+    - title: Albanian wordlist
+      description: A mix of names, last names and some albanian literature.
+      url: https://github.com/its0x08/albanian-wordlist
+    - title: Danish Phone Wordlist Generator
+      description: This tool can generate wordlists of Danish phone numbers by area and/or usage (Mobile, landline etc.) Useful for password cracking or fuzzing Danish targets.
+      url: https://github.com/narkopolo/danish_phone_wordlist_generator
+    - title: Danish Wordlists
+      description: Collection of danish wordlists for cracking danish passwords.
+      url: https://github.com/narkopolo/danish-wordlists
+    - title: French Wordlists
+      description: This project aim to provide french word list about everything a person could use as a base password.
+      url: https://github.com/clem9669/wordlists
+  - title: Other
+    links:
+    - title: Packet Storm Wordlists
+      description: A substantial collection of different wordlists in multiple languages.
+      url: https://packetstormsecurity.com/Crackers/wordlists/page1/
+    - title: Rocktastic
+      description: Includes many permutations of passwords and patterns that have been observed in the wild.
+      url: https://labs.nettitude.com/tools/rocktastic/
+    - title: RockYou2021
+      description: RockYou2021.txt is a MASSIVE WORDLIST compiled of various other wordlists.
+      url: https://github.com/ohmybahgosh/RockYou2021.txt
+    - title: WeakPass
+      description: Collection of large wordlists.
+      url: https://weakpass.com/
+- title: Specific file formats
+  subcategories:
+  - title: PDF
+    links:
+    - title: pdfrip
+      description: A multi-threaded PDF password cracking utility equipped with commonly encountered password format builders and dictionary attacks.
+      url: https://github.com/mufeedvh/pdfrip
+  - title: JKS
+    links:
+    - title: JKS private key cracker
+      description: Cracking passwords of private key entries in a JKS file.
+      url: https://github.com/floyd-fuh/JKS-private-key-cracker-hashcat
+  - title: ZIP
+    links:
+    - title: bkcrack
+      description: Crack legacy zip encryption with Biham and Kocher's known plaintext attack.
+      url: https://github.com/kimci86/bkcrack
+    - title: frackzip
+      description: Small tool for cracking encrypted ZIP archives.
+      url: https://github.com/hyc/fcrackzip
+- title: Machine Learning / AI
+  links:
+  - title: adams
+    description: Reducing Bias in Modeling Real-world Password Strength via Deep Learning and Dynamic Dictionaries.
+    url: https://github.com/TheAdamProject/adams
+  - title: neural network cracking
+    description: Code for cracking passwords with neural networks.
+    url: https://github.com/cupslab/neural_network_cracking
+  - title: RNN-Passwords
+    description: Using the char-rnn to learn and guess passwords.
+    url: https://github.com/gehaxelt/RNN-Passwords
+  - title: rulesfinder
+    description: This tool finds efficient password mangling rules (for John the Ripper or Hashcat) for a given dictionary and a list of passwords.
+    url: https://github.com/synacktiv/rulesfinder
+  - title: PassGPT
+    description: PassGPT is a GPT-2 model trained from scratch on password leaks.
+    url: https://github.com/javirandor/passgpt
+  - title: "SePass: Semantic Password Guessing using k-nn Similarity Search in Word Embeddings"
+    description: A password guessing method that utilizes word embeddings to discover and exploit semantic correlations in password lists.
+    url: https://github.com/Knuust/SePass
+- title: Research
+  subcategories:
+  - title: Articles and Blog Posts
+    links:
+    - title: Optimizing Wordlists with Masks
+      description: ""
+      url: https://jakewnuk.com/posts/optimizing-wordlists-w-masks/
+    - title: "Purple Rain Attack - Password Cracking With Random Generation"
+      description: ""
+      url: https://www.netmux.com/blog/purple-rain-attack
+    - title: Smashing Hashes with Token Swapping Attacks
+      description: ""
+      url: https://jakewnuk.com/posts/token-swapping-attack/
+    - title: "Bcrypt at 25: A Retrospective on Password Security"
+      description: ""
+      url: https://www.usenix.org/publications/loginonline/bcrypt-25-retrospective-password-security
+  - title: Papers
+    links:
+    - title: "PassGPT: Password Modeling and (Guided) Generation with LLMs"
+      description: ""
+      url: https://arxiv.org/abs/2306.01545
+    - title: Password Cracking Using Probabilistic Context-Free Grammars (2009)
+      description: ""
+      url: https://www.researchgate.net/publication/220713709_Password_Cracking_Using_Probabilistic_Context-Free_Grammars
+    - title: "Fast, Lean, and Accurate: Modeling Password Guessability Using Neural Networks (2016)"
+      description: ""
+      url: https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/melicher
+    - title: "PassGAN: A Deep Learning Approach for Password Guessing (2017)"
+      description: ""
+      url: https://arxiv.org/pdf/1709.00440
+    - title: "GENPass: A General Deep Learning Model for Password Guessing with PCFG Rules and Adversarial Generation (2018)"
+      description: ""
+      url: https://ieeexplore.ieee.org/document/8422243
+    - title: Generating Optimized Guessing Candidates toward Better Password Cracking from Multi-Dictionaries Using Relativistic GAN (2020)
+      description: ""
+      url: https://www.mdpi.com/2076-3417/10/20/7306/htm
+    - title: Reducing Bias in Modeling Real-world Password Strength via Deep Learning and Dynamic Dictionaries (2020)
+      description: ""
+      url: https://arxiv.org/abs/2010.12269
+    - title: "PassFlow: Guessing Passwords with Generative Flows (2021)"
+      description: ""
+      url: https://arxiv.org/abs/2105.06165
+    - title: "GNPassGAN: Improved Generative Adversarial Networks For Trawling Offline Password Guessing (2022)"
+      description: ""
+      url: https://arxiv.org/pdf/2208.06943
+    - title: "The Revenge of Password Crackers: Automated Training of Password Cracking Tools (2022)"
+      description: ""
+      url: https://doi.org/10.1007/978-3-031-17146-8_16
+    - title: A Systematic Review on Password Guessing Tasks (2023)
+      description: ""
+      url: https://doi.org/10.3390/e25091303
+    - title: "Harder, better, faster, stronger: Optimising the performance of context-based password cracking dictionaries (2023)"
+      description: ""
+      url: https://doi.org/10.1016/j.fsidi.2023.301507
+    - title: "Confident Monte Carlo: Rigorous Analysis of Guessing Curves for Probabilistic Password Models (2023)"
+      description: ""
+      url: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10179365
+    - title: Improving Real-world Password Guessing Attacks via Bi-directional Transformers (2023)
+      description: ""
+      url: https://www.usenix.org/conference/usenixsecurity23/presentation/xu-ming
+    - title: Mangling Rules Generation With Density-Based Clustering for Password Guessing (2023)
+      description: ""
+      url: https://annas-archive.pk/scidb/10.1109/tdsc.2022.3217002/
+    - title: "No Single Silver Bullet: Measuring the Accuracy of Password Strength Meters (2023)"
+      description: ""
+      url: https://www.usenix.org/system/files/usenixsecurity23-wang-ding-silver-bullet.pdf
+    - title: Optimizing The Computation Of Password Hashes (2023)
+      description: ""
+      url: https://helda.helsinki.fi/server/api/core/bitstreams/23a37f74-a162-4473-b894-5da77f0627d1/content
+    - title: "PGTCN: A Novel Password-Guessing Model Based On Temporal Convolution Network (2023)"
+      description: ""
+      url: https://annas-archive.pk/scidb/10.1016/j.jnca.2023.103592/
+    - title: Towards a Rigorous Statistical Analysis of Empirical Password Datasets (2023)
+      description: ""
+      url: https://ieeexplore.ieee.org/document/10179431
+    - title: Enhancing The Resistance Of Password Hashing Using Binary Randomization Through Logical Gates (2024)
+      description: ""
+      url: http://doi.org/10.11591/ijece.v14i5.pp5400-5407
+    - title: "GuessFuse: Hybrid Password Guessing With Multi-View (2024)"
+      description: ""
+      url: https://ieeexplore.ieee.org/document/10466588
+    - title: "PassRVAE: Improved Trawling Attacks via Recurrent Variational Autoencoder (2024)"
+      description: ""
+      url: https://dl.acm.org/doi/10.1145/3673277.3673295
+    - title: "Prob-Hashcat: Accelerating Probabilistic PasswordGuessing with Hashcat by Hundreds of Times (2024)"
+      description: ""
+      url: https://dl.acm.org/doi/epdf/10.1145/3678890.3678919
+    - title: "Reinforcing Cybersecurity With Bloom Filters: A Novel Approach To Password Cracking Efficiency (2024)"
+      description: ""
+      url: https://doi.org/10.1186/s13635-024-00183-2
+    - title: "Beyond The Dictionary Attack: Enhancing Password Cracking Efficiency Through Machine Learning-Induced Mangling Rules (2025)"
+      description: ""
+      url: https://doi.org/10.1016/j.fsidi.2025.301865
+    - title: "MAYA: Addressing Inconsistencies in Generative Password Guessing through a Unified Benchmark (2025)"
+      description: ""
+      url: https://arxiv.org/abs/2504.16651
+    - title: Password Guessing Using Large Language Models (2025)
+      description: ""
+      url: https://www.usenix.org/system/files/usenixsecurity25-zou-yunkai.pdf
+    - title: "PassRecover: A Multi-FPGA System for End-to-End Offline Password Recovery Acceleration (2025)"
+      description: ""
+      url: https://doi.org/10.3390/electronics14071415
+    - title: "When Intelligence Fails: An Empirical Study on Why LLMs Struggle with Password Cracking (2025)"
+      description: ""
+      url: https://arxiv.org/abs/2510.17884
+    - title: "Success Rates Doubled with Only One Character: Mask Password Guessing (2025)"
+      description: ""
+      url: https://doi.org/10.14722/ndss.2026.241059
+    - title: "PGMaP: Password Generation Based On Mask Prediction (2026)"
+      description: ""
+      url: https://linkinghub.elsevier.com/retrieve/pii/S0957417426002319
+    - title: Improving targeted password guessing attacks by using personally identifiable information and old password (2026)
+      description: ""
+      url: https://doi.org/10.1186/s42400-025-00430-0
+  - title: Talks
+    links:
+    - title: "BSides Cayman Islands 2024 - No Cap Cracking: Improving Offline Hash Recovery Methodologies"
+      description: ""
+      url: https://jakewnuk.com/static/No%20Cap%20Cracking%20Improving%20Offline%20Hash%20Recovery%20Methodologies.pdf
+    - title: "BSides Cayman Islands 2023 - Leveling Up Password Attacks with Breach Data"
+      description: ""
+      url: https://jakewnuk.com/static/Leveling%20Up%20Password%20Attacks%20with%20Breach%20Data.pdf
+    - title: "DEF CON Safe Mode Password Village - Getting Started with Hashcat"
+      description: ""
+      url: https://www.youtube.com/watch?v=MBTJ8f6Fsmg
+    - title: "DEF CON Safe Mode Password Village - Jeremi Gosney - Cracking at Extreme Scale"
+      description: ""
+      url: https://www.youtube.com/watch?v=4Ell1Tt23NI
+    - title: DEF CON 28 Safe Mode Password Village – 'Let's Crack RockYou Without Using rockyou txt'
+      description: ""
+      url: https://www.youtube.com/watch?v=8FtXntEsZdU
+    - title: "SecTor 2019 - Will Hunt - Hashes, Hashes Everywhere, But All I See Is Plaintext"
+      description: ""
+      url: https://sector.ca/sessions/hashes-hashes-everywhere-but-all-i-see-is-plaintext/
+    - title: Tailored, Machine Learning-driven Password Guessing Attacks and Mitigation at DefCamp
+      description: ""
+      url: https://www.youtube.com/watch?v=iK6ZbD6v9Gg
+    - title: "UNHash - Methods for better password cracking"
+      description: ""
+      url: https://media.ccc.de/v/31c3_-_5966_-_en_-_saal_1_-_201412292245_-_unhash_-_methods_for_better_password_cracking_-_tonimir_kisasondi
+    - title: "USENIX Security '23 - No Single Silver Bullet: Measuring the Accuracy of Password Strength Meters"
+      description: ""
+      url: https://www.youtube.com/watch?v=0vhoAaqGYV8
+    - title: "USENIX Security '23 - Improving Real-World Password Guessing Attacks via Bi-Directional Transformers"
+      description: ""
+      url: https://www.youtube.com/watch?v=kE7dEUcPtU0
+    - title: "USENIX Security '21 - Reducing Bias in Modeling Real-world Password Strength via Deep Learning and Dynamic Dictionaries"
+      description: ""
+      url: https://www.youtube.com/watch?v=Jvp3UTdCeag
+    - title: "USENIX Security '16 - Fast, Lean, and Accurate: Modeling Password Guessability Using Neural Networks"
+      description: ""
+      url: https://www.youtube.com/watch?v=GgaZ_LxsL_8

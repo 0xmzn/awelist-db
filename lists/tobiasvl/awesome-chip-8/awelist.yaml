@@ -1,0 +1,166 @@
+- title: Community
+  links:
+  - title: COSMAC Elf Group
+    description: Group for discussion of the COSMAC Elf, as well as anything else RCA 1802-related, including COSMAC VIP and CHIP-8.
+    url: https://groups.io/g/cosmacelf
+  - title: "#chip8 channel on the Emulation Development Discord server"
+    description: Chat for discussing development of CHIP-8 emulators/interpreters.
+    url: https://discordapp.com/invite/Gf7cP3w
+  - title: OctoJam
+    description: An Octo-centric game jam held every October.
+    url: http://octojam.com/
+- title: Documentation
+  links:
+  - title: Mastering CHIP-8
+    description: In-depth overview of the CHIP-8 instruction set.
+    url: https://github.com/mattmikolay/chip-8/wiki/Mastering-CHIP%E2%80%908
+  - title: CHIP-8 Instruction Set
+    description: Quick cheat sheet for CHIP-8 instructions.
+    url: http://johnearnest.github.io/Octo/docs/chip8ref.pdf
+  - title: CHIP-8 Instruction Set
+    description: A comprehensive instruction/opcode table.
+    url: https://github.com/mattmikolay/chip-8/wiki/CHIP%E2%80%908-Instruction-Set
+  - title: CHIP-8 Technical Reference
+    description: Overview of how the CHIP-8 interpreter works.
+    url: https://github.com/mattmikolay/chip-8/wiki/CHIP%E2%80%908-Technical-Reference
+  - title: CHIP-8 Extensions Reference
+    description: A list of CHIP-8 variants and extensions.
+    url: https://github.com/mattmikolay/chip-8/wiki/CHIP%E2%80%908-Extensions-Reference
+  - title: Chip-8 on the COSMAC VIP
+    description: An in-depth disassembly and analysis of the original CHIP-8 interpreter on the COSMAC VIP.
+    url: https://laurencescotford.com/chip-8-on-the-cosmac-vip-index/
+  - title: HP48-Superchip
+    description: An in-depth look at CHIP48 and Super-CHIP for the HP48 calculators, and modifications to make them CHIP-8 compatible.
+    url: https://github.com/Chromatophore/HP48-Superchip
+  - title: Octo Extensions
+    description: Specification for Octo's XO-CHIP extension.
+    url: http://johnearnest.github.io/Octo/docs/XO-ChipSpecification.html
+- title: Emulator/interpreter development
+  links:
+  - title: How to write an emulator (CHIP-8 interpreter)
+    description: A guide to developing a CHIP-8 interpreter in C/C++.
+    url: http://www.multigesture.net/articles/how-to-write-an-emulator-chip-8-interpreter/
+  - title: "Emulator 101: CHIP-8"
+    description: A guide to developing a CHIP-8 disassembler and interpreter in C.
+    url: http://www.emulator101.com/introduction-to-chip-8.html
+  - title: Chip 8 Instruction Scheduling and Frequency
+    description: Timing of CHIP-8 instructions on the COSMAC VIP.
+    url: https://jackson-s.me/2019/07/13/Chip-8-Instruction-Scheduling-and-Frequency.html
+  - title: High-level guide to making a CHIP-8 emulator
+    description: A guide for developing a CHIP-8 interpreter, without code.
+    url: https://tobiasvl.github.io/blog/write-a-chip-8-emulator/
+  subcategories:
+  - title: Testing
+    links:
+    - title: chip8-test-rom
+      description: corax89's CHIP-8 test program, which tests most instructions for correct (Super-CHIP compliant) behavior.
+      url: https://github.com/corax89/chip8-test-rom
+    - title: CHIP-8 test suite
+      description: Timendus' collection of tests, including an improved version of corax89's test rom, a test for the behaviour of the flags and a CHIP-8 / Super-CHIP / XO-CHIP quirks test.
+      url: https://github.com/Timendus/chip8-test-suite
+    - title: Delay timer test
+      description: Test program that checks the delay timer's behavior.
+      url: https://github.com/mattmikolay/chip-8/tree/master/delaytimer
+    - title: Random number test
+      description: Test program that checks the spread and mask for random number generation.
+      url: https://github.com/mattmikolay/chip-8/tree/master/randomnumber
+- title: Emulators/interpreters
+  links:
+  - title: Octo
+    description: An IDE for development of CHIP-8, Super-CHIP and XO-Chip games.
+    url: http://johnearnest.github.io/Octo/
+  - title: Emma02
+    description: An emulator for many old microcomputers, including COSMAC VIP, Telmac 1800 and ETI 660, which ran early CHIP-8 interpreters (which are included in the emulator).
+    url: https://www.emma02.hobby-site.com/
+  - title: Super-Chip8x
+    description: CHIP-8 emulator for the SNES.
+    url: https://github.com/Ersanio/Super-Chip8x
+  - title: CHIP-8 console on FPGA
+    description: A CHIP-8 emulator for the TinyFPGA BX chip.
+    url: https://github.com/pwmarcz/fpga-chip8
+  - title: Vinegar
+    description: CHIP-8/Super-CHIP interpreter for TI-83 (Plus) calculators.
+    url: http://benryves.com/bin/vinegar/
+  - title: LowResNX
+    description: CHIP-8 interpreter and debugger programmed in BASIC inside another retro fantasy console.
+    url: https://lowresnx.inutilis.com/topic.php?id=1648
+- title: Software development
+  subcategories:
+  - title: Tools
+    links:
+    - title: Octo
+      description: A high-level assembler for CHIP-8, Super-CHIP and XO-CHIP, complete with an environment for testing programs, and tools for sharing your creations.
+      url: http://github.com/johnearnest/Octo/
+    - title: wernsey chip8
+      description: A CHIP-8 assembler/disassembler.
+      url: https://github.com/wernsey/chip8
+    - title: EZ-Bake Animator
+      description: A graphics preparation tool that creates XOR-ed animations.
+      url: http://beyondloom.com/tools/ezbake.html
+    - title: EZ-Writer
+      description: A tool for converting text into CHIP-8 sprites.
+      url: http://beyondloom.com/tools/ezwriter.html
+    - title: EZ-Pack
+      description: An image slicing/repaletting tool.
+      url: http://beyondloom.com/tools/ezpack.html
+    - title: Chipify
+      description: A script that filters and encodes mono-channel WAV audio to XO-CHIP audio.
+      url: http://johnearnest.github.io/Octo/tools/Chipify/
+    - title: octofont
+      description: Convert TrueType (ttf) fonts to Octo code for CHIP-8.
+      url: https://github.com/jdeeny/octofont/
+  - title: Guides and snippets
+    links:
+    - title: Octo manual
+      description: The manual for Octo.
+      url: https://johnearnest.github.io/Octo/docs/Manual.html
+    - title: A Beginner's Guide to Programming with Chip8
+      description: An introductory guide to CHIP-8 programming in Octo.
+      url: http://johnearnest.github.io/Octo/docs/BeginnersGuide.html
+    - title: An Intermediate Guide to Game Development with Chip8
+      description: Remaking the Atari 2600 game "Outlaw" for CHIP-8 in Octo.
+      url: http://johnearnest.github.io/Octo/docs/IntermediateGuide.html
+    - title: Chip8 Programming Techniques
+      description: Many different programming tips for CHIP-8.
+      url: http://johnearnest.github.io/Octo/docs/Chip8%20Programming.html
+    - title: Octo Metaprogramming Cookbook
+      description: How to use Octo's assembly directives for meta-programming.
+      url: http://johnearnest.github.io/Octo/docs/MetaProgramming.html
+    - title: Mastering SuperChip
+      description: How to make games compatible with CHIP-8 and Super-CHIP, as well as some Super-CHIP specific techniques.
+      url: http://johnearnest.github.io/Octo/docs/SuperChip.html
+    - title: Adventures in Sorting
+      description: Implementing efficient sorting algorithms in Octo for CHIP-8.
+      url: https://johnearnest.github.io/Octo/docs/Sorting.html
+    - title: chip8-multiply
+      description: Multiplication routines for CHIP-8, written in Octo.
+      url: https://github.com/jdeeny/chip8-multiply
+  - title: Postmortems
+    description: Postmortems detailing the development of specific games, written by the developers.
+    links:
+    - title: Inside Eaty the Alien
+      description: ""
+      url: http://johnearnest.github.io/Octo/docs/EatyTheAlien.html
+    - title: Octopeg Post Mortem
+      description: ""
+      url: http://www.awfuljams.com/octojam-ii/games/octopeg
+    - title: "CosmacCalc: The COSMAC VIP's place in Spreadsheet History"
+      description: ""
+      url: https://abitoutofplace.wordpress.com/2015/05/02/cosmaccalc-the-cosmac-vip-s-place-in-spreadsheet-history/
+    - title: Inside Cave Explorer
+      description: ""
+      url: http://johnearnest.github.io/Octo/docs/CaveExplorer.html
+    - title: Inside Black Rainbow
+      description: ""
+      url: http://johnearnest.github.io/Octo/docs/BlackRainbow.html
+    - title: "Postmortem: Mini Lights Out"
+      description: ""
+      url: https://tobiasvl.itch.io/mini-lights-out/devlog/102679/postmortem-mini-lights-out
+- title: Games
+  links:
+  - title: CHIP-8 Archive
+    description: A collection of public domain (CC0) games, all playable online.
+    url: https://johnearnest.github.io/chip8Archive/
+  - title: A collection of CHIP-8 programs and documentation
+    description: Matt Mikolay's games, programs and documentation.
+    url: https://github.com/mattmikolay/chip-8

@@ -1,0 +1,524 @@
+- title: WebGL
+  subcategories:
+  - title: Articles
+    links:
+    - title: Context Loss & Preloading
+      description: How to manage WebGL when you run into the dreaded context lost.
+      url: "https://medium.com/@mattdesl/non-intrusive-webgl-cebd176c281d#.gyc6h9mr5"
+    - title: WebGL Off the Main Thread
+      description: How to use Web Workers in WebGL.
+      url: https://hacks.mozilla.org/2016/01/webgl-off-the-main-thread/
+    - title: Optimizing Scenes for Better WebGL Performance
+      description: optimization techniques that proved to work well for creating WebGL-based interactives.
+      url: https://www.soft8soft.com/docs/manual/en/introduction/Optimizing-WebGL-performance.html
+    - title: First steps in WebGL
+      description: Learn what WebGL is and how it works by drawing a triangle.
+      url: https://dev.to/aralroca/first-steps-in-webgl-385c
+  - title: Blog Series
+    links:
+    - title: Codeflow
+      description: Many blogs on different tricks and techniques.
+      url: http://codeflow.org/tags/webgl.html
+    - title: Real-Time Rendering
+      description: This is the blog for the book _Real-Time Rendering_.
+      url: http://www.realtimerendering.com/blog/tag/webgl/
+    - title: WebGL Insights
+      description: This is the blog for the book _WebGL Insights_.
+      url: http://webglinsights.blogspot.com/
+  - title: Books
+    links:
+    - title: "Interactive Computer Graphics: A Top-Down Approach with WebGL"
+      description: "by **Edward Angel** and **Dave Shreiner** - Suitable for undergraduate students in computer science and engineering, for students in other disciplines who have good programming skills, and for professionals interested in computer animation and graphics using the latest version of WebGL."
+      url: https://www.amazon.com/Interactive-Computer-Graphics-Top-Down-Approach/dp/0133574849
+    - title: Professional WebGL Programming
+      description: "by **Andreas Anyuru** - Everything you need to know about developing hardware-accelerated 3D graphics with WebGL."
+      url: https://www.amazon.com/Professional-WebGL-Programming-Developing-Graphics/dp/1119968860
+    - title: Programming 3D Applications with HTML5 and WebGL
+      description: "by **Tony Parisi** - Create high-performance, visually stunning 3D applications for the Web, using HTML5 and related technologies such as CSS3 and WebGL—the emerging web graphics standard."
+      url: https://www.amazon.com/Programming-Applications-HTML5-WebGL-Visualization/dp/1449362966
+    - title: WebGL Beginner's guide
+      description: "by **Diego Cantor** and **Brandon Jones** - For JavaScript developer who wants to take the plunge into 3D web development via WebGL."
+      url: https://www.amazon.com/WebGL-Beginners-Guide-Diego-Cantor/dp/184969172X
+    - title: WebGL Hotshot
+      description: "by **Mitch Williams** - For web designer looking to expand your knowledge of 3D graphics concepts and broaden your existing skill set."
+      url: https://www.amazon.com/WebGL-Hotshot-Mitch-Williams-ebook/dp/B00KLAJ65Y
+    - title: WebGL Insights
+      description: "by **Patrick Cozzi** - Presents real-world techniques for intermediate and advanced WebGL developers by assembling contributions from experienced WebGL engine and application developers, GPU vendors, browser developers, researchers, and educators."
+      url: https://github.com/WebGLInsights/WebGLInsights.github.io/releases/download/v1.0/WebGL.Insights.-.Patrick.Cozzi.pdf
+    - title: Book's Personal Site
+      description: ""
+      url: http://www.webglinsights.com/
+    - title: "WebGL Programming Guide: Interactive 3D Graphics Programming with WebGL"
+      description: "by **Kouichi Matsuda** and **Rodger Lea** - WebGL Programming Guide will help you get started quickly with interactive WebGL 3D programming, even if you have no prior knowledge of HTML5, JavaScript, 3D graphics, mathematics, or OpenGL."
+      url: https://www.amazon.com/WebGL-Programming-Guide-Interactive-Graphics/dp/0321902920
+  - title: Bug Reporting
+    links:
+    - title: Chrome Bug Report
+      description: Chrome related bugs
+      url: https://issues.chromium.org/issues
+    - title: Khronos Github Issue Page
+      description: Spec or Conformance related bugs
+      url: https://github.com/KhronosGroup/WebGL/issues
+    - title: Mozilla BugZilla
+      description: Firefox related bugs
+      url: https://bugzilla.mozilla.org
+    - title: WebKit Bugzilla
+      description: Safari related bugs
+      url: https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebGL
+  - title: GLSL Editors
+    links:
+    - title: Fractal Lab
+      description: Online fractal explorer allowing you to explore 2D and 3D fractals.
+      url: http://hirnsohle.de/test/fractalLab/
+    - title: GLSL Sandbox
+      description: Online live editor for fragment shaders.
+      url: https://glslsandbox.com
+    - title: Shader Toy
+      description: Most popular live editor for fragment shaders.
+      url: https://www.shadertoy.com
+    - title: ShaderFrog
+      description: WebGL Shader Editor and Composer.
+      url: https://shaderfrog.com/
+    - title: SHDR Editor
+      description: Live GLSL shader editor, viewer and validator.
+      url: http://shdr.bkcore.com
+    - title: ShaderExpo
+      description: Dependency free shader editor featuring inline error logs, auto completions, models and textures loading.
+      url: https://anuraghazra.dev/ShaderExpo/
+    - title: WebGL Playground
+      description: The editor lets you work on the JavaScript code and the GLSL vertex/fragment shaders (if you have any) at the same time in a convenient way. Everything is organized, formatted and highlighted properly, just as you would like.
+      url: http://jessevdk.github.io/webgl-play/
+  - title: References
+    links:
+    - title: Google Project ANGLE
+      description: Default WebGL backend for both Google Chrome and Mozilla Firefox on Windows platforms.
+      url: https://github.com/google/angle
+    - title: Khronos Official Wiki
+      description: The official wiki for WebGL.
+      url: https://wikis.khronos.org/webgl/
+    - title: WebGL Best Practices
+      description: Mozilla's official set of best practices.
+      url: https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices
+    - title: WebGL Errata
+      description: Known bugs in graphics drivers affect the conformance suite, and consequently, portability of code.
+      url: https://wikis.khronos.org/webgl/Errata_to_the_WebGL_Specification
+    - title: WebGL Extensions
+      description: List of extensions for WebGL
+      url: https://registry.khronos.org/webgl/extensions/
+    - title: WebGL Reference Card
+      description: WebGL 1.0 API Quick Reference Card for printing.
+      url: https://www.khronos.org/files/webgl/webgl-reference-card-1_0.pdf
+    - title: WebGL Source Code
+      description: Source code to both view and contribute.
+      url: https://github.com/KhronosGroup/WebGL
+    - title: WebGL Spec Sheet
+      description: All the detailed information about WebGL.
+      url: https://registry.khronos.org/webgl/specs/1.0/
+  - title: Talks
+    links:
+    - title: List of Presentations
+      description: List presented by Khronos of various WebGL related presentations.
+      url: https://wikis.khronos.org/webgl/Presentations
+    - title: Next-Generation 3D Graphics on the Web
+      description: Talk at Google I/O 19 from Ricardo Cabello (MrDoob).
+      url: https://www.youtube.com/watch?v=K2JzIUIHIhc
+  - title: Tools/Debugging
+    links:
+    - title: Khronos Dev Tools
+      description: Useful WebGL developer tools, intended to be used as an ES6 module.
+      url: https://github.com/KhronosGroup/WebGLDeveloperTools
+    - title: Spector.js
+      description: Agnostic JavaScript framework for exploring and troubleshooting your WebGL scenes.
+      url: https://spector.babylonjs.com/
+    - title: WebGL GLSL Editor
+      description: GLSL language support extension for Visual Studio Code.
+      url: https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor
+    - title: WebGL Inspector
+      description: Tool inspired by gDEBugger and PIX with the goal of making the development of advanced WebGL applications easier.
+      url: http://benvanik.github.io/WebGL-Inspector/
+    - title: WebGL Report
+      description: Way to view the details of what your browser supports for WebGL.
+      url: https://webglreport.com/?v=1
+    - title: WebGL Support Stats
+      description: Interactive dashboard showing the support for WebGL features in different browsers and devices.
+      url: https://webglstats.com/
+    - title: WebGL Texture Tester
+      description: Attempts to load one of every texture format supported by WebGL, intended to quickly show which formats your browser/device supports.
+      url: http://toji.github.io/texture-tester/
+    - title: Web Tracing Framework
+      description: Set of libraries, tools, and visualizers for the tracing and investigation of complex web applications.
+      url: http://google.github.io/tracing-framework/index.html
+    subcategories:
+    - title: Chrome Specific Tools/Debugger
+      links:
+      - title: GLSL Shader Editor Extension
+        description: Chrome DevTools extension to help you edit shaders live in the browser.
+        url: https://github.com/spite/ShaderEditorExtension
+      - title: Spector.js Extension
+        description: Explore and Troubleshoot your WebGL and WebGL2 scenes easily.
+        url: https://chromewebstore.google.com/detail/spectorjs/denbgaamihkadbghdceggmchnflmhpmk
+      - title: Webgl Insight
+        description: Chrome extension WebGL debugging toolkit providing a variety of capabilities.
+        url: https://github.com/3Dparallax/insight
+    - title: Firefox Specific Tools/Debugger
+      links:
+      - title: Firefox Developer Tools
+        description: The official list of all of Firefox's debugger tools.
+        url: https://firefox-source-docs.mozilla.org/devtools-user/index.html
+  - title: Tutorials
+    links:
+    - title: Directional Shadow Mapping
+      description: Concepts behind real time directional light shadow mapping.
+      url: https://chinedufn.com/webgl-shadow-mapping-tutorial/
+    - title: Get Started Tutorial
+      description: Khronos' tutorial how to get up and running with WebGL.
+      url: https://wikis.khronos.org/webgl/Tutorial
+    - title: Getting Started with WebGL
+      description: Mozilla Foundation guide to getting started with WebGL.
+      url: https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Getting_started_with_WebGL
+    - title: Learn WebGL
+      description: Tutorials Point set of article to get you familiar with WebGL terms.
+      url: https://www.tutorialspoint.com/webgl/index.htm
+    - title: Multitexturing using a Blendmap
+      description: How to use a blendmap to multitexture a terrain.
+      url: https://chinedufn.com/webgl-multitexture-blend-map-tutorial/
+    - title: Particle Effects via Billboards
+      description: Create particle effects by applying a technique called billboarding.
+      url: https://chinedufn.com/webgl-particle-effect-billboard-tutorial/
+    - title: The Book of Shaders
+      description: Gentle step-by-step guide through the abstract and complex universe of Fragment Shaders.
+      url: https://thebookofshaders.com/
+    - title: WebGL Academy
+      description: Simplified online IDE with automatic indentation, syntax highlighting for HTML, Javascript, GLSL and Python. You can run your code and download your projects.
+      url: http://www.webglacademy.com/
+    - title: WebGL Fundamentals
+      description: Series of online tutorials with code samples and live demonstrations.
+      url: https://webglfundamentals.org/
+    - title: WebGL Image Processing
+      description: Covers a range of _Image Processing_ algorithms in WebGL such as Color Correction, Blend Modes, Thresholding, Dithering, Convolution and Film Grain.
+      url: https://maximmcnair.com/webgl-image-processing
+    - title: WebGL Month
+      description: Daily WebGL tutorial for a month.
+      url: https://github.com/lesnitsky/webgl-month
+    - title: WebGL Workshop
+      description: Interactive workshop to get you up and running with WebGL.
+      url: https://webgl-workshop.com/
+    - title: A tutorial on infinite canvas with WebGL
+      description: A hands-on tutorial for building a GPU-accelerated infinite canvas in the browser, with first-class WebGL support (and WebGPU) via a unified graphics API—covering ECS, SDF-based 2D primitives, GPU text, and tile-based rendering, by [@xiaoiver](https://github.com/xiaoiver).
+      url: https://infinitecanvas.cc
+  - title: Videos
+    links:
+    - title: An Introduction to WebGL Programming
+      description: 3 hour overview of WebGL by SIGGRAPH University.
+      url: https://www.youtube.com/watch?v=tgVLb6fOVVc&feature=youtu.be
+    - title: "WebGL Tutorials - YouTube"
+      description: Series of lecture style video tutorials from Indigo Code on YouTube.
+      url: https://www.youtube.com/playlist?list=PLjcVFFANLS5zH_PeKC6I8p0Pt1hzph_rt
+- title: WebGL 2
+  subcategories:
+  - title: Articles
+    links:
+    - title: WebGL 2 What's New
+      description: Look into the new features added in WebGL 2.
+      url: https://webgl2fundamentals.org/webgl/lessons/webgl2-whats-new.html
+    - title: What's Coming in WebGL 2.0
+      description: Look into the upcoming features of WebGL 2.
+      url: https://blog.tojicode.com/2013/09/whats-coming-in-webgl-20.html
+    - title: WebGL 2 SIGGRAPH Asia 2015
+      description: Presentation by Zhenyao Mo, Ken Russell of Google during SIGGRAPH Asia 2015.
+      url: "https://docs.google.com/presentation/d/1Orx0GB0cQcYhHkYsaEcoo5js3c5-pv7ahPniIRIzzfg/edit#slide=id.p"
+    - title: WebGL 2 Lands in Firefox
+      description: Information the support for WebGL 2 starting with Firefox 51.
+      url: https://hacks.mozilla.org/2017/01/webgl-2-lands-in-firefox/
+    - title: WebGL 2 Basics
+      description: Blog post about getting started with WebGL 2.
+      url: http://www.realtimerendering.com/blog/webgl-2-basics/
+    - title: WebGL 2 New Features
+      description: Blog post about whats new and cool in WebGL 2.
+      url: http://www.realtimerendering.com/blog/webgl-2-new-features/
+    - title: "Zero Bytes of Geometry: A Metal Lattice Sphere-Traced in a 14.9 KB Page"
+      description: Ray marching a signed distance field in raw WebGL 2, with an analytic environment in place of an HDR file and resolution adapted against the display refresh period.
+      url: https://dev.to/smirnovartur/zero-bytes-of-geometry-a-metal-lattice-sphere-traced-in-a-149-kb-page-kib
+  - title: References
+    links:
+    - title: WebGL 2 Spec Sheet (Editor Draft)
+      description: All the detailed information about WebGL 2.
+      url: https://registry.khronos.org/webgl/specs/latest/2.0/
+    - title: WebGL 2 Reference Card
+      description: WebGL 2.0 API Quick Reference Card for printing.
+      url: https://www.khronos.org/files/webgl20-reference-guide.pdf
+    - title: WebGL 2 Compatible Chart
+      description: Chart to show current browsers supporting WebGL 2
+      url: "https://caniuse.com/#feat=webgl2"
+  - title: Tutorials
+    links:
+    - title: WebGL 2 Fundamentals
+      description: Series of online tutorials with code samples and live demonstrations.
+      url: https://webgl2fundamentals.org/
+    - title: WebGL 2 Samples
+      description: Great source of many different WebGL 2 work with very good commenting.
+      url: http://webglsamples.org/WebGL2Samples/
+    - title: WebGL 2 Examples
+      description: Rendering algorithms implemented in raw WebGL 2.
+      url: https://github.com/tsherif/webgl2examples
+    - title: "WebGL 2 & GLSL Primer: A Zero-to-Hero, Spaced-Repetition Guide"
+      description: Grok WebGL2 and GLSL through a sequence of guided lessons, each chunked into atomic Q&A cards, with hands-on projects and solution code integrated throughout.
+      url: https://github.com/GregStanton/webgl2-glsl-primer
+  - title: Videos
+    links:
+    - title: Fun with WebGL 2.0
+      description: Video tutorial series on getting started with WebGL 2.
+      url: https://www.youtube.com/playlist?list=PLMinhigDWz6emRKVkVIEAaePW7vtIkaIF
+    - title: "WebGL 2.0 is Here: What You Need To Know"
+      description: Khronos Webinar April 2017.
+      url: https://www.youtube.com/watch?v=Xf65duJ_QFs
+    - title: Slides
+      description: ""
+      url: https://www.khronos.org/assets/uploads/developers/library/2017-webgl-webinar/Khronos-Webinar-WebGL-20-is-here_What-you-need-to-know_Apr17.pdf
+- title: WebXR / WebVR
+  subcategories:
+  - title: References
+    links:
+    - title: Immersive Web Community Group
+      description: Group whose goal is to help bring high-performance Virtual Reality and Augmented Reality to the open Web.
+      url: https://www.w3.org/community/immersive-web/
+    - title: UX of VR
+      description: Curated list of resources to help create good UX in VR.
+      url: https://www.uxofvr.com/
+    - title: WebXR Device API
+      description: The W3C draft API for WebXR.
+      url: https://immersive-web.github.io/webxr/
+    - title: WebVR Spec
+      description: The official W3C WebVR spec (legacy).
+      url: https://w3c.github.io/webvr/
+    - title: How to read WebVR Specs
+      description: ""
+      url: https://dassur.ma/things/reading-specs/
+  - title: Platforms
+    links:
+    - title: JanusVR
+      description: Webpages as collaborative 3D webspaces interconnected by portals.
+      url: https://janusvr.com/
+  - title: Frameworks
+    links:
+    - title: A-Frame
+      description: Web framework for building virtual reality experiences.
+      url: https://aframe.io/
+    - title: Awesome-AFrame
+      description: ""
+      url: https://github.com/aframevr/awesome-aframe
+    - title: Primrose
+      description: Rapidly prototype VR applications in your browser.
+      url: https://github.com/capnmidnight/Primrose/
+- title: Libraries
+  subcategories:
+  - title: Engines and Frameworks
+    links:
+    - title: Babylon.js
+      description: Complete JavaScript framework for building 3D games with HTML5, WebGL and Web Audio.
+      url: https://www.babylonjs.com/
+    - title: Blend4Web
+      description: Tool for interactive 3D visualization on the Internet.
+      url: https://www.blend4web.com/en/
+    - title: ClayGL
+      description: WebGL graphic Library for building scalable Web3D applications.
+      url: https://claygl.xyz/
+    - title: CopperLicht
+      description: JavaScript library and WebGL 3D engine for creating games and 3D applications.
+      url: https://www.ambiera.com/copperlicht/index.html
+    - title: Crucible
+      description: Cook crisp 3D with your AI. Stop prompting 3D blind. Shape live worlds with your AI.
+      url: https://crucible.codepawl.com/
+    - title: Hilo3d
+      description: WebGL rendering engine for 3D games.
+      url: https://github.com/hiloteam/Hilo3d
+    - title: phoria2
+      description: Small, agent friendly WebGL 2 library for charts, diagrams, dashboards and product viewers.
+      url: https://kevs3d.co.uk/phoria2/
+    - title: PlayCanvas
+      description: Game engine platform to build interactive experiences.
+      url: https://playcanvas.com/
+    - title: Scene.js
+      description: Extensible WebGL-based engine for high-detail 3D visualisation.
+      url: http://scenejs.org/
+    - title: Three.js
+      description: Aimed to create an easy to use, lightweight, 3D library.
+      url: https://threejs.org/
+    - title: Verge3D
+      description: an artist-friendly toolkit for creating 3D web experiences.
+      url: https://www.soft8soft.com/verge3d/
+    - title: zephyr3d
+      description: A TypeScript-based 3D rendering engine with WebGPU/WebGL support.
+      url: https://zephyr3d.org/
+  - title: 2D
+    links:
+    - title: Phaser
+      description: Open source HTML5 2D game framework for Canvas and WebGL, supports mobile web browsers.
+      url: https://phaser.io/
+    - title: PixiJS
+      description: powerful 2D Javascript renderer based on WebGL.
+      url: https://pixijs.com/
+  - title: Low-level Rendering
+    links:
+    - title: GLBoost
+      description: Rendering library for 3D graphic geeks.
+      url: https://github.com/emadurandal/GLBoost
+    - title: Lightgl.js
+      description: Lightweight and explict library to help prototype.
+      url: https://github.com/evanw/lightgl.js
+    - title: Luma.gl
+      description: WebGL2 powered framework for GPU-powered data visualization and computation.
+      url: https://luma.gl/
+    - title: PicoGL.js
+      description: Minimal WebGL 2-only rendering library.
+      url: https://tsherif.github.io/picogl.js/
+    - title: Pocket.gl
+      description: Fully customizable webgl shader sandbox to embed in your pages.
+      url: https://github.com/gportelli/pocket.gl
+    - title: Regl
+      description: Light declarative and stateless library, functional abstraction for WebGL.
+      url: https://regl-project.github.io/regl/
+    - title: TWGL
+      description: Sole purpose is to make using the WebGL API less verbose.
+      url: http://twgljs.org/
+  - title: Math
+    links:
+    - title: glMatrix
+      description: Javascript matrix and vector library for high performance WebGL apps.
+      url: https://glmatrix.net/
+  - title: Physics
+    links:
+    - title: Ammo.js
+      description: Direct port of the Bullet physics engine to JavaScript using Emscripten.
+      url: https://github.com/kripken/ammo.js/
+    - title: Cannon.js
+      description: Lightweight and simple 3D physics engine for the web.
+      url: http://schteppe.github.io/cannon.js/
+  - title: Maps and Visualizations
+    links:
+    - title: Cesium
+      description: Open-source library for world-class 3D globes and maps.
+      url: https://cesium.com/
+    - title: Deck.gl
+      description: WebGL overlay suite for React providing a set of highly performant data visualization overlays.
+      url: http://deck.gl/
+    - title: Globedots
+      description: Dot-matrix globe on WebGL2 in 17 kB, with markers, arcs, labels, heat maps, and a day-night line.
+      url: https://github.com/swamoth/globedots
+    - title: leaflet-webgl-markers
+      description: Leaflet plugin for rendering millions of point markers on a single WebGL canvas, with FBO picking and zero redraw while dragging.
+      url: https://github.com/tang-tc/leaflet-webgl-markers
+    - title: TradeCanvas
+      description: Financial charting library that draws candles, indicators and depth heatmaps with WebGL 2, falling back to Canvas 2D.
+      url: https://github.com/bonguynvan/tradecanvas
+    - title: xeokit
+      description: Web Graphics SDK for AEC/BIM applications with 3D-tiles, real-world coordinates and double precision.
+      url: https://xeokit.io/
+  - title: Computer Vision (GPGPU)
+    links:
+    - title: GammaCV
+      description: WebGL accelerated Computer Vision library for browser.
+      url: https://gammacv.com
+    - title: Speedy Vision
+      description: GPU-accelerated Computer Vision library for JavaScript.
+      url: https://github.com/alemart/speedy-vision
+  - title: Particles and Effects
+    links:
+    - title: Dinggao UI
+      description: 12 zero-dependency, single-file 60fps WebGL2 liquid glass and Canvas UI micro-interaction components (MIT).
+      url: https://github.com/VaneAi888/dinggao-ui
+    - title: NixieFX
+      description: Particle and VFX runtime for PixiJS and Three.js, authored in a browser-based editor.
+      url: https://github.com/azakhary/nixie-fx
+    - title: Phenomenon
+      description: Very small, low-level WebGL library that provides the essentials to deliver a high performance experience.
+      url: https://github.com/vaneenige/phenomenon
+    - title: textmode.js
+      description: Lightweight, framework-agnostic creative coding library for real-time ASCII and textmode graphics using WebGL2.
+      url: https://github.com/humanbydefinition/textmode.js
+    - title: Vysmo Transitions
+      description: Tree-shakable WebGL 2 library of 60 endpoint-correct transitions with mesh and multi-pass support, ~5 KB gzipped.
+      url: https://github.com/vysmodev/vysmo
+  - title: WebAR
+    links:
+    - title: encantar.js
+      description: GPU-accelerated Augmented Reality library that works on any device (iOS, Android, desktops). Easy to use and requires no WebXR support.
+      url: https://github.com/alemart/encantar-js
+  - title: Legacy / Unmaintained
+    links:
+    - title: GLGE
+      description: Javascript library intended to ease the use of WebGL.
+      url: http://www.glge.org/
+    - title: OSG.js
+      description: WebGL framework based on OpenSceneGraph concepts to interact with WebGL.
+      url: https://cedricpinson.github.io/osgjs-website/
+    - title: Pex-gl
+      description: JavaScript libraries for computational thinking in Plask/Node.js and WebGL.
+      url: http://vorg.github.io/pex/
+    - title: React 360
+      description: Build VR websites and interactive 360 experiences with React (archived by Facebook).
+      url: https://github.com/facebookarchive/react-360
+    - title: Turbulenz
+      description: Modular 3D and 2D game framework for making HTML5 powered games for browsers, desktops and mobile devices.
+      url: https://github.com/turbulenz/turbulenz_engine
+    - title: Whitestorm.js
+      description: Framework for developing 3D web apps with physics.
+      url: https://whs.io/
+- title: Community
+  links:
+  - title: Stack Overflow
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/webgl
+  - title: Reddit
+    description: ""
+    url: https://www.reddit.com/r/webgl/
+  - title: Facebook
+    description: ""
+    url: https://www.facebook.com/groups/webgl/about/
+  - title: Twitter / X
+    description: ""
+    url: https://x.com/webgl
+  - title: Khronos Forum
+    description: ""
+    url: https://community.khronos.org/c/other-standards/webgl/17
+  - title: Google Group
+    description: ""
+    url: "https://groups.google.com/forum/#!forum/webgl-dev-list"
+  - title: Public Mailing List
+    description: ""
+    url: https://www.khronos.org/webgl/public-mailing-list/
+  - title: WebVR Public Mailing List
+    description: ""
+    url: https://lists.w3.org/Archives/Public/public-webvr/
+  - title: San Francisco, CA
+    description: ""
+    url: https://www.meetup.com/webgl-developers-meetup/
+  - title: Mountain View, CA
+    description: ""
+    url: https://www.meetup.com/silicon-valley-html5-webgl-meetup/
+  - title: London, United Kingdom
+    description: ""
+    url: https://www.meetup.com/webgl-workshop-london/
+  - title: New York, NY
+    description: ""
+    url: https://www.meetup.com/nyc-webgl-developers/
+- title: Related lists
+  links:
+  - title: awesome
+    description: Curated list of awesome lists.
+    url: https://github.com/sindresorhus/awesome
+  - title: awesome-opengl
+    description: Curated list of awesome OpenGL libraries, debuggers and resources. Inspired by awesome-... stuff.
+    url: https://github.com/eug/awesome-opengl
+  - title: awesome-vulkan
+    description: Curated list of awesome Vulkan projects and ecosystem.
+    url: https://github.com/vinjn/awesome-vulkan
+  - title: gamedev
+    description: Awesome list about game development.
+    url: https://github.com/ellisonleao/magictools
+  - title: glTF
+    description: Runtime 3D Asset Delivery designed for the web.
+    url: https://github.com/KhronosGroup/glTF
+  - title: graphics-resources
+    description: List of graphic programming resources.
+    url: https://github.com/mattdesl/graphics-resources

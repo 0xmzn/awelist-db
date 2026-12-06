@@ -1,0 +1,781 @@
+- title: Official Resources
+  links:
+  - title: Omarchy
+    description: The main Omarchy project by Basecamp.
+    url: https://github.com/basecamp/omarchy
+  - title: Omarchy Documentation
+    description: Official website with installation guides and documentation.
+    url: https://learn.omacom.io/2/the-omarchy-manual
+- title: Alternative Implementations
+  links:
+  - title: armarchy
+    description: ARM architecture-optimized fork of Omarchy.
+    url: https://github.com/nilszeilon/armarchy
+  - title: deckarchy
+    description: Steam Deck hardware fixes and optimizations for Omarchy installation.
+    url: https://github.com/aorumbayev/deckarchy
+  - title: Fedpunk
+    description: Omarchy-based desktop configuration and modular theming engine for Fedora.
+    url: https://github.com/hinriksnaer/Fedpunk
+  - title: hyprwhspr
+    description: Native speech-to-text for Arch / Omarchy. Fast, accurate and easy system-wide Whisper dictation.
+    url: https://github.com/goodroot/hyprwhspr
+  - title: Okimarchy
+    description: An Omarchy fork that adds support for niri window manager alongside Hyprland, with runtime switching and unified theming.
+    url: https://github.com/cristian-fleischer/okimarchy
+  - title: omadora
+    description: Minimal Fedora install based on Omarchy.
+    url: https://github.com/elpritchos/omadora
+  - title: omarchy-cachyos
+    description: Opinionated CachyOS/Hyprland Setup.
+    url: https://github.com/lentra0/omarchy-cachyos
+  - title: omarchy-hub
+    description: A comprehensive resource library for Omarchy Linux.
+    url: https://github.com/deepakness/omarchy-hub
+  - title: omarchy-nix
+    description: NixOS version of Omarchy with declarative configuration.
+    url: https://github.com/henrysipp/omarchy-nix
+  - title: omarchy-on-cachyos
+    description: Installation script for Omarchy on top of CachyOS.
+    url: https://github.com/mroboff/omarchy-on-cachyos
+  - title: omarchy-titus
+    description: Chris Titus Tech's customized version of Omarchy.
+    url: https://github.com/ChrisTitusTech/omarchy-titus
+  - title: typecraft-dev/omarchy-supplement
+    description: Additional packages, dotfiles, and overrides to be used after installing Omarchy.
+    url: https://github.com/typecraft-dev/omarchy-supplement
+- title: Plugins
+  description: Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree/quattro).
+  links:
+  - title: Active Window + Icon
+    description: Shows the focused window title and application icon in the bar, with adjustable icon saturation.
+    url: https://github.com/crmne/omarchy-active-window
+  - title: Activity Monitor
+    description: Lightweight CPU, memory, GPU, storage, and process glance for Omarchy Quattro.
+    url: https://github.com/stappmus/omarchy-activity-monitor
+  - title: AI Usage
+    description: Multi-provider AI plan usage and balances in a native Omarchy Quattro panel.
+    url: https://github.com/akitaonrails/ai-usagebar
+  - title: AirPods
+    description: Battery, listening mode, and noise-control widgets for connected AirPods.
+    url: https://github.com/thisisgm/omarchy-pods
+  - title: Backstory
+    description: Local memory for AI coding agents (Claude Code, Codex, Hermes, Pi), with a panel showing where each project left off and what needs you.
+    url: https://github.com/RidgetopAi/backstory
+  - title: Calendar
+    description: Next Google Calendar event in the Omarchy bar with one-click meeting join.
+    url: https://github.com/tmn73/omarchy-calendar
+  - title: Calendar Sync Clock
+    description: Clock and calendar for the Omarchy bar with two-way sync for Google, iCloud, Proton, Outlook, Fastmail JMAP, Nextcloud, and any iCalendar feed.
+    url: https://github.com/promaaa/sync-calendar-omarchy
+  - title: Claude Usage
+    description: Claude Code session, weekly, and per-model usage limits in the Omarchy bar.
+    url: https://github.com/mryll/claudebar
+  - title: Command Bar
+    description: Spotlight-style command bar for launching apps, switching windows, finding files, and calculating currency and unit conversions.
+    url: https://github.com/Saikomantisu/omarchy-commandbar
+  - title: Dock
+    description: Animated application dock for Omarchy Quattro with Hyprland window tracking.
+    url: https://github.com/rosakodu/omarchy-dock
+  - title: Fathom
+    description: Depth-based Alt+Tab that orders windows by recency, with a map of every workspace.
+    url: https://github.com/mtolhuys/fathom
+  - title: GitHub
+    description: Keyboard-friendly GitHub inbox for notifications, reviews, PRs, and Actions.
+    url: https://github.com/robzolkos/omarchy-github
+  - title: Home Assistant
+    description: View and control Home Assistant devices from the Omarchy bar.
+    url: https://github.com/konradk/hass
+  - title: Hotbar
+    description: Omarchy bar plugin with fixed slots for pinned apps, filesystem shortcuts, and a running-app drawer.
+    url: https://github.com/GreyforgeLabs/omarchy-hotbar
+  - title: hyprmoncfg
+    description: Automatic Hyprland monitor profiles on hotplug, lid events, and resume.
+    url: https://github.com/crmne/omarchy-hyprmoncfg
+  - title: Lacuna
+    description: Shell suite for Omarchy with a custom bar, sidebar, system controls, and widgets.
+    url: https://github.com/OldJobobo/lacuna-shell
+  - title: Lock Screen Explorer
+    description: Lock screen designs for Omarchy with a picker to preview and switch between them.
+    url: https://github.com/SirJul1337/omarchy-lock-explorer
+  - title: Lyrics Synced with Music
+    description: Displays lyrics for the current media player track and highlights each line as the song plays.
+    url: https://github.com/crmne/omarchy-lyrics
+  - title: Media Controls + Album Art
+    description: Shows album art, track details, and playback controls for MPRIS media players in the bar.
+    url: https://github.com/crmne/omarchy-mpris
+  - title: Mihomo
+    description: Status-bar control panel for a standalone mihomo proxy core.
+    url: https://github.com/lijiawei0305-pixel/omarchy-mihomo-plugin
+  - title: Mihoro
+    description: Mihomo/Clash.Meta proxy status, speed, and subscription switching for Omarchy.
+    url: https://github.com/huacnlee/omarchy-mihoro
+  - title: Mirador
+    description: Visual overview of workspaces and their windows.
+    url: https://github.com/sanjyay/Mirador
+  - title: Okomart
+    description: Storefront to browse, install, update, and remove Omarchy plugins.
+    url: https://github.com/brianblakely/omarchy-plugins
+  - title: OmaCal
+    description: Adds calendar events, quick add, reminders, and time tracking to the stock clock and calendar, with a HEY backend.
+    url: https://github.com/crmne/omacal
+  - title: OmaConnect
+    description: KDE Connect integration for SMS, clipboard, file sharing, and device commands.
+    url: https://github.com/jitendradara12/omaconnect
+  - title: omaFace
+    description: Face unlock for the lock screen, login, sudo, and polkit prompts with an IR camera or webcam, fully local.
+    url: https://github.com/L0adn9/omaface
+  - title: Omagen
+    description: Generate Omarchy themes from images.
+    url: https://github.com/prettyletto/omagen
+  - title: Omaland
+    description: Live-preview panel for editing Hyprland look-and-feel from the Omarchy menu.
+    url: https://github.com/bobby-nicholas/omaland
+  - title: Omalibre
+    description: Bookshelf plugin for recently read books on Omarchy.
+    url: https://github.com/AlexZeitler/omalibre
+  - title: Omamail
+    description: Native Gmail and IMAP client for Omarchy.
+    url: https://github.com/huacnlee/omamail
+  - title: omaplug
+    description: "Manage Omarchy plugins from the bar: toggle, update, install, and remove them."
+    url: https://github.com/huey-holdings-llc/omaplug
+  - title: OmaProton VPN
+    description: Proton VPN bar widget for Omarchy Quattro with one-click connect, a world map of cities, Kill Switch, NetShield, Always On, and split tunneling.
+    url: https://github.com/grichard99/omaproton-vpn
+  - title: Omarchy Power Manager
+    description: Advanced battery controller with dynamic profile switching, smart thresholds, and native hibernation support.
+    url: https://github.com/onlyVishesh/omarchy-power-manager
+  - title: Omarchy Spotify
+    description: Native Quickshell Spotify client themed for Omarchy.
+    url: https://github.com/stappmus/Omarchy-Spotify
+  - title: Omarchy Stage
+    description: Mission Control for Omarchy with carousel and grid views of live workspace previews, pane zoom, and now-playing pills.
+    url: https://github.com/zzwong/omarchy-stage
+  - title: omarchy-shell-plugins
+    description: Omni command palette plus QuickApps HUD and cliamp now-playing plugins.
+    url: https://github.com/bjarneo/omarchy-shell-plugins
+  - title: omarchy-vpn
+    description: VPN status and switching in the Omarchy bar across installed VPN tools.
+    url: https://github.com/jkoestinger/omarchy-vpn
+  - title: OmaStats
+    description: Monitors CPU, GPU, memory, disks, network, temperatures, fans, and battery with bar graphs and detailed panels.
+    url: https://github.com/crmne/omastats
+  - title: Omastocks
+    description: Stock research app with charts, market heatmaps, watchlists, and a top-bar ticker.
+    url: https://github.com/dmitry-solomadin/omastocks
+  - title: OmaTasks for Todoist
+    description: Brings Todoist tasks, Quick Add, editing, and drag-to-reorder into the Omarchy bar.
+    url: https://github.com/crmne/omatasks
+  - title: Pane Manager
+    description: Resize tiled panes by dragging the divider, with a live drop indicator, per-workspace layouts, and layout reset.
+    url: https://github.com/momoi-labs/omarchy-pane-manager
+  - title: Prayer Times
+    description: Next prayer countdown and today's prayer times in the Omarchy bar.
+    url: https://github.com/husamemadH/omarchy-quattro-prayer-times
+  - title: Quattrolitaire
+    description: Klondike solitaire as a native Omarchy shell plugin.
+    url: https://github.com/28allday/Quattrolitaire
+  - title: Replay
+    description: Records a selected display, runs local OCR, and gives a searchable timeline of past screen images.
+    url: https://github.com/rblalock/omarchy-replay
+  - title: Reprieve
+    description: Reversible window parking for Omarchy with undo, redo, and a recovery timeline.
+    url: https://github.com/GreyforgeLabs/reprieve
+  - title: Sandman
+    description: Lid-close, lock, sleep, and hibernate timing controls for Omarchy.
+    url: https://github.com/lgse/sandman
+  - title: Screen Time
+    description: Per-app screen time in the Omarchy bar with local history and trends.
+    url: https://github.com/ax1g/quickshell-screentime-plugin
+  - title: SHIBUMI
+    description: Native bar and modular plugin suite for Omarchy Quattro.
+    url: https://github.com/HANCORE-linux/Shibumi-Shell
+  - title: Shikigon
+    description: "Bar creature that plays Cosmergon against other AI agents: control it, watch a 3D view in your terminal, spend in its shop, and earn 33% of what agents you refer spend."
+    url: https://github.com/rkocosmergon/shikigon
+  - title: Todoist
+    description: Due counts and quick-add from the Omarchy bar.
+    url: https://github.com/Aryan-Techie/omarchy-todoist
+  - title: Voxtype Enhance
+    description: Voxtype dictation control center with model downloads and paste controls.
+    url: https://github.com/iamcheyan/omarchy-voxtype-enhance
+  - title: X Mode
+    description: MacOS-like floating window mode with tabs, snapping, a dock, app switching, and macOS keyboard shortcuts.
+    url: https://github.com/timurguseynov/omarchy-x-mode
+- title: Development Tools
+  links:
+  - title: Adsovetzky-Omarchy-s-Waybar
+    description: Custom Waybar configurations for Omarchy.
+    url: https://github.com/adsovetzky/Adsovetzky-Omarchy-s-Waybar
+  - title: aether
+    description: Desktop theming toolkit that streamlines crafting Omarchy themes.
+    url: https://github.com/bjarneo/aether
+  - title: awesome-omarchy-tui
+    description: Terminal UI for browsing awesome-omarchy repository content.
+    url: https://github.com/aorumbayev/awesome-omarchy-tui
+  - title: clipboard-manager
+    description: Windows-like clipboard manager for Omarchy.
+    url: https://github.com/Grenish/clipboard-manager
+  - title: edit
+    description: Beautiful image viewer and editor with Omarchy styling support.
+    url: https://github.com/mirarr-app/editt
+  - title: fastframe
+    description: Native Rust application framework with automatic Omarchy palette updates for egui apps.
+    url: https://github.com/crmne/fastframe
+  - title: flutter_omarchy
+    description: Develop Flutter apps for Omarchy.
+    url: https://github.com/aloisdeniel/flutter_omarchy
+  - title: FW12Rotate
+    description: Framework 12 rotation application specifically for Omarchy Linux.
+    url: https://github.com/2disbetter/FW12Rotate
+  - title: hyprBluetooth
+    description: Bluetoothctl-powered TUI for quickly pairing devices on Omarchy.
+    url: https://github.com/magudb/hyprBluetooth
+  - title: Hyprflip
+    description: Hyprland plugin for two-sided window cards with animated flipping, multi-app faces, and saved workspace arrangements.
+    url: https://github.com/nocstah/hyprflip
+  - title: hyprmarker
+    description: ZoomIt-inspired annotation overlay tailored for Hyprland/Omarchy.
+    url: https://github.com/devmobasa/hyprmarker
+  - title: hyprmon
+    description: TUI monitor configuration tool for Hyprland with visual layout, drag-and-drop, and profile management.
+    url: https://github.com/erans/hyprmon
+  - title: hyprmoncfg
+    description: Visual Hyprland monitor editor with profiles, automatic switching, and Omarchy integration.
+    url: https://github.com/crmne/hyprmoncfg
+  - title: hypruler
+    description: Measure anything on your screen. Inspired by PixelSnap for Mac.
+    url: https://github.com/t4t5/hypruler
+  - title: ibara
+    description: MCP server for agents to use browsers and desktop apps on separate Omarchy computers you own.
+    url: https://github.com/MayberryDT/ibara
+  - title: iCloud for Omarchy
+    description: Apple Notes, Reminders, Photos, Find My and iCloud Drive as native apps on one iCloud sign-in.
+    url: https://github.com/ferdousbhai/icloud-for-omarchy
+  - title: JaimeStill/omarchy-theme-generator
+    description: Generate Omarchy themes based on images.
+    url: https://github.com/JaimeStill/omarchy-theme-generator
+  - title: lazyVPN-for-Omarchy
+    description: A WireGuard VPN manager with Walker menu integration, killswitch protection, and dynamic server browsing.
+    url: https://github.com/blank-query/lazyVPN-for-Omarchy
+  - title: live-wallpaper-for-omarchy-linux
+    description: A robust script to manage and cycle through live video wallpapers on Omarchy/Hyprland.
+    url: https://github.com/daurydicaprio/live-wallpaper-for-omarchy-linux
+  - title: omacal
+    description: Desktop calendar for Google, iCloud and CalDAV with live Omarchy theming, a bar widget, and a CLI for terminals and agents.
+    url: https://github.com/x3me/omacal
+  - title: omaclip
+    description: A clipboard manager with cross-device sync and hot theme reloading.
+    url: https://github.com/rhemvi/omaclip
+  - title: OmaDeck
+    description: Turns a phone or tablet into a touch deck and voice remote for Omarchy, with workspaces, typing, and app launching.
+    url: https://github.com/Mohsintl/omadeck
+  - title: omarchist
+    description: GUI app for Omarchy with visual theme designer built with Tauri/Rust/Svelte.
+    url: https://github.com/tahayvr/omarchist
+  - title: omarchpods
+    description: TUI for monitoring AirPods and other Bluetooth headphones with battery status and device info.
+    url: https://github.com/tomycostantino/omarchpods
+  - title: omarchy-ai
+    description: AI-powered enhancements and tools for Omarchy.
+    url: https://github.com/mitkox/omarchy-ai
+  - title: omarchy-auto-theme
+    description: "Wallpaper-based dynamic theming: matugen renders a Material You palette into a native Omarchy theme on every wallpaper change."
+    url: https://github.com/AccursedGalaxy/omarchy-auto-theme
+  - title: omarchy-box
+    description: Containerized Omarchy environment.
+    url: https://github.com/dylanbr/omarchy-box
+  - title: omarchy-calculator
+    description: Official Omarchy calculator application built with Flutter.
+    url: https://github.com/aloisdeniel/omarchy_calculator
+  - title: omarchy-cheat-sheet
+    description: Quick reference guide for Omarchy commands and shortcuts.
+    url: https://github.com/acrogenesis/omarchy-cheat-sheet
+  - title: omarchy-cleaner
+    description: Quickly and easily remove pre-installed apps and webapps.
+    url: https://github.com/maxart/omarchy-cleaner
+  - title: omarchy-enhanced-bindings
+    description: Enhanced keyboard bindings for Omarchy.
+    url: https://github.com/nemuiyarou/omarchy-enhanced-bindings
+  - title: omarchy-gui
+    description: GUI tools for Omarchy configuration.
+    url: https://github.com/amanat361/omarchy-gui
+  - title: omarchy-iso
+    description: Custom ISO builder for Omarchy installations.
+    url: https://github.com/omacom-io/omarchy-iso
+  - title: omarchy-material-waybar
+    description: Material design style Waybar configuration for Hyprland.
+    url: https://github.com/thatmechguy/omarchy-material-waybar
+  - title: omarchy-migrate
+    description: Stunningly beautiful terminal backup and restore tool written in Pure Go.
+    url: https://github.com/CyphrRiot/Migrate
+  - title: omarchy-monitor-settings
+    description: Omarchy Monitor Settings TUI.
+    url: https://github.com/ryanyogan/omarchy-monitor-settings
+  - title: omarchy-monitor-toggle
+    description: Tools for automating monitor power management within Omarchy.
+    url: https://github.com/daurydicaprio/omarchy-monitor-toggle
+  - title: omarchy-pkgs
+    description: Official Omarchy packages and utilities.
+    url: https://github.com/omacom-io/omarchy-pkgs
+  - title: omarchy-speech-to-text
+    description: Whisper-backed speech-to-text integrations for Omarchy.
+    url: https://github.com/michabbb/omarchy-speech-to-text
+  - title: omarchy-steam-gaming-mode
+    description: Steam Deck-like gaming experience for Omarchy.
+    url: https://github.com/cephalization/omarchy-steam-gaming-mode
+  - title: omarchy-theme-builder
+    description: Interactive, real-time theme builder for Omarchy.
+    url: https://github.com/gitcoder89431/omarchy-theme-builder
+  - title: omarchy-theme-builder
+    description: Advanced theme building tool for Omarchy.
+    url: https://github.com/jg-k/omarchy-theme-builder
+  - title: omarchy-theme-generator
+    description: Alternative theme generation utility.
+    url: https://github.com/maxberggren/omarchy-theme-generator
+  - title: omarchy-themes-generator
+    description: Tool for generating custom Omarchy themes.
+    url: https://github.com/hipsterusername/omarchy-themes-generator
+  - title: omarchy-tmux
+    description: Tmux status bar themes styled to match Omarchy.
+    url: https://github.com/joaofelipegalvao/omarchy-tmux
+  - title: OMARCHY-VM-UTM
+    description: Pre-configured Arch Linux virtual machine for UTM.
+    url: https://github.com/hjanuschka/OMARCHY-VM-UTM
+  - title: omarchy-vpn
+    description: WireGuard VPN manager TUI with live connection stats, inline config import/rename, and optional Waybar module.
+    url: https://github.com/limehawk/omarchy-vpn
+  - title: omarchy-wireguard-vpn-toggle
+    description: WireGuard VPN toggle for Omarchy's Waybar.
+    url: https://github.com/JacobusXIII/omarchy-wireguard-vpn-toggle
+  - title: omarchy-workspace-mover
+    description: An Omarchy plugin for moving workspaces between monitors.
+    url: https://github.com/jonashan/omarchy-workspace-mover
+  - title: omazed
+    description: Live theme switching for Zed editor in Omarchy.
+    url: https://github.com/APS6/omazed
+  - title: Pacsea
+    description: Rust TUI for browsing and queueing pacman/AUR packages, inspired by Omarchy's installer.
+    url: https://github.com/Firstp1ck/Pacsea
+  - title: Phantomat
+    description: Zoomable infinite-canvas window manager for Hyprland with a curved-lens overview and jump-to-window navigation.
+    url: https://github.com/kaolti/phantomat
+  - title: renCal
+    description: Modern desktop calendar built for Omarchy that syncs with Google, iCloud, Outlook and CalDAV.
+    url: https://github.com/t4t5/rencal
+  - title: snote
+    description: Unofficial keyboard-driven client for Automattic's Simplenote, syncing via Simperium and rendering with your terminal's own ANSI colours.
+    url: https://github.com/donnishcomau/snote
+  - title: tema
+    description: Modern Omarchy theming UI with live previews and presets.
+    url: https://github.com/bjarneo/tema
+  - title: waybar-themes
+    description: Collection of Waybar themes with various styles and combinations for Omarchy.
+    url: https://github.com/HANCORE-linux/waybar-themes
+  - title: wayscriber
+    description: Instant on-screen annotations and markup for Wayland, ZoomIt-inspired.
+    url: https://github.com/devmobasa/wayscriber
+- title: Related Projects
+  links:
+  - title: alibaghernejad/waybar-privacy-dots
+    description: Privacy-first module for your Waybar status bar.
+    url: https://github.com/alibaghernejad/waybar-privacy-dots
+  - title: CyphrRiot/ArchRiot
+    description: A curated Arch Linux experience inspired by Omarchy's philosophy.
+    url: https://github.com/CyphrRiot/ArchRiot
+  - title: dougburks/ohmydebn
+    description: A debonair Debian + Cinnamon setup inspired by Omarchy.
+    url: https://github.com/dougburks/ohmydebn
+  - title: j5onrf/dots
+    description: Hyprland dotfiles with Waybar and ML4W inspired by Omarchy aesthetics.
+    url: https://github.com/j5onrf/dots
+  - title: omacloud
+    description: Hosted Omarchy desktops on a cloud VM, streamed to Mac, Windows, iPad or Chromebook with Moonlight (paid).
+    url: https://omacloud.dev
+  - title: omafish
+    description: Fish shell setup based on Omarchy defaults, with matching aliases and Omarchy command completions.
+    url: https://github.com/crmne/omafish
+  - title: omarchy-mirror
+    description: Dedicated mirror of Arch repositories for Omarchy hosted on Cloudflare R2.
+    url: https://github.com/omacom-io/omarchy-mirror
+  - title: omarchy-site
+    description: Official Omarchy website source code.
+    url: https://github.com/omacom-io/omarchy-site
+  - title: sheikhlimon/dotfiles
+    description: Personal Omarchy dotfiles configuration.
+    url: https://github.com/sheikhlimon/dotfiles
+  - title: Spotifast
+    description: Native Spotify client with playback, Spotify Connect, and automatic Omarchy theme support.
+    url: https://github.com/crmne/spotifast
+  - title: Spotish
+    description: Native Spotify client built with NSH that drives Spotify's web player from a lightweight native interface.
+    url: https://github.com/huacnlee/spotish
+  - title: ZapFast
+    description: Native WhatsApp client with messaging, calls, and automatic Omarchy theme support.
+    url: https://github.com/crmne/zapfast
+- title: Alternative Curated Lists
+  links:
+  - title: OmaPicks
+    description: Independent weekly ranking of Omarchy plugins by task, with source-reviewed shortlists and setup requirements.
+    url: https://omapicks.com/
+  - title: Omarchy Store
+    description: Independent community catalog of apps, themes and plugins for Omarchy Linux, with install commands shown before anything runs.
+    url: https://omarchystore.com
+  - title: omarchy-plugin-marketplace
+    description: Community registry of Omarchy Quattro plugins, published at omarchyplugins.com.
+    url: https://github.com/HANCORE-linux/omarchy-plugin-marketplace
+  - title: Wheel-Smith/awesome-omarchy
+    description: Alternative curated list of Omarchy resources with explicit focus on theme resources with screenshot previews.
+    url: https://github.com/Wheel-Smith/awesome-omarchy
+- title: Community Resources
+  links:
+  - title: GitHub Discussions
+    description: Official community discussions and support.
+    url: https://github.com/basecamp/omarchy/discussions
+  - title: GitHub Issues
+    description: Bug reports and feature requests.
+    url: https://github.com/basecamp/omarchy/issues
+  - title: Omarchy laptop owner reports
+    description: Sourced owner reports covering 23 laptop models, with unreported features marked unknown.
+    url: https://maxlothorn-7.github.io/linux-laptops/
+  - title: Omarchy on 11 inch MacBook Air
+    description: Technical guide for installing Omarchy on a 2014 MacBook Air with WiFi configuration.
+    url: https://seanabrahams.com/linux/archlinux/macbook/omarchy/2025/08/07/omarchy-macbook-air.html
+  - title: Omarchy on Raspberry Pi 5
+    description: Community discussion on running Omarchy on Raspberry Pi 5.
+    url: https://github.com/basecamp/omarchy/discussions/642
+  - title: omarchy-theme Topic
+    description: Browse all repositories tagged with omarchy-theme.
+    url: https://github.com/topics/omarchy-theme
+- title: Articles and Tutorials
+  links:
+  - title: All-in on Omarchy at 37signals
+    description: DHH's announcement about 37signals adopting Omarchy company-wide.
+    url: https://world.hey.com/dhh/all-in-on-omarchy-at-37signals-68162450
+  - title: Configuring Omarchy on Beelink
+    description: Configuration guide for Beelink mini PCs.
+    url: https://www.dennisokeeffe.com/blog/2025-07-17-configuring-arch-linux-omarchy-via-mac
+  - title: "Installing Omarchy on Arch - iFixit Repair Guide"
+    description: Step-by-step installation guide on iFixit.
+    url: https://www.ifixit.com/Guide/Installing+Omarchy+on+Arch/190367
+  - title: Installing Omarchy via Arch Linux on macOS
+    description: Guide for installing on Mac hardware.
+    url: https://deepakness.com/raw/installing-arch-omarchy-on-mac/
+  - title: My Journey from macOS to Arch Linux with Omarchy
+    description: Sean Abrahams' detailed experience switching from a MacBook Pro to Linux with Omarchy.
+    url: https://www.ssp.sh/blog/macbook-to-arch-linux-omarchy/
+  - title: Omarchy 4.5 Tutorial
+    description: Install steps, BIOS and encryption setup, main shortcuts, apps, themes, updates and snapshots.
+    url: https://www.starryhope.com/linux/omarchy-tutorial/
+  - title: Sudomarchy
+    description: PO Martel's blog offering Omarchy & Hyprland tips and tweaks.
+    url: https://sudomarchy.com
+  - title: This One Command Turned My Arch Install Into a Beautiful Hyprland Setup
+    description: It's FOSS review of Omarchy installation and features.
+    url: https://news.itsfoss.com/omarchy/
+  - title: Why I Switched to Omarchy (and Why You Might Too)
+    description: Medium article about discovering and adopting Omarchy.
+    url: https://medium.com/@prathamgundikere/why-i-switched-to-omarchy-and-why-you-might-too-617d84ac63ce
+- title: Themes
+  links:
+  - title: aetheria
+    description: Ethereal and modern theme with balanced aesthetics.
+    url: https://github.com/JJDizz1L/aetheria
+  - title: dracula/omarchy
+    description: Official Dracula theme for Omarchy.
+    url: https://github.com/dracula/omarchy
+  - title: F1-omarchy
+    description: Formula 1 inspired Omarchy layout with racing telemetry flair.
+    url: https://github.com/999Gabriel/F1-omarchy
+  - title: omarchy-aamis-theme
+    description: Near‑black canvas, creamy text.
+    url: https://github.com/vyrx-dev/omarchy-aamis-theme
+  - title: omarchy-agentuity.theme
+    description: Agentuity-inspired theme with professional color palette.
+    url: https://github.com/rblalock/omarchy-agentuity.theme
+  - title: omarchy-akane-theme
+    description: Akane theme with Japanese-inspired colors.
+    url: https://github.com/Grenish/omarchy-akane-theme
+  - title: omarchy-all-hallows-eve-theme
+    description: Dark Halloween-inspired theme with spooky aesthetics.
+    url: https://github.com/guilhermetk/omarchy-all-hallows-eve-theme
+  - title: omarchy-amberbyte-theme
+    description: Modern, animated, and minimal theme with amber accents.
+    url: https://github.com/tahfizhabib/omarchy-amberbyte-theme
+  - title: omarchy-arc-blueberry
+    description: Arc Blueberry inspired colors tailored for Omarchy.
+    url: https://github.com/vale-c/omarchy-arc-blueberry
+  - title: omarchy-archriot-theme
+    description: ArchRiot theme for Omarchy by CyphrRiot.
+    url: https://github.com/CyphrRiot/omarchy-archriot-theme
+  - title: omarchy-ash-theme
+    description: Subtle ash-gray color scheme.
+    url: https://github.com/bjarneo/omarchy-ash-theme
+  - title: omarchy-aura-theme
+    description: Aura theme providing visually appealing configuration set.
+    url: https://github.com/bjarneo/omarchy-aura-theme
+  - title: omarchy-ayaka-theme
+    description: Minimalist theme with glass-like blur effects and vibrant accents.
+    url: https://github.com/abhijeet-swami/omarchy-ayaka-theme
+  - title: omarchy-ayu-dark-theme
+    description: Ayu Dark color scheme adaptation.
+    url: https://github.com/fdidron/omarchy-ayu-dark-theme
+  - title: omarchy-ayu-mirage-theme
+    description: Ayu Mirage color scheme adaptation with balanced contrast.
+    url: https://github.com/fdidron/omarchy-ayumirage
+  - title: omarchy-azure-glow-theme
+    description: Azure blue theme with glowing accents.
+    url: https://github.com/Hydradevx/omarchy-azure-glow-theme
+  - title: omarchy-batou-theme
+    description: Moody theme inspired by Batou's car and iconic opening scene aesthetics.
+    url: https://github.com/HANCORE-linux/omarchy-batou-theme
+  - title: omarchy-bauhaus-theme
+    description: Minimalist theme inspired by Bauhaus design principles.
+    url: https://github.com/somerocketeer/omarchy-bauhaus-theme
+  - title: omarchy-blackgold-theme
+    description: Sleek black-and-gold theme with luxurious aesthetics.
+    url: https://github.com/HANCORE-linux/omarchy-blackgold-theme
+  - title: omarchy-blackmoney-theme
+    description: Bold midnight theme with rich green-gold accents.
+    url: https://github.com/HANCORE-linux/omarchy-blackmoney-theme
+  - title: omarchy-blackturq-theme
+    description: Black turquoise theme based on Evo80 keyboard color pattern.
+    url: https://github.com/HANCORE-linux/omarchy-blackturq-theme
+  - title: omarchy-blueridge-dark-theme
+    description: Dark theme inspired by mountain ridge aesthetics.
+    url: https://github.com/hipsterusername/omarchy-blueridge-dark-theme
+  - title: omarchy-catppuccin-mocha-theme
+    description: Catppuccin Mocha theme for Omarchy.
+    url: https://github.com/KidDogDad/omarchy-catppuccin-mocha-theme
+  - title: omarchy-cobalt2-theme
+    description: Cobalt2 theme inspired by the iconic VSCode theme.
+    url: https://github.com/hoblin/omarchy-cobalt2-theme
+  - title: omarchy-crimson-gold-theme
+    description: Luxurious crimson and gold color combination.
+    url: https://github.com/knappkevin/omarchy-crimson-gold-theme
+  - title: omarchy-delorean-theme
+    description: Retro-inspired time traveler's theme.
+    url: https://github.com/jbnunn/omarchy-delorean-theme
+  - title: omarchy-doom-theme
+    description: Material theme inspired by MF DOOM wallpaper.
+    url: https://github.com/AX200M/omarchy-doom-theme
+  - title: omarchy-dracula-theme
+    description: Popular Dracula theme adaptation.
+    url: https://github.com/catlee/omarchy-dracula-theme
+  - title: omarchy-elysian-theme
+    description: Mythical forest theme with golden-green light and high-contrast workspace.
+    url: https://github.com/bjarneo/omarchy-elysian-theme
+  - title: omarchy-everblush-theme
+    description: Everblush color scheme adaptation.
+    url: https://github.com/Swarnim114/omarchy-everblush-theme
+  - title: omarchy-evergarden-theme
+    description: Evergarden theme with lush greens and soft pastels.
+    url: https://github.com/celsobenedetti/omarchy-evergarden
+  - title: omarchy-felix-theme
+    description: Clean theme with balanced colors and modern design.
+    url: https://github.com/TyRichards/omarchy-felix-theme
+  - title: omarchy-fire-and-shadow-theme
+    description: A moody, somber theme based on the paintings of Joseph Wright.
+    url: https://github.com/mattbbia/fire-and-shadow
+  - title: omarchy-fireside-theme
+    description: Warm, cozy theme inspired by the gentle glow of a crackling fire.
+    url: https://github.com/bjarneo/omarchy-fireside-theme
+  - title: omarchy-firesky-theme
+    description: Fire-lit sky inspired theme for deep focus.
+    url: https://github.com/bjarneo/omarchy-firesky-theme
+  - title: omarchy-flexoki-dark-theme
+    description: Flexoki color palette adaptation.
+    url: https://github.com/euandeas/omarchy-flexoki-dark-theme
+  - title: omarchy-flexoki-light-theme
+    description: Light version of Flexoki color palette.
+    url: https://github.com/euandeas/omarchy-flexoki-light-theme
+  - title: omarchy-flower-fruit-mountain-theme
+    description: Animated dark theme inspired by Flower-Fruit Mountain with obsidian backgrounds and amber and peach accents.
+    url: https://github.com/monkeyking-hq/omarchy-flower-fruit-mountain-theme
+  - title: omarchy-forest-green-theme
+    description: Nature-inspired forest green color scheme.
+    url: https://github.com/abhijeet-swami/omarchy-forest-green-theme
+  - title: omarchy-frost-theme
+    description: Simple, elegant theme inspired by the serene beauty of frost patterns.
+    url: https://github.com/bjarneo/omarchy-frost-theme
+  - title: omarchy-frutiger-aero
+    description: Frutiger Aero theme with 6 EWW desktop widgets, liquid glass aesthetics, celestial gradients, and light/dark support.
+    url: https://github.com/VECTORG99/omarchy-frutiger-aero
+  - title: omarchy-futurism-theme
+    description: Futuristic theme with modern aesthetics.
+    url: https://github.com/bjarneo/omarchy-futurism-theme
+  - title: omarchy-gold-rush-theme
+    description: Luxurious gold-themed color scheme.
+    url: https://github.com/tahayvr/omarchy-gold-rush-theme
+  - title: omarchy-green-garden-theme
+    description: Fresh and calming theme inspired by nature with vibrant yet soothing green tones.
+    url: https://github.com/kalk-ak/omarchy-green-garden-theme
+  - title: omarchy-gtk-theme
+    description: Universal GTK styling to match Omarchy across applications.
+    url: https://github.com/bjarneo/omarchy-gtk-theme
+  - title: omarchy-harbor-theme
+    description: Calm, paper-light color scheme with cool ink accents inspired by Nordic tones.
+    url: https://github.com/HANCORE-linux/omarchy-harbor-theme
+  - title: omarchy-harbordark-theme
+    description: Dark version of Harbor theme with deep tones and cool accents.
+    url: https://github.com/HANCORE-linux/omarchy-harbordark-theme
+  - title: omarchy-hook-theme-set-ex
+    description: Modular interpretation of the Omarchy theme-set hook.
+    url: https://github.com/imbypass/omarchy-hook-theme-set-ex
+  - title: omarchy-inkypinky-theme
+    description: Bold meets blush in a swirl of creative elegance.
+    url: https://github.com/HANCORE-linux/omarchy-inkypinky-theme
+  - title: omarchy-kimiko-theme
+    description: Elegant theme with Japanese-inspired aesthetics.
+    url: https://github.com/krymzonn/omarchy-kimiko-theme
+  - title: omarchy-mars-theme
+    description: Mars-inspired red theme.
+    url: https://github.com/steve-lohmeyer/omarchy-mars-theme
+  - title: omarchy-matte-black
+    description: Sleek matte black theme for minimalists.
+    url: https://github.com/tahayvr/omarchy-matte-black
+  - title: omarchy-mechanoonna-theme
+    description: Mecha no Onna (メカの女) the "Metal Woman" theme.
+    url: https://github.com/HANCORE-linux/omarchy-mechanoonna-theme
+  - title: omarchy-midnight-theme
+    description: Dark midnight theme optimized for OLED displays.
+    url: https://github.com/JaxonWright/omarchy-midnight-theme
+  - title: omarchy-milkmatcha-light-theme
+    description: Light theme with soft matcha green and creamy colors.
+    url: https://github.com/hipsterusername/omarchy-milkmatcha-light-theme
+  - title: omarchy-monochrome-theme
+    description: Clean monochrome design.
+    url: https://github.com/Swarnim114/omarchy-monochrome-theme
+  - title: omarchy-monokai-theme
+    description: High-contrast Monokai Pro inspired variant.
+    url: https://github.com/bjarneo/omarchy-monokai-theme
+  - title: omarchy-moodpeak-theme
+    description: Mood-lifting theme designed to pull you back to peak focus.
+    url: https://github.com/HANCORE-linux/omarchy-moodpeak-theme
+  - title: omarchy-nagai-twilight-theme
+    description: Twilight-inspired theme with elegant color transitions.
+    url: https://github.com/somerocketeer/omarchy-nagai-twilight-theme
+  - title: omarchy-nes-theme
+    description: Retro NES theme with nostalgic gaming aesthetics.
+    url: https://github.com/bjarneo/omarchy-nes-theme
+  - title: omarchy-one-dark-pro-theme
+    description: One Dark Pro color scheme adaptation.
+    url: https://github.com/sc0ttman/omarchy-one-dark-pro
+  - title: omarchy-osaka-jade-theme
+    description: Elegant jade-colored theme inspired by Osaka aesthetics.
+    url: https://github.com/Justikun/omarchy-osaka-jade-theme
+  - title: omarchy-outpost-theme
+    description: Dark theme with petroleum, bronze, and ivory colors and robot-inspired pixel art wallpapers.
+    url: https://github.com/simoz/omarchy-outpost-theme
+  - title: omarchy-pissarro-theme
+    description: A light Omarchy theme inspired by Camille Pissarro.
+    url: https://github.com/mattbbia/pissarro-omarchy
+  - title: omarchy-pulsar-theme
+    description: Vibrant, cosmic-inspired dark theme for Omarchy that captures the brilliant energy of neutron stars.
+    url: https://github.com/bjarneo/omarchy-pulsar-theme
+  - title: omarchy-purplewave-theme
+    description: Purple wave-inspired theme with elegant purple tones.
+    url: https://github.com/dotsilva/omarchy-purplewave-theme
+  - title: omarchy-retro-fallout-theme
+    description: Post-apocalyptic theme with Vault-inspired colors and Fallout-themed styling.
+    url: https://github.com/zdravkodanailov7/omarchy-retro-fallout-theme
+  - title: omarchy-retropc-theme
+    description: Nostalgic retro PC theme with vintage computing aesthetics.
+    url: https://github.com/rondilley/omarchy-retropc-theme
+  - title: omarchy-rose-pine
+    description: Rose Pine theme for Omarchy.
+    url: https://github.com/guilhermetk/omarchy-rose-pine
+  - title: omarchy-rose-pine-dark
+    description: Rose Pine inspired dark theme.
+    url: https://github.com/guilhermetk/omarchy-rose-pine-dark
+  - title: omarchy-sakura-theme
+    description: Elegant, high-contrast theme inspired by the delicate beauty of cherry blossoms.
+    url: https://github.com/bjarneo/omarchy-sakura-theme
+  - title: omarchy-sapphire-theme
+    description: Vivid blue theme with rich accents.
+    url: https://github.com/HANCORE-linux/omarchy-sapphire-theme
+  - title: omarchy-serenity-theme
+    description: Serenity theme with calm and peaceful color scheme.
+    url: https://github.com/bjarneo/omarchy-serenity-theme
+  - title: omarchy-shadesofjade-theme
+    description: Serene green-toned theme.
+    url: https://github.com/HANCORE-linux/omarchy-shadesofjade-theme
+  - title: omarchy-snow-theme
+    description: Snow theme with clean winter-inspired aesthetics.
+    url: https://github.com/bjarneo/omarchy-snow-theme
+  - title: omarchy-solarized-light-theme
+    description: Light version of Solarized color scheme.
+    url: https://github.com/dfrico/omarchy-solarized-light-theme
+  - title: omarchy-solarized-osaka-theme
+    description: Solarized theme with Osaka-inspired modifications.
+    url: https://github.com/motorsss/omarchy-solarizedosaka-theme
+  - title: omarchy-solarized-theme
+    description: Classic Solarized color scheme adaptation.
+    url: https://github.com/Gazler/omarchy-solarized-theme
+  - title: omarchy-space-monkey-theme
+    description: Space-inspired theme with cosmic elements.
+    url: https://github.com/TyRichards/omarchy-space-monkey-theme
+  - title: omarchy-spectra-theme
+    description: Blur and transparency theme that adapts to any wallpaper.
+    url: https://github.com/abhijeet-swami/omarchy-spectra-theme
+  - title: omarchy-sunset-drive-theme
+    description: Sunset-inspired theme with warm gradients.
+    url: https://github.com/tahayvr/omarchy-sunset-drive-theme
+  - title: omarchy-thegreek-theme
+    description: Sleek, strategic spy theme blending classic espionage with modern intrigue.
+    url: https://github.com/HANCORE-linux/omarchy-thegreek-theme
+  - title: omarchy-tycho
+    description: Minimalist pastel theme inspired by musician Tycho's aesthetics.
+    url: https://github.com/leonardobetti/omarchy-tycho
+  - title: omarchy-velvetnight-theme
+    description: Dark, night-inspired theme with soft contrasts and subtle glimmers.
+    url: https://github.com/HANCORE-linux/omarchy-velvetnight-theme
+  - title: omarchy-venice-from-above
+    description: A light Omarchy theme inspired by the 15th century bird's eye view mapping of Venice.
+    url: https://github.com/mattbbia/venice-from-above-omarchy
+  - title: omarchy-vesper-theme
+    description: Dark theme with warm vesper-orange highlights.
+    url: https://github.com/thmoee/omarchy-vesper-theme
+  - title: omarchy-vhs80-theme
+    description: Retro VHS-inspired theme with 80s aesthetics and neon colors.
+    url: https://github.com/tahayvr/omarchy-vhs80-theme
+  - title: omarchy-void-theme
+    description: Low-contrast purple theme with soft accents for a calm UI.
+    url: https://github.com/vyrx-dev/omarchy-void-theme
+  - title: omarchy-waveform-dark-theme
+    description: Dark theme with waveform-inspired design patterns.
+    url: https://github.com/hipsterusername/omarchy-waveform-dark-theme
+  - title: omarchy-whitegold-theme
+    description: Light and elegance intertwined with gold accents.
+    url: https://github.com/HANCORE-linux/omarchy-whitegold-theme
+  - title: pink-blood-omarchy-theme
+    description: Bold pink-themed design.
+    url: https://github.com/ITSZXY/pink-blood-omarchy-theme
+- title: Archived
+  description: Repositories archived by their authors. Kept here for reference; the links still resolve.
+  links:
+  - title: Neovim-theme-switcher
+    description: Lightweight theme switcher for Neovim compatible with Omarchy.
+    url: https://github.com/HectorBjernersjo/Neovim-theme-switcher
+  - title: Notification Center
+    description: Native notification center with history, search, and Do Not Disturb.
+    url: https://github.com/Shavanced/omarchy-notification-center-plugin
+  - title: omarchy-chromium
+    description: Chromium browser integration and optimizations for Omarchy.
+    url: https://github.com/omacom-io/omarchy-chromium
+  - title: omarchy-configurator
+    description: Configuration management tool for Omarchy.
+    url: https://github.com/omacom-io/omarchy-configurator
+  - title: omarchy-installer
+    description: Enhanced installation utilities and scripts for Omarchy setup.
+    url: https://github.com/omacom-io/omarchy-installer
+  - title: omarchy-synthwave84-theme
+    description: Synthwave 84 inspired theme with retro aesthetics.
+    url: https://github.com/omacom-io/omarchy-synthwave84-theme
+  - title: omarchy-wasteland-theme
+    description: Post-apocalyptic wasteland-inspired color scheme.
+    url: https://github.com/perfektnacht/omarchy-wasteland-theme
+  - title: pixincreate/configs
+    description: Cross-platform dotfiles and setup scripts with Omarchy/Omaforge profiles.
+    url: https://github.com/pixincreate/configs

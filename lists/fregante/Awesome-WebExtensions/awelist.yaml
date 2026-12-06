@@ -1,0 +1,155 @@
+- title: Getting started
+  links:
+  - title: Chrome Extensions documentation
+    description: Documentation for the original Chrome extension model.
+    url: https://developer.chrome.com/docs/extensions/reference
+  - title: Mozilla's WebExtensions documentation
+    description: MDN wiki for the WebExtensions API.
+    url: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions
+  - title: Browser support for WebExtensions
+    description: Compatibility table for Chrome, Edge, Firefox, and Opera.
+    url: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Browser_support_for_JavaScript_APIs
+  - title: Safari Extensions documentation
+    description: Developer documentation on building Safari extensions. Technically not WebExtensions, the API is completely different.
+    url: https://developer.apple.com/safari/extensions/
+  - title: Opera API support
+    description: Detailed WebExtensions support for Opera.
+    url: https://dev.opera.com/extensions/apis/
+  - title: Browser Extension Standard
+    description: Standard for the API, supported by Mozilla, Opera and Microsoft.
+    url: https://browserext.github.io/browserext/
+- title: Community
+  links:
+  - title: Google Groups
+    description: Discussions.
+    url: "https://groups.google.com/a/chromium.org/forum/#!forum/chromium-extensions"
+  - title: Mozilla Discourse
+    description: Discussions.
+    url: https://discourse.mozilla.org/c/add-ons
+  - title: "`#addons:mozilla.org`"
+    description: Matrix channel by Mozilla.
+    url: "https://matrix.to/#/#addons:mozilla.org"
+  - title: "`google-chrome-extension` tag on Stack Overflow"
+    description: Relevant questions.
+    url: https://stackoverflow.com/questions/tagged/google-chrome-extension
+  - title: "`firefox-addon-webextensions` tag on Stack Overflow"
+    description: Relevant questions.
+    url: https://stackoverflow.com/questions/tagged/firefox-addon-webextensions
+  - title: "`microsoft-edge-extension` tag on Stack Overflow"
+    description: Relevant questions.
+    url: https://stackoverflow.com/questions/tagged/microsoft-edge-extension
+- title: Libraries and Frameworks
+  description: Code meant become part of the extension.
+  links:
+  - title: webext-options-sync
+    description: Helps you manage and autosave your extension's options.
+    url: https://github.com/fregante/webext-options-sync
+  - title: webext-storage-cache
+    description: Map-like promised cache storage with expiration.
+    url: https://github.com/fregante/webext-storage-cache
+  - title: webext-dynamic-content-scripts
+    description: Automatically inject your `content_scripts` on custom domains.
+    url: https://github.com/fregante/webext-dynamic-content-scripts
+  - title: mozilla/webextension-polyfill
+    description: Polyfill to support the standardized promise based API in the `browser` namespace.
+    url: https://github.com/mozilla/webextension-polyfill
+  - title: "@types/firefox-webext-browser"
+    description: Supplies TypeScript types for the `browser` namespace.
+    url: https://www.npmjs.com/package/@types/firefox-webext-browser
+  - title: redux-webext
+    description: Uses Redux for managing the state of your WebExtension.
+    url: https://github.com/ivantsov/redux-webext
+  - title: ExtPay
+    description: Take secure payments in extensions without needing to run a server backend.
+    url: https://github.com/Glench/ExtPay
+  - title: inject-react-anywhere
+    description: Inject React components into 3rd party sites with convenient API and styles isolation.
+    url: https://github.com/OlegWock/inject-react-anywhere
+  - title: More…
+    description: ""
+    url: https://github.com/fregante/webext-fun
+- title: Tools
+  description: Apps that help you manage your extensions.
+  links:
+  - title: Chrome Webstore Upload
+    description: Upload the extension to the Chrome Web Store via cli (or on GitHub Actions, automatically).
+    url: https://github.com/fregante/chrome-webstore-upload-cli
+  - title: mozilla/web-ext
+    description: Command line tool to help build, run, and test WebExtensions.
+    url: https://github.com/mozilla/web-ext
+  - title: chromepet
+    description: Get notified when your new version has been published.
+    url: https://github.com/ZenHubIO/chromepet
+  - title: chrome-ext-downloader
+    description: Download any extension on Chrome Web Store to see how they do it.
+    url: https://github.com/jiripospisil/chrome-ext-downloader
+  - title: chrome-store-api
+    description: Chrome Web Store API wrapper.
+    url: https://github.com/acvetkov/chrome-store-api
+  - title: Chrome extension source viewer
+    description: WebExtension to view source code of extensions directly on the store.
+    url: https://github.com/Rob--W/crxviewer
+  - title: "@wext/shipit"
+    description: Tool to automatically publish to Chrome Web Store, Mozilla Addons and Opera Addons.
+    url: https://github.com/LinusU/wext-shipit
+  - title: wext-manifest-loader
+    description: Webpack loader that lets you specify `manifest.json` properties to appear only in specific browsers.
+    url: https://github.com/abhijithvijayan/wext-manifest-loader
+  - title: webextension-manifest-loader
+    description: Webpack loader that loads browser tailored manifest.json. It also imports all importable properties, allowing you to have 'manifest.json' as your only webpack entry point.
+    url: https://github.com/jsmnbom/webextension-manifest-loader
+  - title: webpack-extension-reloader
+    description: A Webpack plugin to automatically reload browser extensions during development.
+    url: https://github.com/rubenspgcavalcante/webpack-extension-reloader
+  - title: webpack-target-webextension
+    description: Adds code-splitting support to WebExtensions build with Webpack.
+    url: https://github.com/awesome-webextension/webpack-target-webextension
+  - title: Extension.js
+    description: Zero-config CLI to develop, build and package extensions for Chrome, Edge, Firefox and Safari.
+    url: https://github.com/extension-js/extension.js
+- title: Testing
+  links:
+  - title: sinon-chrome
+    description: Mocks the Chrome Extensions API for testing.
+    url: https://github.com/acvetkov/sinon-chrome
+  - title: addons-linter
+    description: Validate an extension against Mozilla's guidelines.
+    url: https://github.com/mozilla/addons-linter
+  - title: webextensions-jsdom
+    description: Load popup, sidebar and background with JSDOM based on the manifest.json.
+    url: https://github.com/stoically/webextensions-jsdom
+  - title: webextensions-api-fake
+    description: In-memory WebExtensions API Fake Implementation (includes TypeScript types).
+    url: https://github.com/stoically/webextensions-api-fake
+  - title: webextensions-api-mock
+    description: WebExtensions API as sinon stubs (includes TypeScript types).
+    url: https://github.com/stoically/webextensions-api-mock
+  - title: webextensions-schema
+    description: Programmatically consume the WebExtensions Schema JSON files.
+    url: https://github.com/stoically/webextensions-schema
+- title: Boilerplates
+  links:
+  - title: browser-extension-template
+    description: Barebones boilerplate with parcel, options handler and auto-publishing.
+    url: https://github.com/fregante/browser-extension-template
+  - title: create-webextension
+    description: Yarn WebExtension generator.
+    url: https://github.com/rpl/create-webextension
+  - title: generator-web-extension
+    description: WebExtension generator that creates everything you need to get started with cross-browser web-extension development.
+    url: https://github.com/webextension-toolbox/generator-web-extension
+  - title: WXT
+    description: Next-gen framework for developing web extensions.
+    url: https://github.com/wxt-dev/wxt
+- title: Sample Extensions
+  description: These are simple and modern WebExtensions repositories that could help you figure out where pieces go, including automatic deployment via GitHub Actions.
+  links:
+  - title: npmhub
+    description: ""
+    url: https://github.com/npmhub/npmhub
+  - title: Hide Files on GitHub
+    description: ""
+    url: https://github.com/sindresorhus/hide-files-on-github
+  - title: mdn/webextension-examples
+    description: Various example extensions curated for the MDN documentation.
+    url: https://github.com/mdn/webextensions-examples

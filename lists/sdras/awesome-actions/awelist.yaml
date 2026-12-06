@@ -1,0 +1,1292 @@
+- title: Official Resources
+  links:
+  - title: Official Site
+    description: ""
+    url: https://github.com/features/actions
+  - title: Official Documentation
+    description: ""
+    url: https://help.github.com/en/actions
+  - title: Official Actions organization
+    description: ""
+    url: https://github.com/actions
+  - title: actions/virtual-environments
+    description: GitHub Actions virtual environments.
+    url: https://github.com/actions/virtual-environments
+  - title: actions/runner
+    description: The Runner for GitHub Actions.
+    url: https://github.com/actions/runner
+  - title: GitHub Blog Announcement
+    description: ""
+    url: https://github.blog/2018-10-17-action-demos/
+  subcategories:
+  - title: Workflow Examples
+    links:
+    - title: actions/starter-workflows
+      description: Starter workflow management.
+      url: https://github.com/actions/starter-workflows
+    - title: actions/example-services
+      description: Example workflows using service containers.
+      url: https://github.com/actions/example-services
+  - title: Official Actions
+    subcategories:
+    - title: Workflow Tool Actions
+      description: Tool actions for your workflow.
+      links:
+      - title: actions/checkout
+        description: Setup your repository on your workflow.
+        url: https://github.com/actions/checkout
+      - title: actions/upload-artifact
+        description: Upload artifacts from your workflow.
+        url: https://github.com/actions/upload-artifact
+      - title: actions/download-artifact
+        description: Download artifacts from your build.
+        url: https://github.com/actions/download-artifact
+      - title: actions/cache
+        description: Cache dependencies and build outputs in GitHub Actions.
+        url: https://github.com/actions/cache
+      - title: actions/github-script
+        description: Write a script for GitHub API and the workflow contexts.
+        url: https://github.com/actions/github-script
+    - title: Actions for GitHub Automation
+      description: Automate management for issues, pull requests, and releases.
+      links:
+      - title: actions/create-release
+        description: An Action to create releases via the GitHub Release API.
+        url: https://github.com/actions/create-release
+      - title: actions/upload-release-asset
+        description: An Action to upload a release asset via the GitHub Release API.
+        url: https://github.com/actions/upload-release-asset
+      - title: actions/first-interaction
+        description: An action for filtering pull requests and issues from first-time contributors.
+        url: https://github.com/actions/first-interaction
+      - title: actions/stale
+        description: Marks issues and pull requests that have not had recent interaction.
+        url: https://github.com/actions/stale
+      - title: actions/labeler
+        description: An action for automatically labelling pull requests.
+        url: https://github.com/actions/labeler
+      - title: actions/delete-package-versions
+        description: Delete versions of a package from GitHub Packages.
+        url: https://github.com/actions/delete-package-versions
+    - title: Setup Actions
+      description: Set up your GitHub Actions workflow with a specific version of your programming languages.
+      links:
+      - title: "actions/setup-node: Node.js"
+        description: ""
+        url: https://github.com/actions/setup-node
+      - title: "actions/setup-python: Python"
+        description: ""
+        url: https://github.com/actions/setup-python
+      - title: "actions/setup-go: Go"
+        description: ""
+        url: https://github.com/actions/setup-go
+      - title: "actions/setup-dotnet: .NET core sdk"
+        description: ""
+        url: https://github.com/actions/setup-dotnet
+      - title: "actions/setup-haskell: Haskell (GHC and Cabal)"
+        description: ""
+        url: https://github.com/actions/setup-haskell
+      - title: "actions/setup-java: Java"
+        description: ""
+        url: https://github.com/actions/setup-java
+      - title: "actions/setup-ruby: Ruby"
+        description: ""
+        url: https://github.com/actions/setup-ruby
+      - title: "actions/setup-elixir: Elixir"
+        description: ""
+        url: https://github.com/actions/setup-elixir
+      - title: "actions/setup-julia: Julia"
+        description: ""
+        url: https://github.com/julia-actions/setup-julia
+  - title: Create your Actions
+    subcategories:
+    - title: JavaScript and TypeScript Actions
+      links:
+      - title: actions/toolkit
+        description: The GitHub ToolKit for developing GitHub Actions.
+        url: https://github.com/actions/toolkit
+      - title: actions/hello-world-javascript-action
+        description: A template to demonstrate how to build a JavaScript action.
+        url: https://github.com/actions/hello-world-javascript-action
+      - title: actions/javascript-action
+        description: Create a JavaScript Action.
+        url: https://github.com/actions/javascript-action
+      - title: actions/typescript-action
+        description: Create a TypeScript Action.
+        url: https://github.com/actions/typescript-action
+      - title: actions/http-client
+        description: A lightweight HTTP client optimized for use with actions, TypeScript with generics and async await.
+        url: https://github.com/actions/http-client
+    - title: Docker Container Actions
+      links:
+      - title: actions/hello-world-docker-action
+        description: A template to demonstrate how to build a Docker action.
+        url: https://github.com/actions/hello-world-docker-action
+      - title: actions/container-toolkit-action
+        description: Template repo for creating container actions using actions/toolkit.
+        url: https://github.com/actions/container-toolkit-action
+- title: Community Resources
+  subcategories:
+  - title: GitHub Tools and Management
+    links:
+    - title: Declaratively setup GitHub Labels
+      description: ""
+      url: https://github.com/lannonbr/issue-label-manager-action
+    - title: Action to sync GitHub labels in the declarative way
+      description: ""
+      url: https://github.com/micnncim/action-label-syncer
+    - title: Add releases to GitHub
+      description: ""
+      url: https://github.com/elgohr/Github-Release-Action
+    - title: Publish a docker image to Dockerhub
+      description: ""
+      url: https://github.com/elgohr/Publish-Docker-Github-Action
+    - title: Create an issue using content from a file
+      description: ""
+      url: https://github.com/peter-evans/create-issue-from-file
+    - title: Publish GitHub Releases with Assets
+      description: ""
+      url: https://github.com/softprops/action-gh-release
+    - title: GitHub Project Automation+
+      description: Automate GitHub Project cards with any webhook event.
+      url: https://github.com/alex-page/github-project-automation-plus
+    - title: Run GitHub Actions Locally with a web interface
+      description: ""
+      url: https://github.com/phishy/wflow
+    - title: Run GitHub Actions Locally in Terminal
+      description: ""
+      url: https://github.com/nektos/act
+    - title: Build and Publish Android debug APK
+      description: ""
+      url: https://github.com/ShaunLWM/action-release-debugapk
+    - title: Generate sequential build numbers for GitHub Actions
+      description: ""
+      url: https://github.com/einaregilsson/build-number
+    - title: Push Git changes to GitHub repository without authentication difficulties
+      description: ""
+      url: https://github.com/ad-m/github-push-action
+    - title: Generate release notes based on your events
+      description: ""
+      url: https://github.com/Decathlon/release-notes-generator-action
+    - title: Create a GitHub wiki page based on the provided markdown file
+      description: ""
+      url: https://github.com/Decathlon/wiki-page-creator-action
+    - title: Label your Pull Requests auto-magically (using committed files)
+      description: ""
+      url: https://github.com/Decathlon/pull-request-labeler-action
+    - title: Add Label to your Pull Requests based on the author team name
+      description: ""
+      url: https://github.com/JulienKode/team-labeler-action
+    - title: Get a list of file changes with PR/Push
+      description: ""
+      url: https://github.com/trilom/file-changes-action
+    - title: Use private actions in any workflow
+      description: ""
+      url: https://github.com/InVisionApp/private-action-loader
+    - title: Label Your Issues Using the Issue's Contents
+      description: ""
+      url: https://github.com/damccorm/tag-ur-it
+    - title: Rollback a GitHub Release
+      description: ""
+      url: https://github.com/author/action-rollback
+    - title: Lock Closed Issues and Pull Requests after a Period of Inactivity
+      description: ""
+      url: https://github.com/dessant/lock-threads
+    - title: Get Commit Difference Count Between Two Branches
+      description: ""
+      url: https://github.com/jessicalostinspace/commit-difference-action
+    - title: Generate Release Notes Based on Git References
+      description: ""
+      url: https://github.com/metcalfc/changelog-generator
+    - title: Enforce Policies on GitHub Repositories and Commits
+      description: ""
+      url: https://github.com/talos-systems/conform
+    - title: Auto Label Issue Based on Issue Description
+      description: ""
+      url: https://github.com/Renato66/auto-label
+    - title: Update Configured GitHub Actions to the Latest Versions
+      description: ""
+      url: https://github.com/fabasoad/ghacu
+    - title: Create Issue Branch
+      description: ""
+      url: https://github.com/robvanderleek/create-issue-branch
+    - title: Remove Old Artifacts
+      description: ""
+      url: https://github.com/c-hive/gha-remove-artifacts
+    - title: Expose Git Commit Data As Environment Variables
+      description: ""
+      url: https://github.com/rlespinasse/git-commit-data-action
+    - title: Sync Defined Files/Binaries to Wiki or External Repositories
+      description: ""
+      url: https://github.com/kai-tub/external-repo-sync-action
+    - title: Create/Update/Delete a GitHub Wiki Page Based on Any File
+      description: ""
+      url: https://github.com/Andrew-Chen-Wang/github-wiki-action
+    - title: Prow GitHub Actions
+      description: Automation of policy enforcement, chat-ops, and automatic PR merging.
+      url: https://github.com/jpmcb/prow-github-actions
+    - title: Check GitHub Status in your Workflow
+      description: ""
+      url: https://github.com/crazy-max/ghaction-github-status
+    - title: Manage Labels on GitHub (create/rename/update/delete) as Code
+      description: ""
+      url: https://github.com/crazy-max/ghaction-github-labeler
+    - title: Continuous Distribution of Funding to your Project Contributors and Dependencies
+      description: ""
+      url: https://github.com/protontypes/libreselery
+    - title: "Herald Rules for GitHub: Add Subscribers, Assignees, Labels, and More to Your PR"
+      description: ""
+      url: https://github.com/gagoar/use-herald-action
+    - title: GitHub Codeowners Validator
+      description: Ensures the correctness of your GitHub CODEOWNERS file. It supports public and private GitHub repositories and also GitHub Enterprise installations.
+      url: https://github.com/mszostok/codeowners-validator
+    - title: Copybara Action
+      description: Move and transform code between repositories (ideal to maintain several repos from one monorepo).
+      url: https://github.com/olivr/copybara-action
+  - title: Collection of Actions
+    links:
+    - title: Use HashiCorp's Terraform
+      description: ""
+      url: https://github.com/hashicorp/setup-terraform
+    - title: GitHub Actions for Yarn 1
+      description: ""
+      url: https://github.com/Borales/actions-yarn
+    - title: GitHub Actions for Yarn 2
+      description: ""
+      url: https://github.com/sergioramos/yarn-actions
+    - title: GitHub Actions for Golang
+      description: ""
+      url: https://github.com/cedrickring/golang-action
+    - title: "GitHub Actions for R and accompanying #rstats package"
+      description: ""
+      url: http://maxheld.de/ghactions/
+    - title: GitHub Actions for WordPress
+      description: ""
+      url: https://github.com/10up/actions-wordpress/
+    - title: GitHub Actions for Composer
+      description: ""
+      url: https://github.com/MilesChou/composer-action
+    - title: GitHub Actions for Flutter
+      description: ""
+      url: https://github.com/subosito/flutter-action
+    - title: GitHub Actions for PHP
+      description: ""
+      url: https://github.com/shivammathur/setup-php
+    - title: GitHub Actions for Rust
+      description: ""
+      url: https://github.com/actions-rs
+    - title: GitHub Actions for Android
+      description: ""
+      url: https://github.com/Malinskiy/action-android
+    - title: GitHub Actions for Logtalk and Prolog
+      description: ""
+      url: https://github.com/logtalk-actions
+    - title: GitHub Actions for Deno
+      description: ""
+      url: https://github.com/denolib/setup-deno
+    - title: GitHub Actions for Unity
+      description: ""
+      url: https://github.com/webbertakken/unity-actions
+    - title: "Octions - GitHub Actions for GitHub REST API"
+      description: ""
+      url: https://github.com/maxkomarychev/octions
+    - title: GitHub Actions for Docker
+      description: ""
+      url: https://github.com/docker/github-actions
+    - title: GitHub Actions for AWS
+      description: ""
+      url: https://github.com/clowdhaus/aws-github-actions
+    - title: Actions Hub
+      description: ""
+      url: https://github.com/actionshub
+  - title: Utility
+    links:
+    - title: Setup `ssh-agent`
+      description: Run `ssh-agent` with additional SSH keys to access private repositories.
+      url: https://github.com/webfactory/ssh-agent
+    - title: GitHub Actions Badges for your README
+      description: ""
+      url: https://github.com/atrox/github-actions-badge
+    - title: GitHub Actions for Python project with poetry
+      description: ""
+      url: https://github.com/abatilo/actions-poetry
+    - title: GitHub Actions for Python project with pyenv
+      description: ""
+      url: https://github.com/gabrielfalcao/pyenv-action
+    - title: GitHub Actions to compile LaTeX documents
+      description: ""
+      url: https://github.com/xu-cheng/latex-action
+    - title: Update Maxmind Databases
+      description: ""
+      url: https://github.com/meetup/maxmind-updater
+    - title: Debug with SSH over tmate
+      description: Debug the Action directly by providing a SSH connection.
+      url: https://github.com/mxschmitt/action-tmate
+    - title: Unlock git-crypt files
+      description: ""
+      url: https://github.com/sliteteam/github-action-git-crypt-unlock
+    - title: Golang CGO cross compiler
+      description: ""
+      url: https://github.com/crazy-max/ghaction-xgo
+    - title: "Run your job on another architecture: arm32, aarch64 and others"
+      description: ""
+      url: https://github.com/uraimo/run-on-arch-action
+    - title: Generate a table of contents
+      description: ""
+      url: https://github.com/technote-space/toc-generator
+    - title: Automatically add Label or Assignee to an Issue
+      description: ""
+      url: https://github.com/Naturalclar/issue-action
+    - title: Action to send LGTM reaction as image or GIF when we say lgtm
+      description: ""
+      url: https://github.com/micnncim/action-lgtm-reaction
+    - title: Generate build numbers across multiple scopes
+      description: ""
+      url: https://github.com/zyborg/gh-action-buildnum
+    - title: Publish GitHub release artifacts
+      description: ""
+      url: https://github.com/skx/github-action-publish-binaries
+    - title: Jekyll Diff Action
+      description: Diffs the built Jekyll site after a change, and comments the result back to GitHub.
+      url: https://github.com/David-Byrne/jekyll-diff-action
+    - title: Branch Protection Bot
+      description: Temporarily disable and re-enable "Include administrators" option in branch protection.
+      url: https://github.com/benjefferies/branch-protection-bot
+    - title: Wait for commit statuses
+      description: Wait until all statuses and checks are successful or any of them has failed and set its status output accordingly.
+      url: https://github.com/WyriHaximus/github-action-wait-for-status
+    - title: Get Latest Tag
+      description: Get the previous tag from git.
+      url: https://github.com/WyriHaximus/github-action-get-previous-tag
+    - title: Create Milestone
+      description: Create a new open milestone given the title and description.
+      url: https://github.com/WyriHaximus/github-action-create-milestone
+    - title: Close Milestone
+      description: Close the given milestone.
+      url: https://github.com/WyriHaximus/github-action-close-milestone
+    - title: Action to enforce branch naming rules
+      description: ""
+      url: https://github.com/deepakputhraya/action-branch-name
+    - title: Expose slug of some GitHub variables
+      description: ""
+      url: https://github.com/marketplace/actions/github-slug
+    - title: awesome-lint as a GitHub Action
+      description: ""
+      url: https://github.com/max/awesome-lint
+    - title: Edit JSON File
+      description: ""
+      url: https://github.com/deef0000dragon1/json-edit-action
+    - title: Build Slate documentation
+      description: ""
+      url: https://github.com/Decathlon/slate-builder-action
+    - title: Read Properties
+      description: Read values from `.properties` files.
+      url: https://github.com/christian-draeger/read-properties
+    - title: Write Properties
+      description: Write values to `.properties` files.
+      url: https://github.com/christian-draeger/write-properties
+    - title: Autotag
+      description: Automatically generate a new tag when the manifest file (i.e. `package.json`) version changes.
+      url: https://github.com/butlerlogic/action-autotag
+    - title: Apply templates with Jinja2
+      description: Use the Jinja2 template engine to generate files from templates.
+      url: https://github.com/cuchi/jinja2-action
+    - title: Has Changes
+      description: Check if there are code changes from previous steps.
+      url: https://github.com/UnicornGlobal/has-changes-action
+    - title: Mind Your Language Action
+      description: Detect offensive comments in issues and pull requests, and warn senders.
+      url: https://github.com/tailaiw/mind-your-language-action
+    - title: YAML/JSON/XML Converter
+      description: Converts YAML/JSON/XML file formats interchangeably.
+      url: https://github.com/fabasoad/yaml-json-xml-converter-action
+    - title: NSFW Detection
+      description: Detect NSFW content in committed files.
+      url: https://github.com/fabasoad/nsfw-detection-action
+    - title: Has Changed Path
+      description: Conditionally run actions based on changed paths.
+      url: https://github.com/MarceloPrado/has-changed-path
+    - title: Linguist
+      description: Checks a repository and produces information about used languages in output.
+      url: https://github.com/fabasoad/linguist-action
+    - title: Twilio Voice Call
+      description: Make Twilio voice call with defined text.
+      url: https://github.com/fabasoad/twilio-voice-call-action/
+    - title: Setup Xcode
+      description: Switch between pre-installed versions of Xcode for macOS images.
+      url: https://github.com/maxim-lobanov/setup-xcode
+    - title: Setup Xamarin
+      description: Switch between pre-installed versions of Xamarin and Mono for macOS images.
+      url: https://github.com/maxim-lobanov/setup-xamarin
+    - title: Memer Action
+      description: A GitHub Action for Programmer Memes xD.
+      url: https://github.com/Bhupesh-V/memer-action
+    - title: Setup Cocoapods
+      description: Setup specific version of Cocoapods.
+      url: https://github.com/maxim-lobanov/setup-cocoapods
+    - title: Public IP
+      description: Queries GitHub actions runner's public IP address.
+      url: https://github.com/haythem/public-ip
+    - title: GitHub Actions for Lazarus/FPC
+      description: ""
+      url: https://github.com/gcarreno/setup-lazarus
+    - title: Twilio Fax
+      description: Sends a document by fax using your Twilio account.
+      url: https://github.com/fabasoad/twilio-fax-action/
+    - title: Setup Kubernetes tools
+      description: Install Kubernetes tools (kubectl, kustomize, helm, kubeval, conftest, and yq) on the runner.
+      url: https://github.com/yokawasa/action-setup-kube-tools
+    - title: Setup Elastic Cloud Control Tool
+      description: Install a specific version of ecctl on the runner.
+      url: https://github.com/yokawasa/action-setup-ecctl
+    - title: PowerShell Script
+      description: Run PowerShell scripts with workflow contexts (e.g. `$github.token`) and cmdlets, return value => action output.
+      url: https://github.com/Amadevus/pwsh-script
+    - title: Upload and Scan Files with VirusTotal
+      description: ""
+      url: https://github.com/crazy-max/ghaction-virustotal
+    - title: Import a GPG Key
+      description: ""
+      url: https://github.com/crazy-max/ghaction-import-gpg
+    - title: Compress with UPX
+      description: The Ultimate Packer for eXecutables.
+      url: https://github.com/crazy-max/ghaction-upx
+    - title: Pull the New Go Module Version Into the Proxy Cache
+      description: Ensures the latest version of your Go module is in the proxy cache. Also updates the pkg.go.dev documentation upon release.
+      url: https://github.com/andrewslotin/go-proxy-pull-action
+    - title: Delete Run Artifacts
+      description: Deletes all artifacts at the end of a workflow run.
+      url: https://github.com/marketplace/actions/delete-run-artifacts
+    - title: GitHub Environment Variables Action
+      description: Expose environment variables such as the branch/tag name, repository slug, and ref slug.
+      url: https://github.com/FranzDiebold/github-env-vars-action
+    - title: GitHub Action Locks
+      description: Guarantee atomic execution of your GitHub Action workflows.
+      url: https://github.com/abatilo/github-action-locks/blob/master/README.md
+    - title: Paths Filter
+      description: Conditionally run actions based on files modified by PR, feature branch or pushed commits.
+      url: https://github.com/dorny/paths-filter
+    - title: Minisauras
+      description: Pulls all the JavaScript and CSS files from your base branch, minify them and creates a pull-request with a new branch.
+      url: https://github.com/TeamTigers/minisauras
+    - title: Website to GIF
+      description: Turn any webpage into a GIF to display on your README, docs, etc.
+      url: https://github.com/PabloLec/website-to-gif
+    - title: "Interactive Inputs - Runtime workflow inputs"
+      description: Add dynamic inputs at runtime for your GitHub Actions workflows
+      url: https://github.com/boasiHQ/interactive-inputs
+    subcategories:
+    - title: Environments
+      links:
+      - title: Create an envfile
+        description: ""
+        url: https://github.com/SpicyPizza/create-envfile
+      - title: Export global environment variables for succeeding build steps
+        description: ""
+        url: https://github.com/zweitag/github-actions
+      - title: Programmatically set environment variables for use in subsequent steps
+        description: ""
+        url: https://github.com/allenevans/set-env
+      - title: Install Conda environments for Python
+        description: ""
+        url: https://github.com/goanpeca/setup-miniconda
+      - title: Setup NativeScript
+        description: ""
+        url: https://github.com/hrueger/setup-nativescript
+      - title: Create a JSON Environment File
+        description: ""
+        url: https://github.com/schdck/create-env-json
+    - title: Dependencies
+      links:
+      - title: Install NPM Dependencies with Caching
+        description: ""
+        url: https://github.com/bahmutov/npm-install
+      - title: Highlight New NPM Dependencies
+        description: Comments on pull requests newly added NPM dependencies information.
+        url: https://github.com/hiwelo/new-dependencies-action
+      - title: Cache NPM Dependencies
+        description: ""
+        url: https://github.com/c-hive/gha-npm-cache
+      - title: Cache Yarn Dependencies
+        description: ""
+        url: https://github.com/c-hive/gha-yarn-cache
+    - title: Semantic Versioning
+      links:
+      - title: Next SemVers
+        description: Output the next version for major, minor, and patch version based on the given semver version.
+        url: https://github.com/WyriHaximus/github-action-next-semvers
+      - title: Get latest SemVer and branch name given a search string
+        description: ""
+        url: https://github.com/jessicalostinspace/github-action-get-regex-branch
+      - title: Cut Release Branch
+        description: Cuts a release branch given a branch prefix and optional semantic version.
+        url: https://github.com/jessicalostinspace/cut-release-action
+      - title: Increment Semantic Version
+        description: Bump a given semantic version (SemVer), depending on given release type.
+        url: https://github.com/christian-draeger/increment-semantic-version
+  - title: Static Analysis
+    links:
+    - title: PHPStan Static code analyzer Action
+      description: ""
+      url: https://github.com/OskarStark/phpstan-ga
+    - title: GraphQL Inspector Action
+      description: ""
+      url: https://github.com/kamilkisiela/graphql-inspector
+    - title: PowerShell static analysis with PSScriptAnalyzer
+      description: ""
+      url: https://github.com/devblackops/github-action-psscriptanalyzer
+    - title: Run tfsec, with reviewdog output on the PR
+      description: ""
+      url: https://github.com/reviewdog/action-tfsec
+    subcategories:
+    - title: Testing
+      links:
+      - title: Run Tests through Puppeteer, the Headless Chrome Node API
+        description: ""
+        url: https://github.com/ianwalter/puppeteer
+      - title: "xUnit Slack Reporter: Sends summary of tests from xUnit reports to a Slack channel"
+        description: ""
+        url: https://github.com/ivanklee86/xunit-slack-reporter
+      - title: Run codeception tests
+        description: ""
+        url: https://github.com/joelwmale/codeception-action
+      - title: Run TestCafe tests
+        description: ""
+        url: https://github.com/DevExpress/testcafe-action
+      - title: Run Unity tests
+        description: ""
+        url: https://github.com/webbertakken/unity-test-runner
+      - title: Run Cypress E2E tests
+        description: ""
+        url: https://github.com/cypress-io/github-action
+      - title: Test Ansible roles with Molecule
+        description: ""
+        url: https://github.com/robertdebock/molecule-action
+      - title: Run performance testing with artillery.io
+        description: ""
+        url: https://github.com/kenju/github-actions-artillery
+      - title: Detect Flaky Tests with BuildPulse
+        description: ""
+        url: https://github.com/Workshop64/buildpulse-action
+      - title: Display Inline Code Annotations for Jest Tests
+        description: ""
+        url: https://github.com/IgnusG/jest-report-action
+      - title: Run Julia tests
+        description: ""
+        url: https://github.com/julia-actions/julia-runtest
+    - title: Linting
+      links:
+      - title: PHP Coding Standards Fixer Action
+        description: ""
+        url: https://github.com/OskarStark/php-cs-fixer-ga
+      - title: Runs Hadolint against a Dockerfile within a repository
+        description: ""
+        url: https://github.com/burdzwastaken/hadolint-action
+      - title: Run ESLint, with reviewdog output on the PR
+        description: ""
+        url: https://github.com/reviewdog/action-eslint
+      - title: "JavaScript-based linter for \\*.workflow files"
+        description: ""
+        url: https://github.com/OmarTawfik/github-actions-js
+      - title: Lint terraform files using tflint, with reviewdog output on the PR
+        description: ""
+        url: https://github.com/reviewdog/action-tflint
+      - title: "autopep8: Automatically formats Python code to conform to the PEP 8 style guide"
+        description: ""
+        url: https://github.com/peter-evans/autopep8
+      - title: Run `ergebnis/composer-normalize` to ensure your PHP project has a normalized `composer.json`
+        description: ""
+        url: https://github.com/ergebnis/composer-normalize-action
+      - title: Run `stolt/lean-package-validator` to ensure your package has only the required `runtime` artifacts
+        description: ""
+        url: https://github.com/raphaelstolt/lean-package-validator-action
+      - title: Run Go lint checks on PR event
+        description: ""
+        url: https://github.com/ArangoGutierrez/GoLinty-Action
+      - title: "Node.js - Automatically run the `format` and/or `lint` script used by the package"
+        description: ""
+        url: https://github.com/MarvinJWendt/run-node-formatter
+      - title: "Stylelinter - GitHub Action that runs stylelint"
+        description: ""
+        url: https://github.com/exelban/stylelint
+      - title: Run stylelint, with reviewdog output on the PR
+        description: ""
+        url: https://github.com/reviewdog/action-stylelint
+      - title: "PyCodeStyle Action - A GitHub Action that leaves a comment on your PR with pycodestyle (autopep8) feedback"
+        description: ""
+        url: https://github.com/ankitvgupta/pycodestyle-action
+      - title: "wemake-python-styleguide - The strictest and most opinionated python linter ever, with optional reviewdog output on the PR"
+        description: ""
+        url: https://github.com/wemake-services/wemake-python-styleguide
+      - title: Run TSLint with status checks and file diff annotations
+        description: ""
+        url: https://github.com/mooyoul/tslint-actions
+      - title: Lint Pull Request commits with commitlint
+        description: ""
+        url: https://github.com/wagoid/commitlint-github-action
+      - title: Run vint, with reviewdog output on the PR
+        description: ""
+        url: https://github.com/reviewdog/action-vint
+      - title: Run mispell, with reviewdog output on the PR
+        description: ""
+        url: https://github.com/reviewdog/action-misspell
+      - title: Run golangci-lint, with reviewdog output on the PR
+        description: ""
+        url: https://github.com/reviewdog/action-golangci-lint
+      - title: Run shellcheck, with reviewdog output on the PR
+        description: ""
+        url: https://github.com/reviewdog/action-shellcheck
+      - title: Catch insensitive, inconsiderate writing in your markdown docs
+        description: ""
+        url: https://github.com/theashraf/alex-action
+      - title: "Run dotenv-linter - Lints your .env files like a charm, with optional reviewdog output on the PR"
+        description: ""
+        url: https://github.com/wemake-services/dotenv-linter
+      - title: Run dotenv-linter, with reviewdog output on the PR
+        description: ""
+        url: https://github.com/mgrachev/action-dotenv-linter
+      - title: Show and auto-fix linting errors for many programming languages
+        description: ""
+        url: https://github.com/samuelmeuli/lint-action
+      - title: PHP_CodeSniffer With Annotations
+        description: ""
+        url: https://github.com/chekalsky/phpcs-action
+      - title: Linter for markdown (with presets)
+        description: ""
+        url: https://github.com/avto-dev/markdown-lint
+      - title: Stylelint problem matcher to create annotations
+        description: ""
+        url: https://github.com/xt0rted/stylelint-problem-matcher
+      - title: Run sqlcheck on the PR to identifies anti-patterns in SQL queries
+        description: ""
+        url: https://github.com/yokawasa/action-sqlcheck
+      - title: Validate Fastlane Supply Metadata Against the Play Store Guidelines
+        description: ""
+        url: https://github.com/ashutoshgngwr/validate-fastlane-supply-metadata
+      - title: Run Golint to lint your Golang code
+        description: ""
+        url: https://github.com/Jerome1337/golint-action
+    - title: Security
+      links:
+      - title: A vulnerability scanner for your docker images
+        description: ""
+        url: https://github.com/phonito/phonito-scanner-action
+      - title: Automatically approve and merge Dependabot updates
+        description: ""
+        url: https://github.com/ridedott/dependabot-auto-merge-action
+      - title: Run dlint security linter on your Python code
+        description: ""
+        url: https://github.com/xen0l/dlint-check
+      - title: AWS Secrets Manager Actions
+        description: Define AWS Secrets Manager secrets to environment values.
+        url: https://github.com/say8425/aws-secrets-manager-actions
+      - title: Linting your AWS IAM policy documents for correctness and security issues
+        description: ""
+        url: https://github.com/xen0l/iam-lint
+      - title: Secret Spreader
+        description: Not an action per se, but a tool to manage Actions Secrets across a list of repositories.
+        url: https://github.com/webfactory/secret-spreader
+      - title: Secrets Sync Action
+        description: Action syncs secrets across multiple repositories.
+        url: https://github.com/google/secrets-sync-action
+      - title: Snyk Test Action
+        description: ""
+        url: https://github.com/snyk/actions
+      - title: Manage Your GitHub Actions Secrets With A Simple CLI
+        description: ""
+        url: https://github.com/unfor19/githubsecrets
+      - title: SecretHub
+        description: Have a single source of truth for your secrets and load them into GitHub Actions on demand.
+        url: https://github.com/secrethub/actions
+    - title: Code Coverage
+      links:
+      - title: Scan code with SonarCloud
+        description: ""
+        url: https://github.com/sonarsource/sonarcloud-github-action
+      - title: Send your code coverage to codecov.io
+        description: ""
+        url: https://github.com/codecov/codecov-action
+      - title: Publishing code coverage to CodeClimate
+        description: ""
+        url: https://github.com/paambaati/codeclimate-action
+      - title: Update repository go report card
+        description: ""
+        url: https://github.com/creekorful/goreportcard-action
+  - title: Dynamic Analysis
+    links:
+    - title: Run Gofmt to check Golang code formatting
+      description: ""
+      url: https://github.com/Jerome1337/gofmt-action
+    - title: Run Goimports to check Golang imports order
+      description: ""
+      url: https://github.com/Jerome1337/goimports-action
+  - title: Monitoring
+    links:
+    - title: Audit a webpage with Google Chrome's Lighthouse tests
+      description: ""
+      url: https://github.com/jakejarvis/lighthouse-action
+    - title: Runs Lighthouse and posts results to PRs and Slack
+      description: ""
+      url: https://github.com/foo-software/lighthouse-check-action
+    - title: Run Lighthouse in CI using GitHub Actions
+      description: ""
+      url: https://github.com/treosh/lighthouse-ci-action
+    - title: Continuous Benchmarking and Benchmark Visualization for Go
+      description: ""
+      url: https://github.com/bobheadxi/gobenchdata
+    - title: Size Limit Action
+      description: Comments cost comparison of your JS in PRs and rejects them if limit is exceeded.
+      url: https://github.com/andresz1/size-limit-action
+    - title: Check bundlephobia
+      description: Comments new and modified package size according to bundlephobia.io website and rejects PR on threshold surpassed.
+      url: https://github.com/carlesnunez/check-my-bundlephobia
+  - title: Pull Requests
+    links:
+    - title: Set PR Reviewers Based on Assignees
+      description: ""
+      url: https://github.com/pullreminders/assignee-to-reviewer-action
+    - title: Open or Update PR on Branch Push (with Branch Selection)
+      description: ""
+      url: https://github.com/vsoch/pull-request-action
+    - title: Automatically Rebase a PR
+      description: ""
+      url: https://github.com/cirrus-actions/rebase
+    - title: Label PR once it has a Specified Number of Approvals
+      description: ""
+      url: https://github.com/pullreminders/label-when-approved-action
+    - title: Add Labels to a PR based on Matched File Patterns
+      description: ""
+      url: https://github.com/banyan/auto-label
+    - title: Auto-Approve PRs
+      description: ""
+      url: https://github.com/hmarr/auto-approve-action
+    - title: Automatically add Reviewers to PR based on the Configuration File
+      description: ""
+      url: https://github.com/kentaro-m/auto-assign-action
+    - title: Add Labels to a PR based on Branch Name Patterns
+      description: ""
+      url: https://github.com/TimonVS/pr-labeler-action
+    - title: Add Labels to a PR based on Total Size of the Diff
+      description: ""
+      url: https://github.com/pascalgn/size-label-action
+    - title: Automatically merge PRs That Are Ready
+      description: ""
+      url: https://github.com/pascalgn/automerge-action
+    - title: Verify That PRs Contain a Ticket Reference
+      description: ""
+      url: https://github.com/vijaykramesh/pr-lint-action
+    - title: Create a PR for Changes to your Repository in the Actions Workspace
+      description: ""
+      url: https://github.com/peter-evans/create-pull-request
+    - title: Lint a PR
+      description: ""
+      url: https://github.com/seferov/pr-lint-action
+    - title: ChatOps for PRs
+      description: ""
+      url: https://github.com/machine-learning-apps/actions-chatops
+    - title: Prefix Title and Body of a PR Based on Text Extracted from Branch Name
+      description: ""
+      url: https://github.com/tzkhan/pr-update-action
+    - title: Block Autosquash Commits
+      description: ""
+      url: https://github.com/xt0rted/block-autosquash-commits-action
+    - title: Automatically Bump and Tag on Merge
+      description: ""
+      url: https://github.com/anothrNick/github-tag-action
+    - title: Automatically Update PRs with Outdated Checks and Squash and Merge the Ones Matching All Branch Protections
+      description: ""
+      url: https://github.com/tibdex/autosquash
+    - title: "Merge Pal - Automatically Update and Merge PRs"
+      description: ""
+      url: https://github.com/maxkomarychev/merge-pal-action
+    - title: Enforce naming convention on pull request title
+      description: ""
+      url: https://github.com/deepakputhraya/action-pr-title
+    - title: Pull Request Stuck Notifier
+      description: ""
+      url: https://github.com/jrylan/github-action-stuck-pr-notifier
+    - title: Lint pull request name with commitlint (Awesome if you squash merge !)
+      description: ""
+      url: https://github.com/JulienKode/pull-request-name-linter-action
+    - title: Block PR merges when Checks for target branches are failing
+      description: ""
+      url: https://github.com/cirrus-actions/branch-guard
+    - title: Get generated static site screenshots updated by Pull Request
+      description: ""
+      url: https://github.com/ssowonny/diff-pages-action
+    - title: Add Labels Depending if the Pull Request Still in Progress
+      description: ""
+      url: https://github.com/AlbertHernandez/working-label-action
+    - title: Ticket Check Action
+      description: Automatically add a ticket or issue number to the start of all Pull Request titles.
+      url: https://github.com/neofinancial/ticket-check-action
+    - title: Pull Request Lint With Regex
+      description: ""
+      url: https://github.com/MorrisonCole/pr-lint-action
+    - title: Pull Request Landmines
+      description: ""
+      url: https://github.com/tylermurry/github-pr-landmine
+    - title: Annotate a GitHub Pull Request Based on a Checkstyle XML-Report
+      description: ""
+      url: https://github.com/staabm/annotate-pull-request-from-checkstyle
+    - title: Pull Request Stats
+      description: Print relevant stats about reviewers.
+      url: https://github.com/flowwer-dev/pull-request-stats
+    - title: Pull Request Description Enforcer
+      description: Enforces description on pull requests.
+      url: https://github.com/derkinderfietsen/pr-description-enforcer
+  - title: GitHub Pages
+    links:
+    - title: Deploy a Zola site to GitHub Pages
+      description: ""
+      url: https://github.com/shalzz/zola-deploy-action
+    - title: Build Hugo static content site and publish it to gh-pages branch
+      description: ""
+      url: https://github.com/khanhicetea/gh-actions-hugo-deploy-gh-pages
+    - title: Build a Jekyll site—with Custom Jekyll Plugins & Build Scripts—and deploy it back to the Gh-Pages Branch
+      description: ""
+      url: https://github.com/BryanSchuetz/jekyll-deploy-gh-pages
+    - title: Google Dataset Search Metadata
+      description: And other schema.org extractors to make datasets discoverable from GitHub pages.
+      url: https://www.github.com/openschemas/extractors/
+    - title: GitHub Actions for deploying to GitHub Pages with Static Site Generators
+      description: ""
+      url: https://github.com/peaceiris/actions-gh-pages
+    - title: GitHub Action for Hexo
+      description: ""
+      url: https://github.com/heowc/action-hexo
+    - title: Deploy Google Analytics stats to GitHub Pages
+      description: ""
+      url: https://github.com/cristianpb/analytics-google
+    - title: A Jupyter Notebook Blogging Platform Powered by GitHub Actions, Pages and Jekyll
+      description: ""
+      url: https://github.com/fastai/fastpages
+    - title: Deploy A Static Site to GitHub Pages
+      description: Deploy to custom directory and ignore folder/file.
+      url: https://github.com/appleboy/gh-pages-action
+    - title: Deploy to GitHub Pages with Advanced Settings
+      description: ""
+      url: https://github.com/crazy-max/ghaction-github-pages
+  - title: Notifications and Messages
+    links:
+    - title: Send a Discord notification
+      description: ""
+      url: https://github.com/Ilshidur/action-discord
+    - title: Post a Slack message as a bot
+      description: ""
+      url: https://github.com/pullreminders/slack-action
+    - title: Send an SMS from GitHub Actions using Nexmo
+      description: ""
+      url: https://github.com/nexmo-community/nexmo-sms-action
+    - title: Send an SMS from GitHub Actions using Clockworksms
+      description: ""
+      url: https://github.com/bharathvaj1995/clockwork-sms-action
+    - title: Send a Telegram Message
+      description: ""
+      url: https://github.com/appleboy/telegram-action
+    - title: Send a File or Text Message to Discord (custom define color, username or avatar)
+      description: ""
+      url: https://github.com/appleboy/discord-action
+    - title: Collaborate on tweets using pull requests
+      description: ""
+      url: https://github.com/gr2m/twitter-together
+    - title: Send a Push Notification via Push by Techulus
+      description: ""
+      url: https://github.com/techulus/push-github-action
+    - title: Send email with SendGrid
+      description: ""
+      url: https://github.com/peter-evans/sendgrid-action
+    - title: Send a Push Notification via Join
+      description: ""
+      url: https://github.com/ShaunLWM/action-join
+    - title: New package version checker for npm
+      description: ""
+      url: https://github.com/MeilCli/npm-update-check-action
+    - title: New package version checker for NuGet
+      description: ""
+      url: https://github.com/MeilCli/nuget-update-check-action
+    - title: New package version checker for Gradle
+      description: ""
+      url: https://github.com/MeilCli/gradle-update-check-action
+    - title: Send a Push Notification via Pushbullet
+      description: ""
+      url: https://github.com/ShaunLWM/action-pushbullet
+    - title: Create an Outlook Calendar Event using Microsoft Graph
+      description: ""
+      url: https://github.com/anoopt/ms-graph-create-event
+    - title: Watch for GitHub Wiki page changes and post to Slack
+      description: ""
+      url: https://github.com/benmatselby/gollum-page-watcher-action
+    - title: Send an SMS using MessageBird
+      description: ""
+      url: https://github.com/nikitasavinov/messagebird-sms-action
+    - title: Reply to Stale Bots
+      description: ""
+      url: https://github.com/c-hive/fresh-bot
+    - title: Send an Embed Message to Discord
+      description: ""
+      url: https://github.com/sarisia/actions-status-discord
+    - title: Keep Your PRs in Sync With Teamwork Tasks
+      description: ""
+      url: https://github.com/Teamwork/github-sync
+    - title: Send Microsoft Teams Notification
+      description: ""
+      url: https://github.com/opsless/ms-teams-github-actions
+  - title: Deployment
+    links:
+    - title: Deploy to Netlify
+      description: ""
+      url: https://github.com/netlify/actions
+    - title: Deploy a Probot App using Actions
+      description: ""
+      url: "https://probot.github.io/docs/deployment/#github-actions"
+    - title: Deploy a playlist to Spotify
+      description: ""
+      url: https://github.com/swinton/SpotHub
+    - title: Deploy VS Code extensions with vsce
+      description: ""
+      url: https://github.com/lannonbr/vsce-action
+    - title: Purge Cloudflare cache after updating a website
+      description: ""
+      url: https://github.com/jakejarvis/cloudflare-purge-action
+    - title: Deploy your DNS configuration using DNS Control
+      description: ""
+      url: https://github.com/koenrh/dnscontrol-action
+    - title: Deploy a Theme to Shopify
+      description: ""
+      url: https://github.com/pgrimaud/action-shopify
+    - title: Trigger multiple GitLab CI Pipeline
+      description: ""
+      url: https://github.com/appleboy/gitlab-ci-action
+    - title: Trigger multiple Jenkins Jobs
+      description: ""
+      url: https://github.com/appleboy/jenkins-action
+    - title: GitHub Action for Homebrew Tap
+      description: ""
+      url: https://github.com/izumin5210/action-homebrew-tap
+    - title: Copy files and artifacts via SSH
+      description: ""
+      url: https://github.com/appleboy/scp-action
+    - title: Executing remote ssh commands
+      description: ""
+      url: https://github.com/appleboy/ssh-action
+    - title: Publish a Python distribution package to PyPI
+      description: ""
+      url: https://github.com/pypa/gh-action-pypi-publish
+    - title: Deploy Static Website to Azure Storage
+      description: ""
+      url: https://github.com/feeloor/azure-static-website-deploy
+    - title: Cross platform Chocolatey CLI to build and publish packages
+      description: ""
+      url: https://github.com/crazy-max/ghaction-chocolatey
+    - title: Deploy iOS Pod Library to Cocoapods
+      description: ""
+      url: https://github.com/michaelhenry/deploy-to-cocoapods-github-action
+    - title: GitHub Action for TencentCloud Serverless
+      description: ""
+      url: https://github.com/Juliiii/action-scf
+    - title: Publish npm (pre)releases
+      description: ""
+      url: https://github.com/epeli/npm-release/
+    - title: Deploy a static site to Surge.sh
+      description: ""
+      url: https://github.com/yavisht/deploy-via-surge.sh-github-action-template
+    - title: GitHub Action for GoReleaser, a release automation tool for Go projects
+      description: ""
+      url: https://github.com/goreleaser/goreleaser-action
+    - title: FTP Deploy Action, Deploys a GitHub project to a FTP server using GitHub actions
+      description: ""
+      url: https://github.com/SamKirkland/FTP-Deploy-Action
+    - title: Publish Article to Dev.to
+      description: ""
+      url: https://github.com/tylerauerbeck/publish-to-dev.to-action
+    - title: Action For Semantic Release
+      description: ""
+      url: https://github.com/cycjimmy/semantic-release-action
+    - title: Deploy a Collection to Ansible Galaxy
+      description: ""
+      url: https://github.com/artis3n/ansible_galaxy_collection
+    - title: Publish module to Puppet Forge
+      description: ""
+      url: https://github.com/barnumbirr/action-forge-publish
+    - title: Build and publish Electron apps
+      description: ""
+      url: https://github.com/samuelmeuli/action-electron-builder
+    - title: Publish a Maven package
+      description: ""
+      url: https://github.com/samuelmeuli/action-maven-publish
+    - title: Build and deploy a theme to Ghost CMS
+      description: ""
+      url: https://github.com/TryGhost/action-deploy-theme
+    - title: Deploy an Ansible role to Ansible Galaxy
+      description: ""
+      url: https://github.com/robertdebock/galaxy-action
+    - title: Publish one or more JS modules to a registry
+      description: ""
+      url: https://github.com/author/action-publish
+    - title: Publish a package with 2FA using Slack
+      description: ""
+      url: https://github.com/erezrokah/2fa-with-slack-action
+    - title: Serialize Workflow Runs in Continuous Deployment Pipelines
+      description: ""
+      url: https://github.com/softprops/turnstyle
+    - title: Netlify Deploy GitHub Action for each commit
+      description: ""
+      url: https://github.com/nwtgck/actions-netlify
+    - title: Run Ansible Playbooks
+      description: ""
+      url: https://github.com/arillso/action.playbook
+    - title: Publish a Python Distribution Package to Anaconda Cloud
+      description: ""
+      url: https://github.com/fcakyon/conda-publish-action
+    - title: Deploy VS Code Extension to Visual Studio Marketplace or the Open VSX Registry
+      description: ""
+      url: https://github.com/HaaLeo/publish-vscode-extension
+    - title: Deploy a YouTube Video to Anchor.fm Podcast
+      description: ""
+      url: https://github.com/Schrodinger-Hat/youtube-to-anchorfm
+    - title: Deploy with AWS CodeDeploy
+      description: ""
+      url: https://github.com/webfactory/create-aws-codedeploy-deployment
+    subcategories:
+    - title: Docker
+      links:
+      - title: Update a Docker Hub repository description from README.md
+        description: ""
+        url: https://github.com/peter-evans/dockerhub-description
+      - title: Publish Docker Images to the GitHub Package Registry (GPR)
+        description: ""
+        url: https://github.com/machine-learning-apps/gpr-docker-publish
+      - title: Update a repository's "Full description" on Docker Hub
+        description: ""
+        url: https://github.com/mpepping/github-actions/tree/master/docker-hub-metadata
+      - title: Build and publish docker images to any registry using Kaniko
+        description: ""
+        url: https://github.com/outillage/kaniko-action
+      - title: Monitor and limit your docker image size
+        description: ""
+        url: https://github.com/wemake-services/docker-image-size-limit
+      - title: Publish Docker Images to the Amazon Elastic Container Registry (ECR)
+        description: ""
+        url: https://github.com/appleboy/docker-ecr-action
+      - title: Build And Push Your Docker Images Caching Each Stage To Reduce Build Time
+        description: ""
+        url: https://github.com/whoan/docker-build-with-cache-action
+      - title: Set up Docker Buildx
+        description: ""
+        url: https://github.com/crazy-max/ghaction-docker-buildx
+      - title: Convert Branch or Tag Name Into Docker-Compatible Image Tag
+        description: ""
+        url: https://github.com/ankitvgupta/ref-to-tag-action/
+      - title: Update a Container Repository Description From README.md
+        description: "Supported Registries: Docker Hub, Quay, Harbor."
+        url: https://github.com/marketplace/actions/update-container-description-action
+    - title: Kubernetes
+      links:
+      - title: Deploy to any Cloud or Kubernetes Using Pulumi
+        description: ""
+        url: https://github.com/pulumi/actions
+      - title: Deploy to Kubernetes with kubectl
+        description: ""
+        url: https://github.com/steebchen/kubectl
+      - title: Get Kubeconfig File From Google Kubernetes Engine (GKE)
+        description: ""
+        url: https://github.com/machine-learning-apps/gke-kubeconfig
+      - title: Kustomize Kubernetes Config YAMLs
+        description: ""
+        url: https://github.com/karancode/kustomize-github-action
+      - title: Create a Kubernetes Cluster for Testing Using Krucible
+        description: ""
+        url: https://github.com/Krucible/krucible-github-action
+    - title: AWS
+      links:
+      - title: Sync/upload a directory to an AWS S3 bucket
+        description: ""
+        url: https://github.com/jakejarvis/s3-sync-action
+      - title: Deploy Lambda code to an existing function
+        description: ""
+        url: https://github.com/appleboy/lambda-action
+    - title: Terraform
+      links:
+      - title: Generate terraform documentation
+        description: Uses terraform-docs to generate docs for terraform modules.
+        url: https://github.com/Dirrk/terraform-docs
+      - title: An example of using Terraform to validate and apply GitHub administration
+        description: ""
+        url: https://github.com/asgharlabs/github-terraform/tree/master/.github/workflows
+  - title: External Services
+    links:
+    - title: Use a Jenkinsfile
+      description: ""
+      url: https://github.com/jonico/jenkinsfile-runner-github-actions
+    - title: GitHub Action for Firebase
+      description: ""
+      url: https://github.com/w9jds/firebase-action
+    - title: GitHub Action for Contentful Migration CLI
+      description: ""
+      url: https://github.com/Shy/contentful-action
+    - title: GitHub Actions for Pixela (a-know/pi)
+      description: ""
+      url: https://github.com/peaceiris/actions-pixela
+    - title: GitHub Action for Google Cloud Platform (GCP)
+      description: ""
+      url: https://github.com/exelban/gcloud
+    - title: Upload files to any OpenStack Swift service provider
+      description: ""
+      url: https://github.com/iksaku/openstack-swift-action
+    - title: GitHub Action for sending Stack Overflow posts to Slack
+      description: ""
+      url: https://github.com/logankilpatrick/StackOverflowBot
+    - title: Assume AWS role
+      description: ""
+      url: https://github.com/nordcloud/aws-assume-role/
+    - title: Generate Custom Response using JSONbin
+      description: ""
+      url: https://github.com/fabasoad/jsonbin-action
+  - title: Frontend Tools
+    links:
+    - title: Execute Gradle task
+      description: ""
+      url: https://github.com/MrRamych/gradle-actions
+    - title: JS Build Actions
+      description: Run Grunt or Gulp build tasks and commit file changes.
+      url: https://github.com/elstudio/actions-js-build
+    - title: GitHub Action for Gatsby CLI
+      description: ""
+      url: https://github.com/jzweifel/gatsby-cli-github-action
+    - title: Runs a WebPageTest audit and prints the results as commit comment
+      description: ""
+      url: https://github.com/JCofman/webPagetestAction
+    - title: GitHub Actions for Hugo extended
+      description: ""
+      url: https://github.com/peaceiris/actions-hugo
+    - title: Generate OG Image
+      description: Generate customisable open graph images from Markdown files.
+      url: https://github.com/BoyWithSilverWings/generate-og-image
+    - title: GitHub Actions for mdBook
+      description: ""
+      url: https://github.com/peaceiris/actions-mdbook
+    - title: Setup Mint
+      description: Setup Mint (programming language for writing single page applications).
+      url: https://github.com/fabasoad/setup-mint-action
+    - title: Gatsby AWS S3 Deployment
+      description: Deploy Gatsby to S3 (supports CloudFront).
+      url: https://github.com/jonelantha/gatsby-s3-action
+  - title: Machine Learning Ops
+    links:
+    - title: Submitting Argo Workflows (Cloud Agnostic)
+      description: ""
+      url: https://github.com/machine-learning-apps/actions-argo
+    - title: Submitting Argo Workflows to GKE
+      description: ""
+      url: https://github.com/machine-learning-apps/gke-argo
+    - title: Query Experiment Tracking Results From Weights & Biases
+      description: ""
+      url: https://github.com/machine-learning-apps/wandb-action
+    - title: Run Parameterized Jupyter Notebooks
+      description: ""
+      url: https://github.com/yaananth/run-notebook
+    - title: Compile, Deploy and Run Kubeflow Pipeline
+      description: ""
+      url: https://github.com/NikeNano/kubeflow-github-action
+    - title: Automatically Dockerize A Data-Science Repo As A Jupyter Server
+      description: ""
+      url: https://github.com/jupyterhub/repo2docker-action
+    - title: Azure Machine Learning With GitHub Actions
+      description: ""
+      url: https://github.com/machine-learning-apps/ml-template-azure
+  - title: Build
+    links:
+    - title: run-cmake
+      description: Multi platform action to build C/C++ software with [CMake](https://cmake.org) and [Ninja](https://ninja-build.org/).
+      url: https://github.com/lukka/run-cmake
+    - title: run-vcpkg
+      description: Multi platform action to build and install C/C++ dependencies with [vcpkg](https://github.com/microsoft/vcpkg).
+      url: https://github.com/lukka/run-vcpkg
+    - title: Build Go applications for multiplatform
+      description: ""
+      url: https://github.com/izumin5210/action-go-crossbuild
+    - title: Generate ~/.m2/settings.xml for Maven builds
+      description: ""
+      url: https://github.com/whelk-io/maven-settings-xml-action
+    - title: Run Pascal Script
+      description: ""
+      url: https://github.com/fabasoad/pascal-action
+    - title: Setup Brainfuck
+      description: Setup brainfuck interpreter.
+      url: https://github.com/fabasoad/setup-brainfuck-action
+    - title: Publish Go Binaries to GitHub Release Assets
+      description: ""
+      url: https://github.com/wangyoucao577/go-release-action
+    - title: Setup COBOL
+      description: ""
+      url: https://github.com/fabasoad/setup-cobol-action
+    - title: Check Gradle version
+      description: Keep your Gradle version up to date.
+      url: https://github.com/madhead/check-gradle-version
+  - title: Database
+    links:
+    - title: Setup Cassandra Schema
+      description: Running scripts from the provided folder on top of Cassandra cluster.
+      url: https://github.com/fabasoad/setup-cassandra-action
+  - title: Networking
+    links:
+    - title: Setup ZeroTier
+      description: Connect your runner to a ZeroTier network.
+      url: https://github.com/zerotier/github-action
+  - title: Localization
+    links:
+    - title: Find and automatically fix typos and grammar issues in your code
+      description: ""
+      url: https://github.com/sobolevn/misspell-fixer-action
+    - title: Translation
+      description: Translate text from any language to any language.
+      url: https://github.com/fabasoad/translation-action
+  - title: Fun
+    links:
+    - title: Add equivalent of a like button in your README
+      description: Visualize community approval on some part of your readme (can be used as a poll).
+      url: https://github.com/ariary/Readme-Like-Button
+  - title: Cheat Sheet
+    links:
+    - title: GitHub Actions Branding Cheat Sheet
+      description: ""
+      url: https://haya14busa.github.io/github-action-brandings/
+- title: Tutorials
+  links:
+  - title: Continuous deployment of Next.js app with Up
+    description: ""
+    url: https://medium.com/@romanenko/simple-ci-for-next-js-projects-with-apex-up-github-actions-6f0b1b9a5400
+  - title: Converting Docker-based Actions to JavaScript/TypeScript
+    description: ""
+    url: https://httgp.com/converting-github-actions-from-docker-to-javascript/
+  - title: GitHub Actions CI for Swift/iOS Projects
+    description: ""
+    url: https://medium.com/rosberryapps/github-actions-ci-for-swift-projects-c129baceed1a
+  - title: Working with GitHub Actions
+    description: ""
+    url: https://jeffrafter.com/working-with-github-actions
+  - title: GitHub Actions for Rails Developers
+    description: ""
+    url: https://www.youtube.com/watch?v=gGUXydw22zw
+  - title: GitHub Actions Advent Calendar
+    description: ""
+    url: https://www.edwardthomson.com/blog/github_actions_advent_calendar.html
+  - title: Zero Downtime Laravel Deployments with GitHub Actions
+    description: ""
+    url: https://atymic.dev/blog/github-actions-laravel-ci-cd/
+  - title: Building Custom GitHub Actions Pluralsight Course
+    description: ""
+    url: https://www.pluralsight.com/courses/building-custom-github-actions/
+  - title: Continuously Deploying Django to DigitalOcean with Docker and GitHub Actions
+    description: ""
+    url: https://testdriven.io/blog/deploying-django-to-digitalocean-with-docker-and-github-actions/
+  - title: Deploying Self-Hosted GitHub Actions Runners with Docker
+    description: Deploy self-hosted GitHub Actions runners with Docker and Docker Swarm to DigitalOcean.
+    url: https://testdriven.io/blog/github-actions-docker/
+  - title: Setup Auto-scaled self-hosted GitHub Actions Runners on AWS Spot-instances
+    description: ""
+    url: https://040code.github.io/2020/05/25/scaling-selfhosted-action-runners
+  - title: Getting the Gist of GitHub Actions
+    description: ""
+    url: https://gist.github.com/br3ndonland/f9c753eb27381f97336aa21b8d932be6

@@ -1,0 +1,268 @@
+- title: Resources, Blogs, and Books
+  subcategories:
+  - title: For beginners
+    links:
+    - title: Promise Cookbook
+      description: The why, what, and how. "A brief introduction [...] primarily aimed at frontend developers".
+      url: https://github.com/mattdesl/promise-cookbook
+    - title: Promises for Asynchronous Programming
+      description: Chapter from [Exploring ES6](http://exploringjs.com/)
+      url: http://exploringjs.com/es6/ch_promises.html
+    - title: "You Don't Know JS: Promises"
+      description: "Chapter from [You Don't Know JS: Async & Performance](https://github.com/getify/You-Dont-Know-JS/tree/master/async%20%26%20performance)"
+      url: https://github.com/getify/You-Dont-Know-JS/blob/master/async%20&%20performance/ch3.md
+    - title: "JavaScript Promises: an Introduction"
+      description: Basics of JavaScript's native promise implementation.
+      url: https://developers.google.com/web/fundamentals/getting-started/primers/promises
+    - title: JavaScript with Promises
+      description: from O'Reilly. Short and to-the-point. Uses native and bluebird.
+      url: http://shop.oreilly.com/product/0636920032151.do
+    - title: Promise it won't hurt
+      description: An interactive [nodeschool](https://nodeschool.io/) workshop
+      url: https://github.com/stevekane/promise-it-wont-hurt
+    - title: ES6 Kata Promises
+      description: "Promises Katas : [Basics](http://tddbin.com/#?kata=es6/language/promise/basics)"
+      url: http://es6katas.org/
+    - title: ES6 Promises in Depth
+      description: ""
+      url: https://ponyfoo.com/articles/es6-promises-in-depth
+    - title: An Incremental Tutorial on Promises
+      description: An FAQ styled tutorial for beginners.
+      url: http://www.sohamkamani.com/blog/2016/08/28/incremenal-tutorial-to-promises/
+  - title: Deep Dive
+    links:
+    - title: Promise Fun
+      description: "@sindresorhus's notes, patterns, and solutions to common Promise problems"
+      url: https://github.com/sindresorhus/promise-fun
+    - title: You're Missing the Point of Promises
+      description: Promises are much more than callback aggregation, and that jQuery's implementation (prior to 3.0) isn't enough.
+      url: https://blog.domenic.me/youre-missing-the-point-of-promises/
+    - title: We have a problem with promises
+      description: "\"Many of us are using promises without really understanding them.\""
+      url: https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html
+    - title: Promise anti-patterns
+      description: Common misuses and how to avoid them.
+      url: https://github.com/petkaantonov/bluebird/wiki/Promise-anti-patterns
+    - title: Promise anti-patterns (2)
+      description: Another set of promises anti-patterns
+      url: http://taoofcode.net/promise-anti-patterns/
+    - title: Promise Ponderings, (Anti-)Patterns, and Apologies
+      description: Promise behaviour demonstrated and explained by common questions and their answers.
+      url: https://sdgluck.github.io/2015/08/24/promise-ponderings-patterns-apologies/
+    - title: Javascript Promises...In Wicked Detail
+      description: Recreate the promise implementation
+      url: http://www.mattgreer.org/articles/promises-in-wicked-detail/
+    - title: Writing Promise-Using Specifications
+      description: "\"This document gives guidance on how to write specifications that create, accept, or manipulate promises\""
+      url: https://www.w3.org/2001/tag/doc/promises-guide
+    - title: "Async functions - making promises friendly"
+      description: ""
+      url: https://developers.google.com/web/fundamentals/getting-started/primers/async-functions
+  - title: References
+    links:
+    - title: Promises/A+ specification
+      description: ""
+      url: https://promisesaplus.com/
+    - title: caniuse promises
+      description: ""
+      url: "http://caniuse.com/#feat=promises"
+    - title: Fates and States
+      description: Quick definitions of possible states.
+      url: https://github.com/domenic/promises-unwrapping/blob/master/docs/states-and-fates.md
+    - title: Promisees
+      description: Promise visualization playground for the adventurous.
+      url: https://bevacqua.github.io/promisees/
+- title: Promises/A+ Implementations (ES6/ES2015 compatible)
+  subcategories:
+  - title: Strict Implementations
+    description: These implement no more or less than the es6 spec. They make great polyfills and are exceptionally compatible with native promises.
+    links:
+    - title: pinkie
+      description: Ponyfill. Node-oriented, but [browserifyable](https://github.com/substack/node-browserify). *Extremely* small implementation.
+      url: https://github.com/floatdrop/pinkie
+    - title: native-promise-only
+      description: Polyfill. Browser and node-compatible.
+      url: https://github.com/getify/native-promise-only
+    - title: es6-promise
+      description: Opt-in polyfill. A strict-spec subset of rsvp.js.
+      url: https://github.com/stefanpenner/es6-promise
+    - title: lie
+      description: Small, browserifyable with an opt-in polyfill.
+      url: https://github.com/calvinmetcalf/lie
+  - title: Implementations with extras
+    description: All of these provide more features than the language yet remain compatible. Node + Browsers for all.
+    links:
+    - title: bluebird
+      description: Fully featured, extremely performant. Long stack traces & generator/coroutine support.
+      url: https://github.com/petkaantonov/bluebird
+    - title: creed
+      description: Hyper performant & full featured like Bluebird, but FP-oriented. Coroutines, generators, promises, ES2015 iterables, & fantasy-land spec.
+      url: https://github.com/briancavalier/creed
+    - title: rsvp.js
+      description: Lightweight with a few extras. Compatible down to IE6!
+      url: https://github.com/tildeio/rsvp.js/
+    - title: Q
+      description: One of the original implementations. Long stack traces and other goodies.
+      url: https://github.com/kriskowal/q
+    - title: then/promise
+      description: Small with `nodeify`, `denodify` and `done()` additions.
+      url: https://github.com/then/promise
+    - title: when.js
+      description: Packed with control flow, functional, and utility methods.
+      url: https://github.com/cujojs/when
+  - title: Fallbacks
+    links:
+    - title: native-or-bluebird
+      description: Helps transition to completely native.
+      url: https://www.npmjs.com/package/native-or-bluebird
+    - title: pinkie-promise
+      description: Use native, or fall back to `pinkie`. Great for node library authors.
+      url: https://github.com/floatdrop/pinkie-promise
+    - title: any-promise
+      description: Loads the first available implementation. Safe for browserify.
+      url: https://github.com/kevinbeaty/any-promise
+- title: Convenience Utilities
+  description: Native and strictly spec-compliant promises are awesome for compatibility, future-proofness, library authors, and browsers. However, libraries like bluebird patch goodies onto the `Promise` constructor and prototype. Solution? tiny modules of course!
+  subcategories:
+  - title: sindresorhus's many Promise utilities (see notes)
+    links:
+    - title: delay
+      description: Delay a promise a specified amount of time.
+      url: https://github.com/sindresorhus/delay
+    - title: pify
+      description: Promisify ("denodify") a callback-style function.
+      url: https://github.com/sindresorhus/pify
+    - title: loud-rejection
+      description: Make unhandled promise rejections fail loudly instead of the default silent fail.
+      url: https://github.com/sindresorhus/loud-rejection
+    - title: hard-rejection
+      description: Make unhandled promise rejections fail hard right away instead of the default silent fail
+      url: https://github.com/sindresorhus/hard-rejection
+    - title: p-queue
+      description: Promise queue with concurrency control
+      url: https://github.com/sindresorhus/p-queue
+    - title: p-break
+      description: Break out of a promise chain
+      url: https://github.com/sindresorhus/p-break
+    - title: p-lazy
+      description: Create a lazy promise that defers execution until `.then()` or `.catch()` is called
+      url: https://github.com/sindresorhus/p-lazy
+    - title: p-defer
+      description: Create a deferred promise
+      url: https://github.com/sindresorhus/p-defer
+    - title: p-if
+      description: Conditional promise chains
+      url: https://github.com/sindresorhus/p-if
+    - title: p-tap
+      description: Tap into a promise chain without affecting its value or state
+      url: https://github.com/sindresorhus/p-tap
+    - title: p-map
+      description: Map over promises concurrently
+      url: https://github.com/sindresorhus/p-map
+    - title: p-all
+      description: Run promise-returning & async functions concurrently with optional limited concurrency
+      url: https://github.com/sindresorhus/p-all
+    - title: p-limit
+      description: Run multiple promise-returning & async functions with limited concurrency
+      url: https://github.com/sindresorhus/p-limit
+    - title: p-times
+      description: Run promise-returning & async functions a specific number of times concurrently
+      url: https://github.com/sindresorhus/p-times
+    - title: p-catch-if
+      description: Conditional promise catch handler
+      url: https://github.com/sindresorhus/p-catch-if
+    - title: p-time
+      description: Measure the time a promise takes to resolve
+      url: https://github.com/sindresorhus/p-time
+    - title: p-log
+      description: Log the value/error of a promise
+      url: https://github.com/sindresorhus/p-log
+    - title: p-filter
+      description: Filter promises concurrently
+      url: https://github.com/sindresorhus/p-filter
+    - title: p-settle
+      description: Settle promises concurrently and get their fulfillment value or rejection reason
+      url: https://github.com/sindresorhus/p-settle
+    - title: p-memoize
+      description: Memoize promise-returning & async functions
+      url: https://github.com/sindresorhus/p-memoize
+    - title: p-whilst
+      description: Calls a function repeatedly while a condition returns true and then resolves the promise
+      url: https://github.com/sindresorhus/p-whilst
+    - title: p-throttle
+      description: Throttle promise-returning & async functions
+      url: https://github.com/sindresorhus/p-throttle
+    - title: p-debounce
+      description: Debounce promise-returning & async functions
+      url: https://github.com/sindresorhus/p-debounce
+    - title: p-retry
+      description: Retry a promise-returning or async function
+      url: https://github.com/sindresorhus/p-retry
+    - title: p-wait-for
+      description: Wait for a condition to be true
+      url: https://github.com/sindresorhus/p-wait-for
+    - title: p-timeout
+      description: Timeout a promise after a specified amount of time
+      url: https://github.com/sindresorhus/p-timeout
+    - title: p-race
+      description: A better `Promise.race()`
+      url: https://github.com/sindresorhus/p-race
+    - title: p-try
+      description: "`Promise#try()` ponyfill - Starts a promise chain"
+      url: https://github.com/sindresorhus/p-try
+    - title: p-finally
+      description: "`Promise#finally()` ponyfill - Invoked when the promise is settled regardless of outcome"
+      url: https://github.com/sindresorhus/p-finally
+    - title: p-any
+      description: Wait for any promise to be fulfilled
+      url: https://github.com/sindresorhus/p-any
+    - title: p-some
+      description: Wait for a specified number of promises to be fulfilled
+      url: https://github.com/sindresorhus/p-some
+    - title: p-pipe
+      description: Compose promise-returning & async functions into a reusable pipeline
+      url: https://github.com/sindresorhus/p-pipe
+    - title: p-each-series
+      description: Iterate over promises serially
+      url: https://github.com/sindresorhus/p-each-series
+    - title: p-map-series
+      description: Map over promises serially
+      url: https://github.com/sindresorhus/p-map-series
+    - title: p-reduce
+      description: Reduce a list of values using promises into a promise for a value
+      url: https://github.com/sindresorhus/p-reduce
+    - title: p-props
+      description: Like `Promise.all()` but for `Map` and `Object`
+      url: https://github.com/sindresorhus/p-props
+  - title: Others
+    links:
+    - title: promise-method
+      description: Standalone `bluebird.method`. Turn a synchronously-returning method into a promise-returning one.
+      url: https://github.com/wbinnssmith/promise-method
+    - title: is-promise
+      description: Determine if something looks like a Promise.
+      url: https://github.com/then/is-promise
+    - title: sprom
+      description: Resolve when a stream ends. Optional buffering (be careful with this!)
+      url: https://github.com/then/sprom
+    - title: task.js
+      description: Write async functions in a blocking style using promises and generators. Like `bluebird.coroutine`.
+      url: https://github.com/mozilla/task.js
+    - title: co
+      description: Like `task.js` and `bluebird.coroutine`, but supports thunks too.
+      url: https://github.com/tj/co
+    - title: lie-fs
+      description: Promise wrappers for Node's FS API.
+      url: https://www.npmjs.com/package/lie-fs
+    - title: promise-do-until
+      description: Calls a function repeatedly until a condition returns true and then resolves the promise.
+      url: https://github.com/busterc/promise-do-until
+    - title: promise-do-whilst
+      description: Calls a function repeatedly while a condition returns true and then resolves the promise.
+      url: https://github.com/busterc/promise-do-whilst
+    - title: promise-semaphore
+      description: Push a set of work to be done in a configurable serial fashion
+      url: https://github.com/samccone/promise-semaphore
+    - title: promise-nodeify
+      description: Standalone `nodeify` method which calls a Node-style callback on resolution or rejection.
+      url: https://github.com/kevinoid/promise-nodeify

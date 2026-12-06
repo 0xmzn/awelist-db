@@ -1,0 +1,902 @@
+- title: Theory
+  subcategories:
+  - title: Algorithms
+    subcategories:
+    - title: Symmetric encryption
+      links:
+      - title: 3DES
+        description: Symmetric-key block cipher (or Triple Data Encryption Algorithm (TDEA or Triple DEA), which applies the Data Encryption Standard (DES) cipher algorithm three times to each data block.
+        url: https://en.wikipedia.org/wiki/Triple_DES
+      - title: AES
+        description: Symmetric-key block cipher algorithm and U.S. government standard for secure and classified data encryption and decryption (also known as Rijndael).
+        url: https://en.wikipedia.org/wiki/Advanced_Encryption_Standard
+      - title: Blowfish
+        description: Symmetric-key block cipher, designed in 1993 by Bruce Schneier. Notable features of the design include key-dependent S-boxes and a highly complex key schedule.
+        url: https://en.wikipedia.org/wiki/Blowfish_(cipher)
+    - title: Asymmetric encryption
+      links:
+      - title: DH
+        description: A method of exchanging cryptographic keys securely over a public channel. Unlike RSA, the Diffie-Hellman Key Exchange is not encryption, and is only a way for two parties to agree on a shared secret value. Since the keys generated are completely pseudo-random, DH key exchanges can provide forward secrecy (https://en.wikipedia.org/wiki/Forward_secrecy).
+        url: https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange
+      - title: ECC
+        description: Public-key cryptosystems based on the algebraic structure of elliptic curves over finite fields.
+        url: https://en.wikipedia.org/wiki/Elliptic-curve_cryptography
+      - title: RSA
+        description: One of the first practical public-key cryptosystems and is widely used for secure data transmission. In RSA, this asymmetry is based on the practical difficulty of factoring the product of two large prime numbers, the factoring problem.
+        url: https://en.wikipedia.org/wiki/RSA_(cryptosystem)
+    - title: Transform Encryption
+      links:
+      - title: Transform Encryption (aka Proxy Re-Encryption)
+        description: "Transform encryption uses three mathematically related keys: one to encrypt plaintext to a recipient, a second to decrypt the ciphertext, and a third to transform ciphertext encrypted to one recipient so it can be decrypted by a different recipient."
+        url: https://docs.ironcorelabs.com/concepts/transform-encryption
+    - title: Hash functions
+      links:
+      - title: MD5
+        description: Widely used hash function producing a 128-bit hash value. MD5 was initially designed to be used as a cryptographic hash function, but it has been found to suffer from extensive vulnerabilities. It can still be used as a checksum to verify data integrity, but only against unintentional corruption.
+        url: https://en.wikipedia.org/wiki/MD5
+      - title: SHA1
+        description: Cryptographic hash function designed by the NSA. SHA-1 produces a 160-bit hash value known as a message digest. SHA-1 is no longer considered secure against well-funded opponents.
+        url: https://en.wikipedia.org/wiki/SHA-1
+      - title: SHA2
+        description: Set of hash functions designed by the NSA. SHA-256 and SHA-512 are novel hash functions computed with 32-bit and 64-bit words, respectively. They use different shift amounts and additive constants, but their structures are otherwise virtually identical, differing only in the number of rounds.
+        url: https://en.wikipedia.org/wiki/SHA-2
+      - title: SHA3
+        description: Cryptographic hash function that produces a fixed-size output, typically 224, 256, 384, or 512 bits, from variable-size input data. It is part of the SHA-3 family of cryptographic algorithms designed to resist attacks from quantum computers and offers security properties such as pre-image resistance, second pre-image resistance, and collision resistance.
+        url: https://en.wikipedia.org/wiki/SHA-3
+  - title: Articles
+    links:
+    - title: How to Generate Secure Random Numbers in Various Programming Languages
+      description: .
+      url: https://paragonie.com/blog/2016/05/how-generate-secure-random-numbers-in-various-programming-languages
+    - title: Password Insecurity
+      description: This article is written for everybody who is interested in password security.
+      url: https://www.netlogix.at/news/artikel/password-insecurity-part-1/
+    - title: Secure Account Recovery Made Simple
+      description: .
+      url: https://paragonie.com/blog/2016/09/untangling-forget-me-knot-secure-account-recovery-made-simple
+  - title: Books
+    links:
+    - title: A Graduate Course in Applied Cryptography
+      description: The book covers many constructions for different tasks in cryptography.
+      url: https://crypto.stanford.edu/~dabo/cryptobook/
+    - title: An Introduction to Mathematical Cryptography
+      description: Introduction to modern cryptography.
+      url: http://www.math.brown.edu/~jhs/MathCryptoHome.html
+    - title: "Applied Cryptography: Protocols, Algorithms and Source Code in C"
+      description: This cryptography classic provides you with a comprehensive survey of modern cryptography.
+      url: https://www.wiley.com/en-ie/Applied+Cryptography%3A+Protocols%2C+Algorithms+and+Source+Code+in+C%2C+20th+Anniversary+Edition-p-9781119439028
+    - title: Crypto101
+      description: Crypto 101 is an introductory course on cryptography.
+      url: https://www.crypto101.io/
+    - title: Cryptography Engineering
+      description: Learn to build cryptographic protocols that work in the real world.
+      url: https://www.schneier.com/books/cryptography_engineering/
+    - title: Handbook of Applied Cryptography
+      description: This book is intended as a reference for professional cryptographers.
+      url: https://cacr.uwaterloo.ca/hac/
+    - title: Introduction to Modern Cryptography
+      description: Introductory-level treatment of cryptography written from a modern, computer science perspective.
+      url: http://www.cs.umd.edu/~jkatz/imc.html
+    - title: OpenSSL Cookbook
+      description: The book about OpenSSL.
+      url: https://www.feistyduck.com/library/openssl-cookbook/
+    - title: Practical Cryptography for Developers
+      description: Developer-friendly book on modern cryptography (hashes, MAC codes, symmetric and asymmetric ciphers, key exchange, elliptic curves, digital signatures) with lots of code examples.
+      url: https://cryptobook.nakov.com
+    - title: Real World Cryptography
+      description: This book teaches you applied cryptographic techniques to understand and apply security at every level of your systems and applications.
+      url: https://www.manning.com/books/real-world-cryptography/
+    - title: Security Engineering
+      description: There is an extraordinary textbook written by Ross Anderson, professor of computer security at University of Cambridge.
+      url: http://www.cl.cam.ac.uk/~rja14/book.html
+    - title: Serious Cryptography
+      description: A Practical Introduction to Modern Encryption by Jean-Philippe Aumasson.
+      url: https://nostarch.com/seriouscrypto
+    - title: The Code Book
+      description: This book is a digest of the history of cryptography, covering both ancient times, and newer cryptography methods. There are exercises at the end and the solution of those was rewarded with $10.000.
+      url: https://simonsingh.net/books/the-code-book/
+    - title: The Cryptoparty Handbook
+      description: This book provides a comprehensive guide to the various topics of the computer and internet security.
+      url: https://unglue.it/work/141611/
+    - title: Understanding Cryptography
+      description: Often overlooked, this book is a boon for beginners to the field. It contains plenty of exercises at the end of each chapter, aimed at reinforcing concepts and cementing ideas.
+      url: http://www.crypto-textbook.com/
+  - title: Courses
+    links:
+    - title: A Self-Study Course In Block-Cipher Cryptanalysis
+      description: This paper attempts to organize the existing literature of block-cipher cryptanalysis in a way that students can use to learn cryptanalytic techniques and ways to break algorithms, by Bruce Schneier.
+      url: https://www.schneier.com/wp-content/uploads/2016/02/paper-self-study.pdf
+    - title: Applied Cryptography
+      description: Cryptography is present in everyday life, from paying with a credit card to using the telephone. Learn all about making and breaking puzzles in computing.
+      url: https://www.udacity.com/course/applied-cryptography--cs387
+    - title: Crypto Strikes Back!
+      description: This talk will cover crypto vulnerabilities in widely-deployed systems and how the smallest oversight resulted in catastrophe.
+      url: https://www.youtube.com/watch?v=ySQl0NhW1J0
+    - title: Cryptography
+      description: A practical oriented course in Cryptography by University of Maryland College Park.
+      url: https://www.coursera.org/learn/cryptography
+    - title: "Cryptography - Stanford University"
+      description: This course explains the inner workings of cryptographic primitives and how to correctly use them. Students will learn how to reason about the security of cryptographic constructions and how to apply this knowledge to real-world applications.
+      url: http://online.stanford.edu/course/cryptography
+    - title: "Cryptography 101: Building Blocks"
+      description: "This introductory course (Fall 2024) by Alfred Menezes covers the fundamental cryptographic primitives: symmetric-key encryption, hash functions, MACs, authenticated encryption, public-key encryption, signatures, key agreement, RSA, elliptic curve cryptography."
+      url: https://cryptography101.ca/crypto101-building-blocks/
+    - title: Cryptography I
+      description: The course begins with a detailed discussion of how two parties who have a shared secret key can communicate securely when a powerful adversary eavesdrops and tampers with traffic. We will examine many deployed protocols and analyze mistakes in existing systems.
+      url: https://www.coursera.org/learn/crypto
+    - title: Cybrary Cryptography
+      description: This online course we will cover how cryptography is the cornerstone of security, and how through its use of different encryption methods, such as ciphers, and public or private keys, you can protect private or sensitive information from unauthorized access.
+      url: https://www.cybrary.it/course/cryptography/
+    - title: Harvard's Cryptography Lecture notes
+      description: An introductory but fast-paced undergraduate/beginning graduate course on cryptography, Used for Harvard CS 127.
+      url: https://intensecrypto.org/
+    - title: Journey into cryptography
+      description: The course of cryptography by Khan Academy.
+      url: https://www.khanacademy.org/computing/computer-science/cryptography
+    - title: Practical Aspects of Modern Cryptography
+      description: Practical Aspects of Modern Cryptography, Winter 2006 University of Washington CSE.
+      url: http://courses.cs.washington.edu/courses/csep590/06wi/
+    - title: Theory and Practice of Cryptography
+      description: Introduction to Modern Cryptography, Using Cryptography in Practice and at Google, Proofs of Security and Security Definitions and A Special Topic in Cryptography.
+      url: https://www.youtube.com/watch?v=ZDnShu5V99s
+  - title: Other lists
+    links:
+    - title: Awesome crypto-papers
+      description: A curated list of cryptography papers, articles, tutorials and howtos.
+      url: https://github.com/pFarb/awesome-crypto-papers
+    - title: Awesome HE
+      description: A curated list of homomorphic encryption libraries, software and resources.
+      url: https://github.com/jonaschn/awesome-he
+    - title: TLS Cipher Suites
+      description: A list of TLS cipher suites and their security ratings.
+      url: https://stellastra.com/cipher-suite
+- title: Tools
+  subcategories:
+  - title: Standalone
+    links:
+    - title: Bcrypt
+      description: Cross-platform file encryption utility.
+      url: http://bcrypt.sourceforge.net/
+    - title: blackbox
+      description: safely store secrets in Git/Mercurial/Subversion.
+      url: https://github.com/StackExchange/blackbox
+    - title: certbot
+      description: Previously the Let's Encrypt Client, is EFF's tool to obtain certs from Let's Encrypt, and (optionally) auto-enable HTTPS on your server. It can also act as a client for any other CA that uses the ACME protocol.
+      url: https://github.com/certbot/certbot
+    - title: Coherence
+      description: Cryptographic server for modern web apps.
+      url: https://github.com/liesware/coherence/
+    - title: cryptomator
+      description: Multi-platform transparent client-side encryption of your files in the cloud.
+      url: https://github.com/cryptomator/cryptomator
+    - title: Databunker
+      description: API based personal data or PII storage service built to comply with GDPR and CCPA.
+      url: https://databunker.org/
+    - title: gpg
+      description: Complete and free implementation of the OpenPGP standard. It allows to encrypt and sign your data and communication, features a versatile key management system. GnuPG is a command line tool with features for easy integration with other applications.
+      url: https://www.gnupg.org/
+    - title: ironssh
+      description: End-to-end encrypt transferred files using sftp/scp and selectively share with others. Automatic key management works with any SSH server. Encrypted files are gpg compatible.
+      url: https://github.com/IronCoreLabs/ironssh
+    - title: Nipe
+      description: Nipe is a script to make Tor Network your default gateway.
+      url: https://github.com/GouveaHeitor/nipe
+    - title: sops
+      description: sops is an editor of encrypted files that supports YAML, JSON and BINARY formats and encrypts with AWS KMS, GCP KMS, Azure Key Vault and PGP.
+      url: https://github.com/mozilla/sops
+    - title: ves
+      description: End-to-end encrypted sharing via cloud repository, secure recovery through a viral network of friends in case of key loss.
+      url: https://ves.host/docs/ves-util
+  - title: Plugins
+    subcategories:
+    - title: Git
+      links:
+      - title: git-crypt
+        description: Transparent file encryption in git.
+        url: https://github.com/AGWA/git-crypt
+      - title: git-secret
+        description: Bash-tool to store your private data inside a git repository.
+        url: https://sobolevn.github.io/git-secret/
+  - title: Playgrounds
+    links:
+    - title: Cryptography Playground
+      description: A simple web tool to play and learn basic concepts of cryptography like, hashing, symmetric, asymmetric, zkp etc.
+      url: "https://vishwas1.github.io/crypto/index.html#/crypto"
+- title: Frameworks and Libs
+  subcategories:
+  - title: C
+    links:
+    - title: crypto-algorithms
+      description: Basic implementations of standard cryptography algorithms, like AES and SHA-1.
+      url: https://github.com/B-Con/crypto-algorithms
+    - title: libgcrypt
+      description: Cryptographic library developed as a separated module of GnuPG.
+      url: http://directory.fsf.org/wiki/Libgcrypt
+    - title: libkcapi
+      description: Linux Kernel Crypto API User Space Interface Library.
+      url: https://github.com/smuellerDD/libkcapi
+    - title: libsodium
+      description: Modern and easy-to-use crypto library.
+      url: https://github.com/jedisct1/libsodium
+    - title: libtomcrypt
+      description: Fairly comprehensive, modular and portable cryptographic toolkit.
+      url: https://github.com/libtom/libtomcrypt
+    - title: libVES.c
+      description: End-to-end encrypted sharing via cloud repository, secure recovery through a viral network of friends in case of key loss.
+      url: https://github.com/vesvault/libVES.c
+    - title: milagro-crypto-c
+      description: Small, self-contained and fast open source crypto library. It supports RSA, ECDH, ECIES, ECDSA, AES-GCM, SHA2, SHA3 and Pairing-Based Cryptography.
+      url: https://github.com/apache/incubator-milagro-crypto-c
+    - title: monocypher
+      description: small, portable, easy to use crypto library inspired by libsodium and TweetNaCl.
+      url: https://monocypher.org
+    - title: NaCl
+      description: High-speed library for network communication, encryption, decryption, signatures, etc.
+      url: https://nacl.cr.yp.to/
+    - title: nettle
+      description: "is a cryptographic library that is designed to fit easily in more or less any context: In crypto toolkits for object-oriented languages (C++, Python, Pike, ...), in applications like LSH or GNUPG, or even in kernel space."
+      url: https://github.com/gnutls/nettle
+    - title: OpenSSL
+      description: TLS/SSL and crypto library.
+      url: https://github.com/openssl/openssl
+    - title: PolarSSL
+      description: PolarSSL makes it trivially easy for developers to include cryptographic and SSL/TLS capabilities in their (embedded) products, facilitating this functionality with a minimal coding footprint.
+      url: https://tls.mbed.org/
+    - title: RHash
+      description: Great utility for computing hash sums.
+      url: https://github.com/rhash/RHash
+    - title: themis
+      description: "High level crypto library for storing data (AES), secure messaging (ECC + ECDSA / RSA + PSS + PKCS#7) and session-oriented, forward secrecy data exchange (ECDH key agreement, ECC & AES encryption). Ported on many languages and platforms, suitable for client-server infastructures."
+      url: https://github.com/cossacklabs/themis
+    - title: tiny-AES128-C
+      description: Small portable AES128 in C.
+      url: https://github.com/kokke/tiny-AES128-C
+    - title: wolfSSL
+      description: Small, fast, portable implementation of TLS/SSL for embedded devices to the cloud.
+      url: https://github.com/wolfSSL/wolfssl
+    - title: XKCP
+      description: is a repository that gathers different free and open-source implementations of the cryptographic schemes defined by the Keccak team.
+      url: https://github.com/XKCP/XKCP
+    - title: xxHash
+      description: Extremely fast hash algorithm.
+      url: https://github.com/Cyan4973/xxHash
+  - title: C++
+    links:
+    - title: =nil; Crypto3
+      description: Modern Cryptography Suite in C++17 (complete applied cryptography suite starting with block ciphers and ending with threshold cryptography, zk proof systems, etc).
+      url: https://github.com/NilFoundation/crypto3
+    - title: Botan
+      description: Cryptography library written in `C++20`.
+      url: https://botan.randombit.net/
+    - title: cryptopp
+      description: Crypto++ Library is a free C++ class library of cryptographic schemes.
+      url: https://github.com/weidai11/cryptopp
+    - title: HElib
+      description: Software library that implements homomorphic encryption (HE).
+      url: https://github.com/shaih/HElib
+    - title: Nettle
+      description: Low-level cryptographic library.
+      url: http://www.lysator.liu.se/~nisse/nettle/
+    - title: s2n
+      description: Implementation of the TLS/SSL protocols.
+      url: https://github.com/awslabs/s2n
+  - title: C-sharp
+    links:
+    - title: Bouncy Castle
+      description: All-purpose cryptographic library.
+      url: https://bouncycastle.org/csharp/index.html
+    - title: libsodium-net
+      description: Secure cryptographic library, port of libsodium for .NET.
+      url: https://github.com/adamcaudill/libsodium-net
+    - title: Microsoft .NET Framework Cryptography Model
+      description: The .NET Framework implementations of many standard cryptographic algorithms.
+      url: https://docs.microsoft.com/en-us/dotnet/standard/security/cryptography-model
+    - title: PCLCrypto
+      description: Provides cryptographic APIs over algorithms implemented by the platform, including exposing them to portable libraries.
+      url: https://github.com/AArnott/PCLCrypto
+    - title: SecurityDriven.Inferno
+      description: .NET crypto done right.
+      url: https://github.com/sdrapkin/SecurityDriven.Inferno
+    - title: StreamCryptor
+      description: Stream encryption & decryption with libsodium and protobuf.
+      url: https://github.com/bitbeans/StreamCryptor
+  - title: Clojure
+    links:
+    - title: buddy-core
+      description: Cryptographic Api.
+      url: https://funcool.github.io/buddy-core/latest/
+    - title: clj-crypto
+      description: Wrapper for Bouncy Castle.
+      url: https://github.com/macourtney/clj-crypto/
+    - title: pandect
+      description: Fast and easy-to-use Message Digest, Checksum and HMAC library for Clojure.
+      url: https://github.com/xsc/pandect
+    - title: secrets.clj
+      description: A Clojure library designed to generate cryptographically strong random numbers suitable for managing data such as passwords, account authentication, security tokens, and related secrets.
+      url: https://github.com/lk-geimfari/secrets.clj
+  - title: Common Lisp
+    links:
+    - title: crypto-shortcuts
+      description: Collection of common cryptography functions.
+      url: https://github.com/Shinmera/crypto-shortcuts
+    - title: ironclad
+      description: Collection of common crypto shortcuts.
+      url: http://method-combination.net/lisp/ironclad/
+    - title: trivial-ssh
+      description: SSH client library for Common Lisp (Built on libssh2).
+      url: https://github.com/eudoxia0/trivial-ssh
+  - title: Delphi
+    links:
+    - title: DelphiEncryptionCompendium
+      description: Cryptographic library for Delphi.
+      url: https://github.com/winkelsdorf/DelphiEncryptionCompendium/releases
+    - title: LockBox
+      description: LockBox 3 is a Delphi library for cryptography.
+      url: https://sourceforge.net/projects/tplockbox/
+    - title: SynCrypto
+      description: Fast cryptographic routines (hashing and cypher), implementing AES, XOR, RC4, ADLER32, MD5, SHA1, SHA256 algorithms, optimized for speed.
+      url: https://github.com/synopse/mORMot/blob/master/SynCrypto.pas
+    - title: TForge
+      description: TForge is open-source crypto library written in Delphi, compatible with FPC.
+      url: https://bitbucket.org/sergworks/tforge
+  - title: Elixir
+    links:
+    - title: cipher
+      description: Elixir crypto library to encrypt/decrypt arbitrary binaries.
+      url: https://github.com/rubencaro/cipher
+    - title: cloak
+      description: Cloak makes it easy to use encryption with Ecto.
+      url: https://github.com/danielberkompas/cloak
+    - title: comeonin
+      description: Password authorization (bcrypt) library for Elixir.
+      url: https://github.com/elixircnx/comeonin
+    - title: elixir-rsa
+      description: "`:public_key` cryptography wrapper for Elixir."
+      url: https://github.com/trapped/elixir-rsa
+    - title: elixir_tea
+      description: TEA implementation in Elixir.
+      url: https://github.com/keichan34/elixir_tea
+    - title: ex_crypto
+      description: Elixir wrapper for Erlang `:crypto` and `:public_key` modules. Provides sensible defaults for many crypto functions to make them easier to use.
+      url: https://github.com/ntrepid8/ex_crypto
+    - title: exgpg
+      description: Use gpg from Elixir.
+      url: https://github.com/rozap/exgpg
+    - title: pot
+      description: Erlang library for generating one time passwords compatible with Google Authenticator.
+      url: https://github.com/yuce/pot
+    - title: siphash-elixir
+      description: Elixir implementation of the SipHash hash family.
+      url: https://github.com/zackehh/siphash-elixir
+  - title: Erlang
+    links:
+    - title: crypto
+      description: Functions for computation of message digests, and functions for encryption and decryption.
+      url: http://erlang.org/doc/apps/crypto/
+    - title: public_key
+      description: Provides functions to handle public-key infrastructure.
+      url: http://erlang.org/doc/man/public_key.html
+  - title: Go
+    links:
+    - title: crypto
+      description: Official Website Resources.
+      url: https://golang.org/pkg/crypto/
+    - title: dkeyczar
+      description: Port of Google's Keyczar cryptography library to Go.
+      url: https://github.com/dgryski/dkeyczar
+    - title: gocrypto
+      description: Example source code for the Practical Crypto with Go book.
+      url: https://github.com/kisom/gocrypto
+    - title: goThemis
+      description: "Go wrapper on Themis. High level crypto library for storing data (AES), secure messaging (ECC + ECDSA / RSA + PSS + PKCS#7) and session-oriented, forward secrecy data exchange (ECDH key agreement, ECC & AES encryption)."
+      url: https://github.com/cossacklabs/themis/wiki/Go-Howto
+    - title: kyber
+      description: Advanced crypto library for the Go language.
+      url: https://github.com/dedis/kyber
+  - title: Haskell
+    links:
+    - title: Cryptography
+      description: Collaborative Hackage list.
+      url: "http://hackage.haskell.org/packages/#cat:Cryptography"
+    - title: Cryptography & Hashing
+      description: Official Website of Haskell.
+      url: https://wiki.haskell.org/Applications_and_libraries/Cryptography
+    - title: cryptol
+      description: The Language of Cryptography.
+      url: https://github.com/GaloisInc/cryptol
+    - title: Cryptonite
+      description: Haskell repository of cryptographic primitives.
+      url: https://hackage.haskell.org/package/cryptonite
+    - title: HsOpenSSL
+      description: OpenSSL binding for Haskel.
+      url: https://github.com/phonohawk/HsOpenSSL
+    - title: scrypt
+      description: Haskell bindings to Colin Percival's scrypt implementation.
+      url: https://github.com/informatikr/scrypt
+  - title: Haxe
+    links:
+    - title: haxe-crypto
+      description: Haxe Cryptography Library.
+      url: http://lib.haxe.org/p/haxe-crypto/
+  - title: JavaScript
+    links:
+    - title: asmCrypto
+      description: JavaScript implementation of popular cryptographic utilities with performance in mind.
+      url: https://github.com/vibornoff/asmcrypto.js/
+    - title: bcrypt-Node.js
+      description: Native implementation of bcrypt for Node.js.
+      url: https://github.com/shaneGirish/bcrypt-Node.js
+    - title: cifre
+      description: Fast crypto toolkit for modern client-side JavaScript.
+      url: https://github.com/openpeer/cifre
+    - title: closure-library
+      description: Google's common JavaScript library.
+      url: https://github.com/google/closure-library/tree/master/closure/goog/crypt
+    - title: cryptico
+      description: Easy-to-use encryption system utilizing RSA and AES for JavaScript.
+      url: https://github.com/wwwtyro/cryptico
+    - title: crypto-js
+      description: JavaScript library of crypto standards.
+      url: https://github.com/brix/crypto-js
+    - title: cryptojs
+      description: Provide standard and secure cryptographic algorithms for Node.js.
+      url: https://github.com/gwjjeff/cryptojs
+    - title: forge
+      description: Native implementation of TLS in JavaScript and tools to write crypto-based and network-heavy webapps.
+      url: https://github.com/digitalbazaar/forge
+    - title: IronNode
+      description: Transform encryption library, a variant of proxy re-encryption, for encrypting to users or groups, and easily adding strong data controls to Node.js apps.
+      url: https://docs.ironcorelabs.com/ironnode-sdk/overview
+    - title: IronWeb
+      description: Transform encryption library, a variant of proxy re-encryption, for easily managing end-to-end encryption securely in the browser.
+      url: https://docs.ironcorelabs.com/ironweb-sdk/overview
+    - title: javascript-crypto-library
+      description: JavaScript Crypto Library provides web developers with an extensive and efficient set of cryptographic functions.
+      url: https://github.com/clipperz/javascript-crypto-library
+    - title: js-nacl
+      description: Pure-JavaScript High-level API to Emscripten-compiled libsodium routines.
+      url: https://github.com/tonyg/js-nacl
+    - title: jsencrypt
+      description: JavaScript library to perform OpenSSL RSA Encryption, Decryption, and Key Generation.
+      url: https://github.com/travist/jsencrypt
+    - title: JShashes
+      description: Fast and dependency-free cryptographic hashing library for Node.js and browsers (supports MD5, SHA1, SHA256, SHA512, RIPEMD, HMAC).
+      url: https://github.com/h2non/jshashes
+    - title: jsrsasign
+      description: The 'jsrsasign' (RSA-Sign JavaScript Library) is an opensource free cryptography library supporting RSA/RSAPSS/ECDSA/DSA signing/validation.
+      url: https://github.com/kjur/jsrsasign
+    - title: jsThemis
+      description: "JavaScript wrapper on Themis. High level crypto library for storing data (AES), secure messaging (ECC + ECDSA / RSA + PSS + PKCS#7) and session-oriented, forward secrecy data exchange (ECDH key agreement, ECC & AES encryption)."
+      url: https://github.com/cossacklabs/themis/wiki/Nodejs-Howto
+    - title: libsodium.js
+      description: libsodium compiled to pure JavaScript, with convenient wrappers.
+      url: https://github.com/jedisct1/libsodium.js
+    - title: libVES.js
+      description: End-to-end encrypted sharing via cloud repository, secure recovery through a viral network of friends in case of key loss.
+      url: https://github.com/vesvault/libVES
+    - title: micro-rsa-dsa-dh
+      description: "Minimal implementation of older cryptography algorithms: RSA, DSA, DH, ElGamal."
+      url: https://github.com/paulmillr/micro-rsa-dsa-dh
+    - title: milagro-crypto-js
+      description: MCJS is a standards compliant JavaScript cryptographic library with no external dependencies except for the random seed source. Compatible for Node.js and browser. It supports RSA, ECDH, ECIES, ECDSA, AES-GCM, SHA2, SHA3, Pairing-Based Cryptography and New Hope.
+      url: https://github.com/apache/incubator-milagro-crypto-js
+    - title: noble-ciphers
+      description: cryptographic ciphers, including AES-SIV, Salsa20, ChaCha, Poly1305 and FF1
+      url: https://github.com/paulmillr/noble-ciphers
+    - title: noble-curves
+      description: elliptic curve cryptography, including Weierstrass, Edwards, Montgomery curves, pairings, hash-to-curve, poseidon hash, schnorr, secp256k1, ed25519, ed448, p521, bn254, bls12-381 and others. Also 4kb [noble-secp256k1](https://github.com/paulmillr/noble-secp256k1), [noble-ed25519](https://github.com/paulmillr/noble-ed25519)
+      url: https://github.com/paulmillr/noble-curves
+    - title: noble-hashes
+      description: SHA2, SHA3, RIPEMD, BLAKE2/3, HMAC, HKDF, PBKDF2, Scrypt & Argon2id
+      url: https://github.com/paulmillr/noble-hashes
+    - title: noble-post-quantum
+      description: ML-KEM, ML-DSA, SLH-DSA (CRYSTALS-Kyber, CRYSTALS-Dilithium, Sphincs+) and hybrids
+      url: https://github.com/paulmillr/noble-post-quantum
+    - title: node.bcrypt.js
+      description: bcrypt for Node.js.
+      url: https://github.com/ncb000gt/node.bcrypt.js
+    - title: OpenPGP.js
+      description: OpenPGP implementation for JavaScript.
+      url: https://github.com/openpgpjs/openpgpjs
+    - title: PolyCrypt
+      description: Pure JS implementation of the WebCrypto API.
+      url: https://github.com/polycrypt/polycrypt
+    - title: rusha
+      description: High-performance pure-javascript SHA1 implementation suitable for large binary data, reaching up to half the native speed.
+      url: https://github.com/srijs/rusha
+    - title: sjcl
+      description: Stanford JavaScript Crypto Library.
+      url: https://github.com/bitwiseshiftleft/sjcl
+    - title: TweetNaCl.js
+      description: A port of TweetNaCl / NaCl for JavaScript for modern browsers and Node.js.
+      url: https://github.com/dchest/tweetnacl-js
+    - title: URSA
+      description: RSA public/private key OpenSSL bindings for Node.
+      url: https://github.com/quartzjer/ursa
+  - title: Java
+    links:
+    - title: Apache Shiro
+      description: Performs authentication, authorization, cryptography and session management.
+      url: http://shiro.apache.org/
+    - title: Bouncy Castle
+      description: All-purpose cryptographic library. JCA provider, wide range of functions from basic helpers to PGP/SMIME operations.
+      url: https://www.bouncycastle.org/java.html
+    - title: Flexiprovider
+      description: Powerful toolkit for the Java Cryptography Architecture.
+      url: http://www.flexiprovider.de/
+    - title: GDH
+      description: Generalized Diffie-Hellman key exchange Java library for multiple parties built on top of the Vert.x framework.
+      url: https://github.com/maxamel/GDH
+    - title: Google Tink
+      description: A small crypto library that provides a safe, simple, agile and fast way to accomplish some common crypto tasks.
+      url: https://github.com/tink-crypto/tink-java
+    - title: Java Themis
+      description: "Java/Android wrapper on Themis. High level crypto library for storing data (AES), secure messaging (ECC + ECDSA / RSA + PSS + PKCS#7) and session-oriented, forward secrecy data exchange (ECDH key agreement, ECC & AES encryption)."
+      url: https://github.com/cossacklabs/themis/wiki/Java-and-Android-Howto
+    - title: jbcrypt
+      description: jBCrypt is an implementation the OpenBSD Blowfish password hashing algorithm.
+      url: http://www.mindrot.org/projects/jBCrypt/
+    - title: Keycloak
+      description: Open Source Identity and Access Management For Modern Applications and Services.
+      url: https://github.com/keycloak/keycloak
+    - title: pac4j
+      description: Security engine.
+      url: https://github.com/pac4j/pac4j
+    - title: Password4j
+      description: A Java user-friendly cryptographic library for hashing and checking passwords with different Key derivation functions (KDFs) and Cryptographic hash functions (CHFs).
+      url: https://github.com/Password4j/password4j
+    - title: Project Kalium
+      description: Java binding to the Networking and Cryptography (NaCl) library with the awesomeness of libsodium.
+      url: http://abstractj.github.io/kalium/
+    - title: scrypt
+      description: Pure Java implementation of the scrypt key derivation function and a JNI interface to the C implementations, including the SSE2 optimized version.
+      url: https://github.com/wg/scrypt
+    - title: securitybuilder
+      description: Fluent Builder API for JCA/JSSE objects.
+      url: https://github.com/tersesystems/securitybuilder
+  - title: Julia
+    links:
+    - title: Crypto.jl
+      description: Library that wraps OpenSSL, but also has pure Julia implementations for reference.
+      url: https://github.com/danielsuo/Crypto.jl
+    - title: MbedTLS.jl
+      description: Wrapper around the mbed TLS and cryptography C libary.
+      url: https://github.com/JuliaWeb/MbedTLS.jl
+    - title: Nettle.jl
+      description: Julia wrapper around nettle cryptographic hashing/ encryption library providing MD5, SHA1, SHA2 hashing and HMAC functionality, as well as AES encryption/decryption.
+      url: https://github.com/staticfloat/Nettle.jl
+    - title: SHA.jl
+      description: Performant, 100% native-julia SHA1, SHA2-{224,256,384,512} implementation.
+      url: https://github.com/staticfloat/SHA.jl
+  - title: Lua
+    links:
+    - title: lua-lockbox
+      description: Collection of cryptographic primitives written in pure Lua.
+      url: https://github.com/somesocks/lua-lockbox
+    - title: LuaCrypto
+      description: Lua bindings to OpenSSL.
+      url: https://github.com/mkottman/luacrypto
+  - title: OCaml
+    links:
+    - title: Digestif
+      description: is a toolbox that implements various cryptographic primitives in C and OCaml.
+      url: https://github.com/mirage/digestif
+    - title: ocaml-tls
+      description: TLS in pure OCaml.
+      url: https://github.com/mirleft/ocaml-tls
+  - title: Objective-C
+    links:
+    - title: CocoaSecurity
+      description: AES, MD5, SHA1, SHA224, SHA256, SHA384, SHA512, Base64, Hex.
+      url: https://github.com/kelp404/CocoaSecurity
+    - title: ObjC Themis
+      description: "ObjC wrapper on Themis for iOS and macOS. High level crypto library for storing data (AES), secure messaging (ECC + ECDSA / RSA + PSS + PKCS#7) and session-oriented, forward secrecy data exchange (ECDH key agreement, ECC & AES encryption)."
+      url: https://github.com/cossacklabs/themis/wiki/Objective-C-Howto
+    - title: ObjectivePGP
+      description: ObjectivePGP is an implementation of OpenPGP protocol for iOS and macOS. OpenPGP is the most widely used email encryption standard.
+      url: https://github.com/krzyzanowskim/ObjectivePGP
+    - title: RNCryptor
+      description: CCCryptor (AES encryption) wrappers for iOS and Mac.
+      url: https://github.com/RNCryptor/RNCryptor
+  - title: PHP
+    links:
+    - title: halite
+      description: Simple library for encryption using `libsodium`.
+      url: https://paragonie.com/project/halite
+    - title: libsodium-laravel
+      description: Laravel Package Abstraction using `libsodium`.
+      url: https://github.com/scrothers/libsodium-laravel
+    - title: PHP Encryption
+      description: Library for encrypting data with a key or password in PHP.
+      url: https://github.com/defuse/php-encryption
+    - title: PHP Themis
+      description: "PHP wrapper on Themis. High level crypto library for storing data (AES), secure messaging (ECC + ECDSA / RSA + PSS + PKCS#7) and session-oriented, forward secrecy data exchange (ECDH key agreement, ECC & AES encryption)."
+      url: https://github.com/cossacklabs/themis/wiki/PHP-Howto
+    - title: TCrypto
+      description: TCrypto is a simple and flexible PHP 5.3+ in-memory key-value storage library.
+      url: https://github.com/timoh6/TCrypto
+  - title: Python
+    links:
+    - title: bcrypt
+      description: Modern password hashing for your software and your servers.
+      url: https://github.com/pyca/bcrypt
+    - title: charm
+      description: Framework for rapidly prototyping cryptosystems.
+      url: https://github.com/JHUISI/charm
+    - title: Crypto-Vinaigrette
+      description: Quantum resistant asymmetric key generation tool for digital signatures.
+      url: https://github.com/aditisrinivas97/Crypto-Vinaigrette
+    - title: cryptography
+      description: Python library which exposes cryptographic recipes and primitives.
+      url: https://cryptography.io/en/latest/
+    - title: cryptopy
+      description: Pure python implementation of cryptographic algorithms and applications.
+      url: https://sourceforge.net/projects/cryptopy/
+    - title: django-cryptography
+      description: Easily encrypt data in Django.
+      url: https://github.com/georgemarshall/django-cryptography
+    - title: ecdsa
+      description: An easy-to-use implementation of ECC with support for ECDSA and ECDH.
+      url: https://github.com/tlsfuzzer/python-ecdsa
+    - title: hashids
+      description: Implementation of [hashids](http://hashids.org) in Python.
+      url: https://github.com/davidaurelio/hashids-python
+    - title: paramiko
+      description: Python implementation of the SSHv2 protocol, providing both client and server functionality.
+      url: http://www.paramiko.org/
+    - title: Privy
+      description: An easy, fast lib to correctly password-protect your data.
+      url: https://github.com/ofek/privy
+    - title: pycryptodome
+      description: Self-contained Python package of low-level cryptographic primitives.
+      url: https://github.com/Legrandin/pycryptodome
+    - title: PyElliptic
+      description: Python OpenSSL wrapper. For modern cryptography with ECC, AES, HMAC, Blowfish.
+      url: https://github.com/yann2192/pyelliptic
+    - title: pynacl
+      description: Python binding to the Networking and Cryptography (NaCl) library.
+      url: https://github.com/pyca/pynacl
+    - title: pythemis
+      description: "Python wrapper on Themis. High level crypto library for storing data (AES), secure messaging (ECC + ECDSA / RSA + PSS + PKCS#7) and session-oriented, forward secrecy data exchange (ECDH key agreement, ECC & AES encryption)."
+      url: https://github.com/cossacklabs/themis/wiki/Python-Howto
+  - title: R
+    links:
+    - title: rscrypt
+      description: Package for a collection of scrypt cryptographic functions.
+      url: https://github.com/rstudio/rscrypt
+  - title: Ruby
+    links:
+    - title: bcrypt-ruby
+      description: Ruby binding for the OpenBSD bcrypt() password hashing algorithm, allowing you to easily store a secure hash of your users' passwords.
+      url: https://github.com/codahale/bcrypt-ruby
+    - title: RbNaCl
+      description: Ruby binding to the Networking and Cryptography (NaCl) library.
+      url: https://github.com/cryptosphere/rbnacl
+    - title: Ruby Themis
+      description: "Ruby wrapper on Themis. High level crypto library for storing data (AES), secure messaging (ECC + ECDSA / RSA + PSS + PKCS#7) and session-oriented, forward secrecy data exchange (ECDH key agreement, ECC & AES encryption)."
+      url: https://github.com/cossacklabs/themis/wiki/Ruby-Howto
+  - title: Rust
+    links:
+    - title: AEADs
+      description: "Authenticated Encryption with Associated Data Algorithms: high-level encryption ciphers."
+      url: https://github.com/RustCrypto/AEADs
+    - title: BLAKE3
+      description: is official Rust and C implementations of the BLAKE3 cryptographic hash function.
+      url: https://github.com/BLAKE3-team/BLAKE3
+    - title: botan-rs
+      description: Botan bindings for Rust.
+      url: https://github.com/randombit/botan-rs
+    - title: cryptoballot
+      description: Cryptographically secure online voting.
+      url: https://github.com/cryptoballot/cryptoballot
+    - title: dalek cryptography
+      description: Fast yet safe mid-level API for ECC, Bulletproofs, and more.
+      url: https://github.com/dalek-cryptography/
+    - title: dryoc
+      description: A pure-Rust, general purpose crypto library that implements libsodium primitives.
+      url: https://github.com/brndnmtthws/dryoc
+    - title: elliptic-curves
+      description: "Collection of pure Rust elliptic curve implementations: NIST P-224, P-256, P-384, P-521, secp256k1, SM2."
+      url: https://github.com/RustCrypto/elliptic-curves
+    - title: formats
+      description: "Cryptography-related format encoders/decoders: DER, PEM, PKCS, PKIX."
+      url: https://github.com/RustCrypto/formats
+    - title: hashes
+      description: Collection of cryptographic hash functions written in pure Rust.
+      url: https://github.com/RustCrypto/hashes
+    - title: mundane
+      description: is a Rust cryptography library backed by BoringSSL that is difficult to misuse, ergonomic, and performant.
+      url: https://github.com/google/mundane
+    - title: ockam
+      description: is a Rust library for end-to-end encryption and mutual authentication.
+      url: https://github.com/ockam-network/ockam
+    - title: octavo
+      description: Highly modular & configurable hash & crypto library.
+      url: https://github.com/libOctavo/octavo
+    - title: orion
+      description: is a cryptography library written in pure Rust. It aims to provide easy and usable crypto while trying to minimize the use of unsafe code.
+      url: https://github.com/orion-rs/orion
+    - title: password-hashes
+      description: Collection of password hashing algorithms, otherwise known as password-based key derivation functions, written in pure Rust.
+      url: https://github.com/RustCrypto/password-hashes
+    - title: proteus
+      description: Axolotl protocol implementation, without header keys, in Rust.
+      url: https://github.com/wireapp/proteus
+    - title: rage
+      description: is a simple, modern, and secure file encryption tool, using the age format.
+      url: https://github.com/str4d/rage
+    - title: recrypt
+      description: A pure-Rust library that implements cryptographic primitives for building a multi-hop Proxy Re-encryption scheme, known as Transform Encryption.
+      url: https://github.com/IronCoreLabs/recrypt-rs
+    - title: ring
+      description: Safe, fast, small crypto using Rust & BoringSSL's cryptography primitives.
+      url: https://github.com/briansmith/ring
+    - title: ronkathon
+      description: Educational, mathematically transparent, well documentated cryptography in rust.
+      url: https://github.com/pluto/ronkathon
+    - title: rust-crypto
+      description: Mostly pure-Rust implementation of various cryptographic algorithms.
+      url: https://github.com/DaGenix/rust-crypto
+    - title: rust-openssl
+      description: OpenSSL bindings for Rust.
+      url: https://github.com/sfackler/rust-openssl
+    - title: rustls
+      description: Rustls is a new, modern TLS library written in Rust.
+      url: https://github.com/ctz/rustls
+    - title: signatures
+      description: "Cryptographic signature algorithms: DSA, ECDSA, Ed25519."
+      url: https://github.com/RustCrypto/signatures
+    - title: snow
+      description: Pure Rust implementation of Trevor Perrin’s [Noise Protocol](https://noiseprotocol.org/noise.html).
+      url: https://github.com/mcginty/snow?tab=readme-ov-file
+    - title: sodiumoxide
+      description: "Sodium Oxide: Fast cryptographic library for Rust (bindings to libsodium)."
+      url: https://github.com/dnaq/sodiumoxide
+    - title: suruga
+      description: TLS 1.2 implementation in Rust.
+      url: https://github.com/klutzy/suruga
+    - title: webpki
+      description: Web PKI TLS X.509 certificate validation in Rust.
+      url: https://github.com/briansmith/webpki
+  - title: Scala
+    links:
+    - title: recrypt
+      description: Transform encryption library for Scala.
+      url: https://github.com/IronCoreLabs/recrypt
+    - title: scrypto
+      description: Cryptographic primitives for Scala.
+      url: https://github.com/input-output-hk/scrypto
+    - title: tsec
+      description: A type-safe, functional, general purpose security and cryptography library.
+      url: https://github.com/jmcardon/tsec
+  - title: Scheme
+    links:
+    - title: chicken-sodium
+      description: Bindings to libsodium crypto library for Chicken Scheme.
+      url: https://github.com/caolan/chicken-sodium
+    - title: crypto-tools
+      description: Useful cryptographic primitives for Chicken Scheme.
+      url: https://wiki.call-cc.org/eggref/5/crypto-tools
+    - title: guile-gnutls
+      description: GnuTLS bindings for GNU Guile.
+      url: https://gitlab.com/gnutls/guile/
+    - title: guile-ssh
+      description: libssh bindings for GNU Guile.
+      url: https://github.com/artyom-poptsov/guile-ssh
+    - title: industria
+      description: Motley assortment of cryptographic primitives, OpenSSH, DNS.
+      url: https://gitlab.com/weinholt/industria
+  - title: Swift
+    links:
+    - title: CryptoSwift
+      description: Crypto related functions and helpers for Swift implemented in Swift programming language.
+      url: https://github.com/krzyzanowskim/CryptoSwift
+    - title: IDZSwiftCommonCrypto
+      description: Wrapper for Apple's [CommonCrypto](https://opensource.apple.com/source/CommonCrypto/) library written in Swift.
+      url: https://github.com/iosdevzone/IDZSwiftCommonCrypto
+    - title: OpenSSL
+      description: Swift OpenSSL for macOS and Linux.
+      url: https://github.com/Zewo/OpenSSL
+    - title: SweetHMAC
+      description: Tiny and easy to use Swift class to encrypt strings using HMAC algorithms.
+      url: https://github.com/jancassio/SweetHMAC
+    - title: Swift-Sodium
+      description: Swift interface to the Sodium library for common crypto operations for iOS and macOS.
+      url: https://github.com/jedisct1/swift-sodium
+    - title: SwiftSSL
+      description: Elegant crypto toolkit in Swift.
+      url: https://github.com/SwiftP2P/SwiftSSL
+    - title: SwiftThemis
+      description: "Swift wrapper on Themis for iOS and macOS. High level crypto library for storing data (AES), secure messaging (ECC + ECDSA / RSA + PSS + PKCS#7) and session-oriented, forward secrecy data exchange (ECDH key agreement, ECC & AES encryption)."
+      url: https://github.com/cossacklabs/themis/wiki/Swift-Howto
+- title: Resources
+  subcategories:
+  - title: Blogs
+    links:
+    - title: A Few Thoughts on Cryptographic Engineering
+      description: Some random thoughts about crypto.
+      url: http://blog.cryptographyengineering.com/
+    - title: Bristol Cryptography Blog
+      description: Official blog for the University of Bristol cryptography research group. It's a group blog, primarily targeted towards cryptographers and crypto students.
+      url: http://bristolcrypto.blogspot.co.uk/
+    - title: Charles Engelke's Blog
+      description: WebCrypto Blog Posts.
+      url: https://blog.engelke.com/tag/webcrypto/
+    - title: Root Labs rdist
+      description: Nate Lawson and his co-authors write on a variety of topics including hardware implementation, cryptographic timing attacks, DRM, and the Commodore 64.
+      url: https://rdist.root.org/
+    - title: Salty Hash
+      description: Covers topics on encryption, data control, privacy, and security.
+      url: https://blog.ironcorelabs.com
+    - title: Schneier on security
+      description: One of the oldest and most famous security blogs. Bruce covers topics from block cipher cryptanalysis to airport security.
+      url: https://www.schneier.com/
+  - title: Mailing lists
+    links:
+    - title: metzdowd.com
+      description: "\"Cryptography\" is a low-noise moderated mailing list devoted to cryptographic technology and its political impact."
+      url: http://www.metzdowd.com/mailman/listinfo/cryptography
+    - title: Modern Crypto
+      description: Forums for discussing modern cryptographic practice.
+      url: https://moderncrypto.org/
+    - title: randombit.net
+      description: List for general discussion of cryptography, particularly the technical aspects.
+      url: https://lists.randombit.net/mailman/listinfo/cryptography
+  - title: Web-tools
+    links:
+    - title: Boxentriq
+      description: Easy to use tools for analysis and code-breaking of the most frequent ciphers, including Vigenère, Beaufort, Keyed Caesar, Transposition Ciphers, etc.
+      url: https://www.boxentriq.com/code-breaking
+    - title: Cryptolab
+      description: is a set of cryptography related tools.
+      url: http://manansingh.github.io/Cryptolab-Offline/cryptolab.html
+    - title: CrypTool
+      description: Great variety of ciphers, encryption methods and analysis tools are introduced, often together with illustrated examples.
+      url: http://www.cryptool-online.org/
+    - title: CyberChef
+      description: a web app for encryption, encoding, compression, and data analysis.
+      url: https://gchq.github.io/CyberChef/
+    - title: factordb.com
+      description: Factordb.com is tool used to store known factorizations of any number.
+      url: http://factordb.com/
+    - title: keybase.io
+      description: Keybase maps your identity to your public keys, and vice versa.
+      url: https://keybase.io/
+  - title: Web-sites
+    links:
+    - title: Applied Crypto Hardening
+      description: A lot ready to use best practice examples for securing web servers and more.
+      url: https://bettercrypto.org/
+    - title: Cryptocurrencies Dashboard
+      description: A dashboard of most active cryptocurrencies discussed on Reddit.
+      url: https://dashboard.nbshare.io/apps/reddit/top-crypto-subreddits/
+    - title: Cryptography Stackexchange
+      description: Cryptography Stack Exchange is a question and answer site for software developers, mathematicians and others interested in cryptography.
+      url: http://crypto.stackexchange.com/
+    - title: Cryptohack
+      description: A platform with lots of interactive cryptography challenges, similar to Cryptopals.
+      url: https://cryptohack.org/
+    - title: Cryptopals Crypto Challenges
+      description: A series of applied cryptography challenges, starting from very basic challenges, such as hex to base 64 challanges, and gradually increasing the difficulty up to abstract algebra.
+      url: http://cryptopals.com/
+    - title: Eliptic Curve Calculator
+      description: simple form that allows to calculate elliptic curve public keys and signatures. Features include ability to create custom curves and different signature types
+      url: "https://paulmillr.com/noble/#demo"
+    - title: Garykessler Crypto
+      description: An Overview of Cryptography.
+      url: http://www.garykessler.net/library/crypto.html
+    - title: IACR
+      description: The International Association for Cryptologic Research is a non-profit scientific organization whose purpose is to further research in cryptology and related fields.
+      url: https://www.iacr.org/
+    - title: Learn Cryptography
+      description: Dedicated to helping people understand how and why the cryptographic systems they use everyday without realizing work to secure and protect their privacy.
+      url: https://learncryptography.com/
+    - title: Subreddit of Cryptography
+      description: This subreddit is intended for links and discussions surrounding the theory and practice of strong cryptography.
+      url: https://www.reddit.com/r/cryptography/
+    - title: TikZ for Cryptographers
+      description: A collection of block diagrams of common cryptographic functions drawn in TikZ to be used in research papers and presentations written in LaTeX.
+      url: https://www.iacr.org/authors/tikz/
+    - title: WebCryptoAPI
+      description: This specification describes a JavaScript API for performing basic cryptographic operations in web applications, such as hashing, signature generation and verification, and encryption and decryption.
+      url: https://www.w3.org/TR/WebCryptoAPI/

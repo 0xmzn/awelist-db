@@ -1,0 +1,423 @@
+- title: Resources
+  subcategories:
+  - title: Books
+    links:
+    - title: ClojureScript Unraveled
+      description: An open source book about the ClojureScript language that covers all the language features, how to use the compiler and the tooling for building applications and libraries.
+      url: https://leanpub.com/clojurescript-unraveled
+    - title: ClojureScript Unraveled (2nd edition)
+      description: An open source book about the ClojureScript language that covers all the language features, how to use the compiler and the tooling for building applications and libraries.
+      url: https://funcool.github.io/clojurescript-unraveled/
+    - title: "ClojureScript: Up and Running"
+      description: An introduction to ClojureScript written by big guns of Clojure Stuart Sierra and Luke VanderHart.
+      url: https://shop.oreilly.com/product/0636920025139.do
+    - title: Clojure, The Essential Reference
+      description: A reference book on the Clojure language and standard library.
+      url: https://www.manning.com/books/clojure-the-essential-reference
+    - title: Etudes for ClojureScript
+      description: A hands-on-book of 30 companion exercises or études for introducing ClojureScript.
+      url: https://shop.oreilly.com/product/0636920043584.do
+    - title: Learning ClojureScript
+      description: Master the art of agile single page web application development with ClojureScript.
+      url: https://www.packtpub.com/web-development/learning-clojurescript
+    - title: Transforming Data with ClojureScript
+      description: A beginner's guide to ClojureScript with interactive examples and exercises, "focusing on the main task that programming does—transforming data".
+      url: https://langintro.com/cljsbook
+  - title: Courses
+    links:
+    - title: ClojureScript Koans
+      description: A great way to start learning Clojure and ClojureScript on the web with interactive challanges.
+      url: http://clojurescriptkoans.com/
+    - title: Lambda Island
+      description: A full-stack web development course including front-end with ClojureScript, back-end with Clojure, language essentials, security, internet standards and system administration.
+      url: https://lambdaisland.com/
+    - title: Learn Reagent
+      description: An introduction to ClojureScript with Reagent for developers. 1 hour free content is available. [learn re-frame](https://www.learnreframe.com/) is its follow up.
+      url: https://www.learnreagent.com/
+    - title: Learning ClojureScript
+      description: A 2h 11m long introduction to Clojurescript by O'Really Online Learning. Also available on [Udemy](https://www.udemy.com/course/learning-clojurescript/).
+      url: https://purelyfunctional.tv/
+  - title: Videos
+    links:
+    - title: ClojureScript for Skeptics
+      description: Derek Slager's talk for Clojure Conj 2015 where he is Discussing the many reasons why ClojureScript is in fact a very pragmatic language to consider for web development.
+      url: https://www.youtube.com/watch?v=gsffg5xxFQI
+    - title: Interactive programming Flappy Bird in ClojureScript
+      description: A 5 minutes video from 2014 demostrating the power of ClojureScript's developer experience.
+      url: https://www.youtube.com/watch?v=KZjFVdU8VLI
+- title: Awesome ClojureScript
+  subcategories:
+  - title: Canvas
+    links:
+    - title: Monet
+      description: A small ClojureScript library to make it easier to work with canvas and visuals.
+      url: https://github.com/rm-hull/monet
+    - title: Quamolit
+      description: A tiny declarative animation library , inspired by React.
+      url: https://github.com/Quamolit/quamolit
+  - title: Client/Server Communication
+    links:
+    - title: cljs-ajax
+      description: A simple Ajax client for ClojureScript and Clojure.
+      url: https://github.com/JulianBirch/cljs-ajax
+    - title: Fetch
+      description: A ClojureScript library that makes client/server interaction painless.
+      url: https://github.com/LightTable/fetch
+  - title: Code Analysis
+    links:
+    - title: kibit
+      description: Static code analyzer to find patterns of code that could be rewritten with a more idiomatic function or macro.
+      url: https://github.com/jonase/kibit
+  - title: Data Serialization
+    links:
+    - title: Cljson
+      description: Clojure/ClojureScript library for accelerated browser data deserialization.
+      url: https://github.com/tailrecursion/cljson
+    - title: Transit
+      description: A data interchange format and set of libraries for conveying values between applications written in different programming languages.
+      url: https://github.com/cognitect/transit-cljs
+  - title: Data Visualization
+    links:
+    - title: C2
+      description: It lets you declaratively create HTML and SVG markup based on data.
+      url: https://keminglabs.com/c2
+  - title: Database
+    links:
+    - title: Datascript
+      description: An immutable in-memory database and Datalog query engine in ClojureScript.
+      url: https://github.com/tonsky/datascript
+    - title: Jaki
+      description: A simple ClojureScript CouchDB client.
+      url: https://github.com/pandeiro/jaki
+    - title: Konserve
+      description: A clojuresque key-value/document store protocol with core.async.
+      url: https://github.com/replikativ/konserve
+    - title: specql
+      description: Library for simple PostgreSQL queries with namespaced keys.
+      url: https://github.com/tatut/specql
+  - title: Development
+    links:
+    - title: Ambly
+      description: A ClojureScript REPL into iOS JavaScriptCore.
+      url: https://github.com/omcljs/ambly
+    - title: cljs-devtools
+      description: Better presentation of ClojureScript values in Chrome Devtools.
+      url: https://github.com/binaryage/cljs-devtools
+    - title: Devcards
+      description: Devcards aims to provide a visual REPL experience for ClojureScript.
+      url: https://github.com/bhauman/devcards
+    - title: Instaparse
+      description: It aims to be the simplest way to build parsers in ClojureScript.
+      url: https://github.com/lbradstreet/instaparse-cljs
+    - title: lein-cljsbuild
+      description: A Leiningen plugin to make ClojureScript development easy.
+      url: https://github.com/emezeske/lein-cljsbuild
+    - title: lein-figwheel
+      description: Leiningen plugin that pushes ClojureScript code changes to the client.
+      url: https://github.com/bhauman/lein-figwheel
+    - title: Lumo
+      description: Fast, cross-platform, standalone ClojureScript environment.
+      url: https://github.com/anmonteiro/lumo
+    - title: Planck
+      description: A stand-alone ClojureScript REPL for macOS and Linux based on JavaScriptCore.
+      url: https://github.com/mfikes/planck
+    - title: Ribol
+      description: Conditional restarts for clojure/clojurescript.
+      url: http://docs.caudate.me/ribol/
+    - title: shadow-cljs
+      description: ClojureScript compilation made easy
+      url: https://github.com/thheller/shadow-cljs
+    - title: Truss
+      description: An opinionated assertions API for Clojure/ClojureScript.
+      url: https://github.com/ptaoussanis/truss
+  - title: Document Object Model
+    links:
+    - title: cljs-binding
+      description: It binds html elements to ClojureScript functions.
+      url: https://github.com/fluentsoftware/cljs-binding
+    - title: Crate
+      description: A ClojureScript implementation of Hiccup.
+      url: https://github.com/ibdknox/crate
+    - title: Dominator
+      description: Virtual-Dom in ClojureScript.
+      url: https://github.com/dubiousdavid/dominator
+    - title: Dommy
+      description: A no-nonsense ClojureScript templating and DOM manipulation library.
+      url: https://github.com/plumatic/dommy
+    - title: Enfocus
+      description: A DOM manipulation and templating library for ClojureScript inspired by Enlive.
+      url: http://ckirkendall.github.io/enfocus-site/
+    - title: Freactive
+      description: A high-performance, pure Clojurescript, declarative DOM library inspired by reagent, om, reflex and hiccup.
+      url: https://github.com/aaronc/freactive
+    - title: Hiccups
+      description: A ClojureScript port of the Hiccup.
+      url: https://github.com/teropa/hiccups
+    - title: Hickory
+      description: It parses HTML into Clojure data structures, so you can analyze, transform, and output back to HTML.
+      url: https://github.com/davidsantiago/hickory
+    - title: json-html
+      description: Provide JSON and get a DOM node with a human representation of that JSON.
+      url: https://github.com/yogthos/json-html
+    - title: Kioo
+      description: DOM manipulation and templating library for Facebook's React and Om in ClojureScript.
+      url: https://github.com/ckirkendall/kioo
+    - title: Respo
+      description: A responsive DOM library, inspired by React.
+      url: https://github.com/mvc-works/respo
+    - title: Sablono
+      description: Lisp/Hiccup style templating for Facebook's React in ClojureScript.
+      url: https://github.com/r0man/sablono
+  - title: Documentation
+    links:
+    - title: codox
+      description: A tool for generating API documentation from Clojure or ClojureScript source code.
+      url: https://github.com/weavejester/codox
+  - title: Graphics
+    links:
+    - title: geom
+      description: A 2D/3D geometry toolkit for Clojure/Clojurescript.
+      url: https://github.com/thi-ng/geom
+    - title: Quil
+      description: A processing and graphics programming library.
+      url: https://github.com/quil/quil
+  - title: HTTP Handler
+    links:
+    - title: Castra
+      description: An HTTP remote procedure call handler for Clojure.
+      url: https://github.com/hoplon/castra
+  - title: Internationalization
+    links:
+    - title: Tempura
+      description: A Clojure(Script) i18n library, succeeding Tower
+      url: https://github.com/ptaoussanis/tempura
+    - title: Tower
+      description: A Clojure(Script) i18n & L10n library.
+      url: https://github.com/ptaoussanis/tower
+  - title: JavaScript Interoperability
+    links:
+    - title: CLJSJS
+      description: An easy way for Clojurescript developers to depend on Javascript libraries.
+      url: http://cljsjs.github.io/
+    - title: Jayq
+      description: A ClojureScript wrapper for jQuery.
+      url: https://github.com/ibdknox/jayq
+    - title: Purnam
+      description: A ClojureScript library designed to provide better clojurescript/javascript interop, testing and documentation tools.
+      url: https://github.com/zcaudate/purnam
+    - title: Pylon
+      description: A Javascript class system in 100% Clojurescript.
+      url: https://github.com/bodil/pylon
+  - title: CSS tools
+    links:
+    - title: Garden
+      description: A library for rendering CSS in Clojure and ClojureScript.
+      url: https://github.com/noprompt/garden
+    - title: stylefy
+      description: stylefy makes it possible to define UI component styles as Clojure data and attach them into components easily without writing CSS selectors
+      url: https://github.com/jarzka/stylefy
+  - title: Miscellaneous
+    links:
+    - title: Automat
+      description: A Clojure(Script) library for defining and using finite-state automata, inspired by Ragel.
+      url: https://github.com/ztellman/automat
+    - title: Bardo
+      description: A Clojure(Script) library for functional interpolation and transitions.
+      url: https://github.com/pleasetrythisathome/bardo
+    - title: core.async
+      description: A Clojure(Script) library designed to provide facilities for async programming and communication.
+      url: https://github.com/clojure/core.async/
+    - title: Entanglement
+      description: It creates atoms from other atoms and links the data together.
+      url: https://github.com/Frozenlock/entanglement
+    - title: inflections-clj
+      description: Rails-like inflection library for Clojure and ClojureScript.
+      url: https://github.com/r0man/inflections-clj
+    - title: Keybind
+      description: Library for handling key bindings (shortcuts) in browser.
+      url: https://github.com/piranha/keybind
+    - title: markdown-clj
+      description: Markdown parser in Clojure/ClojureScript.
+      url: https://github.com/yogthos/markdown-clj
+    - title: namespacefy
+      description: A simple Clojure(Script) library which aims to make it easy to keep map keys namespaced, no matter where your data comes from.
+      url: https://github.com/Jarzka/namespacefy
+    - title: om-tools
+      description: It aims to provide higher-order abstractions and utilities frequently useful when building components with Om's API.
+      url: https://github.com/plumatic/om-tools
+    - title: reforms
+      description: Beautiful Bootstrap 3 forms for Om and Reagent.
+      url: https://github.com/bilus/reforms
+    - title: reagent-forms
+      description: Bootstrap form components for Reagent.
+      url: https://github.com/reagent-project/reagent-forms/
+    - title: Sepal.clj
+      description: A library to generate Clojure code from a vector of strings and vectors with macro system.
+      url: https://github.com/Cirru/sepal.clj
+    - title: React.js
+      description: Interface
+      url: https://facebook.github.io/react/
+    - title: Brutha
+      description: A simple and functional ClojureScript interface to React.
+      url: https://github.com/weavejester/brutha
+    - title: cljsx
+      description: "[JSX](https://reactjs.org/docs/introducing-jsx.html) for Clojure and ClojureScript, also works with [Inferno](https://infernojs.org), [Nerv](https://nerv.aotu.io/), [Preact](https://preactjs.com/), [Snabbdome](https://github.com/snabbdom/snabbdom) and others."
+      url: https://github.com/peterhudec/cljsx
+    - title: Helix
+      description: A simple, easy to use library for React development in ClojureScript with very few semantics on top of React.
+      url: https://github.com/lilactown/helix
+    - title: hx
+      description: Another simple, easy to use library for React development in ClojureScript.
+      url: https://github.com/Lokeh/hx
+    - title: Om
+      description: A powerful interface to React, makes use of its object oriented structures.
+      url: https://github.com/omcljs/om
+    - title: Quiescent
+      description: It favors functional style, fully stateless.
+      url: https://github.com/levand/quiescent
+    - title: re-com
+      description: A ClojureScript library of reusable components for Reagent.
+      url: https://github.com/Day8/re-com
+    - title: Reagent
+      description: Minimalistic, feature complete.
+      url: http://reagent-project.github.io/
+    - title: Rum
+      description: Decomplected, extensible, simple.
+      url: https://github.com/tonsky/rum
+  - title: Reactive Programming
+    links:
+    - title: Javelin
+      description: A Functional Reactive Programming library for ClojureScript.
+      url: https://github.com/hoplon/javelin
+    - title: Manifold-cljs
+      description: A port of [Manifold](https://github.com/ztellman/manifold) to ClojureScript.
+      url: https://github.com/dm3/manifold-cljs
+    - title: Reagi
+      description: An FRP library for Clojure and ClojureScript, built on top of core.async.
+      url: https://github.com/weavejester/reagi
+    - title: rx-cljs
+      description: A ClojureScript wrapper for Reactive Extensions (Rx) for Javascript.
+      url: https://github.com/leonardoborges/rx-cljs
+    - title: Yolk
+      description: A thin ClojureScript wrapper around bacon.js.
+      url: https://github.com/Cicayda/yolk
+  - title: Routing
+    links:
+    - title: Bidi
+      description: A Clojure(script) data driven routing library.
+      url: https://github.com/juxt/bidi
+    - title: Router
+      description: Bidirectional Ring router for Clojure/Script. REST oriented.
+      url: https://github.com/darkleaf/router
+    - title: Secretary
+      description: A client-side router for ClojureScript.
+      url: https://github.com/gf3/secretary
+    - title: Silk
+      description: An isomorphic routing library for Clojure & ClojureScript.
+      url: https://github.com/DomKM/silk
+  - title: State Management
+    links:
+    - title: component
+      description: Managed lifecycle of stateful objects in Clojure(Script).
+      url: https://github.com/stuartsierra/component
+    - title: hodgepodge
+      description: A idiomatic ClojureScript interface to HTML5 Storage.
+      url: http://funcool.github.io/hodgepodge/
+    - title: mount
+      description: A beautifl idiomatic state management library.
+      url: https://github.com/tolitius/mount
+    - title: plato
+      description: Incrementally persists atom state to Local Storage in ClojureScript.
+      url: https://github.com/eneroth/plato
+    - title: storage-atom
+      description: ClojureScript atoms backed by HTML5 web storage.
+      url: https://github.com/alandipert/storage-atom
+    - title: Tuck
+      description: A micro framework for building Reagent apps that have a clean separation of view code and event processing code.
+      url: https://github.com/tatut/tuck
+    - title: Waltz
+      description: A ClojureScript library that helps manage state in client-side applications using non-deterministic finite state machines.
+      url: https://github.com/ibdknox/waltz
+  - title: Testing
+    links:
+    - title: cljs.test
+      description: Integrated test framework for ClojureScript (merged from [clojurescript.test](https://github.com/cemerick/clojurescript.test))
+      url: https://github.com/clojure/clojurescript/wiki/Testing
+    - title: Expectations
+      description: A minimalist's unit testing framework.
+      url: http://jayfields.com/expectations/
+    - title: Speclj
+      description: A TDD/BDD framework for Clojure and ClojureScript.
+      url: https://github.com/slagyr/speclj
+    - title: test.check
+      description: A generative property-based testing tool inspired by QuickCheck.
+      url: https://github.com/clojure/test.check
+  - title: Validation
+    links:
+    - title: Bouncer
+      description: A validation DSL for Clojure & Clojurescript applications.
+      url: https://github.com/leonardoborges/bouncer
+    - title: form-validator-cljs
+      description: Validate forms with spec and fn.
+      url: https://github.com/kwladyka/form-validator-cljs
+    - title: Validateur
+      description: A Clojure validation library inspired by Ruby's ActiveModel.
+      url: http://clojurevalidations.info/
+  - title: Web Framework & Template
+    links:
+    - title: atw-om
+      description: A web application template with Clojure/Compojure, ClojureScript/Om & core.async.
+      url: https://github.com/zaiste/atw-om
+    - title: Chestnut
+      description: An Application template for ClojureScript/Om with live reloading.
+      url: https://github.com/plexus/chestnut
+    - title: Clops
+      description: An opinionated, full stack and easy to use web framework.
+      url: https://github.com/sveri/closp
+    - title: descjop
+      description: A template for Web based desktop application with Electron.
+      url: https://github.com/karad/lein_template_descjop
+    - title: electron-template
+      description: A template for creating web based desktop applications with Electron, ClojureScript and Reagent.
+      url: https://github.com/ducky427/electron-template
+    - title: Fulcro
+      description: A library for development of single-page full-stack web applications in clj/cljs.
+      url: http://fulcrologic.github.io/fulcro
+    - title: Hoplon
+      description: Write everything in Clojure and ClojureScript, clientside and serverside.
+      url: http://hoplon.io
+    - title: Keechma
+      description: Micro frontend framework for ClojureScript and Reagent.
+      url: http://keechma.com
+    - title: Luminus
+      description: It aims to provide a robust, scalable, and easy to use platform.
+      url: http://www.luminusweb.net/
+    - title: Macchiato
+      description: It aims to provide an easy to use platform for Node.js.
+      url: https://github.com/macchiato-framework/macchiato-core
+    - title: Mies
+      description: A minimal ClojureScript project template.
+      url: https://github.com/swannodette/mies
+    - title: Mr-Clean
+      description: A reagent compatible library without react.js dependency.
+      url: https://bitbucket.org/sonwh98/mr-clean
+    - title: Precept
+      description: A declarative programming framework.
+      url: https://github.com/CoNarrative/precept
+    - title: re-frame
+      description: A Reagent Framework For Writing SPAs, in Clojurescript.
+      url: https://github.com/Day8/re-frame
+    - title: Tenzing
+      description: A ClojureScript template with no backend that uses Boot.
+      url: http://martinklepsch.github.io/tenzing/
+    - title: WebFUI
+      description: Client-Side Web Framework for ClojureScript.
+      url: https://github.com/drcode/webfui
+  - title: WebSockets
+    links:
+    - title: Chord
+      description: Designed to bridge the gap between the triad of CLJ/CLJS, web-sockets and core.async.
+      url: https://github.com/jarohen/chord
+    - title: Sente
+      description: Clojure(Script) + core.async + WebSockets/Ajax.
+      url: https://github.com/ptaoussanis/sente

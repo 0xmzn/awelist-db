@@ -1,0 +1,533 @@
+- title: Learning
+  subcategories:
+  - title: Technical Tutorials
+    links:
+    - title: "\"skill\" tag on learn.sparkfun.com"
+      description: A wide variety of technical tutorials on various EE related skills.
+      url: https://learn.sparkfun.com/tutorials/tags/skill
+    - title: Soldering is Easy
+      description: Comic book that goes over the basics of soldering that has been translated into quite a few languages.
+      url: https://mightyohm.com/blog/2011/04/soldering-is-easy-comic-book/
+    - title: Uses of Different Soldering Iron Tips
+      description: Covers what all those different soldering iron tips are good for.
+      url: https://www.instructables.com/id/Uses-of-Different-Soldering-Iron-Tips/
+    - title: How to design a motherboard for your electronics project
+      description: Introductory tutorial on Schematic & PCB design
+      url: https://www.staycaffeinated.com/2021/02/21/how-to-design-a-motherboard-for-your-project-part-1
+  - title: Courses
+    links:
+    - title: "Khan Academy - Electrical Engineering"
+      description: Non-profit learning platform with a full course on electrical engineering and related topics.
+      url: https://www.khanacademy.org/science/electrical-engineering
+    - title: NEETS (Navy Electricity and Electronics Training Series)
+      description: U.S. Navy Non-Resident Training Course Material.
+      url: https://www.fcctests.com/neets/Neets.htm
+    - title: NPTEL
+      description: Has all free engineering courses including electronics, electrical and communcation engineering.
+      url: https://nptel.ac.in/course.html
+    - title: Udemy courses related to Electronics
+      description: Top paid courses available on Udemy.
+      url: https://www.udemy.com/topic/electronics/
+    - title: Coursera courses related to Electronics
+      description: Includes some free courses that provide e-certificates on completion.
+      url: https://www.coursera.org/courses?query=electronics
+  - title: Theory
+    links:
+    - title: Electronics textbook
+      description: Text covers design and function of electronic circuits and components, DC analysis, and AC analysis.
+      url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Electronics.pdf
+    - title: Student Handbook
+      description: Language used in this book easily understandable covers evolution, fundamentals, diode, rectifiers, transistors and its applications, SCR, DIAC and TRIAC.
+      url: http://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Basic_Electronics_XI.pdf
+    - title: Electronics circuits and systems
+      description: Quality free e-book covering all topics under circuits and systems, highly recommended for conceptual understanding.
+      url: http://aems.edu.sd/wp-content/uploads/2019/02/Electronics-Circuits-and-Systems-Fourth-Edition-PDFDrive.com-.pdf
+    - title: Lessons In Electric Circuits
+      description: Free high quality textbooks and worksheets with emphasis on theory, simulation, and the socratic method.
+      url: https://www.ibiblio.org/kuphaldt/electricCircuits/
+    - title: "Ultimate Electronics: Practical Circuit Design and Analysis"
+      description: Free online book with interactive schematics & simulations by CircuitLab (under development).
+      url: https://ultimateelectronicsbook.com/
+  - title: University Course Archives
+    links:
+    - title: Berkeley EECS
+      description: Comprehensive EE & CS course website archives.
+      url: http://inst.eecs.berkeley.edu/classes-eecs.html
+    - title: Dr. Jacob Baker
+      description: Courses and tutorials, professor at The University of Nevada, Las Vegas.
+      url: http://cmosedu.com
+    - title: Dr. Abraham
+      description: ", [Dr. McDermot](http://users.ece.utexas.edu/~mcdermot/), and [Dr. Valvano](http://users.ece.utexas.edu/~valvano/) - Courses materials, professors at UT Austin"
+      url: https://www.cerc.utexas.edu/~jaa/teaching.html
+- title: Documentation
+  links:
+  - title: Inkscape Electric Symbols
+    description: Circuit Drawing Symbols for Inkscape
+    url: https://github.com/upb-lea/Inkscape_electric_Symbols
+  - title: Tabula
+    description: Extract tabular data from a pdf, very useful for extracting pin tables or part characteristics from datasheets.
+    url: http://tabula.ondata.it/
+  - title: WebPlotDigitizer
+    description: Extract data from plots, charts, etc., very useful for getting part performance curves from datasheets.
+    url: https://automeris.io/WebPlotDigitizer/
+  - title: WaveDrom
+    description: Create waveforms and timing diagrams from a JSON description file.
+    url: https://wavedrom.com/
+  - title: tscircuit
+    description: Open source EDA package for schematic and PCB design using React
+    url: https://tscircuit.com
+- title: Simulators
+  subcategories:
+  - title: Analog and Mixed Signal Circuit Simulators
+    links:
+    - title: LTspice
+      description: The industry standard free SPICE circuit simulator from Linear Technologies. Also see the unofficial [LTwiki](http://ltwiki.org/?title=Main_Page) and [Group](https://groups.io/g/LTspice).
+      url: https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html
+    - title: ngspice
+      description: Open source SPICE circuit simulator.
+      url: http://ngspice.sourceforge.net/
+    - title: Circuit JS/Falstad
+      description: Free, open source online simulator with electron flow visualization (rewrite of original Java applet by Paul Falstad).
+      url: http://www.falstad.com/circuit/circuitjs.html
+    - title: EveryCircuit
+      description: Free to try online, visual, interactive circuit simulator for simpler circuits.
+      url: https://everycircuit.com
+    - title: Qucs
+      description: Open source, cross-platform, non-SPICE-based circuit simulator, with with S-parameter and Harmonic Balance capability.
+      url: http://qucs.sourceforge.net/
+    - title: Qucs-S
+      description: Open source fork of Qucs using SPICE for simulation.
+      url: https://ra3xdh.github.io/
+    - title: QucsStudio
+      description: Free, closed-source, Windows-only fork of Qucs with a similar interface, new engine, and more features.
+      url: http://qucsstudio.de/
+    - title: Open Circuit Design Software
+      description: Open Source, full EDA suite chip design suite, focused on keeping up with commercial tools.
+      url: http://opencircuitdesign.com
+    - title: TINA-TI
+      description: Exclusive [DesignSoft-TINA](https://www.tina.com) build for Texas Instruments, bundled with Texas Instruments Models.
+      url: http://www.ti.com/tool/TINA-TI
+    - title: CppSim
+      description: Free, open source circuit simulator that leverages the C++ language to achieve very fast simulation times.
+      url: https://www.cppsim.com/
+    - title: Scilab with Xcos
+      description: Free, open source numerical computing alternative to MATLAB. Xcos provides Electrical System modeling capability similar to Simulink.
+      url: https://www.scilab.org/
+    - title: iCircuit
+      description: Easy to use electronic circuit simulator, its advanced simulation engine can handle both analog and digital circuits and features realtime always-on analysis.
+      url: http://icircuitapp.com/
+    - title: Micro-Cap
+      description: Professional-grade mixed signal simulator with wide variety of interactive simulation types.
+      url: https://web.archive.org/web/20190714060750mp_/http://www.spectrum-soft.com/download/download.shtm
+    - title: GeckoCIRCUITS
+      description: Open Source Power Electronic Circuit Simulator. [GitHub Project](https://github.com/geckocircuits/GeckoCIRCUITS). Direct [download link](http://gecko-simulations.com/GeckoCIRCUITS/GeckoCIRCUITS.zip) due to broken website.
+      url: https://de.wikipedia.org/wiki/GeckoCircuits
+    - title: Proteus
+      description: PCB Design and Circuit Simulator Software.
+      url: https://www.labcenter.com/
+  - title: Verilog HDL Simulators
+    links:
+    - title: Verilator
+      description: Free, open source Verilog compiler. Test benches are in C++ or SystemC. Very fast, but limted to 2-state, cycle-based simulation, and synthesizeable code only.
+      url: https://www.veripool.org/wiki/verilator
+    - title: Icarus Verilog
+      description: Free, open source verilog interpreter. Test benches are in behavioral verilog. Simulation is 4-state, and event-based.
+      url: http://iverilog.icarus.com/
+- title: Gerber Viewers
+  subcategories:
+  - title: Online
+    links:
+    - title: Tracespace Viewer
+      description: Gerber viewer that lets you inspect the individual layers as well as the board preview.
+      url: https://tracespace.io/
+    - title: Gerblook
+      description: Online Gerber viewer powered by Gerbv.
+      url: https://www.gerblook.org/
+    - title: Mayhew Labs 3dpcb
+      description: 3D Gerber viewer.
+      url: http://mayhewlabs.com/3dpcb
+    - title: CircuitPeople
+      description: No frills 2D layer viewer for Gerbers, without the excessive processing.
+      url: https://circuitpeople.com
+    - title: Stackrate Viewer
+      description: Easy to use online gerber viewer with trace hovering and measurement tools.
+      url: https://stackrate.de/viewer/
+  - title: Installable
+    links:
+    - title: Gerbv
+      description: Excellent Gerber viewer for Linux and BSD.
+      url: http://gerbv.geda-project.org/
+    - title: KiCAD Gerbview
+      description: The KiCAD gerber viewer.
+      url: https://kicad.org/
+    - title: GC-Prevue
+      description: Commercial with free version. Can handle some gerbers better than Gerbv and KiCAD.
+      url: http://www.graphicode.com/GC-Prevue_Gerber_Viewer
+    - title: ZofZPCB
+      description: FREE 3D Gerber Viewer.
+      url: https://www.zofzpcb.com/
+- title: Free EDA Packages
+  links:
+  - title: KiCad
+    description: Open source EDA package with push and shove router, differential pairs and much more.
+    url: https://kicad.org/
+  - title: Eagle
+    description: One of the most popular EDA packages due to it's (board size restricted) free version.
+    url: https://www.autodesk.com/products/eagle/overview
+  - title: DesignSpark PCB
+    description: Gratis EDA package without restrictions, sponserd by RS Components.
+    url: https://www.rs-online.com/designspark/pcb-software
+  - title: Altium CircuitMaker
+    description: Free package from the maker of the go to pro software.
+    url: https://circuitmaker.com/
+  - title: gEDA
+    description: Another open source package, good for people that like scripting and makefiles, Linux and BSD only.
+    url: http://geda-project.org
+  - title: DipTrace
+    description: Quality Schematic Capture and PCB Design software with (pin and signal layer restricted) free version.
+    url: https://diptrace.com
+  - title: LibrePCB
+    description: A new, powerful and intuitive EDA tool for everyone, cross-platform and GNU GPLv3.
+    url: https://librepcb.org/
+  - title: Horizon EDA
+    description: A free and open source EDA tool with the focus on shortcut operation.
+    url: https://github.com/horizon-eda/horizon
+  - title: EasyEDA
+    description: Easy to use with both browser based and cross platform app versions. Integrates [LCSC](https://www.lcsc.com/products) and [JLCPCB](https://jlcpcb.com/parts) component catalogs with 3D models.
+    url: https://easyeda.com/
+- title: Paid EDA Packages
+  links:
+  - title: Altium
+    description: PCB Design Software & Tools.
+    url: https://www.altium.com/
+  - title: Proteus
+    description: PCB Design and Circuit Simulator Software.
+    url: https://www.labcenter.com/
+- title: CAD Specific
+  subcategories:
+  - title: KiCad
+    links:
+    - title: Xesscorp's list of KiCad 3rd party tools
+      description: ""
+      url: https://github.com/xesscorp/kicad-3rd-party-tools
+    - title: Contextual Electronics' Shine on You Crazy KiCad
+      description: Beginner video tutorial that gets you to a manufactured board as quickly as possible.
+      url: https://contextualelectronics.com/courses/shine-on-you-crazy-kicad/
+    - title: Contextual Electronics' Getting to Blinky Tutorial
+      description: A more comprehensive beginner to intermediate video tutorial.
+      url: https://www.youtube.com/playlist?list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q
+    - title: KiCad.info Forums
+      description: User discussion and help forum.
+      url: https://forum.kicad.info
+    - title: Keyboard PCB Guide
+      description: Comprehensive written tutorial that takes you through creating a keyboard PCB.
+      url: https://github.com/ruiqimao/keyboard-pcb-guide
+    - title: Cheatsheet
+      description: "(also [in landscape](https://silica.io/wp-content/uploads/2018/06/kicad-cheatsheet-landscape.pdf)) - Short PDF that goes over the menus and keyboard shortcuts for the most common operations."
+      url: https://silica.io/wp-content/uploads/2018/06/kicad-cheatsheet.pdf
+    - title: Footprint Collection
+      description: Collection of all the KiCad footprints available online and some scripts to manage them.
+      url: https://github.com/kitspace/kicad_footprints
+    - title: InteractiveHtmlBom
+      description: A html BOM generation tool for manual pick and place.
+      url: https://github.com/openscopeproject/InteractiveHtmlBom
+    - title: KiBot
+      description: Generate the fabrication and documentation files for your KiCad projects easily, repeatable, and most of all, scriptably.
+      url: https://github.com/INTI-CMNB/KiBot
+    - title: Awesome KiCad Projects
+      description: Curated list of open source hardware projects whose PCBs are designed in KiCad.
+      url: https://github.com/way2pramil/awesome-kicad-projects
+  - title: Eagle
+    links:
+    - title: List of ULPs everyone should know
+      description: ""
+      url: https://www.element14.com/community/community/eagle/blog/2015/01/19/eagle-ulps-every-user-should-know
+    - title: Adafruit Eagle Library
+      description: ""
+      url: https://github.com/adafruit/Adafruit-Eagle-Library
+    - title: SparkFun Electronics Eagle Libraries
+      description: ""
+      url: https://github.com/sparkfun/SparkFun-Eagle-Libraries
+  - title: Altium
+    links:
+    - title: Altium Designer Libraries
+      description: "`.IntLib` and `.PcbLib` of electronic components from different manufacturers."
+      url: "https://www.altium.com/documentation/other_installers#!libraries"
+- title: PCB Batching Services
+  links:
+  - title: PCBShopper
+    description: Comparison service for quite a lot of different PCB batching and assembly services.
+    url: https://pcbshopper.com/
+  - title: OSH Park
+    description: Low cost PCB batching service with high quality boards with a signature purple silkscreen.
+    url: https://oshpark.com
+  - title: Aisler
+    description: Affordable quality circuit boards made in and shipped from Europe (Germany).
+    url: https://aisler.net
+  - title: Dirty PCBs
+    description: Low cost PCB batching service that prides itself on its "dirty" quality.
+    url: http://dirtypcbs.com/store/pcbs
+  - title: JLCPCB
+    description: Low cost PCB batching service with inhouse low cost SMT service.
+    url: https://jlcpcb.com/
+  - title: PCBWay
+    description: Low cost PCB batching service with PCBA, CNC and 3D-Printing services.
+    url: https://www.pcbway.com/
+- title: Part Search Engines
+  links:
+  - title: Octopart
+    description: Probably the most well known part search engine.
+    url: https://octopart.com
+  - title: Findchips
+    description: Part search from Supply Frame.
+    url: https://www.findchips.com/
+  - title: Parts.io
+    description: Another search engine from Supply Frame geared towards discovering new parts.
+    url: https://parts.io/
+  - title: Electronic Component Search Engine
+    description: Free access to schematic symbols, PCB footprints and 3D models.
+    url: https://componentsearchengine.com/
+  - title: "Yoo Need One - SMD Marking Database"
+    description: Surface Mount Device (SMD) component marking database.
+    url: https://smd.yooneed.one/
+  - title: JLCSearch
+    description: Find the most popular in-stock JLC components for different categories
+    url: https://jlcsearch.tscircuit.com
+- title: Project Sharing Platforms
+  links:
+  - title: Kitspace
+    description: Project sharing site that helps you buy parts and re-build projects. Open source and developed by yours truly.
+    url: https://kitspace.org
+  - title: Hackaday.io
+    description: Social site for sharing projects from the popular blog.
+    url: https://hackaday.io
+  - title: Hackster.io
+    description: Another social site for sharing projects. Is well organised by platform, topic and product.
+    url: https://www.hackster.io/
+  - title: InventHub
+    description: Git-based project hosting and collaboration platform for hardware development.
+    url: https://inventhub.io/
+  - title: CADLAB
+    description: Another Git-based project hosting and collaboration platform for hardware development.
+    url: https://cadlab.io/
+  - title: Eyrie
+    description: For viewing Eagle and KiCad designs online.
+    url: https://eyrie.io
+  - title: WikiFactory
+    description: A project hosting and collaboration platform for product development. Filter for "electronics" for more electronics related projects.
+    url: https://wikifactory.com/
+  - title: Instructables
+    description: A social site for sharing projects. Filter for "circuits" for more electronics related projects.
+    url: https://www.instructables.com/
+- title: Inventory Management and Purchasing
+  links:
+  - title: PartsBox
+    description: Web service to manage your part inventory with a nice user interface and Octopart integration.
+    url: https://partsbox.io
+  - title: Part-DB
+    description: Another open source web service for managing part inventory with a permission system and a good barcode generator.
+    url: https://github.com/Part-DB/Part-DB
+  - title: InvenTree
+    description: Open source web service for managing part inventory with parametric search, extensive API and plugin system
+    url: https://inventree.org
+- title: Miscellaneous Software Projects
+  links:
+  - title: SnapEDA
+    description: Parts library with free symbols & footprints. (Compatible with Eagle, KiCad, Altium, OrCad, Allegro, etc.)
+    url: https://www.snapeda.com
+  - title: Language PCB
+    description: Syntax highlighting for various PCB formats.
+    url: https://github.com/Alhadis/language-pcb
+  - title: NinjaCalc
+    description: An embedded engineering calculator toolbox for doing calculations in a breeze.
+    url: https://gbmhunter.github.io/NinjaCalc/
+  - title: Saturn PCB Design Toolkit
+    description: The Saturn PCB Toolkit is the best freeware resource for PCB related calculations you can find.
+    url: https://saturnpcb.com/saturn-pcb-toolkit/
+  - title: KiCanvas
+    description: An open source online viewer of KiCad schematics and boards.
+    url: https://kicanvas.org/
+- title: Development Board Retailers
+  links:
+  - title: Sparkfun
+    description: Retailer and designer of open source electronics development boards and other equipment and materials with excellent accompanying tutorials.
+    url: https://www.sparkfun.com/
+  - title: Adafruit
+    description: Another retailer and designer with excellent selection and tutorials.
+    url: https://www.adafruit.com/
+  - title: Tindie
+    description: Marketplace for electronics makers to sell low volume batches of their own designs.
+    url: https://www.tindie.com
+- title: Blogs
+  links:
+  - title: Hackaday
+    description: Probably the most popular blog covering electronics and hardware hacking with a whole staff of writers.
+    url: https://hackaday.com
+  - title: bunniestudios.com
+    description: Andrew 'Bunnie' Huang covers hardware hacking, open hardware, manufacturing and more.
+    url: https://www.bunniestudios.com
+  - title: Bald Engineer
+    description: Project logs, tutorials and articles about electronics and embedded software by James Lewis.
+    url: https://www.baldengineer.com
+  - title: Rheingold Heavy
+    description: More project logs, tutorials and articles about electronics and embedded software, these ones by Dan Hienzsch.
+    url: https://rheingoldheavy.com
+  - title: Hackster.io
+    description: Another blog covering electronics.
+    url: https://www.hackster.io/news
+  - title: Dangerous Prototypes
+    description: Blog about open source hardware projects and interesting app notes.
+    url: http://dangerousprototypes.com/blog/
+  - title: N-O-D-E
+    description: Blog about DIY electronics, hardware, and technology.
+    url: https://n-o-d-e.net/
+- title: Forums
+  subcategories:
+  - title: Discussion
+    links:
+    - title: EEVBlog forum
+      description: Probably the largest and most active forum to discuss Electronic Engineering topics.
+      url: https://www.eevblog.com/forum/
+    - title: /r/electronics
+      description: and [/r/ECE](https://www.reddit.com/r/ECE/) are the two most active sub-reddits for EE topics.
+      url: https://www.reddit.com/r/electronics/
+  - title: Help
+    links:
+    - title: /r/askelectronics
+      description: Sub-reddit dedicated to help on electronics topics.
+      url: https://www.reddit.com/r/AskElectronics/
+    - title: Electronics Stack Exchange
+      description: Question and answer site for electronics running on the popular Stack Overflow service.
+      url: https://electronics.stackexchange.com
+    - title: EEVBlog beginners forum
+      description: Good place for beginner questions, other sub-forums on EEVblog should be suitable for questions on more advanced topics.
+      url: https://www.eevblog.com/forum/beginners/
+- title: Podcasts
+  links:
+  - title: The Amp Hour
+    description: Off-the-cuff chat about electronics with Chris Gammel and Dave Jones (EEVBlog), often with guests
+    url: https://theamphour.com/
+  - title: Embedded.fm
+    description: Christopher and Elecia White discuss embedded systems development and much more, often with guests.
+    url: https://embedded.fm/
+  - title: The Spark Gap Podcast
+    description: Covers a specific EE topic each episode, sometimes with guests.
+    url: http://thesparkgap.net
+  - title: MacroFab Engineering Podcast
+    description: Weekly podcast where Parker and Stephen from MacroFab discuss EE topics and industry news.
+    url: https://macrofab.com/blog/podcast/
+  - title: The Engineering Commons Podcast
+    description: Covers general engineering topics from mechanical to electrical.
+    url: http://theengineeringcommons.com/
+- title: Videos
+  links:
+  - title: EEVblog
+    description: One of the earliest and most successful YouTube channels where Dave Jones does teardowns, tutorials and more.
+    url: https://www.youtube.com/user/EEVblog
+  - title: BigClive
+    description: "[YouTube channel](https://www.youtube.com/user/bigclivedotcom) about teardowns (including dangerous products), circuit reverse-engineering and tutorials."
+    url: http://bigclive.com
+  - title: ElectroBOOM
+    description: YouTube channel that debunks and explains EE topics with a lot of comedy thrown in.
+    url: https://www.youtube.com/user/msadaghd
+  - title: Micah Scott
+    description: Video logs of reverse engineering and re-purposing consumer electronics hardware in creative ways.
+    url: https://www.youtube.com/user/micahjd
+  - title: Afrotechmods
+    description: Tutorials on electronics projects, often suitable for beginners as well.
+    url: https://www.youtube.com/user/afrotechmods
+  - title: The Signal Path
+    description: Very in depth teardowns, repairs and reviews of lab equipment and prototyping products.
+    url: https://www.youtube.com/user/TheSignalPathBlog
+  - title: w2aew
+    description: Excellent tutorials about basic and complex analog hardware.
+    url: https://www.youtube.com/channel/UCiqd3GLTluk2s_IBt7p_LjA
+  - title: Mr. Carlson's Lab
+    description: Teardowns, repairs and restorations with an emphasis on classic electronics gear.
+    url: https://www.youtube.com/user/MrCarlsonsLab
+  - title: GreatScott
+    description: Electronics tutorials, projects and how to's.
+    url: https://www.youtube.com/user/greatscottlab
+  - title: Julian Ilett
+    description: Buys cheapest electronic modules he can find and tries to do useful things with them.
+    url: https://www.youtube.com/user/julius256
+  - title: MikesElectricStuff
+    description: Teardowns, large lighting projects, xrays and more.
+    url: https://www.youtube.com/channel/UCcs0ZkP_as4PpHDhFcmCHyA
+  - title: Ben Eater
+    description: Series of videos on building an 8-bit computer on breadboards with excellent explanations of all the sub-circuits.
+    url: https://www.youtube.com/playlist?list=PLowKtXNTBypGqImE405J2565dvjafglHU
+  - title: Robert Feranec
+    description: 100+ Hardware design tips and tricks. Videos about Schematic design and PCB layout.
+    url: https://www.youtube.com/user/matarofe
+  - title: Strange Parts
+    description: "[YouTube channel](https://www.youtube.com/channel/UCO8DQrSp5yEP937qNqTooOw) about electronics, manufacturing, making, world travel, living in and making things in China."
+    url: https://strangeparts.com
+  - title: Analog Circuit Design
+    description: Analog Circuit Design by Prof. Ali Hajimiri, Caltech.
+    url: https://youtube.com/playlist?list=PLc7Gz02Znph-c2-ssFpRrzYwbzplXfXUT
+- title: Subscription Kit Services
+  links:
+  - title: AdaBox
+    description: Curated Adafruit products, unique collectibles, and exclusive discounts. All delivered quarterly.
+    url: https://www.adafruit.com/adabox/
+  - title: HackerBoxes
+    description: A monthly surprise box which includes projects, components, modules and tools.
+    url: https://hackerboxes.com/
+- title: 3D Part Models
+  links:
+  - title: GrabCad
+    description: Community supported database of 3D models with a large number of electronic component models.
+    url: https://grabcad.com/library/electronic-components-1
+  - title: 3D ContentCentral
+    description: Website dedicated to 3D models of parts (requires login).
+    url: https://www.3dcontentcentral.com
+- title: Other Lists
+  links:
+  - title: PwnKitteh/InsanelyCheapElectronics
+    description: A list of cheap electronics from China, that you can use in your projects.
+    url: https://github.com/PwnKitteh/InsanelyCheapElectronics
+  - title: PCB/EDA software list on the EEVblog forums
+    description: A much more comprehensive list of all the software tools available.
+    url: https://www.eevblog.com/forum/eda/pcbeda-software-list/
+  - title: intajay/open-electronics
+    description: "Another GitHub list: resources for Electronics Enthusiasts and Hardware Hackers."
+    url: https://github.com/intajay/open-electronics
+  - title: Vitorian/awesome-fpga
+    description: Awesome list of FPGA resources.
+    url: https://github.com/Vitorian/awesome-fpga
+  - title: cajt/list_of_robot_electronics
+    description: A GitHub list of resources, projects and products for robot electronics.
+    url: https://github.com/cajt/list_of_robot_electronics
+  - title: embedded-boston/awesome-embedded-systems
+    description: Awesome list of embedded programming resources.
+    url: https://github.com/embedded-boston/awesome-embedded-systems
+  - title: TCAD Central
+    description: List of Technology CAD (TCAD) software and resources from the maker of DEVSIM.
+    url: https://tcadcentral.com/Software.html
+  - title: Awesome Lattice FPGAs
+    description: A curated list of awesome open-source FPGA boards.
+    url: https://github.com/kelu124/awesome-latticeFPGAs
+  - title: TM90/awesome-hwd-tools
+    description: A curated list of hardware design tools with a focus on chip design.
+    url: https://github.com/TM90/awesome-hwd-tools
+  - title: delftopenhardware/awesome-open-hardware
+    description: Helpful items for making and learning about open source hardware projects.
+    url: https://github.com/delftopenhardware/awesome-open-hardware
+  - title: upb-lea/awesome-open-source-power-electronics
+    description: Open source software list specialized on power electronics.
+    url: https://github.com/upb-lea/awesome-open-source-power-electronics
+- title: Arabic Section
+  links:
+  - title: Complete EE Course
+    description: دورة الالكترونيات العملية
+    url: https://youtube.com/playlist?list=PLww54WQ2wa5rOJ7FcXxi-CMNgmpybv7ei&si=4Whr8h-_9kGdUN3_
+  - title: Complete Digital Electronics Course
+    description: دورة الالكترونيات الرقمية
+    url: https://youtube.com/playlist?list=PLww54WQ2wa5obq6IbRbIiql8oHaTUp3T_&si=I4mqjy3JUZ8xmElT
+  - title: professional Electronics Design
+    description: دورة التصميم الالكتروني المحترف كاملة
+    url: https://youtube.com/playlist?list=PLww54WQ2wa5oKEhE_D3UVbKWwml8o8_Fu&si=BF213_MSJwSiyvIV
+  - title: professional PCB Design
+    description: دورة تصميم اللوحات المطبوعة (PCB)
+    url: https://www.youtube.com/playlist?list=PLww54WQ2wa5pBm96kQTkqAyMXn9F4Q0i9

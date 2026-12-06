@@ -1,0 +1,477 @@
+- title: Reference material
+  description: If you know of any particularly useful blog posts, talks, slides, etc. that belong in this list, please open a pull request!
+  links:
+  - title: Official documentation
+    description: ""
+    url: https://docs.influxdata.com/influxdb/latest/
+- title: Client libraries
+  subcategories:
+  - title: Official
+    links:
+    - title: "C#"
+      description: A .NET library for efficiently sending points to InfluxDB
+      url: https://github.com/influxdata/influxdb-csharp
+    - title: Go
+      description: Go client for InfluxDB 1.x
+      url: https://github.com/influxdata/influxdb1-client
+    - title: Java
+      description: Java client for InfluxDB
+      url: https://github.com/influxdata/influxdb-java
+    - title: PHP
+      description: PHP client for InfluxDB
+      url: https://github.com/influxdata/influxdb-php
+    - title: Python
+      description: Python client for InfluxDB
+      url: https://github.com/influxdata/influxdb-python
+    - title: Rails
+      description: Ruby on Rails bindings to automatically write metrics into InfluxDB
+      url: https://github.com/influxdata/influxdb-rails
+    - title: Ruby
+      description: Ruby client for InfluxDB
+      url: https://github.com/influxdata/influxdb-ruby
+  - title: Unofficial
+    links:
+    - title: capacitor
+      description: A Clojure client for InfluxDB
+      url: https://github.com/olauzon/capacitor
+    - title: cl-influxdb
+      description: Common Lisp interface to the Time Series Database InfluxDB
+      url: https://github.com/mmaul/cl-influxdb
+    - title: erflux
+      description: InfluxDB client for Erlang
+      url: https://github.com/gossiperl/erflux
+    - title: fluxter
+      description: An InfluxDB writer for Elixir
+      url: https://github.com/lexmag/fluxter
+    - title: influent
+      description: InfluxDB Javascript driver
+      url: https://github.com/gobwas/influent
+    - title: influent.rs
+      description: InfluxDB Rust driver
+      url: https://github.com/gobwas/influent.rs
+    - title: InfluxDB-Client-for-Arduino
+      description: Arduino client for InfluxDB
+      url: https://github.com/tobiasschuerg/InfluxDB-Client-for-Arduino
+    - title: InfluxDB-Client-LabVIEW
+      description: LabVIEW client for InfluxDB
+      url: https://github.com/johanvandenbroek/InfluxDB-Client-LabVIEW
+    - title: influxdb-cpp-rest
+      description: A C++ InfluxDB client with a batching async interface
+      url: https://github.com/d-led/influxdb-cpp-rest
+    - title: influxdb-haskell
+      description: Haskell client library for InfluxDB
+      url: https://github.com/maoe/influxdb-haskell
+    - title: InfluxDB.NET
+      description: .NET client for InfluxDB
+      url: https://github.com/ziyasal/InfluxDB.Net
+    - title: InfluxDB PHP SDK
+      description: UDP/IP or HTTP adapters for read and write data
+      url: https://github.com/corley/influxdb-php-sdk
+    - title: influxdbr
+      description: R library for InfluxDB
+      url: https://github.com/dleutnant/influxdbr
+    - title: instream
+      description: InfluxDB driver for Elixir
+      url: https://github.com/mneudert/instream
+    - title: node-influx
+      description: InfluxDB Node.js Client
+      url: https://github.com/node-influx/node-influx
+    - title: node-influx-udp
+      description: Write to InfluxDB using its UDP interface
+      url: https://github.com/mediocre/node-influx-udp
+    - title: scala-influxdb-client
+      description: Asynchronous InfluxDB client for Scala
+      url: https://github.com/paulgoldbaum/scala-influxdb-client
+- title: Collecting data into InfluxDB
+  subcategories:
+  - title: Projects
+    subcategories:
+    - title: Dedicated
+      description: Tools whose primary or sole purpose is to feed data into InfluxDB.
+      links:
+      - title: accelerometer2influx
+        description: Android application that takes the x-y-z axis metrics from your phone accelerometer and sends the data to InfluxDB.
+        url: https://github.com/CorpGlory/accelerometer2influx
+      - title: agento
+        description: Client/server collecting near realtime metrics from Linux hosts
+        url: https://github.com/abrander/agento
+      - title: aggregateD
+        description: A [dogstatsD](https://docs.datadoghq.com/guides/dogstatsd/) inspired metrics and event aggregation daemon for InfluxDB
+        url: https://github.com/ccpgames/aggregateD
+      - title: aprs2influxdb
+        description: Interfaces ham radio APRS-IS servers and saves packet data into an influxdb database
+        url: https://github.com/FaradayRF/aprs2influxdb
+      - title: Charmander
+        description: Charmander is a lab environment for measuring and analyzing resource-scheduling algorithms
+        url: https://github.com/att-innovate/charmander
+      - title: gopherwx
+        description: a service that pulls live weather data from a Davis Instruments Vantage Pro2 station and stores it in InfluxDB
+        url: https://github.com/chrissnell/gopherwx
+      - title: grade
+        description: Track Go benchmark performance over time by storing results in InfluxDB
+        url: https://github.com/influxdata/grade
+      - title: Influx-Capacitor
+        description: Influx-Capacitor collects metrics from windows machines using Performance Counters. Data is sent to influxDB to be viewable by grafana
+        url: https://github.com/poxet/Influx-Capacitor
+      - title: Influxdb-Powershell
+        description: Powershell script to send Windows Performance counters to an InfluxDB Server
+        url: https://github.com/vsavornin/Influxdb-Powershell
+      - title: influxdb-logger
+        description: SmartApp to log [SmartThings](https://www.smartthings.com/) device attributes to an InfluxDB database
+        url: https://github.com/codersaur/SmartThings/tree/master/smartapps/influxdb-logger
+      - title: influxdb-sqlserver
+        description: Collect Microsoft SQL Server metrics for reporting to InfluxDB and visualize them with Grafana
+        url: https://github.com/zensqlmonitor/influxdb-sqlserver
+      - title: k6
+        description: A modern load testing tool, using Go and JavaScript
+        url: https://github.com/loadimpact/k6
+      - title: marathon-event-metrics
+        description: a tool for reporting [Marathon](https://mesosphere.github.io/marathon/) events to InfluxDB
+        url: https://github.com/Wikia/marathon-event-metrics
+      - title: mesos-influxdb-collector
+        description: Lightweight [mesos](https://mesos.apache.org/) stats collector for InfluxDB
+        url: https://github.com/kpacha/mesos-influxdb-collector
+      - title: mqforward
+        description: "[MQTT](http://mqtt.org/) to influxdb forwarder"
+        url: https://github.com/shirou/mqforward
+      - title: node-opcua-logger
+        description: Collect industrial data from OPC UA Servers
+        url: https://github.com/coussej/node-opcua-logger
+      - title: ntp_checker
+        description: compares internal NTP sources and warns if the offset between servers exceeds a definable (fraction of) seconds
+        url: https://github.com/fss1/ntp_checker
+      - title: proc_to_influxdb
+        description: Console app to observe Windows process starts and stops via InfluxDB
+        url: https://github.com/d-led/proc_to_influxdb
+      - title: pysysinfo_influxdb
+        description: Periodically send system information into influxdb (uses python3 + psutil, so it also works under Windows)
+        url: https://github.com/nagylzs/pysysinfo_influxdb
+      - title: sysinfo_influxdb
+        description: Collect and send system (linux) info to InfluxDB
+        url: https://github.com/novaquark/sysinfo_influxdb
+      - title: snmpcollector
+        description: A full featured Generic SNMP data collector with Web Administration Interface for InfluxDB
+        url: https://github.com/toni-moreno/snmpcollector
+      - title: Telegraf
+        description: (Official) plugin-driven server agent for reporting metrics into InfluxDB
+        url: https://github.com/influxdata/telegraf
+      - title: tesla-streamer
+        description: "Streams data from Tesla Model S to InfluxDB ([rake task](https://github.com/timdorr/tesla-trip/blob/master/lib/tasks/tesla.rake#L12-L16))"
+        url: https://github.com/timdorr/tesla-trip/blob/master/lib/tesla_stream_reader.rb
+      - title: traffic_stats
+        description: Acquires and stores statistics about CDNs controlled by [Apache Traffic Control](https://trafficcontrol.apache.org/)
+        url: https://traffic-control-cdn.readthedocs.io/en/latest/overview/traffic_stats.html
+      - title: vsphere-influxdb-go
+        description: Collect VMware vSphere, vCenter and ESXi performance metrics and send them to InfluxDB
+        url: https://github.com/Oxalide/vsphere-influxdb-go
+    - title: Non-dedicated
+      description: Tools that generate data that feed into multiple backends, InfluxDB included.
+      links:
+      - title: cAdvisor
+        description: Analyzes resource usage and performance characteristics of running containers
+        url: https://github.com/google/cadvisor
+      - title: Centreon
+        description: A network, system, applicative supervision and monitoring tool
+        url: https://github.com/centreon/centreon
+      - title: cernan
+        description: A telemetry and logging aggregation server
+        url: https://github.com/postmates/cernan
+      - title: cloudwatch-sender
+        description: Send metrics to InfluxDB/Graphite from [Amazon Cloudwatch](https://aws.amazon.com/cloudwatch/)
+        url: https://github.com/BBC-News/cloudwatch-sender
+      - title: crankshaftd
+        description: Simple Go agent to ingest streaming data from [Turbine](https://github.com/Netflix/Turbine) via SSE and push it into StatsD as a gauge or to InfluxDB
+        url: https://github.com/fullcontact/crankshaftd
+      - title: Domoticz
+        description: Open source Home Automation System
+        url: https://www.domoticz.com
+      - title: gatling
+        description: Async Scala-Akka-Netty based Stress Tool
+        url: https://github.com/gatling/gatling
+      - title: Glances
+        description: Glances an Eye on your system
+        url: https://github.com/nicolargo/glances
+      - title: Graphios
+        description: A program to send nagios perf data to graphite (carbon) / statsd / librato / influxDB
+        url: https://github.com/shawn-sterling/graphios
+      - title: heapster
+        description: Monitor container resource usage of a [Kubernetes](https://kubernetes.io/) cluster
+        url: https://github.com/kubernetes-retired/heapster
+      - title: heka
+        description: General purpose data collection and processing tool
+        url: https://github.com/mozilla-services/heka
+      - title: internet_data_usage
+        description: Python based application to pull data plan usage for different carriers such as Telus and Koodo
+        url: https://github.com/precurse/internet_data_usage
+      - title: ioBroker
+        description: Homeautomation / IoT Platform uses Influxdb to store [history data](https://github.com/ioBroker/ioBroker.influxdb/blob/master/README.md)
+        url: http://www.iobroker.net/
+      - title: jmxtrans
+        description: Effectively the missing connector between speaking to a JVM via JMX on one end and whatever logging / monitoring / graphing package that you can dream up on the other end.
+        url: https://github.com/jmxtrans/jmxtrans
+      - title: Apache JMeter
+        description: Popular load testing tool, you can get real-time results sent to a backend through the InfluxDBBackendListenerClient which allows you to send metrics (active threads, response time ...) to an InfluxDB Backend using UDP or HTTP protocols
+        url: https://jmeter.apache.org/usermanual/realtime-results.html
+      - title: logary
+        description: High performance, multi-target logging, metric and health-check library for mono and .Net
+        url: https://github.com/logary/logary
+      - title: metrics.sh
+        description: Collect and forward metrics using portable shell scripts
+        url: https://github.com/pstadler/metrics.sh
+      - title: OpenHAB
+        description: A universal integration platform for all things around home automation
+        url: https://www.openhab.org/
+      - title: Riemann
+        description: A network event stream processing system, in Clojure
+        url: https://github.com/riemann/riemann
+      - title: statsd-jvm-profiler
+        description: Simple JVM Profiler Using StatsD
+        url: https://github.com/etsy/statsd-jvm-profiler
+      - title: statsite
+        description: C implementation of statsd
+        url: https://github.com/statsite/statsite
+      - title: Sematext Agent
+        description: "[Open source monitoring agent](https://sematext.com/blog/now-open-source-sematext-monitoring-agent/) to collect metrics from Solr, Elasticsearch, Cassandra, JVM, JMX, ClickHouse, MySQL, Hadoop, and more via pluggable integrations. Output via Influx Line Protocol to InfluxDB or [Sematext Cloud](https://sematext.com/cloud/)"
+        url: https://github.com/sematext/sematext-agent-integrations
+      - title: logagent
+        description: is a modern, open-source, light-weight log shipper. Logagent includes [influxdb input plugin](https://sematext.com/docs/logagent/input-plugin-influxdb-http/) and [influxdb output plugin](https://sematext.com/docs/logagent/output-plugin-influxdb/) and many other [integrations](https://sematext.com/docs/logagent/plugins/)
+        url: https://github.com/sematext/logagent-js
+  - title: Libraries
+    description: Libraries to collect data and feed into InfluxDB.
+    links:
+    - title: crow-metrics
+      description: small metrics collector for node servers
+      url: https://github.com/robey/crow-metrics
+    - title: django-influxdb-metrics
+      description: A reusable Django app that sends metrics about your project to InfluxDB
+      url: https://github.com/bitlabstudio/django-influxdb-metrics
+    - title: go-runtime-metrics
+      description: Collect golang runtime Metrics, outputting to InfluxDB or through Telegraf
+      url: https://github.com/tevjef/go-runtime-metrics
+    - title: lua-resty-influx
+      description: "[OpenResty](https://openresty.org/en/) client for InfluxDB"
+      url: https://github.com/p0pr0ck5/lua-resty-influx
+    - title: metrics
+      description: (PHP) Simple library that abstracts different metrics collectors. "I find this necessary to have a consistent and simple metrics (functional) API that doesn't cause vendor lock-in"
+      url: https://github.com/beberlei/metrics
+    - title: pyVsphereInflux
+      description: A library and supporting script for pulling data from [vSphere](https://www.vmware.com/products/vsphere.html) and inserting it into InfluxDB
+      url: https://github.com/fennm/pyVsphereInflux
+    - title: telemetry
+      description: metric reporting for Go applications
+      url: https://github.com/arussellsaw/telemetry
+    subcategories:
+    - title: Hooks
+      description: Hooks for other logging libraries to output to InfluxDB.
+      links:
+      - title: go-metrics-influxdb
+        description: A reporter for the [go-metrics library](https://github.com/rcrowley/go-metrics) which will post the metrics to InfluxDB
+        url: https://github.com/vrischmann/go-metrics-influxdb
+      - title: logrus_influxdb
+        description: InfluxDB Hook for [Logrus](https://github.com/Sirupsen/logrus)
+        url: https://github.com/Abramovic/logrus_influxdb
+  - title: Plugins
+    description: Plugins to allow other standalone tools to send their data into InfluxDB.
+    links:
+    - title: embulk-output-influxdb
+      description: InfluxDB output plugin for [Embulk](https://github.com/embulk/embulk)
+      url: https://github.com/joker1007/embulk-output-influxdb
+    - title: exometer_influxdb
+      description: "[Exometer](https://github.com/Feuerlabs/exometer) reporter for InfluxDB"
+      url: https://github.com/travelping/exometer_influxdb
+    - title: fluent-plugin-influxdb
+      description: A buffered output plugin for [fluentd](https://www.fluentd.org/) and InfluxDB
+      url: https://github.com/fangli/fluent-plugin-influxdb
+    - title: influx-nagios-plugin
+      description: "[Nagios](https://www.nagios.org/) plugin for querying monitoring stats from InfluxDB"
+      url: https://github.com/shaharke/influx-nagios-plugin
+    - title: jenkinsci/influxdb-plugin
+      description: "[Jenkins](https://jenkins.io/index.html) plugin to send build metrics into InfluxDB"
+      url: https://github.com/jenkinsci/influxdb-plugin
+    - title: kafka-influxdb
+      description: A [Kafka](https://kafka.apache.org/) consumer for InfluxDB written in Python
+      url: https://github.com/mre/kafka-influxdb
+    - title: logstash-output-influxdb
+      description: Community-maintained [Logstash](https://www.elastic.co/products/logstash) plugin to output metrics to InfluxDB
+      url: https://github.com/logstash-plugins/logstash-output-influxdb
+    - title: metrics-influxdb
+      description: A reporter for [dropwizard](https://www.dropwizard.io/0.9.1/docs/) metrics which announces measurements to an InfluxDB server
+      url: https://github.com/davidB/metrics-influxdb
+    - title: mod-influxdb
+      description: "[Shinken](http://www.shinken-monitoring.org/) module for exporting data to InfluxDB"
+      url: https://github.com/savoirfairelinux/mod-influxdb
+    - title: sensu-plugins-influxdb
+      description: "[Sensu](https://sensu.io/) InfluxDB Plugins"
+      url: https://github.com/sensu-plugins/sensu-plugins-influxdb
+    - title: sidekiq-influxdb
+      description: A [Sidekiq](https://sidekiq.org/) middleware to send job execution metrics to InfluxDB
+      url: https://github.com/vassilevsky/sidekiq-influxdb
+    - title: snap-plugin-publisher-influxdb
+      description: Publishes [snap](https://github.com/intelsdi-x/snap) metrics to InfluxDB
+      url: https://github.com/intelsdi-x/snap-plugin-publisher-influxdb
+    - title: statsd-influxdb-backend
+      description: A naive InfluxDB backend for StatsD
+      url: https://github.com/bernd/statsd-influxdb-backend
+    - title: logagent influx input plugin
+      description: Logagent plugin to receive data via Influx Line Protocol
+      url: https://sematext.com/docs/logagent/input-plugin-influxdb-http/
+    - title: logagent InfluxDB output plugin
+      description: Plugin to send data via Influx Line Protocol
+      url: https://sematext.com/docs/logagent/input-plugin-influxdb-http/
+  - title: Import tools
+    description: Tools to import a fixed set of data into InfluxDB.
+    links:
+    - title: JMeter2InfluxDB
+      description: Read JMeter results in a csv file and put results in InfluxDB after the load test
+      url: https://github.com/soprasteria/jmeter2influxdb
+    - title: LoadRunner Raw Results Exporter
+      description: To export scenario results (load test results) to InfluxDB
+      url: https://admhelp.microfocus.com/lr/en/12.60-12.62/help/WebHelp/Content/Controller/raw_results_exporter.htm
+    - title: nmon2influxdb
+      description: Import [nmon](http://nmon.sourceforge.net/pmwiki.php) file into InfluxDB
+      url: https://github.com/adejoux/nmon2influxdb
+- title: Consuming data from InfluxDB
+  subcategories:
+  - title: Dashboards and visualization
+    links:
+    - title: Chronograf
+      description: Official InfluxDB data visualization tool
+      url: https://github.com/influxdata/chronograf
+    - title: DBeaver
+      description: DBeaver Universal Database Tool, DBeaver Enterprise has special extensions for InfluxDB
+      url: https://dbeaver.com/databases/influxdb/
+    - title: facette
+      description: Time series data visualization and graphing software
+      url: https://github.com/facette/facette
+    - title: FluxDash
+      description: Terminal based InfluxDB dashboard
+      url: https://github.com/vrecan/FluxDash
+    - title: grafana
+      description: Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB
+      url: https://github.com/grafana/grafana
+    - title: InfluxDB Studio
+      description: InfluxDB Studio is a UI management tool, its inspiration comes from other similar SQL database management tools (use InfluxData.Net run on MS Windows)
+      url: https://github.com/CymaticLabs/InfluxDBStudio
+    - title: InfluxGraph
+      description: Graphite InfluxDB storage finder for Graphite-API
+      url: https://github.com/InfluxGraph/influxgraph
+    - title: ostent
+      description: collects and displays system metrics and optionally relays to Graphite and/or InfluxDB
+      url: https://github.com/ostrost/ostent
+  - title: Other tools
+    links:
+    - title: hubot-influxdb-alerts
+      description: Create and manage alerts in your chatroom using [hubot](https://hubot.github.com/) and influxdb
+      url: https://github.com/amwelch/hubot-influxdb-alerts
+    - title: influx-alert
+      description: A tool to query InfluxDB and send alerts based on a YAML config
+      url: https://github.com/joshrendek/influx-alert
+    - title: influxdb_google_sheets
+      description: Google Sheets script for fetching and formatting InfluxDB data
+      url: https://github.com/HormyAJP/influxdb_google_sheets
+    - title: Morgoth
+      description: Metric anomaly detection
+      url: https://github.com/nathanielc/morgoth
+- title: Provisioning InfluxDB
+  description: Tools, libraries, etc. to help you get InfluxDB running without installing it by hand.
+  links:
+  - title: chef-influxdb
+    description: Chef cookbook for InfluxDB
+    url: https://github.com/bdangit/chef-influxdb
+  - title: golja-influxdb
+    description: Puppet module for InfluxDB
+    url: https://github.com/dgolja/golja-influxdb
+  - title: influxdb-formula
+    description: Installs and configures the InfluxDB timeseries database
+    url: https://github.com/saltstack-formulas/influxdb-formula
+  - title: influxdb-release
+    description: Experimental BOSH release for InfluxDB
+    url: https://github.com/pivotal-cf-experimental/influxdb-release
+  - title: puppet-telegraf
+    description: Puppet module for Telegraf
+    url: https://forge.puppet.com/datacentred/telegraf/readme
+  - title: rossmcdonald/influxdb
+    description: Ansible role for installing, configuring, and maintaining InfluxDB
+    url: https://github.com/rossmcdonald/influxdb
+  - title: tutum-docker-influxdb
+    description: Docker image to run an out-of-the-box InfluxDB server
+    url: https://github.com/tutumcloud/influxdb
+- title: Queries
+  links:
+  - title: dbal-influxdb
+    description: Doctrine DBAL for InfluxDB
+    url: https://github.com/corley/dbal-influxdb
+  - title: Influxdb::Arel
+    description: Influxdb::Arel is a SQL AST manager for InfluxDB dialect. It simplifies the generation of complex SQL queries
+    url: https://github.com/undr/influxdb-arel
+  - title: influxer
+    description: InfluxDB ActiveRecord-style
+    url: https://github.com/palkan/influxer
+  - title: Time Series Admin
+    description: Administration panel and querying interface for InfluxDB databases
+    url: https://github.com/timeseriesadmin/timeseriesadmin
+- title: Hosting of InfluxDB / SaaS
+  links:
+  - title: InfluxCloud
+    description: From the creators of InfluxDB
+    url: https://cloud.influxdata.com/plan-picker
+  - title: Aiven
+    description: Provides a choice of host (AWS, Google, DigitalOcean, etc.), geographic location, and server specs
+    url: https://aiven.io/influxdb
+  - title: Scalingo
+    description: Provides a choice of server specs
+    url: https://scalingo.com/databases/influxdb
+  - title: HostedMetrics
+    description: Geared towards custom application monitoring by hosting the combination of InfluxDB, Grafana, and StatsD
+    url: https://hostedmetrics.com/product/influxdb/
+- title: Miscellaneous
+  description: Projects that don't seem to fit in any other category.
+  links:
+  - title: influx-protector
+    description: proxy to prevent dangerous queries getting to influxdb
+    url: https://github.com/ve-global/influx-protector
+  - title: influxdb-schema-updater
+    description: A small DevOps tool to manage the schema of an InfluxDB instance with a set of configuration files
+    url: https://github.com/open-ch/influxdb-schema-updater
+  - title: influx-prompt
+    description: An interactive command-line InfluxDB cli with auto completion
+    url: https://github.com/RPing/influx-prompt
+  - title: cleanflux
+    description: proxy around /query endpoint with auto retention policy selection and on the wire bug corrections
+    url: https://github.com/Transatel/cleanflux
+- title: Other awesome lists
+  subcategories:
+  - title: Awesome lists that include links to InfluxDB
+    links:
+    - title: awesome-bigdata
+      description: ""
+      url: https://github.com/onurakpolat/awesome-bigdata
+    - title: awesome-dashboard
+      description: ""
+      url: https://github.com/obazoud/awesome-dashboard
+    - title: awesome-data-engineering
+      description: ""
+      url: https://github.com/igorbarinov/awesome-data-engineering
+    - title: awesome-db
+      description: ""
+      url: https://github.com/numetriclabz/awesome-db
+    - title: awesome-go
+      description: ""
+      url: https://github.com/avelino/awesome-go
+    - title: awesome-home-assistant
+      description: ""
+      url: https://github.com/frenck/awesome-home-assistant
+    - title: awesome-microservices
+      description: ""
+      url: https://github.com/mfornos/awesome-microservices
+    - title: awesome-sysadmin
+      description: ""
+      url: https://github.com/kahun/awesome-sysadmin
+  - title: Lists of awesome lists that include awesome-influxdb
+    links:
+    - title: awesome
+      description: ""
+      url: https://github.com/sindresorhus/awesome
+    - title: lists
+      description: ""
+      url: https://github.com/jnv/lists

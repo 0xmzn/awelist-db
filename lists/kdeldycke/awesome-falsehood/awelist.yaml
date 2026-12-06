@@ -1,0 +1,477 @@
+- title: Meta
+  links:
+  - title: Falsehoods Programmers Believe
+    description: A brief list of common falsehoods. A great overview and quick introduction into the world of falsehoods.
+    url: https://spaceninja.com/2015/12/07/falsehoods-programmers-believe/
+  - title: Falsehoods about Programming
+    description: A humbling and fun list on programming and programmers themselves.
+    url: https://chiselapp.com/user/ttmrichter/repository/gng/doc/trunk/output/falsehoods.html
+  - title: Falsehoods about Falsehoods Lists
+    description: Meta commentary on how these falsehoods shouldn't be handled.
+    url: https://kevin.deldycke.com/2016/falsehoods-programmers-believe-about-falsehoods-lists
+- title: Arts
+  links:
+  - title: Falsehoods about Music
+    description: False assumption that might be made in codifying music.
+    url: https://literateprogrammer.blogspot.fr/2016/07/falsehoods-programmers-believe-about.html
+  - title: Falsehoods about Art
+    description: Common misconceptions about art.
+    url: http://artsy.github.io/blog/2018/04/18/programmer-misconceptions-about-art/
+- title: Business
+  links:
+  - title: Falsehoods about Online Shopping
+    description: Covers prices, currencies and inventory.
+    url: https://wiesmann.codiferes.net/wordpress/archives/22201
+  - title: Falsehoods about Prices
+    description: Covers currencies, amounts and localization.
+    url: https://gist.github.com/rgs/6509585
+  - title: Falsehoods about IBANs
+    description: International Bank Account Numbers are not international.
+    url: https://github.com/globalcitizen/php-iban/blob/master/docs/FALSEHOODS.md
+  - title: Falsehoods about Economics
+    description: Economics are not simple or rational.
+    url: http://exple.tive.org/blarg/2016/09/22/falsehoods-programmers-believe-about-economics/
+  - title: Things Many People Find Too Obvious To Have Told You Already
+    description: "Reads like a list of falsehoods about the tech business: “There is no hidden reserve of smart people who know what they're doing, anywhere. Not in government, not in science, not in tech, (…) nowhere.”"
+    url: https://threadreaderapp.com/thread/936615043126370306.html
+  - title: Decimal Point Error in Etsy's Accounting System
+    description: "The importance of types in accounting software: missing the decimal point ends up with 100x over-charges."
+    url: https://web.archive.org/web/20230615151102/https://old.reddit.com/r/Etsy/comments/hz4877/if_you_are_an_etsy_seller_do_not_purchase_postage/
+  - title: Twenty five thousand dollars of funny money
+    description: "Same error as above at Google Ads, or the danger of separating your pennies from your dollars, where $250 internal coupons turned into $25,000. My advice: get rid of integers and floats for monetary values. Use decimals. Or fallback to strings and [parse them, don't validate](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/)."
+    url: https://web.archive.org/web/20250326135824/http://rachelbythebay.com/w/2022/12/02/25k/
+  - title: “The system can’t handle a billion dollars”
+    description: Insane compensation at Meta in the middle of the AI-boom breaks ERPs.
+    url: https://xcancel.com/signulll/status/1950294195039838480
+  - title: Characters `<` and `>` in company names lead to XSS attacks
+    description: "Because [UK allows companies to be registered with special characters](https://www.legislation.gov.uk/uksi/2015/17/schedule/1/made), a hacker leveraged them to register `\\\"><SCRIPT SRC=MJT.XSS.HT></SCRIPT> LTD`, but also `; DROP TABLE \"COMPANIES\";-- LTD`, `BETTS &AMP; TWINE LTD` and `SAFDASD & SFSAF \\' SFDAASF\\\" LTD`."
+    url: https://forum.aws.chdev.org/t/cross-site-scripting-xss-software-attack/3355
+  - title: Minutiae of company names
+    description: How the rules of the State of Delaware and the IRS does not intersects.
+    url: https://twitter.com/nthnmsmth/status/1587880523124408322
+  - title: CLDR currency definitions
+    description: 🆓 Currency validity date ranges overlap due to revolts, invasions, new constitutions, and slow planned adoption.
+    url: "https://github.com/unicode-org/cldr/blob/release-40/common/supplemental/supplementalData.xml#L87-L94"
+  - title: "`tax`"
+    description: 🆓 A PHP 5.4+ tax management library.
+    url: https://github.com/commerceguys/tax
+- title: Cryptocurrency
+  links:
+  - title: Falsehoods about Bitcoin
+    description: A list of mistaken perspectives on Bitcoin.
+    url: https://github.com/theborakompanioni/spring-boot-bitcoin-starter/blob/master/docs/FALSEHOODS.md
+  - title: Falsehoods about Ethereum
+    description: Misconceptions and common pitfalls in contract programming.
+    url: https://gist.github.com/spalladino/a349f0ca53dbb5fc3914243aaf7ea8c6
+  - title: User trying to swap $5 in stablecoins via Decentral Bank ends up with "$10 trillion"
+    description: "Falsehoods Web3 developers believe about decimals: a refund with a misplaced decimal point returned $5 trillion instead of $5, twice."
+    url: https://www.web3isgoinggreat.com/single/user-trying-to-swap-5-in-stablecoins-via-decentral-bank-ends-up-with-10-trillion
+- title: Dates and Time
+  links:
+  - title: Falsehoods about Time
+    description: Seminal article on dates and time.
+    url: http://infiniteundo.com/post/25326999628/falsehoods-programmers-believe-about-time
+  - title: More Falsehoods about Time
+    description: Part. 2 of the article above.
+    url: http://infiniteundo.com/post/25509354022/more-falsehoods-programmers-believe-about-time
+  - title: Falsehoods about Time and Time Zones
+    description: Another takes on time-related falsehoods, with an emphasis on time zones.
+    url: https://www.creativedeletion.com/2015/01/28/falsehoods-programmers-date-time-zones.html
+  - title: Critique of Falsehoods about Time
+    description: Takes on the first article above and provides an explanation of each falsehood, with more context and external resources.
+    url: https://gist.github.com/thanatos/eee17100476a336a711e
+  - title: Falsehoods about Unix Time
+    description: Mind the leap second!
+    url: https://alexwlchan.net/2019/05/falsehoods-programmers-believe-about-unix-time/
+  - title: Falsehoods about Time Zones
+    description: Has some nice points regarding the edge-cases of DST transitions.
+    url: https://www.zainrizvi.io/blog/falsehoods-programmers-believe-about-time-zones/
+  - title: Your Calendrical Fallacy Is Thinking…
+    description: List covering intercalation and cultural influence, made by a community of iOS and macOS developers.
+    url: http://yourcalendricalfallacyis.com
+  - title: Time Zone Database
+    description: 🆓 Code and data that represent the history of local time for many representative locations around the globe.
+    url: https://www.iana.org/time-zones
+  - title: The Long, Painful History of Time
+    description: Most of the idiosyncrasies in timekeeping can find an explanation in history.
+    url: http://naggum.no/lugm-time.html
+  - title: You Advocate a Calendar Reform
+    description: Your idea will not work. This article tells you why.
+    url: https://qntm.org/calendar
+  - title: So You Want to Abolish Time Zones
+    description: Abolishing timezones may sound like a good idea, but there are quite a few complications that make it not quite so.
+    url: https://qntm.org/abolish
+  - title: The Problem with Time & Timezones
+    description: A video about why you should never, ever deal with timezones if you can help it.
+    url: https://www.youtube.com/watch?v=-5wpm-gesOY
+  - title: "\\$26,000 Overcollection by Labor Department"
+    description: The consequence of wrong calendar accounting.
+    url: http://digital.vpr.net/post/rounding-error-computer-code-leads-26000-overcollection-labor-department
+  - title: RFC-3339 vs ISO-8601
+    description: An giant list of formats from the two standards, how they overlaps, and live examples.
+    url: https://ijmacd.github.io/rfc3339-iso8601/
+  - title: ISO-8601, `YYYY`, `yyyy`, and why your year may be wrong
+    description: String formatting of date is hard.
+    url: https://web.archive.org/web/20200216181551/https://ericasadun.com/2018/12/25/iso-8601-yyyy-yyyy-and-why-your-year-may-be-wrong/
+  - title: UTC is Enough for everyone, right?
+    description: There are edge cases about dates and time (specifically UTC) that you probably haven't thought of.
+    url: https://zachholman.com/talk/utc-is-enough-for-everyone-right
+  - title: Storing UTC is not a silver bullet
+    description: “Just store dates in UTC” is not always the right approach.
+    url: https://codeblog.jonskeet.uk/2019/03/27/storing-utc-is-not-a-silver-bullet/
+  - title: How to choose between UT1, TAI and UTC
+    description: Depends on your priorities between SI seconds, earth rotation sync, leap seconds avoidance.
+    url: https://news.ycombinator.com/item?id=28047376
+  - title: Why is subtracting these two times (in 1927) giving a strange result?
+    description: Infamous Stack Overflow answer about both complicated historical timezones, and how historical dates can be re-interpreted by newer versions of software.
+    url: "https://web.archive.org/web/20241124114705/https://stackoverflow.com/questions/6841333/why-is-subtracting-these-two-epoch-milli-times-in-year-1927-giving-a-strange-r/6841479#answer-6841479"
+  - title: Critical and Significant Dates
+    description: From Y2K to the overflow of 32-bit seconds from Unix epoch, a list of special date to watch for depending on the system.
+    url: https://web.archive.org/web/20150908004245/http://www.merlyn.demon.co.uk/critdate.htm
+  - title: TrueTime is not easily replicated
+    description: Google staffs the clock service behind Spanner with sixteen senior SREs, who “had take measures up to and including calling the USAF and telling them their satellites are fucked up”.
+    url: https://news.ycombinator.com/item?id=18039910
+- title: Education
+  links:
+  - title: Falsehoods CS Students (Still) Believe Upon Graduating
+    description: A list of things (not only) computer science students tend to erroneously and at times surprisingly believe even though they (probably) should know better.
+    url: https://www.netmeister.org/blog/cs-falsehoods.html
+  - title: Postdoc myths
+    description: “Lots of things are said, written and believed about postdoctoral researchers that are simply not true.”
+    url: https://www.cs.kent.ac.uk/people/staff/srk21/blog/2019/12/02/
+- title: Emails
+  links:
+  - title: Falsehoods about Email
+    description: On addresses, content and delivery.
+    url: https://beesbuzz.biz/code/439-Falsehoods-programmers-believe-about-email
+  - title: I Knew How to Validate an Email Address Until I Read the RFC
+    description: Provides intricate examples that are unsuspected valid email addresses according the RFC-822.
+    url: https://haacked.com/archive/2007/08/21/i-knew-how-to-validate-an-email-address-until-i.aspx/
+  - title: So you think you can validate email addresses (FOSDEM 2018)
+    description: Presentation of edge-case email addresses and why you should not use regex to parse them.
+    url: https://fosdem.org/2018/schedule/event/email_address_quiz/
+  - title: Your E-Mail Validation Logic is Wrong
+    description: A summary of the various, surprising things that are allowed in an email address.
+    url: https://www.netmeister.org/blog/email.html
+  - title: "`libvldmail`"
+    description: 🆓 A library that implements RFC-based checks for e-mail addresses.
+    url: https://github.com/dertuxmalwieder/libvldmail
+- title: Geography
+  links:
+  - title: Falsehoods about Geography
+    description: Takes on places, their names and locations.
+    url: https://wiesmann.codiferes.net/wordpress/archives/15187
+  - title: Falsehoods about Maps
+    description: Covers coordinates, projection and GIS.
+    url: https://web.archive.org/web/20250516080728/http://www.atlefren.net/post/2014/09/falsehoods-programmers-believe-about-maps/
+  - title: Falsehoods about Weather
+    description: Weather is location-dependent, and so full of edge-cases.
+    url: https://shkspr.mobi/blog/2024/06/falsehoods-programmers-believe-about-weather/
+  - title: Enclave and exclave
+    description: “Residing in an enclave within another country has often involved difficulties in such areas as passage rights, importing goods, currency, provision of utilities and health services, and host nation cooperation.” None of these attributes follows from a country code.
+    url: https://en.wikipedia.org/wiki/Enclave_and_exclave
+  - title: I Hate Coordinate Systems
+    description: A guide for geospatial practitioners on diagnosing and fixing common issues with coordinate systems.
+    url: https://ihatecoordinatesystems.com
+  - title: Top 5 most insane kanji place names in Japan
+    description: "“There's one special group of kanji that's hard even for Japanese people to read: place names.”"
+    url: https://web.archive.org/web/20210310050932/https://soranews24.com/2016/12/01/w-t-f-japan-top-5-most-insane-kanji-place-names-in-japan%E3%80%90weird-top-five%E3%80%91/
+- title: Human Identity
+  links:
+  - title: Falsehoods about Names
+    description: The article that started it all.
+    url: https://www.kalzumeus.com/2010/06/17/falsehoods-programmers-believe-about-names/
+  - title: Falsehoods about Names – With Examples
+    description: A revisited version of the article above, this time with detailed explanations.
+    url: https://shinesolutions.com/2018/01/08/falsehoods-programmers-believe-about-names-with-examples/
+  - title: Falsehoods about Biometrics
+    description: Fingerprints are not unique.
+    url: https://shkspr.mobi/blog/2021/01/falsehoods-programmers-believe-about-biometrics/
+  - title: Falsehoods about Families
+    description: You can't really define a family with strict rules.
+    url: https://shkspr.mobi/blog/2017/03/falsehoods-programmers-believe-about-families/
+  - title: Falsehoods about Me
+    description: Issues at the intersection of names and gender and internationalization.
+    url: https://skylarmacdonald.com/falsehoods/
+  - title: "Gay Marriage: The Database Engineering Perspective"
+    description: How to store a marriage in a database while addressing most of the falsehoods about gender, naming and relationships.
+    url: https://web.archive.org/web/20170914014648/https://qntm.org/gay
+  - title: Personal Names Around the World
+    description: How do people's names differ around the world, and what are the implications for the Web?
+    url: https://www.w3.org/International/questions/qa-personal-names
+  - title: "XKCD #327: Exploits of a Mom"
+    description: Funny take on how implementation of a falsehood might lead to security holes.
+    url: https://xkcd.com/327/
+  - title: Hello, I'm Mr. Null. My Name Makes Me Invisible to Computers
+    description: Real-life example on how implemented falsehood has negative impact on someone's life.
+    url: https://www.wired.com/2015/11/null/
+  - title: HL7 v3 RIM
+    description: A flexible data model for representing human names.
+    url: https://www.hl7.org/implement/standards/product_brief.cfm?product_id=186
+  - title: Apple iOS `NSPersonNameComponentsFormatter`
+    description: Localized representations of the components of a person's name.
+    url: https://developer.apple.com/library/ios/documentation/Miscellaneous/Reference/NSPersonNameComponentsFormatter_Class/index.html
+- title: Internationalization
+  description: On character encoding, string formatting, unicode and internationalization.
+  links:
+  - title: Falsehoods about Language
+    description: Translating a software from English is not as straightforward as it seems to be.
+    url: http://garbled.benhamill.com/2017/04/18/falsehoods-programmers-believe-about-language
+  - title: Falsehoods about Language
+    description: Additional cases to complement the previous article.
+    url: https://www.lexiconista.com/falsehoods-about-languages/
+  - title: Falsehoods about Plain Text
+    description: Plain text can't cut it, which makes Unicode even more incredible for its ability to just work well.
+    url: "https://jeremyhussell.blogspot.com/2017/11/falsehoods-programmers-believe-about.html#main"
+  - title: Falsehoods about text
+    description: Practical examples illustrating Unicode normalization, ligatures, surrogate pairs, character widths, and grapheme cluster pitfalls in substring operations.
+    url: https://wiesmann.codiferes.net/wordpress/archives/30296
+  - title: Internationalis(z)ing Code
+    description: A video about things you need to keep in mind when internationalizing your code.
+    url: https://www.youtube.com/watch?v=0j74jcxSunY
+  - title: Minimum to Know About Unicode and Character Sets
+    description: A good introduction to unicode, its historical context and origins, followed by an overview of its inner working.
+    url: https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/
+  - title: Awesome Unicode
+    description: A curated list of delightful Unicode tidbits, packages and resources.
+    url: https://github.com/jagracey/Awesome-Unicode
+  - title: Dark corners of Unicode
+    description: Unicode is extensive, here be dragons.
+    url: https://eev.ee/blog/2015/09/12/dark-corners-of-unicode/
+  - title: Let's Stop Ascribing Meaning to Code Points
+    description: Dives deeper in Unicode and dispels myths about code points.
+    url: https://manishearth.github.io/blog/2017/01/14/stop-ascribing-meaning-to-unicode-code-points/
+  - title: Unicode misconceptions
+    description: A collection of falsehoods on case, encodings, string length, and more.
+    url: https://jean.abou-samra.fr/blog/unicode-misconceptions/
+  - title: Breaking Our `Latin-1` Assumptions
+    description: Most programmers spend so much time with `Latin-1` they forgets about other's scripts quirks.
+    url: https://manishearth.github.io/blog/2017/01/15/breaking-our-latin-1-assumptions/
+  - title: Ode to a shipping label
+    description: Character encoding is hard, more so when each broken layer of data input adds its own spice.
+    url: http://i.imgur.com/4J7Il0m.jpg
+  - title: "Localization Failure: Temperature is Hard"
+    description: You cannot localize temperature differences as-is.
+    url: https://randomascii.wordpress.com/2023/10/17/localization-failure-temperature-is-hard/
+  - title: i18n Testing Data
+    description: 🆓 Compilation of real-word international and diverse name data for unit testing and QA.
+    url: https://github.com/patch/i18n-testing
+  - title: Big List of Naughty Strings
+    description: 🆓 A huge corpus of strings which have a high probability of causing issues when used as user-input data. A must have set of practical edge-cases to test your software against.
+    url: https://github.com/minimaxir/big-list-of-naughty-strings
+- title: Management
+  links:
+  - title: Falsehoods about Job Applicants
+    description: Assumptions about job applicants and their job histories aren't necessarily true.
+    url: https://web.archive.org/web/20170114022820/https://medium.com/@creatrixtiara/falsehoods-programmers-believe-about-job-applicants-99280437c616
+- title: Multimedia
+  links:
+  - title: Falsehoods about Video
+    description: "Cover it all: video decoding and playback, files, image scaling, color spaces and conversion, displays and subtitles."
+    url: https://haasn.xyz/posts/2016-12-25-falsehoods-programmers-believe-about-%5Bvideo-stuff%5D.html
+  - title: Horrible edge cases to consider when dealing with music
+    description: Music catalogs data are full of crazy stuff.
+    url: https://dustri.org/b/horrible-edge-cases-to-consider-when-dealing-with-music.html
+  - title: MusicBrainz database schema
+    description: An open-source project and database that seems to have solved the complexity of music catalog management.
+    url: https://musicbrainz.org/doc/MusicBrainz_Database/Schema
+  - title: DDEX
+    description: The industry standard for music metadata, including archiving, sound recording, sales and usage reporting, royalties and license deals.
+    url: https://ddex.net/standards/
+  - title: Apple Music Style Guide
+    description: Quality insurance guidelines to format music, art, and metadata to increase discoverability.
+    url: https://help.apple.com/itc/musicstyleguide/en.lproj/static.html
+- title: Networks
+  links:
+  - title: Falsehoods about Networks
+    description: Covers TCP, DHCP, DNS, VLANs and IPv4/v6.
+    url: https://web.archive.org/web/20250215201837/http://blog.erratasec.com/2012/06/falsehoods-programmers-believe-about.html
+  - title: Fallacies of Distributed Computing
+    description: Assumptions that programmers new to distributed applications invariably make.
+    url: https://en.wikipedia.org/wiki/Fallacies_of_distributed_computing
+  - title: There's more than one way to write an IP address
+    description: Some parts of the address are optional, mind the decimal and octal notations, and [don't forget IPv6](https://news.ycombinator.com/item?id=20390981) either.
+    url: https://ma.ttias.be/theres-more-than-one-way-to-write-an-ip-address/
+  - title: IDN is crazy
+    description: International characters in domain names mean support of homographs and heterographs.
+    url: https://daniel.haxx.se/blog/2022/12/14/idn-is-crazy/
+- title: Phone Numbers
+  links:
+  - title: Falsehoods about Phone Numbers
+    description: Covers phone numbers, their representation and meaning.
+    url: https://github.com/google/libphonenumber/blob/master/FALSEHOODS.md
+  - title: "`libphonenumber`"
+    description: "🆓 Google's common Java, C++ and JavaScript library for parsing, formatting, and validating international phone numbers. Also available for [C#](https://github.com/twcclegg/libphonenumber-csharp), [Objective-C](https://github.com/iziz/libPhoneNumber-iOS), [Python](https://github.com/daviddrysdale/python-phonenumbers) and [PHP](https://github.com/giggsey/libphonenumber-for-php)."
+    url: https://github.com/google/libphonenumber
+- title: Postal Addresses
+  links:
+  - title: Falsehoods about Addresses
+    description: Covers streets, postal codes, buildings, cities and countries.
+    url: https://www.mjt.me.uk/posts/falsehoods-programmers-believe-about-addresses/
+  - title: Falsehoods about Residence
+    description: It's not only about the address itself, but the relationship between a person and its residence.
+    url: https://twitter.com/samphippen/status/813896916534784004
+  - title: Letter Delivered Despite No Name, No Address
+    description: "Ultimate falsehood about postal addresses: you do not need one."
+    url: https://boingboing.net/2016/08/30/letter-sent-to-iceland-farm-wi.html
+  - title: UK Address Oddities
+    description: Quirks extracted from a list of most residential property sales in England and Wales since 1995.
+    url: https://paulplowman.com/stuff/uk-address-oddities/
+  - title: The Bear with Its Own ZIP Code
+    description: Smokey Bear has his own ZIP Code (`20252`) because he gets so much mail.
+    url: https://kottke.org/19/08/the-bear-with-its-own-zip-code
+  - title: Why doesn't Costa Rica use real addresses?
+    description: Costa Rican uses an idiosyncratic system of addresses that relies on landmarks, history and quite a bit of guesswork.
+    url: https://www.crcdaily.com/p/why-doesnt-costa-rica-use-real-addresses
+  - title: Regex and Postal Addresses
+    description: Why regular expressions and street addresses do not mix.
+    url: https://smartystreets.com/articles/regular-expressions-for-street-addresses
+  - title: Parsing the Infamous Japanese Postal CSV
+    description: “I saw many horrors, but I've never seen this particular formatting choice anywhere else.”
+    url: https://www.dampfkraft.com/posuto.html
+  - title: USPS Postal Addressing Standards
+    description: Describes both standardized address formats and content.
+    url: https://pe.usps.com/text/pub28/welcome.htm
+  - title: "`libaddressinput`"
+    description: 🆓 Google's common C++ and Java library for parsing, formatting, and validating international postal addresses.
+    url: https://github.com/google/libaddressinput
+  - title: "`addressing`"
+    description: 🆓 A PHP 5.4+ addressing library, powered by Google's dataset.
+    url: https://github.com/commerceguys/addressing
+  - title: "`postal-address`"
+    description: 🆓 Python module to parse, normalize and render postal addresses.
+    url: https://github.com/scaleway/postal-address
+  - title: "`address`"
+    description: 🆓 Go library to validate and format addresses using Google's dataset.
+    url: https://github.com/Boostport/address
+- title: Science
+  links:
+  - title: Falsehoods about Systems of Measurement
+    description: On working with systems of measurement and converting between them.
+    url: https://www.stevemoser.org/posts/dev/falsehoods-programmers-believe-about-systems-of-measurement.html
+- title: Society
+  links:
+  - title: Falsehoods about Political Appointments
+    description: Designing election systems has its own tricks.
+    url: https://twitter.com/oliver_dw/status/737930439575404544
+  - title: Falsehoods about Women In Tech
+    description: Myth about women in STEM (Science, Technology, Engineering, Math) industries.
+    url: https://gist.github.com/Su-Shee/5d1a417fa9de19c15477
+- title: Software Engineering
+  links:
+  - title: Falsehoods about Versions
+    description: Attributing an identity to a software release might be harder than thought.
+    url: https://github.com/xenoterracide/falsehoods/blob/master/versions.md
+  - title: Falsehoods about Build Systems
+    description: Building software is hard. Building software that builds software is harder.
+    url: https://pozorvlak.livejournal.com/174763.html
+  - title: Falsehoods about Undefined Behavior
+    description: Invoking undefined behavior can cause *anything* to happen, for a much broader definition of "anything" than one might think.
+    url: https://predr.ag/blog/falsehoods-programmers-believe-about-undefined-behavior/
+  - title: Myths about CPU Caches
+    description: Misconceptions about caches often lead to false assertions, especially when it comes to concurrency and race conditions.
+    url: https://software.rajivprab.com/2018/04/29/myths-programmers-believe-about-cpu-caches/
+  - title: Falsehoods about null pointers
+    description: Null pointers are even more cursed than pointers in general, and provenance already makes pointers quite complicated.
+    url: https://purplesyringa.moe/blog/falsehoods-programmers-believe-about-null-pointers/
+  - title: Falsehoods about CSVs
+    description: While RFC4180 to exists, it is far from definitive and goes largely ignored.
+    url: https://donatstudios.com/Falsehoods-Programmers-Believe-About-CSVs
+  - title: Falsehoods about Package Managers
+    description: Covers package and their managers.
+    url: https://kdeldycke.github.io/meta-package-manager/falsehoods.html
+  - title: Falsehoods about Testing
+    description: An attempt to establish a list of falsehoods about testing.
+    url: https://club.ministryoftesting.com/t/falsehoods-testers-believe/1371
+  - title: Falsehoods about Search
+    description: Why search (including analysis, tokenization, highlighting) is deceptively complex.
+    url: https://opensourceconnections.com/blog/2019/05/29/falsehoods-programmers-believe-about-search/
+  - title: What every software engineer should know about search
+    description: A better sourced article on the difficulty of implementing search engines.
+    url: https://web.archive.org/web/20221207093031/https://scribe.rip/p/what-every-software-engineer-should-know-about-search-27d1df99f80d
+  - title: Falsehoods about Pagination
+    description: Why your pagination algorithm is giving someone (possibly you) a headache.
+    url: https://www.hezmatt.org/~mpalmer/blog/2018/12/12/falsehoods-programmers-believe-about-pagination.html
+  - title: Falsehoods about garbage collection
+    description: Misconceptions about the predictability and performance of garbage collection.
+    url: https://paul.bone.id.au/blog/2018/10/19/gc-falsehoods/
+  - title: Myths about File Paths
+    description: Diversity of file-systems and OSes makes file paths a little harder than we might think of.
+    url: https://yakking.branchable.com/posts/falsehoods-programmers-believe-about-file-paths/
+  - title: The weird world of Windows file paths
+    description: "“On any Unix-derived system, a path is an admirably simple thing: if it starts with a `/`, it's a path. Not so on Windows.”"
+    url: https://www.fileside.app/blog/2023-03-17_windows-file-paths/
+  - title: Myths about `/dev/urandom`
+    description: There are a few things about `/dev/urandom` and `/dev/random` that are repeated again and again. Still they are false.
+    url: https://www.2uo.de/myths-about-urandom
+  - title: Facts about State Machines
+    description: State machines are often misunderstood and under-applied.
+    url: https://codeberg.org/catseye/The-Dossier/src/branch/master/article/Facts-about-State-Machines/README.md
+  - title: Hi! My name is…
+    description: This talk could have been named *falsehoods about usernames (and other identifiers)*.
+    url: https://www.youtube.com/watch?v=NIebelIpdYk
+  - title: Popular misconceptions about `mtime`
+    description: Part of a post on why file's `mtime` comparison could be considered harmful.
+    url: https://apenwarr.ca/log/20181113
+  - title: Rules for Autocomplete
+    description: Not falsehoods *per se*, but still a great list of good practices to implement autocompletion.
+    url: http://jeremymikkola.com/posts/2019_03_19_rules_for_autocomplete.html
+  - title: Floating Point Math
+    description: “Your language isn't broken, it's doing floating point math. (…) This is why, more often than not, `0.1 + 0.2 != 0.3`.”
+    url: https://0.30000000000000004.com
+  - title: The yaml document from hell
+    description: YAML is full of obscure complexity like accidental numbers and non-string keys.
+    url: https://ruudvanasseldonk.com/2023/01/11/the-yaml-document-from-hell
+  - title: I am endlessly fascinated with content tagging systems
+    description: There are edge-cases even in tagging systems which are supposed to be barebone.
+    url: https://twitter.com/hillelogram/status/1534301374166474752
+  - title: Falsehoods about Event-Driven Systems
+    description: Misconceptions about event driven systems and message passing.
+    url: https://dimtion.fr/blog/falsehoods-event-driven/
+  - title: Falsehoods about Digital Object Identifiers (DOIs)
+    description: False conceptions about the identifiers that are used to identify and link research outputs (and a lot of other things).
+    url: https://pardalotus.tech/posts/2024-10-02-falsehoods-programmers-believe-about-dois/
+  - title: Falsehoods about CVE
+    description: CVE ≠ vulnerability (and 36 other confusions).
+    url: https://medium.com/@jonathan.leitschuh/falsehoods-people-believe-about-cves-85c1d063ffda
+- title: Transportation
+  links:
+  - title: Falsehoods about Aviation
+    description: Aviation data are less normalized than you might think.
+    url: https://flightaware.engineering/falsehoods-programmers-believe-about-aviation/
+  - title: Falsehoods about Airline Seat Maps
+    description: Airline seat maps are far more complex than just neat rows and columns of seats.
+    url: https://duffel.com/blog/falsehoods-about-seat-maps
+  - title: The Maddening Mess of Airport Codes
+    description: Having multiple international and national agencies trying to reconcile history, practicality and logistics makes codes follow arcane rules.
+    url: https://www.youtube.com/watch?v=jfOUVYQnuhw
+  - title: My name causes an issue with any booking!
+    description: Old airline reservation systems considers the `MR` suffix as `Mister` and drops it.
+    url: https://web.archive.org/web/20250528134345/https://travel.stackexchange.com/questions/149323/my-name-causes-an-issue-with-any-booking-names-end-with-mr-and-mrs
+- title: Typography
+  links:
+  - title: Falsehoods about Fonts
+    description: Assumptions about typography on the web and in desktop applications.
+    url: https://github.com/RoelN/Font-Falsehoods
+  - title: Truths programmers should know about case
+    description: A complete reverse of the falsehoods format, on the topic of case (as in uppercase and lowercase text).
+    url: https://www.b-list.org/weblog/2018/nov/26/case/
+- title: Video Games
+  links:
+  - title: The Door Problem
+    description: All the things you have not considered implementing for your doors in games.
+    url: https://lizengland.com/blog/2014/04/the-door-problem/
+- title: Web
+  links:
+  - title: Falsehoods about HTML
+    description: “Web is beautiful. Web is ugly. Web is astonishing. A part of this appeal is HTML, with its historical quirks.”
+    url: https://www.aartaka.me.eu.org/falsehoods-html
+  - title: Falsehoods about REST APIs
+    description: Pitfalls to be mindful of when creating and documenting APIs.
+    url: https://web.archive.org/web/20201112010147/http://slinkp.com/falsehoods-programmers-believe-about-apis.html
+  - title: "URLs: It's complicated…"
+    description: There's a lot of components in an URL, and all have their own logic.
+    url: https://www.netmeister.org/blog/urls.html
+  - title: The Hidden Complexity of Downloading Favicons, Told in 15+ Edge Cases
+    description: Downloading that little icon you see in you browser tabs should be a simple exercise. It turned out to be a lot more complicated than you think. Be vigilant that you are not shaving a Yak.
+    url: https://web.archive.org/web/20230604033340/https://www.simplecto.com/complexity-downloading-favicons-told-in-15-plus-edge-cases/

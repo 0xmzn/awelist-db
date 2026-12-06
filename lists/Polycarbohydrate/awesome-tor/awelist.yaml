@@ -1,0 +1,454 @@
+- title: Official Manual
+  links:
+  - title: About Tor Browser
+    description: Learn what Tor Browser can do to protect your privacy and anonymity.
+    url: https://support.torproject.org/about-tor/
+  - title: Anti-fingerprinting
+    description: How Tor Browser mitigates browser fingerprinting.
+    url: https://support.torproject.org/tor-browser/features/fingerprinting-protections/
+  - title: Bridges & Circumvention
+    description: What to do if the Tor network is blocked.
+    url: https://support.torproject.org/tor-browser/circumvention/
+  - title: Downloading
+    description: How to download Tor Browser.
+    url: https://support.torproject.org/tor-browser/getting-started/downloading/
+  - title: Installation
+    description: Installing Tor Browser.
+    url: https://support.torproject.org/tor-browser/getting-started/installing/
+  - title: Known Issues
+    description: Issues with Tor.
+    url: https://support.torproject.org/tor-browser/encountering-issues/known-issues/
+  - title: Make Tor Browser Portable
+    description: How to install Tor Browser onto removable media.
+    url: https://support.torproject.org/tor-browser/getting-started/making-tor-browser-portable/
+  - title: Managing Identities
+    description: Learn how to control personally identifying information in Tor Browser.
+    url: https://support.torproject.org/tor-browser/features/managing-identities/
+  - title: Onion Services
+    description: Services that are only accessible using Tor.
+    url: https://support.torproject.org/tor-browser/features/onion-services/
+  - title: Plugins, add-ons, and JavaScript
+    description: How Tor Browser handles add-ons, plugins, and JavaScript.
+    url: https://support.torproject.org/tor-browser/features/plugins/
+  - title: Running Tor Browser
+    description: Learn how to use Tor Browser for the first time.
+    url: https://support.torproject.org/tor-browser/getting-started/first-launch/
+  - title: Secure Connections
+    description: Learn how to protect your data using Tor Browser and HTTPS.
+    url: https://support.torproject.org/tor-browser/features/secure-connections/
+  - title: Security Settings
+    description: Configuring Tor Browser for security and usability.
+    url: https://support.torproject.org/tor-browser/features/security-levels/
+  - title: Support
+    description: How to get help, report a bug, or give feedback.
+    url: https://support.torproject.org/get-in-touch/user-support/
+  - title: Troubleshooting
+    description: What to do if Tor Browser doesn't work properly.
+    url: https://support.torproject.org/tor-browser/encountering-issues/
+  - title: Uninstalling
+    description: How to remove Tor Browser from your system.
+    url: https://support.torproject.org/tor-browser/getting-started/uninstalling/
+  - title: Updating
+    description: How to update Tor Browser.
+    url: https://support.torproject.org/tor-browser/getting-started/updating/
+- title: Applications
+  subcategories:
+  - title: Tails
+    description: A portable, Debian-based OS that runs from the RAM, leaving no trace. Uses Tor Browser as the primary browser.
+    links:
+    - title: Contribute
+      description: ""
+      url: https://tails.net/contribute/index.en.html
+    - title: Documentation
+      description: ""
+      url: https://tails.net/doc/index.en.html
+    - title: Download
+      description: ""
+      url: https://tails.net/install/index.en.html
+    - title: Homepage
+      description: ""
+      url: https://tails.net/
+    - title: How it works
+      description: ""
+      url: https://tails.net/about/index.en.html
+    - title: News
+      description: ""
+      url: https://tails.net/news/index.en.html
+    - title: Support
+      description: ""
+      url: https://tails.net/support/index.en.html
+  - title: Tor / Tor Browser
+    description: Open-source web browser that enables anonymous communication by directing internet traffic through a free, worldwide, volunteer, overlay network to conceal location and usage from anyone conducting network surveillance or traffic analysis.
+    links:
+    - title: About
+      description: ""
+      url: https://www.torproject.org/about/history/
+    - title: Community
+      description: ""
+      url: https://community.torproject.org/
+    - title: Donate
+      description: ""
+      url: https://donate.torproject.org/
+    - title: Download
+      description: ""
+      url: https://download.torproject.org/
+    - title: News
+      description: ""
+      url: https://blog.torproject.org/
+    - title: Support
+      description: ""
+      url: https://support.torproject.org/
+    - title: Installation / Verify source code
+      description: ""
+      url: https://support.torproject.org/little-t-tor/
+    - title: Forum / Support
+      description: ""
+      url: https://forum.torproject.org/c/support/core-tor/18
+  - title: Other applications
+    links:
+    - title: ansible-relayor
+      description: This is an Ansible role for tor relay operators.
+      url: https://github.com/nusenu/ansible-relayor
+    - title: Aster Mail
+      description: End-to-end encrypted email service with official onion addresses for its website and web app.
+      url: https://astermail.org/tor/
+    - title: bine
+      description: Go library for accessing and embedding Tor clients and servers.
+      url: https://github.com/cretz/bine
+    - title: Briar
+      description: Peer-to-peer messaging that bypasses centralized servers. Connect via Bluetooth, Wi-Fi, or Tor.
+      url: https://briarproject.org/
+    - title: Bulk Tor Exit Exporter
+      description: Identify Tor exit nodes by showing exit node IPv4 and fingerprint information.
+      url: https://check.torproject.org/api/bulk
+    - title: Chutney
+      description: Configures a Tor network, launches and monitors it, and then runs tests on it.
+      url: https://gitlab.torproject.org/tpo/core/chutney/
+    - title: dnscrypt-proxy
+      description: A flexible DNS proxy, with support for encrypted DNS protocols.
+      url: https://github.com/DNSCrypt/dnscrypt-proxy
+    - title: DocTor
+      description: A notification service that monitors newly published descriptor information for issues.
+      url: https://gitlab.torproject.org/tpo/network-health/doctor/
+    - title: dos-over-tor
+      description: Proof of concept denial of service over Tor stress test tool.
+      url: https://github.com/skizap/dos-over-tor
+    - title: eotk
+      description: Tool for deploying HTTP/Onion sites to provide official, onion-networking for popular websites.
+      url: https://github.com/alecmuffett/eotk
+    - title: exitmap
+      description: Scanner for Tor to detect bad exits (spoiled onions).
+      url: https://www.cs.kau.se/philwint/spoiled_onions/
+    - title: haskell-tor
+      description: A Haskell implementation of the Tor protocol.
+      url: https://github.com/GaloisInc/haskell-tor
+    - title: HTTPS Everywhere
+      description: Only allows the browser to connect using HTTPS, built-in Tor.
+      url: https://www.eff.org/https-everywhere
+    - title: kalitorify
+      description: Shell script to create a transparent proxy through Tor for Kali Linux OS.
+      url: https://github.com/brainfucksec/kalitorify
+    - title: mini-tor
+      description: Smallest application size while accessing internet content and hidden service content.
+      url: https://github.com/wbenny/mini-tor
+    - title: multitor
+      description: Create multiple Tor instances with load balancing.
+      url: https://github.com/trimstray/multitor
+    - title: MyIPScan Tor Exit Node Check
+      description: Check whether an IP address is in the Tor Project's published exit node list.
+      url: https://myipscan.net/tools/tor-exit-node-check
+    - title: node-Tor
+      description: JavaScript open-source implementation of the Tor protocol on the server side and browsers.
+      url: https://github.com/Ayms/node-Tor
+    - title: nyx
+      description: CLI interface which includes detailed real-time information about your relay.
+      url: https://nyx.torproject.org/
+    - title: offensive-tor-toolkit
+      description: Bind/Reverse Shells, SOCKS, etc over Tor in Go.
+      url: https://github.com/atorrescogollo/offensive-tor-toolkit
+    - title: onion-grater
+      description: Whitelisting filter for dangerous Tor control protocol commands.
+      url: https://github.com/Whonix/onion-grater
+    - title: Onionbalance
+      description: A way to load balance onion services across multiple backend Tor instances.
+      url: https://onionservices.torproject.org/apps/base/onionbalance/
+    - title: Onionoo
+      description: A web-based protocol to learn about currently running Tor relays and bridges.
+      url: https://metrics.torproject.org/onionoo.html
+    - title: OnionScan
+      description: Help operators of hidden services find and fix operational security issues with their services.
+      url: https://onionscan.org/
+    - title: OnionShare
+      description: Anonymously share files, host website, and chat using the Tor network.
+      url: https://onionshare.org/
+    - title: OONI
+      description: Test the blocking of websites and apps. Measure the speed and performance of your network.
+      url: https://ooni.org/
+    - title: Orbot
+      description: Tor on Android.
+      url: https://guardianproject.info/apps/org.torproject.android/
+    - title: Orfox
+      description: Modified Tor browser for Android. Requires Orbot.
+      url: https://web.archive.org/web/20261020203128/https://guardianproject.info/apps/info.guardianproject.orfox/
+    - title: php-torcontrol
+      description: TorControl is a PHP library to control a Tor server.
+      url: https://github.com/dunglas/php-torcontrol
+    - title: Relay Search
+      description: Easy way to search for information about relays.
+      url: https://metrics.torproject.org/rs.html
+    - title: Resilum Core
+      description: Multi-transport Reticulum node in Rust that carries mesh links over Tor through an external daemon or an embedded client.
+      url: https://github.com/Resilum/resilum-core
+    - title: Ricochet Refresh
+      description: A peer-to-peer messenger app that uses Tor to connect clients.
+      url: https://www.ricochetrefresh.net/
+    - title: rotating-proxy
+      description: Rotating Tor proxy with Docker.
+      url: https://github.com/mattes/rotating-proxy
+    - title: sbws
+      description: A Tor bandwidth scanner that generates bandwidth files to be used by Directory Authorities.
+      url: https://gitlab.torproject.org/tpo/network-health/sbws
+    - title: setup-tor
+      description: Set up your GitHub Actions workflow with a specific version of Tor.
+      url: https://github.com/tor-actions/setup-tor
+    - title: Shadow
+      description: A discrete-event network simulator that runs the real Tor software as a plug-in.
+      url: https://shadow.github.io/
+    - title: StegoTorus
+      description: A Camouflage Proxy for the Tor Anonymity System.
+      url: https://github.com/SRI-CSL/stegotorus
+    - title: Stem
+      description: A Python controller library for Tor.
+      url: https://stem.torproject.org/
+    - title: Stormy
+      description: A wizard that helps people create Tor Onion Services with just a few clicks.
+      url: https://github.com/glamrock/stormy
+    - title: Tallow
+      description: A program that redirects all outbound traffic from a Windows machine via the Tor anonymity network.
+      url: https://github.com/basil00/Tallow
+    - title: Tor Metrics
+      description: Adjustable graphs to visualize the statistics of Tor.
+      url: https://metrics.torproject.org/
+    - title: tor_box
+      description: An all-inclusive Tor configuration for Raspberry Pi, that serves as a relay and personal Tor network.
+      url: https://github.com/CMoncur/tor_box
+    - title: Tor_Onion_Proxy
+      description: Provides a .JAR and an .AAR file for embedding Tor into a Java or Android Program.
+      url: https://github.com/thaliproject/Tor_Onion_Proxy_Library
+    - title: tor_ssh.sh
+      description: Command that allows SSH access using Tor to any server.
+      url: https://gitlab.com/grownetics/devops/blob/master/tor_ssh.sh
+    - title: tor-browser-selenium
+      description: A Python library to automate Tor Browser with Selenium WebDriver.
+      url: https://github.com/webfp/tor-browser-selenium
+    - title: tor-controller
+      description: Run Tor Onion Services on Kubernetes.
+      url: https://github.com/kragniz/tor-controller
+    - title: tor-hidden-service
+      description: Docker container made for Onion Services in v2 or v3.
+      url: https://hub.docker.com/r/goldy/tor-hidden-service
+    - title: tor-relay-bootstrap
+      description: Script to bootstrap a Debian server to be a set-and-forget Tor relay.
+      url: https://github.com/coldhakca/tor-relay-bootstrap
+    - title: Tor.framework
+      description: Embed Tor in your iOS application.
+      url: https://github.com/iCepa/Tor.framework
+    - title: tor.rb
+      description: This is a Ruby library for interacting with the Tor anonymity network.
+      url: https://github.com/dryruby/tor.rb
+    - title: Tor2web
+      description: HTTP proxy software that enables access to Tor Hidden Services through common web browsers.
+      url: https://github.com/tor2web/Tor2web
+    - title: TorBot
+      description: Onion site crawler for data collection.
+      url: https://github.com/DedSecInside/TorBot
+    - title: TorChat-Mac
+      description: macOS native TorChat client.
+      url: https://codeberg.org/javerous/TorChat-Mac
+    - title: TorChat
+      description: Decentralized anonymous instant messenger on top of Tor Hidden Services.
+      url: https://github.com/prof7bit/TorChat
+    - title: TorCheck
+      description: Determines if a visitor is using Tor or not.
+      url: https://check.torproject.org/
+    - title: torDDoS
+      description: A Python tool to automatize DDoS attacks on a website from the Tor network.
+      url: https://github.com/r3nt0n/torDDoS
+    - title: toriptabkes2
+      description: An anonymizer that sets up iptables and Tor to route all traffic through the Tor network.
+      url: https://github.com/ruped24/toriptables2
+    - title: torps
+      description: The Tor Path Simulator (TorPS) is a tool for efficiently simulating path selection in Tor.
+      url: https://github.com/torps/torps
+    - title: Torsocks
+      description: Allows you to use most applications safely with Tor.
+      url: https://gitlab.torproject.org/tpo/core/torsocks/
+    - title: Tortilla
+      description: Tool that securely, anonymously, and transparently routes all TCP/IP and DNS traffic through Tor.
+      url: https://www.crowdstrike.com/en-us/resources/community-tools/tortilla-tool/
+    - title: tun2tor
+      description: Rust library that creates a utun (userspace tunnel) interface, and connects it to a stream-based proxy.
+      url: https://github.com/iCepa/tun2tor
+    - title: txtorcon
+      description: An implementation of the control-spec for Tor using the Twisted networking library for Python.
+      url: https://txtorcon.readthedocs.io/en/latest/
+    - title: Vanguards
+      description: This addon protects against guard discovery and related traffic analysis attacks.
+      url: https://github.com/mikeperry-tor/vanguards
+    - title: Whonix
+      description: OS designed for advanced security and privacy using the desktop-wide use of the Tor network.
+      url: https://www.whonix.org/
+    - title: ZeroNet
+      description: Free and uncensorable websites, using Bitcoin cryptography, the BitTorrent network, and Tor support.
+      url: https://github.com/hellozeronet/zeronet
+- title: Bridges
+  links:
+  - title: BridgeDB
+    description: A collection of backend servers used to distribute Tor Bridges.
+    url: https://pythonhosted.org/bridgedb/
+  - title: Conjure
+    description: An anti-censorship tool in the refraction networking (a.k.a. decoy routing) lineage of circumvention systems.
+    url: https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/conjure
+  - title: Flash Proxies
+    description: Outdated and deprecated bridge type. It is a miniature proxy that runs in a web browser.
+    url: https://crypto.stanford.edu/flashproxy/
+  - title: fteproxy
+    description: Outdated and deprecated bridge type. Tor traffic resembles plain HTTP. The name stands for "Format-Transforming Encryption."
+    url: https://github.com/kpdyer/fteproxy
+  - title: meek
+    description: These pluggable transports make it look like you are browsing a major website instead of using Tor.
+    url: https://gitlab.torproject.org/legacy/trac/-/wikis/doc/meek
+  - title: obsf2
+    description: Outdated and deprecated bridge type. Predecessor of obsf3.
+    url: https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/trac/-/issues/10314
+  - title: obsf3
+    description: Outdated and deprecated bridge type. Predecessor of obsf4.
+    url: https://web.archive.org/web/20250810131146/https://support.torproject.org/glossary/obfs3/
+  - title: obsf4
+    description: A pluggable transport that makes Tor traffic look random and also prevents censors from finding bridges by Internet scanning.
+    url: https://web.archive.org/web/20250719171205/https://support.torproject.org/glossary/obfs4/
+  - title: Private Bridges
+    description: Go to `I need an alternative way of getting bridges!` section. Follow the instructions.
+    url: https://bridges.torproject.org/
+  - title: ScrambleSuit
+    description: Outdated and deprecated bridge type. A pluggable transport protocol for obfsproxy. It is written in pure Python.
+    url: https://github.com/NullHypothesis/scramblesuit
+  - title: Snowflake
+    description: Making your internet activity appear as though you're using the internet for a regular video or voice call.
+    url: https://snowflake.torproject.org/
+  - title: Webtunnel
+    description: A censorship-resistant pluggable transport designed to mimic encrypted web traffic (HTTPS) inspired by HTTPT.
+    url: https://blog.torproject.org/introducing-webtunnel-evading-censorship-by-hiding-in-plain-sight/
+- title: Learning Resources
+  links:
+  - title: Onion Routing Anatomy (Anatomia di Tor)
+    description: Free, open-source technical book on Tor internals with 20 reproducible laboratories on a private network. Developed with substantial AI contributions under human direction, without independent expert review. Includes AI-translated editions, including Russian, not independently checked by native speakers.
+    url: https://github.com/aleff-github/onion-routing-anatomy
+- title: Public reception, Impact, News, and Legislation
+  links:
+  - title: A close look at the Great Firewall of China
+    description: Some information about the censorship of Tor within China.
+    url: https://blog.torproject.org/closer-look-great-firewall-china/
+  - title: Analyzing China's Blocking of Unpublished Tor Bridges
+    description: Study on how China blocks unlisted Tor bridges and how to prevent this.
+    url: https://www.usenix.org/conference/foci18/presentation/dunna
+  - title: Anarcho-Tech NYC Wiki
+    description: Wiki that explains how to stay private and anonymous online.
+    url: https://github.com/AnarchoTechNYC/meta/wiki
+  - title: Anonymity Bibliography
+    description: "Selected papers in anonymity from 1977 - 2020."
+    url: https://www.freehaven.net/anonbib/
+  - title: Dropping Docs on Darknet
+    description: "DEF CON 22 - Adrian Crenshaw- Dropping Docs on Darknets: How People Got Caught."
+    url: https://www.youtube.com/watch?v=eQ2OZKitRwc
+  - title: How governments have tried to block Tor
+    description: Video on how governments have tried to block Tor by 28c3.
+    url: https://www.youtube.com/watch?v=DX46Qv_b7F4
+  - title: How the Great Firewall of China is blocked in China
+    description: Paper explaining how Tor is banned in China along with ways to circumvent it.
+    url: https://www.usenix.org/system/files/conference/foci12/foci12-final2.pdf
+  - title: Learning more about the GFW's active probing system
+    description: Page about the GFW's censorship system and how it works.
+    url: https://blog.torproject.org/learning-more-about-gfws-active-probing-system/
+  - title: My Experience With the Great Firewall of China
+    description: Blog on CFW of China by an InfoSec professional during one of their visits.
+    url: http://blog.zorinaq.com/my-experience-with-the-great-firewall-of-china/
+  - title: Protocol Misidentification Made Easy with Format-Transforming Encryption
+    description: How FTE worked.
+    url: https://kpdyer.com/publications/ccs2013-fte.pdf
+  - title: Russia Passes Bill Banning Tor
+    description: Article about Russia banning VPNs and Tor.
+    url: https://www.themoscowtimes.com/2021/12/08/russia-blocks-tor-anonymity-service-a75760
+  - title: Scaling Tor hidden services
+    description: How to scale hidden services.
+    url: https://www.benthamsgaze.org/2015/11/17/scaling-tor-hidden-services/
+  - title: "ScrambleSuit: A Polymorph Network Protocol to Circumvent Censorship"
+    description: How ScrambleSuit worked.
+    url: https://arxiv.org/pdf/1305.3199
+  - title: Snowden Revelations
+    description: The Snowden Revelations explained.
+    url: https://www.theguardian.com/world/interactive/2013/nov/01/snowden-nsa-files-surveillance-revelations-decoded
+  - title: "State of the Onion - 2023"
+    description: Tor Project's annual virtual event where we share updates from teams and the community, highlighting their work and the impact it has made across the globe during the year.
+    url: https://blog.torproject.org/event/state-of-the-onion-2023/
+  - title: "StegoTorus: A Camouflage Proxy for the Tor Anonymity System"
+    description: A paper on how StegoTorus works.
+    url: https://www.freehaven.net/anonbib/cache/ccs2012-stegotorus.pdf
+  - title: Technical and Legal Overview of Tor
+    description: Overview of Tor is presented from the technical perspective and also several legal issues related to its use are analyzed.
+    url: https://ccdcoe.org/uploads/2018/10/TOR_Anonymity_Network.pdf
+  - title: Tor after the Snowden revelations
+    description: About the Snowden revelations and what Tor will do in 2024.
+    url: https://blog.torproject.org/tor-in-2023/
+  - title: Tor Browser Afforded CDA Immunity for Dark Web Transactions
+    description: Court document about the death of a minor through purchasing narcotics on Tor.
+    url: https://www.govinfo.gov/content/pkg/USCOURTS-utd-2_18-cv-00712/pdf/USCOURTS-utd-2_18-cv-00712-0.pdf
+  - title: Tor Hidden Services and Deanonyminization
+    description: Talk about how Tor and its services can be exploited to expose a user's information as well as how to prevent attacks.
+    url: https://www.youtube.com/watch?v=HQXRURfrf8w
+  - title: Tor Overview
+    description: Overview of Tor by Privacyguides.
+    url: https://www.privacyguides.org/en/advanced/tor-overview/
+  - title: Understanding The Onion Router in 2024
+    description: Explains what Tor is; update for 2024.
+    url: https://www.privacyjournal.net/privacy/tor-network/
+  - title: What is Tor?
+    description: Gives a very good explanation for Tor, Onion Services, and how it promotes human rights.
+    url: https://www.amnesty.org/en/latest/campaigns/2024/02/what-is-tor-and-how-does-it-advance-human-rights/
+- title: State of the Onion
+  links:
+  - title: "2019"
+    description: State of the Onion for the year 2019.
+    url: https://www.youtube.com/watch?v=W0NR6M_08oM
+  - title: "2020"
+    description: State of the Onion for the year 2020.
+    url: https://blog.torproject.org/state-of-the-onion-2020/
+  - title: "2021"
+    description: State of the Onion for the year 2021.
+    url: https://blog.torproject.org/state-of-the-onion-2021/
+  - title: "2022"
+    description: State of the Onion for the year 2022.
+    url: https://blog.torproject.org/state-of-the-onion-2022/
+  - title: "2023"
+    description: State of the Onion for the year 2023.
+    url: https://blog.torproject.org/state-of-the-onion-2023/
+  - title: "2024"
+    description: State of the Onion for the year 2024.
+    url: https://blog.torproject.org/state-of-the-onion-2024/
+  - title: "2025"
+    description: State of the Onion for the year 2025.
+    url: https://blog.torproject.org/state-of-the-onion-2025/
+  - title: "2026"
+    description: State of the Onion for the year 2026.
+    url: https://blog.torproject.org/event/state-of-the-onion-2026/
+- title: Whistleblowing
+  links:
+  - title: GlobaLeaks
+    description: A free, open-source software enabling anyone to easily set up and maintain a secure whistleblowing platform.
+    url: https://globaleaks.org/
+  - title: SecureDrop
+    description: An open-source whistleblower submission system that media organizations and NGOs can install to securely accept documents from anonymous sources.
+    url: https://securedrop.org/
+  - title: WikiLeaks
+    description: Specializes in the analysis and publication of large datasets of censored or otherwise restricted official materials involving war, spying, and corruption.
+    url: https://wikileaks.org/

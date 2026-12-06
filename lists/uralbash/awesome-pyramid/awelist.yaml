@@ -1,0 +1,458 @@
+- title: Admin interface
+  description: Packages that extend the Admin interface, adding or improving features.
+  links:
+  - title: pyramid_formalchemy
+    description: provides a CRUD interface for pyramid based on FormAlchemy.
+    url: https://github.com/FormAlchemy/pyramid_formalchemy
+  - title: pyramid_sacrud
+    description: Pyramid CRUD interface. Provides an administration web interface for Pyramid. Unlike classic CRUD, pyramid_sacrud allows overrides and flexibility to customize your interface, similar to django.contrib.admin but uses a different backend to provide resources. [New Architecture]( <http://pyramid-sacrud.readthedocs.io/pages/contribute/architecture.html>) built on the resources and mechanism traversal, allows to use it in various cases.
+    url: https://github.com/sacrud/pyramid_sacrud
+  - title: ps_alchemy
+    description: extension for pyramid_sacrud which provides SQLAlchemy models.
+    url: https://github.com/sacrud/ps_alchemy
+  - title: ps_tree
+    description: extension for [pyramid_sacrud](https://github.com/sacrud/pyramid_sacrud) which displays a list of records as tree. This works fine with models from [sqlalchemy_mptt](https://github.com/uralbash/sqlalchemy_mptt).
+    url: https://github.com/sacrud/ps_tree
+  - title: Websauna
+    description: a full stack application framework for Pyramid
+    url: https://websauna.org/docs/
+- title: Asset Management
+  description: Packages that help manage the static assets of a project.
+  links:
+  - title: pyramid_webassets
+    description: Pyramid extension for working with the webassets library.
+    url: https://github.com/sontek/pyramid_webassets
+  - title: pyramid_bowerstatic
+    description: integration of Bowerstatic in Pyramid
+    url: https://github.com/mrijken/pyramid_bowerstatic
+- title: Async
+  links:
+  - title: aiopyramid
+    description: Run pyramid using asyncio.
+    url: https://github.com/housleyjk/aiopyramid
+  - title: gevent-socketio
+    description: gevent-socketio is a Python implementation of the Socket.IO protocol, developed originally for Node.js by LearnBoost and then ported to other languages.
+    url: https://github.com/abourget/gevent-socketio
+  - title: Stargate
+    description: Stargate is a package for adding WebSockets support to pyramid applications using the excellent eventlet library for long running connections.
+    url: https://github.com/boothead/stargate
+  - title: channelstream
+    description: websocket communication server (gevent).
+    url: https://github.com/AppEnlight/channelstream
+- title: Authentication
+  description: Packages that improve or extend the authentication methods of Pyramid.
+  links:
+  - title: pyramid_ldap
+    description: an LDAP authentication policy for Pyramid.
+    url: https://github.com/Pylons/pyramid_ldap
+  - title: pyramid_ldap3
+    description: Provides LDAP authentication services for your Pyramid application based on the ldap3 package.
+    url: https://github.com/Cito/pyramid_ldap3
+  - title: pyramid_who
+    description: Authentication policy for pyramid using repoze.who 2.0 API.
+    url: https://github.com/Pylons/pyramid_who
+  - title: velruse
+    description: Simplifying third-party authentication for web applications. it supports most of auth [providers](https://github.com/bbangert/velruse/tree/master/velruse/providers).
+    url: https://github.com/bbangert/velruse
+  - title: pyramid_simpleauth
+    description: session based authentication and role based security for Pyramid application
+    url: https://github.com/thruflo/pyramid_simpleauth
+  - title: Python Social Auth
+    description: "Social authentication/registration mechanism with support for a large number of [providers](https://github.com/omab/python-social-auth#auth-providers)."
+    url: https://github.com/omab/python-social-auth
+  - title: Authomatic
+    description: Simple yet powerful authorization / authentication client library for Python web applications.
+    url: https://github.com/authomatic/authomatic
+  - title: apex
+    description: Toolkit for Pyramid, a Pylons Project, to add Authentication and Authorization using Velruse (OAuth) and/or a local database, CSRF, ReCaptcha, Sessions, Flash messages and I18N.
+    url: https://github.com/cd34/apex
+  - title: pyramid_authsanity
+    description: That will make it simpler to have a secure authentication policy with an easy to use backend.
+    url: https://github.com/usingnamespace/pyramid_authsanity
+  - title: pyramid_jwt
+    description: This package implements an authentication policy for Pyramid that using [JSON Web Tokens]. This standard ([RFC 7519]) is often used to secure backens APIs. The excellent [PyJWT] library is used for the JWT encoding / decoding logic.
+    url: https://github.com/wichert/pyramid_jwt
+  - title: pyramid_ipauth
+    description: Pyramid authentication policy based on remote ip address.
+    url: https://github.com/mozilla-services/pyramid_ipauth
+- title: Authorization
+  description: Packages related to authorization infrastructure and permissions.
+  links:
+  - title: ziggurat_foundations
+    description: Framework agnostic set of sqlalchemy classes that make building applications that require permissions an easy task.
+    url: https://github.com/ergo/ziggurat_foundations
+  - title: pyramid_multiauth
+    description: An authentication policy for Pyramid that proxies to a stack of other authentication policies.
+    url: https://github.com/mozilla-services/pyramid_multiauth
+  - title: pyramid_authstack
+    description: Use multiple authentication policies with Pyramid.
+    url: https://github.com/wichert/pyramid_authstack
+  - title: horus
+    description: User registration and login system for the Pyramid Web Framework.
+    url: https://github.com/Pylons/horus
+  - title: pyramid_yosai
+    description: Pyramid integration with security Framework for Python applications featuring Authorization (rbac permissions and roles), Authentication (2fa totp), Session Management and an extensive Audit Trail https://yosaiproject.github.io/yosai/
+    url: https://github.com/YosaiProject/pyramid_yosai
+- title: Caching & Session
+  description: Packages that help with caching and session.
+  links:
+  - title: pyramid_beaker
+    description: A Beaker session factory backend for Pyramid, also cache configurator.
+    url: https://github.com/Pylons/pyramid_beaker
+  - title: Why You'll Want to Switch to dogpile.cache
+    description: ""
+    url: http://techspot.zzzeek.org/2012/04/19/using-beaker-for-caching-why-you-ll-want-to-switch-to-dogpile.cache/
+  - title: pyramid_redis_sessions
+    description: Pyramid web framework session factory backed by Redis.
+    url: https://github.com/ericrasmussen/pyramid_redis_sessions
+  - title: pyramid_dogpile_cache
+    description: dogpile.cache configuration package for Pyramid
+    url: https://github.com/moriyoshi/pyramid_dogpile_cache
+  - title: pyramid_sessions
+    description: Multiple session support for the Pyramid Web Framework
+    url: https://github.com/joulez/pyramid_sessions
+  - title: pyramid_nacl_session
+    description: defines an encrypting, pickle-based cookie serializer, using [PyNaCl](http://pynacl.readthedocs.io/en/latest/secret/) to generate the symmetric encryption for the cookie state.
+    url: https://github.com/Pylons/pyramid_nacl_session
+- title: Debugging
+  description: Packages that help hunt down bugs.
+  links:
+  - title: pyramid_debugtoolbar
+    description: provides a debug toolbar useful while you're developing your Pyramid application.
+    url: https://github.com/Pylons/pyramid_debugtoolbar
+  - title: pyramid_exclog
+    description: a package which logs exceptions from Pyramid applications.
+    url: https://github.com/Pylons/pyramid_exclog
+  - title: pyramid_debugtoolbar_dogpile
+    description: dogpile caching support for pyramid_debugtoolbar
+    url: https://github.com/jvanasco/pyramid_debugtoolbar_dogpile
+  - title: pyramid_ipython
+    description: IPython bindings for Pyramid's pshell
+    url: https://github.com/Pylons/pyramid_ipython
+  - title: pyramid_bpython
+    description: bpython bindings for Pyramid's pshell
+    url: https://github.com/Pylons/pyramid_bpython
+  - title: pyramid_pycallgraph
+    description: Pyramid tween to generate a callgraph image for every request
+    url: https://github.com/disko/pyramid_pycallgraph
+- title: Email
+  description: Packages that help manage email sending.
+  links:
+  - title: pyramid_mailer
+    description: A package for sending email from your Pyramid application.
+    url: https://github.com/Pylons/pyramid_mailer
+  - title: pyramid_marrowmailer
+    description: Pyramid integration package for marrow.mailer, formerly known as TurboMail
+    url: https://github.com/domenkozar/pyramid_marrowmailer
+  - title: pyramid_mailgun
+    description: Mailgun integration for Pyramid framework.
+    url: https://github.com/evannook/pyramid_mailgun
+- title: Forms
+  description: Packages that extend the functionality of forms or add new types of forms.
+  links:
+  - title: deform
+    description: is a Python HTML form generation library.
+    url: https://github.com/Pylons/deform
+  - title: colander
+    description: A serialization/deserialization/validation library for strings, mappings and lists.
+    url: https://github.com/Pylons/colander
+  - title: WTForms
+    description: is a flexible forms validation and rendering library for python web development.
+    url: https://github.com/wtforms/wtforms
+  - title: ColanderAlchemy
+    description: helps you to auto-generate Colander schemas that are based on SQLAlchemy mapped classes.
+    url: https://github.com/stefanofontanelli/ColanderAlchemy
+  - title: marshmallow
+    description: A lightweight library for converting complex objects to and from simple Python datatypes (i.e. (de)serialization and validation).
+    url: https://github.com/marshmallow-code/marshmallow
+- title: Media-Management
+  links:
+  - title: pyramid_elfinder
+    description: This is conector for elfinder file manager, written for pyramid framework.
+    url: https://github.com/uralbash/pyramid_elfinder
+  - title: pyramid_storage
+    description: This is a package for handling file uploads in your Pyramid framework application.
+    url: https://github.com/danjac/pyramid_storage
+- title: RESTful API
+  description: Packages for developing RESTful APIs.
+  links:
+  - title: cornice
+    description: provides helpers to build & document REST-ish Web Services with Pyramid, with decent default behaviors. It takes care of following the HTTP specification in an automated way where possible.
+    url: https://github.com/Cornices/cornice
+  - title: rest_toolkit
+    description: is a Python package which provides a very convenient way to build REST servers. It is build on top of Pyramid, but you do not need to know much about Pyramid to use rest_toolkit.
+    url: https://github.com/wichert/rest_toolkit
+  - title: pyramid_royal
+    description: Royal is a pyramid extension which eases writing RESTful web applications.
+    url: https://github.com/hadrien/pyramid_royal
+  - title: cliquet
+    description: Cliquet is a toolkit to ease the implementation of HTTP microservices, such as data-driven REST APIs.
+    url: https://github.com/mozilla-services/cliquet
+  - title: webargs
+    description: A friendly library for parsing HTTP request arguments, with built-in support for popular web frameworks.
+    url: https://github.com/sloria/webargs
+  - title: ramses
+    description: Generate a RESTful API using RAML. It uses Nefertari which provides ElasticSearch-powered views.
+    url: https://github.com/ramses-tech/ramses
+  - title: nefertari
+    description: Nefertari is a REST API framework sitting on top of Pyramid and ElasticSearch.
+    url: https://github.com/ramses-tech/nefertari
+  - title: pyramid_swagger
+    description: Convenient tools for using Swagger to define and validate your interfaces in a Pyramid webapp. (Swagger 2.0 document)
+    url: https://github.com/striglia/pyramid_swagger
+  - title: pyramid-openapi3
+    description: Validate Pyramid views against an OpenAPI 3.0 document. Similar to pyramid_swagger but for OpenAPI 3.0.
+    url: https://github.com/niteoweb/pyramid_openapi3
+  - title: pyramid_jsonapi
+    description: Automatically create a [JSON API](http://jsonapi.org/) standard API from a database using the sqlAlchemy ORM and pyramid framework.
+    url: https://github.com/colinhiggs/pyramid-jsonapi
+  - title: pyramid_apispec
+    description: Create an OpenAPI specification file using apispec and Marshmallow schemas.
+    url: https://github.com/ergo/pyramid_apispec
+- title: Search
+  description: Packages that provide search capabilities to projects.
+  links:
+  - title: hypatia
+    description: A Python indexing and searching system.
+    url: https://github.com/Pylons/hypatia
+- title: Services
+  links:
+  - title: pyramid_sms
+    description: SMS services for Pyramid web framework.
+    url: https://github.com/websauna/pyramid_sms
+- title: Settings
+  description: Packages that help manage the configurability of projects.
+  links:
+  - title: pyramid_zcml
+    description: Zope Configuration Markup Language configuration support for Pyramid.
+    url: https://github.com/Pylons/pyramid_zcml
+  - title: pyramid_services
+    description: defines a pattern and helper methods for accessing a pluggable service layer from within your Pyramid apps.
+    url: https://github.com/mmerickel/pyramid_services
+  - title: hupper
+    description: A process monitor/reloader for developers that can watch files for changes and restart the process.
+    url: https://github.com/Pylons/hupper
+- title: Storage
+  description: Packages that extend the functionality of the existing storage backend or provide new storage backends.
+  links:
+  - title: pyramid_tm
+    description: Centralized transaction management for Pyramid applications (without middleware).
+    url: https://github.com/Pylons/pyramid_tm
+  - title: zope.sqlalchemy
+    description: Integration of SQLAlchemy with transaction management.
+    url: https://github.com/zopefoundation/zope.sqlalchemy
+  - title: What the Zope Transaction Manager Means To Me (and you)
+    description: ""
+    url: https://metaclassical.com/what-the-zope-transaction-manager-means-to-me-and-you/
+  - title: pyramid_sqlalchemy
+    description: provides some basic glue to facilitate using SQLAlchemy with Pyramid.
+    url: https://github.com/wichert/pyramid_sqlalchemy
+  - title: pyramid_zodbconn
+    description: ZODB Database connection management for Pyramid.
+    url: https://github.com/Pylons/pyramid_zodbconn
+  - title: pyramid_mongoengine
+    description: pyramid-mongoengine package based on flask-mongoengine
+    url: https://github.com/marioidival/pyramid_mongoengine
+  - title: pyramid_mongodb
+    description: Basic Pyramid Scaffold to easily use MongoDB for persistence with the Pyramid Web framework
+    url: https://github.com/niallo/pyramid_mongodb
+  - title: pyramid-excel
+    description: pyramid-excel is based on [pyexcel](https://github.com/pyexcel/pyexcel) and makes it easy to consume/produce information stored in excel files over HTTP protocol as well as on file system. This library can turn the excel data into a list of lists, a list of records(dictionaries), dictionaries of lists. And vice versa. Hence it lets you focus on data in Pyramid based web development, instead of file formats.
+    url: https://github.com/pyexcel-webwares/pyramid-excel
+- title: Task Queue
+  description: Packages that make working with task/background queues easier.
+  links:
+  - title: pyramid_celery
+    description: Pyramid configuration with celery integration. Allows you to use pyramid .ini files to configure celery and have your pyramid configuration inside celery tasks.
+    url: https://github.com/sontek/pyramid_celery
+  - title: pyramid_rq
+    description: Support using the rq queueing system with pyramid. The easiest way to monitor and use [RQ](http://python-rq.org) in your Pyramid projects.
+    url: https://github.com/wichert/pyramid_rq
+- title: Templates
+  links:
+  - title: pyramid_mako
+    description: Mako templating system bindings for the Pyramid web framework.
+    url: https://github.com/Pylons/pyramid_mako
+  - title: pyramid_chameleon
+    description: Chameleon template compiler for pyramid.
+    url: https://github.com/Pylons/pyramid_chameleon
+  - title: pyramid_jinja2
+    description: Jinja2 templating system bindings for the Pyramid web framework.
+    url: https://github.com/Pylons/pyramid_jinja2
+  - title: Tonnikala
+    description: Python templating engine with Pyramid integration
+    url: https://github.com/ztane/Tonnikala
+  - title: Kajiki
+    description: provides fast well-formed XML templates, with [Pyramid integration](https://github.com/nandoflorestan/kajiki/blob/master/kajiki/integration/pyramid.py)
+    url: https://github.com/nandoflorestan/kajiki
+- title: Testing
+  description: Packages that help test code or generate test data.
+  links:
+  - title: webtest
+    description: Wraps any WSGI application and makes it easy to send test requests to that application, without starting up an HTTP server.
+    url: https://github.com/Pylons/webtest
+- title: Translations
+  description: Packages help with the task of translating projects.
+  links:
+  - title: lingua
+    description: Lingua is a package with tools to extract translatable texts from your code, and to check existing translations. It replaces the use of the xgettext command from gettext, or pybabel from Babel.
+    url: https://github.com/wichert/lingua
+  - title: pyramid_i18n_helper
+    description: helper to create new smgid and translate msgid to local langs .
+    url: https://github.com/sahama/pyramid_i18n_helper
+- title: Web frontend integration
+  links:
+  - title: PyramidVue
+    description: Pyramid and VueJs (JavaScript) template with Hot-Module-Replacement starter template.
+    url: https://github.com/eddyekofo94/pyramidVue
+- title: Other
+  links:
+  - title: pyramid_layout
+    description: Pyramid add-on for managing UI layouts.
+    url: https://github.com/Pylons/pyramid_layout
+  - title: pyramid_skins
+    description: This package provides a simple framework to integrate code with templates and resources.
+    url: https://github.com/Pylons/pyramid_skins
+  - title: waitress
+    description: Waitress is meant to be a production-quality pure-Python WSGI server with very acceptable performance. It has no dependencies except ones which live in the Python standard library.
+    url: https://github.com/Pylons/waitress
+  - title: pyramid_handlers
+    description: analogue of Pylons-style “controllers” for Pyramid.
+    url: https://github.com/Pylons/pyramid_handlers
+  - title: pyramid_rpc
+    description: RPC service add-on for Pyramid, supports XML-RPC in a more extensible manner than pyramid_xmlrpc with support for JSON-RPC and AMF.
+    url: https://github.com/Pylons/pyramid_rpc
+  - title: pyramid_autodoc
+    description: Sphinx extension for documenting your Pyramid APIs.
+    url: https://github.com/SurveyMonkey/pyramid_autodoc
+  - title: pyramid_pages
+    description: Provides a collections of tree pages to your Pyramid application. This is very similar to django.contrib.flatpages but with a tree structure and traversal algorithm in URL dispatch.
+    url: https://github.com/uralbash/pyramid_pages
+  - title: paginate
+    description: Python pagination module.
+    url: https://github.com/Pylons/paginate
+  - title: pyramid_tablib
+    description: tablib renderer (xlsx, xls, csv) for pyramid
+    url: https://github.com/lxneng/pyramid_tablib
+  - title: tomb_routes
+    description: Simple utility library around pyramid routing
+    url: https://github.com/sontek/tomb_routes
+  - title: pyramid_extdirect
+    description: This pyramid plugin provides a router for the ExtDirect Sencha API included in ExtJS. ExtDirect allows to run server-side callbacks directly through JavaScript without the extra AJAX boilerplate.
+    url: https://github.com/jenner/pyramid_extdirect
+  - title: pyramid_retry
+    description: pyramid_retry is an execution policy for Pyramid that wraps requests and can retry them a configurable number of times under certain "retryable" error conditions before indicating a failure to the client.
+    url: https://github.com/Pylons/pyramid_retry
+- title: Projects
+  description: Outstanding Pyramid projects.
+  subcategories:
+  - title: Framework
+    links:
+    - title: Ringo
+      description: Ringo is a Python based high level web application framework build on top of Pyramid. The framework can be used to build form based management or administration software.
+      url: http://www.ringo-framework.org/
+    - title: cone.app
+      description: A comprehensive web application stub on top of Pyramid.
+      url: https://github.com/conestack/cone.app
+  - title: CMS
+    links:
+    - title: nive_cms
+      description: Nive is professional out the box content management system for mobile and desktop websites based on python and the webframework pyramid. Please refer to the website cms.nive.co for detailed information.
+      url: https://github.com/nive/nive_cms
+    - title: substanced
+      description: An application server built upon the Pyramid web framework. It provides a user interface for managing content as well as libraries and utilities which make it easy to create applications.
+      url: https://github.com/Pylons/substanced
+    - title: Kotti
+      description: A user-friendly, light-weight and extensible web content management system. Based on Pyramid and SQLAlchemy.
+      url: https://github.com/Kotti/Kotti
+    - title: KARL
+      description: A moderately-sized application (roughly 80K lines of Python code) built on top of Pyramid. It is an open source web system for collaboration, organizational intranets, and knowledge management. It provides facilities for wikis, calendars, manuals, searching, tagging, commenting, and file uploads. See the KARL site for download and installation details.
+      url: https://karlproject.readthedocs.io/en/latest/
+  - title: Cookiecutters
+    links:
+    - title: Pylons
+      description: official cookiecutter templates
+      url: https://github.com/Pylons?q=cookiecutter
+    - title: Pyramid Runner
+      description: A minimal Pyramid scaffold that aims to provide a starter template to build small to large web services.
+      url: https://github.com/asif-mahmud/pyramid_runner
+  - title: Other
+    links:
+    - title: cluegun
+      description: A simple pastebin application based on Rocky Burt’s ClueBin. It demonstrates form processing, security, and the use of ZODB within a Pyramid application.
+      url: https://github.com/Pylons/cluegun
+    - title: shootout
+      description: An example “idea competition” application by Carlos de la Guardia and Lukasz Fidosz. It demonstrates URL dispatch, simple authentication, integration with SQLAlchemy and pyramid_simpleform.
+      url: https://github.com/Pylons/shootout
+    - title: virginia
+      description: A very simple dynamic file rendering application. It is willing to render structured text documents, HTML documents, and images from a filesystem directory. It’s also a good example of traversal. An earlier version of this application runs the repoze.org website.
+      url: https://github.com/Pylons/virginia
+    - title: Akhet
+      description: A Pyramid library and demo application with a Pylons-like feel. Its most known for its former application scaffold, which helped users transition from Pylons and those preferring a more Pylons-like API. The scaffold has been retired but the demo plays a similar role.
+      url: https://docs.pylonsproject.org/projects/akhet/en/latest/
+    - title: Khufu Project
+      description: Khufu is an application scaffolding for Pyramid that provides an environment to work with Jinja2 and SQLAlchemy.
+      url: http://khufuproject.github.io/
+    - title: Ptah
+      description: Ptah is a fast, fun, open source high-level Python web development environment.
+      url: https://github.com/ptahproject/ptah
+    - title: warehouse
+      description: Warehouse is a next generation Python Package Repository designed to replace the legacy code base that currently powers PyPI.
+      url: https://github.com/pypa/warehouse
+    - title: travelcrm
+      description: TravelCRM is effective free and open source application for the automation of customer relationships for travel agencies at all levels, from small to large networks.
+      url: https://github.com/mazvv/travelcrm
+    - title: RhodeCode
+      description: enterprise source code management platform. It applies unified user control, permissions, code reviews, and tool integration across Mercurial, Git, and Subversion repositories. Large and growing software teams all over the world use RhodeCode to collaborate in a secure, behind-the-firewall environment.
+      url: https://rhodecode.com/
+  - title: Project Management
+    links:
+    - title: AppEnlight
+      description: Performance, exception, and uptime monitoring for the Web
+      url: https://getappenlight.com/
+- title: Resources
+  description: Where to discover new Pyramid apps and projects.
+  subcategories:
+  - title: Books
+    links:
+    - title: Python Web Frameworks
+      description: Dive into details on the top six Python frameworks—Django, Flask, Tornado, Bottle, Pyramid, and CherryPy.
+      url: http://www.oreilly.com/web-platform/free/python-web-frameworks.csp
+  - title: Websites
+    links:
+    - title: Try Pyramid
+      description: The Start Small, Finish Big, Stay Finished Framework. Official website.
+      url: https://trypyramid.com/
+  - title: Conferences
+    links:
+    - title: Sushi Sprint at PloneConf 2018 in Tokyo, Japan
+      description: (November 10-11, 2018)
+      url: https://2018.ploneconf.org/sprints
+    - title: Pyramid Workshop in Munich, Germany.
+      description: "(May 28, 2017, 10:30 a.m. - 12:30 p.m.)"
+      url: https://pyconweb.com/talks/28-05-2017/pyramid-workshop
+    - title: PloneConf 2017
+      description: Barcelona Plone Digital Experience Conference (16~22 Oct. 2017)
+      url: https://2017.ploneconf.org/
+    - title: PloneConf 2016
+      description: Boston Plone Digital Experience Conference (17~23 Oct. 2016)
+      url: https://2016.ploneconf.org/
+    - title: DragonSprint 2016
+      description: DragonSprint is a week-long sprint on Pyramid. The sprint takes place in Ljubljana, Slovenia, EU in the first week of December (5th to 9th). The main two sprint topics are Pyramid 2.0 and Pyramid for Newcomers.
+      url: http://dragonsprint.com/
+  - title: Videos
+    links:
+    - title: List of videos from the official site
+      description: ""
+      url: https://docs.pylonsproject.org/projects/pyramid_cookbook/en/latest/misc/videos.html
+    - title: Online Video Courses at Talk Python Training
+      description: ""
+      url: https://training.talkpython.fm/courses/all
+    - title: Web Applications with Python and the Pyramid Framework
+      description: In this Web Applications with Python and the Pyramid Framework training course, expert author Paul Everitt will teach you about the features needed for Python web development, as well as Pyramid's unique features. This course is designed for users that already have a basic knowledge of Python.
+      url: http://shop.oreilly.com/product/0636920041900.do
+  - title: Who uses it?
+    links:
+    - title: Projects, Websites, Companies and Organizations that use Pyramid
+      description: add your project to the list
+      url: https://trypyramid.com/community-powered-by-pyramid.html

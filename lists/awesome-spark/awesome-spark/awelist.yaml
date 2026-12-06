@@ -1,0 +1,291 @@
+- title: Packages
+  subcategories:
+  - title: Language Bindings
+    links:
+    - title: Kotlin for Apache Spark
+      description: "<img src=\"https://img.shields.io/github/last-commit/Kotlin/kotlin-spark-api.svg\"> - Kotlin API bindings and extensions."
+      url: https://github.com/Kotlin/kotlin-spark-api
+    - title: .NET for Apache Spark
+      description: "<img src=\"https://img.shields.io/github/last-commit/dotnet/spark.svg\"> - .NET bindings."
+      url: https://github.com/dotnet/spark
+    - title: sparklyr
+      description: "<img src=\"https://img.shields.io/github/last-commit/rstudio/sparklyr.svg\"> - An alternative R backend, using [`dplyr`](https://github.com/hadley/dplyr)."
+      url: https://github.com/rstudio/sparklyr
+    - title: sparkle
+      description: "<img src=\"https://img.shields.io/github/last-commit/tweag/sparkle.svg\"> - Haskell on Apache Spark."
+      url: https://github.com/tweag/sparkle
+    - title: spark-connect-rs
+      description: "<img src=\"https://img.shields.io/github/last-commit/sjrusso8/spark-connect-rs.svg\"> - Rust bindings."
+      url: https://github.com/sjrusso8/spark-connect-rs
+    - title: spark-connect-go
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/spark-connect-go.svg\"> - Golang bindings."
+      url: https://github.com/apache/spark-connect-go
+    - title: spark-connect-csharp
+      description: "<img src=\"https://img.shields.io/github/last-commit/mdrakiburrahman/spark-connect-csharp.svg\"> - C# bindings."
+      url: https://github.com/mdrakiburrahman/spark-connect-csharp
+  - title: Notebooks and IDEs
+    links:
+    - title: almond
+      description: "<img src=\"https://img.shields.io/github/last-commit/almond-sh/almond.svg\"> - A scala kernel for [Jupyter](https://jupyter.org/)."
+      url: https://almond.sh/
+    - title: Apache Zeppelin
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/zeppelin.svg\"> - Web-based notebook that enables interactive data analytics with plugable backends, integrated plotting, and extensive Spark support out-of-the-box."
+      url: https://zeppelin.incubator.apache.org/
+    - title: Polynote
+      description: "<img src=\"https://img.shields.io/github/last-commit/polynote/polynote.svg\"> - Polynote: an IDE-inspired polyglot notebook. It supports mixing multiple languages in one notebook, and sharing data between them seamlessly. It encourages reproducible notebooks with its immutable data model. Originating from [Netflix](https://medium.com/netflix-techblog/open-sourcing-polynote-an-ide-inspired-polyglot-notebook-7f929d3f447)."
+      url: https://polynote.org/
+    - title: sparkmagic
+      description: "<img src=\"https://img.shields.io/github/last-commit/jupyter-incubator/sparkmagic.svg\"> - [Jupyter](https://jupyter.org/) magics and kernels for working with remote Spark clusters, for interactively working with remote Spark clusters through [Livy](https://github.com/cloudera/livy), in Jupyter notebooks."
+      url: https://github.com/jupyter-incubator/sparkmagic
+  - title: General Purpose Libraries
+    links:
+    - title: itachi
+      description: "<img src=\"https://img.shields.io/github/last-commit/yaooqinn/itachi.svg\"> - A library that brings useful functions from modern database management systems to Apache Spark."
+      url: https://github.com/yaooqinn/itachi
+    - title: spark-daria
+      description: "<img src=\"https://img.shields.io/github/last-commit/mrpowers-io/spark-daria.svg\"> - A Scala library with essential Spark functions and extensions to make you more productive."
+      url: https://github.com/mrpowers-io/spark-daria
+    - title: quinn
+      description: "<img src=\"https://img.shields.io/github/last-commit/mrpowers-io/quinn.svg\"> - A native PySpark implementation of spark-daria."
+      url: https://github.com/mrpowers-io/quinn
+    - title: Apache DataFu
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/datafu.svg\"> - A library of general purpose functions and UDF's."
+      url: https://github.com/apache/datafu/tree/master/datafu-spark
+    - title: Joblib Apache Spark Backend
+      description: "<img src=\"https://img.shields.io/github/last-commit/joblib/joblib-spark.svg\"> - [`joblib`](https://github.com/joblib/joblib) backend for running tasks on Spark clusters."
+      url: https://github.com/joblib/joblib-spark
+  - title: SQL Data Sources
+    description: "SparkSQL has [serveral built-in Data Sources](https://spark.apache.org/docs/latest/sql-data-sources-load-save-functions.html#manually-specifying-options) for files. These include `csv`, `json`, `parquet`, `orc`, and `avro`. It also supports JDBC databases as well as Apache Hive. Additional data sources can be added by including the packages listed below, or writing your own."
+    links:
+    - title: Spark XML
+      description: "<img src=\"https://img.shields.io/github/last-commit/databricks/spark-xml.svg\"> - XML parser and writer."
+      url: https://github.com/databricks/spark-xml
+    - title: Spark Cassandra Connector
+      description: "<img src=\"https://img.shields.io/github/last-commit/datastax/spark-cassandra-connector.svg\"> - Cassandra support including data source and API and support for arbitrary queries."
+      url: https://github.com/datastax/spark-cassandra-connector
+    - title: Mongo-Spark
+      description: "<img src=\"https://img.shields.io/github/last-commit/mongodb/mongo-spark.svg\"> - Official MongoDB connector."
+      url: https://github.com/mongodb/mongo-spark
+  - title: Storage
+    links:
+    - title: Delta Lake
+      description: "<img src=\"https://img.shields.io/github/last-commit/delta-io/delta.svg\"> - Storage layer with ACID transactions."
+      url: https://github.com/delta-io/delta
+    - title: Apache Hudi
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/hudi.svg\"> - Upserts, Deletes And Incremental Processing on Big Data.."
+      url: https://github.com/apache/hudi
+    - title: Apache Iceberg
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/iceberg.svg\"> - Upserts, Deletes And Incremental Processing on Big Data.."
+      url: https://github.com/apache/iceberg
+    - title: lakeFS
+      description: "<img src=\"https://img.shields.io/github/last-commit/treeverse/lakefs.svg\"> - Integration with the lakeFS atomic versioned storage layer."
+      url: https://docs.lakefs.io/integrations/spark.html
+  - title: Bioinformatics
+    links:
+    - title: ADAM
+      description: "<img src=\"https://img.shields.io/github/last-commit/bigdatagenomics/adam.svg\"> - Set of tools designed to analyse genomics data."
+      url: https://github.com/bigdatagenomics/adam
+    - title: Hail
+      description: "<img src=\"https://img.shields.io/github/last-commit/hail-is/hail.svg\"> - Genetic analysis framework."
+      url: https://github.com/hail-is/hail
+  - title: GIS
+    links:
+    - title: Apache Sedona
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/incubator-sedona.svg\"> - Cluster computing system for processing large-scale spatial data."
+      url: https://github.com/apache/incubator-sedona
+  - title: Graph Processing
+    links:
+    - title: GraphFrames
+      description: "<img src=\"https://img.shields.io/github/last-commit/graphframes/graphframes.svg\"> - Data frame based graph API."
+      url: https://github.com/graphframes/graphframes
+    - title: neo4j-spark-connector
+      description: "<img src=\"https://img.shields.io/github/last-commit/neo4j-contrib/neo4j-spark-connector.svg\"> - Bolt protocol based, Neo4j Connector with RDD, DataFrame and GraphX / GraphFrames support."
+      url: https://github.com/neo4j-contrib/neo4j-spark-connector
+  - title: Machine Learning Extension
+    links:
+    - title: Apache SystemML
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/systemml.svg\"> - Declarative machine learning framework on top of Spark."
+      url: https://systemml.apache.org/
+    - title: Mahout Spark Bindings
+      description: "\\[status unknown\\] - linear algebra DSL and optimizer with R-like syntax."
+      url: https://mahout.apache.org/users/sparkbindings/home.html
+    - title: KeystoneML
+      description: Type safe machine learning pipelines with RDDs.
+      url: http://keystone-ml.org/
+    - title: JPMML-Spark
+      description: "<img src=\"https://img.shields.io/github/last-commit/jpmml/jpmml-spark.svg\"> - PMML transformer library for Spark ML."
+      url: https://github.com/jpmml/jpmml-spark
+    - title: ModelDB
+      description: "<img src=\"https://img.shields.io/github/last-commit/mitdbg/modeldb.svg\"> - A system to manage machine learning models for `spark.ml` and [`scikit-learn`](https://github.com/scikit-learn/scikit-learn) <img src=\"https://img.shields.io/github/last-commit/scikit-learn/scikit-learn.svg\">."
+      url: https://mitdbg.github.io/modeldb
+    - title: Sparkling Water
+      description: "<img src=\"https://img.shields.io/github/last-commit/h2oai/sparkling-water.svg\"> - [H2O](http://www.h2o.ai/) interoperability layer."
+      url: https://github.com/h2oai/sparkling-water
+    - title: BigDL
+      description: "<img src=\"https://img.shields.io/github/last-commit/intel-analytics/BigDL.svg\"> - Distributed Deep Learning library."
+      url: https://github.com/intel-analytics/BigDL
+    - title: MLeap
+      description: "<img src=\"https://img.shields.io/github/last-commit/combust/mleap.svg\"> - Execution engine and serialization format which supports deployment of `o.a.s.ml` models without dependency on `SparkSession`."
+      url: https://github.com/combust/mleap
+    - title: Microsoft ML for Apache Spark
+      description: "<img src=\"https://img.shields.io/github/last-commit/Azure/mmlspark.svg\"> - A distributed ml library with support for LightGBM, Vowpal Wabbit, OpenCV, Deep Learning, Cognitive Services, and Model Deployment."
+      url: https://github.com/Azure/mmlspark
+    - title: MLflow
+      description: "<img src=\"https://img.shields.io/github/last-commit/mlflow/mlflow.svg\"> - Machine learning orchestration platform."
+      url: "https://mlflow.org/docs/latest/python_api/mlflow.spark.html#module-mlflow.spark"
+  - title: Middleware
+    links:
+    - title: Livy
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/incubator-livy.svg\"> - REST server with extensive language support (Python, R, Scala), ability to maintain interactive sessions and object sharing."
+      url: https://github.com/apache/incubator-livy
+    - title: spark-jobserver
+      description: "<img src=\"https://img.shields.io/github/last-commit/spark-jobserver/spark-jobserver.svg\"> - Simple Spark as a Service which supports objects sharing using so called named objects. JVM only."
+      url: https://github.com/spark-jobserver/spark-jobserver
+    - title: Apache Toree
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/incubator-toree.svg\"> - IPython protocol based middleware for interactive applications."
+      url: https://github.com/apache/incubator-toree
+    - title: Apache Kyuubi
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/kyuubi.svg\"> - A distributed multi-tenant JDBC server for large-scale data processing and analytics, built on top of Apache Spark."
+      url: https://github.com/apache/kyuubi
+  - title: Monitoring
+    links:
+    - title: Data Mechanics Delight
+      description: "<img src=\"https://img.shields.io/github/last-commit/datamechanics/delight.svg\"> - Cross-platform monitoring tool (Spark UI / Spark History Server replacement)."
+      url: https://github.com/datamechanics/delight
+  - title: Utilities
+    links:
+    - title: sparkly
+      description: "<img src=\"https://img.shields.io/github/last-commit/Tubular/sparkly.svg\"> - Helpers & syntactic sugar for PySpark."
+      url: https://github.com/Tubular/sparkly
+    - title: Flintrock
+      description: "<img src=\"https://img.shields.io/github/last-commit/nchammas/flintrock.svg\"> - A command-line tool for launching Spark clusters on EC2."
+      url: https://github.com/nchammas/flintrock
+    - title: Optimus
+      description: "<img src=\"https://img.shields.io/github/last-commit/ironmussa/Optimus.svg\"> - Data Cleansing and Exploration utilities with the goal of simplifying data cleaning."
+      url: https://github.com/ironmussa/Optimus/
+  - title: Natural Language Processing
+    links:
+    - title: spark-nlp
+      description: "<img src=\"https://img.shields.io/github/last-commit/JohnSnowLabs/spark-nlp.svg\"> - Natural language processing library built on top of Apache Spark ML."
+      url: https://github.com/JohnSnowLabs/spark-nlp
+  - title: Streaming
+    links:
+    - title: Apache Bahir
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/bahir.svg\"> - Collection of the streaming connectors excluded from Spark 2.0 (Akka, MQTT, Twitter. ZeroMQ)."
+      url: https://bahir.apache.org/
+  - title: Interfaces
+    links:
+    - title: Apache Beam
+      description: "<img src=\"https://img.shields.io/github/last-commit/apache/beam.svg\"> - Unified data processing engine supporting both batch and streaming applications. Apache Spark is one of the supported execution environments."
+      url: https://beam.apache.org/
+    - title: Koalas
+      description: "<img src=\"https://img.shields.io/github/last-commit/databricks/koalas.svg\"> - Pandas DataFrame API on top of Apache Spark."
+      url: https://github.com/databricks/koalas
+  - title: Data quality
+    links:
+    - title: deequ
+      description: "<img src=\"https://img.shields.io/github/last-commit/awslabs/deequ.svg\"> - Deequ is a library built on top of Apache Spark for defining \"unit tests for data\", which measure data quality in large datasets."
+      url: https://github.com/awslabs/deequ
+    - title: python-deequ
+      description: "<img src=\"https://img.shields.io/github/last-commit/awslabs/python-deequ.svg\"> - Python API for Deequ."
+      url: https://github.com/awslabs/python-deequ
+  - title: Testing
+    links:
+    - title: spark-testing-base
+      description: "<img src=\"https://img.shields.io/github/last-commit/holdenk/spark-testing-base.svg\"> - Collection of base test classes."
+      url: https://github.com/holdenk/spark-testing-base
+    - title: spark-fast-tests
+      description: "<img src=\"https://img.shields.io/github/last-commit/mrpowers-io/spark-fast-tests.svg\"> - A lightweight and fast testing framework."
+      url: https://github.com/mrpowers-io/spark-fast-tests
+    - title: chispa
+      description: "<img src=\"https://img.shields.io/github/last-commit/MrPowers/chispa.svg\"> - PySpark test helpers with beautiful error messages."
+      url: https://github.com/MrPowers/chispa
+  - title: Web Archives
+    links:
+    - title: Archives Unleashed Toolkit
+      description: "<img src=\"https://img.shields.io/github/last-commit/archivesunleashed/aut.svg\"> - Open-source toolkit for analyzing web archives."
+      url: https://github.com/archivesunleashed/aut
+  - title: Workflow Management
+    links:
+    - title: Cromwell
+      description: "<img src=\"https://img.shields.io/github/last-commit/broadinstitute/cromwell.svg\"> - Workflow management system with [Spark backend](https://github.com/broadinstitute/cromwell#spark-backend)."
+      url: "https://github.com/broadinstitute/cromwell#spark-backend"
+- title: Resources
+  subcategories:
+  - title: Books
+    links:
+    - title: Learning Spark, 2nd Edition
+      description: Introduction to Spark API with Spark 3.0 covered. Good source of knowledge about basic concepts.
+      url: https://www.oreilly.com/library/view/learning-spark-2nd/9781492050032/
+    - title: Advanced Analytics with Spark
+      description: "Useful collection of Spark processing patterns. Accompanying GitHub repository: [sryza/aas](https://github.com/sryza/aas)."
+      url: http://shop.oreilly.com/product/0636920035091.do
+    - title: Mastering Apache Spark
+      description: Interesting compilation of notes by [Jacek Laskowski](https://github.com/jaceklaskowski). Focused on different aspects of Spark internals.
+      url: https://jaceklaskowski.gitbooks.io/mastering-apache-spark/
+    - title: Spark in Action
+      description: New book in the Manning's "in action" family with +400 pages. Starts gently, step-by-step and covers large number of topics. Free excerpt on how to [setup Eclipse for Spark application development](http://freecontent.manning.com/how-to-start-developing-spark-applications-in-eclipse/) and how to bootstrap a new application using the provided Maven Archetype. You can find the accompanying GitHub repo [here](https://github.com/spark-in-action/first-edition).
+      url: https://www.manning.com/books/spark-in-action
+  - title: Papers
+    links:
+    - title: Large-Scale Intelligent Microservices
+      description: Microsoft paper that presents an Apache Spark-based micro-service orchestration framework that extends database operations to include web service primitives.
+      url: https://arxiv.org/pdf/2009.08044.pdf
+    - title: "Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing"
+      description: Paper introducing a core distributed memory abstraction.
+      url: https://people.csail.mit.edu/matei/papers/2012/nsdi_spark.pdf
+    - title: "Spark SQL: Relational Data Processing in Spark"
+      description: Paper introducing relational underpinnings, code generation and Catalyst optimizer.
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2015/03/SparkSQLSigmod2015.pdf
+    - title: "Structured Streaming: A Declarative API for Real-Time Applications in Apache Spark"
+      description: Structured Streaming is a new high-level streaming API, it is a declarative API based on automatically incrementalizing a static relational query.
+      url: https://cs.stanford.edu/~matei/papers/2018/sigmod_structured_streaming.pdf
+  - title: MOOCS
+    links:
+    - title: Data Science and Engineering with Apache Spark (edX XSeries)
+      description: Series of five courses ([Introduction to Apache Spark](https://www.edx.org/course/introduction-apache-spark-uc-berkeleyx-cs105x), [Distributed Machine Learning with Apache Spark](https://www.edx.org/course/distributed-machine-learning-apache-uc-berkeleyx-cs120x), [Big Data Analysis with Apache Spark](https://www.edx.org/course/big-data-analysis-apache-spark-uc-berkeleyx-cs110x), [Advanced Apache Spark for Data Science and Data Engineering](https://www.edx.org/course/advanced-apache-spark-data-science-data-uc-berkeleyx-cs115x), [Advanced Distributed Machine Learning with Apache Spark](https://www.edx.org/course/advanced-distributed-machine-learning-uc-berkeleyx-cs125x)) covering different aspects of software engineering and data science. Python oriented.
+      url: https://www.edx.org/xseries/data-science-engineering-apache-spark
+    - title: Big Data Analysis with Scala and Spark (Coursera)
+      description: Scala oriented introductory course. Part of [Functional Programming in Scala Specialization](https://www.coursera.org/specializations/scala).
+      url: https://www.coursera.org/learn/big-data-analysys
+  - title: Workshops
+    links:
+    - title: AMP Camp
+      description: Periodical training event organized by the [UC Berkeley AMPLab](https://amplab.cs.berkeley.edu/). A source of useful exercise and recorded workshops covering different tools from the [Berkeley Data Analytics Stack](https://amplab.cs.berkeley.edu/software/).
+      url: http://ampcamp.berkeley.edu
+  - title: Projects Using Spark
+    links:
+    - title: Oryx 2
+      description: "[Lambda architecture](http://lambda-architecture.net/) platform built on Apache Spark and [Apache Kafka](http://kafka.apache.org/) with specialization for real-time large scale machine learning."
+      url: https://github.com/OryxProject/oryx
+    - title: Photon ML
+      description: A machine learning library supporting classical Generalized Mixed Model and Generalized Additive Mixed Effect Model.
+      url: https://github.com/linkedin/photon-ml
+    - title: PredictionIO
+      description: Machine Learning server for developers and data scientists to build and deploy predictive applications in a fraction of the time.
+      url: https://prediction.io/
+    - title: Crossdata
+      description: Data integration platform with extended DataSource API and multi-user environment.
+      url: https://github.com/Stratio/Crossdata
+  - title: Docker Images
+    links:
+    - title: apache/spark
+      description: Apache Spark Official Docker images.
+      url: https://hub.docker.com/r/apache/spark
+    - title: jupyter/docker-stacks/pyspark-notebook
+      description: PySpark with Jupyter Notebook and Mesos client.
+      url: https://github.com/jupyter/docker-stacks/tree/master/pyspark-notebook
+    - title: sequenceiq/docker-spark
+      description: Yarn images from [SequenceIQ](http://www.sequenceiq.com/).
+      url: https://github.com/sequenceiq/docker-spark
+    - title: datamechanics/spark
+      description: An easy to setup Docker image for Apache Spark from [Data Mechanics](https://www.datamechanics.co/).
+      url: https://hub.docker.com/r/datamechanics/spark
+  - title: Miscellaneous
+    links:
+    - title: Spark with Scala Gitter channel
+      description: "\"_A place to discuss and ask questions about using Scala for Spark programming_\" started by [@deanwampler](https://github.com/deanwampler)."
+      url: https://gitter.im/spark-scala/Lobby
+    - title: Apache Spark User List
+      description: "and [Apache Spark Developers List](http://apache-spark-developers-list.1001551.n3.nabble.com/) - Mailing lists dedicated to usage questions and development topics respectively."
+      url: http://apache-spark-user-list.1001560.n3.nabble.com/

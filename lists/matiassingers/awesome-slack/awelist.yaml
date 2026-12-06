@@ -1,0 +1,246 @@
+- title: ":pencil: &nbsp; Lists"
+  links:
+  - title: Community-Built Libraries
+    description: Slack-curated list of community open-source libraries
+    url: https://api.slack.com/community
+  - title: Slack App Directory
+    description: Official directory of publicly available Slack apps
+    url: https://slack.com/apps
+  - title: Slack Emojis
+    description: Unofficial directory of custom emojis for Slack
+    url: https://emoji.gg
+- title: ":art: &nbsp; Themes"
+  links:
+  - title: Slack Themes
+    description: A Slack sidebar theme browser
+    url: http://slackthemes.net/
+  - title: More Slack Themes
+    description: Browse, create, and share Slack themes.
+    url: https://slack.michaeldemar.co
+- title: ":hammer_and_wrench: &nbsp; Libraries and SDKs"
+  subcategories:
+  - title: Ballerina
+    links:
+    - title: ballerina-slack-library
+      description: Ballerina library for Slack.
+      url: https://github.com/ballerina-platform/module-ballerinax-slack
+  - title: "C&#35;"
+    links:
+    - title: margiebot
+      description: A .NET library designed to make building bots for Slack fast, easy, and fun
+      url: https://github.com/jammerware/margiebot
+    - title: Slack.Webhooks
+      description: A library to work with Slack webhooks more easily
+      url: https://github.com/nerdfury/Slack.Webhooks
+    - title: SlackAPI
+      description: "A third-party implementation of Slack's API written in C#"
+      url: https://github.com/Inumedia/SlackAPI
+  - title: Erlang
+    links:
+    - title: slacker
+      description: Erlang Slack REST API wrapper
+      url: https://github.com/julienXX/slacker
+  - title: Go
+    links:
+    - title: webhook
+      description: Easily run commands in response to HTTP webhook requests from Slack
+      url: https://github.com/adnanh/webhook
+  - title: Java
+    links:
+    - title: java-slack-sdk
+      description: Slack's official Java framework for building Slack apps
+      url: https://github.com/slackapi/java-slack-sdk
+    - title: simple-slack-api
+      description: A Slack client library in Java
+      url: https://github.com/Ullink/simple-slack-api
+  - title: JavaScript/TypeScript
+    links:
+    - title: appstore-webhook-proxy
+      description: App Store Webhook Proxy for Microsoft Teams & Slack.
+      url: https://github.com/yannisalexiou/appstore-webhook-proxy
+    - title: bolt-js
+      description: Slack's official JavaScript framework for building Slack apps
+      url: https://github.com/slackapi/bolt-js
+    - title: jsx-slack
+      description: Build JSON object for Slack Block Kit surfaces from JSX
+      url: https://github.com/yhatt/jsx-slack
+    - title: node-slack-sdk
+      description: Slack's official SDK for Node.js
+      url: https://github.com/slackapi/node-slack-sdk
+    - title: slack-block-builder
+      description: Lightweight Node.js library for building Slack Block Kit UIs, with a declarative syntax inspired by SwiftUI
+      url: https://github.com/raycharius/slack-block-builder
+  - title: PHP
+    links:
+    - title: SlackBundle
+      description: SlackBundle for Symfony2
+      url: https://github.com/DZunke/SlackBundle
+    - title: slack-php-app-framework
+      description: Robust PHP framework for building Slack apps in PHP
+      url: https://github.com/slack-php/slack-php-app-framework
+    - title: slack-php-block-kit
+      description: Fluent interface for composing Slack Block Kit messages and modals in PHP
+      url: https://github.com/jeremeamia/slack-block-kit
+    - title: slack-php-socket-mode
+      description: A Socket Mode implementation for [slack-php-app-framework](https://github.com/slack-php/slack-php-app-framework)
+      url: https://github.com/slack-php/slack-php-socket-mode
+    - title: slack-php-slick
+      description: Dependency-free micro-framework for building Slack apps in PHP
+      url: https://github.com/slack-php/slack-php-slick
+  - title: PowerShell
+    links:
+    - title: PSSlack
+      description: PowerShell module for simple Slack integration.
+      url: https://github.com/RamblingCookieMonster/PSSlack
+  - title: Python
+    links:
+    - title: blockkit
+      description: A fast way to build Block Kit interfaces in Python
+      url: https://github.com/imryche/blockkit
+    - title: bolt-python
+      description: Slack's official Python framework for building Slack apps
+      url: https://github.com/slackapi/bolt-python
+    - title: django-slack
+      description: Slack integration for Django, using the templating engine to generate messages
+      url: https://github.com/lamby/django-slack
+    - title: django-slack-oauth
+      description: Slack OAuth module for Django
+      url: https://github.com/izdi/django-slack-oauth
+    - title: python-slack-events-api
+      description: Slack Events API adapter for Python
+      url: https://github.com/slackapi/python-slack-events-api
+    - title: python-slack-sdk
+      description: Slack's official SDK for Python
+      url: https://github.com/slackapi/python-slack-sdk
+    - title: slackblocks
+      description: Python API for building Slack Block Kit messages
+      url: https://github.com/nicklambourne/slackblocks
+    - title: slack-php-api
+      description: PHP Slack client based on the official OpenAPI specification
+      url: https://github.com/jolicode/slack-php-api
+    - title: slacker-cli
+      description: Messages to slack from the command line
+      url: https://github.com/juanpabloaj/slacker-cli
+    - title: slashbot
+      description: An easy way to create slash commands using AWS Lambda functions
+      url: https://github.com/ebrassell/slashbot
+    - title: boltworks
+      description: "Extensions to Slack's bolt framework: expandable GUIs, easier callbacks, richer CLIs"
+      url: https://github.com/YSaxon/boltworks
+  - title: R
+    links:
+    - title: slackr
+      description: A package to send webhook API messages to Slack channels/users from R
+      url: https://github.com/hrbrmstr/slackr
+  - title: Ruby
+    links:
+    - title: slack-notifier
+      description: A simple wrapper for posting to Slack
+      url: https://github.com/stevenosloan/slack-notifier
+    - title: slack-notify
+      description: Send notifications to Slack
+      url: https://github.com/sosedoff/slack-notify
+    - title: slack-poster
+      description: Simple gem to post messages on Slack using webhooks
+      url: https://github.com/rikas/slack-poster
+    - title: slack-ruby-block-kit
+      description: A ruby wrapper for Slack's Block Kit
+      url: https://github.com/CGA1123/slack-ruby-block-kit
+    - title: slack-ruby-bot
+      description: The easiest way to write a Slack bot in Ruby
+      url: https://github.com/dblock/slack-ruby-bot
+    - title: slack-ruby-bot-server
+      description: Ruby library for building Slack applications
+      url: https://github.com/slack-ruby/slack-ruby-bot-server
+    - title: slack-ruby-client
+      description: A Ruby client for the Slack Web and RealTime Messaging APIs
+      url: https://github.com/dblock/slack-ruby-client
+  - title: Rust
+    links:
+    - title: slack-morphism-rust
+      description: A modern async Slack API client for Rust
+      url: https://github.com/abdolence/slack-morphism-rust
+  - title: Scala
+    links:
+    - title: slack-scala-client
+      description: A Scala Slack client for the Web and RTM API
+      url: https://github.com/gilbertw1/slack-scala-client
+  - title: Swift
+    links:
+    - title: SwiftBlocksUI
+      description: Interactive Slack messages and modals using a SwiftUI-like declarative style
+      url: https://github.com/SwiftBlocksUI/SwiftBlocksUI/
+- title: ":gear: &nbsp; Open-Source Slack Apps and Integrations"
+  subcategories:
+  - title: CoffeeScript
+    links:
+    - title: jinora
+      description: Slack webhook app to create anonymous public channels
+      url: https://github.com/sdslabs/jinora
+  - title: Java
+    links:
+    - title: simple-slack-api
+      description: A Slack client library in Java
+      url: https://github.com/Ullink/simple-slack-api
+    - title: tasks-app
+      description: Simple task management app produced by Slack
+      url: https://github.com/slackapi/tasks-app
+  - title: JavaScript/Typescript
+    links:
+    - title: definition-app
+      description: App for storing and accessing company-specific phrases
+      url: https://github.com/slackapi/definition-app
+    - title: slack-github-action
+      description: Send data into Slack using this GitHub Action
+      url: https://github.com/slackapi/slack-github-action
+    - title: slack-reporting-tool
+      description: App that allows team members to report offensive messages
+      url: https://github.com/slackapi/slack-reporting-tool
+    - title: SlackONOS
+      description: Democratic Slack and Discord bot for Sonos speaker control with Spotify integration.
+      url: https://github.com/htilly/SlackONOS
+    - title: tesla-slack
+      description: Track your Tesla from Slack
+      url: https://github.com/heikkipora/tesla-slack
+    - title: tasks-app
+      description: Simple task management app produced by Slack
+      url: https://github.com/slackapi/tasks-app
+  - title: PHP
+    links:
+    - title: MantisBT-Slack
+      description: MantisBT plugin to send bug updates to Slack
+      url: https://github.com/infojunkie/MantisBT-Slack
+    - title: monolog
+      description: Sends your logs to Slack
+      url: https://github.com/Seldaek/monolog
+  - title: Python
+    links:
+    - title: slackbot
+      description: A chat bot for Slack
+      url: https://github.com/lins05/slackbot
+    - title: slacker-cli
+      description: Messages to slack from the command line
+      url: https://github.com/juanpabloaj/slacker-cli
+    - title: tasks-app
+      description: Simple task management app produced by Slack
+      url: https://github.com/slackapi/tasks-app
+    - title: wee-slack
+      description: A WeeChat plugin for Slack
+      url: https://github.com/rawdigits/wee-slack
+  - title: Ruby
+    links:
+    - title: slack-gamebot
+      description: A game bot for Slack
+      url: https://github.com/dblock/slack-gamebot
+    - title: snarkov
+      description: Sinatra-based Markov bot for Slack
+      url: https://github.com/gesteves/snarkov
+    - title: tickbot
+      description: Simple team time tracking reminder
+      url: https://github.com/barryf/tickbot
+    - title: trebekbot
+      description: A Jeopardy! bot for Slack
+      url: https://github.com/gesteves/trebekbot
+    - title: ZReviewTender
+      description: A tool for fetching app reviews from the App Store and Google Play Console and sending them to Slack.
+      url: https://github.com/ZhgChgLi/ZReviewTender

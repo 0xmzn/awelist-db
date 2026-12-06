@@ -1,0 +1,680 @@
+- title: Resources
+  subcategories:
+  - title: Learning
+    links:
+    - title: Building a Rust service with Nix
+      description: An in-depth blog series about creating a Rust application with Nix.
+      url: https://fasterthanli.me/series/building-a-rust-service-with-nix
+    - title: Explainix
+      description: Explain Nix syntax visually.
+      url: https://zaynetro.com/explainix
+    - title: How to Learn Nix
+      description: It's like a Let's Play, but for obscure software documentation.
+      url: https://ianthehenry.com/posts/how-to-learn-nix/
+    - title: "Nix - A One Pager"
+      description: A one page introduction to the Nix language.
+      url: https://code.tvl.fyi/about/nix/nix-1p
+    - title: nix-book
+      description: A comprehensive guide to NixOS hardening and configuration.
+      url: https://saylesss88.github.io
+    - title: "Nix from First Principles: Flake Edition"
+      description: A modern crash-course to using Nix features, Flakes, and developing with Nix.
+      url: https://tonyfinn.com/blog/nix-from-first-principles-flake-edition/
+    - title: Nix in 100 Seconds
+      description: A YouTube video from Fireship presenting Nix in 100 seconds.
+      url: https://www.youtube.com/watch?v=FJVFXsNzYZQ
+    - title: Nix Notes
+      description: A collection of short notes about Nix, each contributing to the same virtual machine image.
+      url: https://github.com/noteed/nix-notes
+    - title: Nix Pills
+      description: The best way to learn, with examples.
+      url: https://nixos.org/guides/nix-pills/
+    - title: Nix Shorts
+      description: A collection of short notes about how to use Nix, updated for Nix Flakes.
+      url: https://github.com/alper/nix-shorts
+    - title: Nix Starter Config
+      description: A few simple Nix Flake templates for getting started with NixOS + home-manager.
+      url: https://github.com/Misterio77/nix-starter-configs
+    - title: nix.dev
+      description: An opinionated guide for developers about getting things done using the Nix ecosystem.
+      url: https://nix.dev/
+    - title: NixOS & Flakes Book
+      description: An unofficial and opinionated NixOS & Flakes book for beginners.
+      url: https://github.com/ryan4yin/nixos-and-flakes-book
+    - title: NixOS Asia Tutorial Series
+      description: A series of high-level tutorials on using Nix Flakes, NixOS, home-manager, etc.
+      url: https://nixos.asia/en/tutorial
+    - title: NixOS in Production
+      description: Free (pay-what-you-want) book in pdf format.
+      url: https://leanpub.com/nixos-in-production
+    - title: Unofficial NixOS test driver manual
+      description: Opinionated unofficial NixOS test driver manual with quick getting started guides and best practices.
+      url: https://applicative.systems/nixos-test-driver-manual/
+    - title: Official Nix manual
+      description: Latest stable version of the official Nix manual, best used as reference guide. Receives updates when available.
+      url: https://nix.dev/manual/nix/stable/
+    - title: Official NixOS manual
+      description: Latest stable version of the official NixOS manual, mix of tutorial and reference guide. Receives updates when available.
+      url: https://nixos.org/manual/nixos/stable/
+    - title: Official Nixpkgs manual
+      description: Latest stable version of the official Nixpkgs reference manual. Receives updates when available.
+      url: https://nixos.org/manual/nixpkgs/stable/
+    - title: Tour of Nix
+      description: An online interactive tutorial on Nix language constructs.
+      url: https://nixcloud.io/tour/
+    - title: Wombat's Book of Nix
+      description: A book-length introduction to Nix and flakes.
+      url: https://mhwombat.codeberg.page/nix-book/
+    - title: Zero to Nix
+      description: A flake-centric guide to Nix and its concepts created by Determinate Systems to quickly onboard beginners.
+      url: https://zero-to-nix.com/
+  - title: Discovery
+    links:
+    - title: Home Manager Option Search
+      description: Search through all 2000+ Home Manager options and read how to use them.
+      url: https://home-manager-options.extranix.com/
+    - title: Nix Package Versions
+      description: Find all versions of a package that were available in a channel and the revision you can download it from.
+      url: https://lazamar.co.uk/nix-versions/
+    - title: Nix Software
+      description: Friendly package search. Supports logos, screenshots, categories, and translations into multiple languages.
+      url: https://nixsoftware.org/en/
+    - title: nix-search-tv
+      description: CLI fuzzy finder for packages and options from Nixpkgs, Home Manager, and more.
+      url: https://github.com/3timeslazy/nix-search-tv
+    - title: Noogle
+      description: Nix API search engine allowing to search functions based on their types and other attributes.
+      url: https://noogle.dev/
+    - title: NüschtOS Search
+      description: Simple and fast static-page NixOS option search.
+      url: https://github.com/NuschtOS/search
+    - title: Searchix
+      description: Search Nix packages and options from NixOS, Darwin and Home Manager.
+      url: https://searchix.ovh/
+- title: Installation Media
+  links:
+  - title: nix-installer-scripts
+    description: Runs the official installer but does some tweaking as well such as adding fcontext for selinux and installing nix outside of the default profile so you don't accidently uninstall it.
+    url: https://github.com/dnkmmr69420/nix-installer-scripts
+  - title: nix-installer
+    description: Opinionated alternative to the official Nix install scripts.
+    url: https://github.com/DeterminateSystems/nix-installer
+  - title: nixos-anywhere
+    description: Install NixOS everywhere via SSH.
+    url: https://github.com/nix-community/nixos-anywhere
+  - title: nixos-generators
+    description: Take a NixOS config and build multiple different images types including VirtualBox VMs, Azure images, and installation ISOs.
+    url: https://github.com/nix-community/nixos-generators
+  - title: nixos-infect
+    description: Replace a running non-NixOS Linux host with NixOS.
+    url: https://github.com/elitak/nixos-infect
+  - title: nixos-up
+    description: Super easy NixOS installer that can be used from the installation ISO.
+    url: https://github.com/samuela/nixos-up
+- title: Channel History
+  links:
+  - title: "`npc`"
+    description: CLI to view and bisect Nixpkgs channel history.
+    url: https://github.com/samestep/npc
+  - title: Nix Infra Status
+    description: Get the age and current Git commit of each Nix channel.
+    url: https://status.nixos.org
+  - title: Nix Review Tools Reports
+    description: Reports showing problematic dependencies (dependencies causing the most failed builds) for major Hydra jobsets.
+    url: https://malob.github.io/nix-review-tools-reports/
+  - title: nixpkgs PR tracker
+    description: A tracker for whether a PR has made it into a channel yet.
+    url: https://nixpk.gs/pr-tracker.html
+- title: Deployment Tools
+  links:
+  - title: bento
+    description: A KISS deployment tool to keep your NixOS fleet (servers & workstations) up to date.
+    url: https://github.com/rapenne-s/bento/
+  - title: Clan
+    description: A peer-to-peer deployment tool with inbuilt support for secrets and a module system to manage distributed networks.
+    url: https://clan.lol
+  - title: Colmena
+    description: A simple, stateless NixOS deployment tool modeled after NixOps and morph.
+    url: https://github.com/nix-community/colmena
+  - title: comin
+    description: A deployment tool to continuously pull from Git repositories.
+    url: https://github.com/nlewo/comin
+  - title: deploy-rs
+    description: A simple multi-profile Nix-flake deploy tool.
+    url: https://github.com/serokell/deploy-rs
+  - title: krops
+    description: A lightweight toolkit to deploy NixOS systems, remotely or locally.
+    url: https://cgit.krebsco.de/krops/about/
+  - title: KubeNix
+    description: A Kubernetes resource builder using Nix.
+    url: https://github.com/hall/kubenix
+  - title: KuberNix
+    description: Single-dependency Kubernetes clusters via Nix packages.
+    url: https://github.com/saschagrunert/kubernix
+  - title: morph
+    description: A tool for managing existing NixOS hosts.
+    url: https://github.com/DBCDK/morph
+  - title: Nixery
+    description: A Docker-compatible container registry which builds images ad-hoc via Nix.
+    url: https://github.com/tazjin/nixery
+  - title: Nixinate
+    description: A Nix flake library to provide app outputs for managing existing NixOS hosts over SSH.
+    url: https://github.com/MatthewCroughan/nixinate
+  - title: Nixlets
+    description: Like Helm but using only Nix, uses Kubenix under the hood.
+    url: https://gitlab.com/TECHNOFAB/nixlets
+  - title: NixOps
+    description: The official Nix deployment tool, compatible with AWS, Hetzner, and more.
+    url: https://github.com/NixOS/nixops
+  - title: pushnix
+    description: Simple cli utility that pushes NixOS configuration and triggers a rebuild using ssh.
+    url: https://github.com/arnarg/pushnix
+  - title: terraform-nixos
+    description: A set of Terraform modules designed to deploy NixOS.
+    url: https://github.com/nix-community/terraform-nixos
+  - title: terranix
+    description: Use Nix and the NixOS module system to write your Terraform code.
+    url: https://terranix.org
+- title: Virtualisation
+  links:
+  - title: agent-sandbox.nix
+    description: Declarative sandboxing for any package (e.g. AI coding agents) using bubblewrap on Linux and sandbox-exec on macOS.
+    url: https://github.com/archie-judd/agent-sandbox.nix
+  - title: extra-container
+    description: Run declarative NixOS containers from the command line.
+    url: https://github.com/erikarvstedt/extra-container
+  - title: microvm
+    description: NixOS-based MicroVMs.
+    url: https://github.com/microvm-nix/microvm.nix
+  - title: nixos-shell
+    description: Simple headless VM configuration using Nix (similar to Vagrant).
+    url: https://github.com/Mic92/nixos-shell
+- title: Command-Line Tools
+  links:
+  - title: alejandra
+    description: An opinionated Nix code formatter optimized for speed and consistency.
+    url: https://github.com/kamadorueda/alejandra
+  - title: angrr
+    description: Auto Nix GC Roots Retention. This tool simply deletes auto GC roots based on the modified time of their symbolic link target.
+    url: https://github.com/linyinfeng/angrr
+  - title: comma
+    description: Quickly run any binary; wraps together `nix run` and `nix-index`.
+    url: https://github.com/nix-community/comma
+  - title: deadnix
+    description: Scan Nix files for dead code.
+    url: https://github.com/astro/deadnix
+  - title: devenv
+    description: A Nix-based tool for creating developer shell environments quickly and reproducibly.
+    url: https://github.com/cachix/devenv
+  - title: dix
+    description: Diff Nix; a super-fast tool to diff Nix related things.
+    url: https://github.com/manic-systems/dix
+  - title: manix
+    description: Find configuration options and function documentation for Nixpkgs, NixOS, and Home Manager.
+    url: https://github.com/mlvzk/manix
+  - title: nh
+    description: Better output for `nix`, `nixos-rebuild`, `home-manager` and nix-darwin CLI leveraging `dix` and `nix-output-monitor`.
+    url: https://github.com/nix-community/nh
+  - title: nix-alien
+    description: Run unpatched binaries on Nix/NixOS easily.
+    url: https://github.com/thiagokokada/nix-alien
+  - title: nix-diff
+    description: A tool to explain why two Nix derivations differ.
+    url: https://github.com/Gabriella439/nix-diff
+  - title: nix-du
+    description: Visualise which gc-roots to delete to free some space in your Nix store.
+    url: https://github.com/symphorien/nix-du
+  - title: nix-index
+    description: Quickly locate Nix packages with specific files.
+    url: https://github.com/nix-community/nix-index
+  - title: nix-init
+    description: Generate Nix packages from URLs with hash prefetching, dependency inference, license detection, and more.
+    url: https://github.com/nix-community/nix-init
+  - title: nix-melt
+    description: A ranger-like flake.lock viewer.
+    url: https://github.com/nix-community/nix-melt
+  - title: nix-output-monitor
+    description: A tool to produce useful graphs and statistics when building derivations.
+    url: https://github.com/maralorn/nix-output-monitor
+  - title: nix-prefetch
+    description: A universal tool for updating source checksums.
+    url: https://github.com/msteen/nix-prefetch
+  - title: nix-tree
+    description: Interactively browse the dependency graph of Nix derivations.
+    url: https://github.com/utdemir/nix-tree
+  - title: nixfmt
+    description: A formatter for Nix code, intended to easily apply a uniform style.
+    url: https://github.com/NixOS/nixfmt
+  - title: nixos-cli
+    description: Configurable all-in-one CLI for common NixOS tools with an emphasis on improved user experience.
+    url: https://github.com/nix-community/nixos-cli
+  - title: nixpkgs-hammering
+    description: An opinionated linter for Nixpkgs package expressions.
+    url: https://github.com/jtojnar/nixpkgs-hammering
+  - title: nurl
+    description: Generate Nix fetcher calls from repository URLs.
+    url: https://github.com/nix-community/nurl
+  - title: nvd
+    description: Diff package versions between two store paths; it's especially useful for comparing NixOS generations on rebuild.
+    url: https://git.sr.ht/~khumba/nvd
+  - title: optnix
+    description: A terminal-based options searcher for Nix module systems.
+    url: https://git.sr.ht/~watersucks/optnix
+  - title: statix
+    description: A linter/fixer to check for and fix antipatterns in Nix code.
+    url: https://github.com/oppiliappan/statix
+- title: Development
+  links:
+  - title: Arion
+    description: Run `docker-compose` with help from Nix/NixOS.
+    url: https://github.com/hercules-ci/arion
+  - title: attic
+    description: Multi-tenant Nix Binary Cache.
+    url: https://github.com/zhaofengli/attic
+  - title: cached-nix-shell
+    description: A `nix-shell` replacement that uses caching to open subsequent shells quickly.
+    url: https://github.com/xzfc/cached-nix-shell
+  - title: Cachix
+    description: Hosted binary cache service; free for open-source projects.
+    url: https://www.cachix.org
+  - title: compose2nix
+    description: Generate a NixOS config from a Docker Compose project.
+    url: https://github.com/aksiksi/compose2nix
+  - title: Conflake
+    description: A batteries included, autoload files, convention-based configuration framework for `flake.nix`.
+    url: https://ratson.github.io/conflake/
+  - title: Devbox
+    description: Instant, portable, and predictable development environments.
+    url: https://github.com/jetify-com/devbox
+  - title: devshell
+    description: "`mkShell` with extra bits and a toml config option to be able to onboard non-nix users."
+    url: https://github.com/numtide/devshell
+  - title: dream2nix
+    description: A framework for automatically converting packages from other build systems to Nix.
+    url: https://github.com/nix-community/dream2nix
+  - title: flake-edit
+    description: Edit your flake inputs with auto-follows and update functionality directly from the CLI.
+    url: https://github.com/a-kenji/flake-edit
+  - title: flake-utils-plus
+    description: A lightweight Nix library flake for painless NixOS flake configuration.
+    url: https://github.com/gytis-ivaskevicius/flake-utils-plus
+  - title: flake-utils
+    description: Pure Nix flake utility functions to help with writing flakes.
+    url: https://github.com/numtide/flake-utils
+  - title: flake.parts
+    description: "Minimal Nix modules framework for Flakes: split your flakes into modules and get things done with community modules."
+    url: https://github.com/hercules-ci/flake-parts
+  - title: flakelight
+    description: A modular flake framework aiming to minimize boilerplate.
+    url: https://github.com/nix-community/flakelight
+  - title: flox
+    description: Manage and share development environments, package projects, and publish artifacts anywhere.
+    url: https://github.com/flox/flox
+  - title: gitignore.nix
+    description: The most feature-complete and easy-to-use `.gitignore` integration.
+    url: https://github.com/hercules-ci/gitignore.nix
+  - title: haumea
+    description: Filesystem-based module system for the Nix language similar to traditional programming languages, with support for file hierarchy and visibility.
+    url: https://github.com/nix-community/haumea
+  - title: lorri
+    description: A much better `nix-shell` for development that augments direnv.
+    url: https://github.com/nix-community/lorri/
+  - title: make-shell
+    description: "`mkShell` meets modules, a modular almost-drop-in replacement for `pkgs.mkShell` function."
+    url: https://github.com/nicknovitski/make-shell
+  - title: MCP-NixOS
+    description: An MCP server that provides AI assistants with accurate information about NixOS packages, options, Home Manager, and nix-darwin configurations.
+    url: https://github.com/utensils/mcp-nixos
+  - title: namaka
+    description: Snapshot testing for Nix based on haumea.
+    url: https://github.com/nix-community/namaka
+  - title: nil
+    description: NIx Language server, an incremental analysis assistent for writing in Nix.
+    url: https://github.com/oxalica/nil
+  - title: niv
+    description: Easy dependency management for Nix projects with package pinning.
+    url: https://github.com/nmattia/niv/
+  - title: nix2container
+    description: An efficient container building workflow with Nix.
+    url: https://github.com/nlewo/nix2container
+  - title: nix-direnv
+    description: A fast loader and flake-compliant configuration for the direnv environment auto-loader.
+    url: https://github.com/nix-community/nix-direnv
+  - title: nix-health
+    description: A program to check the health of your Nix install. Furthermore, individual projects can configure their own health checks in their `flake.nix`.
+    url: https://github.com/juspay/nix-health
+  - title: nix-oci
+    description: A flake-parts module for building minimal, reproducible OCI containers using nix2container.
+    url: https://github.com/Dauliac/nix-oci
+  - title: nix-update
+    description: Update versions/source hashes of nix packages.
+    url: https://github.com/Mic92/nix-update
+  - title: nixd
+    description: Nix language server, based on Nix libraries.
+    url: https://github.com/nix-community/nixd
+  - title: nixpkgs-review
+    description: The best tool to verify that a pull-request in Nixpkgs is building properly.
+    url: https://github.com/Mic92/nixpkgs-review
+  - title: Nixtest
+    description: Testing framework for Nix, with snapshot and unit test support, JUnit generation etc.
+    url: https://gitlab.com/TECHNOFAB/nixtest
+  - title: npins
+    description: A simple tool for handling different types of dependencies in a Nix project. It is inspired by and comparable to Niv.
+    url: https://github.com/andir/npins
+  - title: pog
+    description: A new, powerful way to do bash scripts. Pog is a powerful Nix library that transforms the way developers create command-line interfaces (CLIs).
+    url: https://github.com/jpetrucciani/pog
+  - title: pre-commit-hooks.nix
+    description: Run linters/formatters at commit time and on your CI.
+    url: https://github.com/cachix/git-hooks.nix
+  - title: rnix-lsp
+    description: A syntax-checking language server for Nix.
+    url: https://github.com/nix-community/rnix-lsp
+  - title: robotnix
+    description: A declarative and reproducible build system for Android (AOSP) images.
+    url: https://github.com/nix-community/robotnix
+  - title: services-flake
+    description: A NixOS-like service configuration framework for Nix flakes.
+    url: https://github.com/juspay/services-flake
+  - title: Snowfall Lib
+    description: A library that makes it easy to manage your Nix flake by imposing an opinionated file structure.
+    url: https://github.com/snowfallorg/lib
+  - title: templates
+    description: Project templates for many languages using Nix flakes.
+    url: https://github.com/nix-community/templates
+  - title: treefmt-nix
+    description: A formatter that allows formatting all your project files with a single command, all via a single `.nix` file.
+    url: https://github.com/numtide/treefmt-nix
+- title: DevOps
+  links:
+  - title: Nix GitLab CI
+    description: Define GitLab CI pipelines in pure Nix with full access to all Nix packages (incl. caching).
+    url: https://gitlab.com/TECHNOFAB/nix-gitlab-ci
+  - title: nixidy
+    description: Kubernetes GitOps with Nix and Argo CD.
+    url: https://github.com/arnarg/nixidy
+  - title: Standard
+    description: An opinionated Nix Flakes framework to keep Nix code in large projects organized, accompanied by a friendly CLI/TUI optized for DevOps scenarios.
+    url: https://github.com/divnix/std
+- title: Programming Languages
+  subcategories:
+  - title: Arduino
+    links:
+    - title: nixduino
+      description: Nix-based tool to help build Arduino sketches.
+      url: https://github.com/boredom101/nixduino
+  - title: Clojure
+    links:
+    - title: clj-nix
+      description: Nix helper functions for Clojure projects.
+      url: https://github.com/jlesquembre/clj-nix
+  - title: Crystal
+    links:
+    - title: crystal2nix
+      description: Convert `shard.lock` into Nix expressions.
+      url: https://github.com/nix-community/crystal2nix
+  - title: Elixir
+    links:
+    - title: deps_nix
+      description: Converts Mix dependencies to Nix derivations.
+      url: https://github.com/code-supply/deps_nix
+  - title: Elm
+    links:
+    - title: elm2nix
+      description: Convert `elm.json` into Nix expressions.
+      url: https://github.com/cachix/elm2nix
+  - title: Gleam
+    links:
+    - title: nix-gleam
+      description: Generic Nix builder for Gleam applications.
+      url: https://github.com/arnarg/nix-gleam
+  - title: Haskell
+    links:
+    - title: cabal2nix
+      description: Converts a Cabal file into a Nix build expression.
+      url: https://github.com/NixOS/cabal2nix
+    - title: haskell-flake
+      description: A `flake-parts` Nix module for Haskell development.
+      url: https://github.com/srid/haskell-flake
+    - title: haskell.nix
+      description: Alternative Haskell Infrastructure for Nixpkgs.
+      url: https://github.com/input-output-hk/haskell.nix
+    - title: nix-haskell-mode
+      description: Automatic Haskell setup in Emacs.
+      url: https://github.com/matthewbauer/nix-haskell-mode
+    - title: nixkell
+      description: A Haskell project template using Nix and direnv.
+      url: https://github.com/pwm/nixkell
+  - title: Haxe
+    links:
+    - title: haxix
+      description: Nix flake to build haxe/Heaps.io projects.
+      url: https://github.com/MadMcCrow/haxix
+    - title: kebab
+      description: Haxe packages for Nix.
+      url: https://github.com/bwkam/kebab
+  - title: Julia
+    links:
+    - title: Manifest2Nix.jl
+      description: A Nix library for creating reproducible Julia builds and experiments via precompilation.
+      url: https://codeberg.org/aniva/Manifest2Nix.jl
+  - title: Lean
+    links:
+    - title: lean4-nix
+      description: Nix flake build for Lean 4, and `lake2nix`.
+      url: https://github.com/lenianiva/lean4-nix
+  - title: Node.js
+    links:
+    - title: Napalm
+      description: Support for building npm packages in Nix with a lightweight npm registry.
+      url: https://github.com/nix-community/napalm
+    - title: node2nix
+      description: Generate Nix expression from a `package.json` (or `package-lock.json`) (to be stored as files).
+      url: https://github.com/svanderburg/node2nix
+    - title: npmlock2nix
+      description: Generate Nix expressions from a `package-lock.json` (in-memory), primarily for web projects.
+      url: https://github.com/nix-community/npmlock2nix
+  - title: OCaml
+    links:
+    - title: opam2nix
+      description: Generate Nix expressions from opam packages.
+      url: https://github.com/timbertson/opam2nix
+  - title: PHP
+    links:
+    - title: composer-plugin-nixify
+      description: Composer plugin to help with Nix packaging.
+      url: https://github.com/stephank/composer-plugin-nixify
+    - title: composer2nix
+      description: Generate Nix expressions to build composer packages.
+      url: https://github.com/svanderburg/composer2nix
+    - title: composition-c4
+      description: Support for building composer packages from a `composer.lock` (using IFD).
+      url: https://github.com/fossar/composition-c4
+    - title: nix-phps
+      description: Flake containing old and unmaintained PHP versions (intended for CI use).
+      url: https://github.com/fossar/nix-phps
+    - title: nix-shell
+      description: Nix shells for PHP development.
+      url: https://github.com/loophp/nix-shell/
+  - title: PureScript
+    links:
+    - title: Easy PureScript Nix
+      description: A project to easily use PureScript and other tools with Nix.
+      url: https://github.com/justinwoo/easy-purescript-nix
+    - title: purs-nix
+      description: CLI and library combo designed for managing PureScript projects using Nix. It provides a Nix API that can be used within your projects, as well as a command-line interface for managing your development process.
+      url: https://github.com/purs-nix/purs-nix
+  - title: Python
+    links:
+    - title: poetry2nix
+      description: Build Python packages directly from [Poetry's](https://python-poetry.org/) `poetry.lock`. No conversion step needed.
+      url: https://github.com/nix-community/poetry2nix
+    - title: uv2nix
+      description: Convert [`uv` workspaces](https://docs.astral.sh/uv/concepts/projects/workspaces/) into pure Nix derivations.
+      url: https://github.com/pyproject-nix/uv2nix
+  - title: Ruby
+    links:
+    - title: Bundix
+      description: Generates a Nix expression for your Bundler-managed application.
+      url: https://github.com/nix-community/bundix
+    - title: ruby-nix
+      description: Generates reproducible ruby/bundler app environment with Nix.
+      url: https://github.com/inscapist/ruby-nix
+  - title: Rust
+    links:
+    - title: cargo2nix
+      description: Granular caching, development shell, Nix & Rust integration.
+      url: https://github.com/cargo2nix/cargo2nix
+    - title: crane
+      description: A Nix library for building Cargo projects with incremental artifact caching.
+      url: https://github.com/ipetkov/crane
+    - title: fenix
+      description: Rust toolchains and Rust analyzer nightly for nix.
+      url: https://github.com/nix-community/fenix
+    - title: naersk
+      description: Build Rust packages directly from `Cargo.lock`. No conversion step needed.
+      url: https://github.com/nix-community/naersk
+    - title: nix-cargo-integration
+      description: A library that allows easy and effortless integration for Cargo projects.
+      url: https://github.com/90-008/nix-cargo-integration
+    - title: rust-nix-templater
+      description: Generates Nix build and development files for Rust projects.
+      url: https://github.com/90-008/rust-nix-templater
+  - title: Scala
+    links:
+    - title: sbt-derivation
+      description: mkDerivation for sbt, similar to buildGoModule.
+      url: https://github.com/zaninime/sbt-derivation
+  - title: Zig
+    links:
+    - title: zig2nix
+      description: Flake for packaging, building and running Zig projects.
+      url: https://github.com/Cloudef/zig2nix
+    - title: zon2nix
+      description: Convert the dependencies in `build.zig.zon` to a Nix expression.
+      url: https://github.com/nix-community/zon2nix
+- title: NixOS Modules
+  links:
+  - title: base16.nix
+    description: Flake way to theme programs in [base16](https://github.com/chriskempson/base16) colorschemes, mustache template support included.
+    url: https://github.com/SenchoPens/base16.nix
+  - title: Home Manager
+    description: Manage your user configuration just like NixOS.
+    url: https://github.com/nix-community/home-manager
+  - title: impermanence
+    description: Lets you choose what files and directories you want to keep between reboots.
+    url: https://github.com/nix-community/impermanence
+  - title: musnix
+    description: Do real-time audio work in NixOS.
+    url: https://github.com/musnix/musnix
+  - title: nix-bitcoin
+    description: Modules and packages for Bitcoin nodes with higher-layer protocols with an emphasis on security.
+    url: https://github.com/fort-nix/nix-bitcoin
+  - title: nix-darwin
+    description: Manage macOS configuration just like on NixOS.
+    url: https://github.com/nix-darwin/nix-darwin
+  - title: nix-mineral
+    description: Conveniently and reasonably harden NixOS.
+    url: https://github.com/cynicsketch/nix-mineral
+  - title: nix-topology
+    description: Generate infrastructure and network diagrams directly from your NixOS configuration.
+    url: https://github.com/oddlama/nix-topology
+  - title: NixOS hardware
+    description: NixOS profiles to optimize settings for different hardware.
+    url: https://github.com/NixOS/nixos-hardware
+  - title: NixOS-WSL
+    description: Modules for running NixOS on the Windows Subsystem for Linux.
+    url: https://github.com/nix-community/NixOS-WSL
+  - title: Nixvim
+    description: A pre-packaged Neovim distribution built with Nix modules and Nixpkgs.
+    url: https://github.com/nix-community/nixvim
+  - title: nvf
+    description: A portable, modular Neovim configuration framework for Nix.
+    url: https://github.com/NotAShelf/nvf
+  - title: Self Host Blocks
+    description: Modular server management based on NixOS modules and focused on best practices.
+    url: https://github.com/ibizaman/selfhostblocks
+  - title: Simple Nixos Mailserver
+    description: A complete mailserver, managed with NixOS modules.
+    url: https://gitlab.com/simple-nixos-mailserver/nixos-mailserver
+  - title: Stylix
+    description: System-wide colorscheming and typography for NixOS.
+    url: https://github.com/nix-community/stylix
+- title: NixOS Configuration Editors
+  subcategories:
+  - title: Desktop apps
+    links:
+    - title: Nix Software Center
+      description: Install and manage Nix packages. Desktop app in Rust and GTK.
+      url: https://github.com/snowfallorg/nix-software-center
+    - title: NixOS Configuration Editor
+      description: Graphical editor for NixOS configuration. Desktop app in Rust and GTK.
+      url: https://github.com/snowfallorg/nixos-conf-editor
+  - title: Webinterface
+    links:
+    - title: MyNixOS
+      description: Graphical editor for Nix flakes. Create and manage configurations and modules for NixOS and Nix home-manager. Rather a Nix generator than a Nix editor, because it does not allow to import Nix files.
+      url: https://mynixos.com/
+- title: Overlays
+  links:
+  - title: awesome-nix-hpc
+    description: High Performance Computing package sets.
+    url: https://github.com/freuk/awesome-nix-hpc
+  - title: neovim-nightly-overlay
+    description: Daily bumped Neovim nightly package.
+    url: https://github.com/nix-community/neovim-nightly-overlay
+  - title: nixpkgs-firefox-darwin
+    description: Automatically updated Firefox binary packages for macOS.
+    url: https://github.com/bandithedoge/nixpkgs-firefox-darwin
+  - title: nixpkgs-mozilla
+    description: Mozilla's overlay with Rust toolchains and Firefox.
+    url: https://github.com/mozilla/nixpkgs-mozilla
+  - title: nixpkgs-wayland
+    description: Bleeding-edge Wayland packages.
+    url: https://github.com/nix-community/nixpkgs-wayland
+  - title: NUR
+    description: Nix User Repositories. The mother of all overlays, allowing access to user repositories and installing packages via attributes.
+    url: https://github.com/nix-community/NUR/
+  - title: rust-overlay
+    description: Pure and reproducible nix overlay of binary distributed Rust toolchains.
+    url: https://github.com/oxalica/rust-overlay
+  - title: System Manager
+    description: A non-NixOS Linux system configuration tool built on Nix.
+    url: https://github.com/numtide/system-manager
+  - title: zig-overlay
+    description: A Nix flake packaging the Zig compiler. The flake mirrors the binaries built officially by Zig and does not build them from source.
+    url: https://github.com/mitchellh/zig-overlay
+- title: Distributions
+  links:
+  - title: nixbsd
+    description: A NixOS fork with a FreeBSD kernel.
+    url: https://github.com/nixos-bsd/nixbsd
+  - title: NixNG
+    description: A GNU/Linux distribution similar to NixOS. The defining difference is a focus on containers and lightweightness.
+    url: https://github.com/nix-community/NixNG
+  - title: SnowflakeOS
+    description: A NixOS-based Linux distribution focused on beginner friendliness and ease of use.
+    url: https://snowflakeos.org/
+- title: Community
+  links:
+  - title: "#nix:nixos.org"
+    description: ""
+    url: "https://matrix.to/#/#nix:nixos.org"
+  - title: "#nixos on Libera.Chat"
+    description: ""
+    url: "https://web.libera.chat/?nick=Guest?#nixos"
+  - title: "Discord - Nix/Nixos (Unofficial)"
+    description: ""
+    url: https://discord.com/invite/BMUCQx6
+  - title: Discourse
+    description: The best place to get help and discuss Nix-related topics.
+    url: https://discourse.nixos.org/
+  - title: NixCon
+    description: The annual community conference for contributors and users of Nix and NixOS.
+    url: https://nixcon.org/
+  - title: Wiki (Official)
+    description: ""
+    url: https://wiki.nixos.org/wiki/Main_Page
+  - title: Wiki (Unofficial)
+    description: ""
+    url: https://nixos.wiki/wiki/Main_Page

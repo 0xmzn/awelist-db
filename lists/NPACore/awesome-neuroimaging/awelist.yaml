@@ -1,0 +1,354 @@
+- title: Viewers
+  links:
+  - title: AFNI
+    description: Volumetric viewer from the AFNI suit. GUI's aesthetic defined by the '90s era Motif toolkit.
+    url: https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/afniandafni/gui_guide/main_toc.html
+  - title: freeview
+    description: Surface and volumetric image viewer in Freesurfer suit. Uses the QT toolkit.
+    url: https://surfer.nmr.mgh.harvard.edu/fswiki/FreeviewGuide/FreeviewIntroduction
+  - title: fsleyes
+    description: Volumetric viewer from FSL.
+    url: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FSLeyes
+  - title: mricron
+    description: Volumetric viewer that works on windows.
+    url: https://www.nitrc.org/projects/mricron
+  - title: dsistudio
+    description: DSI viewer from the dsi-studio suit of tools.
+    url: https://dsi-studio.labsolver.org/doc/gui_t1.html
+  - title: osirix
+    description: DICOM database organizer and viewer.
+    url: https://www.osirix-viewer.com/
+  - title: Mango
+    description: Multi-image Analysis GUI is a viewer for medical research images for dcm, nii, surface, etc; version 4.1 released in 2019.
+    url: https://mangoviewer.com/
+  - title: "`wb_view`"
+    description: Connectome workbench surface file viewer.
+    url: https://www.humanconnectome.org/software/connectome-workbench
+- title: Acquisition
+  subcategories:
+  - title: MR
+    subcategories:
+    - title: Organization
+      links:
+      - title: reproIn
+        description: Naming exam card sequences.
+        url: https://dbic-handbook.readthedocs.io/en/latest/mri/reproin.html
+      - title: BIDS
+        description: "Brain Imaging Data Structure - directory hierarchy and file naming specification."
+        url: https://bids-specification.readthedocs.io/en/stable/
+    - title: Management
+      links:
+      - title: PACS
+        description: Picture Archiving and Communication System standard used to store and transfer DICOM images from medical equipment and likely implemented by scanner manufacture. See [Siemens Healthineers Syngo Carbon](https://www.siemens-healthineers.com/en-us/digital-health-solutions/syngo-carbon), [Phillips Vue PACS](https://www.documents.philips.com/assets/20240227/5a788a79bbdd4e1986f1b12300b0e534.pdf), [GE HealthCare True PACS](https://www.gehealthcare.com/products/healthcare-it/true-pacs).
+        url: https://en.wikipedia.org/wiki/Picture_archiving_and_communication_system
+      - title: XNAT
+        description: An extensible open-source imaging informatics software platform dedicated to imaging-based research.
+        url: https://www.xnat.org/
+      - title: DAX
+        description: "Distributed Automation for XNAT: use containerization w/YAML defined input/output."
+        url: https://github.com/VUIIS/dax
+      - title: LORIS
+        description: Longitudinal Online Research and Imaging System is a web-based data and project management software for neuroimaging research studies.
+        url: https://mcin.ca/technology/loris/
+      - title: brainlife.io
+        description: Open-source, free and secure reproducible neuroscience analysis platform.
+        url: https://brainlife.io
+      - title: cbrain
+        description: Web-based software that allows neuroimaging researchers to perform computationally intensive analyses on data by connecting them to High-Performance Computing (HPC).
+        url: https://mcin.ca/technology/cbrain/
+      - title: Flywheel
+        description: A cloud-based imaging research data platform for data capture, curating, automation, and machine learning.
+        url: https://flywheel.io
+      - title: QMENTA
+        description: The all in one imaging platform for your clinical trial.
+        url: https://qmenta.com
+    - title: Motion
+      links:
+      - title: FIRMM
+        description: Real-time motion monitoring for fMRI, diffusion, and navigated T1/T2 image acquisition.
+        url: https://firmm.readthedocs.io
+      - title: "`Dimon`"
+        description: Monitor real-time acquisition of DICOM image files with AFNI.
+        url: https://afni.nimh.nih.gov/pub/dist/doc/program_help/Dimon.html
+- title: Quality Assurance and Checking
+  description: QA and QC of scanner images.
+  links:
+  - title: MRIQC
+    description: Extracts no-reference IQMs (image quality metrics) from structural (T1w and T2w) and functional MRI (magnetic resonance imaging) data.
+    url: https://mriqc.readthedocs.io/
+  - title: mrQA
+    description: Tools for quality assurance in medical imaging datasets, including protocol compliance.
+    url: https://github.com/Open-Minds-Lab/mrQA
+  - title: bids-validator
+    description: Validator for the Brain Imaging Data Structure.
+    url: https://github.com/bids-standard/bids-validator/
+- title: Pipelines
+  description: Preprocessing workflows.
+  subcategories:
+  - title: Suites
+    description: Software packages for multiple modalities, often offering a graphical user interface.
+    links:
+    - title: AFNI
+      description: Analysis of Functional NeuroImages is a leading software suite of C, Python, R programs and shell scripts primarily developed for the analysis and display of multiple MRI modalities.
+      url: https://afni.nimh.nih.gov/
+    - title: FSL
+      description: A comprehensive library of analysis tools for FMRI, MRI and diffusion brain imaging data.
+      url: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki
+    - title: SPM
+      description: Statistical Parametric Mapping refers to the construction and assessment of spatially extended statistical processes used to test hypotheses about functional imaging data.
+      url: https://www.fil.ion.ucl.ac.uk/spm/
+    - title: Qu|Nex
+      description: The Quantitative Neuroimaging Environment & Toolbox (QuNex) is an open-source software suite that collectively supports an extensible framework for data organization, preprocessing, quality assurance, and analyses across neuroimaging modalities.
+      url: https://qunex.yale.edu/
+  - title: BOLD
+    links:
+    - title: fmriprep
+      description: Accessible preprocessing pipeline robust to variations in scan acquisition protocols with comprehensive error and output reporting. Input is BIDS dataset.
+      url: https://fmriprep.org/
+    - title: "`afni_proc.py`"
+      description: Best practice pipelines with pre-configured blocks using AFNI.
+      url: https://afni.nimh.nih.gov/pub/dist/doc/program_help/afni_proc.py.html
+    - title: HALFpipe
+      description: User-friendly software that facilitates reproducible analysis of fMRI data.
+      url: https://github.com/HALFpipe/HALFpipe
+    - title: XCP-D
+      description: Post-processing and noise regression pipeline picks up right where fMRIprep ends.
+      url: https://xcp-d.readthedocs.io/en/latest/
+    - title: clpipe
+      description: Uses fmriprep for preprocessing fMRI data and implements a variety of additional processing steps important for functional connectivity analyses such as nuisance regression and filtering.
+      url: https://clpipe.readthedocs.io/en/latest/
+    - title: fmri_processing_scripts
+      description: Legacy pipeline for maximal preprocessing.
+      url: https://github.com/LabNeuroCogDevel/fmri_processing_scripts
+    - title: HCP Pipeline
+      description: Pipeline scripts implement the Minimal Preprocessing Pipeline (MPP) described in [Glasser et al. 2013](http://www.ncbi.nlm.nih.gov/pubmed/23668970).
+      url: https://www.humanconnectome.org/software/hcp-mr-pipelines
+  - title: DSI
+    links:
+    - title: dsi-studio
+      description: A tractography software tool that maps brain connections and correlates findings with neuropsychological disorders.
+      url: https://dsi-studio.labsolver.org/
+    - title: qsiprep
+      description: Configures pipelines for processing diffusion-weighted MRI (dMRI) data.
+      url: https://qsiprep.readthedocs.io/
+  - title: Structural
+    links:
+    - title: Freesurfer
+      description: An open source neuroimaging toolkit for processing, analyzing, and visualizing human brain MR images.
+      url: https://freesurfer.net/
+    - title: CIVET
+      description: An image processing pipeline for fully automated volumetric, corticometric, and morphometric analysis of human brain imaging data.
+      url: https://mcin.ca/technology/civet/
+    - title: EBGTrack
+      description: End-to-end pipeline for longitudinal fetal and neonatal brain MRI, from super-resolution reconstruction and segmentation to cortical surface extraction, morphological features and growth trajectories.
+      url: https://github.com/AOU-Meyer-IRCCS/EBGTrack
+- title: Raw Data
+  description: Dealing with DICOM and k-space images
+  links:
+  - title: dcm2niix
+    description: DICOM to NIfTI converter.
+    url: https://github.com/rordenlab/dcm2niix
+  - title: heudiconv
+    description: A flexible DICOM converter for organizing brain imaging data into structured directory layouts.
+    url: https://github.com/nipy/heudiconv/
+  - title: gdcm
+    description: Grassroots DICOM is a C++ library and CLI tool for DICOM medical files.
+    url: https://sourceforge.net/projects/gdcm/
+  - title: "`pydicom`"
+    description: Python package and cli tool for inspecting, modifying, and creating DICOM files.
+    url: https://pydicom.github.io/
+  - title: "`dicom_hinfo`"
+    description: ", `dicom_hdr` - Prints selected information from the DICOM file."
+    url: https://afni.nimh.nih.gov/pub/dist/doc/program_help/dicom_hinfo.html
+  - title: "`dcmdirtab`, `dcmtab_bids`"
+    description: CLI focused, regular expression based, and iteration friendly BIDS conversion pipeline from [lncdtools](https://github.com/lncd/lncdtools/).
+    url: https://lncd.github.io/lncdtools/BIDS/
+  - title: pymapVBVD
+    description: Reads Siemens .dat 'twix' raw data files. Python port of Philipp Ehses' Matlab tool mapVBVD.
+    url: https://git.fmrib.ox.ac.uk/wclarke/pymapvbvd
+  - title: med2image
+    description: Python CLI tool for generating jpg or png images from DICOM or nifti files.
+    url: https://github.com/FNNDSC/med2image/pulls
+- title: Provenance and Automation
+  links:
+  - title: make
+    description: follow script recipes defined in `Makefile`.
+    url: https://www.frontiersin.org/articles/10.3389/fninf.2016.00002/full
+  - title: datalad
+    description: Keep code, data, containers under control with `git` and `git-annex`. Esp `datalad run --input=... --output=...`.
+    url: https://github.com/datalad/datalad
+  - title: "`3dNotes`"
+    description: A program to add, delete and show notes for AFNI datasets.
+    url: https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dNotes.html
+  - title: "`niinote`"
+    description: Add AFNI nifti XML history to header to run and record any command. Part of [lncdtools](https://github.com/lncd/lncdtools/).
+    url: https://github.com/lncd/lncdtools/blob/master/niinote
+- title: Imaging Tools
+  description: Software to read, write, and manipulate volumetric and/or surface data.
+  subcategories:
+  - title: Skullstripping
+    links:
+    - title: optibet
+      description: Shell script to combine afni and fsl tools for more robust skull stripping in patient populations.
+      url: https://montilab.psych.ucla.edu/fmri-wiki/optibet/
+    - title: "`3dSkullStrip`"
+      description: "[AFNI](https://afni.nimh.nih.gov/)'s skull stripping utility with many parameters."
+      url: https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dSkullStrip.html
+    - title: "`bet`"
+      description: "[FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki)'s brain extraction tool."
+      url: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/BET/UserGuide
+    - title: "`antsBrainExtraction.sh`"
+      description: "[ANTs](http://stnava.github.io/ANTs/) version."
+      url: https://dpaniukov.github.io/2016/06/06/brain-extraction-with-ants.html
+    - title: "`mri-watershed`"
+      description: Part of the [Freesurfer](https://freesurfer.net/) pipeline.
+      url: https://surfer.nmr.mgh.harvard.edu/fswiki/mri_watershed
+    - title: ROBEX
+      description: Robust Brain Extraction without parameter tweaking.
+      url: https://www.nitrc.org/projects/robex
+  - title: Warping
+    description: Spatial normalization
+    links:
+    - title: ANTs
+      description: Advanced Normalization Tools includes probabilistic tissue segmentation and machine learning methods based on expert labeled data to order to maximize reliability and consistency of multiple modality image segmentation.
+      url: http://stnava.github.io/ANTs/
+    - title: 3dQwarp
+      description: OpenMP parallelized [AFNI](https://afni.nimh.nih.gov/) tool to compute a nonlinearly warped version of source dataset to match a base dataset.
+      url: https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dQwarp.html
+    - title: flirt, fnirt
+      description: Warping software provided by [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki) tools.
+      url: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FNIRT/UserGuide
+    subcategories:
+    - title: Templates
+      links:
+      - title: templateflow
+        description: A modular, version-controlled resource that allows researchers to use templates "off-the-shelf" and share new ones.
+        url: https://www.templateflow.org/
+      - title: MNI152
+        description: Unbiased standard magnetic resonance imaging template brain volume for normal population.
+        url: https://www.bic.mni.mcgill.ca/ServicesAtlases/ICBM152NLin2009
+  - title: Manipulation
+    description: Tools for doing math on matrix values
+    links:
+    - title: 3dcalc
+      description: Voxel-by-voxel arithmetic on 1D to 4D datasets. From AFNI.
+      url: https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dcalc.html
+    - title: fslmaths
+      description: Simple but powerful program to allow mathematical manipulation of images. From FSL.
+      url: "https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/Fslutils#:~:text=a%20combined%20image.-,fslmaths,--%20simple%20but%20powerful"
+    - title: fscalc
+      description: Freesurfer wrapper of fslmaths.
+      url: https://www.freesurfer.net/pub/dist/freesurfer/dev_binaries/centos6_x86_64/fscalc.fsl
+  - title: Modeling
+    subcategories:
+    - title: HRF
+      links:
+      - title: 3dDeconvolve
+        description: "[AFNI](https://afni.nimh.nih.gov/) - Program to calculate the deconvolution of a measurement 3D+time dataset with a specified input stimulus time series. This program can also perform multiple linear regression using multiple input stimulus time series."
+        url: https://afni.nimh.nih.gov/pub/dist/doc/program_help/3dDeconvolve.html
+      - title: FEAT
+        description: GUI guided analysis of simple experiment based on general linear modeling. Part of [FSL](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki).
+        url: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT
+    - title: MRSI
+      links:
+      - title: lcmodel
+        description: Implements linear-combination modeling of magnetic resonance spectroscopy data.
+        url: https://github.com/schorschinho/LCModel
+      - title: FSL-MRS
+        description: A suite of tools for MR Spectroscopy, including single voxel (SVS), MRS imaging (MRSI), functional MRS (fMRS), diffusion MRS (dwMRS), edited spectroscopy, etc.
+        url: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FSL-MRS
+      - title: Osprey
+        description: An all-in-one software suite for state-of-the art processing and quantitative analysis of in-vivo magnetic resonance spectroscopy (MRS) data.
+        url: https://github.com/schorschinho/osprey
+    - title: EEG
+      links:
+      - title: "`fooof`"
+        description: Fast, efficient, and physiologically-informed tool to parameterize neural power spectra.
+        url: https://fooof-tools.github.io/fooof/index.html
+    - title: Misc
+      links:
+      - title: hurst
+        description: Algorithm to assess intrinsic excitation-inhibition imbalance in MR ([Trakoshis et al, eLife, 2020](http://doi.org/10.7554/eLife.55684)).
+        url: https://github.com/elifesciences-publications/ei_hurst/
+      - title: tat2
+        description: Time-averaged T2* wrapper script using AFNI binaries from [lncdtools](https://github.com/lncd/lncdtools/).
+        url: https://lncd.github.io/lncdtools/tat2/
+- title: Libraries
+  subcategories:
+  - title: Python
+    links:
+    - title: nipy
+      description: Includes `nibabel`, `nipype`, and `nilearn`.
+      url: https://nipy.org/
+  - title: R
+    links:
+    - title: oro.nifti
+      description: Functions for the input/output and visualization of medical imaging data that follow either the ANALYZE, NIfTI or AFNI formats.
+      url: https://github.com/bjw34032/oro.nifti
+  - title: MATLAB
+    links:
+    - title: SPM
+      description: Statistical Parametric Mapping refers to the construction and assessment of spatially extended statistical processes used to test hypotheses about functional imaging data.
+      url: https://www.fil.ion.ucl.ac.uk/spm/
+    - title: "`imtool3D_td`"
+      description: 3D Image Viewer with ROI tools for Matlab (NIFTI viewer, Manual segmentation).
+      url: https://github.com/tanguyduval/imtool3D_td
+- title: Resources
+  subcategories:
+  - title: Blogs, Books, and Docs
+    links:
+    - title: Andy's brain blog
+      description: Tutorials and videos about neuroimaging analysis from start to finish in all the major software packages (AFNI, SPM, and FSL).
+      url: https://andysbrainblog.com/
+    - title: DataLad handbook
+      description: Start-to-end use cases of specific applications in neuroimaging using provenance tracking software `datalad`.
+      url: https://handbook.datalad.org/
+    - title: Hitchhacker's guide to the brain
+      description: Notes from study planning to reporting and data sharing by way of acquisition, processing, analysis, and quality control.
+      url: https://learn-neuroimaging.github.io/hitchhackers_guide_brain/
+    - title: Online Neuroimaging Resources
+      description: A laundry list of online resources for MRI, fMRI, EEG, MEG.
+      url: https://github.com/Remi-Gau/online_neuroimaging_resources
+    - title: "U of A: Neuroimaging Core Documentation"
+      description: Documentation for approaches used and/or developed by the neuroimaging core at the University of Arizona.
+      url: https://neuroimaging-core-docs.readthedocs.io/
+  - title: Boards And Chats
+    links:
+    - title: neurostars
+      description: General neuroimaging `discuss` form. `fmriprep` suggested Q&A site.
+      url: https://neurostars.org/
+    - title: afni discuss
+      description: AFNI's `discuss` instance.
+      url: https://discuss.afni.nimh.nih.gov
+    - title: brainhack
+      description: A mattermoust community of neuroimagers.
+      url: https://mattermost.brainhack.org/
+  - title: Datasets Repositories
+    links:
+    - title: openneuro
+      description: A free and open platform for validating and sharing BIDS-compliant MRI, PET, MEG, EEG, and iEEG data.
+      url: https://openneuro.org/
+    - title: NDA
+      description: National Institute of Mental Health Data Archive (NDA) makes available human subjects data collected from hundreds of research projects across many scientific domains.
+      url: https://nda.nih.gov/
+    - title: NITRC
+      description: NeuroImaging Tools & Resources Collaboratory library of neuroinformatics software and data.
+      url: https://www.nitrc.org/
+    subcategories:
+    - title: Big datasets
+      links:
+      - title: ABCD
+        description: Long-term Adolescent Brain Cognitive Development study including 1000s of longitudinal MRI scans.
+        url: https://abcdstudy.org/
+      - title: UK Biobank
+        description: A large-scale biomedical database and research resource with 500,000 research participants.
+        url: https://www.ukbiobank.ac.uk/
+      - title: NCANDA
+        description: National Consortium on Alcohol and Neurodevelopment in Adolescence (4000+ MR visits).
+        url: http://www.ncanda.org/
+      - title: PNC
+        description: A population-based sample of over 9500 individuals from the greater Philadelphia area, ages 8-21 years who received medical care at the CHOP network.
+        url: https://www.med.upenn.edu/bbl/philadelphianeurodevelopmentalcohort.html
+      - title: ENIGMA
+        description: The Enhancing Neuro Imaging Genetics through Meta Analysis Consortium contains 50 working group's imaging and genomics data.
+        url: https://enigma.ini.usc.edu/

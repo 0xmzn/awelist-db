@@ -1,0 +1,596 @@
+- title: Docs
+  subcategories:
+  - title: Official Docs
+    links:
+    - title: Deno API Reference
+      description: ""
+      url: https://docs.deno.com/api
+    - title: Deno Manual
+      description: ""
+      url: https://docs.deno.com
+    - title: Deno Standard Library
+      description: ""
+      url: https://jsr.io/@std
+    - title: Official Site
+      description: ""
+      url: https://deno.com
+  - title: External Docs
+    links:
+    - title: V8 Docs for Deno
+      description: ""
+      url: https://denolib.github.io/v8-docs/
+- title: Modules
+  subcategories:
+  - title: Automation
+    links:
+    - title: zuke
+      description: Code-first, strongly-typed build automation system where builds are defined as TypeScript classes.
+      url: https://github.com/zuke-build/zuke
+  - title: CLI utils
+    links:
+    - title: cac
+      description: Simple yet powerful framework for building command-line apps.
+      url: https://github.com/cacjs/cac
+    - title: cli-spinner
+      description: Show spinners in the terminal while running long tasks.
+      url: https://github.com/ameerthehacker/deno-cli-spinners
+    - title: cliffy
+      description: The complete solution for building interactive command-line tools.
+      url: https://github.com/c4spar/cliffy
+    - title: clinfer
+      description: Automatically generate CLIs from JS objects, classes or ES modules.
+      url: https://github.com/jersou/clinfer
+    - title: commit-sage-cli
+      description: Generates Conventional Commit messages with AI based on Git repository changes.
+      url: https://github.com/AhmedOsman101/commit-sage-cli
+    - title: yargs
+      description: The modern, pirate-themed successor to optimist.
+      url: https://github.com/yargs/yargs
+  - title: Cloud APIs
+    links:
+    - title: aws-api
+      description: From-scratch Typescript AWS API client built for Deno.
+      url: https://aws-api.danopia.deno.net/
+    - title: binance
+      description: Typed Binance REST API and WebSocket client with request signing, reconnects and resubscription, usable via `npm:binance`.
+      url: https://github.com/sieblyio/binance
+    - title: sigflint
+      description: AWS Signature Version 4 and SigV4a request signing with no dependencies, for use with `fetch`.
+      url: https://github.com/bompus/sigflint
+  - title: Database
+    links:
+    - title: "@iuioiua/redis"
+      description: Fast, lightweight Redis client built upon the Web Streams API.
+      url: https://jsr.io/@iuioiua/redis
+    - title: deno_mongo
+      description: MongoDB database driver.
+      url: https://github.com/denodrivers/mongo
+    - title: kvdock
+      description: Zero-dependency key-value and multi-tier caching engine with native Deno KV support and single-flight stampede protection.
+      url: https://github.com/zisam-glitch/kvdock
+    - title: maxminddb
+      description: A library that enables the usage of MaxmindDB geoIP database files
+      url: https://github.com/josh-hemphill/maxminddb-wasm
+    - title: nessie
+      description: Create, migrate and rollback migrations for PostgreSQL, MySQL and SQLite.
+      url: https://github.com/lmxrd/deno-nessie
+    - title: postgres
+      description: Driver for PostgreSQL database.
+      url: https://github.com/denodrivers/postgres
+    - title: redis
+      description: An experimental implementation of redis client for deno.
+      url: https://github.com/denodrivers/redis
+  - title: Editor framework
+    links:
+    - title: Denops
+      description: 🐜 An ecosystem to write Vim/Neovim plugins with Deno.
+      url: https://github.com/vim-denops/denops.vim
+  - title: Frontend framework
+    links:
+    - title: fresh
+      description: The next-gen web framework.
+      url: https://github.com/freshframework/fresh
+  - title: Game engine
+    links:
+    - title: caviar
+      description: ⚡ Blazing fast, modern, Game Engine powered by WebGPU for Deno and the browser
+      url: https://github.com/load1n9/caviar
+    - title: sdl2
+      description: SDL2 module for Deno
+      url: https://github.com/littledivy/deno_sdl2
+  - title: Image
+    links:
+    - title: ImageScript
+      description: Image processing in pure TypeScript, from PNG to AVIF and JPEG XL.
+      url: https://github.com/imagescript/ImageScript
+  - title: Logging
+    links:
+    - title: LogTape
+      description: Simple logging library with zero dependencies for Deno/Node.js/Bun/browsers.
+      url: https://github.com/dahlia/logtape
+  - title: Mail
+    links:
+    - title: dmarc-rua
+      description: Parse DMARC aggregate reports from XML, gzip, zip and report emails.
+      url: https://github.com/domaincanary/dmarc-rua
+  - title: Markdown
+    links:
+    - title: LiteMarkup
+      description: AST-first parser. Under 3 KB gzipped, zero dependencies.
+      url: https://github.com/tuures/LiteMarkup
+  - title: Static site generator
+    links:
+    - title: lume
+      description: A static site generator similar to Jekyll or Eleventy with support for multiple file formats.
+      url: https://github.com/lumeland/lume
+    - title: zerho
+      description: High-performance documentation engine for Deno 2 and Edge runtimes with interactive playground, OpenAPI explorer, and native llms.txt support.
+      url: https://github.com/glastor-core/zerho
+  - title: Social Platform APIs
+    links:
+    - title: Alice&Bot
+      description: Open-source, end-to-end encrypted messaging platform and SDK (`@alice-and-bot/core`) for humans and AI agents with keypair identities, group chats, webhooks, embeddable UI, and an MCP server.
+      url: https://github.com/uriva/alice-and-bot
+    - title: Circe
+      description: Inversion-of-control framework for discord.js bots with file-system routing, guards and Gateway or HTTP transport.
+      url: https://github.com/sxnnyside-project/circe
+    - title: discordeno
+      description: Discord API library for Deno
+      url: https://github.com/discordeno/discordeno
+    - title: grammY
+      description: Telegram Bot API framework for Deno.
+      url: https://github.com/grammyjs/grammY
+    - title: MTKruto
+      description: Deno-first, cross-runtime client library for Telegram's MTProto API.
+      url: https://github.com/MTKruto/MTKruto
+  - title: Template engine
+    links:
+    - title: eta
+      description: Fast, lightweight, and configurable embedded template engine.
+      url: https://github.com/bgub/eta
+  - title: Testing
+    links:
+    - title: keploy
+      description: Record real traffic to generate integration tests and mock Postgres, Redis, and fetch calls.
+      url: https://github.com/keploy/keploy
+    - title: qunitx
+      description: Zero dependency, fully customizable, mature, universal test API that can run interchangably in node.js, Deno & browser, using default runtime test runners.
+      url: https://github.com/izelnakri/qunitx
+    - title: superdeno
+      description: Super-agent driven library for testing Deno HTTP servers.
+      url: https://github.com/cmorten/superdeno
+    - title: tepi
+      description: A .http Test Runner
+      url: https://github.com/jupegarnica/tepi
+    - title: time-provider
+      description: Injectable clock and timers with deterministic test runtimes, published on JSR.
+      url: https://github.com/jaenyf/time-provider
+    - title: unexpected
+      description: Extensible BDD assertion toolkit.
+      url: https://github.com/unexpectedjs/unexpected
+  - title: Utils
+    links:
+    - title: computed_types
+      description: Joi like validators for Typescript and Deno.
+      url: https://github.com/neuledge/computed-types
+    - title: croner
+      description: Cron library with advanced scheduling features, well-documented API, and zero dependencies.
+      url: https://github.com/Hexagon/croner
+    - title: csv-pipe
+      description: Typed, zero-dependency CSV parser and encoder for every runtime.
+      url: https://github.com/martsinlabs/csv-pipe
+    - title: deno_kv_fs
+      description: Deno KV file system, compatible with Deno deploy. Makes use of Web Streams API.
+      url: https://github.com/hviana/deno_kv_fs
+    - title: durationjs
+      description: Get formatted time duration from a timestamp or a human-readable string.
+      url: https://github.com/retraigo/duration.js
+    - title: envapt
+      description: Read environment variables as typed values with built-in converters, Standard Schema validation, and zero dependencies.
+      url: https://github.com/materwelonDhruv/envapt
+    - title: esm-itter
+      description: A strongly typed fork of the popular EventEmitter3 with a focus on EcmaScript module syntax, TypeScript and modern tooling.
+      url: https://github.com/tillsanders/esm-itter
+    - title: evt
+      description: Type safe replacement for EventEmitter.
+      url: https://github.com/garronej/evt
+    - title: fastest-validator
+      description: Schema validator for all javascript platforms
+      url: https://github.com/icebob/fastest-validator
+    - title: fortuna
+      description: Weighted gacha system.
+      url: https://github.com/retraigo/fortuna
+    - title: injecute
+      description: Type-safe dependency injection container with explicit wiring and no decorators.
+      url: https://github.com/Masyaka/injecute
+    - title: json-schema-for-llms
+      description: Turn a JSON document too large for an LLM context window into a short JSON Schema with counts, ranges and example records.
+      url: https://github.com/carmenaresearch/json-schema-for-llms
+    - title: optionals
+      description: Rust-like error handling and options with exhaustive pattern matching.
+      url: https://github.com/OliverBrotchie/optionals
+    - title: PLS
+      description: Use 2 lines to persist localStorage in any database, including, but not limited to, MongoDB, PostgreSQL and Redis.
+      url: https://github.com/xorgram/pls
+    - title: qrcode
+      description: QR code image generator for Deno.
+      url: https://github.com/denorg/qrcode
+    - title: rubico
+      description: 🏞 [a]synchronous function composition; it just works.
+      url: https://github.com/a-synchronous/rubico
+    - title: solc
+      description: 💎 Solidity bindings for Deno.
+      url: https://github.com/deno-web3/solc
+    - title: switcher4deno
+      description: Feature Flag Deno SDK client for Switcher-API.
+      url: https://github.com/switcherapi/switcher-client-deno
+    - title: wu-diff-js
+      description: A diff library to compute differences between two slices using wu(the O(NP)) algorithm.
+      url: https://github.com/bokuweb/wu-diff-js
+  - title: Validation
+    links:
+    - title: is-kit
+      description: Build small, composable type guards with natural TypeScript narrowing and zero dependencies.
+      url: https://github.com/necoz-oss/is-kit
+    - title: zod
+      description: TypeScript-first schema validation with static type inference.
+      url: https://github.com/colinhacks/zod
+  - title: Web framework
+    links:
+    - title: alosaur
+      description: "Alosaur - Deno web framework with many ES Decorators."
+      url: https://github.com/alosaur/alosaur
+    - title: danet
+      description: A Savory web framework for Deno heavily inspired by [Nest.js](https://nestjs.com).
+      url: https://github.com/Savory/Danet
+    - title: drash
+      description: A REST microframework for Deno's HTTP server with zero dependencies.
+      url: https://github.com/drashland/drash
+    - title: faster
+      description: A fast and optimized middleware server with a set of useful middlwares.
+      url: https://github.com/hviana/faster
+    - title: faster_react
+      description: Full Stack web framework with React + Faster. Fully compatible with Deno Deploy.
+      url: https://github.com/hviana/faster_react
+    - title: hono
+      description: Ultrafast web framework for Cloudflare Workers, Deno, and Bun. Fast, but not only fast.
+      url: https://github.com/honojs/hono
+    - title: orpc
+      description: End-to-end typesafe APIs with RPC and OpenAPI support, without code generation.
+      url: https://github.com/middleapi/orpc
+  - title: Web utils
+    links:
+    - title: forwarded
+      description: Deno port of `forwarded` library.
+      url: https://github.com/deno-libs/forwarded
+    - title: gql
+      description: Universal GraphQL HTTP middleware.
+      url: https://github.com/deno-libs/gql
+    - title: graphql-tag
+      description: GraphQL schema AST from template literal.
+      url: https://github.com/deno-libs/graphql_tag
+    - title: linkpeek
+      description: Extract Open Graph, Twitter Card and JSON-LD link-preview metadata from a URL.
+      url: https://github.com/thegruber/linkpeek
+    - title: rpc
+      description: JSONRPC server implementation for Deno.
+      url: https://github.com/deno-libs/rpc
+  - title: Webview
+    links:
+    - title: webview
+      description: Deno bindings for webview, a tiny library for creating web-based desktop GUIs.
+      url: https://github.com/webview/webview_deno
+- title: Registries
+  links:
+  - title: deno.land/x/
+    description: The official 3rd party module registry.
+    url: https://deno.land/x/
+- title: Showcases
+  links:
+  - title: Chobble Tickets
+    description: Open source ticket sales system with encrypted attendee data and Stripe, Square, or SumUp payments.
+    url: https://github.com/chobbledotcom/tickets
+  - title: Deno Rest
+    description: A Boilerplate for deno RESTful apis.
+    url: https://github.com/Prolifode/deno_rest
+  - title: GitHub Profile Trophy
+    description: 🏆 Add dynamically generated GitHub Trophy on your readme
+    url: https://github.com/ryo-ma/github-profile-trophy
+  - title: globnotes
+    description: Self-hosted Markdown note-taking app for Obsidian vaults and nested folders, with full-text search and sandboxed plugins.
+    url: https://github.com/alexindigo/globnotes
+  - title: Medusa Edge API Gateway
+    description: Resilient Edge API Gateway and caching proxy on Deno Deploy with circuit breaker, single-flight deduplication, and Deno KV.
+    url: https://github.com/glastor-core/medusa
+  - title: ShopSavvy Deno Deploy
+    description: Deno Deploy router with Hono for product search, real-time pricing, and price history.
+    url: https://github.com/shopsavvy/deno-deploy-shopsavvy
+  - title: The Official Showcase
+    description: The official showcase of Deno.
+    url: https://deno.com/showcase
+- title: Tools
+  links:
+  - title: bare-devcontainer/templates
+    description: Security-focused Deno dev container for JS/TS with hardened defaults and cached modules. The base image is available at [bare-devcontainer/images](https://github.com/bare-devcontainer/images/tree/main/src/deno).
+    url: https://github.com/bare-devcontainer/templates/tree/main/src/deno
+  - title: clone
+    description: A simple utility for the convenient clone.
+    url: https://github.com/ekaragodin/clone
+  - title: CompatLab
+    description: Check npm package loading across pinned Deno, Node.js and Bun versions with shareable reports.
+    url: https://github.com/siddiksawani/CompatLab
+  - title: copilotz
+    description: TypeScript runtime for apps used by people, the app's own agents and AI assistants over MCP, with one set of Actions, access rules and audit record for every caller.
+    url: https://github.com/copilotzhq/copilotz
+  - title: denoify
+    description: For NPM module authors that would like to support Deno but do not want to write and maintain a port.
+    url: https://github.com/garronej/denoify
+  - title: denoliver
+    description: A simple, dependency free file server with live reload.
+    url: https://github.com/joakimunge/denoliver
+  - title: denomander
+    description: Deno command-line interfaces inspired from commander.js.
+    url: https://github.com/siokas/denomander
+  - title: denopkg
+    description: An easier way to use code from GitHub in your Deno project.
+    url: https://github.com/egoist-labs/denopkg.com
+  - title: deno_docker
+    description: "Latest dockerfiles and images for Deno - alpine, centos, debian, ubuntu."
+    url: https://github.com/denoland/deno_docker
+  - title: dnt
+    description: Deno to npm package build tool.
+    url: https://github.com/denoland/dnt
+  - title: asdf-community/asdf-deno
+    description: Deno plugin for [asdf](https://asdf-vm.com/)
+    url: https://github.com/asdf-community/asdf-deno
+  - title: justjavac/dvm
+    description: "Deno Version Manager: manage multiple active Deno versions."
+    url: https://github.com/justjavac/dvm
+  - title: ghosind/dvm
+    description: A lightweight Deno Version Manager for Linux/MacOS.
+    url: https://github.com/ghosind/dvm
+  - title: make-deno-edition
+    description: Automatically makes package.json projects (such as npm packages and node.js modules) compatible with Deno.
+    url: https://github.com/bevry/make-deno-edition
+  - title: nemesis
+    description: Automated DevSecOps auditing, repository hygiene, auto-fix, and compliance CLI built with Deno 2.
+    url: https://github.com/glastor-core/nemesis
+  - title: pup
+    description: Advanced process manager for Deno. With autorestart, fs watch, cron start, process telemetry, ipc, clustering, load balancer and more.
+    url: https://github.com/Hexagon/pup
+  - title: studio-pack-generator
+    description: Convert a folder or a RSS URL to Studio pack for Lunii device
+    url: https://github.com/jersou/studio-pack-generator
+  - title: vscode-deno
+    description: VS Code extension that provides Deno support using the `TypeScript Deno language service plugin`.
+    url: https://github.com/denoland/vscode_deno
+- title: Integrations
+  links:
+  - title: Netlify Edge Functions
+    description: Edge Functions connect the Netlify platform and workflow.
+    url: https://docs.netlify.com/build/edge-functions/overview/
+  - title: Prisma Postgres
+    description: Managed Postgres database you can provision from a Deno Deploy project, with a free plan.
+    url: https://www.prisma.io/docs/guides/integrations/deno
+  - title: Slack Custom Functions
+    description: Build custom Run On Slack functions using Deno.
+    url: https://docs.slack.dev/tools/deno-slack-sdk/guides/creating-custom-functions/
+  - title: Smallweb
+    description: A personal cloud contained in a single directory. You can customize the server behavior using Deno.
+    url: https://www.smallweb.run/
+  - title: Supabase Edge Functions
+    description: Edge Functions are server-side TypeScript functions, distributed globally at the edge.
+    url: https://supabase.com/docs/guides/functions
+  - title: Astro
+    description: Deploy a server-side rendered Astro site to Deno Deploy.
+    url: https://docs.astro.build/en/guides/deploy/deno/
+- title: Blogs/Newsletters
+  links:
+  - title: Deno Blog
+    description: The official blog of the Deno Company.
+    url: https://deno.com/blog
+  - title: Deno News
+    description: A newsletter of Deno articles, news and cool projects.
+    url: https://deno.news
+- title: Articles
+  links:
+  - title: Develop with Deno and Visual Studio Code
+    description: ""
+    url: https://medium.com/@kitsonk/develop-with-deno-and-visual-studio-code-225ce7c5b1ba
+  - title: First thoughts on Deno, the JavaScript/TypeScript run-time
+    description: ""
+    url: https://43081j.com/2019/01/first-look-at-deno
+  - title: Getting started with Deno
+    description: ""
+    url: https://dev.to/wuz/getting-started-with-deno-e1m
+  - title: What's Deno, and how is it different from Node.js?
+    description: ""
+    url: https://dev.to/bnevilleoneill/what-s-deno-and-how-is-it-different-from-node-js-366g
+  - title: Write a small API using Deno
+    description: ""
+    url: https://dev.to/kryz/write-a-small-api-using-deno-1cl0
+  - title: Deno on Cloud Run
+    description: ""
+    url: https://medium.com/google-cloud/deno-on-cloud-run-89ae64d1664d
+  - title: "Learn Deno: Chat app"
+    description: ""
+    url: https://aralroca.com/blog/learn-deno-chat-app
+  - title: From Node to Deno
+    description: ""
+    url: https://dev.to/aralroca/from-node-to-deno-5gpn
+  - title: Create a simple Note-taking app with Deno
+    description: ""
+    url: https://dev.to/jeferson_sb/create-a-simple-note-taking-app-with-deno-3k7g
+  - title: Building API's using Deno, Oak and MYSQL
+    description: ""
+    url: https://codeforgeek.com/building-api-server-using-deno-and-mysql/
+  - title: Create your first News CLI app using Deno
+    description: ""
+    url: https://medium.com/javascript-in-plain-english/creating-your-first-news-cli-app-using-deno-e1470398c627
+  - title: Continuous Integration with Deno
+    description: ""
+    url: https://semaphoreci.com/blog/continuous-integration-with-deno
+  - title: "The Hidden Superpower of Deno: xeval"
+    description: ""
+    url: https://stefanbuck.com/blog/hidden-superpower-deno-xeval
+  - title: Getting Started with Deno
+    description: ""
+    url: https://sabe.io/tutorials/getting-started-with-deno
+  - title: How to deploy a Deno app using Docker
+    description: ""
+    url: https://sabe.io/tutorials/how-to-deploy-deno-app-docker
+- title: Presentations
+  links:
+  - title: "10 Things I Regret About Node.js - Ryan Dahl - JSConf EU 2018"
+    description: ""
+    url: https://www.youtube.com/watch?v=M3BM9TB-8yA
+  - title: Slides
+    description: ""
+    url: https://tinyclouds.org/jsconf2018.pdf
+  - title: "JSDC 2018#A01 - Deno, A New Server-Side Runtime By Ryan Dahl"
+    description: ""
+    url: https://www.youtube.com/watch?v=FlTG0UXRAkE
+  - title: Ryan Dahl. Deno, a new way to JavaScript. JS Fest 2019 Spring
+    description: ""
+    url: https://www.youtube.com/watch?v=z6JRlx5NC9E
+  - title: Slides
+    description: ""
+    url: https://www.slideshare.net/JSFestUA/js-fest-2019-ryan-dahl-deno-a-new-way-to-javascript
+  - title: "Rafał Pocztarski — From Node.js to Deno - JavaScript/TypeScript runtime built with V8 and Rust [EN]"
+    description: ""
+    url: https://www.youtube.com/watch?v=Aib1OZLy0_c
+  - title: "Ryan Dahl: A secure runtime for JavaScript and TypeScript | js.la April 2019"
+    description: ""
+    url: https://www.youtube.com/watch?v=RAmqgbv247s
+  - title: Slides
+    description: ""
+    url: https://docs.google.com/presentation/d/1CSQVTeH5tFzE4AZVXIpx9Xwew5YS-gxJZ03eRFtNeIc/edit
+  - title: "Ryan Dahl: Deno, a new way to JavaScript - HolyJS 2019 Piter"
+    description: ""
+    url: https://www.youtube.com/watch?v=HjdJzNoT_qg
+  - title: Slides
+    description: ""
+    url: https://docs.google.com/presentation/d/1BjvZx5S8noVfFINptH4jfKfqh9jB9nXlFC0I3oIDtg4/edit
+  - title: "Rafał Pocztarski - What is Deno? A new runtime for modern JavaScript and TypeScript backends for 2020s - Deno Warsaw"
+    description: ""
+    url: https://www.youtube.com/watch?v=aI5A9zvYSjk
+  - title: "Michał Sabiniarz - How to contribute to Deno? - Deno Warsaw"
+    description: ""
+    url: https://www.youtube.com/watch?v=LAtjnKLbPpw
+  - title: "Bartek Iwańczuk - Deno internals, how modern runtime is built - Deno Warsaw"
+    description: ""
+    url: https://www.youtube.com/watch?v=qt7fbmypAFk
+  - title: Slides
+    description: ""
+    url: https://docs.google.com/presentation/d/1LYNGpyjx9PemL-P__7hVC8mSqkX-jL8VQLMhCRehy00/edit?usp=sharing
+  - title: "Ryan Dahl & Kitson Kelly: Deno is a New Way to JavaScript - TSConf 2019"
+    description: ""
+    url: https://www.youtube.com/watch?v=1gIiZfSbEAE
+  - title: "Bert Belder - Deno - dotJS 2019"
+    description: ""
+    url: https://www.youtube.com/watch?v=puXyo1jGQys
+  - title: "Kitson P. Kelly - Deno, and The Future of JavaScript Runtimes - CityJS Conf 2020"
+    description: ""
+    url: https://www.youtube.com/watch?v=2eRyZpX4qvI
+  - title: "Matías Insaurralde - Deno: an experimental approach on V8 interoperability [EN subtitles] - NodeConf Argentina 2019"
+    description: ""
+    url: https://www.youtube.com/watch?v=N0BRE-0n2cU
+  - title: Slides
+    description: ""
+    url: https://speakerdeck.com/matiasinsaurralde/deno-an-experimental-approach-on-v8-interoperability
+- title: Resources
+  subcategories:
+  - title: Books
+    links:
+    - title: Modern Web Development with Deno
+      description: ""
+      url: https://bpbonline.com/products/modern-web-development-with-deno
+- title: Resources in Other Languages
+  subcategories:
+  - title: Chinese
+    links:
+    - title: Deno 并不是下一代 Node.js
+      description: ""
+      url: https://juejin.im/post/5b14a390e51d4506c1300bbc
+    - title: 玩 Deno 遇到问题的解决方案
+      description: ""
+      url: https://juejin.im/post/5b1245b3f265da6e4c6cf249
+    - title: 让我们一起来学习别人学不动的 Deno
+      description: ""
+      url: https://segmentfault.com/a/1190000015151287
+    - title: Design Mistakes in Node zh-CN
+      description: ""
+      url: https://zhuanlan.zhihu.com/p/37637923
+    - title: Node之父ry：Node中的设计错误
+      description: ""
+      url: https://mp.weixin.qq.com/s/7XAiYw18c8YZc-fXk0-wrw
+    - title: "Node之父 - Deno，一个新的JS运行时"
+      description: ""
+      url: https://www.bilibili.com/video/av52038617
+  - title: Hebrew
+    links:
+    - title: Deno intro in Hebrew (slides in English)
+      description: ""
+      url: https://www.youtube.com/watch?v=9tJ_LkI6_qw
+  - title: Indonesian
+    links:
+    - title: Berkenalan dengan Deno
+      description: ""
+      url: https://medium.com/@redhajuanda/berkenalan-dengan-dengan-deno-c48cdf3aa31e
+    - title: Perkenalan Deno dan Instalasi
+      description: ""
+      url: https://youtu.be/V_kpUTJSd9c
+    - title: Deno Land Indonesia Telegram group
+      description: ""
+      url: https://t.me/deno_id
+  - title: Italian
+    links:
+    - title: "Deno - L'anagramma di Node"
+      description: ""
+      url: https://www.slideshare.net/FrancescoSciuti/deno-lanagramma-di-node
+  - title: Japanese
+    links:
+    - title: Node.js における設計ミス By Ryan Dahl
+      description: ""
+      url: https://yosuke-furukawa.hatenablog.com/entry/2018/06/07/080335
+    - title: mizchi/deno_code_reading.md
+      description: ""
+      url: https://gist.github.com/mizchi/31e5628751330b624a0e8ada9e739b1e
+    - title: "Design Mistakes in Node & Deno #kng5 / deno"
+      description: ""
+      url: https://speakerdeck.com/masashi/deno
+    - title: Dive into Deno：プロセス起動からTypeScriptが実行されるまで
+      description: ""
+      url: https://blog.leko.jp/post/code-reading-of-deno-boot-process/
+  - title: Russian
+    links:
+    - title: Telegram channel
+      description: ""
+      url: https://t.me/denoland_ru
+    - title: Telegram chat
+      description: ""
+      url: https://t.me/denoland
+  - title: Spanish
+    links:
+    - title: Hola Deno! . 🦕
+      description: ""
+      url: https://medium.com/javascript-espa%C3%B1ol/hola-deno-f31f9f6f2c84
+    - title: Así puedes crear tu primera API REST con Deno
+      description: ""
+      url: https://medium.com/@mpampols/as%C3%AD-puedes-crear-tu-primera-api-rest-con-deno-a9094ee5c0b2
+    - title: Primeros pasos con Deno 🦕 El sucesor de NodeJS desarrollado con Rust y TypeScript
+      description: ""
+      url: https://medium.com/@manurua/primeros-pasos-con-deno-el-nuevo-nodejs-desarrollado-con-rust-y-typescript-b9ac14f7d0c7
+    - title: Primer vistazo con deno
+      description: ""
+      url: https://dev.to/buttercubz/first-look-with-deno-spanish-30dh
+  - title: Darija
+    links:
+    - title: A first look at Deno | BlaBlaConf 2021 🇲🇦
+      description: ""
+      url: https://www.youtube.com/watch?v=Y_etUvzAa4s
+  - title: Kurdish (Central)
+    links:
+    - title: A short introduction to Deno
+      description: ""
+      url: https://devs.krd/about-deno

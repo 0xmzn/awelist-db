@@ -1,0 +1,936 @@
+- title: Syntax
+  description: Language packages extend the editor with syntax highlighting and/or snippets for a specific language or file format.
+  links:
+  - title: Arduino
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=vscode-arduino.vscode-arduino-community
+  - title: Befunge
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=kagof.befunge
+  - title: Blink (Nuke Tools)
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=virgilsisoe.nuke-tools
+  - title: Bolt
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=smkamranqadri.vscode-bolt-language
+  - title: Bond
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=yiwwan.vscode-bond
+  - title: CMake
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=twxs.cmake
+  - title: Dart
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=Dart-Code.dart-code
+  - title: Dockerfile
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker
+  - title: EJS
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=QassimFarid.ejs-language-support
+  - title: Elixir
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=mjmcloug.vscode-elixir
+  - title: Elm
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=sbrink.elm
+  - title: Erlang
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=pgourlain.erlang
+  - title: "F#"
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=Ionide.Ionide-fsharp
+  - title: Flatbuffers
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=gaborv.flatbuffers
+  - title: Fortran
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=Gimly81.fortran
+  - title: Hack(HHVM)
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=pranayagarwal.vscode-hack
+  - title: Handlebars
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=andrejunges.Handlebars
+  - title: Hive SQL
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=josephtbradley.hive-sql
+  - title: Julia
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=julialang.language-julia
+  - title: KL
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=melmass.kl
+  - title: Kotlin
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=mathiasfrohlich.Kotlin
+  - title: LaTeX
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=torn4dom4n.latex-support
+  - title: MATLAB
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab
+  - title: Mason
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=viatsko.html-mason
+  - title: openHAB
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=openhab.openhab
+  - title: Parser 3
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=viatsko.parser3
+  - title: Pascal
+    description: ", or [OmniPascal](https://marketplace.visualstudio.com/items?itemName=Wosi.omnipascal) (only for Windows)"
+    url: https://marketplace.visualstudio.com/items?itemName=alefragnani.pascal
+  - title: POV-Ray
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=jmaxwilson.vscode-povray
+  - title: Protobuf
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=peterj.proto
+  - title: Ruby
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=Shopify.ruby-lsp
+  - title: Scala
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=scalameta.metals
+  - title: Shaders (HLSL, GLSL, Cg)
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=slevesque.shader
+  - title: Stylus
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=sysoev.language-stylus
+  - title: Swift
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=swiftlang.swift-vscode
+  - title: VEX
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=melmass.vex
+  - title: Wenyan
+    description: ""
+    url: https://github.com/antfu/wenyan-lang-vscode
+  - title: Zephir
+    description: ""
+    url: https://marketplace.visualstudio.com/items?itemName=zephir-lang.zephir
+- title: Migrating from other editors
+  description: The VSCode team provides keymaps from popular editors, making the transition to VSCode almost seamless and easy.
+  links:
+  - title: Migrating from Vim
+    description: "**Vim Mode** - The most popular Vim emulation for VS Code: modal editing, motions, and support for many popular Vim plugins."
+    url: https://marketplace.visualstudio.com/items?itemName=vscodevim.vim
+  - title: Migrating from Atom
+    description: Popular Atom key bindings for Visual Studio Code
+    url: https://marketplace.visualstudio.com/items?itemName=ms-vscode.atom-keybindings
+  - title: Migrating from Sublime Text
+    description: Popular Sublime Text key bindings for VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=ms-vscode.sublime-keybindings
+  - title: Migrating from Visual Studio
+    description: Popular Visual Studio key bindings for VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=ms-vscode.vs-keybindings
+  - title: Migrating from Intellij IDEA
+    description: Popular Intellij IDEA key bindings for VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=k--kato.intellij-idea-keybindings
+  - title: Migrating from Xcode
+    description: Popular Xcode key bindings for VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=stevemoser.xcode-keybindings
+  - title: Camel Humps
+    description: Like with Visual Studio and Resharper or Intellij IDEA
+    url: https://www.damirscorner.com/blog/posts/20190726-CamelHumpsNavigationInVsCode.html
+- title: Lint and IntelliSense
+  description: "In case the awesome nirvana that is linting has not yet been unleashed upon you:"
+  subcategories:
+  - title: 1C
+    links:
+    - title: 1C/OScript
+      description: "rich 1С:Enterprise 8 (BSL) language support in VSC - add syntax highlighting to *.bsl и *.os files in VSC, add IntelliSense and syntax helper for 1С lang"
+      url: https://marketplace.visualstudio.com/items?itemName=1c-syntax.language-1c-bsl
+  - title: AutoHotkey
+    links:
+    - title: AutoHotkey Plus
+      description: Syntax Highlighting, Snippets, Go to Definition, Signature helper and Code formatter
+      url: https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-autohotkey-plus
+  - title: Bash
+    links:
+    - title: Bash IDE
+      description: A language server for Bash
+      url: https://marketplace.visualstudio.com/items?itemName=mads-hartmann.bash-ide-vscode
+    - title: Bash Debug
+      description: A debugger extension for Bash scripts based on `bashdb`
+      url: https://marketplace.visualstudio.com/items?itemName=rogalmic.bash-debug
+    - title: Shellman
+      description: Bash script snippets extension
+      url: https://marketplace.visualstudio.com/items?itemName=Remisa.shellman
+  - title: C++
+    links:
+    - title: C/C++
+      description: C/C++ IntelliSense, debugging and code browsing by [Microsoft](https://www.microsoft.com); see the [official docs](https://code.visualstudio.com/docs/languages/cpp)
+      url: https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
+    - title: Clangd
+      description: "Provides C/C++ language IDE features for VS Code using clangd: code completion, compile errors and warnings, go-to-definition and cross references, include management, code formatting, simple refactorings."
+      url: https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd
+    - title: gnu-global-tags
+      description: Provide Intellisense for C/C++ with the help of the GNU Global tool.
+      url: https://marketplace.visualstudio.com/items?itemName=austin.code-gnu-global
+    subcategories:
+    - title: More
+      links:
+      - title: Microsoft's tutorial on using VSCode for remote C/C++ development
+        description: ""
+        url: https://devblogs.microsoft.com/cppblog/vscode-cpp-may-2019-update/
+  - title: "C\\#, ASP .NET and .NET Core"
+    links:
+    - title: "C#"
+      description: "C# extension by [Microsoft](https://www.microsoft.com), read [official documentation](https://code.visualstudio.com/docs/languages/csharp) for the details"
+      url: https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
+    - title: "C# Extensions"
+      description: Provides extensions to the IDE that will speed up your development workflow.
+      url: https://marketplace.visualstudio.com/items?itemName=jchannon.csharpextensions
+    - title: MSBuild Project Tools
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=tintoy.msbuild-project-tools
+    - title: VSCode Solution Explorer
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=fernandoescolar.vscode-solution-explorer
+    - title: .NET Core Test Explorer
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=formulahendry.dotnet-test-explorer
+  - title: Clojure
+    links:
+    - title: Calva
+      description: Integrated REPL, linting, inline eval, test runner, and more. Powered by Cider & nRepl.
+      url: https://marketplace.visualstudio.com/items?itemName=betterthantomorrow.calva
+  - title: CSS
+    links:
+    - title: CSS Peek
+      description: Peek or Jump to a CSS definition directly from HTML, just like in Brackets!
+      url: https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek
+    - title: stylelint
+      description: Lint CSS/SCSS.
+      url: https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint
+    - title: Tailwind CSS IntelliSense
+      description: Autocomplete, linting and hover previews for Tailwind CSS.
+      url: https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss
+    - title: Autoprefixer
+      description: Parse CSS,SCSS, LESS and add vendor prefixes automatically.
+      url: https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-autoprefixer
+    - title: Intellisense for CSS class names
+      description: Provides CSS class name completion for the HTML class attribute based on the CSS files in your workspace. Also supports React's className attribute.
+      url: https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion
+  - title: Go
+    links:
+    - title: Go
+      description: Rich language support for the Go language.
+      url: https://marketplace.visualstudio.com/items?itemName=golang.Go
+  - title: Groovy
+    links:
+    - title: VsCode Groovy Lint
+      description: Groovy lint, format, prettify and auto-fix
+      url: https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-groovy-lint
+  - title: Haskell
+    links:
+    - title: Haskell
+      description: Official Haskell support powered by the Haskell Language Server (HLS); supersedes the former Haskell IDE Engine and haskell-linter.
+      url: https://marketplace.visualstudio.com/items?itemName=haskell.haskell
+  - title: HLSL
+    links:
+    - title: HLSL Tools
+      description: provides rich language support for editing HLSL files in VS Code
+      url: https://marketplace.visualstudio.com/items?itemName=TimGJones.hlsltools
+  - title: Shell
+    links:
+    - title: autocomplate-shell
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=truman.autocomplate-shell
+  - title: Java
+    links:
+    - title: Language Support for Java(TM) by Red Hat
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=redhat.java
+    - title: Debugger for Java
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-debug
+    - title: Maven for Java
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-maven
+    - title: Lombok
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-lombok
+  - title: JavaScript
+    links:
+    - title: TS/JS postfix completion
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=ipatalas.vscode-postfix-ts
+    - title: Babel JavaScript
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=mgmcdermott.vscode-language-babel
+    - title: Visual Studio IntelliCode
+      description: This extension provides AI-assisted development features including autocomplete and other insights based on understanding your code context.
+      url: https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode
+    subcategories:
+    - title: Linters
+      links:
+      - title: eslint
+        description: Linter for [eslint](https://eslint.org/).
+        url: https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+      - title: XO
+        description: Linter for [XO](https://github.com/xojs/xo).
+        url: https://marketplace.visualstudio.com/items?itemName=samverschueren.linter-xo
+      - title: AVA
+        description: Snippets for [AVA](https://github.com/avajs/ava).
+        url: https://marketplace.visualstudio.com/items?itemName=samverschueren.ava
+      - title: Prettier
+        description: Opinionated code formatter for [Prettier](https://github.com/prettier/prettier-vscode).
+        url: https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+      - title: Code Spell Checker
+        description: Spelling Checker for Visual Studio Code (English). Also supports other languages via external extensions.
+        url: https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker
+      - title: Schema.org Snippets
+        description: Snippets for [Schema.org](https://schema.org/).
+        url: https://marketplace.visualstudio.com/items?itemName=austinleegordon.vscode-schema-dot-org
+    - title: Framework-specific
+      links:
+      - title: "Vue - Official"
+        description: Official Vue language support (Volar). Supersedes Vetur, which is now in maintenance mode.
+        url: https://marketplace.visualstudio.com/items?itemName=Vue.volar
+      - title: Debugger for Chrome
+        description: ⚠️ Deprecated — debugging JavaScript in Chrome/Edge is now built into VS Code via the bundled **JavaScript Debugger**, so this extension is no longer needed.
+        url: https://marketplace.visualstudio.com/items?itemName=msjsdiag.debugger-for-chrome
+    - title: Facebook Flow
+      links:
+      - title: Flow Language Support
+        description: provides all the functionality you would expect — linting, intellisense, type tooltips and click-to-definition
+        url: https://marketplace.visualstudio.com/items?itemName=flowtype.flow-for-vscode
+      - title: vscode-flow-ide
+        description: an alternative Flowtype extension for Visual Studio Code
+        url: https://marketplace.visualstudio.com/items?itemName=gcazaciuc.vscode-flow-ide
+    - title: TypeScript
+      links:
+      - title: MATLAB
+        description: This extension provides support for editing MATLAB® code in Visual Studio® Code and includes features such as syntax highlighting, code analysis, navigation support, and more.
+        url: https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab
+  - title: Markdown
+    links:
+    - title: markdownlint
+      description: Linter for [markdownlint](https://github.com/DavidAnson/markdownlint).
+      url: https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint
+    - title: Markdown All in One
+      description: All-in-one markdown plugin (keyboard shortcuts, table of contents, auto preview, list editing and more)
+      url: https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
+    - title: Markdown Emoji
+      description: Adds emoji syntax support to VS Code's built-in Markdown preview
+      url: https://marketplace.visualstudio.com/items?itemName=bierner.markdown-emoji
+    - title: MEO
+      description: A markdown editor with a single-tab live/source toggle for distraction-free writing.
+      url: https://marketplace.visualstudio.com/items?itemName=vadimmelnicuk.meo
+  - title: PHP
+    links:
+    - title: PHP Tools
+      description: "Rich language support for the PHP language: linting, debugging, intellisense, auto-completion, code formatting, refactoring, unit testing, profiling, and more."
+      url: https://marketplace.visualstudio.com/items?itemName=DEVSENSE.phptools-vscode
+  - title: IntelliSense
+    links:
+    - title: PHP Intelephense
+      description: "The de-facto standard PHP language server: autocompletion, diagnostics, go-to-definition and more. (The former PHP IntelliSense by felixfbecker is deprecated.)"
+      url: https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client
+  - title: Laravel
+    links:
+    - title: Laravel 5 Snippets
+      description: Laravel 5 snippets for Visual Studio Code
+      url: https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel5-snippets
+    - title: Laravel Blade Snippets
+      description: Laravel blade snippets and syntax highlight support
+      url: https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel-blade
+    - title: Laravel Model Snippets
+      description: Quickly get models up and running with Laravel Model Snippets.
+      url: https://marketplace.visualstudio.com/items?itemName=ahinkle.laravel-model-snippets
+    - title: Laravel Artisan
+      description: Laravel Artisan commands within Visual Studio Code
+      url: https://marketplace.visualstudio.com/items?itemName=ryannaddy.laravel-artisan
+    - title: DotENV
+      description: Support for dotenv file syntax
+      url: https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv
+    - title: Laravel Pint
+      description: Run and configure Laravel Pint, the opinionated PHP code-style fixer for Laravel.
+      url: https://marketplace.visualstudio.com/items?itemName=open-southeners.laravel-pint
+  - title: Twig
+    links:
+    - title: Twig Language 2
+      description: ""
+      url: https://marketplace.visualstudio.com/items?itemName=mblode.twig-language-2
+  - title: Smarty
+    links:
+    - title: Smarty Template Support
+      description: Smarty template support with formatting, folding, snippets, syntax highlighting and more.
+      url: https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support
+    subcategories:
+    - title: Other extensions
+      links:
+      - title: Format HTML in PHP
+        description: Formatting for the HTML in PHP files. Runs before the save action so you can still have a PHP formatter.
+        url: https://marketplace.visualstudio.com/items?itemName=rifi2k.format-html-in-php
+      - title: Composer
+        description: ""
+        url: https://marketplace.visualstudio.com/items?itemName=ikappas.composer
+      - title: PHP Create Class
+        description: Create PHP classes, interfaces, traits and enums from the context menu.
+        url: https://marketplace.visualstudio.com/items?itemName=jaguadoromero.vscode-php-create-class
+      - title: PHP Debug
+        description: XDebug extension for Visual Studio Code
+        url: https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug
+      - title: PHP DocBlocker
+        description: ""
+        url: https://marketplace.visualstudio.com/items?itemName=neilbrayfield.php-docblocker
+      - title: php cs fixer
+        description: PHP CS Fixer extension for VS Code, php formatter, php code beautify tool
+        url: https://marketplace.visualstudio.com/items?itemName=junstyle.php-cs-fixer
+      - title: phpcs
+        description: PHP CodeSniffer for Visual Studio Code
+        url: https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs
+      - title: phpfmt
+        description: phpfmt for Visual Studio Code
+        url: https://marketplace.visualstudio.com/items?itemName=kokororin.vscode-phpfmt
+    - title: Read more
+      links:
+      - title: Configuring Visual Studio Code for Drupal
+        description: ""
+        url: https://www.drupal.org/docs/develop/development-tools/configuring-visual-studio-code
+  - title: POV-Ray
+    links:
+    - title: POV-Ray
+      description: Persistence of Vision Ray Tracer (POV-Ray) Extension, includes Syntax Highlighting and Snippets for common POV-Ray scene elements, Render the current scene from within Visual Studio Code
+      url: https://marketplace.visualstudio.com/items?itemName=jmaxwilson.vscode-povray
+  - title: Python
+    links:
+    - title: Python
+      description: Linting, Debugging (multi threaded, web apps), Intellisense, auto-completion, code formatting, snippets, unit testing, and more.
+      url: https://marketplace.visualstudio.com/items?itemName=ms-python.python
+    subcategories:
+    - title: TensorFlow
+      links:
+      - title: TensorFlow Snippets
+        description: This extension includes a set of useful code snippets for developing TensorFlow models in Visual Studio Code.
+        url: https://marketplace.visualstudio.com/items?itemName=vahidk.tensorflow-snippets
+  - title: ReasonML
+    links:
+    - title: ReasonML
+      description: Intellisense, code formatting, refactoring, code lens and more
+      url: https://marketplace.visualstudio.com/items?itemName=jaredly.reason-vscode
+  - title: Ruby
+    links:
+    - title: endwise
+      description: Automatically add `end` to Ruby code blocks as you type.
+      url: https://marketplace.visualstudio.com/items?itemName=kaiwood.endwise
+  - title: Rust
+    links:
+    - title: rust-analyzer
+      description: Linting, auto-completion, code formatting, snippets and more
+      url: https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer
+  - title: Terraform
+    links:
+    - title: Terraform
+      description: Syntax highlighting, linting, formatting, and validation for Hashicorp's Terraform
+      url: https://marketplace.visualstudio.com/items?itemName=hashicorp.terraform
+- title: GitHub
+  links:
+  - title: GitHub Pull Requests and Issues
+    description: Review and manage GitHub pull requests and issues
+    url: https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github
+  - title: GistPad
+    description: Allows you to manage GitHub Gists entirely within the editor. You can open, create, delete, fork, star and clone gists, and then seamlessly begin editing files as if they were local. It's like your very own developer library for building and referencing code snippets, commonly used config/scripts, programming-related notes/documentation, and interactive samples.
+    url: https://marketplace.visualstudio.com/items?itemName=vsls-contrib.gistfs
+  - title: GitHub Actions
+    description: Shows GitHub Actions workflows and runs
+    url: https://marketplace.visualstudio.com/items?itemName=github.vscode-github-actions
+  - title: GitHub Repositories
+    description: Remotely browse and edit any GitHub repository
+    url: https://marketplace.visualstudio.com/items?itemName=GitHub.remotehub
+  - title: GitHub Pull Request Monitor
+    description: This extension uses the GitHub api to monitor the state of your pull requests and let you know when it's time to merge or if someone requested changes.
+    url: https://marketplace.visualstudio.com/items?itemName=erichbehrens.pull-request-monitor
+- title: Productivity
+  links:
+  - title: ARM Template Viewer
+    description: Displays a graphical preview of Azure Resource Manager (ARM) templates. The view will show all resources with the official Azure icons and also linkage between the resources.
+    url: https://marketplace.visualstudio.com/items?itemName=bencoleman.armview
+  - title: Azure Cosmos DB
+    description: Browse your database inside the vs code editor
+    url: https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-cosmosdb
+  - title: Azure IoT Toolkit
+    description: "Everything you need for the Azure IoT development: Interact with Azure IoT Hub, manage devices connected to Azure IoT Hub, and develop with code snippets for Azure IoT Hub"
+    url: https://marketplace.visualstudio.com/items?itemName=vsciot-vscode.azure-iot-toolkit
+  - title: Bookmarks
+    description: Mark lines and jump to them
+    url: https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks
+  - title: Microsoft Edge Tools
+    description: Use the Microsoft Edge browser's DevTools (Elements, Network, Console) and an in-editor browser preview directly inside VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=ms-edgedevtools.vscode-edge-devtools
+  - title: Color Tabs
+    description: An extension for big projects or monorepos that colors your tab/titlebar based on the current package
+    url: https://marketplace.visualstudio.com/items?itemName=orepor.color-tabs-vscode-ext
+  - title: Create tests
+    description: An extension to quickly generate test files.
+    url: https://marketplace.visualstudio.com/items?itemName=hardikmodha.create-tests
+  - title: Dendron
+    description: "An extension that can turn Visual Studio Code into a PKM tool, with excellent UX, using Markdown files to organize and reference any amount of knowledge. Whether you organize your notes with PARA or Zettelkasten, link notes together like Roam, or simply create notes in an ad-hoc manner, Dendron can help. Think of it as a second brain to help you make sense of all the information you care about. Bonus: Dendron can also publish a static site via NextJS if also using `dendron-cli`."
+    url: https://marketplace.visualstudio.com/items?itemName=dendron.dendron
+  - title: Duplicate Action
+    description: Ability to duplicate files and directories.
+    url: https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-duplicate
+  - title: Error Lens
+    description: Show language diagnostics inline (errors/warnings/...).
+    url: https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens
+  - title: Toggle
+    description: Toggle any VS Code setting by your favorite keybindings.
+    url: https://marketplace.visualstudio.com/items?itemName=rebornix.toggle
+  - title: ES7 React/Redux/GraphQL/React-Native snippets
+    description: Provides Javascript and React/Redux snippets in ES7
+    url: https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets
+  - title: Gi
+    description: Generating .gitignore files made easy.
+    url: https://marketplace.visualstudio.com/items?itemName=rubbersheep.gi
+  - title: Git History
+    description: View git log, file or line History
+    url: https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory
+  - title: Git Project Manager
+    description: Automatically indexes your git projects and lets you easily toggle between them
+    url: https://marketplace.visualstudio.com/items?itemName=felipecaputo.git-project-manager
+  - title: GitLink
+    description: GoTo current file's online link in browser and Copy the link in clipboard.
+    url: https://marketplace.visualstudio.com/items?itemName=qezhu.gitlink
+  - title: GitLens
+    description: "Provides Git CodeLens information (most recent commit, # of authors), on-demand inline blame annotations, status bar blame information, file and blame history explorers, and commands to compare changes with the working tree or previous versions."
+    url: https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens
+  - title: GitLab Workflow
+    description: Adds a GitLab sidebar icon to view issues, merge requests and other GitLab resources.  You can also view the results of your GitLab CI/CD pipeline and check the syntax of your `.gitlab-ci.yml`.
+    url: https://marketplace.visualstudio.com/items?itemName=gitlab.gitlab-workflow
+  - title: Gradle Tasks
+    description: Run gradle tasks in VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle
+  - title: Icon Fonts
+    description: Snippets for popular icon fonts such as Font Awesome, Ionicons, Glyphicons, Octicons, Material Design Icons and many more!
+    url: https://marketplace.visualstudio.com/items?itemName=idleberg.icon-fonts
+  - title: Import Cost
+    description: This extension will display inline in the editor the size of the imported package. The extension utilizes webpack with babili-webpack-plugin in order to detect the imported size.
+    url: https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost
+  - title: Jira and Bitbucket
+    description: "Bringing the power of Jira and Bitbucket to VS Code - With Atlassian for VS Code you can create and view issues, start work on issues, create pull requests, do code reviews, start builds, get build statuses and more!"
+    url: https://marketplace.visualstudio.com/items?itemName=Atlassian.atlascode
+  - title: Find-Jump
+    description: Fast label-based cursor movement — jump to anywhere visible by typing a few characters (in the spirit of Atom's Jumpy).
+    url: https://marketplace.visualstudio.com/items?itemName=usernamehw.find-jump
+  - title: Kanban
+    description: "![kanban](https://raw.githubusercontent.com/mkloubert/vscode-kanban/master/img/demo1.gif)"
+    url: https://marketplace.visualstudio.com/items?itemName=mkloubert.vscode-kanban
+  - title: Live Server
+    description: Launch a development local Server with live reload feature for static & dynamic pages.
+    url: https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer
+  - title: Clipboard Manager
+    description: Keeps a history of your copies and cuts so you can pick any earlier entry to paste again.
+    url: https://marketplace.visualstudio.com/items?itemName=EdgardMessias.clipboard-manager
+  - title: ngrok for VSCode
+    description: ngrok allows you to expose a web server running on your local machine to the internet. Just tell ngrok what port your web server is listening on. This extension allows you to control [ngrok](https://ngrok.com/) from the VSCode command palette
+    url: https://marketplace.visualstudio.com/items?itemName=philnash.ngrok-for-vscode
+  - title: Dotnet Core Test Explorer
+    description: View and run your .NET Core tests directly in the editor.
+    url: https://marketplace.visualstudio.com/items?itemName=formulahendry.dotnet-test-explorer
+  - title: i18n Ally
+    description: 🌍 All in one i18n extension for VSCode
+    url: https://marketplace.visualstudio.com/items?itemName=antfu.i18n-ally
+  - title: Instant Markdown
+    description: Simply, edit markdown documents in vscode and instantly preview it in your browser as you type.
+    url: https://marketplace.visualstudio.com/items?itemName=dbankier.vscode-instant-markdown
+  - title: npm Intellisense
+    description: Visual Studio Code plugin that autocompletes npm modules in import statements.
+    url: https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense
+  - title: Parameter Hints
+    description: Provides parameter hints on function calls in JS/TS/PHP files.
+    url: https://marketplace.visualstudio.com/items?itemName=DominicVonk.parameter-hints
+  - title: Partial Diff
+    description: Compare (diff) text selections within a file, across different files, or to the clipboard
+    url: https://marketplace.visualstudio.com/items?itemName=ryu1kn.partial-diff
+  - title: Paste JSON as Code
+    description: Infer the structure of JSON and paste is as types in many programming languages
+    url: https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype
+  - title: Path Autocomplete
+    description: Provides path completion for visual studio code.
+    url: https://marketplace.visualstudio.com/items?itemName=ionutvmi.path-autocomplete
+  - title: Path IntelliSense
+    description: Visual Studio Code plugin that autocompletes filenames
+    url: https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense
+  - title: Power Tools
+    description: Extends Visual Studio Code via things like Node.js based scripts or shell commands, without writing separate extensions
+    url: https://marketplace.visualstudio.com/items?itemName=egomobile.vscode-powertools
+  - title: PrintCode
+    description: PrintCode converts the code being edited into an HTML file, displays it by browser and prints it.
+    url: https://marketplace.visualstudio.com/items?itemName=nobuhito.printcode
+  - title: Project Manager
+    description: Easily switch between projects.
+    url: https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager
+  - title: Project Dashboard
+    description: VSCode Project Dashboard is a Visual Studio Code extension that lets you organize your projects in a speed-dial like manner. Pin your frequently visited folders, files, and SSH remotes onto a dashboard to access them quickly.
+    url: https://marketplace.visualstudio.com/items?itemName=kruemelkatze.vscode-dashboard
+  - title: Rainbow CSV
+    description: Highlight columns in comma, tab, semicolon and pipe separated files, consistency check and linting with CSVLint, multi-cursor column editing, column trimming and realignment, and SQL-style querying with RBQL.
+    url: https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv
+  - title: Remote Development
+    description: Allows users to open any folder in a container, on a remote machine, container or in Windows Subsystem for Linux(WSL) and take advantage of VS Code's full feature set.
+    url: https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack
+  - title: REST Client
+    description: Allows you to send HTTP request and view the response in Visual Studio Code directly.
+    url: https://marketplace.visualstudio.com/items?itemName=humao.rest-client
+  - title: Text Power Tools
+    description: "All-in-one extension for text manipulation: filtering (grep), remove lines, insert number sequences and GUIDs, format content as table, change case, converting numbers and more. Great for finding information in logs and manipulating text."
+    url: https://marketplace.visualstudio.com/items?itemName=qcz.text-power-tools
+  - title: Todo Tree
+    description: Custom keywords, highlighting, and colors for TODO comments. As well as a sidebar to view all your current tags.
+    url: https://marketplace.visualstudio.com/items?itemName=Gruntfuggly.todo-tree
+  - title: Toggle Quotes
+    description: Cycle between single, double and backtick quotes
+    url: https://marketplace.visualstudio.com/items?itemName=BriteSnow.vscode-toggle-quotes
+  - title: Typescript Destructure
+    description: TypeScript Language Service Plugin providing a set of source actions for easy objects destructuring
+    url: https://marketplace.visualstudio.com/items?itemName=tusaeff.vscode-typescript-destructure-plugin
+  - title: WakaTime
+    description: Automatic time tracker and productivity dashboard showing how long you coded in each project, file, branch, and language.
+    url: https://marketplace.visualstudio.com/items?itemName=WakaTime.vscode-wakatime
+  - title: Timing
+    description: Time converter extension to convert timestamps from/to various formats and insert them on demand or just display them. It further provides a neat hover provider to beautify epoch timestamps instantly. All features are highly customizable.
+    url: https://marketplace.visualstudio.com/items?itemName=HaaLeo.timing
+  - title: httpYac
+    description: Send HTTP, REST, GraphQL, gRPC, WebSocket and MQTT requests directly from VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=anweber.vscode-httpyac
+  - title: DevDb
+    description: A zero-config database GUI that auto-loads and lets you browse your database directly inside VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=damms005.devdb
+  - title: Keploy
+    description: Generate unit tests and API tests with mocks from your application traffic.
+    url: https://marketplace.visualstudio.com/items?itemName=Keploy.keployio
+  - title: SemanticDiff
+    description: Language-aware diffs that ignore formatting-only changes and highlight the meaningful edits.
+    url: https://marketplace.visualstudio.com/items?itemName=semanticdiff.semanticdiff
+  - title: Trunk
+    description: Meta-linter and formatter that runs and manages many linters/formatters from one config, plus check, test and merge tooling.
+    url: https://marketplace.visualstudio.com/items?itemName=Trunk.io
+  - title: Peacock
+    description: Subtly change the color of your VS Code workspace — ideal for telling apart identical windows or monorepo projects.
+    url: https://marketplace.visualstudio.com/items?itemName=johnpapa.vscode-peacock
+  - title: GitHub Copilot
+    description: AI pair programmer that suggests whole lines and functions as you type, with an in-editor chat.
+    url: https://marketplace.visualstudio.com/items?itemName=GitHub.copilot
+- title: Formatting & Beautification
+  links:
+  - title: Better Align
+    description: Align your code by colon(:), assignment(=,+=,-=,*=,/=) and arrow(=>). It has additional support for comma-first coding style and trailing comment.
+    url: https://marketplace.visualstudio.com/items?itemName=wwm.better-align
+- title: Auto Rename Tag
+  description: "![Auto rename paired HTML/XML tags animation](https://raw.githubusercontent.com/formulahendry/vscode-auto-rename-tag/master/images/usage.gif)"
+  links:
+  - title: html2pug
+    description: Transform html to pug inside your Visual Studio Code, forget about using an external page anymore.
+    url: https://marketplace.visualstudio.com/items?itemName=dbalas.vscode-html2pug
+  - title: Paste and Indent
+    description: Paste code with "correct" indentation
+    url: https://marketplace.visualstudio.com/items?itemName=Rubymaniac.vscode-paste-and-indent
+  - title: Sort Lines
+    description: Sorts lines of text in specific order
+    url: https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines
+  - title: Surround
+    description: A simple yet powerful extension to add wrapper templates around your code blocks.
+    url: https://marketplace.visualstudio.com/items?itemName=yatki.vscode-surround
+  - title: Wrap Selection
+    description: Wraps selection or multiple selections with symbol or multiple symbols
+    url: https://marketplace.visualstudio.com/items?itemName=konstantin.wrapSelection
+  - title: Formatting Toggle
+    description: Allows you to toggle your formatter on and off with a simple click
+    url: https://marketplace.visualstudio.com/items?itemName=tombonnike.vscode-status-bar-format-toggle
+  - title: shell-format
+    description: shell script & Dockerfile & dotenv format
+    url: https://github.com/foxundermoon/vs-shell-format
+  - title: Vscode Google Translate
+    description: Quickly translate selected text right in your code
+    url: https://marketplace.visualstudio.com/items?itemName=funkyremi.vscode-google-translate
+- title: Explorer Icons
+  links:
+  - title: City Lights Icons
+    description: "![City Lights Icons](https://raw.githubusercontent.com/yummygum/city-lights-icons-vsc/master/city-lights-icon-preview.gif)"
+    url: https://marketplace.visualstudio.com/items?itemName=Yummygum.city-lights-icon-vsc
+  - title: VSCode Icons
+    description: "![VSCode Icons](https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/images/screenshot.gif)"
+    url: https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons
+  - title: Seti Icons
+    description: "![Seti Icons](https://raw.githubusercontent.com/hellopao/vscode-seti-icons/master/screenshot.png)"
+    url: https://marketplace.visualstudio.com/items?itemName=qinjia.seti-icons
+  - title: Material Icon Theme
+    description: "![Material Icon Theme](https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/master/images/fileIcons.png)"
+    url: https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme
+- title: Uncategorized
+  links:
+  - title: CodeRoad
+    description: Play interactive tutorials in your favorite editor.
+    url: https://marketplace.visualstudio.com/items?itemName=CodeRoad.coderoad
+  - title: Code Runner
+    description: "Run code snippet or code file for multiple languages: C, C++, Java, JavaScript, PHP, Python, Perl, Ruby, Go, Lua, Groovy, PowerShell, BAT/CMD, BASH/SH, F# Script, C# Script, VBScript, TypeScript, CoffeeScript, Scala, Swift, Julia, Crystal, OCaml Script"
+    url: https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner
+  - title: Code Time
+    description: Automatic time reports by project and other programming metrics right in VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=softwaredotcom.swdc-vscode
+  - title: Color Highlight
+    description: Highlight web colors in your editor
+    url: https://marketplace.visualstudio.com/items?itemName=naumovs.color-highlight
+  - title: Output Colorizer
+    description: Syntax highlighting for the VS Code Output Panel and log files
+    url: https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer
+  - title: Dash
+    description: Dash integration in Visual Studio Code
+    url: https://marketplace.visualstudio.com/items?itemName=deerawan.vscode-dash
+  - title: Edit with Shell Command
+    description: Leverage your favourite shell commands to edit text
+    url: https://marketplace.visualstudio.com/items?itemName=ryu1kn.edit-with-shell
+  - title: Editor Config for VS Code
+    description: Editor Config for VS Code
+    url: https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig
+  - title: SFTP
+    description: Sync files to a remote server over SFTP/FTP, with upload-on-save, diff and remote browsing. Maintained successor to the original liximomo SFTP extension.
+    url: https://marketplace.visualstudio.com/items?itemName=Natizyskunk.sftp
+  - title: Highlight JSX/HTML tags
+    description: Highlights matching tags in the file.
+    url: https://marketplace.visualstudio.com/items?itemName=vincaslt.highlight-matching-tag
+  - title: Indent Rainbow
+    description: A simple extension to make indentation more readable.
+    url: https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow
+  - title: iTerm2 Theme Sync
+    description: Syncs selected VSCode theme with iTerm2 color profile
+    url: https://marketplace.visualstudio.com/items?itemName=tusaeff.vscode-iterm2-theme-sync
+  - title: Password Generator
+    description: Create a secure password using our generator tool. Help prevent a security threat by getting a strong password today.
+    url: https://marketplace.visualstudio.com/items?itemName=ftonato.password-generator
+  - title: PlatformIO IDE
+    description: "The official PlatformIO IDE: a cross-platform ecosystem for embedded/IoT development supporting 1000+ boards and many platforms and frameworks, with build, debug and unit testing."
+    url: https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide
+  - title: Polacode
+    description: Polaroid for your code 📸.
+    url: https://marketplace.visualstudio.com/items?itemName=pnp.polacode
+  - title: carbon-now-sh
+    description: Send your code to [carbon.now.sh](https://carbon.now.sh). ![Send your code to carbon.now.sh animation](https://user-images.githubusercontent.com/6516758/46617867-df765680-caeb-11e8-8899-95778cdcceb7.gif)
+    url: https://marketplace.visualstudio.com/items?itemName=ericadamski.carbon-now-sh
+  - title: Quokka
+    description: Rapid prototyping playground for JavaScript and TypeScript in VS Code, with access to your project's files, inline reporting, code coverage and rich output formatting.
+    url: https://marketplace.visualstudio.com/items?itemName=WallabyJs.quokka-vscode
+  - title: Runner
+    description: Run various scripts right from VS Code
+    url: https://marketplace.visualstudio.com/items?itemName=mattn.Runner
+  - title: SVG
+    description: A Powerful SVG Language Support Extension(beta). Almost all the features you need to handle SVG.
+    url: https://marketplace.visualstudio.com/items?itemName=jock.svg
+  - title: Text Marker (Highlighter)
+    description: Highlight multiple text patterns with different colors at the same time. Highlighting a single text pattern can be done with the editor's search functionality, but it cannot highlight multiple patterns at the same time, and this is where this extension comes handy.
+    url: https://marketplace.visualstudio.com/items?itemName=ryu1kn.text-marker
+  - title: Interface generator
+    description: Quickly generate interface definitions from typescript class
+    url: https://marketplace.visualstudio.com/items?itemName=dotup.dotup-vscode-interface-generator
+  - title: JFrog
+    description: Adds JFrog Xray scanning of project dependencies to your VS Code IDE. It allows developers to view panels displaying vulnerability information about the components and their dependencies directly in their VS Code IDE. The extension also allows developers to track the status of the code while it is being built, tested and scanned on the CI server.
+    url: https://marketplace.visualstudio.com/items?itemName=JFrog.jfrog-vscode-extension
+  - title: SARIF Explorer
+    description: "Triage static-analysis results from SARIF files: view, group, filter and annotate findings. By Trail of Bits."
+    url: https://marketplace.visualstudio.com/items?itemName=trailofbits.sarif-explorer
+  - title: Document Viewer
+    description: View Word, Excel, PDF, Markdown and CSV files directly inside VS Code.
+    url: https://marketplace.visualstudio.com/items?itemName=SyncfusionInc.Document-Viewer-VSCode-Extensions
+- title: Themes
+  subcategories:
+  - title: UI
+    description: "If you're feeling brave, there are at least two custom UIs for VS Code:"
+    links:
+    - title: Essence
+      description: ""
+      url: https://github.com/essence-language/vscode-extension
+  - title: Syntax
+    links:
+    - title: 2077 theme by Endormi
+      description: Cyberpunk 2077 inspired theme
+      url: https://vscodethemes.com/e/Endormi.2077-theme
+    - title: An Old Hope Theme by Dustin Sanders
+      description: VSCode theme inspired by a galaxy far far away...
+      url: https://vscodethemes.com/e/dustinsanders.an-old-hope-theme-vscode
+    - title: Ariake Dark by wart
+      description: Dark VSCode theme inspired by Japanese traditional colors and the poetry composed 1000 years ago.
+      url: https://vscodethemes.com/e/wart.ariake-dark
+    - title: Atom One Dark Theme by Mahmoud Ali
+      description: One Dark Theme based on Atom.
+      url: https://vscodethemes.com/e/akamud.vscode-theme-onedark
+    - title: Atomize by emroussel
+      description: A detailed and accurate Atom One Dark Theme.
+      url: https://vscodethemes.com/e/emroussel.atomize-atom-one-dark-theme
+    - title: Ayu by teabyii
+      description: A simple theme with bright colors and comes in three versions — dark, light and mirage for all day long comfortable work.
+      url: https://vscodethemes.com/e/teabyii.ayu
+    - title: Borealis Theme by Alexander Eckert
+      description: VS Code theme inspired by the calm colors of the aurora borealis in Alaska.
+      url: https://vscodethemes.com/e/eckertalex.borealis
+    - title: Captain Sweetheart by ultradracula
+      description: Tuff but sweet theme.
+      url: https://vscodethemes.com/e/ultradracula.captain-sweetheart
+    - title: City Lights by Yummygum
+      description: 🏙 Yummygum's Official City Lights suite
+      url: https://vscodethemes.com/e/Yummygum.city-lights-theme
+    - title: Cobalt2 Theme Official by Wes Bos
+      description: 🔥 Official theme by Wes Bos.
+      url: https://vscodethemes.com/e/wesbos.theme-cobalt2
+    - title: Dracula Official by Dracula Theme
+      description: Official Dracula Theme. A dark theme for many editors, shells, and more.
+      url: https://vscodethemes.com/e/dracula-theme.theme-dracula
+    - title: Edge by Bogdan Lazar
+      description: A simple theme with bright colors in three variants — Night Sky, Serene and Ocean for all day long comfortable work.
+      url: https://vscodethemes.com/e/bogdanlazar.edge
+    - title: Eva Theme by fisheva
+      description: A colorful and semantic coloring code theme.
+      url: https://vscodethemes.com/e/fisheva.eva-theme
+    - title: Fairy Floss by nopjmp and sailorhg
+      description: A fun, purple-based pastel/candy/daydream fairyfloss theme made by sailorhg.
+      url: https://vscodethemes.com/e/nopjmp.fairyfloss
+    - title: GitHub Theme by Thomas Pink
+      description: GitHub Theme for Visual Studio Code.
+      url: https://vscodethemes.com/e/thomaspink.theme-github
+    - title: Jellybeans Theme by Dimitar Nonov
+      description: Jellybeans Theme for Visual Studio Code.
+      url: https://vscodethemes.com/e/DimitarNonov.jellybeans-theme
+    - title: Material Palenight Theme by whizkydee
+      description: An elegant and juicy material-like theme for Visual Studio Code.
+      url: https://vscodethemes.com/e/whizkydee.material-palenight-theme
+    - title: Material Theme by Mattia Astorino
+      description: The most epic theme now for Visual Studio Code.
+      url: https://vscodethemes.com/e/Equinusocio.vsc-material-theme
+    - title: Mno by u29dc
+      description: Minimal monochrome theme.
+      url: https://vscodethemes.com/e/u29dc.mno
+    - title: Omni by Rocketseat
+      description: A dark theme with vibrant colors by Rocketseat.
+      url: https://vscodethemes.com/e/rocketseat.theme-omni
+    - title: One Monokai by azemoh
+      description: A popular free Monokai theme for Visual Studio Code, blending Monokai with Atom's One Dark.
+      url: https://vscodethemes.com/e/azemoh.one-monokai
+    - title: Monokai Pro by monokai (commercial)
+      description: Beautiful functionality for professional developers, from the author of the original Monokai color scheme.
+      url: https://vscodethemes.com/e/monokai.theme-monokai-pro-vscode
+    - title: Night Owl by Sarah Drasner
+      description: A VS Code theme for the night owls out there. Works well in the daytime, too, but this theme is fine-tuned for those of us who like to code late into the night. Color choices have taken into consideration what is accessible to people with color blindness and in low-light circumstances. Decisions were also based on meaningful contrast for reading comprehension and for optimal razzle dazzle. ✨
+      url: https://vscodethemes.com/e/sdras.night-owl
+    - title: Plastic by Will Stone
+      description: A simple theme.
+      url: https://vscodethemes.com/e/will-stone.plastic
+    - title: Nord by arcticicestudio
+      description: An arctic, north-bluish clean and elegant Visual Studio Code theme.
+      url: https://vscodethemes.com/e/arcticicestudio.nord-visual-studio-code
+    - title: Rainglow by Dayle Rees
+      description: Collection of 320+ beautiful syntax and UI themes.
+      url: https://vscodethemes.com/e/daylerees.rainglow
+    - title: Relaxed Theme by Michael Kühnel
+      description: A relaxed theme to take a more relaxed view of things.
+      url: https://vscodethemes.com/e/mischah.relaxed-theme
+    - title: Shades of Purple by Ahmad Awais
+      description: ⚡ A professional theme with hand-picked & bold shades of purple 💜 to go along with your VS Code. A custom VS Code theme with style.
+      url: https://vscodethemes.com/e/ahmadawais.shades-of-purple
+    - title: Slime Theme by smlombardi
+      description: "A dark syntax/workbench theme for Visual Studio Code - optimized for SCSS, HTML, JS, TS, Markdown, and PHP files."
+      url: https://vscodethemes.com/e/smlombardi.slime
+    - title: Niketa Theme by Dejan Toteff
+      description: Collection of 18 light themes separated in 4 groups by background's brightness.
+      url: https://vscodethemes.com/e/selfrefactor.niketa-theme
+- title: People to Follow
+  description: A list of Twitter accounts for various people in the VS Code Community
+  links:
+  - title: "@code"
+    description: The official VS Code Twitter
+    url: https://twitter.com/code
+  - title: "@auchenberg"
+    description: VS Code Program Manager
+    url: https://twitter.com/auchenberg
+  - title: "@BenjaminPasero"
+    description: VS Code Dev
+    url: https://twitter.com/BenjaminPasero
+  - title: "@chrisdias"
+    description: VS Code Program Manager
+    url: https://twitter.com/chrisdias
+  - title: "@_clarkio"
+    description: Developer Advocate @ Azure. Creator of VS Code release highlight videos
+    url: https://twitter.com/_clarkio
+  - title: "@eamodio"
+    description: GitLens creator
+    url: https://twitter.com/eamodio
+  - title: "@ErichGamma"
+    description: VS Code Dev
+    url: https://twitter.com/ErichGamma
+  - title: "@IsidorN"
+    description: VS Code Dev
+    url: https://twitter.com/IsidorN
+  - title: "@joaomoreno"
+    description: VS Code Dev
+    url: https://twitter.com/joaomoreno
+  - title: "@lannonbr"
+    description: Creator of vscode.rocks & JS Parameter Annotations extension
+    url: https://twitter.com/lannonbr
+  - title: "@maeschli"
+    description: VS Code Dev
+    url: https://twitter.com/maeschli
+  - title: "@mattbierner"
+    description: VS Code Dev
+    url: https://twitter.com/mattbierner
+  - title: "@MrAhmadAwais"
+    description: JS/WordPress Core Dev. Creator of VSCode.pro course & Shades of Purple theme
+    url: https://twitter.com/MrAhmadAwais
+  - title: "@ramyanexus"
+    description: VS Code Dev. Maintainer of Go extension
+    url: https://twitter.com/ramyanexus
+  - title: "@Tyriar"
+    description: VS Code Dev. Creator of xterm.js
+    url: https://twitter.com/Tyriar
+- title: Resources for extension developers
+  subcategories:
+  - title: Documentation
+    links:
+    - title: Better Comments
+      description: The Better Comments extension will help you create more human-friendly comments in your code.
+      url: https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments
+    - title: Visual Studio Code API
+      description: section of [Official Documentation](https://code.visualstudio.com/docs)
+      url: https://code.visualstudio.com/api
+  - title: Libraries
+    links:
+    - title: typed-vscode
+      description: Generates types from contribution points of your extension manifest
+      url: https://www.npmjs.com/package/typed-vscode
+  - title: Tools
+    links:
+    - title: Live Share
+      description: Visual Studio Live Share enables you to collaboratively edit and debug with others in real time, regardless what programming languages you're using or app types you're building.
+      url: https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare
+    - title: Online TextMate Themes Editor
+      description: since VS Code supports TextMate themes, you can create them in this online editor and then create a new VS Code package using [Yo Code](https://code.visualstudio.com/docs/extensions/yocode) tool
+      url: https://el-angel.github.io/theme-editor/
+    - title: "Yo Code - Extension Generator"
+      description: ""
+      url: https://code.visualstudio.com/docs/extensions/yocode
+    - title: Open in Code
+      description: macOS Finder toolbar app to open current folder in Visual Studio Code
+      url: https://github.com/sozercan/OpenInCode
+    - title: Themer
+      description: Easily create your own theme for VS Code (and matching ones for your other tools).
+      url: https://themer.dev
+    - title: Azure Tools
+      description: Microsoft's official Azure extension pack, bundling the core Azure extensions for working with Azure resources directly from VS Code.
+      url: https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack
+    - title: Mark down preview
+      description: Markdown Preview Enhanced is an extension that provides you with many useful functionalities such as automatic scroll sync, math typesetting, mermaid, PlantUML, pandoc, PDF export, code chunk, presentation writer, etc. A lot of its ideas are inspired by Markdown Preview Plus and RStudio Markdown.
+      url: https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced
+- title: Online Courses
+  subcategories:
+  - title: Visual Studio Code Power User Course (commercial)
+    description: "After 10 years with Sublime Text, [Ahmad Awais](https://twitter.com/MrAhmadAwais/) switched to VSCode, built [Shades of Purple theme](https://marketplace.visualstudio.com/items?itemName=ahmadawais.shades-of-purple), and spent over a 1,000 hours perfecting his setup. He has launched a VSCode Power User Course to help you switch today. You can bring all your custom settings from the previous editor and learn the power user workflows for HTML/CSS, Git/GitHub & Open Source, supercharged Markdown, and everything from JavaScript to PHP, Go, Python, C++, C#, ROR. In this course, you'll also learn to install/setup 50+ Extensions."
+    links:
+    - title: VSCode.pro
+      description: 📺 Huge five hours 65 videos VSCode course.
+      url: https://vscode.pro/
+    - title: Ahmad Awais
+      description: 🙌 Creator of Shades of Purple theme. Core Developer for WP/JS. OSS Dev Advocate.
+      url: https://twitter.com/MrAhmadAwais/

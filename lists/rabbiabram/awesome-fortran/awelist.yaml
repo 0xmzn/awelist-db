@@ -1,0 +1,181 @@
+- title: Functional Libraries
+  links:
+  - title: Functional Fortran
+    description: Functional programming for modern Fortran.
+    url: https://github.com/wavebitscientific/functional-fortran
+- title: Graphics Libraries
+  description: Libraries for graphing, graphics, and GUIs
+  links:
+  - title: DISLIN
+    description: a high-level graphing and user-interface library.
+    url: https://www.mps.mpg.de/dislin/
+  - title: f90gl
+    description: public domain implementation of the official NIST Fortran 90 bindings for OpenGL.
+    url: https://math.nist.gov/f90gl/
+  - title: F03GL
+    description: a Fortran 2003 interface to the OpenGL library, along with the GLU and GLUT toolkits.
+    url: http://www-stone.ch.cam.ac.uk/pub/f03gl/index.xhtml
+  - title: gtk-fortran
+    description: a cross-platform library to build Graphical User Interfaces (GUI) using [GTK+](https://www.gtk.org/). Very useful when combined with the [Glade](https://glade.gnome.org/) RAD tool.
+    url: https://github.com/vmagnin/gtk-fortran/wiki
+  - title: PGPLOT
+    description: cross-platform scientific graphing library.
+    url: https://www.astro.caltech.edu/~tjp/pgplot/
+  - title: VTKFortran
+    description: Pure Fortran (2003+) library to write and read data conforming the VTK standard.
+    url: https://github.com/szaghi/VTKFortran
+- title: Math Libs
+  description: Libraries for calculating and other mathematical operations.
+  links:
+  - title: BLAS
+    description: application programming interface standard for publishing libraries to perform basic linear algebra operations such as vector and matrix multiplication.
+    url: http://www.netlib.org/blas/
+  - title: CERNLIB
+    description: The CERN Program Library is a large collection of general purpose libraries and modules maintained and offered in both source and object code form on the CERN central computers
+    url: http://cernlib.web.cern.ch/cernlib/
+  - title: EISPACK
+    description: a software library for numerical computation of eigenvalues and eigenvectors of matrices, written in FORTRAN
+    url: http://www.netlib.org/eispack/
+  - title: FGSL
+    description: portable, object-based Fortran interface to the [GNU scientific library](https://www.lrz.de/services/software/mathematik/gsl/)
+    url: https://www.lrz.de/services/software/mathematik/gsl/fortran/index.html
+  - title: IMSL
+    description: The IMSL Fortran Numerical Library is the standard for high performance computing commercial mathematics and statistics libraries
+    url: https://www.imsl.com/products/imsl-fortran-libraries
+  - title: Lis
+    description: a Library of Iterative Solvers for Linear Systems
+    url: https://www.ssisc.org/lis/index.en.html
+  - title: NAG Fortran Library
+    description: Produced by experts for use in a variety of applications, the NAG Fortran Library has a global reputation for its excellence and, with hundreds of fully documented and tested routines, is the largest collection of mathematical and statistical algorithms available
+    url: https://www.nag.co.uk/content/nag-library-fortran
+  - title: netCDF
+    description: a set of software libraries and self-describing, machine-independent data formats that support the creation, access, and sharing of array-oriented scientific data.
+    url: https://github.com/Unidata/netcdf-fortran
+  - title: OpenBLAS
+    description: one of the fastest open source BLAS libraries available. Almost as fast as Intel MKL.
+    url: https://github.com/xianyi/OpenBLAS
+- title: JSON Manipulation
+  description: Libraries for JSON data manipulating with Fortran language.
+  links:
+  - title: FSON
+    description: Fortran 95 JSON Parser.
+    url: https://github.com/josephalevin/fson
+  - title: json-fortran
+    description: A Fortran 2008 JSON API.
+    url: https://github.com/jacobwilliams/json-fortran
+- title: XML Manipulation
+  description: Libraries for XML data manipulating with Fortran language.
+  links:
+  - title: fox
+    description: Fortran XML library
+    url: https://github.com/andreww/fox
+  - title: xml-fortran
+    description: an all-Fortran solution for reading and writing XML files.
+    url: https://sourceforge.net/projects/xml-fortran/
+- title: Date and time manipulation
+  description: Libraries for date and time manipulation with Fortran language.
+  links:
+  - title: datetime-fortran
+    description: A Fortran 2003 date and time manipulation library, modeled after Python's datetime library.
+    url: https://github.com/wavebitscientific/datetime-fortran
+- title: Testing
+  description: Libraries for testing codebases and generating test data.
+  links:
+  - title: FRUIT
+    description: FORTRAN Unit Test Framework, written in FORTRAN 95
+    url: https://sourceforge.net/projects/fortranxunit/
+  - title: Ftunit
+    description: Fortran unit testing framework by Arjen Markus
+    url: http://flibs.sourceforge.net/ftnunit.html
+  - title: pFUnit
+    description: Unit testing framework for Fortran with MPI extensions by developers from NASA and NGC TASC. Uses parallel codes and object-oriented design.
+    url: https://sourceforge.net/projects/pfunit/
+  - title: Vegetables
+    description: For a healthier code base, eat your vegetables
+    url: https://gitlab.com/everythingfunctional/vegetables
+- title: Encoding-Decoding
+  description: Libraries for encoding and decoding data with Fortran language.
+  links:
+  - title: BeFoR64
+    description: Base64 encoding/decoding library for FoRtran poor men. A KISS library for base64 encoding/decoding for modern (2003+) Fortran projects.
+    url: https://github.com/szaghi/BeFoR64
+- title: Portability enabling
+  description: Libraries for enabling codes portability.
+  links:
+  - title: PENF
+    description: Pure Fortran (2003+) library for ensuring codes portability.
+    url: https://github.com/szaghi/PENF
+- title: Command-Line parsing
+  description: Libraries for parsing command-line and building user interfaces.
+  links:
+  - title: FLAP
+    description: Fortran command Line Arguments Parser for poor men. A KISS library for building easily nice Command Line Interfaces (CLI) for modern (2003+) Fortran projects.
+    url: https://github.com/szaghi/FLAP
+  - title: options.f90
+    description: Options & input processing for modern Fortran.
+    url: https://github.com/cngilbreth/optionsf90
+- title: Compiling and building
+  description: Libraries for compiling and building Fortran projects.
+  links:
+  - title: FoBiS
+    description: Fortran Building System for poor men. A KISS tool for automatic building modern Fortran projects.
+    url: https://github.com/szaghi/FoBiS
+- title: Preprocessor
+  description: Libraries for conditional-compilation, macros for code simplification, and inclusion of additional source files, templating systems.
+  links:
+  - title: Blockit/PyF95++
+    description: A fairly simple Python framework used to block parse your code (or any text file) into nested blocks. The BlockIt framework has already been used to create a templating capability for the Fortran 95/2003 language along with some language extensions.
+    url: http://blockit.sourceforge.net/
+  - title: PreForM
+    description: Preprocessor for Fortran poor Men.
+    url: https://github.com/szaghi/PreForM
+- title: Formatting
+  description: Tools for formatting and style-checking Fortran source code.
+  links:
+  - title: ffmt
+    description: Fast, configurable Fortran formatter with support for Fypp, Doxygen, and OpenACC/OpenMP directives. Written in Rust, installable via pip.
+    url: https://github.com/sbryngelson/ffmt
+- title: Automatic documentation
+  description: Libraries for building documentation.
+  links:
+  - title: FORD
+    description: An automatic documentation generator for modern Fortran programs.
+    url: https://github.com/cmacmackin/ford
+- title: Computational Fluid Dynamics
+  description: Libraries for CFD computations
+  links:
+  - title: MFC
+    description: Exascale multiphase compressible flow solver with GPU acceleration via OpenACC. 2025 Gordon Bell Prize Finalist.
+    url: https://github.com/MFlowCode/MFC
+  - title: "OFF"
+    description: Open source Finite volume Fluid dynamics code.
+    url: https://github.com/szaghi/OFF/tree/testing
+- title: Docker
+  links:
+  - title: Unoficial Image
+    description: docker image provided by @baekjoon
+    url: https://hub.docker.com/r/baekjoon/onlinejudge-fortran/
+- title: Web
+  links:
+  - title: Fortran Machine
+    description: An MVC web stack written in Fortran 90
+    url: https://github.com/mapmeld/fortran-machine
+- title: Resources
+  description: Various resources, such as books, websites and articles, for improving your Fortran development skills and knowledge.
+  subcategories:
+  - title: Fortran Websites
+    links:
+    - title: The Fortran Company
+      description: A home page of FORTRAN programming language.
+      url: https://www.fortran.com/
+    - title: Fortran Dev
+      description: Fortran development blog.
+      url: https://fortrandev.wordpress.com/
+    - title: Fortran WIKI
+      description: An open venue for discussing all aspects of the Fortran programming language and scientific computing.
+      url: http://fortranwiki.org/fortran/show/HomePage
+  - title: Fortran Videos
+    links:
+    - title: GNU FORTRAN Lesson 1
+      description: Videos about the Fortran programming language.
+      url: https://www.youtube.com/watch?v=qUy8M10uZRU

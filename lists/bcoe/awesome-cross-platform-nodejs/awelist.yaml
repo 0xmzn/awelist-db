@@ -1,0 +1,245 @@
+- title: Resources
+  links:
+  - title: Core Node.js documentation
+    description: Especially the [`os`](https://nodejs.org/api/os.html), [`path`](https://nodejs.org/api/path.html), [`fs`](https://nodejs.org/api/fs.html), [`process`](https://nodejs.org/api/process.html) and [`child_process`](https://nodejs.org/api/child_process.html) modules.
+    url: https://nodejs.org/en/docs/
+  - title: Cross-platform Node.js guide
+    description: How to write cross-platform Node.js code.
+    url: https://github.com/ehmicky/cross-platform-node-guide
+  - title: Microsoft Node.js Guidelines
+    description: Tips, tricks, and resources for working with Node.js on Microsoft platforms.
+    url: https://github.com/Microsoft/nodejs-guidelines
+  - title: Writing Cross-Platform Node.js
+    description: "Great tutorial covering many common issues that arise when writing cross-platform code: path creation, script execution, newline characters."
+    url: http://shapeshed.com/writing-cross-platform-node/
+  - title: Cross-platform terminal characters
+    description: All the characters that work on most terminals and most operating systems.
+    url: https://github.com/ehmicky/cross-platform-terminal-characters
+- title: Applications
+  subcategories:
+  - title: Development environment
+    links:
+    - title: Node.js
+      description: Node.js installer for various platforms.
+      url: https://nodejs.org/en/download/
+    - title: nvm-windows
+      description: Manage multiple installations of Node.js on a Windows computer.
+      url: https://github.com/coreybutler/nvm-windows
+    - title: nvm
+      description: "/ [n](https://github.com/tj/n) - Node version manager for macOS/Linux."
+      url: https://github.com/creationix/nvm
+    - title: npm-windows-upgrade
+      description: Upgrade npm on Windows.
+      url: https://github.com/felixrieseberg/npm-windows-upgrade
+    - title: windows-build-tools
+      description: Install C++ Build Tools for Windows using npm.
+      url: https://github.com/felixrieseberg/windows-build-tools
+  - title: Continuous integration
+    links:
+    - title: AppVeyor
+      description: Focused on Windows. Free tiers are available for OSS projects.
+      url: http://www.appveyor.com/
+    - title: Travis
+      description: Windows/macOS/Linux. Free for OSS projects.
+      url: https://travis-ci.org/
+    - title: Azure Pipelines
+      description: Windows/macOS/Linux. Free for OSS projects with 10 parallel jobs.
+      url: https://azure.microsoft.com/en-us/services/devops/pipelines/
+    - title: GitHub Actions
+      description: Windows/macOS/Linux. GitHub Actions makes it easy to automate all your software workflows.
+      url: https://github.com/features/actions
+    - title: Gitlab CI
+      description: Windows/macOS/Linux. GitLab CI/CD is a tool built into GitLab for software development.
+      url: https://docs.gitlab.com/ee/ci/
+  - title: Virtualization
+    links:
+    - title: ievms
+      description: Automated installer for the free virtual machine images that Microsoft provides for testing on multiple versions of IE. These images can be useful for cross-platform testing various technologies, however make sure you read and understand Microsoft's licensing.
+      url: https://github.com/amichaelparker/ievms
+    - title: VirtualBox
+      description: General purpose software for running x86 virtual machines.
+      url: https://www.virtualbox.org/wiki/Downloads
+    - title: Docker
+      description: Software platform to create, deploy and manage virtualized application containers on a common operating system, with an ecosystem of allied tools.
+      url: https://www.docker.com/
+  - title: Compatibility
+    links:
+    - title: Wine
+      description: Run Windows API calls on Linux, Mac, BSD and Solaris.
+      url: https://www.winehq.org/
+    - title: Cygwin
+      description: Run POSIX on Windows.
+      url: https://www.cygwin.com/
+    - title: WSL
+      description: Run the Linux command line on Windows (ELF binary execution, system calls, filesystem, Bash, core utilities, common applications).
+      url: https://docs.microsoft.com/en-us/windows/wsl/install-win10
+    - title: MinGW
+      description: "`gcc` on Windows."
+      url: http://www.mingw.org/
+    - title: msys
+      description: "/ [Git Bash](https://gitforwindows.org/) - Bash on Windows."
+      url: http://www.mingw.org/wiki/msys
+  - title: Databases
+    links:
+    - title: Redis
+      description: Native port of Redis for Windows.
+      url: https://github.com/tporadowski/redis
+- title: Libraries
+  subcategories:
+  - title: OS identification
+    links:
+    - title: is-windows
+      description: Detect whether the current platform is Windows.
+      url: https://github.com/jonschlinkert/is-windows
+    - title: is-wsl
+      description: Detect whether current platform is WSL (Windows Subsystem for Linux).
+      url: https://github.com/sindresorhus/is-wsl
+    - title: getos
+      description: Retrieve the current OS, including Linux distribution.
+      url: https://github.com/retrohacker/getos
+    - title: os-name
+      description: Get the name of the current operating system.
+      url: https://github.com/sindresorhus/os-name
+    - title: systeminformation
+      description: Hardware/software system information.
+      url: https://github.com/sebhildebrandt/systeminformation
+  - title: Shell
+    links:
+    - title: execa
+      description: Cross-platform implementation of `child_process.{execFile,exec}`.
+      url: https://github.com/sindresorhus/execa
+    - title: gulp-execa
+      description: Cross-platform command execution in Gulp.js.
+      url: https://github.com/ehmicky/gulp-execa
+    - title: cross-spawn
+      description: Cross-platform implementation of `child_process.spawn()`.
+      url: https://github.com/IndigoUnited/node-cross-spawn
+    - title: shelljs
+      description: Cross-platform Unix shell commands.
+      url: https://github.com/shelljs/shelljs
+    - title: node-windows
+      description: Windows support for Node.js scripts (daemons, eventlog, UAC, etc).
+      url: https://github.com/coreybutler/node-windows
+    - title: log-symbols
+      description: Colored symbols for various log levels with Windows fallbacks.
+      url: https://github.com/sindresorhus/log-symbols
+    - title: figures
+      description: Unicode symbols with Windows fallbacks.
+      url: https://github.com/sindresorhus/figures
+    - title: clipboardy
+      description: "/ [clipboard-cli](https://github.com/sindresorhus/clipboard-cli) - Cross-platform copy/paste."
+      url: https://github.com/sindresorhus/clipboardy
+  - title: Environment
+    links:
+    - title: cross-env
+      description: Set environment variables cross-platform.
+      url: https://github.com/kentcdodds/cross-env
+    - title: user-home
+      description: Get the path to the user home directory. Cross-platform.
+      url: https://github.com/sindresorhus/user-home
+    - title: username
+      description: Get the current username.
+      url: https://github.com/sindresorhus/username
+    - title: osenv
+      description: Cross-platform environment variables.
+      url: https://github.com/npm/osenv
+    - title: is-elevated
+      description: Check if the process is running with elevated privileges.
+      url: https://github.com/sindresorhus/is-elevated
+    - title: which
+      description: Cross-platform implementation of Unix's `which`.
+      url: https://github.com/npm/node-which
+  - title: Filesystem
+    links:
+    - title: rimraf
+      description: "/ [del](https://github.com/sindresorhus/del) - Delete files and folders. Cross-platform."
+      url: https://github.com/isaacs/rimraf
+    - title: make-dir
+      description: Cross-platform `mkdir -p`.
+      url: https://github.com/sindresorhus/make-dir
+    - title: readdirp
+      description: Recursive version of `fs.readdir()`.
+      url: https://github.com/paulmillr/readdirp
+    - title: cpy
+      description: Copy files. Cross-platform.
+      url: https://github.com/sindresorhus/cpy
+    - title: chokidar
+      description: Improved cross-platform file watching.
+      url: https://github.com/paulmillr/chokidar
+    - title: graceful-fs
+      description: Improves the `fs` module, especially on Windows.
+      url: https://github.com/isaacs/node-graceful-fs
+    - title: fs-extra
+      description: Combines `graceful-fs` with better JSON file reading and promises.
+      url: https://github.com/jprichardson/node-fs-extra
+    - title: any-path
+      description: Use Windows and POSIX paths interchangeably when fetching values from an object.
+      url: https://github.com/bcoe/any-path
+    - title: dev-null-cli
+      description: Cross-platform `/dev/null`.
+      url: https://github.com/sindresorhus/dev-null-cli
+    - title: global-cache-dir
+      description: Get the global OS-specific cache directory.
+      url: https://github.com/ehmicky/global-cache-dir
+  - title: Signals
+    links:
+    - title: fkill
+      description: Kill processes. Cross-platform.
+      url: https://github.com/sindresorhus/fkill
+    - title: signal-exit
+      description: Cross-platform `exit` handler.
+      url: https://github.com/tapjs/signal-exit
+    - title: human-signals
+      description: Human-friendly process signals.
+      url: https://github.com/ehmicky/human-signals
+  - title: Processes
+    links:
+    - title: ps-list
+      description: Get running processes.
+      url: https://github.com/sindresorhus/ps-list
+    - title: process-exists
+      description: Check if a process exists.
+      url: https://github.com/sindresorhus/process-exists
+  - title: Streams
+    links:
+    - title: noop-stream
+      description: Cross-platform `fs.createReadStream('/dev/null')`.
+      url: https://github.com/sindresorhus/noop-stream
+    - title: random-bytes-readable-stream
+      description: Cross-platform `fs.createReadStream('/dev/urandom')`.
+      url: https://github.com/sindresorhus/random-bytes-readable-stream
+  - title: Desktop UI
+    links:
+    - title: open
+      description: Opens stuff like websites, files, executables. Cross-platform.
+      url: https://github.com/sindresorhus/open
+    - title: node-notifier
+      description: Cross-platform desktop notifications.
+      url: https://github.com/mikaelbr/node-notifier
+  - title: Windows registry
+    links:
+    - title: node-winreg
+      description: Access the Windows registry.
+      url: https://github.com/fresc81/node-winreg
+    - title: rage-edit
+      description: Access/modify the Windows registry.
+      url: https://github.com/MikeKovarik/rage-edit
+    - title: windows-registry-node
+      description: Access/modify the Windows registry and set file associations.
+      url: https://github.com/CatalystCode/windows-registry-node
+- title: Known issues
+  links:
+  - title: cmd.exe unicode woes
+    description: By default, `cmd.exe` does not display Unicode characters on Windows.
+    url: https://github.com/nodejs/node-v0.x-archive/issues/7940
+  - title: spawn issues
+    description: "`child_process.spawn()` behavior is not consistent between Windows and Linux."
+    url: https://github.com/nodejs/node-v0.x-archive/issues/2318
+  - title: exec() behavior between shells
+    description: Depending on the shell being used, e.g., bash vs. dash, `child_process.exec()` has inconsistent exit behavior.
+    url: "https://github.com/isaacs/spawn-wrap#contracts-and-caveats"
+- title: See also
+  links:
+  - title: awesome-desktop-js
+    description: List of tools to build JavaScript applications on the desktop.
+    url: https://github.com/styfle/awesome-desktop-js

@@ -1,0 +1,261 @@
+- title: Articles
+  subcategories:
+  - title: Introductions
+    links:
+    - title: Getting started with dotfiles
+      description: ", [Lars Kappert][5]"
+      url: https://www.webpro.nl/articles/getting-started-with-dotfiles
+    - title: Getting started with dotfiles
+      description: ", [Dries Vints][7]"
+      url: https://driesvints.com/blog/getting-started-with-dotfiles/
+    - title: Managing your dotfiles
+      description: ", [Lars Kappert][5]"
+      url: https://www.webpro.nl/articles/managing-your-dotfiles
+    - title: Dotfiles Are Meant to Be Forked
+      description: ", [Zach Holman][10]"
+      url: https://zachholman.com/2010/08/dotfiles-are-meant-to-be-forked/
+    - title: Dotfile discovery
+      description: ", [Wynn Netherland][12]"
+      url: https://wynnnetherland.com/journal/dotfiles-discovery/
+    - title: I do Dotfiles!
+      description: ", [Jogendra][14]"
+      url: https://jogendra.dev/i-do-dotfiles
+  - title: Tutorials
+    links:
+    - title: "Setting up a new (OS X) development machine: Part 3 - Dotfiles and custom SSH config"
+      description: ""
+      url: https://mattstauffer.com/blog/setting-up-a-new-os-x-development-machine-part-3-dotfiles-rc-files-and-ssh-config/
+    - title: Setting Up a Mac Dev Machine From Zero to Hero With Dotfiles
+      description: ""
+      url: https://code.tutsplus.com/setting-up-a-mac-dev-machine-from-zero-to-hero-with-dotfiles--net-35449t
+    - title: Using Git and GitHub to manage your dotfiles
+      description: ""
+      url: https://blog.smalleycreative.com/using-git-and-github-to-manage-your-dotfiles/
+    - title: conf.d like directories for zsh/bash dotfiles
+      description: ""
+      url: https://chr4.org/posts/2014-09-10-conf-dot-d-like-directories-for-zsh-slash-bash-dotfiles/
+    - title: Managing your dotfiles
+      description: ""
+      url: https://www.anishathalye.com/2014/08/03/managing-your-dotfiles/
+    - title: "The best way to store your dotfiles: A bare Git repository"
+      description: ""
+      url: https://www.atlassian.com/git/tutorials/dotfiles
+    - title: Dotfiles Management
+      description: ""
+      url: https://mitxela.com/projects/dotfiles_management
+  - title: Shell startup
+    links:
+    - title: Shell startup scripts
+      description: ""
+      url: https://blog.flowblok.id.au/2013-02/shell-startup-scripts.html
+    - title: Zsh/Bash startup files loading order
+      description: ""
+      url: https://shreevatsa.wordpress.com/2008/03/30/zshbash-startup-files-loading-order-bashrc-zshrc-etc/
+  - title: Using specific tools
+    links:
+    - title: Using GNU Stow to manage your dotfiles
+      description: ""
+      url: https://brandon.invergo.net/news/2012-05-26-using-gnu-stow-to-manage-your-dotfiles.html
+    - title: Managing Dotfile Symlinks with GNU Stow
+      description: ""
+      url: https://spin.atomicobject.com/manage-dotfiles-gnu-stow/
+    - title: Dotfiles and dev tools provisioned by Ansible
+      description: ""
+      url: https://blog.palcu.net/2014/06/dotfiles-and-dev-tools-provisioned-by.html
+- title: Find dotfiles repos
+  description: There are many great dotfiles repos out there, each containing their own inspiration and gems. One way to go through them is to [search GitHub for "dotfiles"][27].
+  links:
+  - title: Google for "dotfiles"
+    description: ""
+    url: https://www.google.nl/search?q=dotfiles
+  - title: Archlinux collection
+    description: ""
+    url: https://wiki.archlinux.org/title/Dotfiles
+  - title: Tip
+    description: "search for a filename on GitHub, e.g. [path:\\*\\*/.gitconfig][30]."
+    url: https://github.com/search?type=code&q=path%3A**%2F.gitconfig
+- title: Tools
+  links:
+  - title: Ansible
+    description: Radically simple configuration-management, application deployment, task-execution, and multinode orchestration engine.
+    url: https://www.ansible.com
+  - title: chezmoi
+    description: Manage your dotfiles securely across multiple machines.
+    url: https://github.com/twpayne/chezmoi
+  - title: dotbot
+    description: Tool that bootstraps your dotfiles.
+    url: https://github.com/anishathalye/dotbot
+  - title: dotdrop
+    description: Save your dotfiles once, deploy them everywhere.
+    url: https://github.com/deadc0de6/dotdrop
+  - title: dotly
+    description: Modular Zsh-based dotfiles framework for macOS, Linux, and WSL.
+    url: https://github.com/CodelyTV/dotly
+  - title: DotState
+    description: Git-backed dotfile manager with profiles, automatic backups, and an interactive terminal interface.
+    url: https://github.com/serkanyersen/dotstate
+  - title: dotter
+    description: A dotfile manager and templater written in Rust.
+    url: https://github.com/SuperCuber/dotter
+  - title: dots
+    description: Opinionated dotfiles generator that allows quick configuration of different window managers in multiple OSs!
+    url: https://github.com/ulises-jeremias/dotfiles
+  - title: Fisher
+    description: A package manager for Fish.
+    url: https://github.com/jorgebucaran/fisher
+  - title: fresh
+    description: Keep your dotfiles fresh. Fresh is a tool to source shell configuration (aliases, functions, etc) from others into your own configuration files.
+    url: https://freshshell.com
+  - title: GNU Stow
+    description: Symlink farm manager which takes distinct packages of software and/or data located in separate directories on the filesystem, and makes them appear to be installed in the same place.
+    url: https://www.gnu.org/software/stow/
+  - title: home-manager
+    description: Manage a user environment using Nix.
+    url: https://github.com/nix-community/home-manager
+  - title: homeshick
+    description: Git dotfile synchronizer written in Bash.
+    url: https://github.com/andsens/homeshick
+  - title: homesick
+    description: Clone and manage Git-based dotfiles repositories with symlinks.
+    url: https://github.com/technicalpickles/homesick
+  - title: lnk
+    description: Git-native dotfiles management without extra config.
+    url: https://github.com/yarlson/lnk
+  - title: mackup
+    description: Keep your application settings in sync (macOS/Linux).
+    url: https://github.com/lra/mackup
+  - title: OpenBoot
+    description: Mac dev environment manager that captures and restores Homebrew packages, dotfiles, shell configuration, and macOS preferences via interactive TUI.
+    url: https://github.com/openbootdotdev/openboot
+  - title: rcm
+    description: rc file (dotfile) management.
+    url: https://github.com/thoughtbot/rcm
+  - title: rotz
+    description: Fully cross-platform dotfile manager and dev environment bootstrapper written in Rust.
+    url: https://github.com/volllly/rotz
+  - title: themer
+    description: Manage and generate themes across your development tools from within your dotfiles.
+    url: https://github.com/mjswensen/themer
+  - title: toml-bombadil
+    description: Templatize and manage your dotfiles.
+    url: https://github.com/oknozor/toml-bombadil
+  - title: Tuckr
+    description: Cross-platform, Stow-style dotfile manager with groups, hooks, and deployment validation.
+    url: https://github.com/RaphGL/Tuckr
+  - title: xdg-ninja
+    description: A shell script which checks your $HOME for unwanted files and directories.
+    url: https://github.com/b3nj5m1n/xdg-ninja
+  - title: yadm
+    description: Tool for managing a collection of files across multiple computers, using a shared Git repository and some additional features.
+    url: https://github.com/yadm-dev/yadm
+  - title: yolk
+    description: Dotfile manager with inline templating via comments, so files stay valid even un-deployed.
+    url: https://github.com/elkowar/yolk
+  subcategories:
+  - title: macOS
+    links:
+    - title: dockutil
+      description: Command line tool for managing dock items.
+      url: https://github.com/kcrawford/dockutil
+    - title: mas
+      description: Mac App Store command line interface.
+      url: https://github.com/mas-cli/mas
+- title: Miscellaneous
+  links:
+  - title: dotfiles.github.io
+    description: Your unofficial guide to dotfiles on GitHub.
+    url: https://dotfiles.github.io/
+  - title: Filesystem Hierarchy Standard
+    description: Directory structure and directory contents in Linux distributions.
+    url: https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard
+  - title: XDG Base Directory Specification
+    description: "[Summary][82]"
+    url: https://specifications.freedesktop.org/basedir/basedir-spec-latest.html
+  - title: A lesson in shortcuts
+    description: How the idea of "hidden" or "dot" files was born, by Rob Pike (originally posted on Google+).
+    url: https://web.archive.org/web/20180827160401/https://plus.google.com/+RobPikeTheHuman/posts/R58WgWwN9jp
+- title: Related Lists
+  links:
+  - title: Awesome Dev Env
+    description: Curated list of awesome tools, resources and workflow tips making an awesome development environment.
+    url: https://github.com/jondot/awesome-devenv
+  - title: Awesome Fish
+    description: Curated list of packages, prompts, and resources for the fish shell.
+    url: https://github.com/jorgebucaran/awsm.fish
+  - title: Awesome Shell
+    description: Curated list of awesome command-line frameworks, toolkits, guides and gizmos.
+    url: https://github.com/alebcay/awesome-shell
+  - title: Awesome Sysadmin
+    description: A curated list of amazingly awesome open source sysadmin resources.
+    url: https://github.com/awesome-foss/awesome-sysadmin
+  - title: Awesome Zsh Plugins
+    description: List of Zsh plugins suitable for use with oh-my-zsh, antigen & Prezto.
+    url: https://github.com/unixorn/awesome-zsh-plugins
+  - title: Terminals Are Sexy
+    description: A curated list of Terminal frameworks, plugins & resources for CLI lovers.
+    url: https://github.com/k4m4/terminals-are-sexy
+- title: Archive/abandoned projects
+  links:
+  - title: antigen
+    description: ""
+    url: https://antigen.sharats.me
+  - title: bashdot
+    description: ""
+    url: https://github.com/bashdot/bashdot
+  - title: Bashstrap
+    description: ""
+    url: https://github.com/barryclark/bashstrap
+  - title: battleschool
+    description: ""
+    url: https://github.com/spencergibb/battleschool
+  - title: Bork
+    description: ""
+    url: https://github.com/mattly/bork
+  - title: Cider
+    description: ""
+    url: https://github.com/msanders/cider
+  - title: dev-setup
+    description: ""
+    url: https://github.com/donnemartin/dev-setup
+  - title: dotbare
+    description: ""
+    url: https://github.com/kazhala/dotbare
+  - title: dotfiles
+    description: ""
+    url: https://github.com/jbernard/dotfiles
+  - title: dotstow
+    description: ""
+    url: https://github.com/clayrisser/dotstow
+  - title: Eduardo's dotfiles
+    description: ""
+    url: https://github.com/eduardolundgren/dotfiles
+  - title: ellipsis
+    description: ""
+    url: https://github.com/ellipsis/ellipsis
+  - title: emplace
+    description: ""
+    url: https://web.archive.org/web/20260430004416/https://github.com/tversteeg/emplace
+  - title: kody
+    description: ""
+    url: https://github.com/jh3y/kody
+  - title: macOS Defaults
+    description: ""
+    url: https://github.com/kevinSuttle/macOS-Defaults
+  - title: osxc
+    description: ""
+    url: https://osxc.github.io
+  - title: Pearl
+    description: ""
+    url: https://github.com/pearl-core/pearl
+  - title: rkalis's dotfiles
+    description: ""
+    url: https://github.com/rkalis/dotfiles
+  - title: vcsh
+    description: ([article][109], [article][110])
+    url: https://github.com/RichiH/vcsh
+  - title: YADR
+    description: ""
+    url: https://github.com/skwp/dotfiles
+  - title: Zero.sh
+    description: ""
+    url: https://github.com/zero-sh/zero.sh

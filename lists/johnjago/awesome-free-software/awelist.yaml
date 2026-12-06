@@ -1,0 +1,556 @@
+- title: Software
+  subcategories:
+  - title: Audio
+    links:
+    - title: Audacity
+      description: Sound recording and post-processing. ([GNU GPLv2+](http://www.audacityteam.org/about/license/))
+      url: http://www.audacityteam.org/
+    - title: Ardour
+      description: Digital Audio Workstation (DAW). ([GNU GPLv2](https://ardour.org/copying.html))
+      url: https://ardour.org/
+    - title: Libre.fm
+      description: Stream, download, remix, and share music for free. ([GNU AGPLv3](https://git.gnu.io/gnu/gnu-fm/blob/master/COPYING))
+      url: https://libre.fm/
+    - title: LMMS
+      description: Complete digital audio workstation. ([GNU GPLv2+](https://github.com/LMMS/lmms/blob/master/LICENSE.txt))
+      url: https://lmms.io/
+    - title: mStream
+      description: Suite of software for syncing and streaming music across multiple devices. ([GNU GPLv3](https://github.com/IrosTheBeggar/mStream/blob/master/LICENSE))
+      url: http://mstream.io/
+    - title: Nuclear Music Player
+      description: Streaming music player that finds music from free sources automatically. ([GNU AGPLv3](https://github.com/nukeop/nuclear/blob/master/LICENSE))
+      url: https://nuclear.js.org/
+  - title: Command Line Tools
+    links:
+    - title: asciinema
+      description: Terminal session recorder. ([GNU GPLv3](https://github.com/asciinema/asciinema/blob/develop/LICENSE))
+      url: https://asciinema.org/
+    - title: Clipboard
+      description: Cut, copy, and paste anything, anywhere, all from the command line. ([GNU GPLv3](https://github.com/Slackadays/Clipboard/blob/main/LICENSE))
+      url: https://github.com/Slackadays/Clipboard
+    - title: Cygwin
+      description: Unix-like environment for Windows, providing access to a number of tools commonly found on Linux systems. ([GNU GPLv3](https://cygwin.com/COPYING))
+      url: http://cygwin.com/
+    - title: Logdissect
+      description: CLI utility and Python API for analyzing log files and other data. ([MIT](https://github.com/dogoncouch/logdissect/blob/master/LICENSE))
+      url: https://github.com/dogoncouch/logdissect/
+    - title: PuTTY
+      description: Remote terminal emulator that connects over SSH, Telnet, SCP, and rlogin protocols as well as raw socket connections. ([MIT](http://www.chiark.greenend.org.uk/~sgtatham/putty/licence.html))
+      url: http://www.chiark.greenend.org.uk/~sgtatham/putty/
+    - title: ranger
+      description: Minimal, lightweight, and aesthetically pleasing file explorer for GNU/Linux. It runs in the terminal window, so it fits in well with window managers such as i3. vi key bindings allow for quick operations to be performed, including rename and delete. ([GNU GPLv3](https://github.com/ranger/ranger/blob/master/README.md))
+      url: https://ranger.github.io/
+    - title: GNU stow
+      description: GNU Stow is a symlink farm manager which takes distinct packages of software and/or data located in separate directories on the filesystem, and makes them appear to be installed in the same place. ([GNU GPLv3](https://github.com/ranger/ranger/blob/master/README.md))
+      url: https://www.gnu.org/software/stow/
+    - title: SimpleLocalize
+      description: Open source tool for managing i18n keys in software projects.
+      url: https://github.com/simplelocalize/simplelocalize-cli
+    - title: Localizely
+      description: Open source tool that helps you sync localization files between your source code and the Localizely platform. ([MIT](https://github.com/localizely/localizely-cli/blob/main/LICENSE))
+      url: https://github.com/localizely/localizely-cli
+    - title: Kit CLI
+      description: Open source MLOps tool that allows you to create, manage, run, and deploy ModelKits using Kitfiles. From packaging new models to deploying existing ones, Kit CLI lets you streamline workflows effortlessly. ([Apache License 2.0](https://github.com/jozu-ai/kitops/blob/main/LICENSE))
+      url: https://github.com/jozu-ai/kitops?tab=readme-ov-file
+  - title: Communication
+    links:
+    - title: Conversations
+      description: XMPP/Jabber client for Android. ([GNU GPLv3](https://github.com/siacs/Conversations/blob/master/LICENSE))
+      url: https://conversations.im/
+    - title: Gajim
+      description: XMPP/Jabber client for desktop. ([GNU GPLv3](https://dev.gajim.org/gajim/gajim/blob/master/COPYING))
+      url: https://gajim.org/
+    - title: Jitsi Meet
+      description: Secure video conferencing and desktop sharing using WebRTC. ([Apache License 2.0](https://github.com/jitsi/jitsi-meet/blob/master/LICENSE))
+      url: https://jitsi.org/jitsi-meet/
+    - title: Mail-in-a-Box
+      description: Easy-to-deploy mail server package for cloud computers. ([CC0](https://github.com/mail-in-a-box/mailinabox/blob/master/LICENSE))
+      url: https://mailinabox.email/
+    - title: Matrix
+      description: Open standard for decentralised, persistent, and interoperable communications. ([Apache License 2.0](https://github.com/matrix-org/synapse/blob/master/LICENSE))
+      url: https://matrix.org/
+    - title: Mattermost
+      description: Open source, private cloud alternative to Slack. ([Licensing](https://www.mattermost.org/licensing/))
+      url: https://mattermost.com/
+    - title: ProtonMail
+      description: Secure web-based email service. ([MIT](https://github.com/ProtonMail/WebClient/blob/public/license.md))
+      url: https://protonmail.com/
+    - title: Ring
+      description: Telephone, teleconferencing, and media sharing through a distributed service. ([GNU GPLv3](https://ring.cx/en/about/practical))
+      url: https://ring.cx/
+    - title: Signal
+      description: Private messaging and calling for desktop, Android, and iOS. ([GNU GPLv3](https://github.com/WhisperSystems/Signal-Android/blob/master/LICENSE))
+      url: https://signal.org/
+    - title: Tox
+      description: Encrypted and distributed messaging platform with voice, video, and screen sharing. ([GNU GPLv3](https://github.com/TokTok/c-toxcore/blob/master/COPYING))
+      url: https://tox.chat/
+    - title: Tutanota
+      description: Encrypted email at no cost with support for business accounts. ([GNU GPLv3](https://github.com/tutao/tutanota/blob/master/LICENSE.txt))
+      url: https://tutanota.com/
+  - title: File Management
+    links:
+    - title: 7-Zip
+      description: File archiver for creating and opening compressed files. ([GNU LGPLv2.1+](http://www.7-zip.org/faq.html))
+      url: http://7-zip.org/
+    - title: Filestash
+      description: A Dropbox-like web client where users can bring their own backend (FTP, SFTP, Webdav, S3, Minio, ...). ([GNU AGPLv3](https://github.com/mickael-kerjean/filestash/blob/master/LICENSE))
+      url: http://www.filestash.app
+    - title: FileZilla
+      description: Universal FTP solution. ([GNU GPLv2+](https://filezilla-project.org/license.php))
+      url: https://filezilla-project.org/
+    - title: Mikochi
+      description: A web interface for browsing remote folders, managing files (uploading, deleting, renaming, downloading), and streaming directly to VLC/mpv. ([MIT](https://github.com/zer0tonin/Mikochi/blob/main/LICENSE))
+      url: https://github.com/zer0tonin/Mikochi
+    - title: WinSCP
+      description: SFTP and FTP client for Windows ([GNU GPLv3](https://github.com/winscp/winscp/blob/master/license.txt))
+      url: https://github.com/winscp/winscp
+  - title: File Sharing
+    links:
+    - title: qBittorrent
+      description: Easy to use BitTorrent client. ([GNU GPLv2+](https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/COPYING))
+      url: https://www.qbittorrent.org/
+    - title: Sharry
+      description: Convinient file sharing web application that allows you to upload files and get a url back that can then be shared. ([GNU GPLv3+](https://github.com/eikek/sharry/blob/master/LICENSE.txt))
+      url: https://eikek.github.io/sharry/
+  - title: Graphics
+    links:
+    - title: Blender
+      description: 3D creation suite for modeling, simulation, and animation. ([GNU GPLv2+](https://www.blender.org/about/license/))
+      url: https://www.blender.org/
+    - title: ExifCleaner
+      description: GUI app to remove exif metadata from images and videos with simple drag and drop. ([MIT](https://github.com/szTheory/exifcleaner/blob/master/LICENSE))
+      url: https://exifcleaner.com/
+    - title: GIMP
+      description: Image manipulation software. ([GNU GPLv3](https://www.gimp.org/about/COPYING))
+      url: http://www.gimp.org/
+    - title: Inkscape
+      description: Professional vector graphics editor for all platforms. ([GNU GPL](https://bazaar.launchpad.net/~inkscape.dev/inkscape/trunk/view/head:/COPYING))
+      url: https://inkscape.org
+    - title: Krita
+      description: Painting program made by artists. ([GNU GPLv3](https://phabricator.kde.org/source/krita/browse/master/COPYING))
+      url: https://krita.org
+    - title: Pinta
+      description: "Gtk# clone of Paint.NET. ([MIT](https://github.com/PintaProject/Pinta/blob/master/license-mit.txt))"
+      url: https://pinta-project.com/
+    - title: Piskel
+      description: Online sprite editor. ([Apache License 2.0](https://github.com/juliandescottes/piskel/blob/master/LICENSE))
+      url: http://www.piskelapp.com/
+  - title: IDEs
+    links:
+    - title: Eclipse
+      description: Extensible IDE that supports the latest Java versions as well as other languages. ([EPL](http://www.eclipse.org/legal/epl-v10.html))
+      url: https://www.eclipse.org/eclipseide/
+    - title: IntelliJ IDEA Community Edition
+      description: Java/Android IDE with the goal of maximizing developer productivity. ([Apache License 2.0](https://github.com/JetBrains/intellij-community/blob/master/LICENSE.txt))
+      url: https://github.com/JetBrains/intellij-community
+  - title: Office
+    links:
+    - title: LibreOffice
+      description: Office suite with word processor, spreadsheet, and presentation programs. ([MPLv2](https://www.libreoffice.org/about-us/licenses/))
+      url: https://www.libreoffice.org/
+    - title: Open Office
+      description: Provides a full featured office productivity suite based on open standards. ([Apache License 2.0](https://github.com/apache/openoffice/blob/trunk/LICENSE))
+      url: https://github.com/apache/openoffice
+    - title: Zathura
+      description: Highly customizable and functional document viewer. It provides a minimalistic and space saving interface as well as an easy usage that mainly focuses on keyboard interaction. ([zlib License](https://git.pwmt.org/pwmt/zathura/raw/master/LICENSE))
+      url: https://git.pwmt.org/pwmt/zathura
+  - title: Operating Systems
+    links:
+    - title: Debian
+      description: One of the earliest UNIX-like operating systems with a commitment to keeping nonfree software out of its system. ([DFSG](https://en.wikipedia.org/wiki/Debian_Free_Software_Guidelines))
+      url: https://www.debian.org/
+    - title: Devuan
+      description: Fork of Debian without systemd. ([Licenses](https://devuan.org/os/source-code))
+      url: https://devuan.org/
+    - title: PureOS
+      description: FSF endorsed derivative of Debian. (Multiple licenses)
+      url: https://pureos.net/
+    - title: LineageOS
+      description: Android distribution for phones and tablets and successor of CyanogenMod. (Multiple licenses)
+      url: https://lineageos.org/
+    - title: Arch
+      description: Lightweight and flexible Linux distribution that tries to keep it simple. ([GNU GPLv2](https://www.archlinux.org/packages/core/any/licenses/))
+      url: https://www.archlinux.org/
+  - title: Other
+    links:
+    - title: Disroot
+      description: Hosted versions of many of the services on this list. (Multiple licenses)
+      url: https://disroot.org/
+    - title: OpenMapTiles
+      description: Set of open-source tools for self-hosting of OpenStreetMap maps in more than 50 languages. It provides both raster as well as vector tiles, WMS and WMTS services for GIS programs, support for JavaScript viewers and mobile SDK. ([BSD](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md))
+      url: https://openmaptiles.org/
+    - title: ZeroNet
+      description: Decentralized websites using Bitcoin cryptography and the BitTorrent network. ([GNU GPLv2](https://raw.githubusercontent.com/HelloZeroNet/ZeroNet/master/LICENSE))
+      url: https://zeronet.io/
+    - title: Simple Mobile Tools
+      description: Android apps with customizable widgets, without annoying ads and unnecessary permissions.
+      url: https://simplemobiletools.github.io/
+    - title: IP2Trace
+      description: A traceroute tools that displaying geolocation information using IP2Location database. ([MIT](https://github.com/ip2location/ip2location-traceroute/blob/master/LICENSE))
+      url: https://github.com/ip2location/ip2location-traceroute
+  - title: Payments
+    links:
+    - title: Electrum
+      description: Lightweight Bitcoin client that provides wallet recovery, decentralized servers, and offline storage. ([MIT](https://github.com/spesmilo/electrum/blob/master/LICENCE))
+      url: https://electrum.org
+    - title: GNU Taler
+      description: Cash-like system for online payments. ([GNU GPL](https://taler.net/en/developers.html))
+      url: https://taler.net
+  - title: Scientific Work
+    links:
+    - title: DocEar
+      description: Literature management using mind mapping technology. ([GNU GPLv2+](https://github.com/Docear/Desktop/blob/master/docear_framework/license.txt))
+      url: http://www.docear.org/
+    - title: JabRef
+      description: Manages references and attached PDFs using BibTeX/BibLaTeX. Includes support for LibreOffice. ([MIT](https://github.com/JabRef/jabref/blob/master/LICENSE.md))
+      url: https://www.jabref.org
+  - title: Screencasting
+    links:
+    - title: OBS Studio
+      description: Screen recorder and video streaming application for all platforms. ([GNU GPLv2](https://github.com/jp9000/obs-studio/blob/master/COPYING))
+      url: https://obsproject.com/
+    - title: ShareX
+      description: Screen capture, file sharing and productivity tool. ([GNU GPLv3](https://github.com/ShareX/ShareX/blob/master/LICENSE.txt))
+      url: https://getsharex.com/
+    - title: SimpleScreenRecorder
+      description: "Highly customisable GUI screencasting program. ([GNU GPLv3](http://www.maartenbaert.be/simplescreenrecorder/#license))"
+      url: http://www.maartenbaert.be/simplescreenrecorder/
+  - title: Text Editors
+    links:
+    - title: Atom
+      description: Hackable text and source code editor. (Archived) ([MIT](https://raw.githubusercontent.com/atom/atom/master/LICENSE.md))
+      url: https://atom.io/
+    - title: Pulsar
+      description: A Community-led Hyper-Hackable Text Editor. Forked from Atom. ([MIT](https://raw.githubusercontent.com/pulsar-edit/pulsar/master/LICENSE.md))
+      url: https://pulsar-edit.dev/
+    - title: Emacs
+      description: An extensible, customizable, free/libre text editor — and more. ([GNU GPL](http://www.free-soft.org/gpl_history/emacs_gpl.html))
+      url: https://www.gnu.org/software/emacs/
+    - title: GNU nano
+      description: Simple text editor for the command line. ([GNU GPL](https://www.nano-editor.org/dist/v2.7/README))
+      url: https://www.nano-editor.org/
+    - title: vim
+      description: "Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient. ([GNU GPL compatible](https://vimhelp.org/uganda.txt.html#license))"
+      url: https://www.vim.org/
+    - title: VS Code
+      description: A source-code editor made by Microsoft ([MIT](https://github.com/microsoft/vscode/blob/main/LICENSE.txt))
+      url: https://github.com/microsoft/vscode
+    - title: Notepad++
+      description: Extensible text and source code editor. ([GNU GPLv2+](https://raw.githubusercontent.com/notepad-plus-plus/notepad-plus-plus/master/LICENSE))
+      url: https://notepad-plus-plus.org/
+  - title: Utilities
+    links:
+    - title: Grayscale Mode
+      description: An open source macOS app that lets you quickly toggle grayscale filter right from your menu bar or using a keyboard shortcut (⌥⌘G). ([MIT](https://github.com/rkbhochalya/grayscale-mode/blob/master/LICENSE))
+      url: https://github.com/rkbhochalya/grayscale-mode
+    - title: Markdownify
+      description: A minimal Markdown editor. ([MIT](https://github.com/amitmerchant1990/electron-markdownify/blob/master/LICENSE.md))
+      url: https://markdownify.js.org
+    - title: Sandman
+      description: Lets you know when to turn off the computer and sleep based on calculated sleep cycles. ([MIT](https://github.com/alexanderepstein/Sandman/blob/master/License.md))
+      url: https://alexanderepstein.github.io/Sandman/
+    - title: Search Deflector
+      description: A small program that redirects searches made from the Windows Start Menu or Cortana to whatever browser and search engine you prefer. ([MIT](https://github.com/spikespaz/search-deflector/blob/master/LICENSE))
+      url: https://spikespaz.com/search-deflector
+    - title: Wireshark
+      description: Packet analyzer for network troubleshooting and analysis. ([GNU GPLv2](https://code.wireshark.org/review/gitweb?p=wireshark.git;a=blob_plain;f=COPYING;hb=HEAD))
+      url: https://www.wireshark.org/
+    - title: Espanso
+      description: A cross-playform text expander ([GNU GPLv3](https://github.com/federico-terzi/espanso/blob/master/LICENSE))
+      url: https://github.com/federico-terzi/espanso
+    - title: Freeter
+      description: Freeter allows to gather everything you need for work in one place, organized by projects and workflows, and have a quick access to them. For Win, Linux, Mac OS. ([GNU GPLv3](https://github.com/FreeterApp/Freeter/blob/master/COPYING))
+      url: https://freeter.io/
+  - title: Video
+    links:
+    - title: NewPipe
+      description: Lightweight YouTube frontend for Android. ([GNU GPLv3](https://github.com/TeamNewPipe/NewPipe/blob/master/LICENSE))
+      url: https://newpipe.schabi.org/
+    - title: Kodi
+      description: Home Theater software and entertainment hub. ([GNU GPLv2](https://github.com/xbmc/xbmc/blob/master/README.md))
+      url: https://kodi.tv/
+    - title: VLC
+      description: Multimedia player that supports a variety of audio and video formats. ([GNU GPLv3](http://www.videolan.org/videolan/))
+      url: http://www.videolan.org/vlc/
+    - title: youtube-dl
+      description: Feature-rich command line program to download videos from YouTube and other video sites. ([Unlicense](https://github.com/rg3/youtube-dl/blob/master/LICENSE))
+      url: https://rg3.github.io/youtube-dl/
+    - title: MPV
+      description: Customizable multimedia player with scripting support. ([GNU GPLv2](https://github.com/mpv-player/mpv/blob/master/LICENSE.GPL/))
+      url: https://mpv.io/
+  - title: Virtualization
+    links:
+    - title: QEMU
+      description: QEMU is a generic and open source machine emulator and virtualizer. ([GNU GPLv2](http://wiki.qemu-project.org/License))
+      url: http://www.qemu-project.org/
+    - title: VirtualBox
+      description: Feature rich virtualization tools with support for many operating systems. ([GNU GPLv2](https://www.virtualbox.org/wiki/GPL))
+      url: https://www.virtualbox.org/
+  - title: Web Applications
+    links:
+    - title: Cloverleaf
+      description: An open source app to replace your password manager without storing your passwords anywhere. ([MIT](https://github.com/cloverleaf/web/blob/master/LICENSE))
+      url: https://cloverleaf.app
+    - title: Dnote
+      description: A simple command line notebook with multi-device sync and web interface. ([GNU AGPLv3](https://github.com/dnote/dnote/blob/master/licenses/AGPLv3.txt))
+      url: https://www.getdnote.com/
+    - title: DocuSeal
+      description: A platform to fill and sign digital documents. ([GNU AGPLv3](https://github.com/docusealco/docuseal/blob/master/LICENSE))
+      url: https://www.docuseal.co/
+    - title: Etherpad
+      description: Collaborative document editing in real-time. ([Apache License 2.0](https://github.com/ether/etherpad-lite/blob/develop/LICENSE))
+      url: http://etherpad.org/
+    - title: Ghost
+      description: Hackable platform for building and running online publications. ([MIT](https://github.com/TryGhost/Ghost/blob/master/LICENSE))
+      url: https://ghost.org/
+    - title: GitLab
+      description: Git repository manager for the entire code lifecycle. ([MIT](https://gitlab.com/gitlab-org/gitlab-ce/raw/master/LICENSE))
+      url: https://about.gitlab.com/installation/
+    - title: GNU social
+      description: Microblogging server written in PHP. ([GNU GPLv3](https://git.gnu.io/gnu/gnu-social/blob/master/COPYING))
+      url: https://gnu.io/social/
+    - title: Gogs
+      description: Lightweight, cross-platform, self-hosted Git service. ([MIT](https://github.com/gogits/gogs/blob/master/LICENSE))
+      url: https://gogs.io/
+    - title: Healthchecks
+      description: Cron job monitoring service. ([BSD 3-clause](https://github.com/healthchecks/healthchecks/blob/master/LICENSE))
+      url: https://healthchecks.io/
+    - title: Inventaire
+      description: Share books with friends and communities. ([GNU AGPLv3](https://github.com/inventaire/inventaire/blob/master/LICENSE.md))
+      url: https://inventaire.io/welcome
+    - title: Lobsters
+      description: Link aggregation and discussion with downvote explanations. ([BSD 3-clause](https://github.com/lobsters/lobsters/blob/master/LICENSE))
+      url: https://lobste.rs/
+    - title: Mastodon
+      description: Decentralized social network server. ([GNU AGPLv3](https://github.com/tootsuite/mastodon/blob/master/LICENSE))
+      url: https://joinmastodon.org/
+    - title: MediaGoblin
+      description: Publishing platform for all types of media. ([GNU AGPLv3](http://mediagoblin.org/))
+      url: http://mediagoblin.org/
+    - title: MediaWiki
+      description: Wiki software that can organize and serve large amounts of frequently accessed data. ([GNU GPLv2+](https://www.mediawiki.org/wiki/Copyright))
+      url: https://www.mediawiki.org
+    - title: MetaGer
+      description: Private search engine created by a non-profit that uses green electricity for its servers. ([GNU AGPLv3](https://gitlab.metager3.de/open-source/MetaGer/blob/development/LICENSE))
+      url: https://metager.de/en
+    - title: Neocities
+      description: GeoCities for the modern world. ([BSD 2-clause](https://github.com/neocities/neocities/blob/master/LICENSE.txt))
+      url: https://neocities.org/
+    - title: NotABug.org
+      description: Collaboration platform for freely licensed projects. ([MIT](https://notabug.org/hp/gogs/src/master/LICENSE))
+      url: https://notabug.org/
+    - title: OpenStreetMap
+      description: Map of the world created by users and released under an open license. ([GNU GPLv2](https://git.openstreetmap.org/rails.git/blob/HEAD:/LICENSE))
+      url: https://www.openstreetmap.org
+    - title: PeerTube
+      description: Decentralized video streaming service. ([GNU AGPLv3](https://framagit.org/chocobozzz/PeerTube/blob/develop/LICENSE))
+      url: https://framagit.org/chocobozzz/PeerTube
+    - title: Phabricator
+      description: Code management platform (similar to GitLab) built with PHP. ([Apache License 2.0](https://github.com/phacility/phabricator/blob/master/LICENSE))
+      url: https://phacility.com/phabricator/
+    - title: Tolgee
+      description: Developer & translator friendly web-based localization platform. ([Apache License 2.0](https://github.com/tolgee/tolgee-platform/blob/main/LICENSE))
+      url: https://tolgee.io
+    - title: Wallabag
+      description: Save and classify articles. Read them later. Freely. ([MIT](https://github.com/wallabag/wallabag/blob/master/COPYING.md))
+      url: https://wallabag.org/en
+    - title: Weblate
+      description: Translation management system with version control integration. ([GNU GPLv3](https://github.com/WeblateOrg/weblate/blob/master/COPYING))
+      url: https://weblate.org
+    - title: WordPress
+      description: Blog publishing platform and content management system. ([GNU GPLv2+](https://wordpress.org/about/gpl/))
+      url: https://wordpress.org/
+  - title: Web Servers
+    links:
+    - title: Apache HTTP Server
+      description: Secure, efficient, and extensible web server. ([Apache License 2.0](http://www.apache.org/licenses/))
+      url: https://httpd.apache.org/
+    - title: lighttpd
+      description: Optimized for speed-critical environments while remaining standards-compliant, secure and flexible. ([Revised BSD license](http://www.lighttpd.net/assets/COPYING))
+      url: http://www.lighttpd.net/
+    - title: nginx
+      description: HTTP and reverse proxy server, a mail proxy server, and a generic TCP/UDP proxy server. ([2-clause BSD-like license](https://nginx.org/LICENSE))
+      url: https://nginx.org/
+- title: Hardware
+  subcategories:
+  - title: Companies
+    links:
+    - title: Aleph Objects
+      description: Respects Your Freedom (RYF) certified 3D printer built with libre hardware and software.
+      url: https://www.alephobjects.com/
+    - title: Libiquity
+      description: Designs and develops embedded software and firmware systems.
+      url: http://www.libiquity.com/
+    - title: Purism
+      description: Privacy, security, and freedom focused computers and software.
+      url: https://puri.sm/
+    - title: Raptor Computing Systems
+      description: Desktops, motherboards, and other parts utilizing the IBM POWER9 processor and OpenBMC firmware.
+      url: https://raptorcs.com/
+    - title: Technoethical
+      description: Laptops, adapters, and mobile devices compatible with free operating systems.
+      url: https://tehnoetic.com/
+    - title: ThinkPenguin
+      description: Modern laptops, desktops, and printers that contain no proprietary software.
+      url: https://www.thinkpenguin.com/
+    - title: Vikings
+      description: Hosting company powered by Libreboot firmware, libre software, and green energy that also sells hardware.
+      url: https://vikings.net/
+  - title: Hardware Resources
+    links:
+    - title: disaster.radio
+      description: Off-grid, solar-powered, long-range mesh network built on free software and affordable, open hardware.
+      url: https://disaster.radio/
+    - title: h-node
+      description: Database of hardware that works with a fully free operating system.
+      url: https://h-node.org/
+    - title: Linux Preloaded
+      description: Hand-picked list of vendors from many regions that sell computers preinstalled with free software.
+      url: https://linuxpreloaded.com/
+    - title: Respects Your Freedom Hardware Certification
+      description: Requirements to qualify for the Free Software Foundation's RYF certification.
+      url: https://www.fsf.org/resources/hw/endorsement/criteria
+- title: Resources
+  subcategories:
+  - title: Articles
+    links:
+    - title: Free Software
+      description: Wikipedia entry on the topic of free software.
+      url: https://en.wikipedia.org/wiki/Free_software
+    - title: "'Libre' Software: Turning Fads into Institutions?"
+      description: Academic article presenting an economic analysis of libre software and its sustainability.
+      url: https://www.sciencedirect.com/science/article/pii/S0048733302000033
+    - title: Software Freedom
+      description: Short, simple explanation of why free software is important from Devuan.
+      url: https://devuan.org/os/free-software
+  - title: Blogs
+    links:
+    - title: BrainBlasted's Privacy and Free Software Blog
+      description: Practical look at issues involving free software and privacy.
+      url: https://brainblasted.gitlab.io/
+  - title: Businesses
+    links:
+    - title: Bytemark
+      description: Transparent UK hosting company that offers a 50% discount for anyone publishing free software.
+      url: https://www.bytemark.co.uk/company/manifesto/
+  - title: Discovery
+    links:
+    - title: Free Software Directory
+      description: Over 15,000 free software packages.
+      url: https://directory.fsf.org/wiki/Main_Page
+    - title: Free GNU/Linux Distributions
+      description: Entirely free distributions.
+      url: https://www.gnu.org/distros/free-distros.html
+    - title: freepost
+      description: Everything related to free culture.
+      url: https://freepo.st/
+  - title: Events
+    links:
+    - title: LibrePlanet
+      description: Annual conference on free software.
+      url: https://libreplanet.org/
+    - title: Software Freedom Day
+      description: Annual worldwide celebration of free software with the aim of increasing awareness of free software and its virtues.
+      url: https://en.wikipedia.org/wiki/Software_Freedom_Day
+  - title: Licensing
+    links:
+    - title: FOSSology
+      description: License compliance toolkit for software projects.
+      url: https://www.fossology.org/
+    - title: gplenforced.org
+      description: Community-oriented GPL enforcement.
+      url: https://gplenforced.org/
+  - title: Organizations
+    links:
+    - title: April
+      description: Promouvoir et défendre le logiciel libre.
+      url: https://www.april.org/
+    - title: Digital Freedom Foundation
+      description: Promotes access to knowledge via technology.
+      url: https://en.wikipedia.org/wiki/Digital_Freedom_Foundation
+    - title: Framasoft
+      description: Network dedicated to globally promoting free software, innovative projects, and a world of sharing and cooperation.
+      url: https://framasoft.org/
+    - title: Free Software Foundation
+      description: Nonprofit with a worldwide mission to promote computer user freedom.
+      url: https://www.fsf.org/
+    - title: Free Software Movement Karnataka
+      description: Group in Bengaluru, India that spreads awareness about free software.
+      url: https://fsmk.org/
+    - title: Free Software Movement of India
+      description: Coalition of free software organizations in India.
+      url: http://fsmi.in/
+    - title: FSF India
+      description: Indian sister site for the FSF.
+      url: http://gnu.org.in/
+    - title: FSFE
+      description: European sister site for the FSF.
+      url: https://fsfe.org/
+    - title: FSFLA
+      description: Latin American sister site for the FSF.
+      url: http://www.fsfla.org/ikiwiki/
+    - title: GNU
+      description: Home of the GNU/Linux operating system.
+      url: https://www.gnu.org/
+    - title: Open Source Hardware Association
+      description: Promotes hardware that respects user freedom.
+      url: https://www.oshwa.org/
+    - title: Outreachy
+      description: Helps people from underrepresented backgrounds find internships with FOSS software companies.
+      url: https://www.outreachy.org/
+    - title: Peers
+      description: Community that helps support and grow free projects.
+      url: https://peers.community/
+    - title: Software Freedom Conservancy
+      description: Charity that helps promote, improve, develop, and defend free, libre, and open source software projects.
+      url: https://sfconservancy.org/
+    - title: Software Freedom Law Center
+      description: Provider of no-cost legal services to free, libre, and open source software creators.
+      url: https://www.softwarefreedom.org/
+    - title: Snowdrift.coop
+      description: Crowdmatching for public goods.
+      url: https://snowdrift.coop/
+    - title: TuxFamily
+      description: No cost hosting and other services for libre projects.
+      url: https://www.tuxfamily.org/
+  - title: Other Lists
+    links:
+    - title: Awesome Humane Tech
+      description: List of projects focusing on ethics, transparency, and privacy.
+      url: https://github.com/engagingspaces/awesome-humane-tech
+    - title: Awesome Self-Hosted
+      description: List of FLOSS network services and web applications which can be hosted locally.
+      url: https://github.com/Kickball/awesome-selfhosted
+    - title: Awesome Sysadmin
+      description: List of free software sysadmin tools.
+      url: https://github.com/n1trux/awesome-sysadmin
+  - title: People
+    links:
+    - title: Maxime Lathuilière
+      description: Reorganizing information and resources through libre software to enable a free society.
+      url: https://maxlath.eu/
+  - title: Talks
+    links:
+    - title: "Agustín Benito: Free Software, Beyond Software (TEDxLaLaguna)"
+      description: (Español)
+      url: https://www.youtube.com/watch?v=_2Qq072wIDk
+    - title: "Eben Moglen: How I Discovered Free Software"
+      description: ""
+      url: https://www.youtube.com/watch?v=uKxzK9xtSXM
+    - title: "Prof. Nagarjuna G: Free Software for Digital India"
+      description: ""
+      url: https://www.youtube.com/watch?v=O1A4UZqPtMQ
+    - title: "Richard Stallman: Free Software, Free Society (TEDxGeneva 2014)"
+      description: ""
+      url: https://www.youtube.com/watch?v=Ag1AKIl_2GM
+    - title: "Stephen Fry: Free Software"
+      description: ""
+      url: https://www.youtube.com/watch?v=YGbMbF0mdPU
+    - title: "Wrishiraj Kaushik: I Am Not a Free Software Guy"
+      description: ""
+      url: https://www.youtube.com/watch?v=KQCC5oSfAYo
+  - title: Documentaries
+    links:
+    - title: Hacking for the Commons, by Philippe Borrel
+      description: 2019 .
+      url: https://vimeo.com/channels/1540870/393778517

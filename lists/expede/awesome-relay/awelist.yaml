@@ -1,0 +1,225 @@
+- title: Learning Resources
+  subcategories:
+  - title: Documentation
+    links:
+    - title: Official Docs
+      description: Official Relay documentation.
+      url: "https://facebook.github.io/relay/docs/getting-started.html#content"
+  - title: FAQs
+    links:
+    - title: Unofficial Relay FAQ
+      description: Common questions answered! Relay resources are scarce at the moment, so this is very helpful if you get stuck.
+      url: https://gist.github.com/wincent/598fa75e22bdfa44cf47
+  - title: Tutorials
+    links:
+    - title: Getting Started with Relay
+      description: One of the few detailed walk throughs of hand-on Relay.
+      url: https://auth0.com/blog/2015/10/06/getting-started-with-relay/
+    - title: "Relay 101: Building A Hacker News Client"
+      description: A complete workable example.
+      url: "https://medium.com/@clayallsopp/relay-101-building-a-hacker-news-client-bb8b2bdc76e6#.1i64q1pf9"
+    - title: "Relay 102: Mutations"
+      description: A follow up to "Relay 101" concentrating on mutations.
+      url: "https://medium.com/@clayallsopp/relay-102-mutations-d8b471a4730e#.i9vuv3vxl"
+    - title: "Facebook Relay talk - Lunch and Learn session"
+      description: Walkthrough of building a simple app, and demonstration of [GraphiQL](https://github.com/graphql/graphiql).
+      url: https://www.youtube.com/watch?v=sP3n-nht0Xo
+    - title: A Beginner's Guide to Relay Mutations
+      description: Mutations in depth.
+      url: http://blog.pathgather.com/blog/a-beginners-guide-to-relay-mutations
+    - title: Learn Relay
+      description: Shows you how to make a Pokemon-themed CRUD app, providing a personal, cloud-based GraphQL backend so you can focus on the client-side code.
+      url: https://learnrelay.org/
+  - title: Overviews
+    links:
+    - title: React Data Fetching with Relay
+      description: Clear conceptual overview of Relay's moving parts and magic.
+      url: http://www.sitepoint.com/react-data-fetching-with-relay/
+    - title: "Joseph Savona - Relay: An Application Framework For React"
+      description: Conceptual overview of Relay from the Facebook team.
+      url: https://www.youtube.com/watch?v=IrgHurBjQbg
+    - title: "F8 2015 - React Native & Relay: Bringing Modern Web Techniques to Mobile"
+      description: Overview of Relay, some about the philosophy.
+      url: https://www.youtube.com/watch?v=X6YbAKiLCLU
+    - title: "Relay - Daniel Dembach - Hamburg React.js Meetup"
+      description: A good general overview of Relay, some discussion of alternatives. Common questions are covered in Q&A at the end.
+      url: https://www.youtube.com/watch?v=dvWTxy1eY6s
+    - title: "Facebook Relay talk - Lunch and Learn session"
+      description: Walkthrough of building a simple app, and demonstration of [GraphiQL](https://github.com/graphql/graphiql).
+      url: https://www.youtube.com/watch?v=sP3n-nht0Xo
+    - title: React with Relay and GraphQL with Andrew Smith
+      description: High level overview of Relay and GraphQL, with some useful discussion from the audience. Some discussion of other front-end frameworks, as well.
+      url: https://www.youtube.com/watch?v=Cfna8gwt9h8
+    - title: Relay for Visual Learners
+      description: Very clear set of diagrams laying out how the different parts of Relay relate to each other.
+      url: http://sgwilym.github.io/relay-visual-learners/
+    - title: "Relay: Seamless Syncing For React"
+      description: An overview of what Relay is, and some discussion of experience using it in production.
+      url: http://www.slideshare.net/BrooklynZelenka/relay-seamless-syncing-for-react-vanjs
+    - title: "Part 1: Saying what data you need with GraphQL"
+      description: ""
+      url: https://code-cartoons.com/a-cartoon-intro-to-facebook-s-relay-part-1-3ec1a127bca5
+    - title: "Part 2: Fetching data from the server"
+      description: ""
+      url: https://code-cartoons.com/a-cartoon-intro-to-facebook-s-relay-part-2-d4a2435aee59
+    - title: "Part 3: Syncing changes back up to the server"
+      description: ""
+      url: https://code-cartoons.com/a-cartoon-intro-to-facebook-s-relay-part-3-9d8fcf8db670
+    - title: "Part 4: How it all fits together"
+      description: ""
+      url: https://code-cartoons.com/a-cartoon-intro-to-facebook-s-relay-part-4-aef7d819a8ed
+  - title: Example Implementations
+    links:
+    - title: Relay TODO MVC
+      description: The classic TODO example app, written with Relay.
+      url: https://github.com/taion/relay-todomvc
+    - title: "`relay-chat`"
+      description: Relay with routing and pagination.
+      url: https://github.com/transedward/relay-chat
+    - title: "`koa-graphql-relay-example`"
+      description: "\"TODO\" app with [`koa-graphql`](https://github.com/chentsulin/koa-graphql) and `relay`."
+      url: https://github.com/chentsulin/koa-graphql-relay-example
+    - title: "`todomvc-relay-go`"
+      description: Relay TodoMVC app, driven by a Golang GraphQL backend.
+      url: https://github.com/sogko/todomvc-relay-go
+  - title: Lists of Lists
+    links:
+    - title: Relay and GraphQL Introduction Materials
+      description: ""
+      url: https://quip.com/oLxzA1gTsJsE
+- title: Ecosystem
+  subcategories:
+  - title: Libraries & Packages
+    links:
+    - title: "`graphql-relay-js`"
+      description: Simplifies creating a JS GraphQL server for `react-relay`.
+      url: https://github.com/graphql/graphql-relay-js
+    - title: Babel Relay Plugin
+      description: Use Relay the latest ES6+ syntax.
+      url: https://www.npmjs.com/package/babel-relay-plugin
+    - title: "`react-router-relay`"
+      description: "`react-router` bindings for Relay. Greatly simplifies many local state UI uses cases."
+      url: https://github.com/relay-tools/react-router-relay
+    - title: Relay and Routing
+      description: A well-articulated walk through of `react-router-relay`, and the problems that it solves.
+      url: "https://medium.com/@cpojer/relay-and-routing-36b5439bad9#.h91614i65"
+    - title: "`relay-nested-routes`"
+      description: Generate nested routes that reflect nested data. Helpful for managing deep data.
+      url: https://www.npmjs.com/package/relay-nested-routes
+    - title: "`isomorphic-relay-router`"
+      description: Server side rendering support for `react-router-relay`.
+      url: https://github.com/denvned/isomorphic-relay-router
+    - title: "`relay-decorator`"
+      description: Simply syntax for Relay containers with ES7 decorators (`@` syntax)
+      url: https://github.com/4Catalyzer/relay-decorators
+    - title: "`recompose-relay`"
+      description: Ease composition of Relay containers by currying and providing the component after the container.
+      url: https://www.npmjs.com/package/recompose-relay
+    - title: "`relay-local-schema`"
+      description: Use a local schema; no need for a remote GraphQL server.
+      url: https://github.com/relay-tools/relay-local-schema
+    - title: "`react-native-relay`"
+      description: Use Relay with React Native.
+      url: https://github.com/lenaten/react-native-relay
+    - title: "`relay-sink`"
+      description: Use Relay to fetch and store data outside of a React component.
+      url: https://github.com/acdlite/relay-sink
+    - title: "`babel-plugin-flow-relay-query`"
+      description: Convert [Flow](http://flowtype.org) types into Relay fragments.
+      url: https://github.com/guymers/babel-plugin-flow-relay-query
+    - title: "`sequelize-relay`"
+      description: Make Relay compatible with [`sequelize`](https://github.com/sequelize/sequelize).
+      url: https://github.com/MattMcFarland/sequelize-relay
+    - title: "`relay-mongodb-connection`"
+      description: Create Relay connections from MongoDB cursors.
+      url: https://github.com/mikberg/relay-mongodb-connection
+    - title: "`relay-composite-network-layer`"
+      description: Compose your Relay Network Layer of many different Network Layers each with their own schema.
+      url: https://github.com/eyston/relay-composite-network-layer
+    - title: "`react-relay-network-layer`"
+      description: A Network Layer that adds support for query-batching and middlewares. It additionally provides some useful middlewares such as for auth, for logging, etc.
+      url: https://github.com/nodkz/react-relay-network-layer
+  - title: Tooling
+    links:
+    - title: GraphiQL
+      description: A library to introspect GraphQL, test queries and mutations.
+      url: https://github.com/graphql/graphiql
+    - title: GraphiQL App
+      description: A standalone app for viewing GraphQL, introspection docs, and testing queries/mutations. Invaluable for debugging your Relay app.
+      url: https://github.com/skevy/graphiql-app
+    - title: "`relay-local-schema`"
+      description: Use a local schema; no need for a remote GraphQL server.
+      url: https://github.com/relay-tools/relay-local-schema
+    - title: Babel Relay Plugin
+      description: Use Relay the latest ES6+ syntax.
+      url: https://www.npmjs.com/package/babel-relay-plugin
+  - title: Starter Kits
+    links:
+    - title: Relay Skeleton
+      description: Relay project skeleton.
+      url: https://github.com/fortruce/relay-skeleton
+    - title: Relay Starter Kit
+      description: An app that it already set up with a basic setup. Just clone and tweak to suit your needs!
+      url: https://github.com/relayjs/relay-starter-kit
+    - title: Node.js API Starter Kit
+      description: Boilerplate and tooling for building data APIs with Node.js, GraphQL and Relay
+      url: https://github.com/kriasoft/nodejs-api-starter
+    - title: Simple Relay Starter
+      description: A Browserify version of the [Relay Starter Kit](https://github.com/relayjs/relay-starter-kit).
+      url: https://github.com/mhart/simple-relay-starter
+    - title: UniversalRelayBoilerplate
+      description: Boilerplate + examples for React Native (iOS, Android), React (isomorphic, Material-UI), Relay, GraphQL, JWT, Node.js, Apache Cassandra.
+      url: https://github.com/codefoundries/UniversalRelayBoilerplate
+    - title: Relay on Rails Starter Kit
+      description: A barebones starter kit for Relay application on Rails server. Just clone and tweak!
+      url: https://github.com/nethsix/relay-on-rails
+    - title: Relay Fullstack
+      description: Relay Starter Kit integrated with Relay, Express, Webpack, Babel, Material Design Lite, and PostCSS.
+      url: https://github.com/lvarayut/relay-fullstack
+- title: Relay-Specific Server Support
+  subcategories:
+  - title: Go
+    links:
+    - title: Go Relay
+      description: A Go/Golang library to help construct a graphql-go server supporting react-relay.
+      url: https://github.com/graphql-go/relay
+    - title: "`todomvc-relay-go`"
+      description: React/Relay TodoMVC app, driven by a Golang GraphQL backend.
+      url: https://github.com/sogko/todomvc-relay-go
+  - title: JavaScript
+    links:
+    - title: "`graphql-relay-js`"
+      description: Simplifies creating a JS GraphQL server for `react-relay`.
+      url: https://github.com/graphql/graphql-relay-js
+  - title: Python
+    links:
+    - title: "`graphql-relay-py`"
+      description: A library to help construct a `graphql-py` server supporting `react-relay`.
+      url: https://github.com/graphql-python/graphql-relay-py
+  - title: Ruby
+    links:
+    - title: "`graphql-relay-ruby`"
+      description: Relay helpers for GraphQL & Ruby.
+      url: https://github.com/rmosolgo/graphql-relay-ruby
+    subcategories:
+    - title: Rails
+      links:
+      - title: GraphQL and Relay on Rails — First relay powered react component
+        description: Full walk through of a simple Relay setup, including clonable code.
+        url: "https://medium.com/@gauravtiwari/graphql-and-relay-on-rails-first-relay-powered-react-component-cb3f9ee95eca#.c88zcoftn"
+      - title: Relay/GraphQL On Rails
+        description: A brief example of Relay with Rails, complete with several diagrams to aid in comprehension.
+        url: "https://medium.com/@khor/relay-facebook-on-rails-8b4af2057152#.5hjih9wms"
+      - title: Relay on Rails Starter Kit
+        description: A barebones starter kit for Relay application on Rails server. Just clone and tweak!
+        url: https://github.com/nethsix/relay-on-rails
+  - title: Scala
+    links:
+    - title: "`sangria-relay`"
+      description: Relay support for [Sangria](http://sangria-graphql.org).
+      url: https://github.com/sangria-graphql/sangria-relay
+- title: Testing
+  links:
+  - title: Writing Simple Unit Tests with Relay
+    description: An early first look at testing Relay.
+    url: https://medium.com/@mikaelberg/writing-simple-unit-tests-with-relay-707f19e90129

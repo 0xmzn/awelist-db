@@ -1,0 +1,112 @@
+- title: Docs
+  description: FFmpeg's official docs are notoriously difficult for beginners to understand due to the scope and complexity of FFmpeg's capabilities. With that being said, they're still very useful as a reference.
+  links:
+  - title: FFmpeg.org
+    description: Where it all starts.
+    url: http://ffmpeg.org
+  - title: Filters
+    description: Docs for FFmpeg's powerful filter chains (scaling, cropping, concatenating, merging, etc.). This is one of my most visited links when working with FFmpeg.
+    url: https://ffmpeg.org/ffmpeg-filters.html
+  - title: Man page
+    description: Official FFmpeg man page.
+    url: https://man.cx/ffmpeg
+  - title: Wiki & Bug Tracker
+    description: Lots of great info on here.
+    url: https://trac.ffmpeg.org
+  - title: CLI flags
+    description: A comprehensive list of all FFmpeg commandline flags. Really useful for searching random flags that you come across in the wild.
+    url: https://github.com/transitive-bullshit/ffmpeg-cli-flags/blob/master/readme.md
+- title: JavaScript
+  links:
+  - title: fluent-ffmpeg
+    description: A fluent API to [FFmpeg](http://www.ffmpeg.org). If you only use one tool from this list, it should be this one.
+    url: https://github.com/fluent-ffmpeg/node-fluent-ffmpeg
+  - title: ffmpeg-probe
+    description: Wrapper around ffprobe for getting info about media files.
+    url: https://github.com/transitive-bullshit/ffmpeg-probe
+  - title: ffmpeg-concat
+    description: Concats a list of videos together using FFmpeg with sexy OpenGL transitions.
+    url: https://github.com/transitive-bullshit/ffmpeg-concat
+  - title: editly
+    description: Declarative video editing tool and library with slick animations and transitions.
+    url: https://github.com/mifi/editly
+  - title: ffmpeg-generate-video-preview
+    description: Generates an attractive image strip or GIF preview from a video.
+    url: https://github.com/transitive-bullshit/ffmpeg-generate-video-preview
+  - title: ffmpeg-extract-frame
+    description: Extracts a single frame from a video.
+    url: https://github.com/transitive-bullshit/ffmpeg-extract-frame
+  - title: ffmpeg-extract-frames
+    description: Extracts screenshots from a video using FFmpeg.
+    url: https://github.com/transitive-bullshit/ffmpeg-extract-frames
+  - title: gif-extract-frames
+    description: Extracts frames from GIFs including inter-frame coalescing.
+    url: https://github.com/transitive-bullshit/gif-extract-frames
+  - title: ffmpeg-extract-audio
+    description: Extracts an audio stream from a media file.
+    url: https://github.com/transitive-bullshit/ffmpeg-extract-audio
+  - title: ffmpeg-on-progress
+    description: Utility for robustly reporting progress with fluent-ffmpeg.
+    url: https://github.com/transitive-bullshit/ffmpeg-on-progress
+  - title: ffmpeg.js
+    description: Port of FFmpeg to JavaScript via Emscripten. Allows for limited FFmpeg use on the client-side.
+    url: https://github.com/Kagami/ffmpeg.js
+  - title: ffmpeg-static
+    description: Provides static FFmpeg binaries for macOS, Linux, and Windows. Very useful for CI testing.
+    url: https://github.com/eugeneware/ffmpeg-static
+  - title: tangerine
+    description: Webcam streaming service using Node.js, FFmpeg, WebSockets, and Lad.
+    url: https://github.com/niftylettuce/tangerine
+  - title: ffparser
+    description: Parse input stream by frames directly into your code as a buffer.
+    url: https://github.com/NiKlimenko/FFParser
+  - title: lottie-render
+    description: Converts Lottie animations to MP4 using Playwright and FFmpeg, as a library or self-hosted HTTP service.
+    url: https://github.com/steven-panxd/lottie-render
+  - title: HyperFrames
+    description: Open-source AI video editor and framework that renders HTML, CSS and JavaScript animations to MP4 by seeking each frame in headless Chrome and encoding with FFmpeg.
+    url: https://github.com/heygen-com/hyperframes
+- title: Native
+  links:
+  - title: ffmpeg-gl-transition
+    description: FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
+    url: https://github.com/transitive-bullshit/ffmpeg-gl-transition
+- title: Mobile
+  links:
+  - title: simplest ffmpeg mobile
+    description: FFmpeg examples for Android and iOS.
+    url: https://github.com/leixiaohua1020/simplest_ffmpeg_mobile
+  - title: ijkplayer
+    description: Android / iOS video player based on FFmpeg.
+    url: https://github.com/Bilibili/ijkplayer
+- title: Tutorials
+  links:
+  - title: How to Write a Video Player in Less Than 1k Lines
+    description: ""
+    url: http://dranger.com/ffmpeg
+  - title: Learn FFmpeg libav the Hard Way
+    description: ""
+    url: https://github.com/leandromoreira/ffmpeg-libav-tutorial
+  - title: Applying OpenGL Shaders with FFmpeg
+    description: And [follow-up](https://nervous.io/ffmpeg/opengl/2017/05/15/ffmpeg-pbo-yuv).
+    url: https://nervous.io/ffmpeg/opengl/2017/01/31/ffmpeg-opengl
+  - title: A Beginner's FFmpeg Cookbook
+    description: ""
+    url: https://github.com/talwrii/ffmpeg-cookbook
+  - title: FFmpeg Cookbook
+    description: Task-first cookbook of tested ffmpeg one-liners (compress, trim, GIF, audio extraction).
+    url: https://ghassan-gaidi.github.io/ffmpeg-cookbook/?ref=specD2
+  - title: FFmpeg Cheatsheet for Video Automation
+    description: ""
+    url: https://github.com/rendi-api/ffmpeg-cheatsheet
+- title: Community
+  links:
+  - title: Stack Overflow
+    description: ""
+    url: https://superuser.com/questions/tagged/ffmpeg
+  - title: Mailing Lists
+    description: ""
+    url: "https://www.ffmpeg.org/contact.html#MailingLists"
+  - title: IRC
+    description: ""
+    url: "https://www.ffmpeg.org/contact.html#IRCChannels"

@@ -1,0 +1,677 @@
+- title: Projects
+  subcategories:
+  - title: Frameworks
+    links:
+    - title: ConCert
+      description: Framework for smart contract testing and verification featuring a code extraction pipeline to several smart contract languages.
+      url: https://github.com/AU-COBRA/ConCert
+    - title: CoqEAL
+      description: Framework to ease change of data representations in proofs.
+      url: https://github.com/CoqEAL/CoqEAL
+    - title: FCF
+      description: Framework for proofs of cryptography.
+      url: https://github.com/adampetcher/fcf
+    - title: Fiat
+      description: Mostly automated synthesis of correct-by-construction programs.
+      url: https://github.com/mit-plv/fiat
+    - title: FreeSpec
+      description: Framework for modularly verifying programs with effects and effect handlers.
+      url: https://github.com/lthms/FreeSpec
+    - title: Hoare Type Theory
+      description: A shallow embedding of sequential separation logic formulated as a type theory.
+      url: https://github.com/imdea-software/htt/
+    - title: Hybrid
+      description: System for reasoning using higher-order abstract syntax representations of object logics.
+      url: https://www.site.uottawa.ca/~afelty/HybridCoq/
+    - title: Iris
+      description: Higher-order concurrent separation logic framework.
+      url: https://iris-project.org
+    - title: "Q\\*cert"
+      description: Platform for implementing and verifying query compilers.
+      url: https://github.com/querycert/qcert
+    - title: SSProve
+      description: Framework for modular cryptographic proofs based on the Mathematical Components library.
+      url: https://github.com/SSProve/ssprove
+    - title: VCFloat
+      description: Framework for verifying C programs with floating-point computations.
+      url: https://github.com/VeriNum/vcfloat
+    - title: Verdi
+      description: Framework for formally verifying distributed systems implementations.
+      url: https://github.com/uwplse/verdi
+    - title: VST
+      description: Toolchain for verifying C code inside Coq in a higher-order concurrent, impredicative separation logic that is sound w.r.t. the Clight language of the CompCert compiler.
+      url: https://vst.cs.princeton.edu
+  - title: User Interfaces
+    links:
+    - title: CoqIDE
+      description: Standalone graphical tool for interacting with Coq.
+      url: https://coq.inria.fr/refman/practical-tools/coqide.html
+    - title: Coqtail
+      description: Interface for Coq based on the Vim text editor.
+      url: https://github.com/whonore/Coqtail
+    - title: Coq LSP
+      description: Language server and extension for the Visual Studio Code and VSCodium editors with custom document checking engine.
+      url: https://github.com/ejgallego/coq-lsp
+    - title: Proof General
+      description: Generic interface for proof assistants based on the extensible, customizable text editor Emacs.
+      url: https://proofgeneral.github.io
+    - title: Company-Coq
+      description: IDE extensions for Proof General's Coq mode.
+      url: https://github.com/cpitclaudel/company-coq
+    - title: opam-switch-mode
+      description: IDE extension for Proof General to locally change or reset the opam switch from a menu or using a command.
+      url: https://github.com/ProofGeneral/opam-switch-mode
+    - title: jsCoq
+      description: Port of Coq to JavaScript, which enables running Coq projects in a browser.
+      url: https://github.com/jscoq/jscoq
+    - title: Jupyter kernel for Coq
+      description: Coq support for the Jupyter Notebook web environment.
+      url: https://github.com/EugeneLoy/coq_jupyter
+    - title: VsCoq
+      description: Language server and extension for the Visual Studio Code and VSCodium editors.
+      url: https://github.com/coq-community/vscoq
+    - title: VsCoq Legacy
+      description: Backwards-compatible extension for the Visual Studio Code and VSCodium editors using Coq's legacy XML protocol.
+      url: https://github.com/coq-community/vscoq/tree/vscoq1
+    - title: Waterproof editor
+      description: Educational environment for writing mathematical proofs in interactive notebooks.
+      url: https://github.com/impermeable/waterproof
+    - title: Tree Sitter Rocq
+      description: Partial Rocq tree-sitter grammar useful for syntax highlighting in text editors like [Helix](https://github.com/helix-editor/helix), but not recommended for full parsing of Rocq code.
+      url: https://github.com/lamg/tree-sitter-rocq
+  - title: Libraries
+    links:
+    - title: ALEA
+      description: Library for reasoning on randomized algorithms.
+      url: https://github.com/coq-community/alea
+    - title: Algebra Tactics
+      description: Ring and field tactics for Mathematical Components.
+      url: https://github.com/math-comp/algebra-tactics
+    - title: Bignums
+      description: Library of arbitrarily large numbers.
+      url: https://github.com/coq/bignums
+    - title: Bedrock Bit Vectors
+      description: Library for reasoning on fixed precision machine words.
+      url: https://github.com/mit-plv/bbv
+    - title: CertiGraph
+      description: Library for reasoning about directed graphs and their embedding in separation logic.
+      url: https://github.com/Salamari/CertiGraph
+    - title: CoLoR
+      description: Library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Coq standard library.
+      url: https://github.com/fblanqui/color
+    - title: coq-haskell
+      description: Library smoothing the transition to Coq for Haskell users.
+      url: https://github.com/jwiegley/coq-haskell
+    - title: Coq-Kruskal
+      description: Collection of libraries related to rose trees and Kruskal's tree theorem.
+      url: https://github.com/DmxLarchey/Coq-Kruskal
+    - title: CoqInterval
+      description: Tactics for performing proofs of inequalities on expressions of real numbers.
+      url: https://gitlab.inria.fr/coqinterval/interval/
+    - title: Coq record update
+      description: Library which provides a generic way to update Coq record fields.
+      url: https://github.com/tchajed/coq-record-update
+    - title: Coq-std++
+      description: Extended alternative standard library for Coq.
+      url: https://gitlab.mpi-sws.org/iris/stdpp
+    - title: ExtLib
+      description: Collection of theories and plugins that may be useful in other Coq developments.
+      url: https://github.com/coq-community/coq-ext-lib
+    - title: FCSL-PCM
+      description: Formalization of partial commutative monoids as used in verification of pointer-manipulating programs.
+      url: https://github.com/imdea-software/fcsl-pcm
+    - title: Flocq
+      description: Formalization of floating-point numbers and computations.
+      url: https://gitlab.inria.fr/flocq/flocq
+    - title: Formalised Undecidable Problems
+      description: Library of undecidable problems and reductions between them.
+      url: https://github.com/uds-psl/coq-library-undecidability
+    - title: Hahn
+      description: Library for reasoning on lists and binary relations.
+      url: https://github.com/vafeiadis/hahn
+    - title: Interaction Trees
+      description: Library for representing recursive and impure programs.
+      url: https://github.com/DeepSpec/InteractionTrees
+    - title: LibHyps
+      description: Library of Ltac tactics to manage and manipulate hypotheses in proofs.
+      url: https://github.com/Matafou/LibHyps
+    - title: MathComp Extra
+      description: Extra material for the Mathematical Components library, including the AKS primality test and RSA encryption and decryption.
+      url: https://github.com/thery/mathcomp-extra
+    - title: Mczify
+      description: Library enabling Micromega arithmetic solvers to work when using Mathematical Components number definitions.
+      url: https://github.com/math-comp/mczify
+    - title: Metalib
+      description: Library for programming language metatheory using locally nameless variable binding representations.
+      url: https://github.com/plclub/metalib
+    - title: Paco
+      description: Library for parameterized coinduction.
+      url: http://plv.mpi-sws.org/paco/
+    - title: Regular Language Representations
+      description: Translations between different definitions of regular languages, including regular expressions and automata.
+      url: https://github.com/coq-community/reglang
+    - title: Relation Algebra
+      description: Modular formalization of algebras with heterogeneous binary relations as models.
+      url: https://github.com/damien-pous/relation-algebra
+    - title: Simple IO
+      description: Input/output monad with user-definable primitive operations.
+      url: https://github.com/Lysxia/coq-simple-io
+    - title: TLC
+      description: Non-constructive alternative to Coq's standard library.
+      url: https://github.com/charguer/tlc
+  - title: Package and Build Management
+    links:
+    - title: coq_makefile
+      description: Build tool distributed with Coq and based on generating a makefile.
+      url: https://coq.inria.fr/refman/practical-tools/utilities.html
+    - title: Coq Nix Toolbox
+      description: Nix helper scripts to automate local builds and continuous integration for Coq.
+      url: https://github.com/coq-community/coq-nix-toolbox
+    - title: Coq Package Index
+      description: Collection of Coq packages based on opam.
+      url: https://coq.inria.fr/opam/www/
+    - title: Coq Platform
+      description: Curated collection of packages to support Coq use in industry, education, and research.
+      url: https://github.com/coq/platform
+    - title: coq-community Templates
+      description: Templates for generating configuration files for Coq projects.
+      url: https://github.com/coq-community/templates
+    - title: Debian Coq packages
+      description: Coq-related packages available in the testing distribution of Debian.
+      url: https://people.debian.org/~jpuydt/coq_platform.html
+    - title: Docker-Coq
+      description: Docker images for many versions of Coq.
+      url: https://github.com/coq-community/docker-coq
+    - title: Docker-MathComp
+      description: Docker images for many combinations of versions of Coq and the Mathematical Components library.
+      url: https://github.com/math-comp/docker-mathcomp
+    - title: Docker-Coq GitHub Action
+      description: GitHub container action that can be used with Docker-Coq or Docker-MathComp.
+      url: https://github.com/marketplace/actions/docker-coq-action
+    - title: Dune
+      description: Composable and opinionated build system for OCaml and Coq (former jbuilder).
+      url: https://dune.build
+    - title: Nix
+      description: Package manager for Linux and other Unix systems, supporting atomic upgrades and rollbacks.
+      url: https://nixos.org/nix/
+    - title: Nix Coq packages
+      description: Collection of Coq-related packages for Nix.
+      url: https://search.nixos.org/packages?channel=unstable&query=coqPackages
+    - title: opam
+      description: Flexible and Git-friendly package manager for OCaml and Coq with multiple compiler support.
+      url: https://opam.ocaml.org
+  - title: Plugins
+    links:
+    - title: AAC Tactics
+      description: Tactics for rewriting universally quantified equations, modulo associativity and commutativity of some operator.
+      url: https://github.com/coq-community/aac-tactics
+    - title: Coinduction
+      description: Plugin for doing proofs by enhanced coinduction.
+      url: https://github.com/damien-pous/coinduction
+    - title: Coq-Elpi
+      description: Extension framework based on λProlog providing an extensive API to implement commands and tactics.
+      url: https://github.com/LPCIC/coq-elpi
+    - title: CoqHammer
+      description: General-purpose automated reasoning hammer tool that combines learning from previous proofs with the translation of problems to automated provers and the reconstruction of found proofs.
+      url: https://github.com/lukaszcz/coqhammer
+    - title: Equations
+      description: Function definition package for Coq.
+      url: https://github.com/mattam82/Coq-Equations
+    - title: Gappa
+      description: Tactic for discharging goals about floating-point arithmetic and round-off errors.
+      url: https://gitlab.inria.fr/gappa/coq
+    - title: Hierarchy Builder
+      description: Collection of commands for declaring Coq hierarchies based on packed classes.
+      url: https://github.com/math-comp/hierarchy-builder
+    - title: Itauto
+      description: SMT-like tactics for combined propositional reasoning about function symbols, constructors, and arithmetic.
+      url: https://gitlab.inria.fr/fbesson/itauto
+    - title: Ltac2
+      description: Experimental typed tactic language similar to Coq's classic Ltac language.
+      url: https://coq.inria.fr/refman/proof-engine/ltac2.html
+    - title: MetaCoq
+      description: Project formalizing Coq in Coq and providing tools for manipulating Coq terms and developing certified plugins.
+      url: https://github.com/MetaCoq/metacoq
+    - title: Mtac2
+      description: Plugin adding typed tactics for backward reasoning.
+      url: https://github.com/Mtac2/Mtac2
+    - title: Paramcoq
+      description: Plugin to generate parametricity translations of Coq terms.
+      url: https://github.com/coq-community/paramcoq
+    - title: QuickChick
+      description: Plugin for randomized property-based testing.
+      url: https://github.com/QuickChick/QuickChick
+    - title: SMTCoq
+      description: Tool that checks proof witnesses coming from external SAT and SMT solvers.
+      url: https://github.com/smtcoq/smtcoq
+    - title: Tactician
+      description: Interactive tool which learns from previously written tactic scripts across all the installed Coq packages and suggests the next tactic to be executed or tries to automate proof synthesis fully.
+      url: https://coq-tactician.github.io
+    - title: Unicoq
+      description: Plugin that replaces the existing unification algorithm with an enhanced one.
+      url: https://github.com/unicoq/unicoq
+    - title: Waterproof proof language
+      description: Plugin providing a language for writing proof scripts in a style that resembles non-mechanized mathematical proof.
+      url: https://github.com/impermeable/coq-waterproof
+  - title: Puzzles and Games
+    links:
+    - title: Coqoban
+      description: Coq implementation of Sokoban, the Japanese warehouse keepers' game.
+      url: https://github.com/coq-community/coqoban
+    - title: Hanoi
+      description: The Tower of Hanoi puzzle in Coq, including generalizations and theorems about configurations.
+      url: https://github.com/thery/hanoi
+    - title: Mini-Rubik
+      description: Coq formalization and solver of the 2x2x2 version of the Rubik's Cube puzzle.
+      url: https://github.com/thery/minirubik
+    - title: Name the Biggest Number
+      description: Repository for submitting proven contenders for the title of biggest number in Coq.
+      url: https://github.com/codyroux/name-the-biggest-number
+    - title: Natural Number Game
+      description: Coq version of the natural number game developed for the Lean prover.
+      url: https://github.com/uncomputable/natural-number-game
+    - title: Sudoku
+      description: Formalization and solver of the Sudoku number-placement puzzle in Coq.
+      url: https://github.com/coq-community/sudoku
+    - title: T2048
+      description: Coq version of the 2048 sliding tile game.
+      url: https://github.com/thery/T2048
+  - title: Tools
+    links:
+    - title: Alectryon
+      description: Collection of tools for writing technical documents that mix Coq code and prose.
+      url: https://github.com/cpitclaudel/alectryon
+    - title: Autosubst-ocaml
+      description: Tool that generates Coq code for handling binders in syntax, such as for renaming and substitutions.
+      url: https://github.com/uds-psl/autosubst-ocaml
+    - title: CFML
+      description: Tool for proving properties of OCaml programs in separation logic.
+      url: https://gitlab.inria.fr/charguer/cfml2
+    - title: coq2html
+      description: Alternative HTML documentation generator for Coq.
+      url: https://github.com/xavierleroy/coq2html
+    - title: coqdoc
+      description: Standard documentation tool that generates LaTeX or HTML files from Coq code.
+      url: https://coq.inria.fr/refman/using/tools/coqdoc.html
+    - title: CoqOfOCaml
+      description: Tool for generating idiomatic Coq from OCaml code.
+      url: https://github.com/clarus/coq-of-ocaml
+    - title: coq-dpdgraph
+      description: Tool for building dependency graphs between Coq objects.
+      url: https://github.com/coq-community/coq-dpdgraph
+    - title: coq-scripts
+      description: Scripts for dealing with Coq files, including tabulating proof times.
+      url: https://github.com/JasonGross/coq-scripts
+    - title: coq-tools
+      description: Scripts for manipulating Coq developments.
+      url: https://github.com/JasonGross/coq-tools
+    - title: "`find-bug.py`"
+      description: Automatically minimizes source files producing an error, creating small test cases for Coq bugs.
+      url: https://github.com/JasonGross/coq-tools/blob/master/find-bug.py
+    - title: "`absolutize-imports.py`"
+      description: Processes source files to make loading of dependencies robust against shadowing of file names.
+      url: https://github.com/JasonGross/coq-tools/blob/master/absolutize-imports.py
+    - title: "`inline-imports.py`"
+      description: Creates stand-alone source files from developments by inlining the loading of all dependencies.
+      url: https://github.com/JasonGross/coq-tools/blob/master/inline-imports.py
+    - title: "`minimize-requires.py`"
+      description: Removes loading of unused dependencies.
+      url: https://github.com/JasonGross/coq-tools/blob/master/minimize-requires.py
+    - title: "`move-requires.py`"
+      description: Moves all dependency loading statements to the top of source files.
+      url: https://github.com/JasonGross/coq-tools/blob/master/move-requires.py
+    - title: "`move-vernaculars.py`"
+      description: Lifts many vernacular commands and inner lemmas out of proof script blocks.
+      url: https://github.com/JasonGross/coq-tools/blob/master/move-vernaculars.py
+    - title: "`proof-using-helper.py`"
+      description: Modifies source files to include proof annotations for faster parallel proving.
+      url: https://github.com/JasonGross/coq-tools/blob/master/proof-using-helper.py
+    - title: Cosette
+      description: Automated solver for reasoning about SQL query equivalences.
+      url: https://github.com/uwdb/Cosette
+    - title: hs-to-coq
+      description: Converter from Haskell code to equivalent Coq code.
+      url: https://github.com/plclub/hs-to-coq
+    - title: lngen
+      description: Tool for generating locally nameless Coq definitions and proofs.
+      url: https://github.com/plclub/lngen
+    - title: Menhir
+      description: Parser generator that can output Coq code for verified parsers.
+      url: http://gallium.inria.fr/~fpottier/menhir/
+    - title: mCoq
+      description: Mutation analysis tool for Coq projects.
+      url: https://github.com/EngineeringSoftware/mcoq
+    - title: Ott
+      description: Tool for writing definitions of programming languages and calculi that can be translated to Coq.
+      url: https://github.com/ott-lang/ott
+    - title: PyCoq
+      description: Set of bindings and libraries for interacting with Coq from inside Python 3.
+      url: https://github.com/ejgallego/pycoq
+    - title: Rocqnavi
+      description: Fork of coq2html that adds indexes, clickable notations, Markdown and LaTeX formatting in comments, and more.
+      url: https://github.com/affeldt-aist/rocqnavi
+    - title: Roosterize
+      description: Tool for suggesting lemma names in Coq projects.
+      url: https://github.com/EngineeringSoftware/roosterize
+    - title: Sail
+      description: Tool for specifying instruction set architecture (ISA) semantics of processors and generating Coq definitions.
+      url: https://github.com/rems-project/sail
+    - title: SerAPI
+      description: Tools and OCaml library for (de)serialization of Coq code to and from JSON and S-expressions.
+      url: https://github.com/ejgallego/coq-serapi
+    - title: Trakt
+      description: Generic goal preprocessing tool for proof automation tactics.
+      url: https://github.com/ecranceMERCE/trakt
+  - title: Type Theory and Mathematics
+    links:
+    - title: Analysis
+      description: Library for classical real analysis compatible with Mathematical Components.
+      url: https://github.com/math-comp/analysis
+    - title: Category Theory in Coq
+      description: Axiom-free formalization of category theory.
+      url: https://github.com/jwiegley/category-theory
+    - title: Completeness and Decidability of Modal Logic Calculi
+      description: Soundness, completeness, and decidability for the logics K, K*, CTL, and PDL.
+      url: https://github.com/coq-community/comp-dec-modal
+    - title: CoqPrime
+      description: Library for certifying primality using Pocklington and Elliptic Curve certificates.
+      url: https://github.com/thery/coqprime
+    - title: CoRN
+      description: Library of constructive real analysis and algebra.
+      url: https://github.com/coq-community/corn
+    - title: Coqtail Math
+      description: Library of mathematical results ranging from arithmetic to real and complex analysis.
+      url: https://github.com/coq-community/coqtail-math
+    - title: Coquelicot
+      description: Formalization of classical real analysis compatible with the standard library and focusing on usability.
+      url: https://gitlab.inria.fr/coquelicot/coquelicot
+    - title: Finmap
+      description: Extension of Mathematical Components with finite maps, sets, and multisets.
+      url: https://github.com/math-comp/finmap
+    - title: Four Color Theorem
+      description: Formal proof of the Four Color Theorem, a landmark result of graph theory.
+      url: https://github.com/coq-community/fourcolor
+    - title: Gaia
+      description: Implementation of books from Bourbaki's Elements of Mathematics, including set theory and number theory.
+      url: https://github.com/coq-community/gaia
+    - title: GeoCoq
+      description: Formalization of geometry based on Tarski's axiom system.
+      url: https://github.com/GeoCoq/GeoCoq
+    - title: Graph Theory
+      description: Formalized graph theory results.
+      url: https://github.com/coq-community/graph-theory
+    - title: Homotopy Type Theory
+      description: Development of homotopy-theoretic ideas.
+      url: https://github.com/HoTT/Coq-HoTT
+    - title: Infotheo
+      description: Formalization of information theory and linear error-correcting codes.
+      url: https://github.com/affeldt-aist/infotheo
+    - title: Mathematical Components
+      description: Formalization of mathematical theories, focusing in particular on group theory.
+      url: http://math-comp.github.io
+    - title: Math Classes
+      description: Abstract interfaces for mathematical structures based on type classes.
+      url: https://github.com/coq-community/math-classes
+    - title: Monae
+      description: Monadic effects and equational reasoning.
+      url: https://github.com/affeldt-aist/monae
+    - title: Odd Order Theorem
+      description: Formal proof of the Odd Order Theorem, a landmark result of finite group theory.
+      url: https://github.com/math-comp/odd-order
+    - title: Puiseuxth
+      description: Proof of Puiseux's theorem and computation of roots of polynomials of Puiseux's series.
+      url: https://github.com/roglo/puiseuxth
+    - title: UniMath
+      description: Library which aims to formalize a substantial body of mathematics using the univalent point of view.
+      url: https://github.com/UniMath/UniMath
+  - title: Verified Software
+    links:
+    - title: CompCert
+      description: High-assurance compiler for almost all of the C language (ISO C99), generating efficient code for the PowerPC, ARM, RISC-V and x86 processors.
+      url: http://compcert.inria.fr
+    - title: Ceramist
+      description: Verified hash-based approximate membership structures such as Bloom filters.
+      url: https://github.com/certichain/ceramist
+    - title: CertiCoq
+      description: Verified compiler from Gallina, the internal language of Coq, down to CompCert's Clight language.
+      url: https://github.com/CertiCoq/certicoq
+    - title: Fiat-Crypto
+      description: Cryptographic primitive code generation.
+      url: https://github.com/mit-plv/fiat-crypto
+    - title: Functional Algorithms Verified in SSReflect
+      description: Purely functional verified implementations of algorithms for searching, sorting, and other fundamental problems.
+      url: https://github.com/clayrat/fav-ssr
+    - title: Incremental Cycles
+      description: Verified OCaml implementation of an algorithm for incremental cycle detection in graphs.
+      url: https://gitlab.inria.fr/agueneau/incremental-cycles
+    - title: Jasmin
+      description: Formalized language and verified compiler for high-assurance and high-speed cryptography.
+      url: https://github.com/jasmin-lang/jasmin
+    - title: JSCert
+      description: Coq specification of ECMAScript 5 (JavaScript) with verified reference interpreter.
+      url: https://github.com/jscert/jscert
+    - title: lambda-rust
+      description: Formal model of a Rust core language and type system, a logical relation for the type system, and safety proofs for some Rust libraries.
+      url: https://gitlab.mpi-sws.org/iris/lambda-rust
+    - title: Prosa
+      description: Definitions and proofs for real-time system schedulability analysis.
+      url: https://gitlab.mpi-sws.org/RT-PROOFS/rt-proofs
+    - title: RISC-V Specification in Coq
+      description: Definition of the RISC-V processor instruction set architecture and extensions.
+      url: https://github.com/mit-plv/riscv-coq
+    - title: Stable sort algorithms in Coq
+      description: Generic and modular proofs of correctness, including stability, of mergesort functions.
+      url: https://github.com/pi8027/stablesort
+    - title: Tarjan and Kosaraju
+      description: Verified implementations of algorithms for topological sorting and finding strongly connected components in finite graphs.
+      url: https://github.com/math-comp/tarjan
+    - title: Vélus
+      description: Verified compiler for a Lustre/Scade-like dataflow synchronous language.
+      url: http://velus.inria.fr
+    - title: Verdi Raft
+      description: Implementation of the Raft distributed consensus protocol, verified in Coq using the Verdi framework.
+      url: https://github.com/uwplse/verdi-raft
+    - title: WasmCert-Coq
+      description: Formalization in Coq of the WebAssembly (aka Wasm) 1.0 specification.
+      url: https://github.com/WasmCert/WasmCert-Coq/
+- title: Resources
+  subcategories:
+  - title: Community
+    links:
+    - title: Official Coq website
+      description: ""
+      url: https://coq.inria.fr
+    - title: Official Coq manual
+      description: ""
+      url: https://coq.inria.fr/refman/
+    - title: Official Coq standard library
+      description: ""
+      url: https://coq.inria.fr/stdlib/
+    - title: Official Coq Discourse forum
+      description: ""
+      url: https://coq.discourse.group
+    - title: Official Coq Zulip chat
+      description: ""
+      url: https://coq.zulipchat.com
+    - title: Official Coq-Club mailing list
+      description: ""
+      url: https://sympa.inria.fr/sympa/arc/coq-club
+    - title: Official Coq wiki
+      description: ""
+      url: https://github.com/coq/coq/wiki
+    - title: Official Coq X/Twitter
+      description: ""
+      url: https://x.com/CoqLang
+    - title: Coq Zulip chat archive
+      description: ""
+      url: https://coq.gitlab.io/zulip-archive/
+    - title: Coq subreddit
+      description: ""
+      url: https://www.reddit.com/r/Coq/
+    - title: Coq tag on Stack Overflow
+      description: ""
+      url: https://stackoverflow.com/questions/tagged/coq
+    - title: Coq tag on Theoretical Computer Science Stack Exchange
+      description: ""
+      url: https://cstheory.stackexchange.com/questions/tagged/coq
+    - title: Coq tag on Proof Assistants Stack Exchange
+      description: ""
+      url: https://proofassistants.stackexchange.com/questions/tagged/coq
+    - title: Coq keyword on Zenodo
+      description: ""
+      url: https://zenodo.org/search?q=keywords%3A%22Coq%22
+    - title: Coq-community package maintenance project
+      description: ""
+      url: https://github.com/coq-community/manifesto
+    - title: Mathematical Components wiki
+      description: ""
+      url: https://github.com/math-comp/math-comp/wiki
+    - title: 100 famous theorems proved using Coq
+      description: ""
+      url: https://github.com/coq-community/coq-100-theorems
+    - title: Planet Coq link aggregator
+      description: ""
+      url: https://coq.pl-a.net
+  - title: Blogs
+    links:
+    - title: "Coq Exchange: ideas and experiment reports about Coq"
+      description: ""
+      url: https://project.inria.fr/coqexchange/news/
+    - title: Gagallium
+      description: ""
+      url: http://gallium.inria.fr/blog
+    - title: Gregory Malecha's blog
+      description: ""
+      url: https://gmalecha.github.io
+    - title: Joachim Breitner's blog posts on Coq
+      description: ""
+      url: http://www.joachim-breitner.de/blog/tag/Coq
+    - title: Lysxia's blog
+      description: ""
+      url: https://blog.poisson.chat
+    - title: MIT PLV blog posts on Coq
+      description: ""
+      url: http://plv.csail.mit.edu/blog/category/coq.html
+    - title: PLClub Blog
+      description: ""
+      url: https://www.seas.upenn.edu/~plclub/blog/
+    - title: "Poleiro: a Coq blog by Arthur Azevedo de Amorim"
+      description: ""
+      url: http://poleiro.info
+    - title: Ralf Jung's blog posts on Coq
+      description: ""
+      url: https://www.ralfj.de/blog/categories/coq.html
+    - title: Thomas Letan's blog posts on Coq
+      description: ""
+      url: https://soap.coffee/~lthms/tags/coq.html
+  - title: Books
+    links:
+    - title: Coq'Art
+      description: The first book dedicated to Coq.
+      url: https://www.labri.fr/perso/casteran/CoqArt/
+    - title: Software Foundations
+      description: Series of Coq-based textbooks on logic, functional programming, and foundations of programming languages, aimed at being accessible to beginners.
+      url: https://softwarefoundations.cis.upenn.edu
+    - title: "Volume 1: Logical Foundations"
+      description: Introduction to functional programming, basic concepts of logic, and computer-assisted theorem proving.
+      url: https://softwarefoundations.cis.upenn.edu/lf-current/index.html
+    - title: "Volume 2: Programming Language Foundations"
+      description: Introduction to the theory of programming languages, including operational semantics, Hoare logic, and static type systems.
+      url: https://softwarefoundations.cis.upenn.edu/plf-current/index.html
+    - title: "Volume 3: Verified Functional Algorithms"
+      description: Demonstration of how a variety of fundamental data structures can be specified and verified.
+      url: https://softwarefoundations.cis.upenn.edu/vfa-current/index.html
+    - title: "Volume 4: QuickChick"
+      description: Introduction to tools for combining randomized property-based testing with formal specification and proof.
+      url: https://softwarefoundations.cis.upenn.edu/qc-current/index.html
+    - title: "Volume 5: Verifiable C"
+      description: An extended tutorial on specifying and verifying C programs using the Verified Software Toolchain.
+      url: https://softwarefoundations.cis.upenn.edu/vc-current/index.html
+    - title: "Volume 6: Separation Logic Foundations"
+      description: An introduction to separation logic and how to build program verification tools on top of it.
+      url: https://softwarefoundations.cis.upenn.edu/slf-current/index.html
+    - title: Certified Programming with Dependent Types
+      description: Textbook about practical engineering with Coq which teaches advanced practical tricks and a very specific style of proof.
+      url: http://adam.chlipala.net/cpdt/
+    - title: Program Logics for Certified Compilers
+      description: Book that explains how to construct program logics using separation logic, accompanied by a formal model in Coq which is applied to the Clight programming language and other examples.
+      url: https://www.cs.princeton.edu/~appel/papers/plcc.pdf
+    - title: Formal Reasoning About Programs
+      description: Book that simultaneously provides a general introduction to formal logical reasoning about the correctness of programs and to using Coq for this purpose.
+      url: http://adam.chlipala.net/frap/
+    - title: Programs and Proofs
+      description: Book that gives a brief and practically-oriented introduction to interactive proofs in Coq which emphasizes the computational nature of inductive reasoning about decidable propositions via a small set of primitives from the SSReflect proof language.
+      url: https://ilyasergey.net/pnp/
+    - title: Computer Arithmetic and Formal Proofs
+      description: Book that describes how to formally specify and verify floating-point algorithms in Coq using the Flocq library.
+      url: https://www.sciencedirect.com/book/9781785481123/computer-arithmetic-and-formal-proofs
+    - title: The Mathematical Components book
+      description: Book oriented towards mathematically inclined users, focusing on the Mathematical Components library and the SSReflect proof language.
+      url: https://math-comp.github.io/mcb/
+    - title: Modeling and Proving in Computational Type Theory
+      description: Book covering topics in computational logic using Coq, including foundations, canonical case studies, and practical programming.
+      url: https://github.com/uds-psl/MPCTT
+    - title: Hydras & Co.
+      description: Continuously in-progress book and library on Kirby and Paris' hydra battles and other entertaining formalized mathematics in Coq, including a proof of the Gödel-Rosser first incompleteness theorem.
+      url: https://github.com/coq-community/hydra-battles
+  - title: Course Material
+    links:
+    - title: An Introduction to MathComp-Analysis
+      description: Lecture notes on getting started with the Mathematical Components library and using it for classical reasoning and real analysis.
+      url: https://staff.aist.go.jp/reynald.affeldt/documents/karate-coq.pdf
+    - title: Foundations of Separation Logic
+      description: Introduction to using separation logic to reason about sequential imperative programs in Coq.
+      url: https://chargueraud.org/teach/verif/
+    - title: Floating-Point Numbers and Formal Proof
+      description: Introductory course on Coq real numbers and floating-point numbers from the Flocq library.
+      url: https://github.com/thery/FlocqLecture
+    - title: Introduction to the Theory of Computation
+      description: Formalization to support an undergraduate course on the theory of computation, including languages and Turing machines.
+      url: https://gitlab.com/umb-svl/turing
+    - title: Lectures on Software Foundations
+      description: Material on the Software Foundations series of textbooks, including a series of YouTube videos.
+      url: https://github.com/clarksmr/sf-lectures
+    - title: MathComp School
+      description: Coq sources for lessons and exercises that introduce the SSReflect proof language and the Mathematical Components library.
+      url: https://github.com/gares/math-comp-school-2022
+    - title: Mechanized Semantics
+      description: Companion Coq sources for a course on programming language semantics at Collège de France.
+      url: https://github.com/xavierleroy/cdf-mech-sem
+    - title: Program Logics
+      description: Companion Coq sources for a course on program logics at Collège de France.
+      url: https://github.com/xavierleroy/cdf-program-logics
+    - title: Program verification with types and logic
+      description: Lectures and exercise material for a course in programming language semantics, type systems and program logics, using Coq, at Radboud University Nijmegen.
+      url: https://gitlab.science.ru.nl/program-verification/course-2023-2024
+    - title: Proofs and Reliable Programming using Coq
+      description: Introduction to developing and verifying programs with Coq.
+      url: https://team.inria.fr/stamp/proofs-and-reliable-programming-using-coq-2022/
+  - title: Tutorials and Hints
+    links:
+    - title: Coq'Art Exercises and Tutorials
+      description: Coq code and exercises from the Coq'Art book, including additional tutorials.
+      url: https://github.com/coq-community/coq-art
+    - title: Coq in a Hurry
+      description: Introduction to how Coq can be used to define logical concepts and functions and reason about them.
+      url: http://cel.archives-ouvertes.fr/inria-00001173
+    - title: Coq requirements in Common Criteria evaluations
+      description: Guide on how to write readable and reviewable Coq code in high assurance applications.
+      url: https://inria.hal.science/hal-04452421
+    - title: Coq Tactics in Plain English
+      description: Guide to Coq tactics with explanations and examples.
+      url: https://charlesaverill.github.io/ctpe/
+    - title: Learn X in Y minutes where X=Coq
+      description: Whirlwind tour of Coq as a language.
+      url: https://learnxinyminutes.com/docs/coq/
+    - title: Lemma Overloading
+      description: Demonstration of design patterns for programming and proving with canonical structures.
+      url: https://github.com/coq-community/lemma-overloading
+    - title: MathComp Tutorial Materials
+      description: Source code for Mathematical Components tutorials.
+      url: https://github.com/math-comp/tutorial_material
+    - title: Mike Nahas's Coq Tutorial
+      description: Basics of using Coq to write formal proofs.
+      url: https://mdnahas.github.io/doc/nahas_tutorial.html
+    - title: Tricks in Coq
+      description: Tips, tricks, and features in Coq that are hard to discover.
+      url: https://github.com/coq-community/coq-tricks

@@ -1,0 +1,318 @@
+- title: Studying
+  subcategories:
+  - title: Courses
+    links:
+    - title: MIT OCW Economics
+      description: Over 100 courses covering all major fields of economics. Courses include prerequisites, recommended textbooks, lecture slides, and assignments. Undergraduate and graduate programs.
+      url: http://ocw.mit.edu/courses/economics/
+    - title: edX Economics
+      description: Introductory topics, few prerequisites.
+      url: https://www.edx.org/course/subject/economics-finance
+    - title: "Khan Academy: Economics"
+      description: Elementary topics.
+      url: https://www.khanacademy.org/economics-finance-domain
+  - title: Useful Materials
+    links:
+    - title: Academic Search
+      description: Search across `.edu` and other educational domains. These materials are more reliable than the big Internet.
+      url: https://cse.google.com/cse/publicurl?cx=002720237717066476899:e55ib8o11ka
+    - title: Foundational Equations of Economics
+      description: These equations show principles behind "thinking like an economist". Graduate textbooks put these equiations in context.
+      url: http://economics.stackexchange.com/questions/35/what-are-the-foundational-equations-of-economics
+    - title: IGM Economic Experts Panel
+      description: Top economists reflect on policy-related issues. Some answers contain useful details.
+      url: http://www.igmchicago.org/igm-economic-experts-panel
+    - title: AEA Resources for Economists
+      description: A list of useful links maintained by the American Economic Association.
+      url: http://rfe.org/
+- title: Research
+  subcategories:
+  - title: Portals
+    links:
+    - title: RePEc
+      description: "Web services for economic researchers: bibliography, blog aggregator, new working papers, software."
+      url: http://repec.org/
+    - title: "Federal Reserve Bank of St. Louis: Web Services"
+      description: A list of helpful services.
+      url: https://research.stlouisfed.org/resources.html
+  - title: Articles and Working Papers
+    links:
+    - title: IDEAS RePEc
+      description: "The largest database of economics publications (2,000,000 items). Searching through papers is easier with Google: ``site:ideas.repec.org <search term>``. Index sources mentioned below."
+      url: https://ideas.repec.org/
+    - title: NBER
+      description: Working papers by major researchers. Many of these papers get published in peer-reviewed journal.
+      url: http://nber.org/papers.html
+    - title: SSRN Economics
+      description: Working papers, no journal publications.
+      url: http://ssrn.com/en/index.cfm/ern/
+    - title: Google Scholar
+      description: Searching academic literature in general. Features author pages and citation counters. If you look for economic writings only, IDEAS would be more powerful.
+      url: http://scholar.google.com/
+  - title: Data
+    description: Datasets
+    links:
+    - title: FRED2
+      description: 380,000 (macro) time series from 80 sources. Supports plugins for importing data into Excel, Stata, R, and others. Has a mobile app.
+      url: https://research.stlouisfed.org/fred2/
+    - title: World Bank Data
+      description: International macro time series. Has data import plugins.
+      url: http://data.worldbank.org/
+    - title: IMF Data
+      description: The standard reference for macro data.
+      url: http://www.imf.org/en/Data
+    - title: Quandl
+      description: Aggregate financial and economic data from multiple sources. Some data vendors sell their data via this service. Good integration with statistical software.
+      url: https://www.quandl.com/
+    - title: MEDevEcon
+      description: Data related to development economics.
+      url: https://sites.google.com/site/medevecon/devecondata
+    - title: "Monetary Economics: Data Sources"
+      description: Overview of macro data sources.
+      url: https://sites.google.com/site/davesmant/various/data-sets-sources
+    - title: OFFSTATS
+      description: Links to official data sources by country and subject.
+      url: http://www.offstats.auckland.ac.nz/
+    - title: International Open Government Dataset Search
+      description: Over 1,000,000 government datasets. When works, this service looks [like this](http://web.archive.org/web/20140815054106/http://logd.tw.rpi.edu/node/9903). Otherwise, you'll see a 403 error.
+      url: https://logd.tw.rpi.edu//node/9903
+    - title: Dataset Search Engine
+      description: Google-based search over 200 data sources, including those mentioned here. You can use Google [search operators](http://www.googleguide.com/advanced_operators_reference.html) here.
+      url: https://cse.google.com/cse/publicurl?cx=002720237717066476899:v2wv26idk7m
+    - title: StackExchange Open Data
+      description: If you haven't found the data you were looking for, you can ask it here.
+      url: http://opendata.stackexchange.com/
+    - title: Reddit /r/datasets
+      description: One more place to request datasets.
+      url: https://www.reddit.com/r/datasets
+  - title: Software
+    description: Writing
+    links:
+    - title: LaTeX
+      description: Economists write in LaTeX because it handles mathematics and references better than Word or LibreOffice. If you write regularly, LaTeX is worth learning.
+      url: https://www.latex-project.org/
+    - title: Beamer
+      description: A LaTeX class for presentations.
+      url: https://www.ctan.org/pkg/beamer?lang=en
+    - title: TikZ
+      description: An extension for drawing graphs. A [how-to](http://cremeronline.com/LaTeX/minimaltikz.pdf) and a [manual](http://www.texample.net/media/pgf/builds/pgfmanualCVS2012-11-04.pdf).
+      url: http://www.texample.net/tikz/examples/
+    - title: LyX
+      description: A free and simple editor for LaTeX.
+      url: http://www.lyx.org/
+    - title: Zotero
+      description: Bibliography management. Also install (a) Zotero browser plugin to import papers from RePEc to your library; (b) Zotero-LyX plugin to cite literature easily.
+      url: https://www.zotero.org/
+    - title: Git
+      description: A version control system. Useful if you want to revert changes done months ago or collaborate with other authors. DropBox also has version control, but Git is more explicit. A [short intro](http://rogerdudler.github.io/git-guide/). Or use [GitHub Desktop](https://desktop.github.com/) if you like it simple.
+      url: https://git-scm.com/downloads
+    - title: Mendeley
+      description: "Bibliography management. Support synchronization on multiple plateforms: Mac, Windows, Ipad, Phone..."
+      url: https://www.mendeley.com
+    - title: Stata
+      description: "An industry standard for statistical computations in economics. Free alternatives:"
+      url: http://www.stata.com/
+    - title: IPython
+      description: "A Python-based environment. Econometric analysis is done with free packages: statsmodels, SciPy, NumPy, pandas."
+      url: http://ipython.org/
+    - title: RStudio
+      description: An R-based environment. R is the standard language among statisticians, so the R repositories often contain specialized libraries not available in other languages.
+      url: https://www.rstudio.com/
+    - title: Matlab
+      description: "An industry standard for modeling and numerical optimization in economics. Free alternatives:"
+      url: http://www.mathworks.com/products/matlab/
+    - title: Octave
+      description: ""
+      url: https://www.gnu.org/software/octave/
+    - title: Julia
+      description: High-level dynamic programming language designed to address the needs of high-performance numerical analysis and computational science.
+      url: https://julialang.org/
+    - title: Mathematica
+      description: Symbolic computations. Free alternative
+      url: https://www.wolfram.com/mathematica/
+    - title: Sage
+      description: ""
+      url: http://www.sagemath.org/
+    - title: Julia
+      description: An open source scientific computing softerware.
+      url: https://julialang.org/
+    - title: GitHub
+      description: A repository for code and data. Publishing research here is not a common practice, but it's more convenient that alternatives (university home page, DropBox, etc.).
+      url: https://github.com/
+    - title: GitHub Pages
+      description: Simple static websites.
+      url: https://pages.github.com/
+    - title: GitHub LFS
+      description: Large file storage.
+      url: https://git-lfs.github.com/
+    - title: IPython Notebooks
+      description: An interactive alternative to LaTeX and Word. See examples how notebooks look like in [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) and [the gallery](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks).
+      url: http://ipython.org/
+    - title: Most common programs used by Economists
+      description: A community-managed list of common software.
+      url: http://economics.stackexchange.com/questions/5853/most-common-programs-used-by-economists
+    - title: "Software for Researchers: New Data and Applications"
+      description: Covers software mentioned above and some more.
+      url: https://antontarasenko.com/2016/01/14/software-for-research/
+  - title: Useful Materials
+    links:
+    - title: How to efficiently manage a statistical analysis project?
+      description: ""
+      url: http://stats.stackexchange.com/questions/2910/how-to-efficiently-manage-a-statistical-analysis-project
+    - title: Top Authors
+      description: ""
+      url: https://ideas.repec.org/top/top.person.all.html
+    - title: Economic Institutions
+      description: ""
+      url: https://ideas.repec.org/top/top.inst.nbcites.html
+    - title: Research Items
+      description: ""
+      url: https://ideas.repec.org/top/top.item.nbcites.html
+    - title: Software Items
+      description: ""
+      url: http://logec.repec.org/scripts/itemstat.pf?type=redif-software
+- title: Discussions
+  links:
+  - title: EconAcademics.org
+    description: ""
+    url: http://econacademics.org/
+  - title: Economist's View
+    description: Mark Thoma
+    url: http://economistsview.typepad.com/
+  - title: Grasping Reality
+    description: Brad DeLong
+    url: http://delong.typepad.com/
+  - title: Marginal Revolution
+    description: Tyler Cowen and Alex Tabarrok
+    url: http://marginalrevolution.com/
+  - title: VOX CEPR
+    description: Members of CEPR
+    url: http://www.voxeu.org/
+  - title: Economics Blog Search
+    description: A Google-based search service for aforementioned blogs.
+    url: https://cse.google.com/cse/publicurl?cx=002720237717066476899:i_zfef5fawa
+  - title: AEA Blog Directory
+    description: The list of major economic blogs.
+    url: https://www.aeaweb.org/rfe/showCat.php?cat_id=96
+  - title: StackExchange Economics
+    description: A Q&A website where you can ask and answer questions.
+    url: http://economics.stackexchange.com/
+  - title: /r/GoodEconomics/
+    description: Selected pieces on economic issues.
+    url: https://www.reddit.com/r/GoodEconomics/
+  - title: /r/EconPapers/
+    description: Discussing economic papers.
+    url: https://www.reddit.com/r/EconPapers/
+  - title: Academic Economics
+    description: A community with rooms to discuss economics and help members with exercises
+    url: https://discord.gg/n9V7hjNtPV
+- title: Career
+  subcategories:
+  - title: Undergraduate
+    links:
+    - title: "QS World University Rankings by Subject 2016 - Economics & Econometrics"
+      description: ""
+      url: "http://www.topuniversities.com/university-rankings/university-subject-rankings/2016/economics-econometrics#sorting=rank+region=+country=+faculty=+stars=false+search="
+    - title: Academic Ranking of World Universities in Economics / Business
+      description: ""
+      url: http://www.shanghairanking.com/SubjectEcoBus2015.html
+  - title: Graduate
+    links:
+    - title: "American Economic Association: Graduate Training in Economics"
+      description: Overview of the programs, requirements, and advices to those considering a PhD program in economics.
+      url: https://www.aeaweb.org/gradstudents/index.php
+  - title: Faculty
+    links:
+    - title: Job Openings for Economists
+      description: The job board by the American Economic Association.
+      url: https://www.aeaweb.org/joe/
+    - title: Econ Jobs Postings
+      description: List of academic job openings.
+      url: https://econjobmarket.org/positions
+    - title: Economics Job Market Rumors
+      description: List of job openings for economists. Informal.
+      url: http://www.econjobrumors.com/wiki.php
+- title: Economics on GitHub
+  description: Sorted alphabetically
+  subcategories:
+  - title: Economists
+    links:
+    - title: davidrpugh
+      description: Institute for New Economic Thinking, Oxford Martin School; Oxford Mathematical Institute, Oxford, UK.
+      url: https://github.com/davidrpugh
+    - title: gboehl
+      description: Universität Bonn, Bonn, Germany.
+      url: https://github.com/gboehl
+    - title: hmgaudecker
+      description: Universität Bonn, Bonn, Germany.
+      url: https://github.com/hmgaudecker
+    - title: jesusfv
+      description: ""
+      url: https://github.com/jesusfv
+    - title: jstac
+      description: Australian National University, Canberra, Australia.
+      url: https://github.com/jstac
+    - title: mwt
+      description: Northwestern University, USA
+      url: https://github.com/mwt
+    - title: nathanlane
+      description: Institute for International Economic Studies, Stockholm, Sweden.
+      url: https://github.com/nathanlane
+    - title: nealbob
+      description: Australian National University, Canberra, Australia.
+      url: https://github.com/nealbob
+    - title: robertdkirkby
+      description: ""
+      url: https://github.com/robertdkirkby
+    - title: trickvi
+      description: Hagstofa Íslands, Iceland.
+      url: https://github.com/trickvi
+  - title: Projects
+    links:
+    - title: EconForge
+      description: Team around Pablo Winant providing packages to solve economic models.
+      url: https://github.com/EconForge
+    - title: economics-book
+      description: Economics Textbook (Openstax).
+      url: https://github.com/philschatz/economics-book
+    - title: econpizza
+      description: Toolbox to solve and simulate nonlinear models with heterogeneous agents.
+      url: https://github.com/gboehl/econpizza
+    - title: fecon235
+      description: Computational tools for financial economics, Python code base and tutorials using Jupyter notebooks, includes data retrieval, graphics, and optimization.
+      url: https://github.com/rsvp/fecon235
+    - title: macro_puzzles
+      description: A list of puzzles in macroeconomics.
+      url: https://github.com/gboehl/macro_puzzles
+    - title: pydsge
+      description: Tools to solve, filter, and estimate DSGE models with occasionally binding constraints.
+      url: https://github.com/gboehl/pydsge
+    - title: pyeconomics
+      description: Computational economics in Python.
+      url: https://github.com/davidrpugh/pyeconomics
+    - title: QuantEcon
+      description: A library for quantitative economics.
+      url: https://github.com/QuantEcon/
+    - title: quantecon_nyu_2016
+      description: Topics in Computational Economics
+      url: https://github.com/jstac/quantecon_nyu_2016
+    - title: VFI Toolkit
+      description: Matlab toolkit for Value Function Iteration on GPU.
+      url: https://github.com/vfitoolkit
+    - title: zice-2014
+      description: Course materials for Zurich Initiative for Computational Economics (ZICE) 2014.
+      url: https://github.com/davidrpugh/zice-2014
+- title: Links Sent by Readers
+  links:
+  - title: Deveconodata Blogspot
+    description: Development economics datasets. Updated regularly.
+    url: http://devecondata.blogspot.com/
+  - title: Economics Games
+    description: Free online classroom games for teaching economics.
+    url: http://economics-games.com/
+  - title: Quantitative Economics
+    description: Lecture series by Thomas J. Sargent and John Stachurski using Python computational tools.
+    url: https://lectures.quantecon.org/py/index.html
+  - title: Top 100 Economics Blogs
+    description: Links to popular economics blogs, with brief descriptions.
+    url: https://www.intelligenteconomist.com/top-economics-blogs-2016/

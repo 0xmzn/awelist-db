@@ -1,0 +1,183 @@
+- title: Resources
+  subcategories:
+  - title: Basics
+    links:
+    - title: WebAssembly MDN
+      description: ""
+      url: https://developer.mozilla.org/en-US/docs/WebAssembly
+    - title: WebAssembly Specification
+      description: ""
+      url: https://webassembly.github.io/spec/
+  - title: Articles
+    links:
+    - title: What is WebAssembly?
+      description: Eric Elliott, 2015.
+      url: https://medium.com/javascript-scene/what-is-webassembly-the-dawn-of-a-new-era-61256ec5a8f6
+    - title: 7 Things You Should Know About WebAssembly
+      description: Sebastian Peyrott, 2015.
+      url: https://auth0.com/blog/7-things-you-should-know-about-web-assembly/
+    - title: WebAssembly Demystified
+      description: Andre Weissflog, 2017.
+      url: https://floooh.github.io/2017/06/09/webassembly-demystified.html
+    - title: Why WebAssembly?
+      description: Andreas Rossberg, 2018.
+      url: https://medium.com/dfinity/why-webassembly-f21967076e4
+    - title: The world's easiest introduction to WebAssembly
+      description: Martin Olsansky, 2019.
+      url: https://medium.com/free-code-camp/webassembly-with-golang-is-fun-b243c0e34f02
+    - title: "The Future of Programming: WebAssembly & Life After JavaScript"
+      description: Eric Elliott, 2024.
+      url: https://www.sitepoint.com/future-programming-webassembly-life-after-javascript/
+    - title: The Web Assembles
+      description: Chris Price and Colin Eberhardt, 2017.
+      url: https://blog.scottlogic.com/ceberhardt/assets/white-papers/the-web-assembles.pdf
+    - title: An Empirical Study of Real-World WebAssembly Binaries
+      description: Aaron Hilbig, Daniel Lehmann, and Michael Pradel, 2021.
+      url: https://dlehmann.eu/publications/WasmBench-www2021.pdf
+    - title: "Not So Fast: Analyzing the Performance of WebAssembly vs. Native Code"
+      description: Abhinav Jangda, Bobby Powers, Emery D. Berger, and Arjun Guha, 2019.
+      url: https://www.usenix.org/system/files/atc19-jangda.pdf
+    - title: Provably-Safe Multilingual Software Sandboxing using WebAssembly
+      description: Jay Bosamiya, Wen Shih Lim, and Bryan Parno, 2022.
+      url: https://www.usenix.org/system/files/sec22-bosamiya.pdf
+    - title: "Wasabi: A Framework for Dynamically Analyzing WebAssembly"
+      description: Daniel Lehmann and Michael Pradel, 2019.
+      url: https://software-lab.org/publications/asplos2019_Wasabi.pdf
+    - title: Bringing the Web up to Speed with WebAssembly
+      description: Andreas Haas, Andreas Rossberg, Derek L. Schuff, Ben L. Titzer, Michael Holman, Dan Gohman, Luke Wagner, Alon Zakai, JF Bastien, 2017.
+      url: https://github.com/WebAssembly/spec/blob/main/papers/pldi2017.pdf
+  - title: Books
+    links:
+    - title: Rust and WebAssembly
+      description: Open-source book describing how to use Rust and WebAssembly together.
+      url: https://rustwasm.github.io/docs/book/
+    - title: Programming WebAssembly with Rust
+      description: Kevin Hoffman, 2019.
+      url: https://pragprog.com/titles/khrust/programming-webassembly-with-rust/
+    - title: The Art of WebAssembly
+      description: Rick Battagline, 2021.
+      url: https://nostarch.com/art-webassembly
+  - title: Videos
+    links:
+    - title: WebAssembly
+      description: Nick Bray, 2015.
+      url: https://www.youtube.com/watch?v=NhAPPQqKCi8
+    - title: What is WebAssembly?
+      description: Lin Clark, 2017.
+      url: https://www.youtube.com/watch?v=HktWin_LPf4
+    - title: Get Going with WebAssembly
+      description: Johan Brandhorst, 2018.
+      url: https://www.youtube.com/watch?v=iTrx0BbUXI4
+    - title: WebAssembly and the Death of JavaScript
+      description: Colin Eberhardt, 2018.
+      url: https://www.youtube.com/watch?v=pBYqen3B2gc
+- title: Projects
+  subcategories:
+  - title: Compilers
+    links:
+    - title: Emscripten
+      description: Compile C and C++ to WebAssembly.
+      url: https://emscripten.org/
+    - title: AssemblyScript
+      description: TypeScript-like language compiled to WebAssembly.
+      url: https://www.assemblyscript.org/
+    - title: Binaryen
+      description: Compiler infrastructure for WebAssembly.
+      url: https://github.com/WebAssembly/binaryen
+    - title: TinyGo
+      description: Go compiler for WebAssembly.
+      url: https://tinygo.org/
+    - title: SEMAPRAX
+      description: Experimental agent-native systems programming language with stable semantic identity and a bounded WebAssembly Core output lane.
+      url: https://wavect.io/semaprax/
+  - title: Runtimes
+    links:
+    - title: Wasmtime
+      description: Standalone WebAssembly runtime.
+      url: https://wasmtime.dev/
+    - title: WasmEdge
+      description: High-performance WebAssembly runtime.
+      url: https://github.com/WasmEdge/WasmEdge
+    - title: WAVM
+      description: WebAssembly virtual machine.
+      url: https://github.com/WAVM/WAVM
+    - title: Wasm3
+      description: Small, fast WebAssembly interpreter.
+      url: https://github.com/wasm3/wasm3
+    - title: Wasmer
+      description: WebAssembly runtime for desktop, cloud, and edge.
+      url: https://wasmer.io/
+  - title: Libraries
+    links:
+    - title: wasm-bindgen
+      description: Interoperability between Rust and JavaScript.
+      url: https://github.com/rustwasm/wasm-bindgen
+    - title: wasmer-js
+      description: WebAssembly runtime for JavaScript.
+      url: https://github.com/wasmerio/wasmer-js
+    - title: wasm-pack
+      description: Build, test, and publish Rust-generated Wasm.
+      url: https://github.com/rustwasm/wasm-pack
+    - title: Wabt
+      description: WebAssembly binary tolkit.
+      url: https://github.com/WebAssembly/wabt
+    - title: WASI
+      description: WebAssembly system interface.
+      url: https://github.com/WebAssembly/WASI
+    - title: Vedaksha
+      description: Rust astronomical ephemeris and Vedic computation library shipping a zero-data WebAssembly package for browsers and edge runtimes.
+      url: https://github.com/arthiqlabs/vedaksha
+    - title: SpriteStudio Player for wgpu
+      description: "Rust player for SpriteStudio animations, shipped to the browser as a WebAssembly package that renders with WebGPU (an npm package and a `<ss-player-webgpu>` element). [SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/) is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations."
+      url: https://github.com/cri-middleware/SSPlayerForWgpu
+  - title: Tools
+    links:
+    - title: Wasm Explorer
+      description: Visualize and debug WebAssembly binaries.
+      url: https://mbebenita.github.io/WasmExplorer/
+    - title: wasm2c
+      description: Convert WebAssembly binaries to C.
+      url: https://github.com/WebAssembly/wabt/tree/main/wasm2c
+    - title: Cross-Origin Isolation Checker
+      description: Check whether a page is cross-origin isolated (COOP/COEP), the requirement for SharedArrayBuffer and multithreaded WebAssembly.
+      url: https://app.cinevva.com/tools/cross-origin-isolation-checker
+    - title: SQLiteLens Studio
+      description: Desktop-grade in-browser SQLite workbench & ERD studio running 100% locally via WebAssembly.
+      url: https://github.com/aaronaltherr1-png/sqlite-lens
+    - title: Nyxiontech PDF Tools
+      description: In-browser toolkit of 25 PDF and image tools, including OCR and background removal, running fully client-side on WebAssembly with no backend.
+      url: https://github.com/jurecki007/nyxiontech-tools
+    - title: ConvertX
+      description: Free in-browser video-to-audio converter that extracts high-quality 320kbps MP3 or lossless 16-bit WAV entirely client-side with WebAssembly; no upload, no sign-up.
+      url: https://convertx.site
+    - title: KBLimit
+      description: Free browser-local image compressor, HEIC converter (via locally bundled `libheif-js` WebAssembly), and binary EXIF metadata scrubber targeting exact KB limits with zero server uploads.
+      url: https://kblimit.com/
+    - title: Free Image Compressor
+      description: Batch image compressor and converter running client-side with jSquash WebAssembly codecs (MozJPEG, WebP, AVIF, JPEG XL, OxiPNG), with resizing and ZIP download; images are not uploaded.
+      url: https://free-image-compressor.web-free.site/
+    - title: COOP/COEP Header Checker
+      description: Paste a page's response headers to see why SharedArrayBuffer and Wasm threads are unavailable, and copy COOP/COEP config for Nginx, Apache, Netlify, Vercel, Express, Vite or Next.js.
+      url: https://evonx.ai/tools/cross-origin-isolation-checker
+  - title: Frameworks
+    links:
+    - title: Blazor
+      description: .NET web framework running on WebAssembly.
+      url: https://blazor.net/
+    - title: Yew
+      description: Rust framework for building web applications using WebAssembly.
+      url: https://yew.rs/
+    - title: Leptos
+      description: Full-stack Rust framework for WebAssembly web apps.
+      url: https://github.com/leptos-rs/leptos
+- title: Communities
+  links:
+  - title: WebAssembly GitHub Organization
+    description: ""
+    url: https://github.com/WebAssembly
+  - title: W3C WebAssembly Group
+    description: ""
+    url: https://www.w3.org/wasm/
+  - title: WebAssembly Subreddit
+    description: ""
+    url: https://www.reddit.com/r/webassembly/

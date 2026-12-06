@@ -1,0 +1,1210 @@
+- title: Awesome Game Boy Development
+  links:
+  - title: Join us on Discord
+    description: A curated list of awesome Game Boy (Color) Development resources, tools, docs, related projects and open-source ROMs. Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
+    url: https://gbdev.io/chat.html
+- title: Introduction
+  links:
+  - title: The Game Boy, a hardware autopsy
+    description: ""
+    url: https://www.youtube.com/playlist?list=PLu3xpmdUP-GRDp8tknpXC_Y4RUQtMMqEu
+  - title: The Ultimate Game Boy Talk
+    description: ""
+    url: https://media.ccc.de/v/33c3-8029-the_ultimate_game_boy_talk
+- title: Community
+  links:
+  - title: Chat channels
+    description: ""
+    url: https://gbdev.io/chat
+  - title: Forum
+    description: ""
+    url: https://gbdev.gg8.se/forums/
+- title: Documentation
+  links:
+  - title: Pan Docs
+    description: The single, most comprehensive technical reference to Game Boy available to the public. Corrected, updated and maintained by the community.
+    url: https://gbdev.github.io/pandocs/
+  - title: The Cycle-Accurate Game Boy Docs
+    description: A precise documentation by AntonioND to make a cycle-accurate Game Boy emulator.
+    url: https://github.com/AntonioND/giibiiadvance/blob/master/docs/TCAGBD.pdf
+  - title: Complete Technical Reference
+    description: by Gekkio.
+    url: https://gekkio.fi/files/gb-docs/gbctr.pdf
+  - title: "Game Boy Architecture: A Practical Analysis"
+    description: by Rodrigo Copetti.
+    url: https://www.copetti.org/writings/consoles/game-boy/
+  - title: Game Boy Project Report
+    description: Report of an hardware [emulator](https://github.com/kitsuneh/SVGameBoy) (on a Terasic DE1-SoC Board) developed as final project for the CSEE4840 Embedded Systems Design course at Columbia University.
+    url: http://www.cs.columbia.edu/~sedwards/classes/2019/4840-spring/reports/GameBoy.pdf
+  subcategories:
+  - title: Opcodes
+    links:
+    - title: gb-opcodes
+      description: Opcodes table
+      url: https://gbdev.github.io/gb-opcodes/optables/
+    - title: RGBDS opcodes reference
+      description: A reference of all instructions, including short descriptions, cycle and byte counts, and explanations of flag modifications.
+      url: https://rgbds.gbdev.io/docs/gbz80.7
+  - title: Game Boy Color
+    links:
+    - title: Bootstrap ROM
+      description: ""
+      url: https://tcrf.net/Game_Boy_Color_Bootstrap_ROM
+    - title: Unused Palettes
+      description: ""
+      url: https://tcrf.net/Notes:Game_Boy_Color_Bootstrap_ROM
+    - title: Colorization palettes in the BIOS
+      description: ""
+      url: "https://forums.nesdev.org/viewtopic.php?p=114388#p114388"
+    - title: Boot ROM Disassembly
+      description: ""
+      url: https://gist.github.com/drhelius/6063265
+    - title: GBC Hicolour notes
+      description: A technical note regarding Hicolour mode trick for Game Boy Color and its realization in the GBC game “Crystalis”.
+      url: https://romhack.github.io/doc/gbcHiColour/
+  - title: Hardware
+    links:
+    - title: DMG Schematics
+      description: Hardware schematics.
+      url: http://gbdev.gg8.se/wiki/articles/DMG_Schematics
+    - title: The Game Boy Project
+      description: Provides a study on the hardware and detailed constructional information for the implementation of three 8-bit bidirectional parallel ports.
+      url: http://marc.rawer.de/Gameboy/Docs/GBProject.pdf
+    - title: Related custom hardware
+      description: by Gekkio.
+      url: https://github.com/Gekkio/gb-hardware
+    - title: ESP8266 GB Dev Board
+      description: Dev board for Game Boy accessories development, powered by ESP8266.
+      url: https://github.com/applefreak/esp8266-gameboy-dev-board
+    - title: fruttenboel
+      description: Page with loads of information on the hardware, custom boards to interface with the console and other related projects.
+      url: https://web.archive.org/web/20220628023315/https://verhoeven272.nl/fruttenboel/Gameboy/index.html
+    - title: Game Boy hardware database
+      description: Data and photos of various types of Game Boy consoles.
+      url: https://gbhwdb.gekkio.fi/
+    - title: dmg-schematics
+      description: Schematics and annotated overlay for the DMG-CPU B chip, extracted from die photos, made with KiCad. Also contains Electric VLSI library with layouts for some of the cells and memories.
+      url: https://github.com/msinger/dmg-schematics
+  - title: Peripherals
+    links:
+    - title: Dan Docs
+      description: Obscure Game Boy hardware documentation.
+      url: https://shonumi.github.io/dandocs.html
+    - title: Edge of Emulation
+      description: ", a series of articles about emulating and investigating Game Boy accessories. Also available as [technical documents](https://github.com/shonumi/gbe-plus/tree/master/src/docs/technical) in the GBE- emulator documentation."
+      url: https://shonumi.github.io/articles.html
+    - title: Mobile Adapter GB
+      description: Internet connectivity and DLC on the Game Boy Color.
+      url: https://shonumi.github.io/articles/art14.html
+    - title: The Game Boy Printer
+      description: ""
+      url: https://shonumi.github.io/articles/art2.html
+    - title: Pocket Sonar
+      description: A blue cart with built-in sonar hardware.
+      url: https://shonumi.github.io/articles/art13.html
+    - title: Zok Zok Heroes
+      description: Zok Zok Heroes' Full Changer, a motion-activated accessory.
+      url: https://shonumi.github.io/articles/art8.html
+    - title: Infrared Madness
+      description: Infrared communication on the Game Boy Color.
+      url: https://shonumi.github.io/articles/art11.html
+    - title: Game Boy 4-Player Adapter
+      description: DMG-07.
+      url: https://shonumi.github.io/articles/art9.html
+    - title: Barcode Boy
+      description: The first Game Boy card-scanner.
+      url: https://shonumi.github.io/articles/art7.html
+    - title: Barcode Taisen Bardigun
+      description: A late 90s DMG-GBC barcode reader.
+      url: https://shonumi.github.io/articles/art6.html
+    - title: DMG-07 Technical Documentation
+      description: ""
+      url: https://raw.githubusercontent.com/shonumi/gbe-plus/master/src/docs/technical/DMG_07.txt
+    - title: Game Boy Camera RE
+      description: Documentation about GB Camera and tools used to reverse engineer it by using Arduino.
+      url: https://github.com/AntonioND/gbcam-rev-engineer
+    - title: Creating photo realistic images with neural networks and a Gameboy Camera
+      description: ""
+      url: http://www.pinchofintelligence.com/photorealistic-neural-network-gameboy/
+    - title: Ben Heck Reverse Engineers Game Boy Printer
+      description: "(Errata: the used thermal paper is expired, 4 colors are actually printable)."
+      url: https://www.youtube.com/watch?v=43FfJvd-YP4
+    - title: Mobile Game Boy Adapter
+      description: ""
+      url: https://bulbapedia.bulbagarden.net/wiki/Mobile_Game_Boy_Adapter
+    - title: GB KISS LINK MODEM
+      description: ""
+      url: http://nectaris.tg-16.com/GB-KISS-LINK-FAQ-hudson-gameboy-nectaris.html
+  - title: Cartridges
+    links:
+    - title: GB Flash Cartridges for Sale
+      description: A List of available, ready-made Game Boy Flash Cartridges.
+      url: https://bbbbbr.github.io/GameBoy-Flash-Carts/
+    - title: AntonioND's docs
+      description: Corrected schematics and infos on cartridge header data.
+      url: https://github.com/AntonioND/giibiiadvance/tree/master/docs
+    - title: Gekkio's Game Boy cartridge types
+      description: An overview on existing cartridge types.
+      url: http://gekkio.fi/blog/2015-02-14-mooneye-gb-gameboy-cartridge-types.html
+    - title: DMG-BEAN-02
+      description: ;
+      url: http://gekkio.fi/blog/2015-05-18-mooneye-gb-cartridge-analysis-dmg-bean-02.html
+    - title: MBC1
+      description: ;
+      url: http://gekkio.fi/blog/2015-05-17-mooneye-gb-cartridge-analysis-fortress-of-fear.html
+    - title: no MBC
+      description: .
+      url: http://gekkio.fi/blog/2015-02-28-mooneye-gb-cartridge-analysis-tetris.html
+    - title: MBC1
+      description: ""
+      url: https://wiki.tauwasser.eu/view/MBC1
+    - title: MBC2
+      description: ""
+      url: https://wiki.tauwasser.eu/view/MBC2
+    - title: MMM01
+      description: ""
+      url: https://wiki.tauwasser.eu/view/MMM01
+    - title: Game Boy Cartridges Schematics
+      description: Schematics for MBC2 and MBC3 types.
+      url: http://www.devrs.com/gb/files/gb.html
+    - title: Cartridges PCB photos
+      description: ""
+      url: https://imgur.com/a/D5bpC
+    - title: MBC1+RAM+Battery cartridge Schematic
+      description: First schematics by Jeff Frohwein.
+      url: http://www.devrs.com/gb/files/mbc1.gif
+    - title: MBC1 and MBC2 cartridges circuits
+      description: and explanation on how these MBC bank switch and control RAM.
+      url: http://fms.komkon.org/GameBoy/Tech/Carts.html
+    - title: GB Rom List
+      description: Navigable table of every game released with details on their cartridges.
+      url: CartridgeList.csv
+    - title: Game Boy cartridge PCB photos
+      description: ""
+      url: http://gekkio.fi/blog/2016-03-19-game-boy-cartridge-pcb-photos.html
+    subcategories:
+    - title: Custom cartridges
+      links:
+      - title: Emulating a GameBoy Cartridge
+        description: Emulating the functionality of a Game Boy cartridge with the development board STM32F4.
+        url: https://dhole.github.io/post/gameboy_cartridge_emu_1/
+      - title: Wolf
+        description: Game Boy cartridge with co-processor.
+        url: http://www.happydaze.se/wolf/
+      - title: Homebrew-Gameboy-Cartridge
+        description: Eagle library, schematic, and board files for a cartridge PCB using an Atmel AT49F040 as ROM.
+        url: https://github.com/dwaq/Homebrew-Gameboy-Cartridge
+      - title: Homebrew Gameboy Color Cartridge
+        description: Board layout for an EEPROM powered cartridge.
+        url: https://github.com/Xyl2k/Gameboy-Color-Cartridge
+      - title: Nekocart
+        description: Open-source flash cartridge using an Xilinx CPLD as MBC5 ([Post](https://hackaday.io/project/41160-nekocart-cpld-gameboy-cartridge)).
+        url: https://github.com/zephray/NekoCart-GB
+      - title: Reiner Ziegler's Game Boy page
+        description: Commercial and homemade programmable cartridges and programming systems. Tutorials, wiring and schematics provided.
+        url: http://reinerziegler.de.mirrors.gg8.se/
+      - title: Gameboy-MBC5-MBC1-Hybrid
+        description: CPLD implementation of a MBC5/MBC1 Hybrid cartridge.
+        url: https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid
+    - title: Misc
+      links:
+      - title: Introduction to Game Boy Hacking
+        description: Workshop introducing basic assembly, debugging and reverse engineering.
+        url: http://pepijndevos.nl/sha2017/workshop.pdf
+      - title: GBSOUND.txt
+        description: A document detailing the Game Boy sound engine.
+        url: https://github.com/bwhitman/pushpin/blob/master/src/gbsound.txt
+      - title: gbdev FAQs
+        description: Must read by Jeff Frohwein.
+        url: http://www.devrs.com/gb/files/faqs.html
+      - title: Game Boy Bootrom
+        description: Commented dump of the DMG bootrom.
+        url: http://www.neviksti.com/DMG/DMG_ROM.asm
+      - title: Differences between the Z80 and the gameboy's processor
+        description: ""
+        url: http://www.z80.info/z80gboy.txt
+      - title: Gameboy 2BPP Graphics Format
+        description: Information on how the Game Boy interprets VRAM tile data to color pixels.
+        url: http://www.huderlem.com/demos/gameboy2bpp.html
+- title: Emulator Development
+  links:
+  - title: Reverse Engineering fine details of Game Boy hardware
+    description: 43 minutes talk by Gekkio given at Disobey 2018 ([errata](https://gekkio.fi/blog/2018-02-05-errata-for-reverse-engineering-fine-details-of-game-boy-hardware.html)).
+    url: https://www.youtube.com/watch?v=GBYwjch6oEE
+  - title: Emulation of Nintendo Game Boy
+    description: Overview of the Game Boy hardware with the perspective of building an emulator.
+    url: https://github.com/Baekalfen/PyBoy/blob/master/extras/PyBoy.pdf
+  - title: DMG-01
+    description: An educational Gameboy Emulator in Rust and a companion book explaining its development. *[Oh Boy! Creating a Game Boy Emulator in Rust](https://media.ccc.de/v/rustfest-rome-3-gameboy-emulator)* is a talk given at Rust Fest 18 about this.
+    url: https://rylev.github.io/DMG-01/public/book/
+  - title: Building a Game Boy emulator in JavaScript
+    description: Step by step tutorial.
+    url: http://imrannazar.com/gameboy-Emulation-in-JavaScript
+  - title: Writing a Game Boy emulator, Cinoop
+    description: ""
+    url: https://cturt.github.io/cinoop.html
+  - title: 0dmg
+    description: Learning Rust by building a partial Game Boy emulator.
+    url: https://jeremybanks.github.io/0dmg/2018/05/23/getting-started.html
+  - title: RealBoy Emulator
+    description: A series of posts about the design and implementation of the RealBoy Emulator.
+    url: https://realboyemulator.wordpress.com/posts/
+  - title: Codeslinger
+    description: Another series of posts documenting the building of an emulator.
+    url: http://www.codeslinger.co.uk/pages/projects/gameboy.html
+  - title: Why did I spend 1.5 months creating a Gameboy emulator?
+    description: Blog post.
+    url: http://blog.rekawek.eu/2017/02/09/coffee-gb/
+  - title: binjgb rewind
+    description: Implementing a *rewind* feature.
+    url: https://binji.github.io/2017/12/31/binjgb-rewind.html
+  - title: binjgb on the web
+    description: Porting of the binjgb emulator to Web Assembly. [(Part 2)](https://binji.github.io/2017/02/27/binjgb-on-the-web-part-2.html)
+    url: https://binji.github.io/2017/02/26/binjgb-on-the-web-part-1.html
+  - title: binjgb debugging hangs
+    description: Investigations on emulations quirks.
+    url: https://binji.github.io/2017/05/03/debugging-hangs.html
+  - title: Decoding Gameboy Z80 opcodes
+    description: How to algorithmically decode Game Boy instructions (as opposed to writing one huge switch-case statement).
+    url: https://gb-archive.github.io/salvage/decoding_gbz80_opcodes/Decoding%20Gamboy%20Z80%20Opcodes.html
+  - title: Porting a GO Game Boy emulator to WebAssembly
+    description: ""
+    url: https://djhworld.github.io/post/2018/09/21/i-ported-my-gameboy-color-emulator-to-webassembly/
+  - title: About swotGB
+    description: Notes about the development of a Game Boy emulator in JavaScript.
+    url: https://mitxela.com/projects/swotgb/about
+  - title: Game Boy Doctor
+    description: A command line tool for comparing logs from your emulator to those from a known-correct one. Useful for line-by-line debugging of Blargg's test ROMs.
+    url: https://github.com/robert/gameboy-doctor
+  - title: "DraconicGB: Creating a Game Boy Emulator"
+    description: Bachelor's thesis (UOC, 2020) documenting the research, architecture and C++ implementation of a Game Boy emulator, with an overview of the hardware and of existing emulators.
+    url: https://openaccess.uoc.edu/bitstream/10609/115466/6/dsbartomeuTFG0620mem%C3%B2ria.pdf
+  subcategories:
+  - title: Testing
+    links:
+    - title: Blargg's test roms
+      description: ""
+      url: http://gbdev.gg8.se/files/roms/blargg-gb-tests/
+    - title: Gekkio's test roms
+      description: ""
+      url: https://gekkio.fi/files/mooneye-gb/latest/
+    - title: SameSuite
+      description: ""
+      url: https://github.com/LIJI32/SameSuite
+    - title: Mealybug Tearoom Tests
+      description: ""
+      url: https://github.com/mattcurrie/mealybug-tearoom-tests
+    - title: GB Accuracy Tests
+      description: ""
+      url: http://tasvideos.org/EmulatorResources/GBAccuracyTests.html
+    - title: 144p Test Suite
+      description: Port of Artemio Urbina's 240p Test Suite to the Game Boy.
+      url: https://github.com/pinobatch/240p-test-mini/tree/master/gameboy
+    - title: MBC3 RTC test ROM
+      description: ""
+      url: https://github.com/aaaaaa123456789/rtc3test
+    - title: dmg-acid2
+      description: "and [cgb-acid2](https://github.com/mattcurrie/cgb-acid2) - Basic PPU rendering tests."
+      url: https://github.com/mattcurrie/dmg-acid2
+- title: Software Development
+  description: The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html) essay provides an overview of the available development tools for Game Boy.
+  subcategories:
+  - title: Assemblers
+    links:
+    - title: RGBDS
+      description: Assembler and linker package. [Documentation](https://rgbds.gbdev.io).
+      url: https://github.com/gbdev/rgbds
+    - title: ASMotor
+      description: "Assembler engine and development system targeting Game Boy, among other CPUs. Written by the original RGBDS author. [Documentation](https://github.com/asmotor/asmotor/tree/develop#further-reading)."
+      url: https://github.com/csoren/asmotor
+    - title: wla-dx
+      description: Yet Another GB-Z80/Z80/... Multi Platform Cross Assembler Package. [Documentation](http://www.villehelin.com/wla.txt).
+      url: https://github.com/vhelin/wla-dx
+  - title: Compilers
+    links:
+    - title: GBDK
+      description: Maintained and modernized GBDK (Game Boy Development Kit) powered by an updated version of the SDCC toolchain. Provides a C compiler, assembler, linker and a set of libraries.
+      url: https://github.com/gbdk-2020/gbdk-2020/
+    - title: "API docs: Getting Started"
+      description: ""
+      url: https://gbdk-2020.github.io/gbdk-2020/docs/api/docs_getting_started.html
+    - title: Examples
+      description: ""
+      url: https://github.com/mrombout/gbdk_playground
+    - title: Documentation, links and tools
+      description: ""
+      url: https://gbdk-2020.github.io/gbdk-2020/docs/api/docs_links_and_tools.html
+    - title: Turbo Rascal Syntax Error
+      description: Complete suite (IDE, compiler, programming language, resource editor) intended for developing games/demos for 8 / 16-bit line of computers, including the Game Boy and Game Boy Color.
+      url: https://lemonspawn.com/turbo-rascal-syntax-error-expected-but-begin/
+    - title: LLVM-Z80
+      description: "† - A fork of LLVM with a backend for the Game Boy CPU (SM83), supporting the latest C standards and LLVM’s excellent optimizations."
+      url: https://github.com/llvm-z80/llvm-z80
+    subcategories:
+    - title: Experimental/Proof of Concepts
+      links:
+      - title: RGBDS-Live
+        description: In-browser coding environment to try out RGBDS.
+        url: https://gbdev.io/rgbds-live
+      - title: Wiz
+        description: A high-level assembly language for writing homebrew on retro console platforms (Game Boy, NES, Atari 2600, and more).
+        url: https://github.com/wiz-lang/wiz
+      - title: gbforth
+        description: A Forth-based Game Boy development kit.
+        url: https://github.com/ams-hackers/gbforth
+      - title: gbasm-rs
+        description: An opinionated Rust based compiler for Game Boy z80 assembly code.
+        url: https://gitlab.com/BonsaiDen/gbasm-rs
+      - title: gbasm
+        description: A JavaScript based compiler for Game Boy z80 assembly code.
+        url: https://github.com/BonsaiDen/gbasm
+      - title: tniASM
+        description: Macro Assembler.
+        url: http://www.tni.nl/products/tniasm.html
+      - title: Assembler
+        description: written in Swift.
+        url: https://github.com/ulrikdamm/Assembler
+      - title: gbdk-go
+        description: A compiler translates Go programs to C code. The output C code is built into GB ROM by GBDK.
+        url: https://github.com/pokemium/gbdk-go
+      - title: Rust-GB
+        description: A toolchain and SDK that enable the development of GB ROMs using Rust.
+        url: https://github.com/zlfn/rust-gb
+  - title: Emulators
+    links:
+    - title: BGB
+      description: Powerful emulator and debugger. Provides an accurate hardware emulation.
+      url: https://bgb.bircd.org/
+    - title: SameBoy
+      description: Accurate emulator with a wide range of powerful debugging features.
+      url: https://github.com/LIJI32/SameBoy
+    - title: Mooneye GB
+      description: Research project and emulator in Rust.
+      url: https://github.com/Gekkio/mooneye-gb
+    - title: mGBA
+      description: Modern cross platform GBA emulator which also runs GB/GBC games.
+      url: https://github.com/mgba-emu/mgba
+    - title: Binjgb
+      description: 5Kloc emulator that passes most of the tests. *Rewind* feature. Runs in the browser using WebAssembly.
+      url: https://github.com/binji/binjgb
+    - title: Gambatte
+      description: Cross-platform and accurate emulator.
+      url: https://github.com/gb-archive/gambatte
+    - title: MetroBoy
+      description: A playable, circuit-level simulation of an entire Game Boy.
+      url: https://github.com/aappleby/MetroBoy
+    - title: gbe-plus
+      description: A recently rewritten emulator that has a large effort in preserving the functions of obscure accessories (such as IR link, Mobile Network GB, Barcode Boy, GB Printer, local and online GB Serial Link Cable, ... )
+      url: https://github.com/shonumi/gbe-plus
+    - title: Emulicious
+      description: Provides accurate emulation and includes powerful tools such as a profiler and source-level debugging for ASM and C via a [VS Code debug adapter](https://marketplace.visualstudio.com/items?itemName=emulicious.emulicious-debugger).
+      url: https://emulicious.net/
+  - title: Tools
+    subcategories:
+    - title: Engines
+      links:
+      - title: ZGB
+        description: A little engine for creating games for the original Game Boy (expands gbdk, more info [here](http://zalods.blogspot.com/2017/01/zgb-little-engine-for-game-boy.html)).
+        url: https://github.com/Zal0/ZGB
+      - title: Retr0 GB
+        description: An engine for creating games (expands GBDK).
+        url: https://bitbucket.org/HellSuffering/retr0-gb/
+    - title: Development tools
+      links:
+      - title: GBExtended
+        description: C library extending gbdk.
+        url: https://www.tensi.eu/thomas/programming/utilities/gbx_library/gbx_library.html
+      - title: gbdk-lib-extension
+        description: A small set of sources and tools for the Game Boy Development Kit by Michael Hope.
+        url: https://github.com/ProGM/gbdk-lib-extension
+      - title: mgbdis
+        description: Game Boy ROM disassembler with RGBDS compatible output.
+        url: https://github.com/mattcurrie/mgbdis
+      - title: ROM Header Utility
+        description: An online tool to inspect and modify a ROM's header data, including the logo.
+        url: http://catskull.net/GB-Logo-Generator/
+      - title: romusage
+        description: Command line tool for estimating usage (free space) of Game Boy ROMs from a .map, .noi or ihx file. Works with GBDK-2020 and RGBDS.
+        url: https://github.com/bbbbbr/romusage
+      - title: awake
+        description: Game Boy decompiler.
+        url: https://github.com/devdri/awake
+      - title: Game Boy Text Tools
+        description: Set of tools for text manipulation and translation of Game Boy ROMs written in Node.js.
+        url: https://github.com/raphaklaus/gameboy-text-tools
+      - title: evscript
+        description: A scripting language for the Game Boy, useful for enemy AI, dialogue, animations, and coroutines.
+        url: https://github.com/eievui5/evscript
+      - title: evunit
+        description: A unit testing program for assembly code.
+        url: https://github.com/eievui5/evunit
+      - title: opcode_count
+        description: Generates statistics on which CPU instructions are run the most often using Python and Emulicious
+        url: https://github.com/rondnelson99/opcode_count
+    - title: Graphics utilities
+      links:
+      - title: Game Boy Tile Data Generator
+        description: HTML5 / JS web application that will convert bitmap images to hexadecimal data appropriate for use in tile based graphical applications, specifically GB.
+        url: https://github.com/chrisantonellis/gbtdg
+      - title: Harry Mulder's GB Development
+        description: Some sources and home of Game Boy Tile Designer (GBTD) and Game Boy Map Builder (GBMB) tools.
+        url: http://www.devrs.com/gb/hmgd/intro.html
+      - title: GBTiles
+        description: Converts .GBR files created with Harry Mulder's Tile Designer (GBTD) and .GBM files created with Harry Mulder's Map Builder (GBMB) to different formats for use with the Game Boy and GBDK.
+        url: https://github.com/bashaus/gbtiles
+      - title: bmp2cgb
+        description: Graphics converter for Game Boy Color development providing real time palette adjustments.
+        url: https://github.com/gitendo/bmp2cgb
+      - title: png2gb
+        description: CLI tool to convert image file to game boy .c array.
+        url: https://github.com/LuckyLights/png2gb
+      - title: GB-convert
+        description: Game Boy tile conversion and map editor tool (converts to assembly).
+        url: https://github.com/gb-archive/gb-convert
+      - title: brewtool
+        description: A collection of primitive editor/converter tools for making assets used with homebrew ROM development.
+        url: http://make.vg/brewtool/
+      - title: vtGBte
+        description: A minimalistic ncurses tile editor.
+        url: https://github.com/paul-arutyunov/vtGBte
+      - title: tpp1
+        description: Definition and specification of a custom GB/GBC memory/hardware mapper, as a functional superset of MBC.
+        url: https://github.com/TwitchPlaysPokemon/tpp1
+      - title: libstdgb
+        description: A C library of useful Game Boy operations (SDCC).
+        url: https://github.com/delwink/libstdgb
+      - title: Tilemap GB
+        description: GIMP image editor plug-in for importing & exporting GBMB and GBTD tilemaps and tilesets (as bitmap images or .GBM/.GBR files).
+        url: https://github.com/bbbbbr/gimp-tilemap-gb
+      - title: Tilemap Helper
+        description: GIMP image editor plug-in for optimizing tile maps and tile sets.
+        url: https://github.com/bbbbbr/gimp-tilemap-helper
+      - title: Tilemap Studio
+        description: A tilemap editor for Game Boy, Color, Advance, and SNES projects. Written in C++ with FLTK.
+        url: https://github.com/Rangi42/tilemap-studio
+      - title: Superfamiconv
+        description: Flexible and composable tile graphics converter supporting Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Mega Drive and PC Engine formats.
+        url: https://github.com/Optiroc/SuperFamiconv
+      - title: Tessarium
+        description: "‡ - Tile-first pixel art level editor with linked tile editing, shared tilesets, and live unique tile and colours-per-tile budget checks for Game Boy and Game Boy Color backgrounds."
+        url: https://joelj.itch.io/tessarium
+    - title: Hardware and ROM utilities
+      links:
+      - title: cart-dumper
+        description: Game Boy Cartridge Dumper ROM.
+        url: https://github.com/Palmr/cart-dumper
+      - title: gbcamextract
+        description: Extracts photos from Game Boy Camera saves.
+        url: https://github.com/jkbenaim/gbcamextract
+      - title: Game Boy LCD sniffing
+        description: Sniff your Game Boy's LCD using a logic analyzer.
+        url: https://github.com/svendahlstrand/game-boy-lcd-sniffing
+      - title: swapdump
+        description: Diagnostic utility for Game Boy flashcarts.
+        url: https://github.com/sanqui/swapdump
+      - title: Gameboy-LinkUp
+        description: Game Boy LinkUp serial cable networking project.
+        url: https://github.com/JustinLloyd/Gameboy-LinkUp
+    - title: Music drivers and trackers
+      links:
+      - title: DevSoundX
+        description: Sound driver embeddable in homebrews which supports pulse width manipulation, arpeggios, and multiple waveforms.
+        url: https://github.com/DevEd2/DevSoundX
+      - title: Carillon Player
+        description: Music Engine.
+        url: http://gbdev.gg8.se/files/musictools/Aleksi%20Eeben/Carillon%20Editor.zip
+      - title: GBT PLAYER
+        description: A music player library and converter kit.
+        url: https://github.com/AntonioND/gbt-player
+      - title: mmlgb
+        description: A MML parser and GBDK sound driver for the Nintendo Game Boy.
+        url: https://github.com/SimonLarsen/mmlgb
+      - title: XPMCK
+        description: An MML based music compiler with support for Game Boy & Game Boy Color.
+        url: https://github.com/bazzinotti/XPMCK
+      - title: GBSoundSystem
+        description: A modernized audio driver for GameBoy Tracker (aka the Paragon 5 music player).
+        url: https://github.com/gbdev/GBSoundSystem
+      - title: hUGETracker
+        description: A music tracker based on OpenMPT, focused on ease of use, compact output, and embeddability in homebrew games.
+        url: https://github.com/SuperDisk/hUGETracker
+      - title: CBT-FX
+        description: A GBDK-2020 sound effect driver compatible with FX-Hammer sound effects.
+        url: https://github.com/datguywitha3ds/CBT-FX
+- title: Programming
+  description: "Guides, tutorials and tools to develop software for Game Boy using the development toolchains described in the [Software Development](#software-development) chapter."
+  subcategories:
+  - title: ASM
+    links:
+    - title: gb asm tutorial
+      description: Step by step tutorial, building several ROMs to accompany its explanations.
+      url: https://gbdev.io/gb-asm-tutorial
+    - title: hardware.inc
+      description: Standard include file containing Game Boy hardware definitions for use in RGBDS projects.
+      url: https://github.com/tobiasvl/hardware.inc
+    - title: Assembly tutorial by David Pello
+      description: Good document to learn to produce working asm code for gb. Brief explanations of many important topics. Many examples with commented source code.
+      url: https://gb-archive.github.io/salvage/tutorial_de_ensamblador/tutorial_de_ensamblador_la_decadence.html
+    - title: assemblydigest
+      description: "Exploring Game Boy programming techniques:"
+      url: https://github.com/assemblydigest/gameboy
+    - title: Making an Empty Game Boy ROM (in Wiz)
+      description: ""
+      url: https://assemblydigest.tumblr.com/post/77203696711/tutorial-making-an-empty-game-boy-rom-in-wiz
+    - title: Making Art for the Game Boy
+      description: ""
+      url: https://assemblydigest.tumblr.com/post/77404621743/tutorial-making-art-for-the-game-boy
+    - title: Beginner's Guide to Reverse Engineering GB
+      description: Some starting tips on disassembling and reverse engineering.
+      url: http://web.archive.org/web/20150511145100/http://www.bennvenn.com/Beginners_Guide_To_Reverse_Engineering.htm
+    - title: Super Game Boy development
+      description: Step by step tutorial to implement Super Game Boy features (frame and palettes).
+      url: https://imanoleasgames.blogspot.no/2016/12/games-aside-1-super-game-boy.html
+    - title: "GameBoy programming tutorial: Hello World!"
+      description: Step by step tutorial.
+      url: https://peterwynroberts.wordpress.com/2014/05/11/gameboy-programming-tutorial-hello-world/
+    - title: DMGreport
+      description: Game programming tutorials in assembly.
+      url: https://github.com/lancekindle/DMGreport
+    - title: OAM DMA tutorial
+      description: Example of how to use OAM DMA in assembly.
+      url: https://gbdev.gg8.se/wiki/articles/OAM_DMA_tutorial
+    - title: Game Boy Assembly Programming for the Modern Game Developer
+      description: An e-book about making Game Boy games in Assembly.
+      url: https://github.com/ahrnbom/gbapfomgd
+    subcategories:
+    - title: Sources
+      description: Fragments of code, effects, proof of concepts and generally non complete games.
+      links:
+      - title: dev'rs ASM section
+        description: A lot of working demos and sources.
+        url: https://web.archive.org/web/20250329180046/http://www.devrs.com/gb/asmcode.php
+      - title: EmmaEwert's experiments
+        description: A collection of prototype programs, mostly just toying around. Among others, a daylight effect, transparency and a weather effect.
+        url: https://github.com/EmmaEwert/gameboy
+      - title: DeadCScroll
+        description: A detailed tutorial on how to make the screen wobble, among other "raster effects"
+        url: https://github.com/gb-archive/DeadCScroll
+    - title: Timings
+      links:
+      - title: Nitty Gritty Gameboy Cycle Timing
+        description: ""
+        url: http://blog.kevtris.org/blogfiles/Nitty%20Gritty%20Gameboy%20VRAM%20Timing.txt
+      - title: Mode3 Sprite Timing
+        description: ""
+        url: https://old.reddit.com/r/EmuDev/comments/59pawp/gb_mode3_sprite_timing/
+      - title: GameBoy Color DMA-Transfers v0.0.1
+        description: ""
+        url: http://gameboy.mongenel.com/dmg/gbc_dma_transfers.txt
+      - title: STAT interrupt timings
+        description: ""
+        url: http://gameboy.mongenel.com/dmg/istat98.txt
+      - title: Video Timing
+        description: ""
+        url: https://github.com/jdeblese/gbcpu/wiki/Video-Timing
+    - title: Boilerplates and libraries
+      links:
+      - title: rgbds-template
+        description: Basic hello-world example for Game Boy using RGBDS.
+        url: https://github.com/nezticle/rgbds-template
+      - title: Game Boy Assembly Language Primer
+        description: Simple template code with memory defines, copy routines and IBM font tilemap.
+        url: http://www.devrs.com/gb/files/galp.zip
+      - title: bootstrap.gb
+        description: An example Game Boy project.
+        url: https://github.com/yenatch/bootstrap.gb
+      - title: Gameboy Boilerplate
+        description: Boilerplate project to move quicker into the actual assembly code for your game.
+        url: https://github.com/junebug12851/GameboyBoilerplateProj
+      - title: GingerBread
+        description: A software library for making your own Game Boy games. It is made to be used alongside the book [Game Boy Assembly Programming for the Modern Game Developer](https://github.com/ahrnbom/gbapfomgd) which also doubles as documentation.
+        url: https://github.com/ahrnbom/gingerbread
+      - title: gb-vwf
+        description: Library to print variable-width text, comes with a demo.
+        url: https://codeberg.org/ISSOtm/gb-vwf
+      - title: gb-boilerplate
+        description: A template for starting Game Boy projects, providing a Makefile for infrastructure.
+        url: https://codeberg.org/ISSOtm/gb-boilerplate
+      - title: gb-starter-kit
+        description: An expansion on the above, including base library code as well to get started faster.
+        url: https://codeberg.org/ISSOtm/gb-starter-kit
+      - title: gb-template
+        description: A template with basic functions such as joypad input, DMA transfers, and map/tile data loading.
+        url: https://github.com/gb-archive/gb-template
+      - title: rgbds-structs
+        description: A macro pack that provides struct-like functionality.
+        url: https://codeberg.org/ISSOtm/rgbds-structs
+      - title: rgbds-arrays
+        description: A macro pack that provides array-like functionality.
+        url: https://github.com/Rangi42/rgbds-arrays
+      - title: regex.inc
+        description: A regular expression parser in assembly macros.
+        url: https://github.com/evie-calico/regex.inc
+    - title: Syntax highlighting packages
+      links:
+      - title: gbz80-highlight
+        description: "Notepad+- and gedit syntax highlighting files for RGBDS assembly."
+        url: https://codeberg.org/ISSOtm/gbz80-highlight
+      - title: Vim syntax file for the Game Boy assembler RGBASM
+        description: Vim syntax highlighting for RGBDS assembly.
+        url: http://www.vim.org/scripts/script.php?script_id=819
+      - title: Vim syntax file for RGBDS
+        description: Another Vim syntax highlighting file for RGBDS assembly.
+        url: https://github.com/Leandros/dotfiles/blob/master/.vim/syntax/rgbds.vim
+      - title: sublime-rgbds
+        description: A Sublime Text 3 package for RGBDS, including syntax highlighting and some completion snippets.
+        url: https://packagecontrol.io/packages/RGBDS
+      - title: Z80 Assembly support for Visual Studio Code
+        description: ""
+        url: https://github.com/Imanolea/z80asm-vscode
+      - title: rgbds-vscode
+        description: Visual Studio Code language extension for RGBDS GBZ80 Assembly.
+        url: https://github.com/DonaldHays/rgbds-vscode
+      - title: rgbds-mode
+        description: Emacs major mode for RGBDS assembly.
+        url: https://github.com/japanoise/rgbds-mode
+  - title: C
+    links:
+    - title: 8-Bit Wonderland
+      description: Well-written introductory document about how the Game Boy works and how to start developing working code for it.
+      url: https://github.com/gb-archive/salvage/blob/master/misc/8bit_wonderland.pdf
+    - title: Grooves Game Boy Programming
+      description: A complete set of lessons about implementing various game mechanics in a Game Boy game.
+      url: https://github.com/gbdk-salvage/grooves-game-boy-programming
+    - title: How to Write a Simple Side Scrolling Game
+      description: Old (but still relevant) tutorial.
+      url: http://pastebin.com/F3tHLj68
+    - title: Just another simple tutorial
+      description: ""
+      url: http://web.archive.org/web/20230327070526/http://pastebin.com/gzT47MPJ
+    - title: GBDK Tutorial
+      description: Fairly minimal game demo for getting started with GBDK.
+      url: https://refreshgames.co.uk/2016/04/18/gameboy-tutorial-rom/
+    - title: GBDK Sprite
+      description: Presents a workflow for getting multiple sprites to display and animate.
+      url: http://gbdev.gg8.se/wiki/articles/GBDK_Sprite_Tutorial
+    - title: GBDK Color
+      description: Extends your knowledge of basic spriting on the Game Boy by adding colors to sprites, backgrounds and the window layer.
+      url: http://gbdev.gg8.se/wiki/articles/GBDK_Color_Tutorial
+    - title: GBDK Joypad
+      description: Details the use of the joypad with GBDK.
+      url: http://gbdev.gg8.se/wiki/articles/GBDK_Joypad_Tutorial
+    - title: Game Boy home of Flavor
+      description: Some full games and sources.
+      url: https://web.archive.org/web/20210427064949/www.personal.triticom.com/~erm/GameBoy/
+    - title: GBDK Configuring and Programming Tutorial
+      description: Configuring GBDK, Using Tiles, Colliding Sprites, GBTD, GBMB, Memory Management and ROM Banking.
+      url: https://videlais.com/2016/07/03/programming-game-boy-games-using-gbdk-part-1-configuring-programming-and-compiling/
+    - title: GBDK Programming Video Tutorials
+      description: A series of video tutorials introducing beginners to programming with GBDK.
+      url: https://www.youtube.com/playlist?list=PLeEj4c2zF7PaFv5MPYhNAkBGrkx4iPGJo
+    - title: Larold's Retro Gameyard
+      description: A collection of detailed GBDK-2020 based tutorials.
+      url: https://laroldsretrogameyard.com/category/tutorials/gb/
+  - title: Blog posts
+    links:
+    - title: DOTs for GBC
+      description: Making of a Game Boy Color port of the Dots game in C with GBDK, from code to a physical cartridge with box art. Includes the source code and a one-hour development commentary video.
+      url: https://www.gmiller.net/2019/04/dots-for-gameboy-color/
+    - title: "FlappyBoy: Making a simple Game Boy Game"
+      description: ""
+      url: http://voidptr.io/blog/2017/01/21/GameBoy.html
+    - title: Making a Game Boy game in 2017
+      description: A "Sheep It Up!" Post-Mortem ([part 1](https://www.gamedeveloper.com/programming/making-a-game-boy-game-in-2017-a-quot-sheep-it-up-quot-post-mortem-part-1-2-), [part 2](https://www.gamedeveloper.com/programming/making-a-game-boy-game-in-2017-a-quot-sheep-it-up-quot-post-mortem-part-2-2-))
+      url: https://www.gamedeveloper.com/programming/making-a-game-boy-game-in-2017-a-quot-sheep-it-up-quot-post-mortem-part-1-2-
+- title: Homebrews
+  description: Complete and open source games.
+  links:
+  - title: Homebrew Hub
+    description: A community-led attempt to collect, archive and preserve every unlicensed and homebrew game released for Game Boy. Entries are playable online.
+    url: https://hh.gbdev.io
+  subcategories:
+  - title: ASM
+    links:
+    - title: Tuff
+      description: ""
+      url: https://github.com/BonsaiDen/Tuff.gb
+    - title: 2048-gb
+      description: ""
+      url: https://github.com/Sanqui/2048-gb
+    - title: Snake
+      description: ""
+      url: https://bitbucket.org/Sanqui/snake/src/?at=master
+    - title: Lazerpong
+      description: ""
+      url: https://github.com/huderlem/lazerpong
+    - title: Geometrix
+      description: ""
+      url: https://github.com/AntonioND/geometrix
+    - title: µCity
+      description: ""
+      url: https://github.com/AntonioND/ucity
+    - title: Carazu
+      description: ""
+      url: https://github.com/mholtkamp/carazu
+    - title: Snake-gb
+      description: ""
+      url: https://github.com/DonaldHays/snake-gb
+    - title: GB303
+      description: GB303 wavetable-based TB-303 style synthesizer for the Nintendo Game Boy.
+      url: https://github.com/furrtek/GB303
+    - title: Sushi
+      description: ""
+      url: https://github.com/JustSid/Sushi
+    - title: Flappy-boy-asm
+      description: ""
+      url: https://github.com/bitnenfer/flappy-boy-asm
+    - title: kupman
+      description: and some other projects.
+      url: https://github.com/dubvulture/gbdev
+    - title: Adjustris
+      description: ""
+      url: https://github.com/tbsp/Adjustris
+    - title: exeman
+      description: ""
+      url: https://github.com/gb-archive/exeman
+    - title: Aevilia
+      description: ""
+      url: https://codeberg.org/ISSOtm/Aevilia-GB
+    - title: GBSlides
+      description: A simple Game Boy Powerpoint-like slides viewer.
+      url: https://github.com/Kartones/gameboy
+    - title: Pokered-gbc
+      description: Pokémon Red remade with full GBC support.
+      url: https://github.com/dannye/pokered-gbc
+    - title: ToyToy
+      description: ""
+      url: https://github.com/tslanina/Retro-GameBoyColor-ToyToy
+    - title: StefaN
+      description: Fourway Breakout clone.
+      url: https://github.com/tslanina/Retro-GameBoyColor-StefaN
+    - title: Galaxia
+      description: ""
+      url: https://github.com/tslanina/Retro-GameBoyColor-Galaxia
+    - title: desgb
+      description: DES encryption.
+      url: https://github.com/sanqui/desgb
+    - title: superhappyfunbubbletime
+      description: ""
+      url: https://github.com/l0k1/superhappyfunbubbletime
+    - title: minesweepGB
+      description: ""
+      url: https://github.com/lancekindle/minesweepGB
+    - title: Libbet and the Magic Floor
+      description: ""
+      url: https://github.com/pinobatch/libbet
+    - title: waveform-gb
+      description: Program visualizing the wave form used by the wave channel. The wave form can be edited freely and playback of the wave is updated immediately.
+      url: https://github.com/dannye/waveform-gb
+    - title: vectroid.gb
+      description: Developed with gbasm.
+      url: https://gitlab.com/BonsaiDen/vectroid.gb
+    - title: PlantBoy
+      description: ""
+      url: https://github.com/gb-archive/plantboy
+    - title: Death Planet
+      description: ""
+      url: https://makrill.itch.io/death-planet
+    - title: Quartet
+      description: Puzzle game for the Game Boy (Color) and Super Game Boy.
+      url: https://makrill.itch.io/quartet
+    - title: Dangan
+      description: ""
+      url: https://snorpung.itch.io/dangan-gb
+  - title: C
+    links:
+    - title: FlappyBoy
+      description: ""
+      url: https://github.com/bitnenfer/FlappyBoy
+    - title: flappybird-gameboy
+      description: ""
+      url: https://github.com/pashutk/flappybird-gameboy
+    - title: fbgb
+      description: ""
+      url: https://github.com/gb-archive/fbgb
+    - title: Novascape
+      description: ""
+      url: https://web.archive.org/web/20171002042716/http://ludumdare.com/compo/ludum-dare-34/?action=preview&uid=6823
+    - title: Squishy the Turtle
+      description: ""
+      url: https://github.com/cppchriscpp/SquishyTheTurtle
+    - title: Quadratino
+      description: ""
+      url: https://github.com/avivace/quadratino
+    - title: Doctor How
+      description: ""
+      url: https://github.com/elfgames/doctorhow
+    - title: Super Princess' 2092 Exodus
+      description: ([ZGB engine](https://github.com/Zal0/ZGB/)).
+      url: https://github.com/Zal0/gbjam2016
+    - title: GBsnake
+      description: ""
+      url: https://github.com/brovador/GBsnake
+    - title: gb-mines
+      description: ""
+      url: https://github.com/andreasjhkarlsson/gb-mines
+    - title: oranges
+      description: ""
+      url: http://www.atari2600land.com/gameboy/oranges.html
+    - title: red hot princess carnage
+      description: ""
+      url: https://github.com/Imanolea/bitbitjam3_red_hot_princess_carnage
+    - title: loderunner
+      description: ""
+      url: https://www.tensi.eu/thomas/programming/games/loderunner/loderunner.html
+    - title: Hives
+      description: ""
+      url: https://refreshgames.co.uk/2017/04/24/ludum-dare-38-entry-hives/
+    - title: Bubble Factory
+      description: "*Vanilla* SDCC (no gbdk)."
+      url: https://github.com/DonaldHays/bubblefactory
+    - title: GBC Atari Boxing
+      description: Atari 2600 Boxing clone for the Game Boy (Color).
+      url: https://github.com/rubfi/gbc-atari-boxing
+    - title: GB raycaster, Vision-8
+      description: and some other projects.
+      url: https://github.com/haroldo-ok/really-old-stuff/tree/master/gameboy
+    - title: Tobu Tobu Girl Deluxe
+      description: An arcade platformer for the Game Boy (Color).
+      url: https://github.com/SimonLarsen/tobutobugirl-dx
+    - title: Burly Bear vs. The Mean Foxes
+      description: ([GBC](http://sebastianmihai.com/gameboy-color-burly-bear.html) port)
+      url: http://sebastianmihai.com/gameboy-burly-bear.html
+    - title: PostBot
+      description: ""
+      url: https://github.com/MasterIV/PostBot
+    - title: Guns & Riders
+      description: ""
+      url: https://github.com/kanfor/gunsridersgameboy
+    - title: Dino's Offline Adventure
+      description: A clone of the Google Chrome offline game.
+      url: https://github.com/gingemonster/DinosOfflineAdventure
+    - title: dino-gb
+      description: Another clone of the Chrome game.
+      url: https://github.com/rnegron/dino-gb
+    - title: Evoland.gb
+      description: A port of the first level of Evoland.
+      url: https://github.com/flozz/evoland.gb
+    - title: Petris
+      description: A puzzle game of shapely pets for the Game Boy Color ([itch.io](https://bbbbbr.itch.io/petris)).
+      url: https://github.com/bbbbbr/Petris
+    - title: Infinity
+      description: RPG developed by Affinix Software primarily between the years 1999 and 2001. The game never found a publisher and was eventually canceled. Got recently released with the full source, development tools and workflows.
+      url: https://github.com/gb-archive/infinity-gbc
+    - title: Black Castle
+      description: Side scrolling platformer for the Game Boy ([itch.io](https://user0x7f.itch.io/black-castle)).
+      url: https://gbdev.gg8.se/forums/viewtopic.php?id=743
+    - title: Genesis
+      description: Shmup for the Game Boy ([itch.io](https://user0x7f.itch.io/genesis)).
+      url: https://gbdev.gg8.se/forums/viewtopic.php?id=674
+    - title: Indestructo Tank!
+      description: ""
+      url: https://antonylavelle.itch.io/indestructotank-gb
+    - title: Super JetPak DX
+      description: ""
+      url: https://asobitech.itch.io/super-jetpak-dx
+    - title: Powa!
+      description: Side scrolling platformer for the Game Boy (Color) ([ZGB engine](https://github.com/Zal0/ZGB/)).
+      url: https://aiguanachein.itch.io/powa
+    - title: Cavern
+      description: ([ZGB engine](https://github.com/Zal0/ZGB/)).
+      url: https://thegreatgallus.itch.io/cavern-mvm-9
+    - title: Mona and the Witch's Hat Deluxe
+      description: ([ZGB engine](https://github.com/Zal0/ZGB/)).
+      url: https://ctneptune.itch.io/mona-and-the-witchs-hat-dx
+    - title: The Bouncing Ball
+      description: ""
+      url: https://gamejolt.com/games/the-bouncing-ball-gb/86699
+    - title: DMG Deals Damage
+      description: ""
+      url: https://drludos.itch.io/dmg-deals-damage
+    - title: totp-gb
+      description: TOTP (RFC 6238) two-factor authenticator with SGB border, GBC palettes and an MBC3 RTC clock.
+      url: https://github.com/dmang-dev/totp-gb
+  - title: GB Studio
+    links:
+    - title: Soul Void
+      description: Interactive horror fiction.
+      url: https://kadabura.itch.io/soul-void
+    - title: Deadeus
+      description: ""
+      url: https://izma.itch.io/deadeus
+    - title: SUPER IMPOSTOR BROS.
+      description: ""
+      url: https://lumpytouch.itch.io/super-impostor-bros
+  - title: Demos
+    links:
+    - title: Back to Color
+      description: ""
+      url: https://github.com/AntonioND/back-to-color
+    - title: beach-gbc
+      description: ""
+      url: https://github.com/vegard/beach-gbc
+    - title: CUTE DEMO
+      description: ""
+      url: https://github.com/mills32/CUTE_DEMO
+    - title: "`10 PRINT` Game Boy"
+      description: ""
+      url: https://github.com/svendahlstrand/10-print-game-boy
+    - title: Roboto Demo
+      description: ""
+      url: https://github.com/naavis/roboto-demo
+    - title: matrix-rain-gb
+      description: A Matrix digital rain effect in assembler.
+      url: https://github.com/wtjones/matrix-rain-gb
+    - title: GBVideoPlayer
+      description: A technical demo demonstrating how the Game Boy LCD controller can be hacked to make a Game Boy Color play a full motion video in color, together with music.
+      url: https://github.com/LIJI32/GBVideoPlayer
+    - title: GBVideoPlayer2
+      description: The second iteration of the above demo, which increases the resolution, adds *stereo* PCM audio, and introduces *video compression*.
+      url: https://github.com/LIJI32/GBVideoPlayer2
+    - title: Game Boy Demospotting
+      description: An archive of Game Boy software demos made from 1996 to 2020.
+      url: https://privat.bahnhof.se/wb800787/gb/
+- title: Reverse Engineering
+  links:
+  - title: Reverse engineering Kirby's Dreamland 2
+    description: ""
+    url: http://ecc-comp.blogspot.it/2016/03/reverse-engineering-kirbys-dreamland-2.html
+  - title: pokemontools
+    description: a python module that provides various reverse engineering components for various Pokémon games.
+    url: https://github.com/pret/pokemon-reverse-engineering-tools
+  - title: Reverse Engineering a Gameboy ROM with radare2
+    description: A walkthrough to reverse engineer a Game Boy ROM challenge using radare2.
+    url: https://www.megabeets.net/reverse-engineering-a-gameboy-rom-with-radare2
+  - title: Disassembling Link's Awakening
+    description: A series of blog posts about disassembling Link's Awakening DX.
+    url: http://kemenaran.winosx.com/posts/category-disassembling-links-awakening/
+  - title: Reverse Engineering the GameBoy Tetris
+    description: ""
+    url: https://github.com/h3nnn4n/Reverse-Engineering-the-GameBoy-Tetris
+  - title: DMA hijacking
+    description: A simple technique that allows you to run custom code in most GB/SGB/CGB games, provided you have an ACE exploit.
+    url: https://gbdev.io/guides/dma_hijacking
+  - title: "Super Mario Land 2 - Memory Exploration"
+    description: Video by Retro Game Mechanics Explained on how the game stores levels in memory, and what happens when Mario goes out of bounds.
+    url: https://www.youtube.com/watch?v=FPzuYWbnln4
+  subcategories:
+  - title: Game Disassemblies
+    links:
+    - title: Pokémon Red/Blue
+      description: ""
+      url: https://github.com/pret/pokered
+    - title: Pokémon Crystal
+      description: ""
+      url: https://github.com/pret/pokecrystal
+    - title: Pokémon Yellow
+      description: ""
+      url: https://github.com/pret/pokeyellow
+    - title: Pokémon Gold and Silver
+      description: ""
+      url: https://github.com/pret/pokegold
+    - title: Pokémon Pinball
+      description: ""
+      url: https://github.com/pret/pokepinball
+    - title: Pokémon TCG
+      description: ""
+      url: https://github.com/pret/poketcg
+    - title: pokegold-spaceworld
+      description: Pokémon Gold and Silver 1997 Space World demo.
+      url: https://github.com/pret/pokegold-spaceworld
+    - title: Link's Awakening DX
+      description: ""
+      url: https://github.com/mojobojo/LADX-Disassembly
+    - title: Oracle of Ages
+      description: ""
+      url: https://github.com/drenn1/ages-disasm
+    - title: Tetris
+      description: Complete Tetris disassembly.
+      url: https://github.com/vinheim3/tetris-gb-disasm
+    - title: FX Hammer
+      description: ""
+      url: https://github.com/DevEd2/FXHammer-Disasm
+    - title: Harvest Moon 3
+      description: ""
+      url: https://github.com/sanqui/hm3
+    - title: Final Fantasy Adventure
+      description: ""
+      url: https://daid.github.io/FFA-Disassembly/
+    - title: The Jungle Book
+      description: ""
+      url: https://github.com/not-chciken/jungle-book-gb-disassembly
+- title: Game Boy Camera
+  subcategories:
+  - title: Retrieving images
+    description: "Game Boy Printer emulation (e.g. to retrieve images from the camera):"
+    links:
+    - title: Arduino Gameboy Printer Emulator
+      description: Emulate a gameboy printer via the gameboy link cable.
+      url: https://github.com/mofosyne/arduino-gameboy-printer-emulator
+    - title: ESP8266 Game Boy Printer
+      description: A device that emulates the Game Boy Printer and lets you retrieve images using WiFi, powered by an ESP8266.
+      url: https://github.com/applefreak/esp8266-gameboy-printer
+    - title: WiFi GBP Emulator
+      description: A GameBoy printer emulator which provides the received data over a WiFi connection.
+      url: https://github.com/HerrZatacke/wifi-gbp-emulator
+    - title: "Game Boy WiFi Printer - D1 Mini Shield"
+      description: Game Boy Printer interface shield for D1 mini/mini Pro ESP8266 boards.
+      url: https://github.com/cristofercruz/gbp-esp-shield-pcb
+    - title: Game Boy Printer Sniffer
+      description: Sniff packet communications between a Game Boy and the Printer.
+      url: https://github.com/mofosyne/GameboyPrinterSniffer
+  - title: Changing the camera's behavior
+    description: "Methods to improve and/or manipulate the camera's quality and behavior:"
+    links:
+    - title: Game Boy Camera Canon EF Lens Mount
+      description: ""
+      url: http://ekeler.com/game-boy-camera-canon-ef-mount
+    - title: Game Boy Camera to Canon Lens mount
+      description: based on the above.
+      url: https://www.thingiverse.com/thing:4337362
+    - title: game-boy-camera-frame-replacer
+      description: Manipulate the ROM of a camera to include custom frames
+      url: https://github.com/cristofercruz/game-boy-camera-frame-replacer
+  - title: Post processing
+    links:
+    - title: Game Boy Printer Paper Simulation
+      description: Generate as-if-printed images of digital printed images.
+      url: https://github.com/mofosyne/GameboyPrinterPaperSimulation
+    - title: Game Boy Printer Web
+      description: "Gallery app for to the Game Boy camera: import pictures from exports or cartridge dumps and choose color palettes."
+      url: https://github.com/HerrZatacke/gb-printer-web
+- title: Related projects
+  links:
+  - title: GB Studio
+    description: Drag and drop game creator with simple, no knowledge required, visual scripting.
+    url: https://www.gbstudio.dev/
+  - title: Resources to get started
+    description: ""
+    url: https://gbstudiocentral.com/resources/
+  - title: Dedicated Discord
+    description: ""
+    url: https://discord.gg/knRryZWGcm
+  - title: Lets Build a Platformer Game!
+    description: A course designed to teach anyone how to create a platformer game using GB Studio 4+.
+    url: https://gumpyfunction.itch.io/lets-build-a-platformer
+  - title: ArduinoBoy
+    description: Serial communication (MIDI) from an Arduino to the Game Boy for music applications such as LittleSoundDJ, Nanoloop, and mGB.
+    url: https://github.com/trash80/Arduinoboy
+  - title: papiGB
+    description: Game Boy Classic fully functional FPGA implementation from scratch.
+    url: https://github.com/diegovalverde/papiGB
+  - title: fpgaboy
+    description: Implementation Nintendo's Game Boy console on an FPGA.
+    url: https://github.com/trun/fpgaboy
+  - title: Piglet
+    description: A LUA-driven AI that plays classic Game Boy color games using experimentation. In active development.
+    url: https://github.com/danShumway/Piglet
+  - title: Ostrich
+    description: A Game Boy Sound System player written in Swift.
+    url: https://github.com/PumpMagic/ostrich
+  - title: mGB
+    description: A Game Boy cartridge program that enables the Game Boy to act as a full MIDI supported sound module.
+    url: https://github.com/trash80/mGB
+  - title: GBVisualizer
+    description: Demonstrating the use of two undocumented Game Boy Color registers, nicknamed PCM12 (FF76) and PCM34 (FF77), which can be used to read the current PCM amplitude of the 4 APU channels.
+    url: https://github.com/LIJI32/GBVisualizer
+  - title: ArduinoGameBoy
+    description: Arduino based Game Boy cartridge reader and writer.
+    url: https://github.com/drhelius/arduinogameboy
+  - title: gameboy-brainfuck
+    description: Brainf*ck interpreter.
+    url: https://github.com/bitnenfer/gameboy-brainfuck
+  - title: gbfk
+    description: Brainf*ck interpreter, with input.
+    url: https://github.com/elseyf/gbfk
+  - title: gb-save-states
+    description: Patches to add save state support to Game Boy games when playing on the original hardware.
+    url: https://github.com/mattcurrie/gb-save-states
+  - title: gbcpu
+    description: A CPU and peripherals implementing the Game Boy instruction set and functionality.
+    url: https://github.com/jdeblese/gbcpu
+  - title: Digitized Speech in Game Boy Games
+    description: ""
+    url: https://youtube.com/watch?v=1lzHfLYzyRM
+  - title: Sniffing Game Boy serial traffic with an STM32F4
+    description: ""
+    url: https://dhole.github.io/post/gameboy_serial_1/
+  - title: Virtual Game Boy Printer with an STM32F4
+    description: ""
+    url: https://dhole.github.io/post/gameboy_serial_2/
+  - title: Printing on the Game Boy Printer using an STM32F4
+    description: ""
+    url: https://dhole.github.io/post/gameboy_serial_3/
+  - title: Programming Game Boy Chinese cartridges with an STM32F4
+    description: ""
+    url: https://dhole.github.io/post/gameboy_cartridge_rw_1/
+  - title: "Pokemon Pocket Computer:"
+    description: What is it and how to use it to make cheat codes.
+    url: https://tilde.town/~minerobber/techwriteups/pokemonpc.html
+  - title: Booting the Game Boy with a custom logo
+    description: Bypassing the Nintendo logo check.
+    url: https://dhole.github.io/post/gameboy_custom_logo/
+  - title: Nintendo's fake logos
+    description: Every cartridge has to show the authentic logo to be considered valid and be run, but obviously some companies managed to exploit the check system.
+    url: http://fuji.drillspirits.net/?post=87
+  - title: liblsdj
+    description: Utility library for interacting with the LSDj save format (.sav), song files (.lsdsng) and more.
+    url: https://github.com/stijnfrishert/liblsdj
+  - title: lsdpatch
+    description: Tool for modifying samples, fonts and palettes on LSDj ROM images.
+    url: https://github.com/jkotlinski/lsdpatch
+  - title: Game Boy video effects
+    description: Some little experiments using the STAT interrupt to do funny video manipulations.
+    url: https://github.com/ChaosCabbage/crazy-gameboy-video-experiments
+  - title: gbos
+    description: A basic operating system for the Game Boy.
+    url: https://github.com/ekimekim/gbos
+  - title: Work Master OS
+    description: Russian multi tasking operating system.
+    url: https://translate.google.com/translate?hl=&sl=ru&tl=en&u=https%3A%2F%2Fweb.archive.org%2Fweb%2F20081226145726%2Fhttp%3A%2F%2Fworkmaster.ru%2Findex.php%3Fp%3D8&sandbox=1
+  - title: Game Boy Link Cable Breakout Board
+    description: ""
+    url: https://github.com/Palmr/gb-link-cable
+  - title: GBCartFlasher firmware
+    description: ""
+    url: https://github.com/Tauwasser/GBCartFlasher
+  - title: VerilogBoy
+    description: Game Boy compatible console Verilog RTL implementation.
+    url: https://github.com/zephray/VerilogBoy/
+  - title: GBCamcorder
+    description: Lo-Fi portable video recorder using a GameBoy Camera cartridge.
+    url: https://github.com/furrtek/GBCamcorder
+  - title: GBCartRead
+    description: Read ROM, Read RAM or Write RAM from/to a GameBoy Cartridge.
+    url: https://github.com/insidegadgets/GBCartRead
+  - title: GBxCart-RW
+    description: A device for reading game ROMs, save games and restoring saves for GB, GBC and GBA carts from your PC via USB.
+    url: https://github.com/insidegadgets/GBxCart-RW
+  - title: Dumping the Super Game Boy Boot ROM
+    description: ""
+    url: https://www.its.caltech.edu/~costis/sgb_hack/
+  - title: sm83-render
+    description: A 3D model of the Game Boy CPU layout in Blender.
+    url: https://github.com/msinger/sm83-render
+  - title: visual-sm83
+    description: A visual transistor level simulation of the Game Boy CPU core in JavaScript, running in a browser.
+    url: https://iceboy.a-singer.de/visual6502/expert-sm83.html
+  subcategories:
+  - title: Directories
+    links:
+    - title: Archive of related files
+      description: ""
+      url: http://gbdev.gg8.se/files/
+    - title: The Game Boy Archive
+      description: A library of Game Boy related software, hardware and literature. Aimed to mirror and preserve old and fragmented contributions from the last three decades.
+      url: https://github.com/gb-archive
+    - title: "The Game Boy Archive - Salvage"
+      description: Historical archive of software, old articles, FAQs and various documents.
+      url: https://github.com/gb-archive/salvage
+  - title: Websites
+    links:
+    - title: devrs.com/gb
+      description: "Old home of the scene: examples, sources, complete documentation, guides, tutorials and various tools."
+      url: http://devrs.com/gb
+    - title: pdroms.de
+      description: Game Boy releases.
+      url: http://pdroms.de/news/gameboy/
+    - title: Handheld Underground
+      description: Unlicensed games, blog posts about Game Boy, home of the hhugboy emulator.
+      url: http://hhug.me

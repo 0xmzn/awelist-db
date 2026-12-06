@@ -1,0 +1,249 @@
+- title: Instructions
+  description: Instructions provides Copilot with repository-specific context, such as coding standards, frameworks, or workflows, to improve code suggestions.
+  subcategories:
+  - title: Boilerplates & Templates
+    subcategories:
+    - title: Templates
+      links:
+      - title: General Language
+        description: Standard language template to build instruction files.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/boilerplate-and-templates/standard-language.instructions.md
+    - title: Boilerplate
+      links:
+      - title: Standard IaC Tools Boilerplate
+        description: Standard tool boilerplate for infrastructure-as-code tools.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/boilerplate-and-templates/standard-iac-tools.instructions.md
+  - title: Language & Stack
+    subcategories:
+    - title: C
+      links:
+      - title: Standard Focus
+        description: System libraries, CLI tools, and embedded applications with POSIX/GNU libc.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/c/c.instructions.md
+    - title: C-Sharp
+      links:
+      - title: Standard Focus
+        description: ".NET applications with modern C# patterns and best practices."
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/csharp/csharp.instructions.md
+    - title: C++
+      links:
+      - title: Standard Focus
+        description: Modern C++ development with STL, RAII, and performance optimization.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/cplusplus/cplusplus.instructions.md
+    - title: Go
+      links:
+      - title: Standard Focus
+        description: Go for microservices, CLI tools, and concurrent applications.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/go/go.instructions.md
+    - title: Java
+      links:
+      - title: Standard Focus
+        description: Enterprise Java development with Spring framework and modern patterns.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/java/java.instructions.md
+    - title: JavaScript
+      links:
+      - title: Standard Focus
+        description: Modern JavaScript with ES6+, Node.js, and browser development.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/javascript/javascript.instructions.md
+    - title: Kotlin
+      links:
+      - title: Standard Focus
+        description: Kotlin for Android development and multi-platform projects.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/kotlin/kotlin.instructions.md
+    - title: Lua
+      links:
+      - title: Standard Focus
+        description: Lua scripting for embedded systems, game development, and automation.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/lua/lua.instructions.md
+    - title: Python
+      links:
+      - title: Standard Focus
+        description: Python development for web applications, data science, and automation.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/python/python.instructions.md
+    - title: Rust
+      links:
+      - title: Standard Focus
+        description: Systems programming with Rust's ownership model and memory safety.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/rust/rust.instructions.md
+    - title: Swift
+      links:
+      - title: Standard Focus
+        description: iOS and macOS development with Swift and SwiftUI.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/swift/swift.instructions.md
+    - title: TypeScript
+      links:
+      - title: Standard Focus
+        description: TypeScript development for web and Node.js applications.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/languages/typescript/typescript.instructions.md
+  - title: Framework / Library
+    subcategories:
+    - title: Cobra CLI (Go)
+      links:
+      - title: Charmbracelet Bubbles CLI
+        description: Interactive terminal applications with Charm's Bubble Tea framework and Golang Cobra CLI.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/frameworks/cobra-cli-go/charmbracelet-cli.instructions.md
+    - title: Node.js (TypeScript)
+      links:
+      - title: Azure Function App
+        description: Azure Function Apps using TypeScript Node.js.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/frameworks/nodejs-typescript/azure-function-app.instructions.md
+      - title: Express API
+        description: REST API development with Express.js and TypeScript Node.js.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/frameworks/nodejs-typescript/express-api.instructions.md
+  - title: Tools
+    subcategories:
+    - title: Content Management Systems (CMS)
+      subcategories:
+      - title: Drupal
+        links:
+        - title: Standard Focus for Drupal 11
+          description: Drupal 11 module and theme development.
+          url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/tools/cms/drupal/drupal-11.instructions.md
+    - title: Infra as Code (IaC)
+      subcategories:
+      - title: Terraform
+        links:
+        - title: Standard Focus
+          description: Standard Terraform instructions.
+          url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/tools/infra-as-code/terraform/terraform.instructions.md
+        - title: Atmos
+          description: Terraform workflow orchestration with Atmos framework.
+          url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/tools/infra-as-code/terraform/atmos-terraform.instructions.md
+  - title: Workflows
+    subcategories:
+    - title: AI Development Instructions
+      description: A comprehensive workflow for AI-assisted development featuring structured approaches to planning, task generation, and execution.
+      links:
+      - title: PRD Creation
+        description: Create detailed Product Requirements Documents.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/workflows/ai-development-instructions/prd-creation.instructions.md
+      - title: Task Generation
+        description: Break PRDs into actionable development tasks.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/workflows/ai-development-instructions/task-generation.instructions.md
+      - title: Task Execution
+        description: Systematic task execution with proper testing and Git practices.
+        url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/instructions/workflows/ai-development-instructions/task-execution.instructions.md
+- title: Prompts
+  description: Prompts are reusable tasks or workflow instructions that help guide Copilot to perform specific actions or generate certain outputs.
+  subcategories:
+  - title: AI Development Tasks
+    description: A comprehensive workflow for AI-assisted development featuring structured approaches to planning, task generation, and execution.
+    links:
+    - title: PRD Creation Prompt
+      description: Create detailed Product Requirements Documents using prompt tasks.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/prompts/ai-development-tasks/prd-creation.prompt.md
+    - title: Task Generation Prompt
+      description: Break PRDs into actionable development tasks using prompt tasks.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/prompts/ai-development-tasks/task-generation.prompt.md
+    - title: Task Execution Prompt
+      description: Systematic task execution with proper testing and Git practices using prompt tasks.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/prompts/ai-development-tasks/task-execution.prompt.md
+- title: Custom Agents
+  description: "[Custom agents](https://code.visualstudio.com/docs/copilot/customization/custom-agents) let you set up different AI personas in VS Code for specific dev roles (like security reviewer, planner, or architect), each with its own instructions, tools, and behavior. You can also use handoffs to move between these specialized agents in a guided workflow (e.g., planning → implementation → review) with relevant context carried over."
+  subcategories:
+  - title: AI Development Mode
+    links:
+    - title: Architect
+      description: Design and plan software systems.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/agents/ai-development-mode/architect.agent.md
+    - title: Clean Code
+      description: Write clean, readable, and maintainable code using clean code best practices.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/agents/ai-development-mode/clean-code.agent.md
+    - title: Debugger
+      description: Debug your application code to find a fix.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/agents/ai-development-mode/debugger.agent.md
+    - title: PRD Creation
+      description: Build Product Requirements Document (PRD).
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/agents/ai-development-mode/prd-creation.agent.md
+- title: Agent Skills
+  description: Agent Skills are portable, [open standard](https://agentskills.io/home), version-controlled folders of instructions, scripts, and resources that agents can discover and load on demand to do tasks more accurately and efficiently. They let agents gain domain expertise, new capabilities, and repeatable workflows—while making those same skills reusable across different compatible agent products and teams.
+  subcategories:
+  - title: General
+    links:
+    - title: Calculator
+      description: Performs arbitrary-precision arithmetic calculations including addition, subtraction, multiplication, division, and exponents.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/calculator/SKILL.md
+    - title: Jira CLI
+      description: Interact with Jira from the command line to create, list, view, edit, and transition issues, manage sprints and epics, and perform common Jira workflows.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/jira-cli/SKILL.md
+    - title: Skill Creator
+      description: Create new skills, modify and improve existing skills, and measure skill performance.
+      url: https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md
+  - title: Documents
+    links:
+    - title: docx
+      description: Document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/documents/docx/README.md
+    - title: pdf
+      description: PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/documents/pdf/README.md
+    - title: pptx
+      description: Presentation creation, editing, and analysis.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/documents/pptx/README.md
+    - title: xlsx
+      description: Spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/documents/xlsx/README.md
+  - title: Cloud
+    links:
+    - title: Az CLI
+      description: Azure CLI documentation to execute or ask about Azure CLI commands.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/cloud/az-cli/SKILL.md
+    - title: Azure Prices
+      description: Look up and compare Azure service pricing using the Azure Retail Prices API.
+      url: https://github.com/Code-and-Sorts/awesome-copilot-agents/tree/main/skills/cloud/azure-prices/SKILL.md
+  - title: Development
+    links:
+    - title: Playwright CLI
+      description: Automate browser interactions, test web pages and work with Playwright tests.
+      url: https://github.com/microsoft/playwright-cli/blob/main/skills/playwright-cli/SKILL.md
+    - title: Frontend Design
+      description: Create distinctive, production-grade frontend interfaces with high design quality.
+      url: https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md
+    - title: Webapp Testing
+      description: Toolkit for interacting with and testing local web applications using Playwright.
+      url: https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md
+- title: MCPs
+  description: MCPs (Model Context Protocol servers) give agents a standardized way to connect to external tools, APIs, data sources, and local capabilities. They extend what an agent can do beyond plain chat by exposing actions such as reading files, browsing the web, querying cloud platforms, or interacting with development tooling through a common protocol.
+  subcategories:
+  - title: General MCPs
+    links:
+    - title: Knowledge Graph Memory
+      description: Create a local knowledge graph for your agent to remember information across different chat sessions.
+      url: https://github.com/modelcontextprotocol/servers/tree/main/src/memory
+    - title: Filesystem
+      description: Read and write files in batch operations, search file contents, list files, and validate file paths.
+      url: https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem
+    - title: Fetch
+      description: Automate web browsing for agents to retrieve and process content from web pages, converting HTML to markdown for easier consumption.
+      url: https://github.com/modelcontextprotocol/servers/blob/main/src/fetch
+    - title: Sequential Thinking
+      description: Break down complex problems into structured steps.
+      url: https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking
+    - title: GitHub
+      description: Allow your agent access to repository and workflow management.
+      url: https://github.com/github/github-mcp-server
+    - title: Time
+      description: Enables agents to get current time information and perform timezone conversions using IANA timezone names, with automatic system timezone detection.
+      url: https://github.com/modelcontextprotocol/servers/blob/main/src/time
+  - title: Development MCPs
+    links:
+    - title: Playwright
+      description: Playwright MCP to automate browser interactions, test web pages and work with Playwright tests.
+      url: https://github.com/microsoft/playwright-mcp
+    - title: Context7
+      description: Inject version-specific code documentation in your agent session to provide the correct API docs for code generation.
+      url: https://github.com/upstash/context7
+  - title: Cloud MCPs
+    links:
+    - title: Azure MCP
+      description: Azure MCP Server supercharges your agents with Azure context across different Azure services.
+      url: https://github.com/microsoft/mcp/blob/main/servers/Azure.Mcp.Server/README.md
+    - title: AWS Documentation
+      description: Agent tools to access AWS documentation, search for content, and get recommendations.
+      url: https://github.com/awslabs/mcp/tree/main/src/aws-documentation-mcp-server
+    - title: gcloud
+      description: Agent tools to interact with the Google Cloud environment using the gcloud CLI.
+      url: https://github.com/googleapis/gcloud-mcp
+    - title: KubeStellar Console
+      description: MCP server bridging AI agents to multi-cluster Kubernetes environments for cluster management, pod inspection, and real-time observability.
+      url: https://github.com/kubestellar/console

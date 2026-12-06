@@ -1,0 +1,359 @@
+- title: Server Software
+  subcategories:
+  - title: General Purpose
+    links:
+    - title: FreeSWITCH
+      description: Open source communications server for voice, video, messaging and conferencing.
+      url: https://github.com/signalwire/freeswitch
+    - title: Asterisk
+      description: PBX framework supporting multiple protocols and platforms.
+      url: https://www.asterisk.org/
+  - title: SIP Servers
+    links:
+    - title: Kamailio
+      description: Open source SIP server for routing, registration, presence and large-scale deployments.
+      url: https://www.kamailio.org/w/
+    - title: OpenSIPS
+      description: Open source SIP proxy and application server for VoIP platforms.
+      url: https://opensips.org/
+    - title: Routr
+      description: Cloud-native SIP proxy, registrar and location service.
+      url: https://routr.io
+    - title: Sippy B2BUA
+      description: Back-to-back user agent server written in Python.
+      url: https://github.com/sippy/b2bua
+    - title: Flexisip
+      description: SIP server suite comprising proxy, presence and group chat functions.
+      url: https://github.com/BelledonneCommunications/flexisip
+    - title: FreeSBC
+      description: Open source SIP/WebRTC edge proxy with an embedded RTP relay for FreeSWITCH and Asterisk.
+      url: https://github.com/rasonyang/freesbc
+    - title: P-KISS-SBC
+      description: Kamailio and rtpengine-based session border controller for connecting SIP trunks and PBXs.
+      url: https://github.com/mwolff44/pk-sbc
+  - title: Media Servers
+    links:
+    - title: Janus
+      description: Lightweight open source, general purpose, WebRTC gateway.
+      url: https://janus.conf.meetecho.com
+    - title: LiveKit
+      description: Open source WebRTC server and SDK ecosystem for real-time audio, video and data.
+      url: https://github.com/livekit/livekit
+    - title: RTPProxy
+      description: General purpose high performance RTP proxy.
+      url: https://www.rtpproxy.org
+    - title: rtpengine
+      description: RTP and UDP based media traffic proxy, usable as a kernel module.
+      url: https://github.com/sipwise/rtpengine
+    - title: mediasoup
+      description: Specialized WebRTC conferencing system.
+      url: https://mediasoup.org
+    - title: SEMS
+      description: Open source media and application server for SIP based VoIP services.
+      url: https://github.com/sems-server/sems
+    - title: Jitsi
+      description: A collection of RTC open source projects, with a focus on conferencing software.
+      url: https://jitsi.org/projects
+    - title: MediaMTX
+      description: Media server and proxy bridging WebRTC, RTSP, RTMP and SRT streams, with recording and playback.
+      url: https://github.com/bluenviron/mediamtx
+    - title: go2rtc
+      description: Camera streaming gateway with WebRTC viewing, RTSP restreaming and two-way audio integrations.
+      url: https://github.com/AlexxIT/go2rtc
+  - title: STUN/TURN
+    links:
+    - title: coturn
+      description: Fully featured TURN/STUN server supporting multiple platforms.
+      url: https://github.com/coturn/coturn
+    - title: eturnal
+      description: Modern and scalable STUN/TURN server written in Erlang.
+      url: https://eturnal.net/
+    - title: STUNner
+      description: Kubernetes-native STUN/TURN gateway for WebRTC media.
+      url: https://github.com/l7mp/stunner
+    - title: STUNTMAN
+      description: RFC compliant open source STUN implementation.
+      url: https://github.com/jselbie/stunserver
+- title: Clients
+  links:
+  - title: Web SIP Phone
+    description: Chrome extension maintaining SIP/WebRTC audio for server-controlled call center agents.
+    url: https://github.com/rasonyang/web-sip-phone
+  - title: baresip
+    description: Modular SIP user agent with command-line controls, audio/video calls and pluggable media modules.
+    url: https://github.com/baresip/baresip
+- title: Operations
+  subcategories:
+  - title: Monitoring
+    links:
+    - title: sngrep
+      description: Terminal based SIP flow viewer.
+      url: https://github.com/irontec/sngrep
+    - title: sip-exporter
+      description: Open-source eBPF sensor exporting Prometheus metrics and Grafana dashboards for host-observed IPv4/UDP SIP and correlated RTP/RTCP.
+      url: https://github.com/aibudaevv/sip-exporter
+    - title: sipgrep
+      description: Console tool for sniffing, capturing and exploring SIP traffic.
+      url: https://github.com/sipcapture/sipgrep
+    - title: HOMER
+      description: Multi-protocol capturing and monitoring framework for RTC.
+      url: https://github.com/sipcapture/homer
+    - title: Trickle ICE
+      description: Exposes client-side NAT traversal debug data.
+      url: https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice
+    - title: rtcStats
+      description: WebRTC API trace and getStats collection, storage and feature extraction tooling.
+      url: https://github.com/rtcstats/rtcstats
+    - title: SIP3 Community Edition
+      description: Open source SIP/RTP capture, analysis and monitoring components with community deployment tooling.
+      url: https://sip3.io/docs/InstallationGuide.html
+  - title: Testing
+    links:
+    - title: SIPp
+      description: Traffic generator and scenario-based test tool for the SIP protocol.
+      url: https://github.com/SIPp/sipp
+    - title: SIPVicious
+      description: Suite of security tools that can be used to audit SIP based VoIP systems.
+      url: https://github.com/EnableSecurity/sipvicious
+    - title: sipsak
+      description: SIP stress and diagnostics utility.
+      url: https://github.com/nils-ohlmeier/sipsak
+    - title: sipexer
+      description: Modern and flexible SIP command line tool.
+      url: https://github.com/miconda/sipexer
+    - title: natcheck
+      description: NAT diagnosis CLI that probes STUN servers and reports mapping behaviour and a WebRTC P2P forecast.
+      url: https://github.com/1mb-dev/natcheck
+  - title: Web/API Interfaces
+    links:
+    - title: Eqivo
+      description: Open source programmable-voice/telephony API platform.
+      url: https://eqivo.org
+    - title: Kazoo
+      description: Legacy open source VoIP API platform built on FreeSWITCH and Kamailio, available in the public 4.3 branch.
+      url: https://github.com/2600hz/kazoo/tree/4.3
+    - title: FusionPBX
+      description: Multitenant system built on top of FreeSWITCH.
+      url: https://www.fusionpbx.com
+    - title: FreePBX
+      description: Web Manager for Asterisk.
+      url: https://www.freepbx.org
+    - title: Fonoster
+      description: Open source platform for programmable voice and voice AI applications.
+      url: https://github.com/fonoster/fonoster
+    - title: Wazo
+      description: VoIP API platform built on top of Asterisk, Kamailio and RTPEngine.
+      url: https://wazo-platform.org
+    - title: jambonz
+      description: Open source CPaaS built for communications service providers.
+      url: https://www.jambonz.org
+    - title: IVOZ Provider
+      description: Multitenant solution for VoIP telephony providers.
+      url: https://github.com/irontec/ivozprovider
+    - title: Sayna
+      description: Real-time speech infrastructure for voice AI with WebSocket streaming, SIP telephony and pluggable STT/TTS providers.
+      url: https://github.com/SaynaAI/sayna
+    - title: AI Native Call Center
+      description: FreeSWITCH-based call center with speech-to-speech AI, agent queues and a web interface/API.
+      url: https://github.com/rasonyang/ai-native-callcenter
+  - title: Billing
+    links:
+    - title: CGRateS
+      description: Open source rating, charging and billing engine for telecom and ISP services.
+      url: https://github.com/cgrates/cgrates
+- title: Developer Resources
+  subcategories:
+  - title: Tutorials
+    links:
+    - title: WebRTC.org
+      description: Official WebRTC guides, APIs and project resources.
+      url: https://webrtc.org/
+    - title: Getting Started With WebRTC
+      description: Official introduction to media capture and peer-to-peer connectivity APIs.
+      url: https://webrtc.org/getting-started/overview
+    - title: WebRTC Samples
+      description: Collection of samples demonstrating various parts of the WebRTC APIs.
+      url: https://webrtc.github.io/samples
+    - title: WebRTC for the Curious
+      description: Open book explaining WebRTC protocols, architecture and practical debugging.
+      url: https://webrtcforthecurious.com/
+  - title: JavaScript Libraries
+    links:
+    - title: drachtio
+      description: Node.js SIP server framework.
+      url: https://drachtio.org
+    - title: adapter.js
+      description: JavaScript shim for abstracting WebRTC spec changes and inconsistencies.
+      url: https://github.com/webrtcHacks/adapter
+    - title: JsSIP
+      description: Open source JavaScript SIP library with WebRTC media support.
+      url: https://jssip.net/
+    - title: simple-peer
+      description: WebRTC wrapper for browser media streams and data channels.
+      url: https://github.com/feross/simple-peer
+    - title: Peerix
+      description: TypeScript WebRTC library for peer-to-peer media and data with pluggable signalling drivers.
+      url: https://github.com/meefik/peerix
+    - title: PeerJS
+      description: Data and media peer-to-peer connection API implemented over WebRTC.
+      url: https://peerjs.com
+    - title: werift
+      description: TypeScript WebRTC implementation for Node.js with media, data channels and RTP/RTCP APIs.
+      url: https://github.com/shinyoshiaki/werift-webrtc
+    - title: Longpipe
+      description: "Real-time video effects for WebRTC streams in the browser: virtual background, background blur, face touch-up and auto-reframe."
+      url: https://longpipe.dev
+  - title: C/C++ Libraries
+    links:
+    - title: libre
+      description: Portable SIP, SDP, RTP, SRTP and ICE/STUN/TURN library with asynchronous I/O.
+      url: https://github.com/baresip/re
+    - title: PJSIP
+      description: Multi-protocol RTC library written in C.
+      url: https://www.pjsip.org
+    - title: eXosip
+      description: eXtended osip is a mature C library for abstracting the SIP protocol.
+      url: http://savannah.nongnu.org/projects/exosip
+    - title: libdatachannel
+      description: Standalone C/C++ library for WebRTC data channels, media transport and WebSockets.
+      url: https://github.com/paullouisageneau/libdatachannel
+    - title: icey
+      description: C++20 media toolkit combining WebRTC, FFmpeg, asynchronous networking and signalling.
+      url: https://github.com/auscaster/icey
+    - title: libSRTP
+      description: Secure Real-time Transport Protocol (SRTP) library for C.
+      url: https://github.com/cisco/libsrtp
+    - title: usrsctp
+      description: Portable Stream Control Transmission Protocol (SCTP) user-land stack.
+      url: https://github.com/sctplab/usrsctp
+    - title: Sofia-SIP
+      description: Open source SIP library used by FreeSWITCH.
+      url: https://github.com/freeswitch/sofia-sip
+    - title: GStreamer WebRTC
+      description: WebRTC elements for connecting native GStreamer media pipelines to browser peers.
+      url: https://gstreamer.freedesktop.org/documentation/webrtc/
+  - title: Go Libraries
+    links:
+    - title: Pion
+      description: Extensive software stack for WebRTC written in Go.
+      url: https://pion.ly
+    - title: go-diameter
+      description: RFC compliant Diameter protocol library.
+      url: https://github.com/fiorix/go-diameter
+  - title: PHP Libraries
+    links:
+    - title: RTCKit/SIP
+      description: SIP message parsing and rendering library for PHP.
+      url: https://github.com/rtckit/php-sip
+  - title: Python Libraries
+    links:
+    - title: aiortc
+      description: WebRTC and ORTC implementation for Python using asyncio.
+      url: https://github.com/aiortc/aiortc
+  - title: Erlang Libraries
+    links:
+    - title: ersip
+      description: Library comprising building blocks for SIP applications.
+      url: https://github.com/poroh/ersip
+  - title: Rust Libraries
+    links:
+    - title: WebRTC.rs
+      description: Asynchronous WebRTC implementation in Rust with SDP, RTP, RTCP and SRTP support.
+      url: https://github.com/webrtc-rs/webrtc
+  - title: Dart Libraries
+    links:
+    - title: dart-sip-ua
+      description: Dart SIP user-agent stack with SIP over WebSocket and WebRTC media support.
+      url: https://github.com/flutter-webrtc/dart-sip-ua
+    - title: Flutter WebRTC
+      description: WebRTC bindings for Flutter applications on mobile, desktop and the web.
+      url: https://github.com/flutter-webrtc/flutter-webrtc
+  - title: Media over QUIC
+    description: Experimental implementations for live media over QUIC and WebTransport. Supported draft versions and protocol variants differ; check compatibility before combining implementations.
+    links:
+    - title: moq-rs
+      description: Rust implementation of Media over QUIC Transport with a relay and sample publishers.
+      url: https://github.com/cloudflare/moq-rs
+    - title: moq
+      description: Rust and TypeScript libraries, relay and browser player implementing moq-lite.
+      url: https://github.com/moq-dev/moq
+    - title: moqtail
+      description: Rust and TypeScript Media over QUIC Transport libraries with a relay and example clients.
+      url: https://github.com/moqtail/moqtail
+    - title: moxygen
+      description: C++ Media over QUIC Transport library with a relay, sample applications and interoperability tools.
+      url: https://github.com/facebookexperimental/moxygen
+    - title: libquicr
+      description: C++ Media over QUIC Transport library with publish, subscribe, capture and replay tools.
+      url: https://github.com/Quicr/libquicr
+    - title: imquic
+      description: Experimental C library for QUIC and WebTransport with RTP over QUIC and Media over QUIC Transport support.
+      url: https://github.com/meetecho/imquic
+- title: Blogs
+  links:
+  - title: BlogGeekMe
+    description: Blog by Tsahi Levent-Levi with a strong focus on WebRTC.
+    url: https://bloggeek.me/blog
+  - title: WebRTC For Developers
+    description: Articles, examples and tools for WebRTC application developers.
+    url: https://www.webrtc-developers.com/
+  - title: WebRTCHacks
+    description: WebRTC blog by independent technologists.
+    url: https://webrtchacks.com
+- title: Discussion
+  links:
+  - title: FreeSWITCH Community
+    description: Discord community for FreeSWITCH and SignalWire users and developers.
+    url: https://signalwire.community
+  - title: discuss-webrtc
+    description: Developer discussion group for WebRTC APIs, implementations and interoperability.
+    url: https://groups.google.com/g/discuss-webrtc
+- title: Events and Talks
+  links:
+  - title: ClueCon
+    description: Conference for communications and voice AI developers.
+    url: https://www.cluecon.com/
+  - title: Kamailio World
+    description: Conference announcements and technical sessions covering Kamailio and open source RTC systems.
+    url: https://www.kamailio.org/w/category/kamailio-world/
+  - title: AstriCon
+    description: Conference for Asterisk and FreePBX developers and users.
+    url: https://www.asterisk.org/astricon/
+  - title: CommCon
+    description: RTC and open-media community events with a technical talk archive.
+    url: https://commcon.xyz/
+  - title: OpenSIPS Summit
+    description: OpenSIPS community conferences with technical presentations and proceedings.
+    url: https://www.opensips.org/Community/Summits
+  - title: FOSDEM
+    description: Free event for software developers, with a RTC component, held every year in Europe.
+    url: https://fosdem.org
+  - title: JanusCon
+    description: Conference proceedings and technical talks for Janus and WebRTC developers.
+    url: https://www.januscon.it/2024/
+  - title: TADHack
+    description: Telecom application hackathons, demos and event announcements.
+    url: https://blog.tadhack.com/
+- title: Related Lists
+  links:
+  - title: Awesome RTC Hacking
+    description: Real Time Communications hacking and penetration testing resources.
+    url: https://github.com/EnableSecurity/awesome-rtc-hacking
+  - title: Awesome 5G
+    description: 5G frameworks, libraries, software and resources.
+    url: https://github.com/calee0219/awesome-5g
+  - title: Awesome Cellular Hacking
+    description: Research resources in the 3G/4G/5G Cellular security space.
+    url: https://github.com/W00t3k/Awesome-Cellular-Hacking
+  - title: Awesome Telco
+    description: Telco resources and projects.
+    url: https://github.com/ravens/awesome-telco
+  - title: Awesome Asterisk
+    description: "Asterisk tooling: ARI, AMI and AGI libraries, call audio streaming, voice AI and testing."
+    url: https://github.com/ictinnovations/awesome-asterisk
+  - title: Awesome FreeSWITCH
+    description: "FreeSWITCH tooling: Event Socket libraries, call audio streaming, distributions and monitoring."
+    url: https://github.com/ictinnovations/awesome-freeswitch
+  - title: SIP Resources
+    description: Useful SIP resources curated by Kamailio's head developer.
+    url: https://github.com/miconda/sip-resources

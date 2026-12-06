@@ -1,0 +1,341 @@
+- title: Papers
+  subcategories:
+  - title: "2026"
+    links:
+    - title: "The Fair Game: Auditing & debiasing AI algorithms over time"
+      description: "Jouarnal of Cambridge Forum on AI: Law and Governance"
+      url: https://www.cambridge.org/core/journals/cambridge-forum-on-ai-law-and-governance/article/fair-game-auditing-debiasing-ai-algorithms-over-time/9E8408C67F7CE30505122DD1586D9FA2
+    - title: "Exposing the Illusion of Fairness: Auditing Vulnerabilities to Distributional Manipulation Attacks"
+      description: (arXiv)
+      url: https://arxiv.org/pdf/2507.20708
+  - title: "2025"
+    links:
+    - title: Auditing Pay-Per-Token in Large Language Models
+      description: (arXiv) *Develops an auditing framework based on martingale theory that enables a trusted third-party auditor who sequentially queries a provider to detect token misreporting.*
+      url: https://arxiv.org/pdf/2510.05181
+    - title: "P2NIA: Privacy-Preserving Non-Iterative Auditing"
+      description: "(ECAI) *Proposes a mutually beneficial collaboration for both the auditor and the platform: a privacy-preserving and non-iterative audit scheme that enhances fairness assessments using synthetic or local data, avoiding the challenges associated with traditional API-based audits.*"
+      url: https://arxiv.org/abs/2504.00874
+    - title: "The Fair Game: Auditing & debiasing AI algorithms overtime"
+      description: "(Cambridge Forum on AI: Law and Governance) *Aims to simulate the evolution of ethical and legal frameworks in the society by creating an auditor which sends feedback to a debiasing algorithm deployed around an ML system.*"
+      url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9E8408C67F7CE30505122DD1586D9FA2/S3033373325000080a.pdf/the-fair-game-auditing-and-debiasing-ai-algorithms-over-time.pdf
+    - title: Robust ML Auditing using Prior Knowledge
+      description: (ICML) *Formally establishes the conditions under which an auditor can prevent audit manipulations using prior knowledge about the ground truth.*
+      url: https://arxiv.org/pdf/2505.04796
+    - title: "CALM: Curiosity-Driven Auditing for Large Language Models"
+      description: (AAAI) *Auditing as a black-box optimization problem where the goal is to automatically uncover input-output pairs of the target LLMs that exhibit illegal, immoral, or unsafe behaviors.*
+      url: https://arxiv.org/abs/2501.02997
+    - title: "Queries, Representation & Detection: The Next 100 Model Fingerprinting Schemes"
+      description: (AAAI) *Divides model fingerprinting into three core components, to identify ∼100 previously unexplored combinations of these and gain insights into their performance.*
+      url: https://arxiv.org/abs/2412.13021
+  - title: "2024"
+    links:
+    - title: Hardware and software platform inference
+      description: (arXiv) *A method for identifying the underlying GPU architecture and software stack of a black-box machine learning model solely based on its input-output behavior.*
+      url: https://arxiv.org/pdf/2411.05197
+    - title: Auditing Local Explanations is Hard
+      description: (NeurIPS) *Gives the (prohibitive) query complexity of auditing explanations.*
+      url: https://arxiv.org/abs/2407.13281
+    - title: "LLMs hallucinate graphs too: a structural perspective"
+      description: (complex networks) *Queries LLMs for known graphs and studies topological hallucinations. Proposes a structural hallucination rank.*
+      url: https://arxiv.org/abs/2409.00159
+    - title: Fairness Auditing with Multi-Agent Collaboration
+      description: (ECAI) *Considers multiple agents working together, each auditing the same platform for different tasks.*
+      url: https://arxiv.org/pdf/2402.08522
+    - title: "Mapping the Field of Algorithm Auditing: A Systematic Literature Review Identifying Research Trends, Linguistic and Geographical Disparities"
+      description: (Arxiv) *Systematic review of algorithm auditing studies and identification of trends in their methodological approaches.*
+      url: https://arxiv.org/pdf/2401.11194
+    - title: "FairProof: Confidential and Certifiable Fairness for Neural Networks"
+      description: (Arxiv) *Proposes an alternative paradigm to traditional auditing using crytographic tools like Zero-Knowledge Proofs; gives a system called FairProof for verifying fairness of small neural networks.*
+      url: https://arxiv.org/pdf/2402.12572v1.pdf
+    - title: Under manipulations, are some AI models harder to audit?
+      description: (SATML) *Relates the difficulty of black-box audits to the capacity of the targeted models, using the Rademacher complexity.*
+      url: https://grodino.github.io/projects/manipulated-audits/preprint.pdf
+    - title: Improved Membership Inference Attacks Against Language Classification Models
+      description: (ICLR) *Presents a framework for running membership inference attacks against classifier, in audit mode.*
+      url: https://arxiv.org/pdf/2310.07219.pdf
+    - title: Auditing Fairness by Betting
+      description: (Neurips) [[Code]](https://github.com/bchugg/auditing-fairness) *Sequential methods that allows for the continuous monitoring of incoming data from a black-box classifier or regressor.*
+      url: https://arxiv.org/pdf/2305.17570.pdf
+  - title: "2023"
+    links:
+    - title: Privacy Auditing with One (1) Training Run
+      description: "(NeurIPS - best paper) *A scheme for auditing differentially private machine learning systems with a single training run.*"
+      url: https://neurips.cc/virtual/2023/poster/70925
+    - title: Auditing fairness under unawareness through counterfactual reasoning
+      description: (Information Processing & Management) *Shows how to unveil whether a black-box model, complying with the regulations, is still biased or not.*
+      url: https://www.sciencedirect.com/science/article/pii/S0306457322003259
+    - title: "XAudit : A Theoretical Look at Auditing with Explanations"
+      description: (Arxiv) *Formalizes the role of explanations in auditing and investigates if and how model explanations can help audits.*
+      url: https://arxiv.org/pdf/2206.04740.pdf
+    - title: "Keeping Up with the Language Models: Robustness-Bias Interplay in NLI Data and Models"
+      description: "(Arxiv) *Proposes a way to extend the shelf-life of auditing datasets by using language models themselves; also finds problems with the current bias auditing metrics and proposes alternatives -- these alternatives highlight that model brittleness superficially increased the previous bias scores.*"
+      url: https://arxiv.org/pdf/2305.12620.pdf
+    - title: Online Fairness Auditing through Iterative Refinement
+      description: (KDD) *Provides an adaptive process that automates the inference of probabilistic guarantees associated with estimating fairness metrics.*
+      url: https://dl.acm.org/doi/pdf/10.1145/3580305.3599454
+    - title: Stealing the Decoding Algorithms of Language Models
+      description: (CCS) *Steal the type and hyperparameters of the decoding algorithms of a LLM.*
+      url: https://people.cs.umass.edu/~amir/papers/CCS23-LM-stealing.pdf
+    - title: Modeling rabbit‑holes on YouTube
+      description: (SNAM) *Models the trapping dynamics of users in rabbit holes in YouTube, and provides a measure of this enclosure.*
+      url: https://link.springer.com/epdf/10.1007/s13278-023-01105-9?sharing_token=h-O-asHI49VUWS9FxN1Gsve4RwlQNchNByi7wbcMAY6I98PKW1PqhFQJ_JqQyk3TrB05qDb3LUzMDmKOgrupccQliViDle-rwKEi2MZ8xBViaAQhyN41oZBKLLeXchoeIW2kklVHC094I5KD8pxja4-if6-iB0uAI1FnqnYoxjU%3D
+    - title: Auditing YouTube’s Recommendation Algorithm for Misinformation Filter Bubbles
+      description: (Transactions on Recommender Systems) *What it takes to “burst the bubble,” i.e., revert the bubble enclosure from recommendations.*
+      url: https://dl.acm.org/doi/full/10.1145/3568392
+    - title: Auditing Yelp’s Business Ranking and Review Recommendation Through the Lens of Fairness
+      description: (Arxiv) *Audits the fairness of Yelp’s business ranking and review recommendation systems, with demographic parity, exposure, and statistical tests such as quantile linear and logistic regression.*
+      url: https://arxiv.org/pdf/2308.02129.pdf
+    - title: "Confidential-PROFITT: Confidential PROof of FaIr Training of Trees"
+      description: (ICLR) *Proposes fair decision tree learning algorithms along with zero-knowledge proof protocols to obtain a proof of fairness on the audited server.*
+      url: https://openreview.net/pdf?id=iIfDQVyuFD
+    - title: "SCALE-UP: An Efficient Black-box Input-level Backdoor Detection via Analyzing Scaled Prediction Consistency"
+      description: (ICLR) *Considers backdoor detection under the black-box setting in machine learning as a service (MLaaS) applications.*
+      url: https://arxiv.org/pdf/2302.03251.pdf
+  - title: "2022"
+    links:
+    - title: "Two-Face: Adversarial Audit of Commercial Face Recognition Systems"
+      description: (ICWSM) *Performs an adversarial audit on multiple systems APIs and datasets, making a number of concerning observations.*
+      url: https://ojs.aaai.org/index.php/ICWSM/article/view/19300/19072
+    - title: "Scaling up search engine audits: Practical insights for algorithm auditing"
+      description: (Journal of Information Science) [(Code)](https://github.com/gesiscss/WebBot) *Audits multiple search engines using simulated browsing behavior with virtual agents.*
+      url: https://journals.sagepub.com/doi/10.1177/01655515221093029
+    - title: "A zest of lime: towards architecture-independent model distances"
+      description: (ICLR) *Measures the distance between two remote models using LIME.*
+      url: https://openreview.net/pdf?id=OUz_9TiTv9j
+    - title: Active Fairness Auditing
+      description: (ICML) *Studies of query-based auditing algorithms that can estimate the demographic parity of ML models in a query-efficient manner.*
+      url: https://proceedings.mlr.press/v162/yan22c/yan22c.pdf
+    - title: Look at the Variance! Efficient Black-box Explanations with Sobol-based Sensitivity Analysis
+      description: (NeurIPS) *Sobol indices provide an efficient way to capture higher-order interactions between image regions and their contributions to a (black box) neural network’s prediction through the lens of variance.*
+      url: https://proceedings.neurips.cc/paper/2021/file/da94cbeff56cfda50785df477941308b-Paper.pdf
+    - title: "Your Echos are Heard: Tracking, Profiling, and Ad Targeting in the Amazon Smart Speaker Ecosystem"
+      description: (arxiv) *Infers a link between the Amazon Echo system and the ad targeting algorithm.*
+      url: https://arxiv.org/pdf/2204.10920.pdf
+  - title: "2021"
+    links:
+    - title: "When the Umpire is also a Player: Bias in Private Label Product Recommendations on E-commerce Marketplaces"
+      description: (FAccT) *Do Amazon private label products get an unfair share of recommendations and are therefore advantaged compared to 3rd party products?*
+      url: https://arxiv.org/pdf/2102.00141.pdf
+    - title: "Everyday Algorithm Auditing: Understanding the Power of Everyday Users in Surfacing Harmful Algorithmic Behaviors"
+      description: (CHI) *Makes the case for "everyday algorithmic auditing" by users.*
+      url: https://arxiv.org/pdf/2105.02980.pdf
+    - title: Auditing Black-Box Prediction Models for Data Minimization Compliance
+      description: (NeurIPS) *Measures the level of data minimization satisfied by the prediction model using a limited number of queries.*
+      url: https://www.cs.bu.edu/faculty/crovella/paper-archive/minimization-audit-Neurips21.pdf
+    - title: Setting the Record Straighter on Shadow Banning
+      description: (INFOCOM) [(Code)](https://gitlab.enseeiht.fr/bmorgan/infocom-2021) *Considers the possibility of shadow banning in Twitter (ie, the moderation black-box algorithm), and measures the probability of several hypothesis.*
+      url: https://arxiv.org/abs/2012.05101
+    - title: Extracting Training Data from Large Language Models
+      description: (USENIX Security) *Extract verbatim text sequences from the GPT-2 model’s training data.*
+      url: https://arxiv.org/pdf/2012.07805.pdf
+    - title: "FairLens: Auditing black-box clinical decision support systems"
+      description: (Information Processing & Management) *Presents a pipeline to detect and explain potential fairness issues in Clinical DSS, by comparing different multi-label classification disparity measures.*
+      url: https://www.sciencedirect.com/science/article/pii/S030645732100145X?casa_token=oyjFKij269MAAAAA:w_ohScpMPNMnkDdzBqAIod5QfBgQlq5Ht9mMRSOydZpOgNG-i1yuqEmBjWN__38gOGmjNL7dVT0
+    - title: Auditing Algorithmic Bias on Twitter
+      description: (WebSci).
+      url: https://dl.acm.org/doi/abs/10.1145/3447535.3462491
+    - title: "Bayesian Algorithm Execution: Estimating Computable Properties of Black-box Functions Using Mutual Information"
+      description: (ICML) *A budget constrained and Bayesian optimization procedure to extract properties out of a black-box algorithm.*
+      url: https://proceedings.mlr.press/v139/neiswanger21a.html
+  - title: "2020"
+    links:
+    - title: "Black-Box Ripper: Copying black-box models using generative evolutionary algorithms"
+      description: (NeurIPS) *Replicates the functionality of a black-box neural model, yet with no limit on the amount of queries (via a teacher/student scheme and an evolutionary search).*
+      url: https://proceedings.neurips.cc/paper/2020/file/e8d66338fab3727e34a9179ed8804f64-Paper.pdf
+    - title: Auditing radicalization pathways on
+      description: (FAT*) *Studies the reachability of radical channels from each others, using random walks on static channel recommendations.*
+      url: https://dl.acm.org/doi/pdf/10.1145/3351095.3372879
+    - title: Adversarial Model Extraction on Graph Neural Networks
+      description: "(AAAI Workshop on Deep Learning on Graphs: Methodologies and Applications) *Introduces GNN model extraction and presents a preliminary approach for this.*"
+      url: https://arxiv.org/abs/1912.07721
+    - title: Remote Explainability faces the bouncer problem
+      description: (Nature Machine Intelligence volume 2, pages529–539) [(Code)](https://github.com/erwanlemerrer/bouncer_problem) *Shows the impossibility (with one request) or the difficulty to spot lies on the explanations of a remote AI decision.*
+      url: https://rdcu.be/b6qB4
+    - title: "GeoDA: a geometric framework for black-box adversarial attacks"
+      description: (CVPR) [(Code)](https://github.com/thisisalirah/GeoDA) *Crafts adversarial examples to fool models, in a pure blackbox setup (no gradients, inferred class only).*
+      url: https://openaccess.thecvf.com/content_CVPR_2020/papers/Rahmati_GeoDA_A_Geometric_Framework_for_Black-Box_Adversarial_Attacks_CVPR_2020_paper.pdf
+    - title: "The Imitation Game: Algorithm Selectionby Exploiting Black-Box Recommender"
+      description: (Netys) [(Code)](https://github.com/gdamaskinos/RecRank) *Parametrize a local recommendation algorithm by imitating the decision of a remote and better trained one.*
+      url: https://github.com/erwanlemerrer/erwanlemerrer.github.io/raw/master/files/imitation_blackbox_recommenders_netys-2020.pdf
+    - title: Auditing News Curation Systems:A Case Study Examining Algorithmic and Editorial Logic in Apple News
+      description: (ICWSM) *Audit study of Apple News as a sociotechnical news curation system (trending stories section).*
+      url: https://ojs.aaai.org/index.php/ICWSM/article/view/7277
+    - title: "Auditing Algorithms:  On Lessons Learned and the Risks of DataMinimization"
+      description: (AIES) *A practical audit for a well-being recommendation app developed by Telefónica (mostly on bias).*
+      url: https://dl.acm.org/doi/pdf/10.1145/3375627.3375852
+    - title: Extracting Training Data from Large Language Models
+      description: (arxiv) *Performs a training data extraction attack to recover individual training examples by querying the language model.*
+      url: https://arxiv.org/pdf/2012.07805
+  - title: "2019"
+    links:
+    - title: Adversarial Frontier Stitching for Remote Neural Network Watermarking
+      description: "(Neural Computing and Applications) [(Alternative implementation)](https://github.com/dunky11/adversarial-frontier-stitching) *Check if a remote machine learning model is a \"leaked\" one: through standard API requests to a remote model, extract (or not) a zero-bit watermark, that was inserted to watermark valuable models (eg, large deep neural networks).*"
+      url: https://arxiv.org/abs/1711.01894
+    - title: "Knockoff Nets: Stealing Functionality of Black-Box Models"
+      description: "(CVPR) *Ask to what extent can an adversary steal functionality of such \"victim\" models based solely on blackbox interactions: image in, predictions out.*"
+      url: https://arxiv.org/abs/1812.02766.pdf
+    - title: Opening Up the Black Box:Auditing Google's Top Stories Algorithm
+      description: (Flairs-32) *Audit of the Google's Top stories panel that pro-vides insights into its algorithmic choices for selectingand ranking news publisher*
+      url: https://par.nsf.gov/servlets/purl/10101277
+    - title: Making targeted black-box evasion attacks effective andefficient
+      description: (arXiv) *Investigates how an adversary can optimally use its query budget for targeted evasion attacks against deep neural networks.*
+      url: https://arxiv.org/pdf/1906.03397.pdf
+    - title: Online Learning for Measuring Incentive Compatibility in Ad Auctions
+      description: "(WWW) *Measures the incentive compatible- (IC) mechanisms (regret) of black-box auction platforms.*"
+      url: https://research.fb.com/wp-content/uploads/2019/05/Online-Learning-for-Measuring-Incentive-Compatibility-in-Ad-Auctions.pdf
+    - title: "TamperNN: Efficient Tampering Detection of Deployed Neural Nets"
+      description: (ISSRE) *Algorithms to craft inputs that can detect the tampering with a remotely executed classifier model.*
+      url: https://arxiv.org/abs/1903.00317
+    - title: Neural Network Model Extraction Attacks in Edge Devicesby Hearing Architectural Hints
+      description: (arxiv) *Through the acquisition of memory access events from bus snooping, layer sequence identification bythe LSTM-CTC model, layer topology connection according to the memory access pattern, and layer dimension estimation under data volume constraints, it demonstrates one can accurately recover the a similar network architecture as the attack starting point*
+      url: https://arxiv.org/pdf/1903.03916.pdf
+    - title: Stealing Knowledge from Protected Deep Neural Networks Using Composite Unlabeled Data
+      description: (ICNN) *Composite method which can be used to attack and extract the knowledge ofa black box model even if it completely conceals its softmaxoutput.*
+      url: https://ieeexplore.ieee.org/abstract/document/8851798
+    - title: Neural Network Inversion in Adversarial Setting via Background Knowledge Alignment
+      description: (CCS) *Model inversion approach in the adversary setting based on training an inversion model that acts as aninverse of the original model. With no fullknowledge about the original training data, an accurate inversion is still possible by training the inversion model on auxiliary samplesdrawn from a more generic data distribution.*
+      url: https://dl.acm.org/citation.cfm?id=3354261
+  - title: "2018"
+    links:
+    - title: "Counterfactual Explanations without Opening the Black Box: Automated Decisions and the GDPR"
+      description: "(Harvard Journal of Law & Technology) *To explain a decision on x, find a conterfactual: the closest point to x that changes the decision.*"
+      url: https://arxiv.org/abs/1711.00399
+    - title: "Distill-and-Compare: Auditing Black-Box Models Using Transparent Model Distillation"
+      description: (AIES) *Treats black box models as teachers, training transparent student models to mimic the risk scores assigned by black-box models.*
+      url: https://arxiv.org/abs/1710.06169
+    - title: Towards Reverse-Engineering Black-Box Neural Networks
+      description: (ICLR) [(Code)](https://github.com/coallaoh/WhitenBlackBox) *Infer inner hyperparameters (eg number of layers, non-linear activation type) of a remote neural network model by analysing its response patterns to certain inputs.*
+      url: https://arxiv.org/abs/1711.01768
+    - title: Data driven exploratory attacks on black box classifiers in adversarial domains
+      description: (Neurocomputing) *Reverse engineers remote classifier models (e.g., for evading a CAPTCHA test).*
+      url: https://www.sciencedirect.com/science/article/pii/S092523121830136X
+    - title: "xGEMs: Generating Examplars to Explain Black-Box Models"
+      description: (arXiv) *Searches bias in the black box model by training an unsupervised implicit generative model. Thensummarizes the black-box model behavior quantitatively by perturbing data samples along the data manifold.*
+      url: https://arxiv.org/pdf/1806.08867.pdf
+    - title: Learning Networks from Random Walk-Based Node Similarities
+      description: (NIPS) *Reversing graphs by observing some random walk commute times.*
+      url: https://arxiv.org/pdf/1801.07386
+    - title: Identifying the Machine Learning Family from Black-Box Models
+      description: (CAEPIA) *Determines which kind of machine learning model is behind the returned predictions.*
+      url: https://rd.springer.com/chapter/10.1007/978-3-030-00374-6_6
+    - title: Stealing Neural Networks via Timing Side Channels
+      description: (arXiv) *Stealing/approximating a model through timing attacks usin queries.*
+      url: https://arxiv.org/pdf/1812.11720.pdf
+    - title: "Copycat CNN: Stealing Knowledge by Persuading Confession with Random Non-Labeled Data"
+      description: (IJCNN) [(Code)](https://github.com/jeiks/Stealing_DL_Models) *Stealing black-box models (CNNs) knowledge by querying them with random natural images (ImageNet and Microsoft-COCO).*
+      url: https://arxiv.org/abs/1806.05476
+    - title: Auditing the Personalization and Composition of Politically-Related Search Engine Results Pages
+      description: (WWW) *A Chrome extension to survey participants and collect the Search Engine Results Pages (SERPs) and autocomplete suggestions, for studying personalization and composition.*
+      url: https://dl.acm.org/doi/10.1145/3178876.3186143
+  - title: "2017"
+    links:
+    - title: "Uncovering Influence Cookbooks : Reverse Engineering the Topological Impact in Peer Ranking Services"
+      description: (CSCW) *Aims at identifying which centrality metrics are in use in a peer ranking service.*
+      url: https://dl.acm.org/authorize.cfm?key=N21772
+    - title: "The topological face of recommendation: models and application to bias detection"
+      description: (Complex Networks) *Proposes a bias detection framework for items recommended to users.*
+      url: https://arxiv.org/abs/1704.08991
+    - title: Membership Inference Attacks Against Machine Learning Models
+      description: (Symposium on Security and Privacy) *Given a machine learning model and a record, determine whether this record was used as part of the model's training dataset or not.*
+      url: http://ieeexplore.ieee.org/document/7958568/
+    - title: Practical Black-Box Attacks against Machine Learning
+      description: (Asia CCS) *Understand how vulnerable is a remote service to adversarial classification attacks.*
+      url: https://dl.acm.org/citation.cfm?id=3053009
+  - title: "2016"
+    links:
+    - title: "Algorithmic Transparency via Quantitative Input Influence: Theory and Experiments with Learning Systems"
+      description: (IEEE S&P) *Evaluate the individual, joint and marginal influence of features on a model using shapley values.*
+      url: https://www.andrew.cmu.edu/user/danupam/datta-sen-zick-oakland16.pdf
+    - title: Auditing Black-Box Models for Indirect Influence
+      description: (ICDM) *Evaluate the influence of a variable on a black-box model by "cleverly" removing it from the dataset and looking at the accuracy gap*
+      url: https://arxiv.org/abs/1602.07043
+    - title: Iterative Orthogonal Feature Projection for Diagnosing Bias in Black-Box Models
+      description: (FATML Workshop) *Performs feature ranking to analyse black-box models*
+      url: https://arxiv.org/abs/1611.04967
+    - title: "Bias in Online Freelance Marketplaces: Evidence from TaskRabbit"
+      description: (dat workshop) *Measures the TaskRabbit's search algorithm rank.*
+      url: http://datworkshop.org/papers/dat16-final22.pdf
+    - title: Stealing Machine Learning Models via Prediction APIs
+      description: (Usenix Security) [(Code)](https://github.com/ftramer/Steal-ML) *Aims at extracting machine learning models in use by remote services.*
+      url: https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/tramer
+    - title: “Why Should I Trust You?”Explaining the Predictions of Any Classifier
+      description: (arXiv) [(Code)](https://github.com/marcotcr/lime-experiments) *Explains a blackbox classifier model by sampling around data instances.*
+      url: https://arxiv.org/pdf/1602.04938v3.pdf
+    - title: "Back in Black: Towards Formal, Black Box Analysis of Sanitizers and Filters"
+      description: (Security and Privacy) *Black-box analysis of sanitizers and filters.*
+      url: http://ieeexplore.ieee.org/document/7546497/
+    - title: "Algorithmic Transparency via Quantitative Input Influence: Theory and Experiments with Learning Systems"
+      description: (Security and Privacy) *Introduces measures that capture the degree of influence of inputs on outputs of the observed system.*
+      url: http://ieeexplore.ieee.org/document/7546525/
+    - title: An Empirical Analysis of Algorithmic Pricing on Amazon Marketplace
+      description: (WWW) [(Code)](http://personalization.ccs.neu.edu) *Develops a methodology for detecting algorithmic pricing, and use it empirically to analyze their prevalence and behavior on Amazon Marketplace.*
+      url: https://mislove.org/publications/Amazon-WWW.pdf
+  - title: "2015"
+    links:
+    - title: Certifying and Removing Disparate Impact
+      description: (SIGKDD) *Proposes SVM-based methods to certify absence of bias and methods to remove biases from a dataset.*
+      url: https://arxiv.org/abs/1412.3756
+    - title: Peeking Beneath the Hood of Uber
+      description: (IMC) *Infer implementation details of Uber's surge price algorithm.*
+      url: https://dl.acm.org/citation.cfm?id=2815681
+  - title: "2014"
+    links:
+    - title: "A peek into the black box: exploring classifiers by randomization"
+      description: (Data Mining and Knowledge Discovery journal) ([code](https://github.com/tsabsch/goldeneye)) *Finds groups of features that can be permuted without changing the output label of predicted samples*
+      url: ""
+    - title: "XRay: Enhancing the Web's Transparency with Differential Correlation"
+      description: (USENIX Security) *Audits which user profile data were used for targeting a particular ad, recommendation, or price.*
+      url: https://www.usenix.org/node/184394
+  - title: "2013"
+    links:
+    - title: Measuring Personalization of Web Search
+      description: (WWW) *Develops a methodology for measuring personalization in Web search result.*
+      url: https://dl.acm.org/citation.cfm?id=2488435
+    - title: "Auditing: Active Learning with Outcome-Dependent Query Costs"
+      description: (NIPS) *Learns from a binary classifier paying only for negative labels.*
+      url: https://www.cs.bgu.ac.il/~sabatos/papers/SabatoSarwate13.pdf
+  - title: "2012"
+    links:
+    - title: Query Strategies for Evading Convex-Inducing Classifiers
+      description: (JMLR) *Evasion methods for convex classifiers. Considers evasion complexity.*
+      url: http://www.jmlr.org/papers/v13/nelson12a.html
+  - title: "2008"
+    links:
+    - title: "Privacy Oracle: a System for Finding Application Leakswith Black Box Differential Testing"
+      description: "(CCS) *Privacy Oracle: a system that uncovers applications' leaks of personal information in transmissions to remoteservers.*"
+      url: https://dl.acm.org/citation.cfm?id=1455806
+  - title: "2005"
+    links:
+    - title: Adversarial Learning
+      description: (KDD) *Reverse engineering of remote linear classifiers, using membership queries.*
+      url: https://dl.acm.org/citation.cfm?id=1081950
+- title: Related Events
+  subcategories:
+  - title: "2025"
+    links:
+    - title: AIMLAI at ECML/PKDD 2025
+      description: ""
+      url: https://project.inria.fr/aimlai/
+    - title: "AAAI workshop on AI Governance: Alignment, Morality, and Law"
+      description: ""
+      url: "https://aaai.org/conference/aaai/aaai-25/workshop-list/#ws06"
+  - title: "2024"
+    links:
+    - title: 1st International Conference on Auditing and Artificial Intelligence
+      description: ""
+      url: https://www.ircg.msm.uni-due.de/ai/
+    - title: Regulatable ML Workshop (RegML'24)
+      description: ""
+      url: https://regulatableml.github.io/
+  - title: "2023"
+    links:
+    - title: Supporting User Engagement in Testing, Auditing, and Contesting AI (CSCW User AI Auditing)
+      description: ""
+      url: https://cscw-user-ai-auditing.github.io/
+    - title: Workshop on Algorithmic Audits of Algorithms (WAAA)
+      description: ""
+      url: https://algorithmic-audits.github.io
+    - title: Regulatable ML Workshop (RegML'23)
+      description: ""
+      url: https://regulatableml.github.io/

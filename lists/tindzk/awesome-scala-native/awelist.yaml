@@ -1,0 +1,295 @@
+- title: Tutorials and Examples
+  links:
+  - title: Giter8 template for a minimal Scala Native project
+    description: Official [Giter8](http://www.foundweekends.org/giter8/) template for a minimal Scala Native project.
+    url: https://github.com/scala-native/scala-native.g8
+  - title: Hands on Scala Native
+    description: Tutorial for implementing a bandwidth monitor with Ncurses.
+    url: https://github.com/MasseGuillaume/hands-on-scala-native
+  - title: Starter for Scala Native
+    description: Scala Native project that links to a custom C library.
+    url: https://github.com/GnaneshKunal/scala-native-starter
+  - title: Building C code using sbt-jni
+    description: Example for compiling C code in a Scala Native project using [sbt-jni](https://github.com/jodersky/sbt-jni).
+    url: https://github.com/nadavwr/scala-native-sbt-jni-example
+  - title: Example project with external dependencies
+    description: Example project that uses external dependencies to generate HTML and run a test suite.
+    url: https://github.com/lihaoyi/scala-native-example-app
+  - title: Starter for Gtk+ Projects
+    description: "[Giter8](http://www.foundweekends.org/giter8/) template for Scala Native GUI projects using [Gtk+](https://developer.gnome.org/gtk3/stable/index.html)."
+    url: https://github.com/jokade/scalanative-gtk-seed.g8
+  - title: Modern systems programming with scala native
+    description: book.
+    url: https://pragprog.com/titles/rwscala/modern-systems-programming-with-scala-native/
+  - title: Write a simple CLI application in Scala Native
+    description: ""
+    url: https://github.com/ItoYo16u/prettytable-native
+- title: Build Tools
+  links:
+  - title: sbt
+    description: Scala's standard build tool.
+    url: https://www.scala-sbt.org/
+  - title: Mill
+    description: Build tool striving for simplicity, inspired by [Bazel](https://www.bazel.build/).
+    url: https://github.com/com-lihaoyi/mill
+  - title: Bloop
+    description: Scala build server and command-line tool for fast developer workflows.
+    url: https://github.com/scalacenter/bloop
+  - title: Seed
+    description: Build tool based on Bloop. Focuses on user experience and cross-platform builds, inspired by [Cargo](https://github.com/rust-lang/cargo).
+    url: https://github.com/tindzk/seed
+- title: Functional Programming
+  links:
+  - title: Shapeless
+    description: Library for generic programming.
+    url: https://github.com/milessabin/shapeless
+  - title: Squants
+    description: DSL for quantities, units of measure and dimensional analysis.
+    url: https://github.com/typelevel/squants
+  - title: scalaz
+    description: Type classes and instances for data structures.
+    url: https://github.com/scalaz/scalaz
+  - title: nobox
+    description: Immutable primitive array wrapper without boxing.
+    url: https://github.com/xuwei-k/nobox
+  - title: PPrint
+    description: Pretty-print values and types.
+    url: https://github.com/lihaoyi/PPrint
+  - title: SourceCode
+    description: Implicits providing meta data similar to `__LINE__` in C.
+    url: https://github.com/lihaoyi/sourcecode
+  - title: reactify
+    description: Functional Reactive Programming framework for Scala.
+    url: https://github.com/outr/reactify
+  - title: chimney
+    description: Boilerplate-free data transformations.
+    url: https://github.com/scalalandio/chimney
+  - title: Quicklens
+    description: Modify deeply nested case class fields.
+    url: https://github.com/softwaremill/quicklens
+  - title: Cats
+    description: Abstractions for functional programming in Scala.
+    url: https://github.com/typelevel/cats
+- title: Unit Tests
+  links:
+  - title: µTest
+    description: Library for unit tests.
+    url: https://github.com/lihaoyi/utest
+  - title: minitest
+    description: Lightweight testing library.
+    url: https://github.com/monix/minitest
+  - title: scalaprops
+    description: Library for property-based testing.
+    url: https://github.com/scalaprops/scalaprops
+  - title: scalaprops-shapeless
+    description: Generation of arbitrary ADT instances.
+    url: https://github.com/scalaprops/scalaprops-shapeless
+  - title: scalaprops-cross-example
+    description: Cross-platform example.
+    url: https://github.com/scalaprops/scalaprops-cross-example
+  - title: ScalaCheck
+    description: Property-based testing for Scala.
+    url: https://github.com/typelevel/scalacheck
+  - title: ScalaTest
+    description: Testing library.
+    url: https://github.com/scalatest/scalatest
+  - title: specs2
+    description: Software Specifications for Scala.
+    url: https://github.com/etorreborre/specs2
+  - title: Makeshift
+    description: Library for unit tests.
+    url: https://github.com/nadavwr/makeshift
+  - title: MUnit
+    description: Scala testing library with actionable errors and extensible APIs.
+    url: https://github.com/scalameta/munit
+- title: Bindings
+  links:
+  - title: cmark
+    description: Bindings for the [cmark](https://github.com/commonmark/cmark) CommonMark parser library.
+    url: https://github.com/sparsetech/cmark-scala
+  - title: libuv
+    description: Bindings for [libuv](https://github.com/libuv/libuv), a library for asynchronous I/O.
+    url: https://github.com/TimothyKlim/scala-native-libuv
+  - title: SDL2 and OpenGL
+    description: Bindings for the graphical frameworks [SDL2](https://www.libsdl.org/) and [OpenGL](https://www.opengl.org).
+    url: https://github.com/regb/scalanative-graphics-bindings
+  - title: Cocoa
+    description: Bindings for the macOS graphical framework [Cocoa](https://en.wikipedia.org/wiki/Cocoa_(API)).
+    url: https://github.com/jokade/scalanative-cocoa
+  - title: GNU Scientific Library
+    description: Bindings for [GNU Scientific Library (GSL)](https://www.gnu.org/software/gsl).
+    url: https://github.com/ruivieira/scala-gsl
+  - title: BLAS
+    description: Bindings for [BLAS](http://www.netlib.org/blas/), a library for Linear Algebra.
+    url: https://github.com/ekrich/sblas
+  - title: Gtk+
+    description: Bindings for the [GTK+](https://www.gtk.org/) graphical toolkit.
+    url: https://github.com/jokade/scalanative-gtk
+  - title: libsoup
+    description: Bindings for the [libsoup](https://wiki.gnome.org/Projects/libsoup) HTTP client/server library.
+    url: https://github.com/jokade/scalanative-libsoup
+  - title: libui
+    description: GUI framework based on [libui](https://github.com/andlabs/libui).
+    url: https://github.com/lolgab/scalaui
+  - title: GStreamer
+    description: Bindings for the [GStreamer](https://gstreamer.freedesktop.org) multimedia framework.
+    url: https://github.com/jokade/scalanative-gstreamer
+  - title: Qt
+    description: Bindings for [Qt](https://www.qt.io).
+    url: https://github.com/jokade/scalanative-qt5
+  - title: ncurses
+    description: Bindings for the [GNU Ncurses Library](https://www.gnu.org/software/ncurses/).
+    url: https://github.com/edadma/ncurses
+  - title: readline
+    description: Bindings for the [GNU Readline Library](https://www.gnu.org/software/readline/).
+    url: https://github.com/edadma/readline
+  - title: libsndfile
+    description: Bindings for the [Libsndfile](https://tiswww.cwru.edu/php/chet/libsndfile/rltop.html) C library for sampled sound manipulation.
+    url: https://github.com/edadma/libsndfile
+  - title: libpng
+    description: Bindings for the [libpng](http://www.libpng.org/) C reference library for reading and writing PNGs.
+    url: https://github.com/edadma/libpng
+  - title: libcairo
+    description: Bindings for the [Cairo](https://www.cairographics.org/) 2D graphics C library.
+    url: https://github.com/edadma/libcairo
+  - title: cairo-xlib
+    description: Bindings for the [Cairo](https://www.cairographics.org/) 2D graphics [XLib Surfaces](https://www.cairographics.org/manual/cairo-XLib-Surfaces.html) with bindings for [XLib](https://www.x.org/releases/current/doc/libX11/libX11/libX11.html) as well.
+    url: https://github.com/edadma/cairo-xlib
+  - title: libyaml
+    description: Bindings for the [LibYAML](https://pyyaml.org/wiki/LibYAML) C library for parsing [YAML](https://yaml.org/).
+    url: https://github.com/edadma/libyaml
+  - title: iup
+    description: Bindings for the [IUP](https://www.tecgraf.puc-rio.br/iup/) multi-platform toolkit for building graphical user interfaces.
+    url: https://github.com/edadma/iup
+- title: File Formats and Parsers
+  links:
+  - title: msgpack4z
+    description: Implementation of [MessagePack](https://msgpack.org/), a binary serialisation format.
+    url: https://github.com/msgpack4z/msgpack4z-native
+  - title: FastParse
+    description: Library for defining and running parsers.
+    url: https://github.com/com-lihaoyi/fastparse
+  - title: scalatags
+    description: HTML/XML construction and rendering.
+    url: https://github.com/com-lihaoyi/scalatags
+  - title: Pine
+    description: HTML/XML parsing, manipulation and rendering.
+    url: https://github.com/sparsetech/pine
+  - title: scala-json
+    description: JSON parser.
+    url: https://github.com/MediaMath/scala-json
+  - title: uPickle
+    description: "uPickle: a simple, fast, dependency-free JSON & Binary (MessagePack) serialization library for Scala"
+    url: https://github.com/com-lihaoyi/upickle
+  - title: toml-scala
+    description: "[TOML](https://github.com/toml-lang/toml) parser with codec derivation."
+    url: https://github.com/sparsetech/toml-scala
+  - title: argonaut
+    description: Purely functional JSON parser and library.
+    url: https://github.com/argonaut-io/argonaut
+  - title: ScalaPB
+    description: "[Protocol Buffer](https://developers.google.com/protocol-buffers/) compiler for Scala."
+    url: https://github.com/scalapb/ScalaPB
+  - title: scalapb-argonaut
+    description: JSON and Protocol Buffer converters for ScalaPB based on [Argonaut](http://argonaut.io).
+    url: https://github.com/scalapb-json/scalapb-argonaut
+  - title: sconfig
+    description: "[HOCON](https://github.com/ekrich/sconfig/blob/master/docs/original/HOCON.md) parser."
+    url: https://github.com/ekrich/sconfig
+  - title: squiggly
+    description: Cross-platform template language for Scala, inspired by Liquid and Hugo templates.
+    url: https://github.com/edadma/squiggly
+- title: Databases
+  links:
+  - title: scala-native-jdbc
+    description: Port of the database access layer [JDBC](https://en.wikipedia.org/wiki/Java_Database_Connectivity) to Scala Native.
+    url: https://github.com/lolgab/scala-native-jdbc
+  - title: SQLite4S
+    description: Port of the Java library [Sqlite4java](https://bitbucket.org/almworks/sqlite4java). Includes bindings for the SQLite native library.
+    url: https://github.com/david-bouyssie/sqlite4s
+  - title: libpq4s
+    description: Scala wrapper around the async PostgreSQL C library libpq.
+    url: https://github.com/david-bouyssie/libpq4s
+  - title: skunk
+    description: A data access library for Scala + Postgres.
+    url: https://github.com/typelevel/skunk
+- title: Web Development
+  links:
+  - title: Trail
+    description: Routing library.
+    url: https://github.com/sparsetech/trail
+  - title: sttp
+    description: HTTP Client library.
+    url: https://github.com/softwaremill/sttp
+  - title: snunit
+    description: Scala Native HTTP server based on NGINX Unit.
+    url: https://github.com/lolgab/snunit
+- title: Concurrency
+  links:
+  - title: scala-native-loop
+    description: Event loop and async-oriented IO for Scala Native
+    url: https://github.com/scala-native/scala-native-loop
+  - title: castor
+    description: Lightweight, typed Actor library for Scala.
+    url: https://github.com/com-lihaoyi/castor
+  - title: Leucine
+    description: Small cross-platform actor framework
+    url: https://github.com/devlaam/Leucine
+- title: Logging
+  links:
+  - title: scribe
+    description: Fast and simple logging library.
+    url: https://github.com/outr/scribe
+  - title: slogging
+    description: "[Typesafe-logging](https://github.com/lightbend/scala-logging) and [SLF4J](https://www.slf4j.org/)-compatible logging library based on macros."
+    url: https://github.com/jokade/slogging
+- title: Console
+  links:
+  - title: fansi
+    description: Library for creating [ANSI-coloured strings](https://en.wikipedia.org/wiki/ANSI_escape_code).
+    url: https://github.com/com-lihaoyi/fansi
+  - title: scopt
+    description: Command-line argument parser.
+    url: https://github.com/scopt/scopt
+  - title: scala-optparse-applicative
+    description: Port of Haskell's CLI argument parsing library [optparse-applicative](https://hackage.haskell.org/package/optparse-applicative).
+    url: https://github.com/xuwei-k/optparse-applicative
+  - title: scallop
+    description: A simple Scala CLI parsing library.
+    url: https://github.com/scallop/scallop
+  - title: mainargs
+    description: Small, dependency-free library for command line argument parsing in Scala.
+    url: https://github.com/com-lihaoyi/mainargs
+  - title: decline
+    description: A composable command-line parser for Scala.
+    url: https://github.com/bkirwi/decline
+- title: Robotics
+  links:
+  - title: Potassium
+    description: Framework for writing robot software.
+    url: https://github.com/Team846/potassium
+  - title: WPILib
+    description: Reimplementation of the [FIRST Robotics WPILib libraries](http://first.wpi.edu/FRC/roborio/release/docs/java/).
+    url: https://github.com/Team846/scala-native-wpilib
+- title: Programs
+  links:
+  - title: sglgears
+    description: Port of GL [gears.c](https://github.com/JoakimSoderberg/mesademos/blob/master/src/xdemos/glxgears.c).
+    url: https://github.com/Milyardo/sglgears
+  - title: k8s-cli
+    description: CLI tools to generate [Kubernetes](https://kubernetes.io/) resources for [Akka](https://akka.io/), [Play Framework](https://www.playframework.com/) and [Lagom](https://www.lagomframework.com/)-based applications.
+    url: https://github.com/fsat/k8s-cli
+  - title: Coursier
+    description: Coursier's [`bootstrap` command](https://get-coursier.io/docs/cli-native-bootstrap) generates native launchers.
+    url: https://github.com/coursier/coursier
+  - title: fractals
+    description: A self-similar fractal generator with basic animation support.
+    url: https://github.com/Rusty-Bike/fractals
+- title: Infrastructure
+  links:
+  - title: Seed Docker image
+    description: Docker image for cross-platform builds with [Seed](https://github.com/tindzk/seed).
+    url: https://hub.docker.com/r/tindzk/seed/tags
+  - title: scala-native-sbt-docker
+    description: Docker image for Scala Native and sbt.
+    url: https://github.com/ScalaWilliam/scala-native-sbt-docker

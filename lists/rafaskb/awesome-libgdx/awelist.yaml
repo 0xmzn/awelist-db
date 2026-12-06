@@ -1,0 +1,304 @@
+- title: Resources
+  description: Resources that can be used in libGDX code to boost the framework's capabilities.
+  subcategories:
+  - title: Algorithms and AI
+    links:
+    - title: gdx-ai
+      description: Artificial Intelligence framework featuring Steering Behaviors, Formation Motion, Pathfinding, Behavior Trees and Finite State Machines.
+      url: https://github.com/libgdx/gdx-ai
+    - title: Simple Graphs
+      description: A java library for graph data structures and algorithms (including fast pathfinding).
+      url: https://github.com/earlygrey/simple-graphs
+  - title: Controllers
+    links:
+    - title: gdx-controllers
+      description: Adds support to gamepads and joysticks.
+      url: https://github.com/libgdx/gdx-controllers
+    - title: gdx-controllerutils
+      description: Adds Scene2D button input support, user configurable button mappings and hotplugging for LWJGL2.
+      url: https://github.com/MrStahlfelge/gdx-controllerutils
+    - title: sdl2gdx
+      description: Powerful gamepad implementation using SDL. Supports hundreds of controllers under the same mapping, rumble, and hotplugging.
+      url: https://github.com/electronstudio/sdl2gdx
+  - title: Editors
+    links:
+    - title: HyperLap2D
+      description: Visual editor for complex 2D worlds and scenes with a runtime for libGDX.
+      url: https://github.com/rednblackgames/HyperLap2D
+    - title: Mundus
+      description: World/level editor for 3D worlds with a runtime for libGDX.
+      url: https://github.com/JamesTKhan/Mundus
+    - title: Spine
+      description: Skeleton-based animation tool that focuses specifically on 2D animation for games.
+      url: http://esotericsoftware.com/
+  - title: Entity Component System (ECS)
+    links:
+    - title: Artemis-odb
+      description: High performance java based Entity-Component-System framework.
+      url: https://github.com/junkdog/artemis-odb
+    - title: Ashley
+      description: A Java entity system inspired by Ash & Artemis.
+      url: https://github.com/libgdx/ashley
+  - title: Physics
+    links:
+    - title: Box2D
+      description: One of the most popular physics libraries for 2D games.
+      url: https://libgdx.com/wiki/extensions/physics/box2d
+    - title: Bullet
+      description: 3D Collision Detection and Rigid Body Dynamics Library.
+      url: https://libgdx.com/wiki/extensions/physics/bullet/bullet-physics
+    - title: jbump
+      description: Easy to implement AABB collision detection useful for platformers and other simple 2D games.
+      url: https://github.com/tommyettinger/jbump
+  - title: Services
+    links:
+    - title: gdx-facebook
+      description: Provides cross-platform support for Facebook Graph API.
+      url: https://github.com/TomGrill/gdx-facebook
+    - title: gdx-fireapp
+      description: Cross-platform API for Firebase.
+      url: https://github.com/mk-5/gdx-fireapp
+    - title: gdx-firebase
+      description: Cross-platform (only Desktop/Android) API for Firebase.
+      url: https://github.com/TomGrill/gdx-firebase
+    - title: gdx-gameanalytics
+      description: Game Analytics REST API client implementation for libGDX. Works on all backends.
+      url: https://github.com/MrStahlfelge/gdx-gameanalytics
+    - title: gdx-gamesvcs
+      description: Easy integration of gameservices, such as Google Play Games, Apple Game Center, and more.
+      url: https://github.com/MrStahlfelge/gdx-gamesvcs
+    - title: gdx-pay
+      description: Provides a cross-platform API for InApp purchasing.
+      url: https://github.com/libgdx/gdx-pay
+    - title: steamworks4j
+      description: A thin wrapper which allows Java applications to access the Steamworks C++ API.
+      url: https://github.com/code-disaster/steamworks4j
+  - title: Setup and Deployment
+    links:
+    - title: gdx-liftoff
+      description: A modern setup tool for libGDX that supports more backends and allows adding libraries with one click.
+      url: https://github.com/tommyettinger/gdx-liftoff
+    - title: libgdx-library-template
+      description: A skeleton project for making new libraries, since they need different config.
+      url: https://github.com/tommyettinger/libgdx-library-template
+    - title: Packr
+      description: Packages your JAR, assets and a JVM for distribution on Windows, Linux and macOS.
+      url: https://github.com/libGDX/packr
+  - title: User Interface
+    links:
+    - title: Freetype
+      description: Generate BitmapFonts of your desired size on the fly from lightweight .ttf font files.
+      url: https://libgdx.com/wiki/extensions/gdx-freetype
+    - title: gdx-dialogs
+      description: Provides cross-platform support for native dialogs.
+      url: https://github.com/TomGrill/gdx-dialogs
+    - title: gdx-skins
+      description: Free Scene2D GUI skins.
+      url: https://github.com/czyzby/gdx-skins
+    - title: InGameConsole
+      description: Allows a developer to add a console (similar to how it is featured in Source games) to their game.
+      url: https://github.com/StrongJoshua/libGDX-inGameConsole
+    - title: msdf-gdx
+      description: Provides lightweight utilities to draw high-quality MSDF (multi-channel signed distance field) text on libGDX.
+      url: https://github.com/maltaisn/msdf-gdx
+    - title: PieMenu
+      description: Radial menus for Scene2D that are highly flexible and easy to customize.
+      url: https://github.com/payne911/PieMenu
+    - title: Ray3K Skins
+      description: Free Scene2D.UI skins with example code, custom drawables, and experimental features.
+      url: https://ray3k.wordpress.com/artwork/
+    - title: Skin Composer
+      description: Create skins for libGDX scene2d.ui with a graphical interface.
+      url: https://github.com/raeleus/skin-composer
+    - title: TenPatch
+      description: An alternative to libGDX's 9patch implementation that implements multiple stretch regions.
+      url: https://github.com/raeleus/TenPatch
+    - title: TextraTypist
+      description: Like TypingLabel (below), but also supports styles, emoji, multiple fonts, clickable links, etc.
+      url: https://github.com/tommyettinger/textratypist
+    - title: TypingLabel
+      description: A libGDX Label that appears as if it was being typed in real time.
+      url: https://github.com/rafaskb/typing-label
+    - title: VisUI
+      description: Allows to create nice looking UI in libGDX using scene2d.ui. Note this is not a UI editor.
+      url: https://github.com/kotcrab/vis-ui
+  - title: Visual Effects
+    links:
+    - title: Box2DLights
+      description: 2D lighting framework that uses Box2D for raycasting and OpenGL ES 2.0 for rendering.
+      url: https://github.com/libgdx/box2dlights
+    - title: colorful-gdx
+      description: Expands how tinting can affect colors; also has many pre-written shaders.
+      url: https://github.com/tommyettinger/colorful-gdx
+    - title: HackLights
+      description: Lightweight framebuffer based lighting engine for libGDX.
+      url: https://github.com/aliasifk/HackLights
+    - title: gdx-vfx
+      description: Flexible post-processing shader visual effects based on libgdx-contribs-postprocessing.
+      url: https://github.com/crashinvaders/gdx-vfx
+    - title: libgdx-screenmanager
+      description: A screen manager for libGDX supporting various transition effects
+      url: https://github.com/crykn/libgdx-screenmanager
+    - title: Particle Park
+      description: A showcase of downloadable particle effects with live previews.
+      url: https://github.com/raeleus/Particle-Park
+    - title: Shape Drawer
+      description: A performant alternative to ShapeRenderer that avoids Batch flushing.
+      url: https://github.com/earlygrey/shapedrawer
+    - title: gdx-gltf
+      description: GLTF 3D file format support (import/export), PBR shaders, and others advanced rendering.
+      url: https://github.com/mgsx-dev/gdx-gltf
+    - title: gdx-graph
+      description: Provides a GUI to design your rendering pipeline and shaders, and a library to easily incorporate them into your games.
+      url: https://github.com/MarcinSc/gdx-graph
+  - title: Audio
+    links:
+    - title: TuningFork
+      description: Advanced 3D audio features for libGDX desktop users.
+      url: https://github.com/Hangman/TuningFork
+    - title: gdx-miniaudio
+      description: Advanced Cross Platform Audio Engine for libGDX based on MiniAudio.
+      url: https://github.com/rednblackgames/gdx-miniaudio
+    - title: gdx-sfx
+      description: Some goodies for better sound effects in libGDX.
+      url: https://github.com/spookygames/gdx-sfx
+    - title: gdx-pd
+      description: Pure Data extension for libGDX.
+      url: https://github.com/mgsx-dev/gdx-pd
+  - title: Others
+    links:
+    - title: anim8-gdx
+      description: Allows saving (animated) GIFs and PNGs from sequences of Pixmaps, with configurable dithering if needed.
+      url: https://github.com/tommyettinger/anim8-gdx
+    - title: gdx-dbgagent
+      description: Java Agent for debugging common issues, like objects not being disposed and constants such as Color.WHITE being modified.
+      url: https://github.com/PokeMMO/gdx-dbgagent
+    - title: gdx-jnigen
+      description: Small library that allows C/C++ code to be written inline with Java source code.
+      url: https://github.com/libgdx/gdx-jnigen
+    - title: gdxGifRecorder
+      description: A utility class that records a GIF and saves it automatically.
+      url: https://github.com/Anuken/GDXGifRecorder
+    - title: KTX
+      description: Kotlin extensions and utilities for libGDX.
+      url: https://github.com/libktx/ktx
+    - title: noise4j
+      description: Simple map generators based on various procedural content generation tutorials.
+      url: https://github.com/czyzby/noise4j
+    - title: Texture Packer GUI
+      description: A simple way to pack and manage texture atlases for libGDX game framework.
+      url: https://github.com/crashinvaders/gdx-texture-packer-gui
+    - title: libGDX Plugin
+      description: A plugin for IntelliJ IDEA and Android Studio that adds a number of libGDX features and tools, such as color previews and additional inspections for common mistakes.
+      url: https://github.com/BlueBoxWare/LibGDXPlugin
+- title: Tutorials
+  description: Tutorials for newbies and seasoned developers alike.
+  subcategories:
+  - title: Getting Started
+    links:
+    - title: Official libGDX Wiki
+      description: Official libGDX wiki that contains a huge amount of information.
+      url: https://libgdx.com/wiki/
+    - title: Tann's Hello libGDX
+      description: An excellent guide for beginners on how to create a game from scratch.
+      url: https://colourtann.github.io/HelloLibgdx/
+    - title: Development Tutorial Playlist by Phillip Mod Dev
+      description: A series of videos going over the basics of libGDX.
+      url: https://www.youtube.com/playlist?list=PLLwCf-qdpyEnB_FO_1HkUFh7smwGNjAaC
+    - title: Brandon Grasley's Space Shooter Game
+      description: Video tutorial series on making a complete Android game from scratch.
+      url: https://www.youtube.com/playlist?list=PLfd-5Q3Fwq0WKrkEKw12nqpfER3MG5_Wi
+    - title: Creating a Launcher
+      description: Video tutorial on using libGDX to make a game launcher.
+      url: https://youtu.be/3l5F7f7vfTU
+    - title: Deploying with JPackage
+      description: A tutorial on deploying libGDX games with JPackage via Gradle commands.
+      url: https://github.com/raeleus/skin-composer/wiki/libGDX-and-JPackage
+    - title: JSON in Game Dev
+      description: General tutorial on using JSON for storing data.
+      url: http://mana-break.blogspot.com/2014/06/power-of-json-in-game-development-items.html
+    - title: Progress Bar Design
+      description: Discusses the pros and cons of different progress bar design techniques with examples.
+      url: https://github.com/raeleus/skin-composer/wiki/The-Man-Who-Killed-Hitler-and-then-The-Progress-Bar
+    - title: libGDX External Tutorials
+      description: Big list of official unofficial tutorials.
+      url: https://libgdx.com/wiki/articles/external-tutorials
+    - title: Scene2D.UI From the Ground Up
+      description: Covers the basics of UI design in Scene2D, libGDX's premiere scene graph and layout toolkit.
+      url: https://github.com/raeleus/skin-composer/wiki/From-the-Ground-Up:-Scene2D.UI-Tutorials
+  - title: Advanced
+    links:
+    - title: Code Hotswapping
+      description: Video tutorial on enabling code hotswapping for libGDX projects to increase productivity.
+      url: https://youtu.be/zKfh6WuaikQ
+    - title: Dynamic Textures with Pixmap
+      description: Details how to create a mask using Pixmaps.
+      url: https://javadocmd.com/blog/libgdx-dynamic-textures-with-pixmap/
+    - title: iOS Deployment Tutorial
+      description: Deploying to iOS in 2019 using RoboVM.
+      url: https://link.medium.com/vgYo0mSi3W
+    - title: Sub-pixel Perfect Smooth Scrolling
+      description: Pixel-perfect smooth scrolling.
+      url: http://code-disaster.com/2016/02/subpixel-perfect-smooth-scrolling.html
+    - title: Introduction to 3D Series
+      description: A tutorial series on libGDX 3D using gdx-gltf.
+      url: https://www.youtube.com/playlist?list=PLjUR2MkQ0cuHZ70Ps8F9WMyoyKHKAbYvQ
+  - title: General Learning Material
+    links:
+    - title: Book of Shaders
+      description: Step-by-step guide through the abstract and complex universe of Fragment Shaders. GLSL.
+      url: https://github.com/patriciogonzalezvivo/thebookofshaders
+    - title: Game Programming Patterns
+      description: Architecture and design patterns for games.
+      url: https://gameprogrammingpatterns.com/
+- title: Assets
+  description: Collection of free and high quality assets to get your game to the next level.
+  links:
+  - title: Kenney Assets
+    description: High quality assets for your game, from 2D and 3D art to sound effects.
+    url: https://kenney.nl/
+  - title: OpenGameArt.org
+    description: Repository offering a variety of open content assets.
+    url: https://opengameart.org/
+  - title: Game-Icons.net
+    description: Repository containing heaps of cool game related graphics.
+    url: http://game-icons.net/
+  - title: Jsfxr
+    description: Quickly create unique sound effects by pressing a few buttons, excellent for prototyping.
+    url: https://chr15m.itch.io/jsfxr
+  - title: freesound.org
+    description: Huge collaborative database of audio snippets, samples, recordings, bleeps.
+    url: https://freesound.org/
+- title: Community
+  description: Get in touch with other libGDX developers to collaborate and get help.
+  links:
+  - title: Discord
+    description: An active chat with various leaders from the community available every day. **Recommended**
+    url: https://discord.gg/4S8pQqc
+  - title: Reddit
+    description: Unofficial subreddit for libGDX. Not a lot of activity.
+    url: https://www.reddit.com/r/libgdx/
+- title: Other Lists
+  description: Other awesome lists that might be useful to libGDX developers.
+  links:
+  - title: Game Networking
+    description: A Curated List of Game Network Programming Resources.
+    url: https://github.com/MFatihMAR/Awesome-Game-Networking
+  - title: Game Talks
+    description: A curated list of gaming talks (development, design, etc).
+    url: https://github.com/hzoo/awesome-gametalks
+  - title: Java
+    description: A curated list of awesome Java frameworks, libraries and software.
+    url: https://github.com/akullpp/awesome-java
+  - title: Kotlin
+    description: A curated list of awesome Kotlin related stuff.
+    url: https://github.com/KotlinBy/awesome-kotlin
+  - title: Magic Tools
+    description: A list of Game Development resources to make magic happen.
+    url: https://github.com/ellisonleao/magictools
+  - title: Game Accessibility Guidelines
+    description: A straightforward reference for inclusive game design, to ensure that games are just as fun for as wide a range of people as possible. **Recommended**
+    url: http://gameaccessibilityguidelines.com/
+  - title: Awesome Gamedev
+    description: A collection of free software and free culture resources for making amazing games.
+    url: https://github.com/Calinou/awesome-gamedev

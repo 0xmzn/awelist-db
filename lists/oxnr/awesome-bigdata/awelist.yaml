@@ -1,0 +1,2182 @@
+- title: RDBMS
+  links:
+  - title: MySQL
+    description: The world's most popular open source database.
+    url: https://www.mysql.com/
+  - title: PostgreSQL
+    description: The world's most advanced open source database.
+    url: https://www.postgresql.org/
+  - title: Oracle Database
+    description: object-relational database management system.
+    url: http://www.oracle.com/us/corporate/features/database-12c/index.html
+  - title: Teradata
+    description: high-performance MPP data warehouse platform.
+    url: http://www.teradata.com/products-and-services/teradata-database/
+- title: Frameworks
+  links:
+  - title: Bistro
+    description: general-purpose data processing engine for both batch and stream analytics. It is based on a novel data model, which represents data via *functions* and processes data via *column operations* as opposed to having only set operations in conventional approaches like MapReduce or SQL.
+    url: https://github.com/facebook/bistro
+  - title: IBM Streams
+    description: platform for distributed processing and real-time analytics. Integrates with many of the popular technologies in the Big Data ecosystem (Kafka, HDFS, Spark, etc.)
+    url: https://www.ibm.com/analytics/us/en/technology/stream-computing/
+  - title: Apache Hadoop
+    description: framework for distributed processing. Integrates MapReduce (parallel processing), YARN (job scheduling) and HDFS (distributed file system).
+    url: http://hadoop.apache.org/
+  - title: Tigon
+    description: High Throughput Real-time Stream Processing Framework.
+    url: https://github.com/caskdata/tigon
+  - title: Numaflow
+    description: Kubernetes-native stream processing platform.
+    url: https://github.com/numaproj/numaflow
+  - title: Pachyderm
+    description: Pachyderm is a data storage platform built on Docker and Kubernetes to provide reproducible data processing and analysis.
+    url: http://pachyderm.io/
+  - title: Polyaxon
+    description: A platform for reproducible and scalable machine learning and deep learning.
+    url: https://github.com/polyaxon/polyaxon
+  - title: Smooks
+    description: An extensible Java framework for building XML and non-XML (CSV, EDI, Java, etc...) streaming applications.
+    url: https://github.com/smooks/smooks
+- title: Distributed Programming
+  links:
+  - title: AddThis Hydra
+    description: distributed data processing and storage system originally developed at AddThis.
+    url: https://github.com/addthis/hydra
+  - title: AMPLab SIMR
+    description: run Spark on Hadoop MapReduce v1.
+    url: http://databricks.github.io/simr/
+  - title: Apache APEX
+    description: a unified, enterprise platform for big data stream and batch processing.
+    url: https://apex.apache.org/
+  - title: Apache Beam
+    description: an unified model and set of language-specific SDKs for defining and executing data processing workflows.
+    url: https://beam.apache.org/
+  - title: Apache Crunch
+    description: a simple Java API for tasks like joining and data aggregation that are tedious to implement on plain MapReduce.
+    url: http://crunch.apache.org/
+  - title: Apache DataFu
+    description: collection of user-defined functions for Hadoop and Pig developed by LinkedIn.
+    url: http://incubator.apache.org/projects/datafu.html
+  - title: Apache Flink
+    description: high-performance runtime, and automatic program optimization.
+    url: http://flink.apache.org/
+  - title: Apache Gearpump
+    description: real-time big data streaming engine based on Akka.
+    url: https://gearpump.github.io/gearpump/
+  - title: Apache Gora
+    description: framework for in-memory data model and persistence.
+    url: http://gora.apache.org/
+  - title: Apache Hama
+    description: BSP (Bulk Synchronous Parallel) computing framework.
+    url: http://hama.apache.org/
+  - title: Apache MapReduce
+    description: programming model for processing large data sets with a parallel, distributed algorithm on a cluster.
+    url: https://wiki.apache.org/hadoop/MapReduce/
+  - title: Apache Pig
+    description: high level language to express data analysis programs for Hadoop.
+    url: https://pig.apache.org/
+  - title: Apache REEF
+    description: retainable evaluator execution framework to simplify and unify the lower layers of big data systems.
+    url: http://reef.apache.org/
+  - title: Apache S4
+    description: framework for stream processing, implementation of S4.
+    url: http://incubator.apache.org/projects/s4.html
+  - title: Apache Spark
+    description: framework for in-memory cluster computing.
+    url: http://spark.apache.org/
+  - title: Apache Spark Streaming
+    description: framework for stream processing, part of Spark.
+    url: https://spark.apache.org/docs/latest/streaming-programming-guide.html
+  - title: Apache Storm
+    description: framework for stream processing by Twitter also on YARN.
+    url: http://storm.apache.org
+  - title: Apache Samza
+    description: stream processing framework, based on Kafka and YARN.
+    url: http://samza.apache.org/
+  - title: Apache Tez
+    description: application framework for executing a complex DAG (directed acyclic graph) of tasks, built on YARN.
+    url: http://tez.apache.org/
+  - title: Apache Twill
+    description: abstraction over YARN that reduces the complexity of developing distributed applications.
+    url: https://incubator.apache.org/projects/twill.html
+  - title: Baidu Bigflow
+    description: an interface that allows for writing distributed computing programs providing lots of simple, flexible, powerful APIs to easily handle data of any scale.
+    url: http://bigflow.cloud/en/index.html
+  - title: CardinalityEstimation
+    description: "C# library for approximate distinct counting with HyperLogLog and mergeable estimators for partitioned data."
+    url: https://github.com/saguiitay/CardinalityEstimation
+  - title: Cascalog
+    description: data processing and querying library.
+    url: http://cascalog.org/
+  - title: Cheetah
+    description: High Performance, Custom Data Warehouse on Top of MapReduce.
+    url: http://vldbarc.org/pvldb/vldb2010/pvldb_vol3/I08.pdf
+  - title: Concurrent Cascading
+    description: framework for data management/analytics on Hadoop.
+    url: http://www.cascading.org/
+  - title: Damballa Parkour
+    description: MapReduce library for Clojure.
+    url: https://github.com/damballa/parkour
+  - title: Datasalt Pangool
+    description: alternative MapReduce paradigm.
+    url: https://github.com/datasalt/pangool
+  - title: DataTorrent StrAM
+    description: real-time engine is designed to enable distributed, asynchronous, real time in-memory big-data computations in as unblocked a way as possible, with minimal overhead and impact on performance.
+    url: https://www.datatorrent.com/
+  - title: Facebook Corona
+    description: Hadoop enhancement which removes single point of failure.
+    url: https://www.facebook.com/notes/facebook-engineering/under-the-hood-scheduling-mapreduce-jobs-more-efficiently-with-corona/10151142560538920
+  - title: Facebook Peregrine
+    description: Map Reduce framework.
+    url: http://peregrine_mapreduce.bitbucket.org/
+  - title: Facebook Scuba
+    description: distributed in-memory datastore.
+    url: https://www.facebook.com/notes/facebook-engineering/under-the-hood-data-diving-with-scuba/10150599692628920
+  - title: Google Dataflow
+    description: create data pipelines to help them ingest, transform and analyze data.
+    url: https://googledevelopers.blogspot.it/2014/06/cloud-platform-at-google-io-new-big.html
+  - title: Google MapReduce
+    description: map reduce framework.
+    url: https://research.google.com/archive/mapreduce.html
+  - title: Google MillWheel
+    description: fault tolerant stream processing framework.
+    url: https://research.google.com/pubs/pub41378.html
+  - title: IBM Streams
+    description: platform for distributed processing and real-time analytics. Provides toolkits for advanced analytics like geospatial, time series, etc. out of the box.
+    url: https://www.ibm.com/analytics/us/en/technology/stream-computing/
+  - title: JAQL
+    description: declarative programming language for working with structured, semi-structured and unstructured data.
+    url: https://code.google.com/p/jaql/
+  - title: Kite
+    description: is a set of libraries, tools, examples, and documentation focused on making it easier to build systems on top of the Hadoop ecosystem.
+    url: http://kitesdk.org/docs/current/
+  - title: Metamarkets Druid
+    description: framework for real-time analysis of large datasets.
+    url: http://druid.io/
+  - title: Netflix PigPen
+    description: map-reduce for Clojure which compiles to Apache Pig.
+    url: https://github.com/Netflix/PigPen
+  - title: Nokia Disco
+    description: MapReduce framework developed by Nokia.
+    url: http://discoproject.org/
+  - title: Onyx
+    description: Distributed computation for the cloud.
+    url: http://www.onyxplatform.org/
+  - title: Pinterest Pinlater
+    description: asynchronous job execution system.
+    url: https://medium.com/@Pinterest_Engineering/pinlater-an-asynchronous-job-execution-system-b8664cb8aa7d
+  - title: Pydoop
+    description: Python MapReduce and HDFS API for Hadoop.
+    url: http://crs4.github.io/pydoop/
+  - title: Ray
+    description: A fast and simple framework for building and running distributed applications.
+    url: https://github.com/ray-project/ray
+  - title: Rackerlabs Blueflood
+    description: multi-tenant distributed metric processing system
+    url: http://blueflood.io/
+  - title: Skale
+    description: High performance distributed data processing in NodeJS.
+    url: https://github.com/skale-me/skale-engine
+  - title: Stratosphere
+    description: general purpose cluster computing framework.
+    url: http://stratosphere.eu/
+  - title: Streamdrill
+    description: useful for counting activities of event streams over different time windows and finding the most active one.
+    url: https://streamdrill.com/
+  - title: streamsx.topology
+    description: Libraries to enable building IBM Streams application in Java, Python or Scala.
+    url: https://github.com/IBMStreams/streamsx.topology
+  - title: Tuktu
+    description: Easy-to-use platform for batch and streaming computation, built using Scala, Akka and Play!
+    url: https://github.com/UnderstandLingBV/Tuktu
+  - title: Twitter Heron
+    description: Heron is a realtime, distributed, fault-tolerant stream processing engine from Twitter replacing Storm.
+    url: https://github.com/twitter/heron
+  - title: Twitter Scalding
+    description: Scala library for Map Reduce jobs, built on Cascading.
+    url: https://github.com/twitter/scalding
+  - title: Twitter Summingbird
+    description: Streaming MapReduce with Scalding and Storm, by Twitter.
+    url: https://github.com/twitter/summingbird
+  - title: Twitter TSAR
+    description: TimeSeries AggregatoR by Twitter.
+    url: https://blog.twitter.com/engineering/en_us/a/2014/tsar-a-timeseries-aggregator.html
+  - title: Wallaroo
+    description: "The ultrafast and elastic data processing engine. Big or fast data - no fuss, no Java needed."
+    url: http://www.wallaroolabs.com/community
+- title: Distributed Filesystem
+  links:
+  - title: Ambry
+    description: a distributed object store that supports storage of trillion of small immutable objects as well as billions of large objects.
+    url: https://github.com/linkedin/ambry
+  - title: Apache HDFS
+    description: a way to store large files across multiple machines.
+    url: http://hadoop.apache.org/
+  - title: Apache Kudu
+    description: Hadoop's storage layer to enable fast analytics on fast data.
+    url: http://kudu.apache.org/
+  - title: BeeGFS
+    description: formerly FhGFS, parallel distributed file system.
+    url: https://www.beegfs.io/content/
+  - title: Ceph Filesystem
+    description: software storage platform designed.
+    url: http://ceph.com/ceph-storage/file-system/
+  - title: Disco DDFS
+    description: distributed filesystem.
+    url: http://disco.readthedocs.org/en/latest/howto/ddfs.html
+  - title: Facebook Haystack
+    description: object storage system.
+    url: https://www.facebook.com/note.php?note_id=76191543919
+  - title: Google GFS
+    description: distributed filesystem.
+    url: http://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf
+  - title: Google Megastore
+    description: scalable, highly available storage.
+    url: https://research.google.com/pubs/pub36971.html
+  - title: GridGain
+    description: GGFS, Hadoop compliant in-memory file system.
+    url: https://www.gridgain.com/
+  - title: JuiceFS
+    description: distributed POSIX file system built on object storage.
+    url: https://github.com/juicedata/juicefs
+  - title: Lustre file system
+    description: high-performance distributed filesystem.
+    url: http://wiki.lustre.org/
+  - title: Microsoft Azure Data Lake Store
+    description: HDFS-compatible storage in Azure cloud
+    url: https://hadoop.apache.org/docs/current/hadoop-azure-datalake/index.html
+  - title: Quantcast File System QFS
+    description: open-source distributed file system.
+    url: https://www.quantcast.com/about-us/quantcast-file-system/
+  - title: Red Hat GlusterFS
+    description: scale-out network-attached storage file system.
+    url: http://gluster.org/
+  - title: Seaweed-FS
+    description: simple and highly scalable distributed file system.
+    url: https://github.com/chrislusf/seaweedfs
+  - title: Alluxio
+    description: reliable file sharing at memory speed across cluster frameworks.
+    url: http://www.alluxio.org/
+  - title: Tahoe-LAFS
+    description: decentralized cloud storage system.
+    url: https://www.tahoe-lafs.org/trac/tahoe-lafs
+  - title: Baidu File System
+    description: distributed filesystem.
+    url: https://github.com/baidu/bfs
+- title: Distributed Index
+  links:
+  - title: Pilosa
+    description: Open source distributed bitmap index that dramatically accelerates queries across multiple, massive data sets.
+    url: https://github.com/pilosa/pilosa
+- title: Distributed Tracing Platform
+  links:
+  - title: Jaeger
+    description: "Jaeger: open source, distributed tracing platform for monitor and troubleshoot workflows in complex distributed systems"
+    url: https://www.jaegertracing.io/
+  - title: Zipkin
+    description: Zipkin is a distributed tracing system. It helps gather timing data needed to troubleshoot latency problems in service architectures. Features include both the collection and lookup of this data.
+    url: https://zipkin.io/
+- title: Document Data Model
+  links:
+  - title: Actian Versant
+    description: commercial object-oriented database management systems .
+    url: https://www.actian.com/data-management/ingres-sql-rdbms/
+  - title: Crate Data
+    description: is an open source massively scalable data store. It requires zero administration.
+    url: https://crate.io/
+  - title: Facebook Apollo
+    description: Facebook’s Paxos-like NoSQL database.
+    url: http://www.infoq.com/news/2014/06/facebook-apollo
+  - title: jumboDB
+    description: document oriented datastore over Hadoop.
+    url: http://comsysto.github.io/jumbodb/
+  - title: LinkedIn Espresso
+    description: horizontally scalable document-oriented NoSQL data store.
+    url: https://engineering.linkedin.com/data
+  - title: MarkLogic
+    description: Schema-agnostic Enterprise NoSQL database technology.
+    url: http://www.marklogic.com/
+  - title: Microsoft Azure DocumentDB
+    description: NoSQL cloud database service with protocol support for MongoDB
+    url: https://azure.microsoft.com/en-us/services/cosmos-db/
+  - title: MongoDB
+    description: Document-oriented database system.
+    url: https://www.mongodb.com/
+  - title: RavenDB
+    description: A transactional, open-source Document Database.
+    url: https://ravendb.net/
+  - title: RethinkDB
+    description: document database that supports queries like table joins and group by.
+    url: https://rethinkdb.com/
+- title: Key Map Data Model
+  description: "**Note**: There is some term confusion in the industry, and two different things are called \"Columnar Databases\". Some, listed here, are distributed, persistent databases built around the \"key-map\" data model: all data has a (possibly composite) key, with which a map of key-value pairs is associated. In some systems, multiple such value maps can be associated with a key, and these maps are referred to as \"column families\" (with value map keys being referred to as \"columns\")."
+  links:
+  - title: Apache Accumulo
+    description: distributed key/value store, built on Hadoop.
+    url: http://accumulo.apache.org/
+  - title: Apache Cassandra
+    description: column-oriented distributed datastore, inspired by BigTable.
+    url: http://cassandra.apache.org/
+  - title: Apache HBase
+    description: column-oriented distributed datastore, inspired by BigTable.
+    url: http://hbase.apache.org/
+  - title: Baidu Tera
+    description: an Internet-scale database, inspired by BigTable.
+    url: https://github.com/baidu/tera
+  - title: Facebook HydraBase
+    description: evolution of HBase made by Facebook.
+    url: https://code.facebook.com/posts/321111638043166/hydrabase-the-evolution-of-hbase-facebook/
+  - title: Google BigTable
+    description: column-oriented distributed datastore.
+    url: http://static.googleusercontent.com/media/research.google.com/en//archive/bigtable-osdi06.pdf
+  - title: Google Cloud Datastore
+    description: is a fully managed, schemaless database for storing non-relational data over BigTable.
+    url: https://cloud.google.com/datastore/docs/concepts/overview
+  - title: Hypertable
+    description: column-oriented distributed datastore, inspired by BigTable.
+    url: http://www.hypertable.org/
+  - title: InfiniDB
+    description: is accessed through a MySQL interface and use massive parallel processing to parallelize queries.
+    url: https://github.com/infinidb/infinidb/
+  - title: Tephra
+    description: Transactions for HBase.
+    url: https://github.com/caskdata/tephra
+  - title: Twitter Manhattan
+    description: real-time, multi-tenant distributed database for Twitter scale.
+    url: https://blog.twitter.com/engineering/en_us/a/2014/manhattan-our-real-time-multi-tenant-distributed-database-for-twitter-scale.html
+  - title: ScyllaDB
+    description: column-oriented distributed datastore written in C++, totally compatible with Apache Cassandra.
+    url: http://www.scylladb.com/
+- title: Key-value Data Model
+  links:
+  - title: Aerospike
+    description: NoSQL flash-optimized, in-memory. Open source and "Server code in 'C' (not Java or Erlang) precisely tuned to avoid context switching and memory copies."
+    url: http://www.aerospike.com/
+  - title: Amazon DynamoDB
+    description: distributed key/value store, implementation of Dynamo paper.
+    url: https://aws.amazon.com/dynamodb/
+  - title: Badger
+    description: a fast, simple, efficient, and persistent key-value store written natively in Go.
+    url: https://open.dgraph.io/post/badger/
+  - title: Bolt
+    description: an embedded key-value database for Go.
+    url: https://github.com/boltdb/bolt
+  - title: BTDB
+    description: Key Value Database in .Net with Object DB Layer, RPC, dynamic IL and much more
+    url: https://github.com/Bobris/BTDB
+  - title: BuntDB
+    description: a fast, embeddable, in-memory key/value database for Go with custom indexing and geospatial support.
+    url: https://github.com/tidwall/buntdb
+  - title: Edis
+    description: is a protocol-compatible Server replacement for Redis.
+    url: https://github.com/cbd/edis
+  - title: ElephantDB
+    description: Distributed database specialized in exporting data from Hadoop.
+    url: https://github.com/nathanmarz/elephantdb
+  - title: EventStore
+    description: distributed time series database.
+    url: https://geteventstore.com/
+  - title: GhostDB
+    description: a distributed, in-memory, general purpose key-value data store that delivers microsecond performance at any scale.
+    url: https://github.com/jakekgrog/GhostDB
+  - title: Graviton
+    description: a simple, fast, versioned, authenticated, embeddable key-value store database in pure Go(lang).
+    url: https://github.com/deroproject/graviton
+  - title: GridDB
+    description: suitable for sensor data stored in a timeseries.
+    url: https://github.com/griddb/griddb_nosql
+  - title: HyperDex
+    description: a scalable, next generation key-value and document store with a wide array of features, including consistency, fault tolerance and high performance.
+    url: https://github.com/rescrv/HyperDex
+  - title: Ignite
+    description: is an in-memory key-value data store providing full SQL-compliant data access that can optionally be backed by disk storage.
+    url: https://ignite.apache.org/index.html
+  - title: LinkedIn Krati
+    description: is a simple persistent data store with very low latency and high throughput.
+    url: https://github.com/linkedin-sna/sna-page/tree/master/krati
+  - title: Linkedin Voldemort
+    description: distributed key/value storage system.
+    url: http://www.project-voldemort.com/voldemort/
+  - title: Oracle NoSQL Database
+    description: distributed key-value database by Oracle Corporation.
+    url: http://www.oracle.com/technetwork/database/database-technologies/nosqldb/overview/index.html
+  - title: Redis
+    description: in memory key value datastore.
+    url: https://redis.io/
+  - title: Riak
+    description: a decentralized datastore.
+    url: https://github.com/basho/riak
+  - title: Storehaus
+    description: library to work with asynchronous key value stores, by Twitter.
+    url: https://github.com/twitter/storehaus
+  - title: SummitDB
+    description: an in-memory, NoSQL key/value database, with disk persistence and using the Raft consensus algorithm.
+    url: https://github.com/tidwall/summitdb
+  - title: Tarantool
+    description: an efficient NoSQL database and a Lua application server.
+    url: https://github.com/tarantool/tarantool
+  - title: TiKV
+    description: a distributed key-value database powered by Rust and inspired by Google Spanner and HBase.
+    url: https://github.com/pingcap/tikv
+  - title: Tile38
+    description: a geolocation data store, spatial index, and realtime geofence, supporting a variety of object types including latitude/longitude points, bounding boxes, XYZ tiles, Geohashes, and GeoJSON
+    url: https://github.com/tidwall/tile38
+  - title: TreodeDB
+    description: key-value store that's replicated and sharded and provides atomic multirow writes.
+    url: https://github.com/Treode/store
+- title: Graph Data Model
+  links:
+  - title: Actionbase
+    description: a database for user interactions (likes, views, follows) with precomputed reads, supports HBase.
+    url: https://github.com/kakao/actionbase
+  - title: AgensGraph
+    description: multi-model graph database based on PostgreSQL with SQL, openCypher and ISO GQL.
+    url: https://github.com/skaiworldwide-oss/agensgraph
+  - title: ArcadeDB
+    description: multi-model database with graph, document, key-value, time-series and vector support.
+    url: https://arcadedb.com/
+  - title: Apache Spark Bagel
+    description: implementation of Pregel, part of Spark.
+    url: http://spark.apache.org/docs/0.7.3/bagel-programming-guide.html
+  - title: ArangoDB
+    description: multi model distributed database.
+    url: https://www.arangodb.com/
+  - title: DGraph
+    description: A scalable, distributed, low latency, high throughput graph database aimed at providing Google production level scale and throughput, with low enough latency to be serving real time user queries, over terabytes of structured data.
+    url: https://github.com/dgraph-io/dgraph
+  - title: EliasDB
+    description: a lightweight graph based database that does not require any third-party libraries.
+    url: https://github.com/krotik/eliasdb
+  - title: Facebook TAO
+    description: TAO is the distributed data store that is widely used at Facebook to store and serve the social graph.
+    url: https://engineering.fb.com/2013/06/25/core-infra/tao-the-power-of-the-graph/
+  - title: GCHQ Gaffer
+    description: Gaffer by GCHQ is a framework that makes it easy to store large-scale graphs in which the nodes and edges have statistics.
+    url: https://github.com/gchq/Gaffer
+  - title: Google Cayley
+    description: open-source graph database.
+    url: https://github.com/cayleygraph/cayley
+  - title: Google Pregel
+    description: graph processing framework.
+    url: http://kowshik.github.io/JPregel/pregel_paper.pdf
+  - title: GraphX
+    description: resilient Distributed Graph System on Spark.
+    url: https://amplab.cs.berkeley.edu/publication/graphx-grades/
+  - title: Gremlin
+    description: graph traversal Language.
+    url: https://github.com/tinkerpop/gremlin
+  - title: Infovore
+    description: RDF-centric Map/Reduce framework.
+    url: https://github.com/paulhoule/infovore
+  - title: JanusGraph
+    description: open-source, distributed graph database with multiple options for storage backends (Bigtable, HBase, Cassandra, etc.) and indexing backends (Elasticsearch, Solr, Lucene).
+    url: http://janusgraph.org
+  - title: Microsoft Graph Engine
+    description: a distributed in-memory data processing engine, underpinned by a strongly-typed in-memory key-value store and a general distributed computation engine.
+    url: https://github.com/Microsoft/GraphEngine
+  - title: Nebula Graph
+    description: distributed graph database for large-scale graphs with low-latency queries.
+    url: https://www.nebula-graph.io/
+  - title: Neo4j
+    description: graph database written entirely in Java.
+    url: https://neo4j.com/
+  - title: OrientDB
+    description: document and graph database.
+    url: http://orientdb.com/
+  - title: Phoebus
+    description: framework for large scale graph processing.
+    url: https://github.com/xslogic/phoebus
+  - title: Titan
+    description: distributed graph database, built over Cassandra.
+    url: http://thinkaurelius.github.io/titan/
+- title: Columnar Databases
+  description: "**Note** please read the note on [Key-Map Data Model](#key-map-data-model) section."
+  links:
+  - title: Columnar Storage
+    description: an explanation of what columnar storage is and when you might want it.
+    url: http://the-paper-trail.org/blog/columnar-storage/
+  - title: Actian Vector
+    description: column-oriented analytic database.
+    url: http://www.actian.com/
+  - title: ClickHouse
+    description: an open-source column-oriented database management system that allows generating analytical data reports in real time.
+    url: https://clickhouse.com/
+  - title: EventQL
+    description: a distributed, column-oriented database built for large-scale event collection and analytics.
+    url: http://eventql.io/
+  - title: MonetDB
+    description: column store database.
+    url: https://www.monetdb.org/
+  - title: Parquet
+    description: columnar storage format for Hadoop.
+    url: http://parquet.apache.org/
+  - title: Pivotal Greenplum
+    description: purpose-built, dedicated analytic data warehouse that offers a columnar engine as well as a traditional row-based one.
+    url: https://pivotal.io/pivotal-greenplum
+  - title: Vertica
+    description: is designed to manage large, fast-growing volumes of data and provide very fast query performance when used for data warehouses.
+    url: https://www.vertica.com/
+  - title: SQream DB
+    description: A GPU powered big data database, designed for analytics and data warehousing, with ANSI-92 compliant SQL, suitable for data sets from 10TB to 1PB.
+    url: http://sqream.com/
+  - title: Google BigQuery
+    description: Google's cloud offering backed by their pioneering work on Dremel.
+    url: https://cloud.google.com/bigquery/what-is-bigquery
+  - title: Amazon Redshift
+    description: Amazon's cloud offering, also based on a columnar datastore backend.
+    url: https://aws.amazon.com/redshift/
+  - title: IndexR
+    description: an open-source columnar storage format for fast & realtime analytic with big data.
+    url: https://github.com/shunfei/indexr
+  - title: LocustDB
+    description: an experimental analytics database aiming to set a new standard for query performance on commodity hardware.
+    url: https://github.com/cswinter/LocustDB
+  - title: KoldStore
+    description: experimental PostgreSQL tiered-storage extension that moves historical rows to Parquet and queries supported hot and cold data through the original table; not production-ready.
+    url: https://github.com/kalamdb/koldstore
+- title: NewSQL Databases
+  links:
+  - title: Actian Ingres
+    description: commercially supported, open-source SQL relational database management system.
+    url: http://www.actian.com/products/operational-databases/
+  - title: ActorDB
+    description: a distributed SQL database with the scalability of a KV store, while keeping the query capabilities of a relational database.
+    url: https://github.com/biokoda/actordb
+  - title: Amazon RedShift
+    description: data warehouse service, based on PostgreSQL.
+    url: http://aws.amazon.com/redshift/
+  - title: BayesDB
+    description: statistic oriented SQL database.
+    url: https://github.com/probcomp/BayesDB
+  - title: Bedrock
+    description: a simple, modular, networked and distributed transaction layer built atop SQLite.
+    url: http://bedrockdb.com/
+  - title: CitusDB
+    description: scales out PostgreSQL through sharding and replication.
+    url: https://www.citusdata.com/
+  - title: Cockroach
+    description: Scalable, Geo-Replicated, Transactional Datastore.
+    url: https://github.com/cockroachdb/cockroach
+  - title: Comdb2
+    description: a clustered RDBMS built on optimistic concurrency control techniques.
+    url: https://github.com/bloomberg/comdb2
+  - title: Datomic
+    description: distributed database designed to enable scalable, flexible and intelligent applications.
+    url: http://www.datomic.com/
+  - title: FoundationDB
+    description: distributed database, inspired by F1.
+    url: https://foundationdb.com/
+  - title: Google F1
+    description: distributed SQL database built on Spanner.
+    url: https://research.google.com/pubs/pub41344.html
+  - title: Google Spanner
+    description: globally distributed semi-relational database.
+    url: https://research.google.com/archive/spanner.html
+  - title: H-Store
+    description: is an experimental main-memory, parallel database management system that is optimized for on-line transaction processing (OLTP) applications.
+    url: http://hstore.cs.brown.edu/
+  - title: Haeinsa
+    description: linearly scalable multi-row, multi-table transaction library for HBase based on Percolator.
+    url: https://github.com/VCNC/haeinsa
+  - title: HandlerSocket
+    description: NoSQL plugin for MySQL/MariaDB.
+    url: https://www.percona.com/doc/percona-server/5.5/performance/handlersocket.html
+  - title: InfiniSQL
+    description: infinity scalable RDBMS.
+    url: http://www.infinisql.org/
+  - title: KarelDB
+    description: a relational database backed by Apache Kafka.
+    url: https://github.com/rayokota/kareldb
+  - title: Map-D
+    description: GPU in-memory database, big data analysis and visualization platform.
+    url: https://www.mapd.com/
+  - title: MemSQL
+    description: in memory SQL database witho optimized columnar storage on flash.
+    url: http://www.memsql.com/
+  - title: NuoDB
+    description: SQL/ACID compliant distributed database.
+    url: http://www.nuodb.com/
+  - title: Oracle TimesTen in-Memory Database
+    description: in-memory, relational database management system with persistence and recoverability.
+    url: http://www.oracle.com/technetwork/database/database-technologies/timesten/overview/index.html
+  - title: Pivotal GemFire XD
+    description: Low-latency, in-memory, distributed SQL data store. Provides SQL interface to in-memory table data, persistable in HDFS.
+    url: https://gemfire.docs.pivotal.io/93/gemfire/getting_started/gemfire_overview.html
+  - title: SAP HANA
+    description: is an in-memory, column-oriented, relational database management system.
+    url: https://hana.sap.com/abouthana.html
+  - title: SenseiDB
+    description: distributed, realtime, semi-structured database.
+    url: http://senseidb.github.io/sensei/
+  - title: Sky
+    description: database used for flexible, high performance analysis of behavioral data.
+    url: http://skydb.io/
+  - title: SymmetricDS
+    description: open source software for both file and database synchronization.
+    url: http://www.symmetricds.org/
+  - title: TiDB
+    description: TiDB is a distributed SQL database. Inspired by the design of Google F1.
+    url: https://github.com/pingcap/tidb
+  - title: VoltDB
+    description: claims to be fastest in-memory database.
+    url: https://www.voltdb.com/
+  - title: yugabyteDB
+    description: open source, high-performance, distributed SQL database compatible with PostgreSQL.
+    url: https://github.com/YugaByte/yugabyte-db
+- title: Time-Series Databases
+  links:
+  - title: Axibase Time Series Database
+    description: Integrated time series database on top of HBase with built-in visualization, rule-engine and SQL support.
+    url: http://axibase.com/products/axibase-time-series-database/
+  - title: Chronix
+    description: a time series storage built to store time series highly compressed and for fast access times.
+    url: http://chronix.io/
+  - title: Cube
+    description: uses MongoDB to store time series data.
+    url: http://square.github.io/cube/
+  - title: Heroic
+    description: is a scalable time series database based on Cassandra and Elasticsearch.
+    url: "https://spotify.github.io/heroic/#!/index"
+  - title: InfluxDB
+    description: a time series database with optimised IO and queries, supports pgsql and influx wire protocols.
+    url: https://www.influxdata.com/
+  - title: QuestDB
+    description: high-performance, open-source SQL database for applications in financial services, IoT, machine learning, DevOps and observability.
+    url: https://questdb.io/
+  - title: IronDB
+    description: scalable, general-purpose time series database.
+    url: https://www.circonus.com/irondb/
+  - title: Kairosdb
+    description: similar to OpenTSDB but allows for Cassandra.
+    url: https://github.com/kairosdb/kairosdb
+  - title: M3DB
+    description: a distributed time series database that can be used for storing realtime metrics at long retention.
+    url: https://m3db.io/
+  - title: Newts
+    description: a time series database based on Apache Cassandra.
+    url: https://opennms.github.io/newts/
+  - title: TDengine
+    description: open-source time-series database with high-performance ingestion, SQL support, and IoT-oriented storage.
+    url: https://github.com/taosdata/TDengine/
+  - title: OpenTSDB
+    description: distributed time series database on top of HBase.
+    url: http://opentsdb.net
+  - title: Prometheus
+    description: a time series database and service monitoring system.
+    url: https://prometheus.io/
+  - title: Beringei
+    description: Facebook's in-memory time-series database.
+    url: https://github.com/facebookincubator/beringei
+  - title: TrailDB
+    description: an efficient tool for storing and querying series of events.
+    url: http://traildb.io/
+  - title: Druid
+    description: Column oriented distributed data store ideal for powering interactive applications
+    url: https://github.com/druid-io/druid/
+  - title: Riak-TS
+    description: Riak TS is the only enterprise-grade NoSQL time series database optimized specifically for IoT and Time Series data.
+    url: http://basho.com/products/riak-ts/
+  - title: Akumuli
+    description: Akumuli is a numeric time-series database. It can be used to capture, store and process time-series data in real-time. The word "akumuli" can be translated from esperanto as "accumulate".
+    url: https://github.com/akumuli/Akumuli
+  - title: Rhombus
+    description: A time-series object store for Cassandra that handles all the complexity of building wide row indexes.
+    url: https://github.com/Pardot/Rhombus
+  - title: Dalmatiner DB
+    description: Fast distributed metrics database
+    url: https://github.com/dalmatinerdb/dalmatinerdb
+  - title: Blueflood
+    description: A distributed system designed to ingest and process time series data
+    url: https://github.com/rackerlabs/blueflood
+  - title: Timely
+    description: Timely is a time series database application that provides secure access to time series data based on Accumulo and Grafana.
+    url: https://github.com/NationalSecurityAgency/timely
+  - title: SiriDB
+    description: Highly-scalable, robust and fast, open source time series database with cluster functionality.
+    url: https://github.com/transceptor-technology/siridb-server
+  - title: Thanos
+    description: Thanos is a set of components to create a highly available metric system with unlimited storage capacity using multiple (existing) Prometheus deployments.
+    url: https://github.com/improbable-eng/thanos
+  - title: VictoriaMetrics
+    description: fast, scalable and resource-effective open-source TSDB compatible with Prometheus. Single-node and cluster versions included
+    url: https://github.com/VictoriaMetrics/VictoriaMetrics
+- title: Lakehouse Table Formats
+  links:
+  - title: Apache Hudi
+    description: open data lakehouse platform and table format for high-throughput incremental data pipelines.
+    url: https://hudi.apache.org/
+  - title: Apache Iceberg
+    description: open table format for huge analytic datasets with schema evolution, hidden partitioning, and time travel.
+    url: https://iceberg.apache.org/
+  - title: Apache Paimon
+    description: lake format for building real-time lakehouse architectures with Flink and Spark.
+    url: https://paimon.apache.org/
+  - title: Apache XTable
+    description: incubating Apache project for interoperability across lakehouse table formats.
+    url: https://xtable.apache.org/
+  - title: Delta Lake
+    description: open-source storage framework for building lakehouse architectures on data lakes.
+    url: https://delta.io/
+- title: SQL-like processing
+  links:
+  - title: Actian SQL for Hadoop
+    description: high performance interactive SQL access to all Hadoop data.
+    url: http://www.actian.com/analytic-database/vectorh-sql-hadoop
+  - title: Apache Doris
+    description: real-time analytical database for high-concurrency SQL analytics, search, and warehousing.
+    url: https://doris.apache.org/
+  - title: Apache Drill
+    description: framework for interactive analysis, inspired by Dremel.
+    url: http://drill.apache.org/
+  - title: Apache HCatalog
+    description: table and storage management layer for Hadoop.
+    url: https://cwiki.apache.org/confluence/display/Hive/HCatalog
+  - title: Apache Hive
+    description: SQL-like data warehouse system for Hadoop.
+    url: http://hive.apache.org/
+  - title: Apache Calcite
+    description: framework that allows efficient translation of queries involving heterogeneous and federated data.
+    url: http://calcite.apache.org/
+  - title: Apache Phoenix
+    description: SQL skin over HBase.
+    url: http://phoenix.apache.org/index.html
+  - title: Aster Database
+    description: SQL-like analytic processing for MapReduce.
+    url: http://www.teradata.com/products-and-services/Teradata-Aster/teradata-aster-database
+  - title: chDB
+    description: in-process OLAP SQL engine powered by ClickHouse, callable from Python with native pandas/Arrow DataFrame interop.
+    url: https://github.com/chdb-io/chdb
+  - title: Cloudera Impala
+    description: framework for interactive analysis, Inspired by Dremel.
+    url: https://www.cloudera.com/products/apache-hadoop/impala.html
+  - title: Concurrent Lingual
+    description: SQL-like query language for Cascading.
+    url: http://www.cascading.org/projects/lingual/
+  - title: Datasalt Splout SQL
+    description: full SQL query engine for big datasets.
+    url: http://www.datasalt.com/products/splout-sql/
+  - title: Dremio
+    description: an open-source, SQL-like Data-as-a-Service Platform based on Apache Arrow.
+    url: https://www.dremio.com/
+  - title: DuckDB
+    description: in-process analytical SQL database for local analytics over files, data lakes, and data frames.
+    url: https://duckdb.org/
+  - title: Facebook PrestoDB
+    description: distributed SQL query engine.
+    url: https://prestodb.io/
+  - title: Google BigQuery
+    description: framework for interactive analysis, implementation of Dremel.
+    url: https://research.google.com/pubs/pub36632.html
+  - title: Materialize
+    description: is a streaming database for real-time applications using SQL for queries and supporting a large fraction of PostgreSQL.
+    url: https://github.com/materializeinc/materialize
+  - title: Invantive SQL
+    description: SQL engine for online and on-premise use with integrated local data replication and 70+ connectors.
+    url: https://documentation.invantive.com/2017R2/invantive-sql-grammar/invantive-sql-grammar-17.30.html
+  - title: Opteryx
+    description: hosted single-node SQL engine that queries Parquet and JSONL files where they live (GCS, S3, HTTP), with Iceberg and PostgreSQL sources.
+    url: https://opteryx.app/
+  - title: PipelineDB
+    description: an open-source relational database that runs SQL queries continuously on streams, incrementally storing results in tables.
+    url: https://www.pipelinedb.com/
+  - title: Pivotal HDB
+    description: SQL-like data warehouse system for Hadoop.
+    url: https://pivotal.io/pivotal-hdb
+  - title: rawquery
+    description: managed lakehouse query service using DuckDB over Apache Iceberg tables on object storage.
+    url: https://rawquery.dev/
+  - title: RainstorDB
+    description: database for storing petabyte-scale volumes of structured and semi-structured data.
+    url: http://rainstor.com/products/rainstor-database/
+  - title: Spark Catalyst
+    description: is a Query Optimization Framework for Spark and Shark.
+    url: https://github.com/apache/spark/tree/master/sql
+  - title: SparkSQL
+    description: Manipulating Structured Data Using Spark.
+    url: https://databricks.com/blog/2014/03/26/spark-sql-manipulating-structured-data-using-spark-2.html
+  - title: Splice Machine
+    description: a full-featured SQL-on-Hadoop RDBMS with ACID transactions.
+    url: https://www.splicemachine.com/
+  - title: StarRocks
+    description: high-performance MPP SQL engine for real-time analytics and lakehouse queries.
+    url: https://www.starrocks.io/
+  - title: Stinger
+    description: interactive query for Hive.
+    url: https://hortonworks.com/innovation/stinger/
+  - title: Tajo
+    description: distributed data warehouse system on Hadoop.
+    url: http://tajo.apache.org/
+  - title: Timeplus Proton
+    description: streaming SQL engine in a single C++ binary, powered by ClickHouse, for streaming ETL, windowed aggregations, joins and materialized views over Kafka and other sources.
+    url: https://github.com/timeplus-io/proton
+  - title: Trafodion
+    description: enterprise-class SQL-on-HBase solution targeting big data transactional or operational workloads.
+    url: https://wiki.trafodion.org/wiki/index.php/Main_Page
+  - title: Trino
+    description: distributed SQL query engine for querying large datasets across heterogeneous data sources.
+    url: https://trino.io/
+- title: Vector Databases
+  links:
+  - title: Chroma
+    description: open-source embedding database for AI applications.
+    url: https://www.trychroma.com/
+  - title: Infinity
+    description: AI-native database for hybrid vector, sparse vector, tensor, full-text, and structured search.
+    url: https://github.com/infiniflow/infinity
+  - title: LanceDB
+    description: open-source embedded vector database built on the Lance columnar format.
+    url: https://www.lancedb.com/
+  - title: Milvus
+    description: open-source vector database for scalable similarity search.
+    url: https://github.com/milvus-io/milvus
+  - title: Qdrant
+    description: vector database and similarity search engine with REST, gRPC, and client SDKs.
+    url: https://qdrant.tech/
+  - title: Weaviate
+    description: open-source vector database for semantic search with structured filtering.
+    url: https://weaviate.io/
+  - title: Zvec
+    description: open-source, in-process vector database for dense, sparse, and hybrid similarity search.
+    url: https://github.com/alibaba/zvec
+- title: Data Ingestion
+  links:
+  - title: redpanda
+    description: A Kafka® replacement for mission critical systems; 10x faster. Written in C++.
+    url: https://vectorized.io/redpanda
+  - title: Airbyte
+    description: open-source data movement platform for ELT pipelines and connector-based replication.
+    url: https://airbyte.com/
+  - title: Amazon Kinesis
+    description: real-time processing of streaming data at massive scale.
+    url: https://aws.amazon.com/kinesis/
+  - title: Amazon Web Services Glue
+    description: serverless fully managed extract, transform, and load (ETL) service
+    url: https://aws.amazon.com/glue/
+  - title: Apache Chukwa
+    description: data collection system.
+    url: http://chukwa.apache.org/
+  - title: Apache Flume
+    description: service to manage large amount of log data.
+    url: http://flume.apache.org/
+  - title: Apache Kafka
+    description: distributed publish-subscribe messaging system.
+    url: http://kafka.apache.org/
+  - title: Apache NiFi
+    description: Apache NiFi is an integrated data logistics platform for automating the movement of data between disparate systems.
+    url: https://nifi.apache.org/
+  - title: Apache Pulsar
+    description: a distributed pub-sub messaging platform with a very flexible messaging model and an intuitive client API.
+    url: https://github.com/apache/pulsar
+  - title: Apache SeaTunnel
+    description: high-performance, distributed data integration platform for batch and streaming synchronization.
+    url: https://seatunnel.apache.org/
+  - title: Apache Sqoop
+    description: tool to transfer data between Hadoop and a structured datastore.
+    url: http://sqoop.apache.org/
+  - title: Bruin
+    description: end-to-end data pipeline tool combining ingestion, transformations, and data quality checks.
+    url: https://github.com/bruin-data/bruin
+  - title: Census
+    description: A reverse ETL product that let you sync data from your data warehouse to SaaS Applications. No engineering favors required—just SQL.
+    url: https://getcensus.com/
+  - title: Datanika
+    description: open-source ELT platform pairing dlt extract-and-load with dbt-core transformations, plus scheduling and run history in one self-hosted UI.
+    url: https://datanika.io
+  - title: DataRaven
+    description: managed cloud object storage transfers for data ingestion workflows.
+    url: https://dataraven.io/
+  - title: DBConvert Streams
+    description: self-hosted CDC replication and database migration tool.
+    url: https://streams.dbconvert.com/cdc-replication/
+  - title: Debezium
+    description: open-source distributed platform for change data capture.
+    url: https://debezium.io/
+  - title: Duckle
+    description: open-source visual ETL/ELT platform built on DuckDB with connectors, data quality checks, and lineage.
+    url: https://github.com/slothflowlabs/duckle
+  - title: Embulk
+    description: open-source bulk data loader that helps data transfer between various databases, storages, file formats, and cloud services.
+    url: http://www.embulk.org
+  - title: Estuary
+    description: SaaS platform based on Gazette with plug-and-play connectors.
+    url: https://estuary.dev
+  - title: Facebook Scribe
+    description: streamed log data aggregator.
+    url: https://github.com/facebookarchive/scribe
+  - title: Flink CDC
+    description: streaming data integration tool powered by Apache Flink.
+    url: https://nightlies.apache.org/flink/flink-cdc-docs-stable/
+  - title: Fluentd
+    description: tool to collect events and logs.
+    url: http://www.fluentd.org
+  - title: Gazette
+    description: Distributed streaming infrastructure built on cloud storage which makes it easy to mix and match batch and streaming paradigms.
+    url: https://github.com/gazette/core
+  - title: Google Photon
+    description: geographically distributed system for joining multiple continuously flowing streams of data in real-time with high scalability and low latency.
+    url: https://research.google.com/pubs/pub41318.html
+  - title: Graylog
+    description: log management platform for collecting, storing, searching, and alerting on machine data.
+    url: https://www.graylog.org/
+  - title: Heka
+    description: open source stream processing software system.
+    url: https://github.com/mozilla-services/heka
+  - title: Hevo
+    description: managed data pipeline platform for moving data from databases, SaaS apps, cloud storage, SDKs, and streaming services.
+    url: https://hevodata.com/
+  - title: Hightouch
+    description: reverse ETL platform for syncing warehouse data into business applications.
+    url: https://hightouch.com/
+  - title: HIHO
+    description: framework for connecting disparate data sources with Hadoop.
+    url: https://github.com/sonalgoyal/hiho
+  - title: Hydra ETL
+    description: "open-source declarative ETL engine: pipelines are YAML files validated before they run, executed with pandas or DuckDB, from a CLI, a REST API or a visual editor."
+    url: https://github.com/bejaouibechir/Hydra
+  - title: ingestr
+    description: CLI tool for copying data between sources and destinations.
+    url: https://github.com/bruin-data/ingestr
+  - title: Kestrel
+    description: distributed message queue system.
+    url: https://github.com/papertrail/kestrel
+  - title: LinkedIn Databus
+    description: stream of change capture events for a database.
+    url: https://engineering.linkedin.com/data
+  - title: LinkedIn Kamikaze
+    description: utility package for compressing sorted integer arrays.
+    url: https://github.com/linkedin/kamikaze
+  - title: LinkedIn White Elephant
+    description: log aggregator and dashboard.
+    url: https://github.com/linkedin/white-elephant
+  - title: Logstash
+    description: a tool for managing events and logs.
+    url: https://www.elastic.co/products/logstash
+  - title: Metricbeat
+    description: lightweight shipper for system and service metrics.
+    url: https://www.elastic.co/beats/metricbeat
+  - title: Netflix Suro
+    description: log agregattor like Storm and Samza based on Chukwa.
+    url: https://github.com/Netflix/suro
+  - title: OLake
+    description: Open-source replication of Postgres, MySQL, MongoDB, Oracle, SQL Server, DB2, Kafka and S3 into Apache Iceberg, with CDC and table maintenance. Written in Go.
+    url: https://github.com/datazip-inc/olake
+  - title: Pinterest Secor
+    description: is a service implementing Kafka log persistance.
+    url: https://github.com/pinterest/secor
+  - title: Linkedin Gobblin
+    description: linkedin's universal data ingestion framework.
+    url: https://github.com/linkedin/gobblin
+  - title: Skizze
+    description: sketch data store to deal with all problems around counting and sketching using probabilistic data-structures.
+    url: https://github.com/skizzehq/skizze
+  - title: StreamSets Data Collector
+    description: continuous big data ingest infrastructure with a simple to use IDE.
+    url: https://github.com/streamsets/datacollector
+  - title: Alooma
+    description: data pipeline as a service enabling moving data sources such as MySQL into data warehouses.
+    url: https://www.alooma.com/integrations/mysql
+  - title: RudderStack
+    description: an open source customer data infrastructure (segment, mParticle alternative) written in go.
+    url: https://github.com/rudderlabs/rudder-server
+  - title: Zilla
+    description: An API gateway built for event-driven architectures and streaming that supports standard protocols such as HTTP, SSE, gRPC, MQTT and the native Kafka protocol.
+    url: https://github.com/aklivity/zilla
+- title: Data Quality and Observability
+  links:
+  - title: Data Contract CLI
+    description: open-source CLI for testing data in Spark, Databricks, Snowflake, BigQuery, Kafka and other sources against data contracts in the Open Data Contract Standard (ODCS).
+    url: https://cli.datacontract.com
+  - title: DataKitchen Open Source Data Observability
+    description: open-source data observability for monitoring data journeys, data quality, and pipeline events.
+    url: https://docs.datakitchen.io/observability/get-started/
+  - title: DataOps TestGen
+    description: open-source data quality tool that profiles tables, generates tests from the profiling results, and monitors freshness, volume, and schema, with a web UI.
+    url: https://github.com/DataKitchen/dataops-testgen
+  - title: Dex
+    description: open-source agent skills for analytics engineering that profile warehouse tables read-only, flag PII and grain problems, verify joins, and detect schema, volume, and grain drift in dbt projects.
+    url: https://github.com/exmergo/dex
+  - title: Great Expectations
+    description: open-source framework for validating, documenting, and testing data quality.
+    url: https://greatexpectations.io/
+  - title: OpenLineage
+    description: open standard and reference implementation for collecting lineage metadata from data pipelines.
+    url: https://openlineage.io/
+  - title: Soda Core
+    description: open-source Python library and CLI for data quality tests.
+    url: https://docs.soda.io/soda-core/overview-main.html
+- title: Service Programming
+  links:
+  - title: Akka Toolkit
+    description: runtime for distributed, and fault tolerant event-driven applications on the JVM.
+    url: http://akka.io/
+  - title: Apache Avro
+    description: data serialization system.
+    url: http://avro.apache.org/
+  - title: Apache Curator
+    description: Java libraries for Apache ZooKeeper.
+    url: http://curator.apache.org/
+  - title: Apache Karaf
+    description: OSGi runtime that runs on top of any OSGi framework.
+    url: http://karaf.apache.org/
+  - title: Apache Thrift
+    description: framework to build binary protocols.
+    url: http://thrift.apache.org//
+  - title: Apache Zookeeper
+    description: centralized service for process management.
+    url: http://zookeeper.apache.org/
+  - title: Google Chubby
+    description: a lock service for loosely-coupled distributed systems.
+    url: https://research.google.com/archive/chubby.html
+  - title: Hydrosphere Mist
+    description: a service for exposing Apache Spark analytics jobs and machine learning models as realtime, batch or reactive web services.
+    url: https://github.com/Hydrospheredata/mist
+  - title: Linkedin Norbert
+    description: cluster manager.
+    url: https://engineering.linkedin.com/data
+  - title: Mara
+    description: A lightweight opinionated ETL framework, halfway between plain scripts and Apache Airflow
+    url: https://github.com/mara/data-integration
+  - title: OpenMPI
+    description: message passing framework.
+    url: https://www.open-mpi.org/
+  - title: Serf
+    description: decentralized solution for service discovery and orchestration.
+    url: https://www.serf.io/
+  - title: Spotify Luigi
+    description: a Python package for building complex pipelines of batch jobs. It handles dependency resolution, workflow management, visualization, handling failures, command line integration, and much more.
+    url: https://github.com/spotify/luigi
+  - title: Spring XD
+    description: distributed and extensible system for data ingestion, real time analytics, batch processing, and data export.
+    url: https://github.com/spring-projects/spring-xd
+  - title: Twitter Elephant Bird
+    description: libraries for working with LZOP-compressed data.
+    url: https://github.com/twitter/elephant-bird
+  - title: Twitter Finagle
+    description: asynchronous network stack for the JVM.
+    url: https://twitter.github.io/finagle/
+- title: Scheduling
+  links:
+  - title: Apache Airflow
+    description: a platform to programmatically author, schedule and monitor workflows.
+    url: https://github.com/apache/incubator-airflow
+  - title: Apache Aurora
+    description: is a service scheduler that runs on top of Apache Mesos.
+    url: http://aurora.apache.org/
+  - title: Apache Falcon
+    description: data management framework.
+    url: http://falcon.apache.org/
+  - title: Apache Oozie
+    description: workflow job scheduler.
+    url: http://oozie.apache.org/
+  - title: Azure Data Factory
+    description: cloud-based pipeline orchestration for on-prem, cloud and HDInsight
+    url: https://docs.microsoft.com/en-us/azure/data-factory/data-factory-introduction
+  - title: Chronos
+    description: distributed and fault-tolerant scheduler.
+    url: http://mesos.github.io/chronos/
+  - title: Cronicle
+    description: Distributed, easy to install, NodeJS based, task scheduler
+    url: https://github.com/jhuckaby/Cronicle
+  - title: Dagster
+    description: a data orchestrator for machine learning, analytics, and ETL.
+    url: https://github.com/dagster-io/dagster
+  - title: Linkedin Azkaban
+    description: batch workflow job scheduler.
+    url: https://azkaban.github.io/
+  - title: Schedoscope
+    description: Scala DSL for agile scheduling of Hadoop jobs.
+    url: https://github.com/ottogroup/schedoscope
+  - title: Sparrow
+    description: scheduling platform.
+    url: https://github.com/radlab/sparrow
+- title: Machine Learning
+  links:
+  - title: Aim
+    description: open-source AI metadata tracker for experiments and training runs.
+    url: https://github.com/aimhubio/aim
+  - title: Azure ML Studio
+    description: Cloud-based AzureML, R, Python Machine Learning platform
+    url: https://studio.azureml.net/
+  - title: brain
+    description: Neural networks in JavaScript.
+    url: https://github.com/harthur/brain
+  - title: Oryx
+    description: Lambda architecture on Apache Spark, Apache Kafka for real-time large scale machine learning.
+    url: https://github.com/OryxProject/oryx
+  - title: Concurrent Pattern
+    description: machine learning library for Cascading.
+    url: http://www.cascading.org/projects/pattern/
+  - title: convnetjs
+    description: Deep Learning in Javascript. Train Convolutional Neural Networks (or ordinary ones) in your browser.
+    url: https://github.com/karpathy/convnetjs
+  - title: DataVec
+    description: A vectorization and data preprocessing library for deep learning in Java and Scala. Part of the Deeplearning4j ecosystem.
+    url: https://github.com/deeplearning4j/DataVec
+  - title: Deeplearning4j
+    description: Fast, open deep learning for the JVM (Java, Scala, Clojure). A neural network configuration layer powered by a C++ library. Uses Spark and Hadoop to train nets on multiple GPUs and CPUs.
+    url: https://github.com/deeplearning4j
+  - title: Decider
+    description: Flexible and Extensible Machine Learning in Ruby.
+    url: https://github.com/danielsdeleo/Decider
+  - title: ENCOG
+    description: machine learning framework that supports a variety of advanced algorithms, as well as support classes to normalize and process data.
+    url: http://www.heatonresearch.com/encog/
+  - title: etcML
+    description: text classification with machine learning.
+    url: http://www.etcml.com/
+  - title: Etsy Conjecture
+    description: scalable Machine Learning in Scalding.
+    url: https://github.com/etsy/Conjecture
+  - title: Feast
+    description: A feature store for the management, discovery, and access of machine learning features. Feast provides a consistent view of feature data for both model training and model serving.
+    url: https://github.com/gojek/feast
+  - title: GraphLab Create
+    description: A machine learning platform in Python with a broad collection of ML toolkits, data engineering, and deployment tools.
+    url: https://dato.com/products/create/
+  - title: H2O
+    description: statistical, machine learning and math runtime with Hadoop. R and Python.
+    url: https://github.com/h2oai/h2o-3/
+  - title: isolation-forest
+    description: distributed Spark and Scala implementation of isolation forest for unsupervised outlier detection.
+    url: https://github.com/linkedin/isolation-forest
+  - title: Karate Club
+    description: An unsupervised machine learning library for graph structured data. Python
+    url: https://github.com/benedekrozemberczki/karateclub
+  - title: Keras
+    description: An intuitive neural net API inspired by Torch that runs atop Theano and Tensorflow.
+    url: https://github.com/fchollet/keras
+  - title: Lambdo
+    description: Lambdo is a workflow engine which significantly simplifies the analysis process by unifying feature engineering and machine learning operations.
+    url: https://github.com/johnsonc/lambdo
+  - title: Little Ball of Fur
+    description: A subsampling library for graph structured data. Python
+    url: https://github.com/benedekrozemberczki/littleballoffur
+  - title: Mahout
+    description: An Apache-backed machine learning library for Hadoop.
+    url: http://mahout.apache.org/
+  - title: MLbase
+    description: distributed machine learning libraries for the BDAS stack.
+    url: http://www.mlbase.org/
+  - title: MLPNeuralNet
+    description: Fast multilayer perceptron neural network library for iOS and Mac OS X.
+    url: https://github.com/nikolaypavlov/MLPNeuralNet
+  - title: ML Workspace
+    description: All-in-one web-based IDE specialized for machine learning and data science.
+    url: https://github.com/ml-tooling/ml-workspace
+  - title: MOA
+    description: MOA performs big data stream mining in real time, and large scale machine learning.
+    url: http://moa.cms.waikato.ac.nz
+  - title: MonkeyLearn
+    description: Text mining made easy. Extract and classify data from text.
+    url: https://monkeylearn.com/
+  - title: ND4J
+    description: A matrix library for the JVM. Numpy for Java.
+    url: https://github.com/deeplearning4j/nd4j
+  - title: Neptune
+    description: experiment tracking and model registry for research and production machine learning teams.
+    url: https://neptune.ai/
+  - title: nupic
+    description: "Numenta Platform for Intelligent Computing: a brain-inspired machine intelligence platform, and biologically accurate neural network based on cortical learning algorithms."
+    url: https://github.com/numenta/nupic
+  - title: PredictionIO
+    description: machine learning server built on Hadoop, Mahout and Cascading.
+    url: http://predictionio.incubator.apache.org/index.html
+  - title: PyTorch Geometric Temporal
+    description: a temporal extension library for PyTorch Geometric .
+    url: https://github.com/benedekrozemberczki/pytorch_geometric_temporal
+  - title: RL4J
+    description: Reinforcement learning for Java and Scala. Includes Deep-Q learning and A3C algorithms, and integrates with Open AI's Gym. Runs in the Deeplearning4j ecosystem.
+    url: https://github.com/deeplearning4j/rl4j
+  - title: SAMOA
+    description: distributed streaming machine learning framework.
+    url: http://samoa.incubator.apache.org/
+  - title: scikit-learn
+    description: "scikit-learn: machine learning in Python."
+    url: https://github.com/scikit-learn/scikit-learn
+  - title: Shapley
+    description: A data-driven framework to quantify the value of classifiers in a machine learning ensemble.
+    url: https://github.com/benedekrozemberczki/shapley
+  - title: Spark MLlib
+    description: a Spark implementation of some common machine learning (ML) functionality.
+    url: http://spark.apache.org/docs/0.9.0/mllib-guide.html
+  - title: Sibyl
+    description: System for Large Scale Machine Learning at Google.
+    url: https://users.soe.ucsc.edu/~niejiazhong/slides/chandra.pdf
+  - title: TensorFlow
+    description: Library from Google for machine learning using data flow graphs.
+    url: https://github.com/tensorflow/tensorflow
+  - title: Theano
+    description: A Python-focused machine learning library supported by the University of Montreal.
+    url: https://github.com/theano
+  - title: Torch
+    description: A deep learning library with a Lua API, supported by NYU and Facebook.
+    url: https://github.com/torch
+  - title: Velox
+    description: System for serving machine learning predictions.
+    url: https://github.com/amplab/velox-modelserver
+  - title: Vowpal Wabbit
+    description: learning system sponsored by Microsoft and Yahoo!.
+    url: https://github.com/JohnLangford/vowpal_wabbit/wiki
+  - title: WEKA
+    description: suite of machine learning software.
+    url: http://www.cs.waikato.ac.nz/ml/weka/
+  - title: BidMach
+    description: CPU and GPU-accelerated Machine Learning Library.
+    url: https://github.com/BIDData/BIDMach
+- title: Benchmarking
+  links:
+  - title: Apache JMeter
+    description: load testing tool for measuring performance of services and distributed systems.
+    url: https://jmeter.apache.org/
+  - title: Berkeley SWIM Benchmark
+    description: real-world big data workload benchmark.
+    url: https://github.com/SWIMProjectUCB/SWIM/wiki
+  - title: Estuary Benchmark Report
+    description: reproducible, vendor-neutral data warehouse benchmark.
+    url: https://github.com/estuary/estuary-warehouse-benchmark
+  - title: Intel HiBench
+    description: a Hadoop benchmark suite.
+    url: https://github.com/intel-hadoop/HiBench
+  - title: PUMA Benchmarking
+    description: benchmark suite for MapReduce applications.
+    url: https://issues.apache.org/jira/browse/MAPREDUCE-5116
+  - title: Yahoo Gridmix3
+    description: Hadoop cluster benchmarking from Yahoo engineer team.
+    url: http://yahoohadoop.tumblr.com/post/98294079296/gridmix3-emulating-production-workload-for
+  - title: Deeplearning4j Benchmarks
+    description: ""
+    url: https://github.com/deeplearning4j/dl4j-benchmark
+  - title: UCSB
+    description: extended Yahoo Cloud Serving Benchmark for NoSQL databases.
+    url: https://github.com/unum-cloud/ucsb
+  - title: HiBench Next
+    description: Modernized HiBench suite for reproducible Apache Spark benchmarking, featuring 24 Scala/PySpark workloads, Web UI, REST API, and CLI.
+    url: https://github.com/mgarralda/HiBench-Next
+  - title: DeathStarBench
+    description: Open-source benchmark suite for cloud microservices.
+    url: https://github.com/delimitrou/DeathStarBench
+  - title: CloudSuite
+    description: A Benchmark Suite for Cloud Services.
+    url: https://github.com/parsa-epfl/cloudsuite
+  - title: YCSB
+    description: Yahoo! Cloud Serving Benchmark
+    url: https://github.com/brianfrankcooper/YCSB
+  - title: TailBench
+    description: "TailBench: A Benchmark Suite and Evaluation Methodology for Latency-Critical Applications"
+    url: https://tailbench.csail.mit.edu/
+  - title: SProBench
+    description: "SProBench: Stream Processing Benchmark for High Performance Computing"
+    url: https://github.com/apurvkulkarni7/SProBench
+- title: Security
+  links:
+  - title: Apache Ranger
+    description: Central security admin & fine-grained authorization for Hadoop
+    url: http://ranger.apache.org/
+  - title: Apache Eagle
+    description: real time monitoring solution
+    url: http://eagle.apache.org/
+  - title: Apache Knox Gateway
+    description: single point of secure access for Hadoop clusters.
+    url: http://knox.apache.org/
+  - title: Apache Sentry
+    description: security module for data stored in Hadoop.
+    url: http://incubator.apache.org/projects/sentry.html
+  - title: BDA
+    description: The vulnerability detector for Hadoop and Spark
+    url: https://github.com/kotobukki/BDA/
+  - title: FileShot
+    description: zero-knowledge encrypted file transfer for sharing large datasets.
+    url: https://github.com/FileShot/FileShotZKE
+- title: System Deployment
+  links:
+  - title: Apache Ambari
+    description: operational framework for Hadoop management.
+    url: http://ambari.apache.org/
+  - title: Apache Bigtop
+    description: system deployment framework for the Hadoop ecosystem.
+    url: http://bigtop.apache.org//
+  - title: Apache Helix
+    description: cluster management framework.
+    url: http://helix.apache.org/
+  - title: Apache Mesos
+    description: cluster manager.
+    url: http://mesos.apache.org/
+  - title: Apache Slider
+    description: is a YARN application to deploy existing distributed applications on YARN.
+    url: https://github.com/apache/incubator-slider
+  - title: Apache Whirr
+    description: set of libraries for running cloud services.
+    url: http://whirr.apache.org/
+  - title: Apache YARN
+    description: Cluster manager.
+    url: https://hortonworks.com/hadoop/yarn/
+  - title: Brooklyn
+    description: library that simplifies application deployment and management.
+    url: http://brooklyncentral.github.io/
+  - title: Buildoop
+    description: Similar to Apache BigTop based on Groovy language.
+    url: http://buildoop.github.io/
+  - title: Cloudera HUE
+    description: web application for interacting with Hadoop.
+    url: http://gethue.com/
+  - title: Facebook Prism
+    description: multi datacenters replication system.
+    url: http://www.wired.com/2012/08/facebook-prism/
+  - title: Google Borg
+    description: job scheduling and monitoring system.
+    url: https://www.wired.com/2013/03/google-borg-twitter-mesos/all/
+  - title: Google Omega
+    description: job scheduling and monitoring system.
+    url: https://www.youtube.com/watch?v=0ZFMlO98Jkc
+  - title: Hortonworks HOYA
+    description: application that can deploy HBase cluster on YARN.
+    url: https://hortonworks.com/blog/introducing-hoya-hbase-on-yarn/
+  - title: Kubernetes
+    description: a system for automating deployment, scaling, and management of containerized applications.
+    url: https://kubernetes.io/
+  - title: Marathon
+    description: Mesos framework for long-running services.
+    url: https://github.com/mesosphere/marathon
+  - title: Linkis
+    description: Linkis helps easily connect to various back-end computation/storage engines.
+    url: https://github.com/WeBankFinTech/Linkis
+  - title: Terraform
+    description: infrastructure as code tool for provisioning and managing cloud and on-premises infrastructure.
+    url: https://www.terraform.io/
+- title: Applications
+  links:
+  - title: "411"
+    description: an web application for alert management resulting from scheduled searches into Elasticsearch.
+    url: https://github.com/etsy/411
+  - title: Adobe spindle
+    description: Next-generation web analytics processing with Scala, Spark, and Parquet.
+    url: https://github.com/adobe-research/spindle
+  - title: Apache Metron
+    description: a platform that integrates a variety of open source big data technologies in order to offer a centralized tool for security monitoring and analysis.
+    url: http://metron.apache.org/
+  - title: Apache Nutch
+    description: open source web crawler.
+    url: http://nutch.apache.org/
+  - title: Apache OODT
+    description: capturing, processing and sharing of data for NASA's scientific archives.
+    url: http://oodt.apache.org/
+  - title: Apache Tika
+    description: content analysis toolkit.
+    url: https://tika.apache.org/
+  - title: Argus
+    description: Time series monitoring and alerting platform.
+    url: https://github.com/salesforce/Argus
+  - title: AthenaX
+    description: a streaming analytics platform that enables users to run production-quality, large scale streaming analytics using Structured Query Language (SQL).
+    url: https://github.com/uber/AthenaX
+  - title: Atlas
+    description: a backend for managing dimensional time series data.
+    url: https://github.com/Netflix/atlas
+  - title: Countly
+    description: open source mobile and web analytics platform, based on Node.js & MongoDB.
+    url: https://count.ly/
+  - title: Comet
+    description: Comet provides an end-to-end model evaluation platform for AI developers, with best in class LLM evaluations, experiment tracking, and production monitoring.
+    url: https://www.comet.com/site/
+  - title: Domino
+    description: Run, scale, share, and deploy models — without any infrastructure.
+    url: https://www.dominodatalab.com/
+  - title: Eclipse BIRT
+    description: Eclipse-based reporting system.
+    url: http://www.eclipse.org/birt/
+  - title: ElastAert
+    description: ElastAlert is a simple framework for alerting on anomalies, spikes, or other patterns of interest from data in ElasticSearch.
+    url: https://github.com/Yelp/elastalert
+  - title: Eventhub
+    description: open source event analytics platform.
+    url: https://github.com/Codecademy/EventHub
+  - title: Gigasheet
+    description: cloud spreadsheet for exploring and analyzing large datasets.
+    url: https://www.gigasheet.com/
+  - title: HASH
+    description: open source simulation and visualization platform.
+    url: https://hash.ai
+  - title: Hermes
+    description: asynchronous message broker built on top of Kafka.
+    url: https://github.com/allegro/hermes
+  - title: Hunk
+    description: Splunk analytics for Hadoop.
+    url: https://www.splunk.com/en_us/download/hunk.html
+  - title: Indicative
+    description: Web & mobile analytics tool, with data warehouse (AWS, BigQuery) integration.
+    url: https://www.indicative.com/
+  - title: Jupyter
+    description: Notebook and project application for interactive data science and scientific computing across all programming languages.
+    url: https://jupyter.org/
+  - title: MADlib
+    description: data-processing library of an RDBMS to analyze data.
+    url: http://madlib.incubator.apache.org/community/
+  - title: Kapacitor
+    description: an open source framework for processing, monitoring, and alerting on time series data.
+    url: https://github.com/influxdata/kapacitor
+  - title: Kylin
+    description: open source Distributed Analytics Engine from eBay.
+    url: http://kylin.apache.org/
+  - title: PivotalR
+    description: R on Pivotal HD / HAWQ and PostgreSQL.
+    url: https://github.com/pivotalsoftware/PivotalR
+  - title: Opik
+    description: Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
+    url: https://www.comet.com/site/products/opik/
+  - title: Rakam
+    description: open-source real-time custom analytics platform powered by Postgresql, Kinesis and PrestoDB.
+    url: https://github.com/rakam-io/rakam
+  - title: Qubole
+    description: auto-scaling Hadoop cluster, built-in data connectors.
+    url: https://www.qubole.com/
+  - title: SnappyData
+    description: a distributed in-memory data store for real-time operational analytics, delivering stream analytics, OLTP (online transaction processing) and OLAP (online analytical processing) built on Spark in a single integrated cluster.
+    url: https://github.com/SnappyDataInc/snappydata
+  - title: Snowplow
+    description: enterprise-strength web and event analytics, powered by Hadoop, Kinesis, Redshift and Postgres.
+    url: https://github.com/snowplow/snowplow
+  - title: SparkR
+    description: R frontend for Spark.
+    url: http://amplab-extras.github.io/SparkR-pkg/
+  - title: Splunk
+    description: analyzer for machine-generated data.
+    url: https://www.splunk.com/
+  - title: Sumo Logic
+    description: cloud based analyzer for machine-generated data.
+    url: https://www.sumologic.com/
+  - title: Substation
+    description: Substation is a cloud native data pipeline and transformation toolkit written in Go.
+    url: https://github.com/brexhq/substation
+  - title: Talend
+    description: unified open source environment for YARN, Hadoop, HBASE, Hive, HCatalog & Pig.
+    url: http://www.talend.com/products/big-data/
+  - title: TradeData
+    description: API for customs, shipment and international trade data, supporting supply-chain and market analysis.
+    url: https://tradedata.io
+- title: Search engine and framework
+  links:
+  - title: Apache Lucene
+    description: Search engine library.
+    url: http://lucene.apache.org/
+  - title: Apache Solr
+    description: Search platform for Apache Lucene.
+    url: http://lucene.apache.org/solr/
+  - title: Elassandra
+    description: is a fork of Elasticsearch modified to run on top of Apache Cassandra in a scalable and resilient peer-to-peer architecture.
+    url: https://github.com/strapdata/elassandra
+  - title: ElasticSearch
+    description: Search and analytics engine based on Apache Lucene.
+    url: https://www.elastic.co/
+  - title: Enigma.io
+    description: Freemium robust web application for exploring, filtering, analyzing, searching and exporting massive datasets scraped from across the Web.
+    url: https://www.enigma.com/
+  - title: Google Caffeine
+    description: continuous indexing system.
+    url: https://googleblog.blogspot.it/2010/06/our-new-search-index-caffeine.html
+  - title: Google Percolator
+    description: continuous indexing system.
+    url: https://research.google.com/pubs/pub36726.html
+  - title: HBase Coprocessor
+    description: implementation of Percolator, part of HBase.
+    url: https://blogs.apache.org/hbase/entry/coprocessor_introduction
+  - title: Lily HBase Indexer
+    description: quickly and easily search for any content stored in HBase.
+    url: http://ngdata.github.io/hbase-indexer/
+  - title: LinkedIn Bobo
+    description: is a Faceted Search implementation written purely in Java, an extension to Apache Lucene.
+    url: http://senseidb.github.io/bobo/
+  - title: LinkedIn Cleo
+    description: is a flexible software library for enabling rapid development of partial, out-of-order and real-time typeahead search.
+    url: https://github.com/linkedin/cleo
+  - title: LinkedIn Galene
+    description: search architecture at LinkedIn.
+    url: https://engineering.linkedin.com/search/did-you-mean-galene
+  - title: LinkedIn Zoie
+    description: is a realtime search/indexing system written in Java.
+    url: https://github.com/senseidb/zoie
+  - title: Manticore Search
+    description: open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL.
+    url: https://github.com/manticoresoftware/manticoresearch
+  - title: MG4J
+    description: MG4J (Managing Gigabytes for Java) is a full-text search engine for large document collections written in Java. It is highly customisable, high-performance and provides state-of-the-art features and new research algorithms.
+    url: http://mg4j.di.unimi.it/
+  - title: Sphinx Search Server
+    description: fulltext search engine.
+    url: http://sphinxsearch.com/
+  - title: Vespa
+    description: is an engine for low-latency computation over large data sets. It stores and indexes your data such that queries, selection and processing over the data can be performed at serving time.
+    url: http://vespa.ai/
+  - title: Facebook Faiss
+    description: is a library for efficient similarity search and clustering of dense vectors. It contains algorithms that search in sets of vectors of any size, up to ones that possibly do not fit in RAM. It also contains supporting code for evaluation and parameter tuning. Faiss is written in C++ with complete wrappers for Python/numpy.
+    url: https://github.com/facebookresearch/faiss
+  - title: Annoy
+    description: is a C++ library with Python bindings to search for points in space that are close to a given query point. It also creates large read-only file-based data structures that are mmapped into memory so that many processes may share the same data.
+    url: https://github.com/spotify/annoy
+- title: MySQL forks and evolutions
+  links:
+  - title: Amazon RDS
+    description: MySQL databases in Amazon's cloud.
+    url: https://aws.amazon.com/rds/
+  - title: Drizzle
+    description: evolution of MySQL 6.0.
+    url: http://www.drizzle.org/
+  - title: Google Cloud SQL
+    description: MySQL databases in Google's cloud.
+    url: https://cloud.google.com/sql/docs/
+  - title: MariaDB
+    description: enhanced, drop-in replacement for MySQL.
+    url: https://mariadb.org/
+  - title: MySQL Cluster
+    description: MySQL implementation using NDB Cluster storage engine.
+    url: https://www.mysql.com/products/cluster/
+  - title: Percona Server
+    description: enhanced, drop-in replacement for MySQL.
+    url: https://www.percona.com/software/mysql-database/percona-server
+  - title: ProxySQL
+    description: High Performance Proxy for MySQL.
+    url: https://github.com/renecannao/proxysql
+  - title: TokuDB
+    description: TokuDB is a storage engine for MySQL and MariaDB.
+    url: https://www.percona.com/
+  - title: WebScaleSQL
+    description: is a collaboration among engineers from several companies that face similar challenges in running MySQL at scale.
+    url: http://webscalesql.org/
+- title: PostgreSQL forks and evolutions
+  links:
+  - title: HadoopDB
+    description: hybrid of MapReduce and DBMS.
+    url: http://db.cs.yale.edu/hadoopdb/hadoopdb.html
+  - title: IBM Netezza
+    description: high-performance data warehouse appliances.
+    url: http://www-01.ibm.com/software/data/netezza/
+  - title: Postgres-XL
+    description: Scalable Open Source PostgreSQL-based Database Cluster.
+    url: http://www.postgres-xl.org/
+  - title: RecDB
+    description: Open Source Recommendation Engine Built Entirely Inside PostgreSQL.
+    url: http://www-users.cs.umn.edu/~sarwat/RecDB/
+  - title: Stado
+    description: open source MPP database system solely targeted at data warehousing and data mart applications.
+    url: http://www.stormdb.com/community/stado
+  - title: Yahoo Everest
+    description: multi-peta-byte database / MPP derived by PostgreSQL.
+    url: https://www.scribd.com/doc/3159239/70-Everest-PGCon-RT
+  - title: TimescaleDB
+    description: An open-source time-series database optimized for fast ingest and complex queries
+    url: http://www.timescale.com/
+  - title: PipelineDB
+    description: The Streaming SQL Database. An open-source relational database that runs SQL queries continuously on streams, incrementally storing results in tables
+    url: https://www.pipelinedb.com/
+- title: Memcached forks and evolutions
+  links:
+  - title: Facebook McDipper
+    description: key/value cache for flash storage.
+    url: https://www.facebook.com/notes/facebook-engineering/mcdipper-a-key-value-cache-for-flash-storage/10151347090423920
+  - title: Facebook Memcached
+    description: fork of Memcache.
+    url: https://www.facebook.com/notes/facebook-engineering/scaling-memcache-at-facebook/10151411410803920
+  - title: Twemproxy
+    description: A fast, light-weight proxy for memcached and redis.
+    url: https://github.com/twitter/twemproxy
+  - title: Twitter Fatcache
+    description: key/value cache for flash storage.
+    url: https://github.com/twitter/fatcache
+  - title: Twitter Twemcache
+    description: fork of Memcache.
+    url: https://github.com/twitter/twemcache
+- title: Embedded Databases
+  links:
+  - title: Actian PSQL
+    description: ACID-compliant DBMS developed by Pervasive Software, optimized for embedding in applications.
+    url: http://www.actian.com/products/operational-databases/
+  - title: BerkeleyDB
+    description: a software library that provides a high-performance embedded database for key/value data.
+    url: https://www.oracle.com/database/berkeley-db/index.html
+  - title: HanoiDB
+    description: Erlang LSM BTree Storage.
+    url: https://github.com/krestenkrab/hanoidb
+  - title: LevelDB
+    description: a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.
+    url: https://github.com/google/leveldb
+  - title: LMDB
+    description: ultra-fast, ultra-compact key-value embedded data store developed by Symas.
+    url: https://symas.com/mdb/
+  - title: RocksDB
+    description: embeddable persistent key-value store for fast storage based on LevelDB.
+    url: http://rocksdb.org/
+- title: Business Intelligence
+  links:
+  - title: Beekeeper Studio
+    description: cross-platform SQL client for querying and exploring analytical databases and warehouses like ClickHouse, BigQuery, Redshift, and DuckDB.
+    url: https://www.beekeeperstudio.io/
+  - title: Better Analyst
+    description: AI data analyst that connects GA4, Sheets, SQL and BigQuery, answers questions in plain English with the SQL/Python shown, and builds dashboards and scheduled reports.
+    url: https://betteranalyst.com/
+  - title: BIME Analytics
+    description: business intelligence platform in the cloud.
+    url: https://www.bimeanalytics.com/?lang=en
+  - title: Blazer
+    description: business intelligence made simple.
+    url: https://github.com/ankane/blazer
+  - title: Chartio
+    description: lean business intelligence platform to visualize and explore your data.
+    url: https://chartio.com
+  - title: Count
+    description: notebook-based anlytics and visualisation platform using SQL or drag-and-drop.
+    url: https://count.co
+  - title: DAC
+    description: dashboard-as-code tool defining dashboards in YAML and TSX, with a built-in semantic layer.
+    url: https://github.com/bruin-data/dac
+  - title: datapine
+    description: self-service business intelligence tool in the cloud.
+    url: https://www.datapine.com/
+  - title: Dekart
+    description: Large scale geospatial analytics for Google BigQuery based on Kepler.gl.
+    url: https://dekart.xyz/
+  - title: GoodData
+    description: platform for data products and embedded analytics.
+    url: https://www.gooddata.com/
+  - title: Jaspersoft
+    description: powerful business intelligence suite.
+    url: https://www.jaspersoft.com/
+  - title: Jedox Palo
+    description: customisable Business Intelligence platform.
+    url: https://www.jedox.com/en/
+  - title: Jethrodata
+    description: Interactive Big Data Analytics.
+    url: https://jethro.io/
+  - title: intermix.io
+    description: Performance Monitoring for Amazon Redshift
+    url: https://intermix.io/
+  - title: Lightdash
+    description: The open source Looker alternative built on dbt
+    url: https://github.com/lightdash/lightdash
+  - title: MAD Designer
+    description: open-source ad-hoc SQL query builder, banded report designer, and headless rendering engine for PostgreSQL, MySQL/MariaDB, SQL Server, and SQLite.
+    url: https://github.com/mthomason/MAD
+  - title: Metabase
+    description: The simplest, fastest way to get business intelligence and analytics to everyone in your company.
+    url: https://github.com/metabase/metabase
+  - title: Microsoft
+    description: business intelligence software and platform.
+    url: http://www.microsoft.com/en-us/server-cloud/solutions/business-intelligence/default.aspx
+  - title: Microstrategy
+    description: software platforms for business intelligence, mobile intelligence, and network applications.
+    url: https://www.microstrategy.com/
+  - title: Numeracy
+    description: Fast, clean SQL client and business intelligence.
+    url: https://numeracy.co/
+  - title: Pentaho
+    description: business intelligence platform.
+    url: http://www.pentaho.com/
+  - title: Qlik
+    description: business intelligence and analytics platform.
+    url: http://www.qlik.com/us/
+  - title: Query.me
+    description: collaborative SQL notebooks for querying, scheduling, and sharing reporting workflows.
+    url: https://query.me/
+  - title: Redash
+    description: Open source business intelligence platform, supporting multiple data sources and planned queries.
+    url: https://redash.io/
+  - title: Datapallas
+    description: BI and data platform with AI exploration, dashboards, and pixel-perfect report generation; formerly ReportBurster.
+    url: https://datapallas.com/
+  - title: Saiku Analytics
+    description: Open source analytics platform.
+    url: https://www.meteorite.bi/
+  - title: Knowage
+    description: open source business intelligence platform. (former [SpagoBi](http://www.spagobi.org/))
+    url: https://www.knowage-suite.com/
+  - title: SparklineData SNAP
+    description: modern B.I platform powered by Apache Spark.
+    url: http://sparklinedata.com/
+  - title: Tableau
+    description: business intelligence platform.
+    url: https://www.tableau.com/
+  - title: Zoomdata
+    description: Big Data Analytics.
+    url: https://www.zoomdata.com/
+- title: Data Visualization
+  links:
+  - title: Airpal
+    description: Web UI for PrestoDB.
+    url: https://github.com/airbnb/airpal
+  - title: AnyChart
+    description: fast, simple and flexible JavaScript (HTML5) charting library featuring pure JS API.
+    url: http://www.anychart.com
+  - title: Arbor
+    description: graph visualization library using web workers and jQuery.
+    url: https://github.com/samizdatco/arbor
+  - title: Banana
+    description: visualize logs and time-stamped data stored in Solr. Port of Kibana.
+    url: https://github.com/LucidWorks/banana
+  - title: Bloomery
+    description: Web UI for Impala.
+    url: https://github.com/ufukomer/bloomery
+  - title: Bokeh
+    description: A powerful Python interactive visualization library that targets modern web browsers for presentation, with the goal of providing elegant, concise construction of novel graphics in the style of D3.js, but also delivering this capability with high-performance interactivity over very large or streaming datasets.
+    url: http://bokeh.pydata.org/en/latest/
+  - title: C3
+    description: D3-based reusable chart library
+    url: http://c3js.org/
+  - title: CartoDB
+    description: open-source or freemium hosting for geospatial databases with powerful front-end editing capabilities and a robust API.
+    url: https://github.com/CartoDB/cartodb
+  - title: chartd
+    description: responsive, retina-compatible charts with just an img tag.
+    url: http://chartd.co/
+  - title: Chart.js
+    description: open source HTML5 Charts visualizations.
+    url: http://www.chartjs.org/
+  - title: Chartist.js
+    description: another open source HTML5 Charts visualization.
+    url: https://github.com/gionkunz/chartist-js
+  - title: Crossfilter
+    description: JavaScript library for exploring large multivariate datasets in the browser. Works well with dc.js and d3.js.
+    url: http://square.github.io/crossfilter/
+  - title: Cubism
+    description: JavaScript library for time series visualization.
+    url: https://github.com/square/cubism
+  - title: Cytoscape
+    description: JavaScript library for visualizing complex networks.
+    url: http://cytoscape.github.io/
+  - title: DC.js
+    description: Dimensional charting built to work natively with crossfilter rendered using d3.js. Excellent for connecting charts/additional metadata to hover events in D3.
+    url: http://dc-js.github.io/dc.js/
+  - title: D3
+    description: javaScript library for manipulating documents.
+    url: https://d3js.org/
+  - title: D3.compose
+    description: Compose complex, data-driven visualizations from reusable charts and components.
+    url: https://github.com/CSNW/d3.compose
+  - title: D3Plus
+    description: A fairly robust set of reusable charts and styles for d3.js.
+    url: http://d3plus.org
+  - title: Dash
+    description: Analytical Web Apps for Python, R, Julia, and Jupyter. Built on top of plotly, no JS required
+    url: https://github.com/plotly/dash
+  - title: Dekart
+    description: Large scale geospatial analytics for Google BigQuery based on Kepler.gl.
+    url: https://dekart.xyz/
+  - title: DevExtreme React Chart
+    description: High-performance plugin-based React chart for Bootstrap and Material Design.
+    url: https://devexpress.github.io/devextreme-reactive/react/chart/
+  - title: Echarts
+    description: Baidus enterprise charts.
+    url: https://github.com/ecomfe/echarts
+  - title: Envisionjs
+    description: dynamic HTML5 visualization.
+    url: https://github.com/HumbleSoftware/envisionjs
+  - title: Flexmonster Pivot Table & Charts
+    description: JavaScript component for pivot tables, charts, and web reporting.
+    url: https://www.flexmonster.com/
+  - title: FlexViz
+    description: open-source Python library for interactive cross-filter dashboards on large datasets, answering each zoom and selection with a lazy Polars aggregation instead of sending rows to the browser.
+    url: https://github.com/flex-analytics/flexviz
+  - title: FnordMetric
+    description: write SQL queries that return SVG charts rather than tables
+    url: https://metrictools.org/
+  - title: Frappe Charts
+    description: GitHub-inspired simple and modern SVG charts for the web with zero dependencies.
+    url: https://frappe.io/charts
+  - title: Freeboard
+    description: pen source real-time dashboard builder for IOT and other web mashups.
+    url: https://github.com/Freeboard/freeboard
+  - title: Gephi
+    description: An award-winning open-source platform for visualizing and manipulating large graphs and network connections. It's like Photoshop, but for graphs. Available for Windows and Mac OS X.
+    url: https://github.com/gephi/gephi
+  - title: Google Charts
+    description: simple charting API.
+    url: https://developers.google.com/chart/
+  - title: Grafana
+    description: graphite dashboard frontend, editor and graph composer.
+    url: https://grafana.com/
+  - title: Graphite
+    description: scalable Realtime Graphing.
+    url: http://graphiteapp.org/
+  - title: Highcharts
+    description: simple and flexible charting API.
+    url: https://www.highcharts.com/
+  - title: IPython
+    description: provides a rich architecture for interactive computing.
+    url: http://ipython.org/
+  - title: Kibana
+    description: visualize logs and time-stamped data
+    url: https://www.elastic.co/products/kibana
+  - title: Lumify
+    description: open source big data analysis and visualization platform
+    url: http://lumify.io/
+  - title: Matplotlib
+    description: plotting with Python.
+    url: https://github.com/matplotlib/matplotlib
+  - title: Metricsgraphic.js
+    description: a library built on top of D3 that is optimized for time-series data
+    url: https://metricsgraphicsjs.org/
+  - title: NVD3
+    description: chart components for d3.js.
+    url: http://nvd3.org/
+  - title: Peity
+    description: Progressive SVG bar, line and pie charts.
+    url: https://github.com/benpickles/peity
+  - title: Plot.ly
+    description: Easy-to-use web service that allows for rapid creation of complex charts, from heatmaps to histograms. Upload data to create and style charts with Plotly's online spreadsheet. Fork others' plots.
+    url: https://plot.ly/
+  - title: Plotly.js
+    description: The open source javascript graphing library that powers plotly.
+    url: https://github.com/plotly/plotly.js
+  - title: Recline
+    description: simple but powerful library for building data applications in pure Javascript and HTML.
+    url: https://github.com/okfn/recline
+  - title: Redash
+    description: open-source platform to query and visualize data.
+    url: https://github.com/getredash/redash
+  - title: ReCharts
+    description: A composable charting library built on React components
+    url: http://recharts.org/
+  - title: Shiny
+    description: a web application framework for R.
+    url: http://shiny.rstudio.com/
+  - title: Sigma.js
+    description: JavaScript library dedicated to graph drawing.
+    url: https://github.com/jacomyal/sigma.js
+  - title: Superset
+    description: a data exploration platform designed to be visual, intuitive and interactive, making it easy to slice, dice and visualize data and perform analytics at the speed of thought.
+    url: https://github.com/apache/incubator-superset
+  - title: Vega
+    description: a visualization grammar.
+    url: https://github.com/vega/vega
+  - title: WebDataRocks
+    description: free web pivot table component for embedding analytics in applications.
+    url: https://www.webdatarocks.com/
+  - title: Zeppelin
+    description: a notebook-style collaborative data analysis.
+    url: https://github.com/ZEPL/zeppelin
+  - title: Zing Charts
+    description: JavaScript charting library for big data.
+    url: https://www.zingchart.com/
+  - title: DataSphere Studio
+    description: one-stop data application development management portal.
+    url: https://github.com/WeBankFinTech/DataSphereStudio
+- title: Internet of things and sensor data
+  links:
+  - title: Apache Edgent (Incubating)
+    description: a programming model and micro-kernel style runtime that can be embedded in gateways and small footprint edge devices enabling local, real-time, analytics on the edge devices.
+    url: http://edgent.apache.org/
+  - title: Azure IoT Hub
+    description: Cloud-based bi-directional monitoring and messaging hub
+    url: https://azure.microsoft.com/en-us/services/iot-hub/
+  - title: TempoIQ
+    description: Cloud-based sensor analytics.
+    url: https://www.tempoiq.com/
+  - title: 2lemetry
+    description: Platform for Internet of things.
+    url: http://2lemetry.com/
+  - title: Pubnub
+    description: Data stream network
+    url: https://www.pubnub.com/
+  - title: ThingWorx
+    description: Rapid development and connection of intelligent systems
+    url: https://www.thingworx.com/
+  - title: IFTTT
+    description: If this then that
+    url: https://ifttt.com/
+  - title: Evrything
+    description: Making products smart
+    url: https://evrythng.com/
+  - title: NetLytics
+    description: Analytics platform to process network data on Spark.
+    url: https://github.com/marty90/netlytics/
+  - title: Ably
+    description: Pub/sub messaging platform for IoT
+    url: https://ably.com/
+- title: Interesting Readings
+  links:
+  - title: Big Data Benchmark
+    description: Benchmark of Redshift, Hive, Shark, Impala and Stiger/Tez.
+    url: https://amplab.cs.berkeley.edu/benchmark/
+  - title: NoSQL Comparison
+    description: Cassandra vs MongoDB vs CouchDB vs Redis vs Riak vs HBase vs Couchbase vs Neo4j vs Hypertable vs ElasticSearch vs Accumulo vs VoltDB vs Scalaris comparison.
+    url: https://kkovacs.eu/cassandra-vs-mongodb-vs-couchdb-vs-redis
+  - title: Monitoring Kafka performance
+    description: Guide to monitoring Apache Kafka, including native methods for metrics collection.
+    url: https://www.datadoghq.com/blog/monitoring-kafka-performance-metrics?ref=awesome
+  - title: Monitoring Hadoop performance
+    description: Guide to monitoring Hadoop, with an overview of Hadoop architecture, and native methods for metrics collection.
+    url: https://www.datadoghq.com/blog/monitor-hadoop-metrics?ref=awesome
+  - title: Monitoring Cassandra performance
+    description: Guide to monitoring Cassandra, including native methods for metrics collection.
+    url: https://www.datadoghq.com/blog/how-to-monitor-cassandra-performance-metrics/?ref=awesome
+  - title: WebSocket fan-out with Redis pub/sub
+    description: Practical guide to sharing one upstream data stream across services, with subscription budgets, last-value caching and reconnect handling.
+    url: https://sifting.io/blog/websocket-fan-out-redis-pub-sub-one-market-data-connection
+- title: Interesting Papers
+  subcategories:
+  - title: "2015 - 2016"
+    links:
+    - title: "2015"
+      description: "**Facebook** - One Trillion Edges: Graph Processing at Facebook-Scale."
+      url: http://www.vldb.org/pvldb/vol8/p1804-ching.pdf
+  - title: "2013 - 2014"
+    links:
+    - title: "2014"
+      description: "**Stanford** - Mining of Massive Datasets."
+      url: http://infolab.stanford.edu/~ullman/mmds/book.pdf
+    - title: "2013"
+      description: "**AMPLab** - Presto: Distributed Machine Learning and Graph Processing with Sparse Matrices."
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2013/03/eurosys13-paper83.pdf
+    - title: "2013"
+      description: "**AMPLab** - MLbase: A Distributed Machine-learning System."
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2013/01/dmx1.pdf
+    - title: "2013"
+      description: "**AMPLab** - Shark: SQL and Rich Analytics at Scale."
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2013/02/shark_sigmod2013.pdf
+    - title: "2013"
+      description: "**AMPLab** - GraphX: A Resilient Distributed Graph System on Spark."
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2013/05/grades-graphx_with_fonts.pdf
+    - title: "2013"
+      description: "**Google** - HyperLogLog in Practice: Algorithmic Engineering of a State of The Art Cardinality Estimation Algorithm."
+      url: http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/40671.pdf
+    - title: "2013"
+      description: "**Microsoft** - Scalable Progressive Analytics on Big Data in the Cloud."
+      url: http://research.microsoft.com/pubs/200169/now-vldb.pdf
+    - title: "2013"
+      description: "**Metamarkets** - Druid: A Real-time Analytical Data Store."
+      url: http://static.druid.io/docs/druid.pdf
+    - title: "2013"
+      description: "**Google** - Online, Asynchronous Schema Change in F1."
+      url: http://db.disi.unitn.eu/pages/VLDBProgram/pdf/industry/p764-rae.pdf
+    - title: "2013"
+      description: "**Google** - F1: A Distributed SQL Database That Scales."
+      url: http://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/41344.pdf
+    - title: "2013"
+      description: "**Google** - MillWheel: Fault-Tolerant Stream Processing at Internet Scale."
+      url: http://db.disi.unitn.eu/pages/VLDBProgram/pdf/industry/p734-akidau.pdf
+    - title: "2013"
+      description: "**Facebook** - Scuba: Diving into Data at Facebook."
+      url: http://db.disi.unitn.eu/pages/VLDBProgram/pdf/industry/p767-wiener.pdf
+    - title: "2013"
+      description: "**Facebook** - Unicorn: A System for Searching the Social Graph."
+      url: http://db.disi.unitn.eu/pages/VLDBProgram/pdf/industry/p871-curtiss.pdf
+    - title: "2013"
+      description: "**Facebook** - Scaling Memcache at Facebook."
+      url: https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf
+  - title: "2011 - 2012"
+    links:
+    - title: "2012"
+      description: "**Twitter** - The Unified Logging Infrastructure for Data Analytics at Twitter."
+      url: http://vldb.org/pvldb/vol5/p1771_georgelee_vldb2012.pdf
+    - title: "2012"
+      description: "**AMPLab** - Blink and It’s Done: Interactive Queries on Very Large Data."
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2013/04/blinkdb_vldb12_demo.pdf
+    - title: "2012"
+      description: "**AMPLab** - Fast and Interactive Analytics over Hadoop Data with Spark."
+      url: https://www.usenix.org/system/files/login/articles/zaharia.pdf
+    - title: "2012"
+      description: "**AMPLab** - Shark: Fast Data Analysis Using Coarse-grained Distributed Memory."
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2012/03/mod482-xin1.pdf
+    - title: "2012"
+      description: "**Microsoft** - Paxos Replicated State Machines as the Basis of a High-Performance Data Store."
+      url: https://www.usenix.org/legacy/event/nsdi11/tech/full_papers/Bolosky.pdf
+    - title: "2012"
+      description: "**Microsoft** - Paxos Made Parallel."
+      url: http://research.microsoft.com/pubs/178045/ppaoxs-paper29.pdf
+    - title: "2012"
+      description: "**AMPLab** - BlinkDB: Queries with Bounded Errors and Bounded Response Times on Very Large Data."
+      url: https://arxiv.org/pdf/1203.5485.pdf
+    - title: "2012"
+      description: "**Google** - Processing a trillion cells per mouse click."
+      url: http://vldb.org/pvldb/vol5/p1436_alexanderhall_vldb2012.pdf
+    - title: "2012"
+      description: "**Google** - Spanner: Google’s Globally-Distributed Database."
+      url: http://static.googleusercontent.com/media/research.google.com/en//archive/spanner-osdi2012.pdf
+    - title: "2011"
+      description: "**AMPLab** - Scarlett: Coping with Skewed Popularity Content in MapReduce Clusters."
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2011/06/euro118-ananthanarayanan.pdf
+    - title: "2011"
+      description: "**AMPLab** - Mesos: A Platform for Fine-Grained Resource Sharing in the Data Center."
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2011/06/Mesos-A-Platform-for-Fine-Grained-Resource-Sharing-in-the-Data-Center.pdf
+    - title: "2011"
+      description: "**Google** - Megastore: Providing Scalable, Highly Available Storage for Interactive Services."
+      url: http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36971.pdf
+  - title: "2001 - 2010"
+    links:
+    - title: "2010"
+      description: "**Facebook** - Finding a needle in Haystack: Facebook’s photo storage."
+      url: https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Beaver.pdf
+    - title: "2010"
+      description: "**AMPLab** - Spark: Cluster Computing with Working Sets."
+      url: https://amplab.cs.berkeley.edu/wp-content/uploads/2011/06/Spark-Cluster-Computing-with-Working-Sets.pdf
+    - title: "2010"
+      description: "**Google** - Pregel: A System for Large-Scale Graph Processing."
+      url: http://kowshik.github.io/JPregel/pregel_paper.pdf
+    - title: "2010"
+      description: "**Google** - Large-scale Incremental Processing Using Distributed Transactions and notifications base of Percolator and Caffeine."
+      url: http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36726.pdf
+    - title: "2010"
+      description: "**Google** - Dremel: Interactive Analysis of Web-Scale Datasets."
+      url: http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36632.pdf
+    - title: "2010"
+      description: "**Yahoo** - S4: Distributed Stream Computing Platform."
+      url: http://leoneu.github.io/
+    - title: "2009"
+      description: "HadoopDB: An Architectural Hybrid of MapReduce and DBMS Technologies for Analytical Workloads."
+      url: http://www.cs.umd.edu/~abadi/papers/hadoopdb.pdf
+    - title: "2008"
+      description: "**AMPLab** - Chukwa: A large-scale monitoring system."
+      url: https://cwiki.apache.org/confluence/download/attachments/120729877/chukwa_cca08.pdf?version=1&modificationDate=1562667399000&api=v2
+    - title: "2007"
+      description: "**Amazon** - Dynamo: Amazon’s Highly Available Key-value Store."
+      url: http://www.read.seas.harvard.edu/~kohler/class/cs239-w08/decandia07dynamo.pdf
+    - title: "2006"
+      description: "**Google** - The Chubby lock service for loosely-coupled distributed systems."
+      url: http://static.googleusercontent.com/media/research.google.com/en//archive/chubby-osdi06.pdf
+    - title: "2006"
+      description: "**Google** - Bigtable: A Distributed Storage System for Structured Data."
+      url: http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en//archive/bigtable-osdi06.pdf
+    - title: "2004"
+      description: "**Google** - MapReduce: Simplied Data Processing on Large Clusters."
+      url: http://static.googleusercontent.com/media/research.google.com/en//archive/mapreduce-osdi04.pdf
+    - title: "2003"
+      description: "**Google** - The Google File System."
+      url: http://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf
+- title: Videos
+  links:
+  - title: Spark in Motion
+    description: Spark in Motion teaches you how to use Spark for batch and streaming data analytics.
+    url: https://www.manning.com/livevideo/spark-in-motion
+  - title: Machine Learning, Data Science and Deep Learning with Python
+    description: LiveVideo tutorial that covers machine learning, Tensorflow, artificial intelligence, and neural networks.
+    url: https://www.manning.com/livevideo/machine-learning-data-science-and-deep-learning-with-python
+  - title: "Data warehouse schema design - dimensional modeling and star schema"
+    description: Introduction to schema design for data warehouse using the star schema method.
+    url: https://snir.dev/talks/data-warehouse-schema-design
+  - title: Elasticsearch 7 and Elastic Stack
+    description: LiveVideo tutorial that covers searching, analyzing, and visualizing big data on a cluster with Elasticsearch, Logstash, Beats, Kibana, and more.
+    url: https://www.manning.com/livevideo/elasticsearch-7-and-elastic-stack
+- title: Books
+  subcategories:
+  - title: Streaming
+    links:
+    - title: Data Science at Scale with Python and Dask
+      description: Data Science at Scale with Python and Dask teaches you how to build distributed data projects that can handle huge amounts of data.
+      url: https://www.manning.com/books/data-science-at-scale-with-python-and-dask
+    - title: Streaming Data
+      description: Streaming Data introduces the concepts and requirements of streaming and real-time data systems.
+      url: https://www.manning.com/books/streaming-data
+    - title: Storm Applied
+      description: Storm Applied is a practical guide to using Apache Storm for the real-world tasks associated with processing and analyzing real-time data streams.
+      url: https://www.manning.com/books/storm-applied
+    - title: "Fundamentals of Stream Processing: Application Design, Systems, and Analytics"
+      description: This comprehensive, hands-on guide combining the fundamental building blocks and emerging research in stream processing is ideal for application designers, system builders, analytic developers, as well as students and researchers in the field.
+      url: http://www.cambridge.org/us/academic/subjects/engineering/communications-and-signal-processing/fundamentals-stream-processing-application-design-systems-and-analytics
+    - title: "Stream Data Processing: A Quality of Service Perspective"
+      description: Presents a new paradigm suitable for stream and complex event processing.
+      url: http://www.springer.com/us/book/9780387710020
+    - title: Unified Log Processing
+      description: Unified Log Processing is a practical guide to implementing a unified log of event streams (Kafka or Kinesis) in your business
+      url: https://www.manning.com/books/event-streams-in-action
+    - title: Kafka Streams in Action
+      description: Kafka Streams in Action teaches you everything you need to know to implement stream processing on data flowing into your Kafka platform, allowing you to focus on getting more from your data without sacrificing time or effort.
+      url: https://www.manning.com/books/kafka-streams-in-action
+    - title: Big Data
+      description: Big Data teaches you to build big data systems using an architecture that takes advantage of clustered hardware along with new tools designed specifically to capture and analyze web-scale data.
+      url: https://www.manning.com/books/big-data
+    - title: Spark in Action
+      description: "& [Spark in Action 2nd Ed.](https://www.manning.com/books/spark-in-action-second-edition) - Spark in Action teaches you the theory and skills you need to effectively handle batch and streaming data using Spark. Fully updated for Spark 2.0."
+      url: https://www.manning.com/books/spark-in-action
+    - title: Kafka in Action
+      description: Kafka in Action is a fast-paced introduction to every aspect of working with Kafka you need to really reap its benefits.
+      url: https://www.manning.com/books/kafka-in-action
+    - title: Fusion in Action
+      description: Fusion in Action teaches you to build a full-featured data analytics pipeline, including document and data search and distributed data clustering.
+      url: https://www.manning.com/books/fusion-in-action-cx
+    - title: Reactive Data Handling
+      description: Reactive Data Handling is a collection of five hand-picked chapters, selected by Manuel Bernhardt, that introduce you to building reactive applications capable of handling real-time processing with large data loads--free eBook!
+      url: https://www.manning.com/books/reactive-data-handling
+    - title: Azure Data Engineering
+      description: A book about data engineering in general and the Azure platform specifically
+      url: https://www.manning.com/books/azure-data-engineering
+    - title: Grokking Streaming Systems
+      description: Grokking Streaming Systems helps you unravel what streaming systems are, how they work, and whether they’re right for your business. Written to be tool-agnostic, you’ll be able to apply what you learn no matter which framework you choose.
+      url: https://www.manning.com/books/grokking-streaming-systems
+    - title: Data Analysis with Python and PySpark
+      description: tutorial for using PySpark to build data-driven applications at scale.
+      url: https://www.manning.com/books/data-analysis-with-python-and-pyspark
+    - title: Data Pipelines with Apache Airflow
+      description: practical guide to building and maintaining data pipelines with Airflow.
+      url: https://www.manning.com/books/data-pipelines-with-apache-airflow
+  - title: Distributed systems
+    links:
+    - title: Distributed Systems for fun and profit
+      description: Theory of distributed systems. Include parts about time and ordering, replication and impossibility results.
+      url: http://book.mixu.net/distsys/
+  - title: Graph Based approach
+    links:
+    - title: Graph-Powered Machine Learning
+      description: Alessandro Negro. Combine graph theory and models to improve machine learning projects
+      url: https://www.manning.com/books/graph-powered-machine-learning
+  - title: Data Visualization
+    links:
+    - title: The beauty of data visualization
+      description: ""
+      url: https://www.youtube.com/watch?v=5Zg-C8AAIGg
+    - title: Designing Data Visualizations with Noah Iliinsky
+      description: ""
+      url: https://www.youtube.com/watch?v=R-oiKt7bUU8
+    - title: Hans Rosling's 200 Countries, 200 Years, 4 Minutes
+      description: ""
+      url: https://www.youtube.com/watch?v=jbkSRLYSojo
+    - title: Ice Bucket Challenge Data Visualization
+      description: ""
+      url: https://www.youtube.com/watch?v=qTEchen97rQ
+- title: Other Awesome Lists
+  links:
+  - title: awesome-awesomeness
+    description: Other awesome lists .
+    url: https://github.com/bayandin/awesome-awesomeness
+  - title: awesome
+    description: Even more lists .
+    url: https://github.com/sindresorhus/awesome
+  - title: list
+    description: Another list? .
+    url: https://github.com/jnv/lists
+  - title: awesome-awesome-awesome
+    description: WTF! .
+    url: https://github.com/t3chnoboy/awesome-awesome-awesome
+  - title: awesome-analytics
+    description: Analytics .
+    url: https://github.com/onurakpolat/awesome-analytics
+  - title: awesome-public-datasets
+    description: Public Datasets .
+    url: https://github.com/awesomedata/awesome-public-datasets
+  - title: awesome-graph-classification
+    description: Graph Classification .
+    url: https://github.com/benedekrozemberczki/awesome-graph-classification
+  - title: awesome-network-embedding
+    description: Network Embedding .
+    url: https://github.com/chihming/awesome-network-embedding
+  - title: awesome-community-detection
+    description: Community Detection .
+    url: https://github.com/benedekrozemberczki/awesome-community-detection
+  - title: awesome-decision-tree-papers
+    description: Decision Tree Papers .
+    url: https://github.com/benedekrozemberczki/awesome-decision-tree-papers
+  - title: awesome-fraud-detection-papers
+    description: Fraud Detection Papers .
+    url: https://github.com/benedekrozemberczki/awesome-fraud-detection-papers
+  - title: awesome-gradient-boosting-papers
+    description: Gradient Boosting Papers .
+    url: https://github.com/benedekrozemberczki/awesome-gradient-boosting-papers
+  - title: awesome-monte-carlo-tree-search-papers
+    description: Monte Carlo Tree Search Papers .
+    url: https://github.com/benedekrozemberczki/awesome-monte-carlo-tree-search-papers
+  - title: awesome-kafka
+    description: Kafka .
+    url: https://github.com/monksy/awesome-kafka
+  - title: Google Bigtable
+    description: .
+    url: https://github.com/zrosenbauer/awesome-bigtable
+  - title: awesome-open-data-annotation
+    description: Data Annotation and Labeling Tools .
+    url: https://github.com/zenml-io/awesome-open-data-annotation

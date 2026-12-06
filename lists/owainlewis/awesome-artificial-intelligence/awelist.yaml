@@ -1,0 +1,266 @@
+- title: Learn
+  subcategories:
+  - title: Books
+    links:
+    - title: "Artificial Intelligence: A Modern Approach"
+      description: The broad reference for classical AI, including search, reasoning, planning, learning, and robotics.
+      url: https://aima.cs.berkeley.edu/
+    - title: "Reinforcement Learning: An Introduction"
+      description: Sutton and Barto's foundational treatment of reinforcement learning concepts and algorithms.
+      url: https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf
+    - title: Machine Learning Bookcamp
+      description: A project-based introduction to building and deploying machine learning systems by Alexey Grigorev.
+      url: https://www.manning.com/books/machine-learning-bookcamp
+    - title: Designing Machine Learning Systems
+      description: Scalable, maintainable machine learning systems by Chip Huyen.
+      url: https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/
+    - title: AI Engineering
+      description: Building applications with foundation models by Chip Huyen.
+      url: https://www.oreilly.com/library/view/ai-engineering/9781098166298/
+    - title: Build a Large Language Model from Scratch
+      description: Implement transformers in PyTorch with Sebastian Raschka.
+      url: https://www.manning.com/books/build-a-large-language-model-from-scratch
+    - title: Hands-On Large Language Models
+      description: A visual and practical guide by Jay Alammar and Maarten Grootendorst.
+      url: https://www.llm-book.com/
+    - title: LLM Engineer's Handbook
+      description: LLMOps, fine-tuning, serving, and production workflows.
+      url: https://www.packtpub.com/en-us/product/llm-engineers-handbook-9781836200079
+    - title: The 100-Page Language Models Book
+      description: A concise, technical introduction by Andriy Burkov.
+      url: https://www.thelmbook.com/
+    - title: Deep Learning
+      description: Mathematical foundations by Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
+      url: https://www.deeplearningbook.org/
+    - title: "Deep Learning: Foundations and Concepts"
+      description: A probability-grounded treatment by Christopher and Hugh Bishop.
+      url: https://www.bishopbook.com/
+    - title: Understanding Deep Learning
+      description: Theory, intuition, and practical notebooks by Simon Prince.
+      url: https://udlbook.github.io/udlbook/
+    - title: Speech and Language Processing
+      description: The continuously updated NLP reference by Dan Jurafsky and James Martin.
+      url: https://web.stanford.edu/~jurafsky/slp3/
+  - title: Courses
+    links:
+    - title: AI Engineer
+      description: A paid program for agentic coding and building, testing, and shipping production AI systems.
+      url: https://aiengineer.co/
+    - title: Hugging Face LLM Course
+      description: Transformers, fine-tuning, datasets, and modern NLP tooling.
+      url: https://huggingface.co/learn/llm-course/chapter1/1
+    - title: Full Stack Deep Learning
+      description: The full lifecycle of building and shipping AI products.
+      url: https://fullstackdeeplearning.com/
+    - title: Fast.ai Practical Deep Learning
+      description: A code-first introduction to deep learning.
+      url: https://course.fast.ai/
+    - title: "Karpathy's Neural Networks: Zero to Hero"
+      description: Build neural networks and language models from first principles.
+      url: https://www.youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ
+    - title: "Stanford CS336: Language Modeling from Scratch"
+      description: Build language models from data preparation through evaluation and deployment.
+      url: https://cs336.stanford.edu/
+    - title: "MIT 6.S191: Introduction to Deep Learning"
+      description: Deep learning foundations and applications.
+      url: https://introtodeeplearning.com/
+    - title: Google Generative AI Learning Path
+      description: An introductory path through generative AI concepts and Google Cloud tooling.
+      url: https://www.cloudskillsboost.google/paths/118
+    - title: DeepLearning.AI Short Courses
+      description: Focused courses on current generative AI engineering techniques.
+      url: https://learn.deeplearning.ai/
+    - title: Made With ML
+      description: An open course on designing, developing, deploying, and iterating on production ML systems.
+      url: https://madewithml.com/
+  - title: Foundational papers
+    links:
+    - title: Attention Is All You Need
+      description: Introduced the Transformer architecture.
+      url: https://arxiv.org/abs/1706.03762
+    - title: Scaling Laws for Neural Language Models
+      description: Explored relationships between model performance, data, and compute.
+      url: https://arxiv.org/abs/2001.08361
+    - title: Training Compute-Optimal Large Language Models
+      description: Showed how model size and training data should scale together under a compute budget.
+      url: https://arxiv.org/abs/2203.15556
+    - title: Language Models are Few-Shot Learners
+      description: Demonstrated in-context learning at scale.
+      url: https://arxiv.org/abs/2005.14165
+    - title: Retrieval-Augmented Generation
+      description: Combined parametric language models with external retrieval for knowledge-intensive tasks.
+      url: https://arxiv.org/abs/2005.11401
+    - title: LoRA
+      description: Introduced low-rank adaptation for parameter-efficient model fine-tuning.
+      url: https://arxiv.org/abs/2106.09685
+    - title: Training Language Models to Follow Instructions with Human Feedback
+      description: Established the instruction tuning and RLHF recipe used by InstructGPT.
+      url: https://arxiv.org/abs/2203.02155
+    - title: ReAct
+      description: Combined reasoning traces with actions for tool-using language-model agents.
+      url: https://arxiv.org/abs/2210.03629
+    - title: Constitutional AI
+      description: A method for training helpful and harmless AI assistants using written principles.
+      url: https://arxiv.org/abs/2212.08073
+    - title: Direct Preference Optimization
+      description: Reframed preference alignment as a simple classification objective without explicit reward modelling.
+      url: https://arxiv.org/abs/2305.18290
+- title: Build AI systems
+  subcategories:
+  - title: Guides and playbooks
+    links:
+    - title: Building Effective Agents
+      description: Anthropic's practical patterns and tradeoffs for agentic systems.
+      url: https://www.anthropic.com/engineering/building-effective-agents
+    - title: A Practical Guide to Building Agents
+      description: OpenAI's guide to models, tools, instructions, orchestration, and guardrails.
+      url: https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf
+    - title: Awesome DeepSeek Agent
+      description: DeepSeek's official setup guides for integrating its models with coding agents including Claude Code, Codex, Cline, OpenCode, and Pi.
+      url: https://github.com/deepseek-ai/awesome-deepseek-agent
+  - title: LLM application engineering
+    links:
+    - title: OpenAI Cookbook
+      description: Code examples for structured outputs, tool use, retrieval, evals, and other LLM application patterns.
+      url: https://cookbook.openai.com/
+    - title: Anthropic Prompt Engineering
+      description: Techniques for defining success criteria, testing prompts, and improving model behaviour.
+      url: https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview
+    - title: Effective Context Engineering for AI Agents
+      description: How to select, structure, and manage the context available to long-running agents.
+      url: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents
+    - title: 12-Factor Agents
+      description: Practical principles for building controllable LLM applications around deterministic software.
+      url: https://github.com/humanlayer/12-factor-agents
+    - title: OWASP Top 10 for LLM Applications
+      description: Risks and mitigations for developing and deploying generative AI applications.
+      url: https://genai.owasp.org/llm-top-10/
+  - title: Protocols and interoperability
+    links:
+    - title: Model Context Protocol
+      description: The open specification for connecting AI applications to external tools, data sources, prompts, and interactive apps.
+      url: https://modelcontextprotocol.io/specification/2026-07-28
+    - title: Agent2Agent Protocol
+      description: A vendor-neutral specification for agent discovery, task delegation, streaming, asynchronous updates, and cross-platform communication.
+      url: https://a2a-protocol.org/latest/specification/
+  - title: Agent frameworks
+    links:
+    - title: Pydantic AI
+      description: Typed agent development built around Pydantic.
+      url: https://ai.pydantic.dev/
+    - title: LangGraph
+      description: Low-level orchestration for long-running, stateful agents.
+      url: https://docs.langchain.com/oss/python/langgraph/overview
+    - title: OpenAI Agents SDK
+      description: A small SDK for tools, handoffs, guardrails, tracing, and agent orchestration.
+      url: https://openai.github.io/openai-agents-python/
+    - title: Google Agent Development Kit
+      description: Google's framework for developing and evaluating agents.
+      url: https://google.github.io/adk-docs/
+    - title: Microsoft Agent Framework
+      description: Microsoft's successor to AutoGen and Semantic Kernel for agents and graph-based workflows.
+      url: https://learn.microsoft.com/en-us/agent-framework/overview/
+  - title: Durable and asynchronous agents
+    links:
+    - title: Effective Harnesses for Long-Running Agents
+      description: Patterns for agents that make progress across multiple context windows and recover from failure.
+      url: https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
+    - title: Running Agents
+      description: Lifecycle, session, exception, and durable-execution patterns in the OpenAI Agents SDK.
+      url: https://openai.github.io/openai-agents-python/running_agents/
+    - title: Human-in-the-Loop
+      description: Pause, inspect, approve, reject, and resume tool calls without losing agent state.
+      url: https://openai.github.io/openai-agents-python/human_in_the_loop/
+    - title: Gemini and Temporal Durable Agent
+      description: A concrete implementation of durable execution, retries, and human approval for an agent workflow.
+      url: https://ai.google.dev/gemini-api/docs/temporal-example
+  - title: Retrieval and data
+    links:
+    - title: LlamaIndex
+      description: Data ingestion, indexing, retrieval, and agent workflows.
+      url: https://docs.llamaindex.ai/
+    - title: Haystack
+      description: Modular pipelines for retrieval and generative AI applications.
+      url: https://docs.haystack.deepset.ai/
+    - title: Docling
+      description: Document parsing and conversion for AI applications.
+      url: https://github.com/docling-project/docling
+  - title: Evals and reliability
+    links:
+    - title: Demystifying Evals for AI Agents
+      description: A practical method for building task suites, graders, transcripts, and evaluation harnesses.
+      url: https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents
+    - title: OpenAI Evals
+      description: An open-source framework and registry for evaluating language models and systems.
+      url: https://github.com/openai/evals
+    - title: Promptfoo
+      description: Test cases, assertions, model comparisons, and red-team checks for LLM applications.
+      url: https://www.promptfoo.dev/docs/
+    - title: Ragas
+      description: Evaluation and experimentation for retrieval and generative AI applications.
+      url: https://docs.ragas.io/
+  - title: Deployment and observability
+    links:
+    - title: Langfuse
+      description: Tracing, evaluation, prompt management, and metrics for LLM applications.
+      url: https://langfuse.com/docs
+    - title: vLLM
+      description: An inference and serving engine for language models.
+      url: https://docs.vllm.ai/
+    - title: LiteLLM
+      description: A model gateway and unified interface for multiple model providers.
+      url: https://docs.litellm.ai/
+- title: Agentic software engineering
+  description: Coding agents help developers plan, implement, review, test, and debug software. For independent capability comparisons, see [SWE-bench](https://www.swebench.com/) and [Terminal-Bench](https://www.tbench.ai/leaderboard/terminal-bench/2.1).
+  subcategories:
+  - title: Coding agents
+    links:
+    - title: Neo
+      description: An open-source, workflow-first terminal coding agent with subagents, skills, sandboxed tools, and multiple model providers.
+      url: https://github.com/owainlewis/neo
+    - title: Claude Code
+      description: A terminal agent with hooks, subagents, skills, and repository-level instructions.
+      url: https://code.claude.com/
+    - title: Codex CLI
+      description: An open-source terminal agent with sandbox and approval controls.
+      url: https://github.com/openai/codex
+    - title: Gemini CLI
+      description: An open-source terminal agent built around Gemini and extensible tools.
+      url: https://github.com/google-gemini/gemini-cli
+    - title: Cursor CLI
+      description: A terminal agent connected to Cursor's editor and cloud workflows.
+      url: https://cursor.com/cli
+    - title: GitHub Copilot coding agent
+      description: An asynchronous agent that works from GitHub issues and opens pull requests.
+      url: https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent
+    - title: Aider
+      description: An open-source pair programmer with Git integration and broad model support.
+      url: https://aider.chat/
+    - title: OpenCode
+      description: An open-source, provider-independent terminal agent with a client-server architecture.
+      url: https://opencode.ai/
+    - title: OpenHands
+      description: An open-source platform for running software development agents locally or in the cloud.
+      url: https://docs.all-hands.dev/
+    - title: Cline
+      description: An open-source coding agent available as an editor extension, CLI, and SDK.
+      url: https://github.com/cline/cline
+    - title: Continue
+      description: Open-source coding agents for IDE and CI workflows with source-controlled configuration.
+      url: https://www.continue.dev/
+  - title: Agent skills and workflows
+    links:
+    - title: Blueprint
+      description: An open-source set of focused agent skills for designing, implementing, testing, reviewing, and shipping software changes.
+      url: https://github.com/owainlewis/blueprint/tree/main/skills
+  - title: Software factories and agent orchestration
+    links:
+    - title: Harness Engineering
+      description: OpenAI's field report on building software with coding agents, repository constraints, automated checks, and human steering.
+      url: https://openai.com/index/harness-engineering/
+    - title: Codex Orchestration with Symphony
+      description: A reference architecture that turns project work into isolated, observable coding-agent runs.
+      url: https://openai.com/index/open-source-codex-orchestration-symphony/
+    - title: How We Built Our Multi-Agent Research System
+      description: Production lessons on orchestrator-worker agents, parallel search, evaluation, and operational reliability.
+      url: https://www.anthropic.com/engineering/multi-agent-research-system

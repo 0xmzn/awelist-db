@@ -1,0 +1,715 @@
+- title: JavaScript Libraries
+  subcategories:
+  - title: Mapping
+    description: "Libraries for creating web maps:"
+    links:
+    - title: antvis L7
+      description: Large-scale WebGL-powered Geospatial Data Visualization.
+      url: https://github.com/antvis/L7
+    - title: ArcGIS Maps SDK for JavaScript
+      description: Modern JavaScript API and web component library for building interactive 2D and 3D web apps for the browser.
+      url: https://developers.arcgis.com/javascript/latest/
+    - title: ArcGIS REST JS
+      description: Compact, modular JavaScript wrappers for the ArcGIS REST API that run in Node.js and modern browsers.
+      url: https://github.com/Esri/arcgis-rest-js
+    - title: Cesium.js
+      description: An open-source JavaScript library for world-class 3D mapping of geospatial data.
+      url: https://github.com/CesiumGS/cesium
+    - title: d3-geo
+      description: A library for creating maps based on D3.js.
+      url: https://github.com/d3/d3-geo
+    - title: d3-geo-projection
+      description: Extended geographic projections.
+      url: https://github.com/d3/d3-geo-projection
+    - title: d3-geo-voronoi
+      description: Voronoi diagrams and Delaunay triangulation for the sphere.
+      url: https://github.com/Fil/d3-geo-voronoi
+    - title: datamaps
+      description: Customizable map visualizations in one file.
+      url: https://github.com/markmarkoh/datamaps
+    - title: Deck.GL
+      description: WebGL2 powered geospatial visualization layers.
+      url: https://github.com/visgl/deck.gl
+    - title: Eurostat-map
+      description: Data-driven maps.
+      url: https://github.com/eurostat/eurostat-map.js
+    - title: globe.gl
+      description: This library is a convenience wrapper around the three-globe plugin, using ThreeJS/WebGL for 3D rendering.
+      url: https://github.com/vasturiano/globe.gl
+    - title: Google Maps
+      description: JavaScript API for Google Maps.
+      url: https://developers.google.com/maps/documentation/javascript
+    - title: gridviz
+      description: A package for visualizing gridded data.
+      url: https://github.com/eurostat/gridviz
+    - title: HERE maps API
+      description: Build web applications with feature-rich and customizable HERE maps.
+      url: https://developer.here.com/develop/javascript-api
+    - title: iTowns
+      description: A Three.js-based framework written in JavaScript/WebGL for visualizing 3D geospatial data.
+      url: https://github.com/iTowns/itowns
+    - title: Leaflet
+      description: The leading open-source JavaScript library for mobile-friendly interactive maps.
+      url: https://github.com/Leaflet/Leaflet
+    - title: Leaflet-Geoman
+      description: Drawing, editing and snapping plugin for Leaflet.
+      url: https://github.com/geoman-io/leaflet-geoman
+    - title: Leaflet.markercluster
+      description: Marker clustering plugin for Leaflet.
+      url: https://github.com/Leaflet/Leaflet.markercluster
+    - title: Mapbox GL JS
+      description: JavaScript library that uses WebGL to render interactive maps from vector tiles.
+      url: https://github.com/mapbox/mapbox-gl-js
+    - title: maplibre
+      description: It originated as an open-source fork of mapbox-gl-js, before their switch to a non-OSS license in December 2020.
+      url: https://github.com/maplibre/maplibre-gl-js
+    - title: MapTalks.js
+      description: An open-source JavaScript library for integrated 2D/3D maps.
+      url: https://github.com/maptalks/maptalks.js
+    - title: OpenLayers
+      description: A high-performance, feature-packed library for creating interactive maps on the web.
+      url: https://github.com/openlayers/openlayers
+    - title: react-map-gl
+      description: React wrapper for MapLibre GL JS and Mapbox GL JS.
+      url: https://github.com/visgl/react-map-gl
+    - title: react-simple-maps
+      description: An SVG mapping component library for React, built on top of d3-geo.
+      url: https://github.com/zcreativelabs/react-simple-maps
+    - title: Tangram
+      description: WebGL map rendering engine for creative cartography.
+      url: https://github.com/tangrams/tangram
+    - title: Terra Draw
+      description: Library-agnostic drawing and editing for MapLibre, OpenLayers, Leaflet and more.
+      url: https://github.com/JamesLMilner/terra-draw
+    - title: TerriaJS
+      description: A library for building rich, web-based geospatial data explorers.
+      url: https://github.com/TerriaJS/terriajs
+  - title: Data Processing
+    description: "Libraries that help you analyse and process geospatial data:"
+    links:
+    - title: Arc.js
+      description: Calculate great circles routes as lines in GeoJSON or WKT format.
+      url: https://github.com/springmeyer/arc.js
+    - title: awesome-GeoJSON
+      description: Catalogue of GeoJSON tools.
+      url: https://github.com/tmcw/awesome-geojson
+    - title: DuckDB-Wasm
+      description: In-browser SQL engine with GeoParquet support and spatial queries.
+      url: https://github.com/duckdb/duckdb-wasm
+    - title: Earcut
+      description: Fast polygon triangulation for WebGL rendering.
+      url: https://github.com/mapbox/earcut
+    - title: Euclid.ts
+      description: 2D Euclidean geometry classes, utilities, and drawing tools.
+      url: https://github.com/mathigon/euclid.js
+    - title: flatbush
+      description: A really fast static spatial index for 2D points and rectangles in JavaScript.
+      url: https://github.com/mourner/flatbush
+    - title: FlatGeoBuf
+      description: A performant binary encoding for geographic data based on flatbuffers.
+      url: https://github.com/flatgeobuf/flatgeobuf
+    - title: flatten-js
+      description: For manipulating geometrical shapes, finding intersections, checking inclusion, calculating distance, transformations, and more.
+      url: https://github.com/alexbol99/flatten-js
+    - title: gdal3.js
+      description: Convert raster and vector geospatial data to various formats.
+      url: https://github.com/bugra9/gdal3.js
+    - title: geoblaze
+      description: A blazing fast JavaScript raster processing engine.
+      url: https://github.com/GeoTIFF/geoblaze
+    - title: geobuf
+      description: A compact binary encoding for geographic data.
+      url: https://github.com/mapbox/geobuf
+    - title: geojson-merge
+      description: Merge multiple GeoJSON files into one FeatureCollection.
+      url: https://github.com/mapbox/geojson-merge
+    - title: geojson-vt
+      description: A highly efficient JavaScript library for slicing GeoJSON data.
+      url: https://github.com/mapbox/geojson-vt
+    - title: geolib
+      description: Library to provide basic geospatial operations.
+      url: https://github.com/manuelbieh/geolib
+    - title: Geometric.js
+      description: A JavaScript library for doing geometry.
+      url: https://github.com/HarryStevens/geometric
+    - title: geopackage-js
+      description: The GeoPackage JavaScript library provides the ability to read GeoPackage files.
+      url: https://github.com/ngageoint/geopackage-js
+    - title: geoparquet
+      description: Encoding geospatial data in Apache Parquet.
+      url: https://github.com/opengeospatial/geoparquet
+    - title: GeoTiff.js
+      description: Parse TIFF files for visualization or analysis.
+      url: https://github.com/geotiffjs/geotiff.js
+    - title: geotoolbox
+      description: Provides several GIS operations for use with geojson properties.
+      url: https://github.com/neocarto/geotoolbox
+    - title: geoviz
+      description: A d3-compatible JavaScript library for designing thematic maps.
+      url: https://github.com/riatelab/geoviz
+    - title: JSTS
+      description: JavaScript Topology Suite.
+      url: https://github.com/bjornharrtell/jsts
+    - title: koop
+      description: A JavaScript toolkit for connecting incompatible spatial APIs.
+      url: https://github.com/koopjs/koop
+    - title: loaders.gl
+      description: Loaders for geospatial and 3D formats such as MVT, Shapefile, 3D Tiles, LAS/LAZ and COG.
+      url: https://github.com/visgl/loaders.gl
+    - title: math.gl
+      description: JavaScript math library focused on Geospatial and 3D use cases.
+      url: https://github.com/uber-web/math.gl
+    - title: PMTiles
+      description: Single-file tile archive format that can be read in the browser via HTTP range requests.
+      url: https://github.com/protomaps/PMTiles
+    - title: Polylabel
+      description: Finds the pole of inaccessibility of a polygon, for label placement.
+      url: https://github.com/mapbox/polylabel
+    - title: Proj4js
+      description: Transform coordinates from one coordinate system to another.
+      url: https://github.com/proj4js/proj4js
+    - title: rbush
+      description: A high-performance JavaScript library for 2D spatial indexing.
+      url: https://github.com/mourner/rbush
+    - title: spl.js
+      description: Makes it possible to use SpatiaLite functionality in JavaScript.
+      url: https://github.com/jvail/spl.js
+    - title: statsbreaks
+      description: Split a quantitative dataset into classes for thematic mapping.
+      url: https://github.com/riatelab/statsbreaks
+    - title: topoJSON
+      description: Convert GeoJSON to TopoJSON for use in D3 maps.
+      url: https://github.com/topojson/topojson
+    - title: Turf.js
+      description: A JavaScript library for spatial analysis.
+      url: https://github.com/Turfjs/turf
+  - title: LiDAR
+    description: "Tools for visualizing point clouds with web browsers:"
+    links:
+    - title: Potree
+      description: WebGL point cloud viewer for large datasets.
+      url: https://github.com/potree/potree
+    - title: Potree & Cesium.js
+      description: Rezt, Austria LIDAR viewer.
+      url: https://potree.org/potree/examples/cesium_retz.html
+    - title: Three.js
+      description: Point cloud data loader.
+      url: "https://threejs.org/examples/#webgl_loader_pcd"
+  - title: Remote Sensing
+    description: "Resources for frontend earth observation and remote sensing:"
+    links:
+    - title: EOSDIS Worldview
+      description: Interactive interface for browsing global, full-resolution satellite imagery.
+      url: https://github.com/nasa-gibs/worldview
+    - title: Google Earth Engine
+      description: Geospatial processing service.
+      url: https://developers.google.com/earth-engine/tutorials/tutorial_api_01
+    - title: Sentinel Hub custom scripts
+      description: A repository of custom scripts to be used with Sentinel Hub.
+      url: https://github.com/sentinel-hub/custom-scripts
+    - title: sentinelhub-js
+      description: Download and process satellite imagery using Sentinel Hub services.
+      url: https://github.com/sentinel-hub/sentinelhub-js/
+    - title: Spectral
+      description: Awesome Spectral Indices for the Google Earth Engine JavaScript API.
+      url: https://github.com/awesome-spectral-indices/awesome-spectral-indices
+    - title: STAC Browser
+      description: Web UI for browsing and searching STAC catalogs and APIs.
+      url: https://github.com/radiantearth/stac-browser
+- title: Data sources
+  description: "A collection of geospatial open data sources:"
+  subcategories:
+  - title: Downloads
+    description: "Data available for download:"
+    links:
+    - title: ArcGIS Hub
+      description: Over 380,000 open datasets.
+      url: https://hub.arcgis.com/
+    - title: Copernicus global DEM
+      description: Global elevation tiles.
+      url: "https://ec.europa.eu/eurostat/web/gisco/geodata/digital-elevation-model/copernicus#Elevation"
+    - title: Copernicus open access hub
+      description: Copernicus satellite imagery download.
+      url: https://www.copernicus.eu/en/access-data/conventional-data-access-hubs
+    - title: ETOPO1
+      description: 1 arc-minute global relief model of Earth's surface.
+      url: https://www.ngdc.noaa.gov/mgg
+    - title: "European population grids - GISCO"
+      description: Population figures in grid cells.
+      url: https://ec.europa.eu/eurostat/web/gisco/geodata/grids
+    - title: European Postcodes Point Data
+      description: Location of postal codes across Europe.
+      url: https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units/postal-codes
+    - title: Galileo
+      description: Geospatial data discovery and management platform.
+      url: https://galileo.gisdata.io/
+    - title: Geoboundaries
+      description: The world's largest open, free political boundaries database.
+      url: https://www.geoboundaries.org/
+    - title: Global Biodiversity Information Facility (GBIF)
+      description: Open access to biodiversity data.
+      url: https://www.gbif.org/
+    - title: Global Climate Monitor
+      description: Global open climate data.
+      url: https://kerdoc.cica.es/
+    - title: Global power plant database
+      description: Open source database of power plants.
+      url: https://datasets.wri.org/dataset/globalpowerplantdatabase
+    - title: Healthcare Services in Europe
+      description: Locations of healthcare services in Europe.
+      url: "https://ec.europa.eu/eurostat/web/gisco/geodata/basic-services#Healthcare"
+    - title: HydroSHEDS
+      description: Consistent hydrographic data for global applications.
+      url: https://www.hydrosheds.org/
+    - title: NASA Earth Data
+      description: Search, discover, visualize, refine, and access NASA Earth Observation data in your browser with Earthdata Search.
+      url: https://search.earthdata.nasa.gov/search
+    - title: Natural Earth
+      description: Free vector and raster map data.
+      url: https://www.naturalearthdata.com/
+    - title: Ookla internet speed data
+      description: Global network performance metrics.
+      url: https://github.com/teamookla/ookla-open-data
+    - title: OpenAerialMap
+      description: Open service for accessing licensed imagery.
+      url: https://openaerialmap.org/
+    - title: OpenMapTiles
+      description: Free OpenStreetMap Vector Tiles.
+      url: https://openmaptiles.org/
+    - title: OpenStreetMap
+      description: Free, world-wide geographic data set.
+      url: https://www.geofabrik.de/data/download.html
+    - title: Open Topography
+      description: High-resolution topography data and tools.
+      url: https://opentopography.org/
+    - title: Sentinel Hub custom scripts
+      description: Repository of custom scripts for Sentinel Hub.
+      url: https://github.com/sentinel-hub/custom-scripts
+    - title: USGS Earth Explorer
+      description: Query and order satellite images and more.
+      url: https://earthexplorer.usgs.gov/
+    - title: World Bank
+      description: Free access to global development data.
+      url: https://www.unccd.int/resources/knowledge-sharing-system/world-banks-open-data
+    - title: WorldPop
+      description: Open access spatial demographic datasets.
+      url: https://www.worldpop.org/
+  - title: Web APIs
+    description: "Restful APIs for consuming geospatial data on the fly:"
+    links:
+    - title: Address API
+      description: Pan-European address data with geocoding and reverse-geocoding.
+      url: https://gisco-services.ec.europa.eu/addressapi/docs/
+    - title: API Geo
+      description: Official French geographical data API.
+      url: https://geo.api.gouv.fr/
+    - title: ArcGIS location services
+      description: Basemaps, Geocoding, Places, routing, and GeoEnrichment.
+      url: https://developers.arcgis.com/rest/location-based-services/
+    - title: bng2latlong
+      description: Converts British National Grid to latitude and longitude.
+      url: https://www.getthedata.com/bng2latlong
+    - title: breezometer
+      description: Air Quality, Weather, Pollen, and Environmental data.
+      url: https://docs.breezometer.com/api-documentation/introduction/
+    - title: Country State City API
+      description: Database of city, state, and country data.
+      url: https://countrystatecity.in/
+    - title: Geoapify
+      description: Geospatial services such as maps, geocoding, and routing.
+      url: https://apidocs.geoapify.com/
+    - title: Geocode.xyz
+      description: Reverse geocoding, forward geocoding, and geoparsing API.
+      url: https://geocode.xyz/
+    - title: geonames
+      description: Supports placename lookup and reverse geocoding.
+      url: http://www.geonames.org/export/web-services.html
+    - title: GISCO data distribution API
+      description: European Commission data source for administrative regions and boundaries.
+      url: https://gisco-services.ec.europa.eu/distribution/v2/
+    - title: GraphHopper Route Optimization API
+      description: Solves various vehicle routing problems.
+      url: https://www.graphhopper.com/route-optimization/
+    - title: movebank-api
+      description: Platform for animal tracking data.
+      url: https://github.com/movebank/movebank-api-doc
+    - title: OpenAQ
+      description: Largest open-source air quality data platform.
+      url: https://openaq.org/
+    - title: OpenCage
+      description: Forward and reverse geocoding API using open data.
+      url: https://opencagedata.com/api
+    - title: Open Charge Map API
+      description: Public registry of electric vehicle charging locations.
+      url: https://openchargemap.org
+    - title: OpenFreeMap
+      description: Free, self-hostable OpenStreetMap vector tiles with no API key.
+      url: https://github.com/hyperknot/openfreemap
+    - title: Open-Meteo
+      description: Global weather forecast API.
+      url: https://open-meteo.com/
+    - title: Open Notify
+      description: ISS location and number of people in space.
+      url: http://open-notify.org/Open-Notify-API/
+    - title: Open Postcode Geo API
+      description: British postcodes with geospatial data.
+      url: https://www.getthedata.com/open-postcode-geo-api
+    - title: openrouteservice
+      description: Directions, isochrones, and geocoding services.
+      url: "https://openrouteservice.org/dev/#/api-docs"
+    - title: OpenSky API
+      description: Retrieve live airspace information.
+      url: https://github.com/openskynetwork/opensky-api
+    - title: OpenStreetMap
+      description: Retrieve OpenStreetMap data via Overpass API.
+      url: https://wiki.openstreetmap.org/wiki/Overpass_API
+    - title: opentopodata API
+      description: Open Topography Data API.
+      url: https://www.opentopodata.org/
+    - title: Overpass API
+      description: Retrieve OpenStreetMap data.
+      url: https://wiki.openstreetmap.org/wiki/Overpass_API
+    - title: PostalCodes
+      description: Global postal code search, country exports, and address validation data.
+      url: https://postalcodes.info/api
+    - title: RainViewer
+      description: Free weather radar and satellite data API.
+      url: https://www.rainviewer.com/api.html
+    - title: REST countries
+      description: Get country information via a RESTful API.
+      url: https://restcountries.com/
+    - title: Sunrise and sunset
+      description: Provides sunset and sunrise times for locations.
+      url: https://sunrise-sunset.org
+    - title: TomTom
+      description: Geocoding, routing, traffic, and more.
+      url: https://developer.tomtom.com/api-explorer-index/documentation/product-information/introduction
+    - title: USGS earthquake data
+      description: Search earthquake data by various parameters.
+      url: https://earthquake.usgs.gov/fdsnws/event/1/
+    - title: what3words
+      description: Converts 3-word addresses to coordinates.
+      url: https://developer.what3words.com/public-api
+    - title: ZipCheckup API
+      description: "Free REST API for US ZIP-level environmental safety data: water quality, air quality, PFAS, radon, lead, flood risk."
+      url: https://github.com/artakulov/us-water-quality-data
+  - title: Collections
+    description: "Compilations and repositories of open geospatial datasets:"
+    links:
+    - title: Awesome MapLibre
+      description: Curated list of MapLibre resources.
+      url: https://github.com/maplibre/awesome-maplibre
+    - title: awesome-public-datasets
+      description: An awesome repository full of open datasets from an abundance of different categories.
+      url: https://github.com/awesomedata/awesome-public-datasets
+    - title: David Rumsey map collection
+      description: Historical map archives.
+      url: https://www.davidrumsey.com/
+    - title: Free GIS data
+      description: Links to over 500 sites providing freely available geographic datasets.
+      url: https://freegisdata.rtwilson.com/
+    - title: Public APIs
+      description: A collective list of free APIs for use in software and web development.
+      url: https://github.com/public-apis-dev/public-apis
+    - title: WRI
+      description: World Resources Institute.
+      url: https://datasets.wri.org/
+- title: Notebooks
+  description: "Some JavaScript notebooks to help you code:"
+  subcategories:
+  - title: Beginner
+    links:
+    - title: Hello, Bertin.js
+      description: Nicolas Lambert.
+      url: https://observablehq.com/@neocartocnrs/hello-bertin-js
+    - title: Hello, eurostat-map.js
+      description: Joe Davies.
+      url: https://observablehq.com/@joewdavies/eurostat-map-js
+    - title: Hello, gridviz
+      description: Nicolas Lambert.
+      url: https://observablehq.com/@neocartocnrs/hello-gridviz
+    - title: Hello, Leaflet
+      description: ObservableHQ.
+      url: https://observablehq.com/@observablehq/hello-leaflet
+    - title: Hello, Mapbox GL
+      description: Mike Bostock.
+      url: https://observablehq.com/@observablehq/hello-mapbox-gl
+  - title: Intermediate
+    links:
+    - title: Bivariate Choropleth with Continuous Color Scales
+      description: Stephanie Tuerk.
+      url: https://observablehq.com/@stephanietuerk/bivariate-choropleth-with-continuous-color-scales
+    - title: Choropleth
+      description: D3.
+      url: https://observablehq.com/@d3/choropleth
+    - title: "#GISCHAT Twitter Users with MapBoxGL - Globe Projection"
+      description: Chris Marx.
+      url: https://observablehq.com/@chriszrc/gischat-twitter-users-with-mapboxgl-globe-projection
+    - title: Hexgrid maps with d3-hexgrid
+      description: Larsvers.
+      url: https://observablehq.com/@larsvers/hexgrid-maps-with-d3-hexgrid
+    - title: How to make a nice scalebar
+      description: Julien Gaffuri.
+      url: https://observablehq.com/@jgaffuri/nice-scale-bar
+    - title: Visualizing Eurostat grid data using Three.js & D3
+      description: Joe Davies.
+      url: https://observablehq.com/@joewdavies/visualizing-eurostat-grid-data-using-three-js-d3
+    - title: World Tour
+      description: D3.
+      url: https://observablehq.com/@d3/world-tour
+  - title: Advanced
+    links:
+    - title: Animating voting maps with regl
+      description: Benjamin Schmidt.
+      url: https://observablehq.com/@bmschmidt/animating-voting-maps-with-regl
+    - title: Bars and pubs in Paris
+      description: Nicolas Lambert.
+      url: https://observablehq.com/@neocartocnrs/bars-pubs-in-paris
+    - title: Brussels Street Gender Inequality
+      description: Karim Douieb.
+      url: https://observablehq.com/@karimdouieb/brussels-streets-gender-inequality
+    - title: Dorling cartogram of the Spanish Presidential election
+      description: Adrián Blanco.
+      url: https://observablehq.com/@adrianblanco/dorling-cartogram-of-the-spanish-presidential-election
+    - title: Election maps as dorling striped circles
+      description: Julien Gaffuri.
+      url: https://observablehq.com/@jgaffuri/election-map-dorling-striped-circles
+    - title: GeoArrow and GeoParquet in deck.gl
+      description: Kyle Barron.
+      url: https://observablehq.com/@kylebarron/geoarrow-and-geoparquet-in-deck-gl
+    - title: GeoParquet on the web
+      description: Kyle Barron.
+      url: https://observablehq.com/@kylebarron/geoparquet-on-the-web
+    - title: Interactive Regl wind demo
+      description: Daniel Kao.
+      url: https://observablehq.com/@dkaoster/interactive-regl-wind-demo
+    - title: Try to impeach this? Challenge accepted!
+      description: Karim Douieb.
+      url: https://observablehq.com/@karimdouieb/try-to-impeach-this-challenge-accepted
+    - title: Visualizing earthquakes with Three.js
+      description: Joe Davies.
+      url: https://observablehq.com/@joewdavies/visualizing-earthquakes-with-three-js
+- title: ":world_map: Web maps"
+  description: "A compilation of interesting web maps:"
+  links:
+  - title: biblical-atlas
+    description: A map and a timeline of the Bible that move with a single date, from Adam to John on Patmos, with every fact linked to its source. Open-source static site built with MapLibre GL, in Spanish.
+    url: https://biblical-atlas.geiser.cloud/
+  - title: Castlemap
+    description: The world's 7,044 great castles, fortresses and palaces on one night map, built from Wikidata.
+    url: https://thecastlemap.com/
+  - title: China Culture Literati Journeys
+    description: Interactive historical GIS and spatio-temporal storytelling map tracing the lifetime journeys and exile routes of classical Chinese thinkers.
+    url: https://history.walkingchina.com/
+  - title: chronotrains
+    description: Where can you go by train in 8h?
+    url: https://www.chronotrains.com
+  - title: ClimateArchive
+    description: An interactive visualisation of climate model data across time and space.
+    url: https://climatearchive.org/
+  - title: Detourmap
+    description: Waterfalls, caves, volcanoes and lonely coasts, plus the ruins, tombs, ghost towns and shipwrecks people left behind, on one world map, built from Wikidata.
+    url: https://detourmap.com/
+  - title: earth
+    description: Animated global map of wind, ocean currents, waves and air chemistry from forecast data.
+    url: https://earth.nullschool.net/
+  - title: Election Simulator
+    description: Interactive maps that simulate election nights across nine countries, with adjustable county-level vote shares and turnout in U.S. races.
+    url: https://electionenjoyer.com/
+  - title: Europe Beach Map
+    description: Every notable European beach on one map, with sea temperature, sand and best season for each.
+    url: https://europebeachmap.com/
+  - title: FilmMap
+    description: "Where films and television were actually shot: 15,272 filming locations across 161 countries, each one traced to a Wikidata statement."
+    url: https://thefilmmap.com/
+  - title: Forest Fires Map
+    description: Interactive web map of forest fires.
+    url: https://forest-fires-map.vercel.app/
+  - title: Global Fishing Watch Map
+    description: Open map of global vessel activity and fishing effort derived from AIS data.
+    url: https://globalfishingwatch.org/map
+  - title: Global Forest Watch
+    description: Near-real-time map of global tree cover loss, fires and land-use data.
+    url: https://www.globalforestwatch.org/map/
+  - title: Map of every building in the United States
+    description: New York Times.
+    url: https://www.nytimes.com/interactive/2018/10/12/us/map-of-every-building-in-the-united-states.html
+  - title: Map of notable people
+    description: Topi Tjukanov.
+    url: https://tjukanovt.github.io/notable-people
+  - title: Map of the Roman transport network
+    description: The Stanford Geospatial Network Model of the Roman World.
+    url: https://orbis.stanford.edu/
+  - title: Old Maps Online
+    description: Browse historical places and search for old maps with timeline.
+    url: https://www.oldmapsonline.org/
+  - title: OpenHistoricalMap
+    description: Collaborative time-slider map of the world's historical features, built on the OpenStreetMap stack.
+    url: https://www.openhistoricalmap.org/
+  - title: OpenRailwayMap
+    description: Worldwide railway infrastructure from OpenStreetMap, including tracks, signals and speeds.
+    url: https://openrailwaymap.org/
+  - title: Our World in Data population explorer
+    description: Interactive maps and charts of global population and demography.
+    url: https://ourworldindata.org/explorers/population-and-demography
+  - title: Planetary Atlas
+    description: Zoomable maps of 14 worlds built from open NASA, USGS, ESA and JAXA imagery, with the IAU nomenclature and 69 surface mission landing sites.
+    url: https://planetatlas.org
+  - title: Radio Garden
+    description: 3D Globe Radio Tuner.
+    url: https://radio.garden/
+  - title: ShadeMap
+    description: Every mountain, building and tree shadow in the world simulated for any date and time.
+    url: https://shademap.app/
+  - title: Statistical Atlas
+    description: A leaflet-powered atlas showcasing Eurostat's statistics.
+    url: https://ec.europa.eu/statistical-atlas/viewer
+  - title: Submarine cable map
+    description: TeleGeography.
+    url: https://www.submarinecablemap.com/
+  - title: The Shapes of Rivers
+    description: 1,294 rivers over 200 km normalised to the same source and length and rotated north, with filtering by region, by Dominic Roy?.
+    url: https://dominicroye.github.io/shapes-of-rivers/
+  - title: VivaMap
+    description: "Where to live in Switzerland: all 2,134 communes plus an H3 hex grid down to 0.1 km², scored across nine dimensions (noise, air, sunlight, transit, schools, healthcare, restaurants, nature, taxes) from open government data and OpenStreetMap. Built with MapLibre GL, deck.gl and PMTiles, trilingual FR/DE/EN."
+    url: https://vivamap.ch/
+  - title: WebGL Wind
+    description: A WebGL-powered visualization of wind power. Capable of rendering up to 1 million wind particles at 60fps.
+    url: https://github.com/mapbox/webgl-wind
+- title: Web apps
+  description: "Plug-and-play geospatial web apps:"
+  links:
+  - title: bboxFinder
+    description: Helper page for finding bbox values from a map.
+    url: http://bboxfinder.com/
+  - title: city roads
+    description: Render every single road in any city at once.
+    url: https://anvaka.github.io/city-roads/
+  - title: Datawrapper
+    description: Create charts, maps, and tables.
+    url: https://github.com/datawrapper/datawrapper
+  - title: Fantasy Map Generator
+    description: Free web application for creating and editing fantasy maps.
+    url: https://github.com/Azgaar/Fantasy-Map-Generator
+  - title: geojson.io
+    description: A quick, simple tool for creating, viewing, and sharing spatial data.
+    url: https://geojson.io/
+  - title: GeoJSONLint
+    description: Use this site to validate and view your GeoJSON.
+    url: https://geojsonlint.com/
+  - title: GeoLibre
+    description: A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data across desktop and web environments, with a responsive layout for mobile screens.
+    url: https://github.com/opengeos/GeoLibre
+  - title: geotiff.io
+    description: Provides quick access to easy-to-use raster processing.
+    url: http://app.geotiff.io/
+  - title: gpx studio
+    description: Online tool for GPX editing.
+    url: https://github.com/gpxstudio/gpx.studio
+  - title: iD
+    description: The OpenStreetMap web map editor.
+    url: https://github.com/openstreetmap/iD
+  - title: IMAGE
+    description: Tool for generating thematic maps.
+    url: https://gisco-services.ec.europa.eu/image/
+  - title: Kepler
+    description: A powerful open-source geospatial analysis tool for large-scale datasets.
+    url: https://kepler.gl/demo
+  - title: magrit
+    description: An online application for thematic mapping.
+    url: https://magrit.cnrs.fr/
+  - title: MapOnShirt
+    description: Create colorful designs from maps and turn them into products.
+    url: https://maponshirt.com
+  - title: mapshaper
+    description: Online editor for map data.
+    url: https://mapshaper.org/
+  - title: Maputnik
+    description: Free and open visual editor for Mapbox GL styles.
+    url: https://github.com/maputnik/editor
+  - title: Peak Map
+    description: Visualizes elevation of any area on the map with filled area charts.
+    url: https://github.com/anvaka/peak-map
+  - title: Pharos AI
+    description: Open-source real-time intelligence dashboard for geopolitical conflict tracking with interactive DeckGL/MapLibre geospatial visualization. ([Source Code](https://github.com/Juliusolsson05/pharos-ai))
+    url: https://conflicts.app
+  - title: Pumperly
+    description: Open-source fuel price comparison and EV charging route planner using MapLibre GL JS, PostGIS, Valhalla routing, and Photon geocoding.
+    url: https://github.com/GeiserX/pumperly
+  - title: Shapefile Viewer & GeoJSON Converter
+    description: Open a zipped shapefile on a map and convert it to RFC 7946 GeoJSON without uploading anything.
+    url: https://9revolution9.com/tools/geo/shp-geojson
+  - title: TopoExport
+    description: Export 2D contour lines and 3D topography using open-source datasets.
+    url: https://topoexport.com
+  - title: uMap
+    description: Create maps with OpenStreetMap layers and embed them in your site.
+    url: https://github.com/umap-project/umap
+- title: Colour advice
+  description: "Colour usage is very important in data visualisation and cartography. Here are some tools to help you choose the best colours for your maps:"
+  links:
+  - title: CartoColor
+    description: A set of custom color palettes built on top of standards for color use on maps.
+    url: https://github.com/CartoDB/CartoColor
+  - title: Chroma.js Color Palette Helper
+    description: Chroma.js-powered tool for mastering multi-hued, multi-stop color scales.
+    url: "https://gka.github.io/palettes/#/9"
+  - title: ColorBrewer
+    description: Colour advice for maps, based on Dr. Cynthia Brewer's research.
+    url: https://colorbrewer2.org/
+  - title: Dicopal.js
+    description: Discrete color palettes for JavaScript.
+    url: https://github.com/riatelab/dicopal.js
+  - title: Textures.js
+    description: JavaScript library for creating SVG patterns, designed for data visualization.
+    url: https://github.com/riccardoscalco/textures
+  - title: viz-palette
+    description: Tool optimized for tweaking, copying, and pasting colors in and out of JavaScript.
+    url: https://www.susielu.com/data-viz/viz-palette
+- title: Icons
+  description: "Icons to add to your GIS websites:"
+  links:
+  - title: font-GIS
+    description: A very very cool icon font set for use with GIS and spatial analysis tools.
+    url: https://github.com/Viglino/font-gis
+  - title: Geoapify map marker playground
+    description: The Marker Icon API lets you create beautiful icons and use them as Map Markers.
+    url: https://apidocs.geoapify.com/playground/icon/
+  - title: Map Icons Collection
+    description: A set of more than 1000 free and customizable icons to use as placemarks for your POI (Point of Interests) locations on your maps.
+    url: https://mapicons.mapsmarker.com/
+  - title: Material Symbols
+    description: Over 2,990 glyphs in a single font file with a wide range of design variants.
+    url: https://fonts.google.com/icons?icon.query=map
+- title: Videos
+  description: "Videos of web mapping presentations and tutorials:"
+  links:
+  - title: 10 Maps, and the Tech and Stories Behind Them
+    description: Maarten Lambrechts.
+    url: https://www.youtube.com/watch?v=PpWAKVjPlgU
+  - title: "Intermediate Three.js Tutorial - Create a Globe with Custom Shaders"
+    description: Chris Courses.
+    url: https://www.youtube.com/watch?v=vM8M4QloVL0&t=4418s
+  - title: "Mapping Geolocation with Leaflet.js - Working with Data and APIs in JavaScript"
+    description: The Coding Train.
+    url: https://www.youtube.com/watch?v=nZaZ2dB6pow
+  - title: "Statistical Cartography - Design principles for statistical map design"
+    description: Julien Gaffuri.
+    url: https://www.youtube.com/watch?v=e803ElX5Q_c
+- title: Further reading
+  links:
+  - title: A Workbook for Interactive Cartography and Visualization on the Open Web
+    description: Robert Roth, Carl Sack, Gareth Baldrica-Franklin, Yuying Chen, Rich Donohue, Lily Houtman, Tim Prestby, Robin Tolochko, Nick Underwood.
+    url: https://github.com/uwcartlab/webmapping
+  - title: Color use guidelines for mapping and visualization
+    description: Cynthia A. Brewer.
+    url: "https://colorbrewer2.org/learnmore/schemes_full.html#qualitative"
+  - title: Fundamentals of Data Visualization
+    description: Claus O. Wilke.
+    url: https://clauswilke.com/dataviz/
+  - title: Geospatial Network Visualization
+    description: A collection of visualization techniques for geospatial network data.
+    url: https://geonetworks.github.io/
+  - title: "Thematic Mapping: 101 Inspiring Ways to Visualise Empirical Data"
+    description: Kenneth Field.
+    url: https://www.esri.com/en-us/esri-press/browse/thematic-mapping

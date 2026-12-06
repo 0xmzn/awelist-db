@@ -1,0 +1,130 @@
+- title: Apps
+  subcategories:
+  - title: Readers
+    links:
+    - title: Web App
+      description: A progressive web application to scan QR codes.
+      url: https://github.com/gokulkrishh/qrcodescan.in
+  - title: File Transfer
+    links:
+    - title: qrcp
+      description: Transfer files over Wi-Fi from your computer to a mobile device by scanning a QR code without leaving the terminal.
+      url: https://github.com/claudiodangelis/qrcp
+    - title: qr-filetransfer
+      description: Transfer files over Wi-Fi between your computer and your smartphone from the terminal.
+      url: https://github.com/sdushantha/qr-filetransfer
+- title: CLI
+  links:
+  - title: qrencode
+    description: Command line tool to generate QR codes.
+    url: https://fukuchi.org/works/qrencode
+  - title: qrap
+    description: Generate a QR code payload for Wi-Fi access point credentials.
+    url: https://github.com/make-github-pseudonymous-again/qrap
+  - title: spqr
+    description: Generate a QR code payload for initiating a SEPA transfer.
+    url: https://github.com/make-github-pseudonymous-again/spqr
+  - title: qrscan
+    description: Scan a QR code in the terminal using the system camera or a given image.
+    url: https://github.com/sayanarijit/qrscan
+  - title: qrcode.show
+    description: Generate QR codes using curl.
+    url: https://qrcode.show
+- title: Libraries
+  description: In this section `R` means the library allows to read QR codes and `W` means that the library allows to generate QR codes.
+  subcategories:
+  - title: C
+    links:
+    - title: libqrencode `W`
+      description: A fast and compact library for encoding data in a QR code symbol.
+      url: https://github.com/fukuchi/libqrencode
+  - title: C, C++, JavaScript, Python, Java, Rust
+    links:
+    - title: QR-Code-generator `W`
+      description: High-quality QR code generator library in Java, TypeScript/JavaScript, Python, C++, C, Rust.
+      url: https://github.com/nayuki/QR-Code-generator
+  - title: Java
+    links:
+    - title: Qart `W`
+      description: An app to merge a picture and a QR code.
+      url: https://github.com/scola/Qart
+  - title: JavaScript
+    links:
+    - title: instascan `R`
+      description: HTML5 QR code scanner using your webcam.
+      url: https://github.com/schmich/instascan
+    - title: qrious `W`
+      description: Pure JavaScript library for QR code generation using canvas.
+      url: https://github.com/neocotic/qrious
+  - title: TypeScript
+    links:
+    - title: jsQR `R`
+      description: A pure JavaScript QR code reading library.
+      url: https://github.com/cozmo/jsQR
+  - title: React
+    links:
+    - title: qrcode.react `W`
+      description: A `<QRCode/>` component for use with React.
+      url: https://github.com/zpao/qrcode.react
+  - title: React Native
+    links:
+    - title: react-native-qrcode-scanner `R`
+      description: A QR code scanner component for React Native.
+      url: https://github.com/moaazsidat/react-native-qrcode-scanner
+  - title: Vue
+    links:
+    - title: vue-qrcode-reader `R`
+      description: A set of Vue.js components for detecting and decoding QR codes.
+      url: https://github.com/gruhn/vue-qrcode-reader
+  - title: Python
+    links:
+    - title: sylnsfar/qrcode `W`
+      description: Artistic QR code in Python (can produce GIFs).
+      url: https://github.com/sylnsfar/qrcode
+  - title: Ruby
+    links:
+    - title: rqrcode `W`
+      description: A neat Ruby QR code generator exporting to `svg`, `png` and `ansi` with configurable size, color and other attributes.
+      url: https://github.com/whomwah/rqrcode
+  - title: Objective-C
+    links:
+    - title: SGQRCode `R`
+      description: Easy to use QR code scan library for iOS.
+      url: https://github.com/kingsic/SGQRCode
+  - title: Swift
+    links:
+    - title: EFQRCode `W`
+      description: A better way to operate QR code in Swift, support iOS, macOS, watchOS and tvOS.
+      url: https://github.com/EFPrefix/EFQRCode
+  - title: "C\\#"
+    links:
+    - title: QRCoder `W`
+      description: "A pure C# Open Source QR code implementation."
+      url: https://github.com/codebude/QRCoder
+  - title: Android
+    links:
+    - title: BGAQRCode-Android `RW`
+      description: QR code reader and generator written in C.
+      url: https://github.com/bingoogolapple/BGAQRCode-Android
+    - title: AwesomeQRCode (Kotlin) `W`
+      description: An awesome QR code generator for Android (can produce GIFs).
+      url: https://github.com/SumiMakito/AwesomeQRCode
+  - title: PHP
+    links:
+    - title: php-qrcode-detector-decoder `R`
+      description: PHP library to detect and decode QR codes.
+      url: https://github.com/khanamiryan/php-qrcode-detector-decoder
+    - title: simple-qrcode `W`
+      description: An easy-to-use PHP QR code generator.
+      url: https://github.com/SimpleSoftwareIO/simple-qrcode
+    - title: endroid/qr-code `W`
+      description: QR code generator.
+      url: https://github.com/endroid/qr-code
+    - title: BaconQRCode `W`
+      description: QR code generator for PHP.
+      url: https://github.com/Bacon/BaconQRCode
+- title: Resources
+  links:
+  - title: zxing
+    description: QR code payload format catalog.
+    url: https://github.com/zxing/zxing/wiki/Barcode-Contents

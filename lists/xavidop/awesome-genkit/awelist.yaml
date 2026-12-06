@@ -1,0 +1,458 @@
+- title: Plugins
+  subcategories:
+  - title: "JavaScript - Official"
+    links:
+    - title: "`@genkit-ai/vertexai`"
+      description: "The Vertex AI plugin provides interfaces to several AI services: Google generative AI models, A subset of evaluation metrics through the Vertex AI Rapid Evaluation API, Vector Search."
+      url: https://genkit.dev/docs/plugins/vertex-ai/
+    - title: "`@genkit-ai/googleai`"
+      description: The Google Generative AI plugin provides interfaces to Google's Gemini models through the Gemini API.
+      url: https://genkit.dev/docs/plugins/google-genai/
+    - title: "`genkitx-ollama`"
+      description: The Ollama plugin provides interfaces to any of the local LLMs supported by Ollama.
+      url: https://genkit.dev/docs/plugins/ollama/
+    - title: "`@genkit-ai/compat-oai`"
+      description: Plugin for Compatible OpenAI APIs.
+      url: https://genkit.dev/docs/plugins/compat-oai/
+    - title: "`@genkit-ai/compat-oai/xai`"
+      description: Plugin for XAI APIs.
+      url: https://genkit.dev/docs/plugins/xai/
+    - title: "`@genkit-ai/compat-oai/openai`"
+      description: Plugin for OpenAI APIs.
+      url: https://genkit.dev/docs/plugins/openai/
+    - title: "`@genkit-ai/dev-local-vectorstore`"
+      description: Plugin for Local Vector Store for development purposes.
+      url: https://genkit.dev/docs/rag/
+    - title: "`@genkit-ai/firebase`"
+      description: "Firebase plugin provides several integrations with Firebase services: Indexers and retrievers using Cloud Firestore vector store, Trace storage using Cloud Firestore, Flow deployment using Cloud Functions, Authorization policies for Firebase Authentication users."
+      url: https://genkit.dev/docs/plugins/firebase/
+    - title: "`@genkit-ai/express`"
+      description: Express plugin provides an Express middleware for Genkit.
+      url: https://genkit.dev/docs/plugins/express/
+    - title: "`@genkit-ai/mcp`"
+      description: MCP plugin provides an interface to the MCP (Model Context Procol).
+      url: https://genkit.dev/docs/plugins/mcp/
+  - title: "JavaScript - Community"
+    links:
+    - title: "`genkitx-github`"
+      description: Plugin for GitHub Models APIs.
+      url: https://github.com/xavidop/genkitx-github
+    - title: "`genkitx-anthropic`"
+      description: Plugin for Anthropic AI APIs.
+      url: https://github.com/BloomLabsInc/genkit-plugins/tree/main/plugins/anthropic
+    - title: "`genkitx-cohere`"
+      description: Plugin for Cohere APIs.
+      url: https://github.com/BloomLabsInc/genkit-plugins/tree/main/plugins/cohere
+    - title: "`genkitx-groq`"
+      description: Plugin for Groq APIs.
+      url: https://github.com/BloomLabsInc/genkit-plugins/tree/main/plugins/groq
+    - title: "`genkitx-mistral`"
+      description: Plugin for Mistral AI APIs.
+      url: https://github.com/BloomLabsInc/genkit-plugins/tree/main/plugins/mistral
+    - title: "`genkitx-azure-openai`"
+      description: Plugin for Azure OpenAI APIs.
+      url: https://github.com/BloomLabsInc/genkit-plugins/tree/main/plugins/azure-openai
+    - title: "`genkitx-aws-bedrock`"
+      description: Plugin for AWS Bedrock APIs.
+      url: https://github.com/xavidop/genkitx-aws-bedrock
+    - title: "`genkitx-deepseek`"
+      description: Plugin for Deepseek Cloud APIs.
+      url: https://github.com/oddbit/genkitx-deepseek
+    - title: "`genkitx-huggingface`"
+      description: Plugin for Hugging Face Inference APIs.
+      url: https://github.com/aciescrest/genkit-huggingface
+    - title: "`genkitx-convex`"
+      description: Plugin for Convex Vector Stores.
+      url: https://github.com/BloomLabsInc/genkit-plugins/tree/main/plugins/convex
+    - title: "`genkitx-hnsw`"
+      description: Plugin for HNSW Vector Stores.
+      url: https://github.com/BloomLabsInc/genkit-plugins/tree/main/plugins/hnsw
+    - title: "`genkitx-qdrant`"
+      description: Plugin for Qdrant Vector Stores.
+      url: https://github.com/qdrant/qdrant-genkit
+    - title: "`genkitx-astra-db`"
+      description: Plugin for AstraDB Vector Stores.
+      url: https://genkit.dev/docs/plugins/astra-db/
+    - title: "`genkitx-pgvector`"
+      description: Plugin for PostgeSQL (PGVector) Vector Stores.
+      url: https://genkit.dev/docs/plugins/pgvector/
+    - title: "`genkitx-redis`"
+      description: Plugin for Redis Vector Stores.
+      url: https://github.com/retzd-tech/genkitx-redis
+    - title: "`genkitx-voiceflow`"
+      description: Plugin for Voiceflow KB.
+      url: https://github.com/xavidop/genkitx-voiceflow
+    - title: "`genkitx-lancedb`"
+      description: Plugin for LanceDB Vector Stores.
+      url: https://genkit.dev/docs/plugins/lancedb/
+    - title: "`genkitx-pinecone`"
+      description: Plugin for Pinecone Vector Stores.
+      url: https://genkit.dev/docs/plugins/pinecone/
+    - title: "`genkitx-chromadb`"
+      description: Plugin for Chroma Vector Stores.
+      url: https://genkit.dev/docs/plugins/chroma/
+    - title: "`genkitx-neo4j`"
+      description: Plugin for Neo4j Vector Stores.
+      url: https://genkit.dev/docs/plugins/neo4j/
+    - title: "`genkitx-cloud-sql-pg`"
+      description: Plugin for Cloud SQL for PostgreSQL Vector Stores.
+      url: https://genkit.dev/docs/plugins/cloud-sql-pg/
+    - title: "`genkitx-weaviate`"
+      description: Plugin for Weaviate Vector Stores.
+      url: https://github.com/xavidop/genkitx-weaviate
+    - title: "`genkitx-mongodb`"
+      description: Plugin for MongoDB Vector Stores.
+      url: https://github.com/mongodb-partners/genkitx-mongodb/tree/main/plugin
+    - title: "`genkitx-promptfoo`"
+      description: Plugin for Promptfoo Evaluations.
+      url: https://github.com/yukinagae/genkitx-promptfoo
+    - title: "`genkitx-graph`"
+      description: Plugin for building Graph workflows.
+      url: https://github.com/TheFireCo/genkit-plugins/tree/main/plugins/graph
+    - title: "`@invertase/genkit-plugin-redis`"
+      description: A Redis Plugin for Genkit that adds Redis for efficient state storage, trace storage, caching, and rate limiting.
+      url: https://github.com/invertase/genkit-plugin-redis
+    - title: "`genkitx-rxjs`"
+      description: A simple RxJS helper/adapter for Genkit.
+      url: https://github.com/pavelgj/genkitx-rxjs
+    - title: "`@agentic/genkit`"
+      description: Agentic Tools adapter for the Genkit SDK.
+      url: https://docs.agentic.so/marketplace/ts-sdks/genkit
+    - title: "`@auth0/ai-genkit`"
+      description: Official Auth0 plugin for Genkit that provides authentication and authorization capabilities.
+      url: https://genkit.dev/docs/plugins/auth0/
+    - title: "`genkitx-langfuse`"
+      description: Plugin to integrate with Langfuse for telemetry and prompt management.
+      url: https://github.com/marcelfolaron/genkitx-langfuse
+    - title: "`genkitx-posthog`"
+      description: Plugin to integrate with PostHog for telemetry and analytics.
+      url: https://github.com/orchlab/genkitx-posthog
+    - title: "`ejentum-genkit`"
+      description: Plugin that registers four agent-callable tools (reasoning, code, anti-deception, memory) the model calls before generating. Each call returns a structured cognitive scaffold from the Ejentum Reasoning Harness.
+      url: https://github.com/ejentum/ejentum-genkit
+    - title: "`@traceai/genkit`"
+      description: Span processor that sends Genkit's OpenTelemetry spans for flows, models and tools to Future AGI for tracing.
+      url: https://docs.futureagi.com/docs/integrations/traceai/genkit
+  - title: "Python - Official"
+    links:
+    - title: "`google-genai`"
+      description: The Google Generative AI plugin provides interfaces to Google's Gemini models through the Gemini API & Vertex AI models.
+      url: https://genkit.dev/python/docs/reference/plugins/google-genai/
+    - title: "`ollama`"
+      description: The Ollama plugin provides interfaces to any of the local LLMs supported by Ollama.
+      url: https://genkit.dev/python/docs/reference/plugins/ollama/
+    - title: "`firestore`"
+      description: The Firestore plugin provides interfaces to the Firestore vector store.
+      url: https://genkit.dev/python/docs/reference/plugins/firestore/
+    - title: "`dev_local_vectorstore`"
+      description: Plugin for Local Vector Store for development purposes.
+      url: https://genkit.dev/python/docs/reference/plugins/dev-local-vectorstore/
+    - title: "`server flask`"
+      description: Flask plugin for building web applications with Genkit.
+      url: https://genkit.dev/python/docs/flask/
+  - title: "Golang - Official"
+    links:
+    - title: "`googlegenai`"
+      description: The Google Generative AI plugin provides interfaces to Google's Gemini models through the Gemini API & Vertex AI Models.
+      url: https://genkit.dev/go/docs/plugins/google-genai/
+    - title: "`ollama`"
+      description: The Ollama plugin provides interfaces to any of the local LLMs supported by Ollama.
+      url: https://genkit.dev/go/docs/plugins/ollama/
+    - title: "`compat_oai,compat_oai/openai,compat_oai/anthropic`"
+      description: Plugin for Compatible OpenAI APIs (OpenAI, Anthropic providers).
+      url: https://genkit.dev/go/docs/plugins/openai/
+    - title: "`pinecone`"
+      description: Plugin for Pinecone Vector Stores.
+      url: https://genkit.dev/go/docs/plugins/pinecone/
+    - title: "`alloydb`"
+      description: Plugin for AlloyDB Vector Stores.
+      url: https://genkit.dev/go/docs/plugins/alloydb/
+    - title: "`localvec`"
+      description: Plugin for Local Vector Store for development purposes.
+      url: https://firebase.google.com/docs/genkit-go/rag
+    - title: "`pgvector`"
+      description: Plugin for PostgreSQL (PGVector) Vector Stores.
+      url: https://genkit.dev/go/docs/plugins/pgvector/
+    - title: "`postgresql`"
+      description: Plugin for Cloud SQL for PostgreSQL Vector Stores.
+      url: https://genkit.dev/go/docs/plugins/cloud-sql-pg/
+    - title: "`weaviate`"
+      description: Plugin for Weaviate Vector Stores.
+      url: https://github.com/firebase/genkit/tree/main/go/plugins/weaviate
+    - title: "`googlecloud`"
+      description: The Google Cloud plugin exports Genkit's telemetry and logging data to Google Cloud's operation suite.
+      url: https://genkit.dev/go/docs/plugins/google-cloud/
+    - title: "`mcp`"
+      description: The MCP plugin provides interfaces to the MCP (Managed Context Protocol).
+      url: https://genkit.dev/go/docs/plugins/mcp/
+  - title: "Golang - Community"
+    links:
+    - title: "`bedrock`"
+      description: Plugin for AWS Bedrock APIs.
+      url: https://pkg.go.dev/github.com/xavidop/genkit-aws-bedrock-go
+    - title: "`azureaifoundry`"
+      description: Plugin for Azure AI Foundry.
+      url: https://pkg.go.dev/github.com/xavidop/genkit-azure-foundry-go
+    - title: "`qdrant`"
+      description: Plugin for Qdrant Vector Stores.
+      url: https://github.com/qdrant/qdrant-genkit/tree/main/go
+    - title: "`opentelemetry`"
+      description: Plugin for OpenTelemetry to monitor Genkit applications.
+      url: https://github.com/xavidop/genkit-opentelemetry-go
+  - title: "Dart - Official"
+    links:
+    - title: "`genkit`"
+      description: A Dart SDK for Genkit, providing a unified interface for text generation, structured output, tool calling, and agentic workflows.
+      url: https://pub.dev/packages/genkit
+    - title: "`genkit_google_genai`"
+      description: Google AI plugin for Genkit Dart.
+      url: https://pub.dev/packages/genkit_google_genai
+    - title: "`genkit_anthropic`"
+      description: Anthropic plugin for Genkit Dart.
+      url: https://pub.dev/packages/genkit_anthropic
+    - title: "`genkit_openai`"
+      description: OpenAI plugin for Genkit Dart.
+      url: https://pub.dev/packages/genkit_openai
+    - title: "`genkit_chrome`"
+      description: Chrome Prompt API (Gemini Nano) plugin for Genkit Dart.
+      url: https://pub.dev/packages/genkit_chrome
+    - title: "`genkit_firebase_ai`"
+      description: Firebase AI plugin for Genkit Dart.
+      url: https://pub.dev/packages/genkit_firebase_ai
+    - title: "`genkit_mcp`"
+      description: Model Context Protocol (MCP) plugin for Genkit Dart.
+      url: https://pub.dev/packages/genkit_mcp
+    - title: "`genkit_middleware`"
+      description: Common middlewares (filesystem, skills, toolApproval) for Genkit Dart.
+      url: https://pub.dev/packages/genkit_middleware
+    - title: "`genkit_shelf`"
+      description: Shelf HTTP Server integration for Genkit Dart.
+      url: https://pub.dev/packages/genkit_shelf
+  - title: "Java (Unofficial) - Community"
+    links:
+    - title: "`genkit-java`"
+      description: An unofficial Java SDK for Genkit, providing Java support for building AI-powered applications.
+      url: https://github.com/genkit-ai/genkit-java/packages
+    - title: "`genkit-plugin-openai`"
+      description: Plugin for OpenAI models (GPT-4o, GPT-4o-mini, etc.) and embeddings.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/openai
+    - title: "`genkit-plugin-google-genai`"
+      description: Plugin for Google Gemini models and Imagen image generation.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/google-genai
+    - title: "`genkit-plugin-anthropic`"
+      description: Plugin for Anthropic Claude models.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/anthropic
+    - title: "`genkit-plugin-aws-bedrock`"
+      description: Plugin for AWS Bedrock models (Amazon Nova, Claude, LLaMA, Mistral, etc.).
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/aws-bedrock
+    - title: "`genkit-plugin-azure-foundry`"
+      description: Plugin for Azure AI Foundry models.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/azure-foundry
+    - title: "`genkit-plugin-xai`"
+      description: Plugin for XAI (x.ai) Grok models.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/xai
+    - title: "`genkit-plugin-deepseek`"
+      description: Plugin for DeepSeek models.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/deepseek
+    - title: "`genkit-plugin-cohere`"
+      description: Plugin for Cohere Command models.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/cohere
+    - title: "`genkit-plugin-mistral`"
+      description: Plugin for Mistral AI models.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/mistral
+    - title: "`genkit-plugin-groq`"
+      description: Plugin for Groq ultra-fast inference.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/groq
+    - title: "`genkit-plugin-ollama`"
+      description: Plugin for local Ollama models.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/ollama
+    - title: "`genkit-plugin-compat-oai`"
+      description: Plugin for any OpenAI-compatible API endpoint.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/compat-oai
+    - title: "`genkit-plugin-localvec`"
+      description: Plugin for local file-based vector store for development.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/localvec
+    - title: "`genkit-plugin-firebase`"
+      description: Plugin for Firebase (Firestore vector search, Cloud Functions, telemetry).
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/firebase
+    - title: "`genkit-plugin-weaviate`"
+      description: Plugin for Weaviate vector database.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/weaviate
+    - title: "`genkit-plugin-postgresql`"
+      description: Plugin for PostgreSQL with pgvector.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/postgresql
+    - title: "`genkit-plugin-pinecone`"
+      description: Plugin for Pinecone vector database.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/pinecone
+    - title: "`genkit-plugin-evaluators`"
+      description: Plugin for pre-built RAGAS-style evaluators (faithfulness, relevancy, etc.).
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/evaluators
+    - title: "`genkit-plugin-jetty`"
+      description: HTTP server plugin using Jetty 12.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/jetty
+    - title: "`genkit-plugin-spring`"
+      description: HTTP server plugin using Spring Boot.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/spring
+    - title: "`genkit-plugin-mcp`"
+      description: Plugin for Model Context Protocol (MCP) client integration.
+      url: https://github.com/genkit-ai/genkit-java/tree/main/plugins/mcp
+- title: API References
+  links:
+  - title: JavaScript
+    description: Specs for the JavaScript API.
+    url: https://js.api.genkit.dev/
+  - title: Python
+    description: Specs for the Python API.
+    url: https://python.api.genkit.dev/
+  - title: Golang
+    description: Specs for the Golang API.
+    url: https://pkg.go.dev/github.com/firebase/genkit/go
+- title: Books
+  links:
+  - title: "Mastering Genkit: Go Edition"
+    description: Build Production-Ready AI Applications with Go and Genkit.
+    url: https://mastering-genkit.github.io/mastering-genkit-go/
+- title: Solutions
+  links:
+  - title: "`internal AI`"
+    description: An open-source Genkit-based internal AI chat application.
+    url: https://github.com/tanabee/internal-ai
+  - title: "`Perplexity CLI`"
+    description: A command-line interface (CLI) tool that leverages Genkit to provide AI-powered answers to user queries by utilizing web search results from Tavily AI simulating how Perplexity works.
+    url: https://github.com/xavidop/perplexity-cli
+  - title: "`GCP Cost MCP Server`"
+    description: An MCP server built with Genkit for Go that enables AI assistants to estimate Google Cloud costs directly, replacing manual use of the GCP Pricing Calculator.
+    url: https://github.com/nozomi-koborinai/gcp-cost-mcp-server
+  - title: "`Genkit Azure Function AI Foundry`"
+    description: A sample project demonstrating how to use Genkit with Azure Functions and Azure AI Foundry.
+    url: https://github.com/xavidop/genkit-azure-function-ai-foundry
+  - title: "`Genkit AWS Lambda Bedrock`"
+    description: A sample project demonstrating how to use Genkit with AWS Lambda and Amazon Bedrock.
+    url: https://github.com/xavidop/genkit-aws-lambda-bedrock
+  - title: "`Genkit Kraft`"
+    description: A self-hostable LLM agent platform built on the Genkit Go SDK that lets you configure, test, and deploy AI agents through a visual UI, OpenAI-compatible REST API, and MCP server support for use with AI clients like Claude.
+    url: https://github.com/DEEJ4Y/genkitkraft
+- title: Talks
+  links:
+  - title: Supercharge your app with Genkit
+    description: A talk on how to supercharge your app with Genkit.
+    url: https://www.youtube.com/watch?v=eVud8llb_W0
+  - title: Accelerating Generative AI App Development with Flutter & Genkit
+    description: Slides from a presentation at FlutterGakkai, a Flutter conference in Japan, showcasing how to integrate Genkit with Flutter for rapid generative AI app development.
+    url: https://speakerdeck.com/coborinai/accelerating-generative-ai-app-development-with-flutter-and-firebase-genkit
+  - title: "Dart client for Genkit: Call Genkit Flows from Flutter/Dart - Slides"
+    description: Slides from a lightning talk at Google I/O Extended Tokyo 2025, introducing the Dart client library for calling Genkit flows from Flutter/Dart applications.
+    url: https://speakerdeck.com/coborinai/dart
+  - title: "Dart client for Genkit: Call Genkit Flows from Flutter/Dart - Video"
+    description: Video from a lightning talk at Google I/O Extended Tokyo 2025, introducing the Dart client library for calling Genkit flows from Flutter/Dart applications.
+    url: https://youtu.be/AakdczWQLzY?si=S5aT29miICHWQepM
+- title: Videos
+  links:
+  - title: Getting started with Genkit/JS 1.0
+    description: Learn how to get started with Genkit/JS 1.0.
+    url: https://www.youtube.com/watch?v=3p1P5grjXIQ
+  - title: Getting started with Genkit (outdated)
+    description: A video tutorial on how to get started with Genkit.
+    url: https://www.youtube.com/watch?v=M8rfDySBBvM
+  - title: What are Genkit flows? (outdated)
+    description: Flows are a key concept in Genkit. Learn what makes them special, and how to use them.
+    url: https://youtu.be/ONR38NZK5FE
+  - title: Build an Angular app with Genkit and deploy to Firebase (outdated)
+    description: Join Pavel as he builds an Angular app and deploys it to Firebase.
+    url: https://youtu.be/TGHua_RtUjs
+  - title: "DeepDive #1 - Genkit's reflection API and how it powers Genkit's developer UI (outdated)"
+    description: Learn how the Genkit developer UI communicates with Genkit through the reflection API.
+    url: https://youtu.be/CGVBR8quZac
+  - title: Retrieval Augmented Generation (RAG) with Genkit (outdated)
+    description: Learn how to efficiently parse PDFs, convert their content into searchable vectors using Genkit's local vector store, and implement a re-ranker to pinpoint the most relevant documents for your queries.
+    url: https://youtu.be/p8ZlYAmbWHE
+  - title: "Firebase After Hours #3 - Genkit: More than Meets the AI! (outdated)"
+    description: Hang out with Nohe and Peter to learn more about Genkit, Google's open source AI integration framework. With special guest Pavel Jbanov, lead engineer on the Genkit team.
+    url: https://youtu.be/VFPsp7aURWA?t=152s
+  - title: "Firebase After Hours #4 - Genkit: Tooltime (outdated)"
+    description: Learn how to give LLMs superpowers by conneting the to the real world using tool calling.
+    url: https://youtu.be/01XOIhh2ibA
+- title: Articles
+  links:
+  - title: Extracting structured data from PDFs using Gemini 2.0 and Genkit
+    description: Learn how to extract structured data from PDFs using Gemini 2.0 and Genkit 1.0.
+    url: https://firebase.blog/posts/2025/02/gemini-genkit-pdf-structured-data
+  - title: Genkit in Node, Building a Weather Service with AI Integration
+    description: Explore how to build a weather service using Genkit in Node.js using Express, GitHub Models and Tools.
+    url: https://xavidop.me/firebase/gcp/2025-02-28-firebase-genkit-node-tool/
+  - title: Build Genkit Node.js apps with Dash Agents
+    description: A step-by-step guide to building Genkit Node.js apps by leveraging Dash Agents.
+    url: https://medium.com/firebase-developers/build-firebase-genkit-nodejs-apps-with-dash-agents-skip-the-docs-258e067b3fdc
+  - title: Genkit with Gemma using Ollama
+    description: Firebase project that uses the Gen AI Kit with Gemma using Ollama.
+    url: https://xavidop.me/firebase/gcp/2024-05-24-firebase-genkit-ollama/
+  - title: Master Gemma2 and Genkit
+    description: Learn how to integrate Gemma2 with Genkit.
+    url: https://medium.com/firebase-developers/how-to-develop-using-the-gemma2-model-in-genkit-085f22ce68f3
+  - title: Unleash the Power of Function Calling with Genkit
+    description: Learn how to implement function calling using Genkit.
+    url: https://medium.com/firebase-developers/implementing-function-calling-using-genkit-0c03f6cb9179
+  - title: Unlocking the power of code execution in Genkit
+    description: Learn how to integrate Python code within Genkit.
+    url: https://medium.com/firebase-developers/getting-started-with-code-execution-in-genkit-c5391b45b321
+  - title: Understanding Genkit flows with Czech language tricks
+    description: Learn how to work with Genkit flows and use the features of Genkit UI.
+    url: https://dev.to/denisvalasek/understanding-genkit-flows-with-czech-language-tricks-26i3
+  - title: "Orchestrating Firebase and AI: 8 Genkit Architecture Patterns"
+    description: A guide to 8 architecture patterns for integrating Firebase and AI using Genkit.
+    url: https://medium.com/@nozomi-koborinai/orchestrating-firebase-and-ai-8-genkit-architecture-patterns-12e44db40345
+  - title: High-Precision Responses with Genkits Google Search Integration
+    description: Learn how to integrate Google Search with Genkit.
+    url: https://medium.com/firebase-developers/high-precision-responses-with-genkits-google-search-integration-7f142f5c9693
+  - title: How to Develop Firebase functions with Genkit
+    description: A practical guide to efficient local testing of Firebase Functions with Genkit Firebase product integrations.
+    url: https://medium.com/@nozomi-koborinai/how-to-develop-firebase-genkit-functions-2677b386a227
+  - title: "Genkit for Go Developers: A Guide to Building LLM Applications"
+    description: A getting started guide for Go developers using Genkit.
+    url: https://medium.com/@yukinagae/firebase-genkit-for-go-developers-a-guide-to-building-llm-applications-f96c51c34b10
+  - title: "Orchestrating Firebase and AI: Genkit architecture example"
+    description: Presented in a lightning talk at GDG DevFest Tokyo 2024.
+    url: https://docs.google.com/presentation/d/10F2hjzJhdInSuhDQ8G_B2raGz79mzTRIcWU_59Zh5Y8/edit?usp=sharing
+  - title: Getting Started with AI Image Generation Apps on Flutter, Genkit, and Imagen 3
+    description: A guide to building an AI image generation app using Flutter, Genkit, and Google's Imagen 3.
+    url: https://medium.com/@nozomi-koborinai/getting-started-with-ai-image-generation-apps-on-flutter-genkit-and-imagen-3-9a83c63cbdf3
+  - title: Extending Your AI Application with Genkit MCP
+    description: Learn how to integrate Google Maps using Genkit MCP client to query MCP servers for enhanced location-based AI features.
+    url: https://medium.com/@nozomi-koborinai/extending-your-ai-application-with-genkit-mcp-475d7533ca9e
+  - title: Understanding Model Context Protocol Through Building the Genkit for Dart MCP Plugin
+    description: A deep dive into the MCP specification, sharing insights gained from implementing the MCP plugin for Genkit Dart.
+    url: https://koborin.ai/tech/mcp-deep-dive
+  - title: "Genkit vs Agent Development Kit (ADK): Choosing the Right Google‑Backed AI Framework"
+    description: A comparison of two Google-backed AI frameworks, helping developers choose the right tool for their needs.
+    url: https://medium.com/@nozomi-koborinai/genkit-vs-agent-development-kit-adk-choosing-the-right-google-backed-ai-framework-1744b73234ac
+  - title: "Dart Client for Genkit: Call Genkit Flows from Flutter/Dart"
+    description: A comprehensive guide to using the Dart client library for calling Genkit flows from Flutter and Dart applications with streaming support and type safety.
+    url: https://medium.com/@nozomi-koborinai/dart-client-for-genkit-call-genkit-flows-from-flutter-dart-b5a2c9b9400e
+  - title: Gemini in your Slack workspace using Firebase & Genkit
+    description: Learn how to integrate Gemini using Genkit as a Slackbot.
+    url: https://dev.to/denisvalasek/gemini-in-your-slack-workspace-using-firebase-genkit-530c
+  - title: Set up RAG with Genkit and Firebase in 15 minutes
+    description: Introduction to RAG, Genkit and using Firebase Firestore as Vector DB.
+    url: https://dev.to/denisvalasek/set-up-rag-with-genkit-and-firebase-in-15-minutes-50b2
+- title: Tutorials
+  links:
+  - title: Slack Bot App
+    description: A tutorial on how to build a Slack Bot App with Genkit.
+    url: https://medium.com/firebase-developers/build-a-slack-bot-app-with-firebase-genkit-in-just-100-lines-71d4e49c9e08
+- title: Follow
+  links:
+  - title: Firebase
+    description: Official Twitter account for Firebase.
+    url: https://x.com/firebase
+  - title: Genkit Discord server
+    description: Official Discord server for Genkit.
+    url: https://discord.gg/qXt5zzQKpc
+  - title: Genkit GitHub
+    description: Official GitHub repository for Genkit.
+    url: https://github.com/firebase/genkit
+  - title: Genkit Dart GitHub
+    description: Official GitHub repository for Genkit Dart.
+    url: https://github.com/genkit-ai/genkit-dart
+  - title: Genkit Java GitHub
+    description: Unofficial GitHub repository for Genkit Java.
+    url: https://github.com/genkit-ai/genkit-java

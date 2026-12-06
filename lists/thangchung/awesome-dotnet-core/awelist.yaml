@@ -1,0 +1,2379 @@
+- title: General
+  links:
+  - title: ASP.NET Core Documentation
+    description: The official ASP.NET Core documentation site.
+    url: https://docs.asp.net/en/latest/
+  - title: .NET Core Documentation
+    description: "Home of the technical documentation for .NET Core, C#, F# and Visual Basic, including basic concepts, getting started instructions, tutorials and samples."
+    url: https://docs.microsoft.com/en-us/dotnet/articles/welcome
+  - title: .NET Core SDK
+    description: .NET Core SDK is a general purpose development platform maintained by Microsoft and the .NET community on [GitHub](https://github.com/dotnet/core).
+    url: https://www.microsoft.com/net/core
+  - title: .NET Platform Standard
+    description: The different between the old version and the new version of .NET.
+    url: https://github.com/dotnet/corefx/blob/1719a3fe2a5c81b67a4909787da4a02fb0d0d419/Documentation/architecture/net-platform-standard.md
+  - title: Introducing .NET Standard 2.0
+    description: The description of what will be going on for .NET Standard 2.0 and the roadmap for some missing parts of the current .NET Standard.
+    url: https://blogs.msdn.microsoft.com/dotnet/2016/09/26/introducing-net-standard
+  - title: Clean Code .NET/.NET Core
+    description: Clean Code concepts adapted for .NET / .NET Core.
+    url: https://github.com/thangchung/clean-code-dotnet
+- title: Frameworks, Libraries and Tools
+  subcategories:
+  - title: API
+    links:
+    - title: autorest
+      description: "Swagger (OpenAPI) Specification code generator featuring C# and Razor templates. Supports C#, Java, Node.js, TypeScript, Python and Ruby. `4.5.x or above`"
+      url: https://github.com/Azure/autorest
+    - title: aspnet-api-versioning
+      description: set of libraries which add service API versioning to ASP.NET Web API, OData with ASP.NET Web API, and ASP.NET Core.
+      url: https://github.com/Microsoft/aspnet-api-versioning
+    - title: AspNetCoreRateLimit
+      description: ASP.NET Core rate limiting middleware.
+      url: https://github.com/stefanprodan/AspNetCoreRateLimit
+    - title: CondenserDotNet
+      description: API Condenser / Reverse Proxy using Kestrel and Consul, Including light weight consul library.
+      url: https://github.com/Drawaes/CondenserDotNet
+    - title: Flurl
+      description: Fluent URL builder and testable HTTP for .NET [https://flurl.dev](https://flurl.dev).
+      url: https://github.com/tmenier/Flurl
+    - title: Dapper.GraphQL
+      description: A library designed to integrate the Dapper and graphql-dotnet projects with ease-of-use in mind and performance as the primary concern.
+      url: https://github.com/landmarkhw/Dapper.GraphQL
+    - title: graphql-aspnetcore
+      description: ASP.NET Core MiddleWare to create a GraphQL end-point.
+      url: https://github.com/JuergenGutsch/graphql-aspnetcore
+    - title: graphql-convention
+      description: This library is a complementary layer on top that allows you to automatically wrap your .NET classes into GraphQL schema definitions using existing property getters and methods as field resolvers
+      url: https://github.com/graphql-dotnet/conventions
+    - title: graphiql-dotnet
+      description: GraphiQL middleware for ASP.NET Core.
+      url: https://github.com/JosephWoodward/graphiql-dotnet
+    - title: graphql-dotnetcore
+      description: GraphQL for .NET Core based on [https://github.com/graphql/graphql-js](https://github.com/graphql/graphql-js).
+      url: https://github.com/mkmarek/graphql-dotnetcore
+    - title: graphql-dotnet
+      description: GraphQL for .NET.
+      url: https://github.com/graphql-dotnet/graphql-dotnet
+    - title: graphql-dotnet-server
+      description: "GraphQL for .NET - Subscription Transport WebSockets."
+      url: https://github.com/graphql-dotnet/server
+    - title: Hot Chocolate
+      description: GraphQL server for .Net Core and .NET Framework.
+      url: https://github.com/ChilliCream/hotchocolate
+    - title: FSharp.Data.GraphQL
+      description: FSharp implementation of Facebook GraphQL query language [https://fsprojects.github.io/FSharp.Data.GraphQL](https://fsprojects.github.io/FSharp.Data.GraphQL).
+      url: https://github.com/fsprojects/FSharp.Data.GraphQL
+    - title: parser
+      description: A lexer and parser for GraphQL in .NET.
+      url: https://github.com/graphql-dotnet/parser
+    - title: tanka-graphql
+      description: GraphQL execution and server libraries supporting SignalR, Apollo, schema manipulation and other features familiar from Apollo and graphql-js
+      url: https://github.com/pekkah/tanka-graphql
+    - title: halcyon
+      description: HAL implementation for ASP.NET.
+      url: https://github.com/visualeyes/halcyon
+    - title: JSON API .NET Core
+      description: Framework for building json:api compliant APIs with the goal of eliminating RESTful boilerplate.
+      url: https://github.com/Research-Institute/json-api-dotnet-core
+    - title: LightNode
+      description: Micro RPC/REST Framework built on OWIN [http://neuecc.github.io/LightNode](http://neuecc.github.io/LightNode).
+      url: https://github.com/neuecc/LightNode
+    - title: NetCoreStack.Proxy
+      description: The type-safe, distributed REST library for .NET Standard 2.0 (NetCoreStack Flying Proxy)
+      url: https://github.com/NetCoreStack/Proxy
+    - title: NSwag
+      description: The Swagger/OpenAPI toolchain for .NET, Web API and TypeScript. [http://NSwag.org](http://NSwag.org).
+      url: https://github.com/RSuter/NSwag
+    - title: OData
+      description: The Open Data Protocol (OData) enables the creation of HTTP-based data services, which allow resources identified using Uniform Resource Identifiers (URIs) and defined in an abstract data model, to be published and edited by Web clients using simple HTTP messages.
+      url: https://github.com/OData/WebApi/tree/feature/netcore
+    - title: OpenAPI Generator
+      description: "OpenAPI Generator allows generation of API client libraries (e.g. C#, TypeScript, etc), server stubs (ASP.NET Core, NancyFx, etc), documentation and configuration automatically given an OpenAPI Spec (v2, v3)."
+      url: https://github.com/OpenAPITools/openapi-generator
+    - title: refit
+      description: The automatic type-safe REST library for Xamarin and .NET.
+      url: https://github.com/paulcbetts/refit
+    - title: RestClient.Net
+      description: "Cross Platform REST Client for all C# platforms"
+      url: https://github.com/MelbourneDeveloper/RestClient.Net
+    - title: RestEase
+      description: Easy-to-use typesafe REST API client library, which is simple and customisable.
+      url: https://github.com/canton7/RestEase
+    - title: RestLess
+      description: The automatic type-safe-reflectionless REST API client library for .Net Standard.
+      url: https://github.com/letsar/RestLess
+    - title: Restier
+      description: RESTier is a RESTful API development framework for building standardized, OData V4 based RESTful services on .NET platform.
+      url: https://github.com/OData/RESTier
+    - title: Restsharp
+      description: Simple REST and HTTP API Client for .NET
+      url: https://github.com/restsharp/RestSharp
+    - title: Swashbuckle
+      description: Seamlessly adds a swagger to WebApi projects.
+      url: https://github.com/domaindrivendev/Swashbuckle.AspNetCore
+    - title: MicroElements.Swashbuckle.FluentValidation
+      description: Adds FluentValidation rules to swagger.
+      url: https://github.com/micro-elements/MicroElements.Swashbuckle.FluentValidation
+    - title: Swashbuckle.AspNetCore.Filters
+      description: A bunch of useful filters for Swashbuckle.AspNetCore.
+      url: https://github.com/mattfrear/Swashbuckle.AspNetCore.Filters
+    - title: WebAnchor
+      description: Web Anchor provides type-safe, testable and flexible, runtime-generated access to web resources.
+      url: https://github.com/mattiasnordqvist/Web-Anchor
+    - title: WebAPIContrib for ASP.NET CORE
+      description: Community Contributions for ASP.NET Core.
+      url: https://github.com/WebApiContrib/WebAPIContrib.Core
+  - title: Application Frameworks
+    links:
+    - title: ASP.NET Boilerplate
+      description: ASP.NET Boilerplate is a general purpose application framework especially designed for new modern web applications. It uses already familiar tools and implements best practices around them to provide you a SOLID development experience.
+      url: https://github.com/aspnetboilerplate/aspnetboilerplate
+    - title: Abp vNext
+      description: Abp vNext is the next generation of the open source [ASP.NET Boilerplate](https://github.com/aspnetboilerplate/aspnetboilerplate) framework. It's a complete architecture and strong infrastructure to create modern web applications! Follows best practices and conventions to provide you a SOLID development experience.
+      url: https://github.com/abpframework/abp
+    - title: AsyncEx
+      description: A helper library for async/await.
+      url: https://github.com/StephenCleary/AsyncEx
+    - title: Aeron.NET
+      description: "Efficient reliable UDP unicast, UDP multicast, and IPC message transport - .NET port of Aeron."
+      url: https://github.com/AdaptiveConsulting/Aeron.NET
+    - title: akka.net
+      description: Toolkit and runtime for building highly concurrent, distributed, and fault tolerant event-driven applications on .NET & Mono.
+      url: https://github.com/akkadotnet/akka.net
+    - title: Aggregates.NET
+      description: Aggregates.NET is a framework to help developers integrate the excellent NServiceBus and EventStore libraries together.
+      url: https://github.com/volak/Aggregates.NET
+    - title: ASP.NET MVC
+      description: Model view controller framework for building dynamic web sites with clean separation of concerns, including the merged MVC, Web API, and Web Pages w/ Razor.
+      url: https://github.com/dotnet/aspnetcore/tree/master/src/Mvc
+    - title: Butterfly Server .NET
+      description: Allows building real-time web apps and native apps with minimal effort. Define a Web API and Subscription API that automatically synchronizes datasets across connected clients.
+      url: https://github.com/firesharkstudios/butterfly-server-dotnet
+    - title: CAP
+      description: An EventBus with local persistent message functionality for system integration in SOA or Microservice architecture.
+      url: https://github.com/dotnetcore/CAP
+    - title: Carter
+      description: Carter is a library that allows Nancy-esque routing for use with ASP.Net Core.
+      url: https://github.com/CarterCommunity/Carter
+    - title: Chromely
+      description: Lightweight Alternative to Electron.NET, Electron for .NET/.NET Core.
+      url: https://github.com/mattkol/Chromely
+    - title: Cinchoo ETL
+      description: ETL Framework for .NET (Parser / Writer for CSV, Flat, Xml, JSON, Key-Value formatted files).
+      url: https://github.com/Cinchoo/ChoETL
+    - title: CQRSlite
+      description: "Lightweight framework for helping writing CQRS and Eventsourcing applications in C#."
+      url: https://github.com/gautema/CQRSlite
+    - title: dataaccess_aspnetcore
+      description: The DataAccess Toolbox contains the base classes for data access in ASP.NET Core with Entity Framework Core 1.0 using the unit-of-work and repository pattern.
+      url: https://github.com/digipolisantwerp/dataaccess_aspnetcore
+    - title: DNTFrameworkCore
+      description: Lightweight and Extensible Infrastructure for Building High Quality Web Applications Based on ASP.NET Core.
+      url: https://github.com/rabbal/DNTFrameworkCore
+    - title: DotNetCorePlugins
+      description: .NET Core library for loading assemblies as a plugin.
+      url: https://github.com/natemcmaster/DotNetCorePlugins
+    - title: DotnetSpider
+      description: DotnetSpider, a .NET Standard web crawling library similar to WebMagic and Scrapy. It is a lightweight ,efficient and fast high-level web crawling & scraping framework for .NET.
+      url: https://github.com/dotnetcore/DotnetSpider
+    - title: DotNetty
+      description: Port of netty, event-driven asynchronous network application framework.
+      url: https://github.com/Azure/DotNetty
+    - title: dotvvm
+      description: Open source MVVM framework for Web Apps.
+      url: https://github.com/riganti/dotvvm
+    - title: ElectronNET
+      description: Build cross platform desktop apps with ASP.NET NET Core.
+      url: https://github.com/ElectronNET/Electron.NET
+    - title: EmbedIO
+      description: A tiny, cross-platform, module based web server for .NET Framework and .NET Core.
+      url: https://github.com/unosquare/embedio
+    - title: Ether.Network
+      description: Ether.Network is an open source networking library that allow developers to create simple, fast and scalable socket server or client applications over the TCP/IP protocol.
+      url: https://github.com/aloisdg/Ether.Network
+    - title: EventFlow
+      description: Async/await first CQRS+ES and DDD framework for .NET.
+      url: https://github.com/eventflow/EventFlow
+    - title: ExcelDataReader
+      description: "Lightweight and fast library written in C# for reading Microsoft Excel files."
+      url: https://github.com/ExcelDataReader/ExcelDataReader
+    - title: ExtCore
+      description: Free, open source and cross-platform framework for creating modular and extendable web applications based on ASP.NET Core 1.0.
+      url: https://github.com/ExtCore
+    - title: Finbuckle.MultiTenant
+      description: Finbuckle.MultiTenant is a .NET Standard library for multitenant support designed for ASP.NET 2.0+. It provides functionality for tenant resolution, per-tenant app configuration, and per-tenant data isolation.
+      url: https://github.com/Finbuckle/Finbuckle.MultiTenant
+    - title: fission
+      description: Fast Serverless Functions for Kubernetes.
+      url: https://github.com/fission/fission
+    - title: grpc
+      description: Remote Procedure Calls (RPCs) provide a useful abstraction for building distributed applications and services. The libraries in this repository provide a concrete implementation of the gRPC protocol, layered over HTTP/2. These libraries enable communication between clients and servers using any combination of the supported languages.
+      url: https://github.com/grpc/grpc/tree/master/src/csharp
+    - title: Halibut
+      description: A secure communication stack for .NET using JSON-RPC over SSL.
+      url: https://github.com/OctopusDeploy/Halibut
+    - title: MagicOnion
+      description: gRPC based HTTP/2 RPC Streaming Framework for .NET, .NET Core and Unity.
+      url: https://github.com/neuecc/MagicOnion
+    - title: MassTransit
+      description: Distributed Application Framework for .NET.
+      url: https://github.com/MassTransit/MassTransit
+    - title: microdot
+      description: An open source .NET microservices framework.
+      url: https://github.com/gigya/microdot
+    - title: MoreLINQ
+      description: Extensions to LINQ to Objects.
+      url: https://github.com/morelinq/MoreLINQ
+    - title: Nancy
+      description: Lightweight, low-ceremony, framework for building HTTP based services on .NET and Mono.
+      url: https://github.com/NancyFx/Nancy
+    - title: opencvsharp
+      description: .NET Framework wrapper for OpenCV.
+      url: https://github.com/shimat/opencvsharp
+    - title: orleans
+      description: Framework that provides a straight-forward approach to building distributed high-scale computing applications, without the need to learn and apply complex concurrency or other scaling patterns.
+      url: https://github.com/dotnet/orleans
+    - title: Prism
+      description: Prism is a framework for building loosely coupled, maintainable, and testable XAML applications in WPF, Windows 10 UWP, and Xamarin Forms.
+      url: https://github.com/PrismLibrary/Prism
+    - title: protoactor-dotnet
+      description: "Ultra fast distributed actors for Golang and C# [http://proto.actor](http://proto.actor)."
+      url: https://github.com/AsynkronIT/protoactor-dotnet
+    - title: resin
+      description: 16-bit wide vector space search engine with HTTP API and pluggable read/write pipelines.
+      url: https://github.com/kreeben/resin
+    - title: RService.io
+      description: ASP.Net Core RESTful microservice framework that focusing on speed and ease of use.
+      url: https://github.com/Stoom/RService.IO
+    - title: ServiceStack
+      description: Thoughtfully architected, obscenely fast, thoroughly enjoyable web services for all [https://servicestack.net](https://servicestack.net).
+      url: https://github.com/ServiceStack/ServiceStack
+    - title: Steeltoe OSS
+      description: .NET toolkit for common microservice patterns.
+      url: https://github.com/SteelToeOSS
+    - title: Strathweb.TypedRouting.AspNetCore
+      description: A library enabling strongly typed routing in ASP.NET Core MVC projects.
+      url: https://github.com/filipw/Strathweb.TypedRouting.AspNetCore
+    - title: surging
+      description: Surging is a micro-service engine that provides a lightweight, high-performance, modular RPC request pipeline. The service engine supports http, TCP, WS, Mqtt, UDP, and DNS protocols. It uses ZooKeeper and Consul as a registry, Hash Algorithms, random, polling, pressure minimum priority as a load balancing algorithm, built-in service governance to ensure reliable RPC communication.
+      url: https://github.com/dotnetcore/surging
+    - title: Xer.Cqrs
+      description: "A simple library for creating applications based on the CQRS pattern with support for attribute routing and hosted handlers. Developed in C# targeting .NET Standard 1.0."
+      url: https://github.com/jeyjeyemem/Xer.Cqrs
+    - title: X.PagedList
+      description: Library for easily paging through any IEnumerable/IQueryable in ASP.NET/ASP.NET Core.
+      url: https://github.com/dncuug/X.PagedList
+  - title: Application Templates
+    links:
+    - title: .NET Boxed
+      description: Project templates with batteries included, providing the minimum amount of code required to get you going. Includes ASP.NET Core API and GraphQL Templates.
+      url: https://github.com/Dotnet-Boxed/Templates
+    - title: aspnet-core-react-template
+      description: ASP.NET Core 2.0 / React SPA Template App.
+      url: https://github.com/bradymholt/aspnet-core-react-template
+    - title: AspNetCoreSpa
+      description: Asp.Net Core 2+ & Angular 6 SPA with Angular CLI full featured application.
+      url: https://github.com/asadsahi/AspNetCoreSpa
+    - title: ASP.NET-MVC-Template
+      description: A ready-to-use templates for ASP.NET MVC 5 and ASP.NET Core with repositories, services, models mapping and DI and StyleCop warnings fixed.
+      url: https://github.com/NikolayIT/ASP.NET-MVC-Template
+    - title: AddFeatureFolders
+      description: Enable feature folders for MVC controllers and views in ASP.NET Core.
+      url: https://github.com/OdeToCode/AddFeatureFolders
+    - title: Angular Visual Studio Webpack Starter
+      description: Template for Webpack, Visual Studio, ASP.NET Core and Angular. Both the client and the server side of the application are implemented inside one ASP.NET Core project which makes it easier to deploy.
+      url: https://github.com/damienbod/AngularWebpackVisualStudio
+    - title: CleanArchitecture
+      description: A starting point for Clean Architecture with ASP.NET Core. Clean Architecture is just the latest in a series of names for the same loosely-coupled, dependency-inverted architecture. You will also find it named hexagonal, ports-and-adapters, or onion architecture.
+      url: https://github.com/ardalis/CleanArchitecture
+    - title: CleanArchitecture (SPA)
+      description: Solution template for creating a Single Page App (SPA) with Angular 8 and ASP.NET Core 3 following the principles of Clean Architecture
+      url: https://github.com/JasonGT/CleanArchitecture
+    - title: DNTFrameworkCoreTemplate
+      description: Boilerplate project templates based on [DNTFrameworkCore](https://github.com/rabbal/DNTFrameworkCore)
+      url: https://github.com/rabbal/DNTFrameworkCoreTemplate
+    - title: dotnet new caju
+      description: dotnet new templates with awesome architecture styles! Increases productivity to design layered applications based on Hexagonal, Clean or Event Sourcing architectures styles. It supports multiple data access frameworks (MongoDB, EntityFramework, Dapper or Kafka) and it is completely testable.
+      url: https://github.com/ivanpaulovich/dotnet-new-caju
+    - title: EISK
+      description: Provides developer resources with simple use cases to build scalable applications on top of .NET Core with [architectural best practices](https://docs.microsoft.com/en-us/dotnet/standard/modern-web-apps-azure-architecture/common-web-application-architectures) (DDD, onion architecture etc)
+      url: https://github.com/EISK/eisk.webapi
+    - title: JavaScriptServices
+      description: Microsoft ASP.NET Core JavaScript Services.
+      url: https://github.com/aspnet/JavaScriptServices
+    - title: kendo-ui-core
+      description: An HTML5, jQuery-based widget library for building modern web apps. [http://www.telerik.com/kendo-ui](http://www.telerik.com/kendo-ui).
+      url: https://github.com/telerik/kendo-ui-core
+    - title: QuickApp
+      description: ASP.NET Core / Angular4 startup project template with complete login, user and role management.
+      url: https://github.com/emonney/QuickApp
+    - title: Serenity
+      description: Serenity is an ASP.NET MVC / TypeScript application platform designed to simplify and shorten development of data-centric business applications with a service based architecture.
+      url: https://github.com/volkanceylan/Serenity
+    - title: Toucan
+      description: Boilerplate for building single page apps. Server is multi-project .Net Core solution designed around SOLID principles. Client is TypeScript 2, Vuejs 2, Vuex 2.
+      url: https://github.com/mrellipse/toucan
+  - title: Authentication and Authorization
+    links:
+    - title: AspNet.Security.OpenIdConnect.Server
+      description: OpenID Connect/OAuth2 server framework for OWIN/Katana and ASP.NET Core.
+      url: https://github.com/aspnet-contrib/AspNet.Security.OpenIdConnect.Server
+    - title: Auth0
+      description: Hosted, enterprise-grade platform for modern identity.
+      url: https://github.com/auth0/auth0.net
+    - title: Casbin.NET
+      description: "Authorization library that supports access control models like ACL, RBAC, ABAC in C#"
+      url: https://github.com/casbin-net/Casbin.NET
+    - title: Identity
+      description: ASP.NET Core Identity is the membership system for building ASP.NET Core web applications, including membership, login, and user data.
+      url: https://github.com/aspnet/Identity
+    - title: IdentityServer
+      description: IdentityServer for ASP.NET Core 1.0 & 2.0
+      url: https://github.com/IdentityServer/IdentityServer4
+    - title: IdentityServer4.EntityFramework
+      description: EntityFramework persistence layer
+      url: https://github.com/IdentityServer/IdentityServer4.EntityFramework
+    - title: IdentityServer4.MongoDB
+      description: MongoDB persistence layer
+      url: https://github.com/diogodamiani/IdentityServer4.MongoDB
+    - title: IdentityServer4.EntityFrameworkCore
+      description: Entity Framework Core persistence layer
+      url: https://github.com/2020IP/TwentyTwenty.IdentityServer4.EntityFrameworkCore
+    - title: IdentityServer4.Templates
+      description: dotnet cli templates for IdentityServer4.
+      url: https://github.com/IdentityServer/IdentityServer4.Templates
+    - title: Okta
+      description: Hosted, enterprise-grade platform for modern identity.
+      url: https://github.com/okta/okta-aspnet
+    - title: openiddict
+      description: Easy-to-use OpenID Connect server for ASP.NET Core.
+      url: https://github.com/openiddict/openiddict-core
+    - title: oidc-debugger
+      description: OAuth 2.0 and OpenID Connect debugging tool.
+      url: https://github.com/nbarbettini/oidc-debugger
+    - title: stormpath-sdk
+      description: Build [simple, secure web applications](https://github.com/stormpath/stormpath-aspnetcore) with Stormpath and ASP.NET Core.
+      url: https://github.com/stormpath/stormpath-sdk-dotnet
+    - title: stormpath-sdk
+      description: "Build [simple, secure web applications](https://github.com/stormpath/stormpath-aspnetcore) with Stormpath and ASP.NET Core.(Deprecated: It will longer get updated as of March 2017 after joining OKTA)"
+      url: https://github.com/stormpath/stormpath-sdk-dotnet
+    - title: stuntman
+      description: Library for impersonating users during development leveraging ASP.NET Identity.
+      url: https://github.com/ritterim/stuntman
+  - title: Blockchain
+    links:
+    - title: BTCPayServer
+      description: A cross platform, self-hosted server compatible with Bitpay API.
+      url: https://github.com/btcpayserver/btcpayserver
+    - title: Meadow
+      description: An integrated Ethereum implementation and tool suite focused on Solidity testing and development.
+      url: https://github.com/MeadowSuite/Meadow
+    - title: NBitcoin
+      description: Comprehensive Bitcoin library for the .NET framework.
+      url: https://github.com/MetacoSA/NBitcoin
+    - title: NBlockchain
+      description: .NET standard library for building blockchain enabled applications
+      url: https://github.com/danielgerlag/NBlockchain
+    - title: NBXplorer
+      description: A Bitcoin and Altcoin lightweight block explorer.
+      url: https://github.com/dgarage/NBXplorer
+    - title: NEO
+      description: Open Network For Smart Economy.
+      url: https://github.com/neo-project/neo
+    - title: Nethereum
+      description: Bringing the love of Ethereum to .NET.
+      url: https://github.com/Nethereum
+    - title: Nethermind
+      description: .NET Core Ethereum client
+      url: https://github.com/NethermindEth/nethermind
+    - title: StratisBitcoinFullNode
+      description: "Simple and affordable end-to-end solutions for development, testing and deployment of native C# blockchain applications on the .Net framework."
+      url: https://github.com/stratisproject/StratisBitcoinFullNode
+    - title: Trezor.Net
+      description: "Cross platform C# library for talking to the Trezor Hardwarewallet"
+      url: https://github.com/MelbourneDeveloper/Trezor.Net
+    - title: WalletWasabi
+      description: Privacy focused, ZeroLink compliant Bitcoin wallet.
+      url: https://github.com/zkSNACKs/WalletWasabi
+  - title: Bot
+    links:
+    - title: BotSharp
+      description: "The Open Source AI Chatbot Platform Builder in 100% C# Running in .NET Core with Machine Learning algorithm."
+      url: https://github.com/SciSharp/BotSharp
+    - title: NadekoBot
+      description: "Open source, general-purpose Discord chat bot written in C#."
+      url: https://github.com/Kwoth/NadekoBot
+    - title: Telegram.Bot
+      description: "C# Telegram Bot API library."
+      url: https://github.com/TelegramBots/Telegram.Bot
+    - title: Funogram
+      description: "F# Telegram Bot Api library."
+      url: https://github.com/Dolfik1/Funogram
+  - title: Build Automation
+    links:
+    - title: cake-build
+      description: Cross platform build automation system.
+      url: https://github.com/cake-build/cake
+    - title: CatLight
+      description: Status notifier for developers that monitors builds and tasks in the project. Built using .Net Core and Electron.
+      url: https://catlight.io
+    - title: Colorful.Console
+      description: "Style your C# console output!"
+      url: https://github.com/tomakita/Colorful.Console
+    - title: dotnet-docker
+      description: The base Docker images for working with .NET Core and the .NET Core Tools.
+      url: https://github.com/dotnet/dotnet-docker
+    - title: Dockerize.NET
+      description: ".NET Cli Tool to package your .NET Core Application into a docker image: 'dotnet dockerize'"
+      url: https://github.com/brthor/Dockerize.NET
+    - title: FlubuCore
+      description: "A cross platform build and deployment automation system for building projects and executing deployment scripts using C# code."
+      url: https://github.com/dotnetcore/FlubuCore
+    - title: GitInfo
+      description: "Git and SemVer Info from MSBuild, C# and VB."
+      url: https://github.com/kzu/GitInfo
+    - title: GitVersioning
+      description: Stamp your assemblies and NuGet packages with a version from a single, simple version.txt file and include git commit IDs for non-official builds.
+      url: https://github.com/AArnott/Nerdbank.GitVersioning
+    - title: go-dotnet
+      description: Go wrapper for the .NET Core Runtime.
+      url: https://github.com/matiasinsaurralde/go-dotnet
+    - title: Image2Docker
+      description: PowerShell module which ports existing Windows application workloads to Docker.
+      url: https://github.com/docker/communitytools-image2docker-win
+    - title: LocalAppVeyor
+      description: Run your AppVeyor builds, locally.
+      url: https://github.com/joaope/LocalAppVeyor
+    - title: msbuild
+      description: The Microsoft Build Engine is a platform for building applications.
+      url: https://github.com/Microsoft/msbuild
+    - title: Nuke
+      description: Cross-platform build automation system.
+      url: https://github.com/nuke-build/nuke
+    - title: Opserver
+      description: Stack Exchange's Monitoring System.
+      url: https://github.com/opserver/Opserver
+    - title: vsts-agent
+      description: Visual Studio Team Services Build and Release Agent.
+      url: https://github.com/Microsoft/vsts-agent/blob/master/README.md
+  - title: Bundling and Minification
+    links:
+    - title: BundlerMinifier
+      description: Visual Studio extension that let's you configure bundling and minification of JS, CSS and HTML files.
+      url: https://github.com/madskristensen/BundlerMinifier
+    - title: JavaScriptViewEngine
+      description: ASP.NET MVC ViewEngine for rendering markup in a JavaScript environment. Ideal for React and Angular server-side rendering.
+      url: https://github.com/pauldotknopf/JavaScriptViewEngine
+    - title: Smidge
+      description: Lightweight runtime CSS/JavaScript file minification, combination, compression & management library for ASP.NET Core.
+      url: https://github.com/Shazwazza/Smidge/
+    - title: Web Markup Minifier
+      description: .NET library that contains a set of markup minifiers. The objective of this project is to improve the performance of web applications by reducing the size of HTML, XHTML and XML code.
+      url: https://github.com/Taritsyn/WebMarkupMin
+  - title: Caching
+    links:
+    - title: CacheManager
+      description: "Open source caching abstraction layer for .NET written in C#. It supports various cache providers and implements many advanced features. [http://cachemanager.michaco.net](http://cachemanager.michaco.net)"
+      url: https://github.com/MichaCo/CacheManager
+    - title: EasyCaching
+      description: Open source caching library that contains basic usages and some advanced usages of caching which can help us to handle caching more easier.
+      url: https://github.com/dotnetcore/EasyCaching
+    - title: Faster
+      description: Fast key-value store from Microsoft Research.
+      url: https://github.com/Microsoft/FASTER/tree/master/cs
+    - title: Foundatio
+      description: Pluggable foundation blocks for building distributed apps.
+      url: https://github.com/exceptionless/Foundatio
+    - title: Microsoft Caching
+      description: Libraries for in-memory caching and distributed caching.
+      url: https://github.com/aspnet/Caching
+    - title: Stack Exchange Redis
+      description: "High performance general purpose redis client for .NET languages (C# etc)."
+      url: https://github.com/StackExchange/StackExchange.Redis
+  - title: CMS
+    links:
+    - title: Awesome-CMS-Core
+      description: Awesome CMS Core is an open source CMS built using ASP.Net Core & ReactJS with module separation concern in mind and provide lastest trend of technology
+      url: https://github.com/SaiGonSoftware/Awesome-CMS-Core
+    - title: Blogifier.Core
+      description: ASP.NET applications to provide common blogging functionality.
+      url: https://github.com/blogifierdotnet/Blogifier.Core
+    - title: Cofoundry
+      description: Open source .NET Core CMS and modular application framework. Code-first, unobtrusive and extensible.
+      url: https://github.com/cofoundry-cms/cofoundry
+    - title: CoreWiki
+      description: Simple ASP.NET Core wiki that we are working on during live coding streams.
+      url: https://github.com/csharpfritz/CoreWiki
+    - title: dasblog-core
+      description: The original DasBlog reimagined with ASP.NET Core
+      url: https://github.com/poppastring/dasblog-core
+    - title: Lynicon
+      description: "O/S ASP.Net Core/.Net Core CMS with paid for modules: JSON content, works with variety of data stores, c# content types"
+      url: https://github.com/jamesej/lyniconanc
+    - title: Miniblog
+      description: An ASP.NET Core blogging engine.
+      url: https://github.com/madskristensen/Miniblog.Core
+    - title: Mixcore CMS
+      description: Open Source CMS powered by DotNet Core. Mixcore CMS is a scalable, open platform for web content management and digital experiences. Mixcore CMS provides deep capabilities and endless flexibility on the web.
+      url: https://github.com/mixcore/mix.core
+    - title: NetCoreCMS
+      description: An Open source ASP.NET Core 2.0 CMS. It currently supports MySQL and planned to implement MSSQL, SQLite and PostgreSQL. Also it is a modular CMS supports theme, skin, custom layout, widgets, multiple language (En, BN).
+      url: https://github.com/OnnoRokomSoftware/NetCoreCMS
+    - title: Orchard Core CMS
+      description: Open Source Content Management System built with ASP.NET Core on top of a Modular and Extensible Application Framework.
+      url: https://github.com/OrchardCMS/OrchardCore
+    - title: Piranha CMS
+      description: A Lightweight & Unobtrusive Open Source CMS for ASP.NET Core and Entity Framework Core.
+      url: https://github.com/piranhacms/piranha.core
+    - title: Platformus
+      description: Free, open source and cross-platform CMS based on ASP.NET Core 1.0 and ExtCore framework.
+      url: https://github.com/Platformus
+    - title: SimpleContent
+      description: Simple, yet flexible content and blog engine for ASP.NET Core that can work with or without a database.
+      url: https://github.com/joeaudette/cloudscribe.SimpleContent
+    - title: Squidex
+      description: Headless CMS, based on MongoDB, CQRS and Event Sourcing.
+      url: https://github.com/Squidex/squidex
+    - title: Swastika I/O Core CMS
+      description: Open source ASP.NET Core 2.x CMS. It currently supports MS SQL and planned to implement MSSQL, SQLite in the near future. It has many built-in features out of the box like multilanguage support, theme, template...
+      url: https://github.com/Swastika-IO/Swastika-IO-Core
+    - title: Umbraco
+      description: An extensible and friendly Open source ASP.NET Core CMS
+      url: https://github.com/umbraco/umbraco-cms
+    - title: Weapsy
+      description: Open source ASP.NET Core CMS based on DDD and CQRS. It supports MSSQL, MySQL, SQLite and PostgreSQL out of the box.
+      url: https://github.com/Weapsy/Weapsy
+    - title: Wyam
+      description: Modular static content and static site generator.
+      url: https://github.com/Wyamio/Wyam
+    - title: ZKEACMS
+      description: Visual design, build site onlie by drag and drop.
+      url: https://github.com/SeriaWei/ZKEACMS.Core
+  - title: Code Analysis and Metrics
+    links:
+    - title: awesome-static-analysis
+      description: Curated list of static analysis tools, linters and code quality checkers for various programming languages.
+      url: https://github.com/mre/awesome-static-analysis
+    - title: CodeFormatter
+      description: Tool that uses Roslyn to automatically rewrite the source to follow netfx coding styles. [Nuget Package](https://www.nuget.org/packages/Dotnet.CodeFormatter.BuildTask.Fork)
+      url: https://github.com/dotnet/codeformatter
+    - title: DevSkim
+      description: A set of IDE plugins and rules that provide security "linting" capabilities.
+      url: https://github.com/Microsoft/DevSkim
+    - title: RefactoringEssentials
+      description: Refactoring Essentials for Visual Studio.
+      url: https://github.com/icsharpcode/RefactoringEssentials
+    - title: roslyn-analyzers
+      description: .NET Compiler Platform ("Roslyn") Analyzers.
+      url: https://github.com/dotnet/roslyn-analyzers
+    - title: StyleCopAnalyzers
+      description: StyleCop rules using the .NET Compiler Platform.
+      url: https://github.com/DotNetAnalyzers/StyleCopAnalyzers
+    - title: AppMetrics
+      description: App Metrics is an open-source and cross-platform .NET library used to record and report metrics within an application and reports it's health.
+      url: https://github.com/alhardy/AppMetrics
+    - title: Audit.NET
+      description: Small framework to audit .NET object changes.
+      url: https://github.com/thepirat000/Audit.NET
+    - title: BenchmarkDotNet
+      description: Powerful .NET library for benchmarking.
+      url: https://github.com/dotnet/BenchmarkDotNet
+    - title: coverlet
+      description: Cross platform code coverage library for .NET Core.
+      url: https://github.com/tonerdo/coverlet
+    - title: Foundatio
+      description: A common interface with in memory, redis, StatsD, and Metrics.NET implementations.
+      url: "https://github.com/exceptionless/Foundatio#metrics"
+    - title: MiniCover
+      description: Minimalist Code Coverage Tool for .NET Core.
+      url: https://github.com/lucaslorentz/minicover
+    - title: NBench
+      description: Performance benchmarking and testing framework for .NET applications.
+      url: https://github.com/petabridge/NBench
+    - title: Nexogen.Libraries.Metrics
+      description: Library for collecting application metrics in .NET and exporting them to Prometheus.
+      url: https://github.com/nexogen-international/Nexogen.Libraries.Metrics
+    - title: OpenCover
+      description: Code coverage tool for .NET 2 and above (WINDOWS OS only), support for 32 and 64 processes with both branch and sequence points.
+      url: https://github.com/OpenCover/opencover
+    - title: PerformanceMonitor
+      description: .NET Core Application Performance Monitor.
+      url: https://github.com/dotnet-architecture/PerformanceMonitor
+    - title: prometheus-net
+      description: .NET Client for [https://prometheus.io](https://prometheus.io).
+      url: https://github.com/prometheus-net/prometheus-net
+    - title: Prometheus.Client
+      description: .NET Client for [Prometheus](https://prometheus.io).
+      url: https://github.com/PrometheusClientNet/Prometheus.Client
+    - title: Prometheus.Client.MetricPusher
+      description: Push metrics to a PushGateaway for the Prometheus.Client.
+      url: https://github.com/PrometheusClientNet/Prometheus.Client.MetricPusher
+    - title: Prometheus.Client.AspNetCore
+      description: Middleware for the Prometheus.Client.
+      url: https://github.com/PrometheusClientNet/Prometheus.Client.AspNetCore
+    - title: Prometheus.Client.MetricServer
+      description: MetricServer for the Prometheus.Client.
+      url: https://github.com/PrometheusClientNet/Prometheus.Client.MetricServer
+    - title: Prometheus.Client.HttpRequestDurations
+      description: Metrics logging of request durations for the Prometheus.Client.
+      url: https://github.com/PrometheusClientNet/Prometheus.Client.HttpRequestDurations
+  - title: Compression
+    links:
+    - title: lz4net
+      description: Ultra fast compression algorithm for all .NET platforms.
+      url: https://github.com/MiloszKrajewski/K4os.Compression.LZ4
+    - title: sharpcompress
+      description: "Fully managed C# library to deal with many compression types and formats."
+      url: https://github.com/adamhathcock/sharpcompress
+  - title: Compilers, Transpilers and Languages
+    links:
+    - title: Fable
+      description: "F# to JavaScript Compiler."
+      url: https://github.com/fable-compiler/Fable
+    - title: fparsec
+      description: "A parser combinatory library for F# and C#."
+      url: https://github.com/stephan-tolksdorf/fparsec
+    - title: IL2C
+      description: A translator for ECMA-335 CIL/MSIL to C language.
+      url: https://github.com/kekyo/IL2C
+    - title: Mond
+      description: "A dynamically typed scripting language written in C# with a REPL, debugger, and simple embedding API."
+      url: https://github.com/Rohansi/Mond
+    - title: peachpie
+      description: Open-source PHP compiler to .NET.
+      url: https://github.com/peachpiecompiler/peachpie
+    - title: Pidgin
+      description: "A lightweight, fast and flexible parsing library for C#, developed at Stack Overflow."
+      url: https://github.com/benjamin-hodgson/Pidgin
+    - title: roslyn
+      description: "The .NET Compiler Platform (\"Roslyn\") provides open-source C# and Visual Basic compilers with rich code analysis APIs."
+      url: https://github.com/dotnet/roslyn
+    - title: Sprache
+      description: "Tiny C# Monadic Parser Framework."
+      url: https://github.com/sprache/Sprache
+  - title: Cryptography
+    links:
+    - title: BCrypt.Net
+      description: Bringing updates to the original bcrypt package.
+      url: https://github.com/BcryptNet/bcrypt.net
+    - title: BCrypt.NET-Core
+      description: .NET Core port of BCrypt.NET used to store passwords securely.
+      url: https://github.com/neoKushan/BCrypt.Net-Core
+    - title: BouncyCastle PCL
+      description: "The Bouncy Castle Crypto package is a C# implementation of cryptographic algorithms and protocols."
+      url: https://github.com/onovotny/BouncyCastle-PCL
+    - title: multiformats
+      description: A general purpose hashing library, but a library to encode/decode Multihashes which is a "container" describing what hash algorithm the digest is calculated with.
+      url: https://github.com/multiformats/cs-multihash
+    - title: nsec
+      description: NSec is a new cryptographic library for .NET Core based on libsodium.
+      url: https://github.com/ektrah/nsec
+    - title: SecurityDriven.Inferno
+      description: Hig level crypto library used .Net primitives, has been professionally audited.
+      url: github.com/sdrapkin/SecurityDriven.Inferno
+  - title: Database
+    links:
+    - title: DBreeze
+      description: "C# .NET MONO NOSQL (key value store embedded) ACID multi-paradigm database management system."
+      url: https://github.com/hhblaze/DBreeze
+    - title: JsonFlatFileDataStore
+      description: Simple JSON flat file data store with support for typed and dynamic data.
+      url: https://github.com/ttu/json-flatfile-datastore
+    - title: LiteDB
+      description: ".NET NoSQL Document Store in a single data file - [http://www.litedb.org](http://www.litedb.org)."
+      url: https://github.com/mbdavid/LiteDB
+    - title: NoDb
+      description: "\"no database\" file system storage for .NET Core/ASP.NET Core because not every project needs a database."
+      url: https://github.com/joeaudette/NoDb
+    - title: marten
+      description: Postgresql as a Document Database and Event Store for .NET Applications [http://jasperfx.github.io/marten](http://jasperfx.github.io/marten).
+      url: https://github.com/JasperFx/marten
+    - title: StringDB
+      description: StringDB is a modular, key/value pair archival DB designed to consume *tiny* amounts of ram & produce *tiny* databases.
+      url: https://github.com/SirJosh3917/StringDB
+    - title: yessql
+      description: .NET document database working on any RDBMS.
+      url: https://github.com/sebastienros/yessql
+  - title: Database Drivers
+    links:
+    - title: cassandra-csharp-driver
+      description: "DataStax C# Driver for Apache Cassandra."
+      url: https://github.com/datastax/csharp-driver
+    - title: confluent-kafka-dotnet
+      description: Confluent's Apache Kafka .NET client.
+      url: https://github.com/confluentinc/confluent-kafka-dotnet
+    - title: couchbase-lite-net
+      description: A lightweight, document-oriented (NoSQL), syncable database engine for .NET.
+      url: https://github.com/couchbase/couchbase-lite-net
+    - title: MongoDB.Driver
+      description: .NET Driver for MongoDB.
+      url: https://github.com/mongodb/mongo-csharp-driver
+    - title: MongoDB.Entities
+      description: A data access library for MongoDB with an elegant api, LINQ support and built-in entity relationship management
+      url: https://github.com/dj-nitehawk/MongoDB.Entities
+    - title: mysql-connector-net
+      description: Connector/Net is a fully-managed ADO.NET driver for MySQL.
+      url: https://github.com/mysql/mysql-connector-net/tree/8.0
+    - title: MySqlConnector
+      description: Async MySQL Connector for .NET and .NET Core.
+      url: https://github.com/mysql-net/MySqlConnector
+    - title: neo4j-dotnet-driver
+      description: Neo4j Bolt driver for .NET.
+      url: https://github.com/neo4j/neo4j-dotnet-driver
+    - title: Neo4jClient
+      description: .NET client binding for Neo4j.
+      url: https://github.com/Readify/Neo4jClient
+    - title: npgsql
+      description: ".NET data provider for PostgreSQL. It allows any program developed for .NET framework to access a PostgreSQL database server. It is implemented in 100% C# code. PostgreSQL versions since 9.1 are officially supported, others may work. [http://www.npgsql.org](http://www.npgsql.org)"
+      url: https://github.com/npgsql/npgsql
+    - title: ravendb
+      description: Linq enabled document database for .NET.
+      url: https://github.com/ayende/ravendb/tree/v4.0
+    - title: RethinkDb.Driver
+      description: "C#/.NET RethinkDB driver with 100% ReQL API coverage."
+      url: https://github.com/bchavez/RethinkDb.Driver
+    - title: progaudi.tarantool
+      description: .NET client for Tarantool NoSql database.
+      url: https://github.com/progaudi/progaudi.tarantool
+  - title: Database Tools and Utilities
+    links:
+    - title: DbUp
+      description: .NET library that helps you to deploy changes to SQL Server databases. It tracks which SQL scripts have been run already, and runs the change scripts that are needed to get your database up to date.
+      url: https://github.com/DbUp/DbUp
+    - title: Evolve
+      description: Simple database migration tool that uses plain SQL scripts. Inspired by Flyway.
+      url: https://github.com/lecaillon/Evolve
+    - title: EFCorePowerTools
+      description: "Entity Framework Core Power Tools - reverse engineering, migrations and model visualization for EF Core."
+      url: https://github.com/ErikEJ/EFCorePowerTools
+    - title: fluentmigrator
+      description: Migration framework for .NET much like Ruby on Rails Migrations.
+      url: https://github.com/fluentmigrator/fluentmigrator
+    - title: monitor-table-change-with-sqltabledependency
+      description: Get SQL Server notification on record table change.
+      url: https://github.com/christiandelbianco/monitor-table-change-with-sqltabledependency
+    - title: NReco.PivotData
+      description: In-memory data cube with OLAP operations and PivotTable data model.
+      url: https://www.nuget.org/packages/NReco.PivotData
+    - title: roundhouse
+      description: Database Migration Utility for .NET using sql files and versioning based on source control.
+      url: https://github.com/chucknorris/roundhouse
+    - title: SapphireDb
+      description: "Server implementation of SapphireDb, a framework for easy development of applications with realtime data synchronization and a self hosted alternative to firebase realtime database/firestore for asp.net core and ef core. Check out the documentation for more details: [Documentation](https://sapphire-db.com)"
+      url: https://github.com/SapphireDb/SapphireDb
+    - title: SharpRepository
+      description: "SharpRepository is a generic repository written in C# which includes support for various relational, document and object databases including Entity Framework, RavenDB, MongoDb and Db4o. SharpRepository includes Xml and InMemory repository implementations as well."
+      url: https://github.com/SharpRepository/SharpRepository
+    - title: TrackableEntities.Core
+      description: Change-tracking across service boundaries with .NET Core.
+      url: https://github.com/TrackableEntities/TrackableEntities.Core
+    - title: Mongo.Migration
+      description: "Mongo.Migration is designed for the [MongoDB C# Driver]( https://github.com/mongodb/mongo-csharp-driver) to migrate your documents easily and on-the-fly. No more downtime for schema-migrations. Just write small and simple migrations. [Link]( https://github.com/SRoddis/Mongo.Migration)"
+      url: https://github.com/SRoddis/Mongo.Migration
+    - title: EntityFrameworkCore.DataEncryption
+      description: A plugin for Microsoft.EntityFrameworkCore to add support of encrypted fields using built-in or custom encryption providers.
+      url: https://github.com/Eastrall/EntityFrameworkCore.DataEncryption
+  - title: Date and Time
+    links:
+    - title: Exceptionless.DateTimeExtensions
+      description: DateTimeRange, Business Day and various DateTime, DateTimeOffset, TimeSpan extension methods.
+      url: https://github.com/exceptionless/Exceptionless.DateTimeExtensions
+    - title: FluentDateTime
+      description: Allows you to write cleaner DateTime expressions and operation. Partially inspired by Ruby DateTime Extensions.
+      url: https://github.com/FluentDateTime/FluentDateTime
+    - title: nodatime
+      description: Better date and time API for .NET [http://nodatime.org](http://nodatime.org).
+      url: https://github.com/nodatime/nodatime
+  - title: Distributed Computing
+    links:
+    - title: AspNetCore.Diagnostics.HealthChecks
+      description: Enterprise HealthChecks for ASP.NET Core Diagnostics Package
+      url: https://github.com/xabaril/AspNetCore.Diagnostics.HealthChecks
+    - title: BeatPulse
+      description: Enable load balancers to monitor the status of deployed Web applications
+      url: https://github.com/Xabaril/BeatPulse
+    - title: Foundatio
+      description: Pluggable foundation blocks for building distributed apps
+      url: https://github.com/exceptionless/Foundatio
+    - title: jasper
+      description: Next generation application development framework for .NET
+      url: https://github.com/JasperFx/jasper
+    - title: Rafty
+      description: RAFT consensus in .NET Core
+      url: https://github.com/ThreeMammals/Rafty
+    - title: Obvs
+      description: An observable microservice bus .NET library that wraps the underlying transport in simple Rx based interfaces
+      url: https://github.com/christopherread/Obvs
+    - title: Ocelot
+      description: API Gateway created using .NET Core
+      url: https://github.com/ThreeMammals/Ocelot
+    - title: OpenTracing
+      description: Vendor-neutral APIs and instrumentation for distributed tracing
+      url: https://github.com/opentracing/opentracing-csharp
+    - title: Polly
+      description: .NET 3.5 / 4.0 / 4.5 / PCL library that allows developers to express transient exception and fault handling policies such as Retry, Retry Forever, Wait and Retry or Circuit Breaker in a fluent manner
+      url: https://github.com/App-vNext/Polly
+    - title: ProxyKit
+      description: Toolkit to create code-first HTTP reverse proxies on ASP.NET Core
+      url: https://github.com/damianh/ProxyKit
+  - title: E-Commerce and Payments
+    links:
+    - title: nopCommerce
+      description: Free open-source ecommerce shopping cart (ASP.NET MVC / ASP.NET Core MVC ) with a vast community and a market place full of new features, themes and plugins.
+      url: https://github.com/nopSolutions/nopCommerce
+    - title: GrandNode
+      description: Multi-platform, free, open source ecommerce shopping cart based on ASP.NET Core 2.1 and MongoDB derived from [nopCommerce](https://github.com/nopSolutions/nopCommerce).
+      url: https://github.com/grandnode/grandnode
+    - title: PayPal
+      description: .NET SDK for PayPal's RESTful APIs.
+      url: https://github.com/paypal/PayPal-NET-SDK
+    - title: SimplCommerce
+      description: Super simple ecommerce system built on .NET Core.
+      url: https://github.com/simplcommerce/SimplCommerce
+    - title: Stripe
+      description: Typed .NET clients for stripe.com REST APIs.
+      url: https://github.com/ServiceStack/Stripe
+  - title: Exceptions
+    links:
+    - title: Demystifier
+      description: High performance understanding for stack traces (Make error logs more productive).
+      url: https://github.com/benaadams/Ben.Demystifier
+    - title: Exceptionless
+      description: Exceptionless .NET Client
+      url: https://github.com/exceptionless/Exceptionless.Net
+    - title: GlobalExceptionHandlerDotNet
+      description: GlobalExceptionHandlerDotNet allows you to configure exception handling as a convention with your ASP.NET Core application pipeline as opposed to explicitly handling them within each controller action.
+      url: https://github.com/JosephWoodward/GlobalExceptionHandlerDotNet
+    - title: Sentry
+      description: .NET SDK for Sentry, an Open-source error tracking that helps developers monitor and fix crashes in real time.
+      url: https://github.com/getsentry/sentry-dotnet
+  - title: Functional Programming
+    links:
+    - title: CSharpFunctionalExtensions
+      description: "Functional Extensions for C#."
+      url: https://github.com/vkhorikov/CSharpFunctionalExtensions
+    - title: DynamicData
+      description: Reactive collections based on Rx.NET.
+      url: https://github.com/RolandPheasant/DynamicData
+    - title: echo-process
+      description: "Actor library for C# with additional modules that support persistence to Redis, as well as JS integration."
+      url: https://github.com/louthy/echo-process
+    - title: FsCheck
+      description: Random Testing for .NET.
+      url: https://github.com/fscheck/FsCheck
+    - title: Giraffe
+      description: "A native functional ASP.NET Core web framework for F# developers."
+      url: https://github.com/dustinmoris/Giraffe
+    - title: language-ext
+      description: "C# functional language extensions and 'Erlang like' concurrency system."
+      url: https://github.com/louthy/language-ext
+    - title: LaYumba.Functional
+      description: "Utility library for programming functionally in C#."
+      url: https://github.com/la-yumba/functional-csharp-code
+    - title: NetMQ.ReactiveExtensions
+      description: Effortlessly send messages anywhere on the network using Reactive Extensions (RX). Transport protocol is ZeroMQ.
+      url: https://github.com/NetMQ/NetMQ.ReactiveExtensions
+    - title: Optional
+      description: "A robust option type for C#."
+      url: https://github.com/nlkl/Optional
+    - title: reactive-streams-dotnet
+      description: "[Reactive Streams](http://www.reactive-streams.org/) for .NET."
+      url: https://github.com/reactive-streams/reactive-streams-dotnet
+    - title: ReactiveUI
+      description: A MVVM framework that integrates with the Reactive Extensions for .NET to create elegant, testable User Interfaces that run on any mobile or desktop platform.
+      url: https://github.com/reactiveui/ReactiveUI
+    - title: Rx.NET
+      description: The [Reactive Extensions](http://reactivex.io) for .NET.
+      url: https://github.com/Reactive-Extensions/Rx.NET
+    - title: Qactive
+      description: Reactive queryable observable framework. `4.x.x or above`
+      url: https://github.com/RxDave/Qactive
+    - title: sodium
+      description: Functional Reactive Programming (FRP) Library. `4.x.x or above`
+      url: https://github.com/SodiumFRP/sodium/tree/master/
+  - title: Graphics
+    links:
+    - title: GLFWDotNet
+      description: .NET bindings for GLFW.
+      url: https://github.com/smack0007/GLFWDotNet
+    - title: ImageProcessor
+      description: A fluent wrapper around System.Drawing for the processing of image files [http://imageprocessor.org](http://imageprocessor.org). `4.5.x or above`
+      url: https://github.com/JimBobSquarePants/ImageProcessor
+    - title: ImageSharp
+      description: "Cross-platform library for processing of image files written in C#."
+      url: https://github.com/SixLabors/ImageSharp
+    - title: LibVLCSharp
+      description: .NET/Mono bindings for libvlc, the multimedia framework powering the VLC applications made by VideoLAN.
+      url: https://github.com/videolan/libvlcsharp
+    - title: Magick.NET
+      description: The .NET library for ImageMagick.
+      url: https://github.com/dlemstra/Magick.NET
+    - title: MagicScaler
+      description: MagicScaler high-performance, high-quality image processing pipeline for .NET
+      url: https://github.com/saucecontrol/PhotoSauce
+    - title: QRCoder
+      description: "A pure C# Open Source QR Code implementation."
+      url: https://github.com/codebude/QRCoder
+    - title: SharpBgfx
+      description: "C# bindings for the bgfx graphics library."
+      url: https://github.com/MikePopoloski/SharpBgfx
+    - title: Structure.Sketching
+      description: Image processing library for use in .NET applications that supports .NET Core.
+      url: https://github.com/JaCraig/Structure.Sketching
+    - title: veldrid
+      description: A low-level, hardware-accelerated 3D graphics library for .NET.
+      url: https://github.com/mellinoe/veldrid
+    - title: ZXing.Net
+      description: .Net port of the original java-based barcode reader and generator library zxing.
+      url: https://github.com/micjahn/ZXing.Net/
+  - title: GUI
+    links:
+    - title: AdonisUI
+      description: Lightweight UI toolkit for WPF applications offering classic but enhanced windows visuals.
+      url: https://github.com/benruehl/adonis-ui
+    - title: Avalonia
+      description: A multi-platform .NET UI framework (formerly known as Perspex).
+      url: https://github.com/AvaloniaUI/Avalonia
+    - title: AvaloniaEdit
+      description: "The Avalonia-based text editor component forked from [AvalonEdit](https://github.com/icsharpcode/AvalonEdit) [HandyControls](https://github.com/ghost1372/HandyControls) - Contains some simple and commonly used WPF controls."
+      url: https://github.com/AvaloniaUI/AvaloniaEdit/
+    - title: Lara
+      description: "Lara Web Engine is a library for developing Web user interfaces in C#"
+      url: https://github.com/integrativesoft/lara
+    - title: ShellProgressBar
+      description: library to create progress bars in console programs
+      url: https://github.com/Mpdreamz/shellprogressbar
+    - title: Qml.Net
+      description: A cross-platform Qml/.NET integration for Mono/.NET/.NET Core.
+      url: https://github.com/pauldotknopf/Qml.Net
+    - title: WinApi
+      description: A simple, direct, ultra-thin CLR library for high-performance Win32 Native Interop with automation, windowing, DirectX, OpenGL and Skia helpers.
+      url: https://github.com/prasannavl/WinApi
+  - title: IDE
+    links:
+    - title: Mono
+      description: MonoDevelop enables developers to quickly write desktop and web applications on Linux, Windows and Mac OS X. It also makes it easy for developers to port .NET applications created with Visual Studio to Linux and Mac OS X maintaining a single code base for all platforms.
+      url: https://github.com/mono/monodevelop
+    - title: rider
+      description: "Cross-platform C# IDE based on the IntelliJ platform and ReSharper."
+      url: https://www.jetbrains.com/rider/
+    - title: Omnisharp
+      description: "Family of Open Source projects, each with one goal: To enable a great .NET experience in YOUR editor of choice."
+      url: http://www.omnisharp.net/
+    - title: SharpDevelop
+      description: "SharpDevelop is a free Integrated Development Environment (IDE) for C#, VB.NET, Boo, IronPython, IronRuby and F# projects on Microsoft's .NET platform. It is written (almost) entirely in C#, and comes with features you would expect in an IDE plus a few more."
+      url: https://github.com/icsharpcode/SharpDevelop
+    - title: Visual Studio Code
+      description: New type of tool that combines the simplicity of a code editor with what developers need for their core edit-build-debug cycle. Code provides comprehensive editing and debugging support, an extensibility model, and lightweight integration with existing tools.
+      url: https://github.com/Microsoft/vscode
+    - title: Visual Studio Community
+      description: Free editor for individual developers, open source projects, academic research, education, and small professional teams.
+      url: https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx
+  - title: Internationalization
+    links:
+    - title: Localization
+      description: Localization abstractions and implementations for ASP.NET Core applications.
+      url: https://github.com/aspnet/Localization
+    - title: NetCoreStack.Localization
+      description: Database Resource Localization for .NET Core with Entity Framework and In Memory Cache
+      url: https://github.com/NetCoreStack/Localization
+    - title: Westwind.Globalization
+      description: Database driven resource localization for .NET applications.
+      url: https://github.com/RickStrahl/Westwind.Globalization
+  - title: IOC
+    links:
+    - title: AutoDI
+      description: Super-fast compile-time dependency injection using IL weaving.
+      url: https://github.com/Keboo/AutoDI
+    - title: Autofac
+      description: Addictive .NET IoC container.
+      url: https://github.com/autofac/Autofac
+    - title: Castle.Windsor
+      description: Castle Windsor is a best of breed, mature Inversion of Control container available for .NET.
+      url: https://github.com/castleproject/Windsor
+    - title: DryIoc
+      description: Fast, small, full-featured IoC Container for .NET.
+      url: https://github.com/dadhi/DryIoc
+    - title: Grace
+      description: Grace is a feature rich Dependency Injection Container designed with ease of use and performance in mind.
+      url: https://github.com/ipjohnson/Grace
+    - title: Inyector
+      description: Dependency Injection Automation for AspNetCore
+      url: https://github.com/davidrevoledo/Inyector
+    - title: Lamar
+      description: Fast Inversion of Control Tool and Sundry Items of Roslyn Chicanery.
+      url: https://github.com/JasperFx/lamar
+    - title: LightInject
+      description: Ultra lightweight IoC container.
+      url: https://github.com/seesharper/LightInject
+    - title: SimpleInjector
+      description: Easy, flexible, and fast Dependency Injection library that promotes best practice to steer developers towards the pit of success.
+      url: https://github.com/simpleinjector/SimpleInjector
+    - title: Stashbox
+      description: A lightweight, portable dependency injection framework for .NET based solutions.
+      url: https://github.com/z4kn4fein/stashbox
+    - title: Unity
+      description: A lightweight, extensible dependency injection container.
+      url: https://github.com/unitycontainer/unity
+  - title: Logging
+    links:
+    - title: common-logging
+      description: Portable logging abstraction for .NET.
+      url: https://github.com/net-commons/common-logging
+    - title: dnxcore-logging-logstash
+      description: Logstash logging extension for .NET Core applications with UDP and Redis transports.
+      url: https://github.com/jvandevelde/dnxcore-logging-logstash
+    - title: ElmahCore
+      description: Error logging library that includes features like error filtering and the ability to view the error log from a web page.
+      url: https://github.com/ElmahCore/ElmahCore
+    - title: Exceptionless
+      description: Exceptionless .NET Client
+      url: https://github.com/exceptionless/Exceptionless.Net
+    - title: Foundatio
+      description: A fluent logging api that can be used to log messages throughout your application.
+      url: "https://github.com/exceptionless/Foundatio#logging"
+    - title: Karambolo.Extensions.Logging.File
+      description: A lightweight library which implements file logging for the built-in .NET Core logging framework (Microsoft.Extensions.Logging).
+      url: https://github.com/adams85/filelogger
+    - title: LibLog
+      description: Single file for you to either copy/paste or install via nuget, into your library/ framework/ application to provide a logging abstraction.
+      url: https://github.com/damianh/LibLog
+    - title: log4net
+      description: log4net is a port of the excellent Apache log4j™ framework to the Microsoft® .NET runtime.
+      url: https://github.com/apache/logging-log4net
+    - title: NLog
+      description: Advanced .NET, Silverlight and Xamarin Logging with support for structured and non structured logging.
+      url: https://github.com/NLog/NLog
+    - title: NLog for ASP.NET and ASP.NET Core
+      description: NLog integration for ASP.NET & ASP.NET Core 1-3
+      url: https://github.com/NLog/NLog.Web
+    - title: NLog.Extensions.Logging
+      description: NLog Provider for Microsoft.Extensions.Logging for .NET Standard libraries and .NET Core applications
+      url: https://github.com/NLog/NLog.Extensions.Logging
+    - title: NLog.Windows.Forms
+      description: NLog targets specific for Windows.Forms
+      url: https://github.com/NLog/NLog.Windows.Forms
+    - title: NLog.MailKit
+      description: Alternative Mail target using the using MailKit library
+      url: https://github.com/NLog/NLog.MailKit
+    - title: Q42.Logging.ApplicationInsights
+      description: Log appender for the build in ASP.NET Core logging to send all logs to Application Insights.
+      url: https://github.com/Q42/Q42.Logging.ApplicationInsights
+    - title: serilog
+      description: Simple .NET logging with fully-structured events.
+      url: https://github.com/serilog/serilog
+    - title: serilog-aspnetcore
+      description: Serilog integration for ASP.NET Core 2+.
+      url: https://github.com/serilog/serilog-aspnetcore
+    - title: Serilog.Exceptions
+      description: Serilog.Exceptions is an add-on to [Serilog](https://serilog.net/) to log exception details and custom properties that are not output in Exception.ToString().
+      url: https://github.com/RehanSaeed/Serilog.Exceptions
+    - title: Serilog.Settings.Configuration
+      description: A Serilog configuration provider that reads from Microsoft.Extensions.Configuration.
+      url: https://github.com/serilog/serilog-settings-configuration
+    - title: SEQ
+      description: Seq collects data over HTTP, while your applications use the best available structured logging APIs for your platform.
+      url: https://getseq.net
+  - title: Machine Learning and Data Science
+    links:
+    - title: Accord
+      description: Machine learning, computer vision, statistics and general scientific computing for .NET.
+      url: https://github.com/accord-net/framework
+    - title: Catalyst
+      description: Cross-platform Natural Language Processing (NLP) library inspired by spaCy, with pre-trained models, out-of-the box support for training word and document embeddings, and flexible entity recognition models. Part of the [SciSharp Stack](https://scisharp.github.io/SciSharp/)
+      url: https://github.com/curiosity-ai/catalyst
+    - title: ML.NET
+      description: Cross-platform open-source machine learning framework which makes machine learning accessible to .NET developers [http://dot.net/ml](http://dot.net/ml).
+      url: https://github.com/dotnet/machinelearning
+    - title: Spreads
+      description: Series and Panels for Real-time and Exploratory Analysis of Data Streams.
+      url: https://github.com/Spreads/Spreads/
+    - title: TensorFlowSharp
+      description: TensorFlow API for .NET languages.
+      url: https://github.com/migueldeicaza/TensorFlowSharp
+    - title: WaveFunctionCollapse
+      description: itmap & tilemap generation from a single example with the help of ideas from quantum mechanics.
+      url: https://github.com/mxgmn/WaveFunctionCollapse
+    - title: SiaNet
+      description: "A C# deep learning library, human friendly, CUDA/OpenCL supported, well structured, easy to extend"
+      url: https://github.com/SciSharp/SiaNet
+  - title: Mail
+    links:
+    - title: FluentEmail
+      description: All in one email sender for .NET and .NET Core
+      url: https://github.com/lukencode/FluentEmail
+    - title: MailBody
+      description: Create transactional email with a fluent interface (.NET).
+      url: https://github.com/doxakis/MailBody
+    - title: MailKit
+      description: Cross-platform .NET library for IMAP, POP3, and SMTP.
+      url: https://github.com/jstedfast/MailKit
+    - title: MailMergeLib
+      description: SMTP mail client library which provides comfortable mail merge capabilities for text, inline images and attachments, as well as good throughput and fault tolerance for sending mail messages.
+      url: https://github.com/axuno/MailMergeLib
+    - title: MimeKit
+      description: Cross-platform .NET MIME creation and parser library with support for S/MIME, PGP, DKIM, TNEF and Unix mbox spools.
+      url: https://github.com/jstedfast/MimeKit
+    - title: netDumbster
+      description: a .Net Fake SMTP Server used for testing. Clone of the popular Dumbster.
+      url: https://github.com/cmendible/netDumbster
+    - title: Papercut
+      description: Simple Desktop SMTP Server
+      url: https://github.com/ChangemakerStudios/Papercut
+    - title: PreMailer.Net
+      description: "C# library that moves your stylesheets to inline style attributes, for maximum compatibility with E-mail clients."
+      url: https://github.com/milkshakesoftware/PreMailer.Net
+    - title: SendGrid Client
+      description: "C# library for the SendGrid v3 mail endpoint."
+      url: https://github.com/0xdeafcafe/sendgrid-dotnet
+    - title: SmtpServer
+      description: Library to create your own SMTP server.
+      url: https://github.com/cosullivan/SmtpServer
+    - title: StrongGrid
+      description: Client for SendGrid's v3 API. Not only allows you to send emails, but also allows you to bulk import contacts, manage lists and segments, create custom fields for your lists, etc. Also includes a parser for SendGrid Webhooks.
+      url: https://github.com/Jericho/StrongGrid
+  - title: Mathematics
+    links:
+    - title: AutoDiff
+      description: A library that provides fast, accurate and automatic differentiation (computes derivative / gradient) of mathematical functions.
+      url: https://github.com/alexshtf/autodiff
+    - title: UnitConversion
+      description: Expansible Unit Conversion Library for .NET Core and .NET Framework.
+      url: https://github.com/Stratajet/UnitConversion
+    - title: UnitsNet
+      description: Units.NET gives you all the common units of measurement and the conversions between them.
+      url: https://github.com/angularsen/UnitsNet
+  - title: Media
+    links:
+    - title: MetadataExtractor
+      description: Extracts metadata from media (images, video, audio) with a simple to use API.
+      url: https://github.com/drewnoakes/metadata-extractor-dotnet
+  - title: Misc
+    links:
+    - title: AdvanceDLSupport
+      description: Library to improve P/Invoke-ing native code. Interact with native objects as if they were first class objects.
+      url: https://github.com/Firwood-Software/AdvanceDLSupport
+    - title: AngleSharp
+      description: The ultimate angle brackets parser library. It parses HTML5, MathML, SVG and CSS to construct a DOM based on the official W3C specification. Comparable to beautifulsoup4 of python.
+      url: https://github.com/AngleSharp/AngleSharp
+    - title: AgileMapper
+      description: AgileMapper is a zero-configuration, highly-configurable object-object mapper with viewable execution plans.
+      url: https://github.com/agileobjects/AgileMapper
+    - title: AspNetCore Extension Library
+      description: ASP.NET Core Extension Library.
+      url: https://github.com/sgjsakura/AspNetCore
+    - title: AutoMapper
+      description: Convention-based object-object mapper in .NET.
+      url: https://github.com/AutoMapper/AutoMapper
+    - title: Baget
+      description: A lightweight NuGet server.
+      url: https://github.com/loic-sharma/BaGet
+    - title: Bleak
+      description: A Windows native DLL injection library.
+      url: https://github.com/Akaion/Bleak
+    - title: Bullseye
+      description: A .NET package for describing and running targets and their dependencies.
+      url: https://github.com/adamralph/bullseye/
+    - title: Castle.Core
+      description: Castle Core, including Castle DynamicProxy, Logging Services and DictionaryAdapter [http://www.castleproject.org](http://www.castleproject.org).
+      url: https://github.com/castleproject/Core
+    - title: Chessie
+      description: Railway-oriented programming for .NET [http://fsprojects.github.io/Chessie](http://fsprojects.github.io/Chessie).
+      url: https://github.com/fsprojects/Chessie
+    - title: CliWrap
+      description: Wrapper for command line interfaces.
+      url: https://github.com/Tyrrrz/CliWrap
+    - title: commanddotnet
+      description: Model your command line application interface in a class.
+      url: https://github.com/bilal-fazlani/commanddotnet
+    - title: CommonMark.NET
+      description: "The implementation of CommonMark specification in C# for converting Markdown documents to HTML."
+      url: https://github.com/Knagis/CommonMark.NET
+    - title: ConsoleTableExt
+      description: Fluent library to create table for .NET console application.
+      url: https://github.com/minhhungit/ConsoleTableExt
+    - title: CoordinateSharp
+      description: A library that can quickly format and convert geographic coordinates as well as provide location based sun and moon information (sunset, sunrise, moon illumination, etc...).
+      url: https://github.com/Tronald/CoordinateSharp
+    - title: datatables
+      description: Microsoft ASP.NET server-side support and helpers for jQuery DataTables.
+      url: https://github.com/ALMMa/datatables.aspnet/tree/dev
+    - title: DinkToPdf
+      description: "C# .NET Core wrapper for wkhtmltopdf library that uses Webkit engine to convert HTML pages to PDF."
+      url: https://github.com/rdvojmoc/DinkToPdf
+    - title: dotnet-env
+      description: A .NET library to load environment variables from .env files.
+      url: https://github.com/tonerdo/dotnet-env
+    - title: DotNet.Glob
+      description: A fast globbing library for .NET / .NETStandard applications. Outperforms Regex.
+      url: https://github.com/dazinator/DotNet.Glob
+    - title: Dotnet outdated
+      description: A .NET Core global tool to display and update outdated NuGet packages in a project
+      url: https://github.com/dotnet-outdated/dotnet-outdated
+    - title: Dotnet Script
+      description: "Run C# scripts from the .NET CLI."
+      url: https://github.com/filipw/dotnet-script
+    - title: Dotnet Serve
+      description: Simple command-line HTTP server for .NET Core CLI.
+      url: https://github.com/natemcmaster/dotnet-serve
+    - title: Downloader
+      description: Downloader is a modern, fluent, asynchronous, testable and portable library for .NET. This is a multipart downloader with asynchronous progress events.
+      url: https://github.com/bezzad/Downloader
+    - title: Eighty
+      description: A simple HTML generation library
+      url: https://github.com/benjamin-hodgson/Eighty
+    - title: Enums.NET
+      description: Enums.NET is a high-performance type-safe .NET enum utility library
+      url: https://github.com/TylerBrinkley/Enums.NET
+    - title: FastExpressionCompiler
+      description: Fast ExpressionTree compiler to delegate.
+      url: https://github.com/dadhi/FastExpressionCompiler
+    - title: FluentDocker
+      description: Commands, Services and Fluent API for docker, docker-compose & docker-machine, for win/mac/linux and native docker.
+      url: https://github.com/mariotoffia/FluentDocker
+    - title: FluentFTP
+      description: FTP and FTPS client, with extensive FTP commands, SSL/TLS connections, hashing/checksums and more.
+      url: https://github.com/robinrodricks/FluentFTP/
+    - title: Fody
+      description: Extensible tool for weaving .net assemblies
+      url: https://github.com/Fody/Fody
+    - title: HdrHistogram.NET
+      description: High Dynamic Range (HDR) Histogram.
+      url: https://github.com/HdrHistogram/HdrHistogram.NET
+    - title: httpclient-interception
+      description: .NET Standard library for intercepting server-side HTTP dependencies.
+      url: https://github.com/justeat/httpclient-interception
+    - title: Humanizer
+      description: Humanizer meets all your .NET needs for manipulating and displaying strings, enums, dates, times, timespans, numbers and quantities.
+      url: https://github.com/Humanizr/Humanizer
+    - title: Humidifier
+      description: "Write and maintain AWS Cloudformation templates using C#."
+      url: https://github.com/jakejscott/Humidifier
+    - title: impromptu-interface
+      description: Static interface to dynamic implementation (duck casting). Uses the DLR combined with Reflect.Emit.
+      url: https://github.com/ekonbenefits/impromptu-interface
+    - title: JqueryDataTablesServerSide
+      description: ASP.NET Core Server Side Processing library for Jquery DataTables with Multiple Column Filtering, Sorting and Pagination at database level with Excel Export and TagHelper support.
+      url: https://github.com/fingers10/JqueryDataTablesServerSide
+    - title: LibSass Host
+      description: .NET wrapper around the [libSass](http://sass-lang.com/libsass) library with the ability to support a virtual file system.
+      url: https://github.com/Taritsyn/LibSassHost
+    - title: markdig
+      description: Fast, powerfull, CommonMark compliant, extensible Markdown processor for .NET.
+      url: https://github.com/lunet-io/markdig
+    - title: NetCoreBeauty
+      description: Simple library to move a .NET Core app runtime components and dependencies into a sub-directory and make it beauty.
+      url: https://github.com/nulastudio/NetCoreBeauty
+    - title: NFlags
+      description: Simple library to made parsing CLI arguments easy. Library also allow to print usage help "out of box".
+      url: https://github.com/bartoszgolek/NFlags
+    - title: NReco.LambdaParser
+      description: Parses string expressions (formulas, methods calls, conditions) to LINQ expression tree that can be compiled to lambda and evaluated.
+      url: https://github.com/nreco/lambdaparser
+    - title: NuGet Trends
+      description: Website with statistics of NuGet packages download count.
+      url: https://github.com/NuGetTrends/nuget-trends
+    - title: NYoutubeDL
+      description: "A simple youtube-dl library for C#/.NET."
+      url: https://gitlab.com/BrianAllred/NYoutubeDL
+    - title: Otp.NET
+      description: "An implementation TOTP RFC 6238 and HOTP RFC 4226 in C#."
+      url: https://github.com/kspearrin/Otp.NET
+    - title: pose
+      description: Replace any .NET method (including static and non-virtual) with a delegate
+      url: https://github.com/tonerdo/pose
+    - title: PuppeteerSharp
+      description: Puppeteer Sharp is a .NET port of the official Node.JS Puppeteer API.
+      url: https://github.com/kblok/puppeteer-sharp
+    - title: readline
+      description: "Pure C# GNU-Readline like library for .NET/.NET Core."
+      url: https://github.com/tsolarin/readline
+    - title: ReflectionMagic
+      description: "Framework to drastically simplify your private reflection code using C# dynamic"
+      url: https://github.com/ReflectionMagic/ReflectionMagic
+    - title: Relinq
+      description: With re-linq, it's now easier than ever to create full-featured LINQ providers.
+      url: https://github.com/re-motion/Relinq
+    - title: Remote.Linq
+      description: "Remote Linq is a small and easy to use - yet very powerful - library to translate LINQ expression trees to strongly typed, serializable expression trees and vice versa."
+      url: https://github.com/6bee/Remote.Linq
+    - title: ReverseMarkdown
+      description: Html to Markdown converter library.
+      url: https://github.com/mysticmind/reversemarkdown-net
+    - title: PdfReport.Core
+      description: PdfReport.Core is a code first reporting engine, which is built on top of the iTextSharp.LGPLv2.Core and EPPlus.Core libraries.
+      url: https://github.com/VahidN/PdfReport.Core
+    - title: Scientist
+      description: .NET library for carefully refactoring critical paths. It's a port of GitHub's Ruby Scientist library.
+      url: https://github.com/github/Scientist.net
+    - title: Scrutor
+      description: Assembly scanning extensions for Microsoft.Extensions.DependencyInjection.
+      url: https://github.com/khellang/Scrutor
+    - title: Sheller
+      description: A .NET library that makes shelling out commands super easy and fluent.
+      url: https://github.com/twitchax/Sheller
+    - title: SmartFormat.NET
+      description: An extensible replacement for string.Format.
+      url: https://github.com/scottrippey/SmartFormat.NET
+    - title: Trady
+      description: Handy library for computing technical indicators, and it targets to be an automated trading system that provides stock data feeding, indicator computing, strategy building and automatic trading.
+      url: https://github.com/lppkarl/Trady
+    - title: System.Linq.Dynamic.Core
+      description: The .NET Standard (.NET Core) version from the System Linq Dynamic functionality.
+      url: https://github.com/StefH/System.Linq.Dynamic.Core
+    - title: FluentValidation
+      description: Small validation library for .NET that uses a fluent interface and lambda expressions for building validation rules.
+      url: https://github.com/JeremySkinner/FluentValidation
+    - title: FormHelper
+      description: Form & Validation Helper for ASP.NET Core. Form Helper helps you to create ajax forms and validations without writing any javascript code. (Compatible with Fluent Validation).
+      url: https://github.com/SinanBozkus/FormHelper
+    - title: Guard
+      description: A high-performance, extensible argument validation library.
+      url: https://github.com/safakgur/guard
+    - title: Valit
+      description: A dead simple validation for .NET Core. No more if-statements all around your code. Write nice and clean fluent validators instead!
+      url: https://github.com/valit-stack/Valit
+    - title: Vanara
+      description: A set of .NET libraries for Windows implementing PInvoke calls to many native Windows APIs with supporting wrappers.
+      url: https://github.com/dahall/Vanara
+    - title: warden-stack
+      description: "\"health checks\" for your applications, resources and infrastructure. Keep your Warden on the watch."
+      url: https://github.com/warden-stack
+    - title: WebEssentials.AspNetCore.ServiceWorker
+      description: ASP.NET Core Progressive Web Apps.
+      url: https://github.com/madskristensen/WebEssentials.AspNetCore.ServiceWorker
+    - title: Xabe.FFmpeg
+      description: ".NET Standard wrapper for FFmpeg. It allows to process media without know how FFmpeg works, and can be used to pass customized arguments to FFmpeg from C# application."
+      url: https://github.com/tomaszzmuda/Xabe.FFmpeg
+    - title: YoutubeExplode
+      description: Ultimate library for extracting metadata and downloading Youtube videos and playlists.
+      url: https://github.com/Tyrrrz/YoutubeExplode
+  - title: Networking
+    links:
+    - title: AspNetCore.Proxy
+      description: ASP.NET Core Proxies made easy.
+      url: https://github.com/twitchax/AspNetCore.Proxy
+    - title: CurlThin
+      description: "Lightweight cURL binding library for C# with support for multiple simultaneous transfers through curl_multi interface."
+      url: https://github.com/stil/CurlThin
+    - title: NETStandard.HttpListener
+      description: HttpListener for .NET Core (NETStandard).
+      url: https://github.com/StefH/NETStandard.HttpListener
+    - title: Networker
+      description: A simple to use TCP and UDP networking library for .NET, designed to be flexible, scalable and FAST.
+      url: https://github.com/MarkioE/Networker
+    - title: SharpPcap
+      description: Fully managed, cross platform (Windows, Mac, Linux) .NET library for capturing packets from live and file based devices.
+      url: https://github.com/chmorgan/sharppcap
+  - title: Office
+    links:
+    - title: EPPlus
+      description: Create advanced Excel spreadsheets using .NET.
+      url: https://github.com/EPPlusSoftware/EPPlus
+    - title: npoi
+      description: .NET library that can read/write Office formats without Microsoft Office installed. No COM+, no interop.
+      url: https://github.com/tonyqus/npoi
+    - title: Open-XML-SDK
+      description: The Open XML SDK provides tools for working with Office Word, Excel, and PowerPoint documents.
+      url: https://github.com/OfficeDev/Open-XML-SDK
+  - title: Operating System
+    links:
+    - title: CosmosOS
+      description: "Cosmos is an operating system \"construction kit\". Build your own OS using managed languages such as C#, VB.NET, and more!"
+      url: https://github.com/CosmosOS/Cosmos
+  - title: ORM
+    links:
+    - title: Chloe
+      description: A lightweight and high-performance Object/Relational Mapping(ORM) library for .NET.
+      url: https://github.com/shuxinqin/Chloe
+    - title: Entity Framework Core
+      description: Familiar developer experience to previous versions of EF, including LINQ, POCO, and Code First support.
+      url: https://github.com/aspnet/EntityFramework
+    - title: EFCore.BulkExtensions
+      description: EntityFrameworkCore Bulk Batch Extensions for Insert Update Delete Read (CRUD) ops
+      url: https://github.com/borisdj/EFCore.BulkExtensions
+    - title: EFCore.Visualizer
+      description: View Entity Framework Core query plan directly in Visual Studio.
+      url: https://marketplace.visualstudio.com/items?itemName=GiorgiDalakishvili.EFCoreVisualizer
+    - title: EntityFramework-Plus
+      description: Entity Framework Utilities | Bulk Operations | Batch Delete | Batch Update | Query Cache | Query Filter | Query Future | Query Include | Audit.
+      url: https://github.com/zzzprojects/EntityFramework-Plus
+    - title: EntityFramework.Exceptions
+      description: Use typed Exceptions for EntityFrameworkCore when your SQL query violates database constraints in SqlServer, MySql, or PostgreSQL.
+      url: https://github.com/Giorgi/EntityFramework.Exceptions
+    - title: EntityFramework.Triggers
+      description: Trigger events for EF.
+      url: https://github.com/NickStrupat/EntityFramework.Triggers
+    - title: EntityFramework.Rx
+      description: Reactive **hot** observables of your EF operations.
+      url: https://github.com/NickStrupat/EntityFramework.Rx
+    - title: Npgsql.EntityFrameworkCore.PostgreSQL
+      description: Entity Framework Core provider for PostgreSQL.
+      url: https://github.com/npgsql/Npgsql.EntityFrameworkCore.PostgreSQL
+    - title: EntityFramework.PrimaryKey
+      description: Easily get the primary key of any entity (including composite keys).
+      url: https://github.com/NickStrupat/EntityFramework.PrimaryKey
+    - title: EntityFramework.TypedOriginalValues
+      description: Get a proxy object of the original values of your entity (typed access to Property("...").OriginalValue).
+      url: https://github.com/NickStrupat/EntityFramework.TypedOriginalValues
+    - title: EntityFramework.VersionedProperties
+      description: Classes which auto-magically keep an audit history of the changes to the specified property.
+      url: https://github.com/NickStrupat/EntityFramework.VersionedProperties
+    - title: EntityFrameworkCore.SqlServer.SimpleBulks
+      description: Simple library that can help to sync a large number of records in-memory into the database. Lambda Expression is supported.
+      url: https://github.com/phongnguyend/EntityFrameworkCore.SqlServer.SimpleBulks
+    - title: LINQKit
+      description: A free set of extensions for LINQ to SQL and Entity Framework power users.
+      url: https://github.com/scottksmith95/LINQKit
+    - title: Pomelo.EntityFrameworkCore.MySql
+      description: Entity Framework Core provider for MySql built on top of mysql-net/MySqlConnector.
+      url: https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql
+    - title: spectre.query
+      description: A simple query language for Entity Framework Core.
+      url: https://github.com/spectresystems/spectre.query
+    - title: Dapper
+      description: Simple object mapper for .NET.
+      url: https://github.com/StackExchange/Dapper
+    - title: Dapper-FluentMap
+      description: Provides a simple API to fluently map POCO properties to database columns when using Dapper.
+      url: https://github.com/henkmollema/Dapper-FluentMap
+    - title: Dommel
+      description: Simple CRUD operations for Dapper.
+      url: https://github.com/henkmollema/Dommel
+    - title: MicroOrm.Dapper.Repositories
+      description: CRUD for Dapper.
+      url: https://github.com/phnx47/MicroOrm.Dapper.Repositories
+    - title: FreeSql
+      description: a convenient ORM in dotnet,supports Mysql, Postgresql, SqlServer, Oracle and Sqlite.
+      url: https://github.com/2881099/FreeSql
+    - title: Limebean
+      description: Hybrid-ORM, designed to be simple to use and not totally hide SQL, while having all the nice things you expect from an ORM. Inspired by RedBeanPHP.
+      url: https://nick-lucas.github.io/LimeBean/
+    - title: LINQ to DB (linq2db)
+      description: The fastest LINQ database access library offering a simple, lightweight, fast, and type-safe layer between your POCO objects and your database for more than 10 database engines with full SQL support.
+      url: https://linq2db.github.io/
+    - title: nhibernate-core
+      description: NHibernate Object Relational Mapper.
+      url: https://github.com/nhibernate/nhibernate-core
+    - title: NEventStore
+      description: Persistence library used to abstract different storage implementations when using event sourcing as storage mechanism. This library is developed with a specific focus on DDD/CQRS applications.
+      url: https://github.com/NEventStore/NEventStore
+    - title: NPoco
+      description: Simple microORM that maps the results of a query onto a POCO object. Project based on Schotime's branch of PetaPoco.
+      url: https://github.com/schotime/NPoco
+    - title: NReco.Data
+      description: Lightweight provider-independent DAL for SQL commands generation, CRUD operations and simple POCO mapping.
+      url: https://github.com/nreco/data
+    - title: PetaPoco
+      description: A tiny ORM-ish thing for your POCO's.
+      url: https://github.com/CollaboratingPlatypus/PetaPoco
+    - title: querybuilder
+      description: "SqlKata Query Builder is a powerful Sql Query Builder written in C#."
+      url: https://github.com/sqlkata/querybuilder
+    - title: RepoDb
+      description: A hybrid ORM library for .NET.
+      url: https://github.com/mikependon/RepoDb
+    - title: ServiceStack.OrmLite
+      description: Light, simple and fast convention-based POCO ORM.
+      url: https://github.com/ServiceStack/ServiceStack.OrmLite
+    - title: SqlFu
+      description: Fast and versatile Micro-ORM.
+      url: https://github.com/sapiens/SqlFu
+    - title: SmartSql
+      description: SmartSql = MyBatis + Cache(Memory | Redis) + ZooKeeper + R/W Splitting +Dynamic Repository ....
+      url: https://github.com/Ahoo-Wang/SmartSql
+    - title: SQLStreamStore
+      description: Stream Store library targeting SQL based implementations for .NET.
+      url: https://github.com/SQLStreamStore/SQLStreamStore
+  - title: Profiling
+    links:
+    - title: Glimpse
+      description: Lightweight, open-source, real-time diagnostics and insights profiler for .NET. `Unstable version`
+      url: https://github.com/Glimpse/Glimpse.Prototype
+    - title: MiniProfiler
+      description: A simple but effective mini-profiler for ASP.NET websites.
+      url: https://github.com/MiniProfiler/dotnet
+  - title: Query Builders
+    links:
+    - title: SqlKata
+      description: Elegant Sql Query Builder, that supports complex queries, joins, sub queries, nested where conditions, vendor engine targets and more
+      url: https://github.com/sqlkata/querybuilder
+  - title: Queue and Messaging
+    links:
+    - title: emitter
+      description: Free open source real-time messaging service that connects all devices. This publish-subscribe messaging API is built for speed and security.
+      url: https://emitter.io/
+    - title: EasyNetQ
+      description: An easy to use .NET API for RabbitMQ.
+      url: https://github.com/EasyNetQ/EasyNetQ
+    - title: EventStore
+      description: The open-source, functional database with Complex Event Processing in JavaScript.
+      url: https://github.com/EventStore/EventStore
+    - title: Foundatio
+      description: A common interface with in memory, redis and azure implementations.
+      url: "https://github.com/exceptionless/Foundatio#queues"
+    - title: MediatR
+      description: Simple, unambitious mediator implementation in .NET.
+      url: https://github.com/jbogard/MediatR
+    - title: MediatR.Extensions.Microsoft.DependencyInjection
+      description: MediatR extensions for Microsoft.Extensions.DependencyInjection.
+      url: https://github.com/jbogard/MediatR.Extensions.Microsoft.DependencyInjection
+    - title: Mediator.Net
+      description: A simple mediator for .Net for sending command, publishing event and request response with pipelines supported.
+      url: https://github.com/mayuanyang/Mediator.Net
+    - title: MicroBus
+      description: Simple in process mediator for .NET.
+      url: https://github.com/Lavinski/Enexure.MicroBus
+    - title: MQTTnet
+      description: MQTTnet is a high performance .NET library for MQTT based communication.
+      url: https://github.com/chkr1011/MQTTnet
+    - title: netmq
+      description: "100% native C# implementation of ZeroMQ for .NET."
+      url: https://github.com/zeromq/netmq
+    - title: NServiceBus
+      description: NServiceBus is part of the [Particular Service Platform](https://particular.net/service-platform), which contains tools to build, monitor, and debug distributed systems.
+      url: https://github.com/particular/nservicebus
+    - title: OpenCQRS
+      description: ".NET Core library for DDD, CQRS and Event Sourcing with Azure Service Bus integration. Supported database providers for the Command and the Event stores are: DocumentDB, MongoDB, SQL Server, MySQL, PostgreSQL and SQLite."
+      url: https://github.com/OpenCQRS/OpenCQRS
+    - title: rabbitmq-dotnet-client
+      description: RabbitMQ .NET client [https://www.rabbitmq.com](https://www.rabbitmq.com).
+      url: https://github.com/rabbitmq/rabbitmq-dotnet-client
+    - title: RawRabbit
+      description: Modern .NET framework for communication over RabbitMq.
+      url: https://github.com/pardahlman/RawRabbit
+    - title: Rebus
+      description: Simple and lean service bus implementation for .NET.
+      url: https://github.com/rebus-org/Rebus
+    - title: Restbus
+      description: Messaging library for RabbitMq.
+      url: http://restbus.org
+    - title: Silverback
+      description: Framework to build event-driven applications (support for Kafka, RabbitMQ, MQTT).
+      url: https://github.com/BEagle1984/silverback
+    - title: Tossit
+      description: Simple, easy to use library for distributed job/worker logic. Distributed messages handled by built in RabbitMQ implementation.
+      url: https://github.com/turgayozgur/tossit
+  - title: Reporting
+    links:
+    - title: FastReport
+      description: The open source report generator for .NET Core 2.x/.Net Framework 4.x. FastReport can be used in MVC, Web API applications.
+      url: https://github.com/FastReports/FastReport
+  - title: Scheduler and Job
+    links:
+    - title: Chroniton.NetCore
+      description: Lightweight robust library for running tasks(jobs) on schedules.
+      url: https://github.com/leosperry/Chroniton
+    - title: Coravel
+      description: ".Net Core meets Laravel: Scheduling, Queuing, etc."
+      url: https://github.com/jamesmh/coravel
+    - title: FluentScheduler
+      description: Automated job scheduler with fluent interface.
+      url: https://github.com/fluentscheduler/FluentScheduler
+    - title: Gofer.NET
+      description: "Easy C# API for Distributed Background Tasks/Jobs for .NET Core. Inspired by celery for python."
+      url: https://github.com/brthor/Gofer.NET
+    - title: HangfireIO
+      description: Easy way to perform fire-and-forget, delayed and recurring tasks inside ASP.NET apps [http://hangfire.io](http://hangfire.io).
+      url: https://github.com/HangfireIO/Hangfire
+    - title: LiquidState
+      description: Efficient asynchronous and synchronous state machines for .NET.
+      url: https://github.com/prasannavl/LiquidState
+    - title: NCrontab
+      description: Crontab for .NET.
+      url: https://github.com/atifaziz/NCrontab
+    - title: quartznet
+      description: Quartz Enterprise Scheduler .NET [http://www.quartz-scheduler.net](http://www.quartz-scheduler.net).
+      url: https://github.com/quartznet/quartznet/
+    - title: stateless
+      description: "Simple library for creating state machines in C# code."
+      url: https://github.com/dotnet-state-machine/stateless
+  - title: SDKs
+    links:
+    - title: AWS SDK
+      description: The Amazon Web Services (AWS) .NET Core SDK components. Each AWS service has its own NuGet package.
+      url: https://github.com/aws/aws-sdk-net
+    - title: azure-event-hubs-dotnet
+      description: .NET Standard client library for Azure Event Hubs.
+      url: https://github.com/azure/azure-event-hubs-dotnet
+    - title: Bittrex.Net
+      description: "C# .Net wrapper for the Bittrex web API including all features easily accessible and usable."
+      url: https://github.com/JKorf/Bittrex.Net
+    - title: Binance.Net
+      description: .Net API wrapper for the Binance web API.
+      url: https://github.com/JKorf/Binance.Net
+    - title: CakeMail.RestClient
+      description: Client for CakeMail's API. Allows you to send transactional emails, bulk emails, manage lists and contacts, etc.
+      url: https://github.com/Jericho/CakeMail.RestClient
+    - title: consuldotnet
+      description: .NET API for Consul.
+      url: https://github.com/PlayFab/consuldotnet/tree/develop
+    - title: csharp-nats
+      description: "C# .NET client for the NATS messaging system."
+      url: https://github.com/nats-io/csharp-nats
+    - title: DarkSkyCore
+      description: A .NET Standard wrapper for the [Dark Sky API](https://darksky.net/dev/docs).
+      url: https://github.com/amweiss/dark-sky-core
+    - title: Docker.DotNet
+      description: ".NET (C#) Client Library for Docker API."
+      url: https://github.com/Microsoft/Docker.DotNet
+    - title: firebase-admin-dotnet
+      description: Firebase Admin .NET SDK
+      url: https://github.com/firebase/firebase-admin-dotnet
+    - title: google-cloud-dotnet
+      description: Google Cloud Client Libraries for .NET.
+      url: https://github.com/GoogleCloudPlatform/google-cloud-dotnet
+    - title: Manatee.Trello
+      description: "A fully object-oriented .Net wrapper for Trello's RESTful API written in C#."
+      url: https://github.com/gregsdennis/Manatee.Trello
+    - title: Microphone
+      description: Lightweight framework to run self hosting REST services using Web Api or NancyFx ontop of a Consul or ETCD cluster.
+      url: https://github.com/rogeralsing/Microphone
+    - title: octokit.net
+      description: GitHub API client library for .NET.
+      url: https://github.com/octokit/octokit.net
+    - title: PreStorm
+      description: Parallel REST Client for ArcGIS Server.
+      url: https://github.com/jshirota/PreStorm
+    - title: SendGrid-csharp
+      description: "C# client library for using the full SendGrid API."
+      url: https://github.com/sendgrid/sendgrid-csharp
+    - title: statsd-csharp-client
+      description: ".NET Standard compatible C# client to interface with Etsy's excellent [statsd](https://github.com/etsy/statsd) server."
+      url: https://github.com/Pereingo/statsd-csharp-client
+    - title: tweetinvi
+      description: "Intuitive .NET C# library to access the Twitter REST and STREAM API."
+      url: https://github.com/linvi/tweetinvi
+  - title: Security
+    links:
+    - title: aspnetcore-security-headers
+      description: Middleware for adding security headers to an ASP.NET Core application.
+      url: https://github.com/juunas11/aspnetcore-security-headers
+    - title: HtmlSanitizer
+      description: Cleans HTML to avoid XSS attacks.
+      url: https://github.com/mganss/HtmlSanitizer
+    - title: jose-jwt
+      description: Library for processing JOSE objects (JWT, JWA, JWS and related).
+      url: https://github.com/dvsekhvalnov/jose-jwt
+    - title: Jwt.Net
+      description: Jwt.Net, a JWT (JSON Web Token) implementation for .NET.
+      url: https://github.com/jwt-dotnet/jwt
+    - title: JWT Simple Server
+      description: A lightweight, dynamic jwt server for ASP.NET Core.
+      url: https://github.com/Xabaril/JWTSimpleServer
+    - title: NWebsec
+      description: Security libraries for ASP.NET [http://www.nwebsec.com](http://www.nwebsec.com).
+      url: https://github.com/NWebsec/NWebsec
+    - title: reCAPTCHA
+      description: reCAPTCHA 2.0 for ASP.NET Core.
+      url: https://github.com/PaulMiami/reCAPTCHA
+    - title: roslyn-security-guard
+      description: Roslyn analyzers that aim to help security audit on .NET applications.
+      url: https://github.com/dotnet-security-guard/roslyn-security-guard
+    - title: OwaspHeaders
+      description: .NET Core middleware for injecting the Owasp recommended HTTP Headers for increased security.
+      url: https://github.com/GaProgMan/OwaspHeaders.Core
+    - title: Security
+      description: Middleware for security and authorization of web apps.
+      url: https://github.com/aspnet/Security
+    - title: SecurityHeaders
+      description: Small package to allow adding security headers to ASP.NET Core websites.
+      url: https://github.com/andrewlock/NetEscapades.AspNetCore.SecurityHeaders
+  - title: Searching
+    links:
+    - title: Algolia.Search
+      description: Repository for the official Algolia .NET client.
+      url: https://github.com/algolia/algoliasearch-client-csharp
+    - title: AutoComplete
+      description: Persistent, simple, powerful and portable autocomplete library.
+      url: https://github.com/omerfarukz/autocomplete
+    - title: Elasticsearch.Net & NEST
+      description: Repository for both NEST and Elasticsearch.NET, the two official elasticsearch .NET clients.
+      url: https://github.com/elastic/elasticsearch-net
+    - title: ElasticsearchCRUD
+      description: Elasticsearch .NET API.
+      url: https://github.com/damienbod/ElasticsearchCRUD
+    - title: SearchExtensions
+      description: Advanced search capabilities for IQueryable interfaces, such as Entity Framework queries.
+      url: https://github.com/ninjanye/SearchExtensions
+    - title: SimMetrics.Net
+      description: A Similarity Metric Library, e.g. from edit distance's (Levenshtein, Gotoh, Jaro etc) to other metrics, (e.g Soundex, Chapman)
+      url: https://github.com/StefH/SimMetrics.Net
+    - title: SolrExpress
+      description: Simple and lightweight query .NET library for Solr, in a controlled, buildable and fail fast way.
+      url: https://github.com/solr-express/solr-express
+  - title: Serialization
+    links:
+    - title: BinarySerializer
+      description: Serialization for custom packet and protocol formats, supports bit-twiddling.
+      url: https://github.com/jefffhaynes/BinarySerializer
+    - title: bond
+      description: Cross-platform framework for working with schematized data. It supports cross-language de/serialization and powerful generic mechanisms for efficiently manipulating data. Bond is broadly used at Microsoft in high scale services.
+      url: https://github.com/Microsoft/bond
+    - title: Channels
+      description: Push based .NET Streams.
+      url: https://github.com/davidfowl/Channels
+    - title: CsvHelper
+      description: Library to help reading and writing CSV files.
+      url: https://github.com/JoshClose/CsvHelper
+    - title: Edi.Net
+      description: EDI Serializer/Deserializer. Supports EDIFact, X12 and TRADACOMS format.
+      url: https://github.com/indice-co/EDI.Net
+    - title: ExtendedXmlSerializer
+      description: Extended Xml Serializer for .NET.
+      url: https://github.com/wojtpl2/ExtendedXmlSerializer
+    - title: Jil
+      description: Fast .NET JSON (De)Serializer, Built On Sigil.
+      url: https://github.com/kevin-montrose/Jil
+    - title: msgpack-cli
+      description: MessagePack implementation for Common Language Infrastructure / [msgpack.org](http://msgpack.org).
+      url: https://github.com/msgpack/msgpack-cli
+    - title: MessagePack-CSharp
+      description: "Extremely Fast MessagePack Serializer for C#(.NET, .NET Core, Unity, Xamarin)."
+      url: https://github.com/neuecc/MessagePack-CSharp
+    - title: Newtonsoft.Json
+      description: Popular high-performance JSON framework for .NET.
+      url: https://github.com/JamesNK/Newtonsoft.Json
+    - title: protobuf-net
+      description: Protocol Buffers library for idiomatic .NET.
+      url: https://github.com/mgravell/protobuf-net/
+    - title: Schema.NET
+      description: "Schema.org objects turned into strongly typed C# POCO classes for use in .NET. All classes can be serialized into JSON/JSON-LD and XML, typically used to represent structured data in the head section of html page."
+      url: https://github.com/RehanSaeed/Schema.NET
+    - title: ServiceStack.Text
+      description: JSON, JSV and CSV Text Serializers.
+      url: https://github.com/ServiceStack/ServiceStack.Text
+    - title: TinyCsvParser
+      description: Easy to use, easy to extend and high-performance library for CSV parsing with .NET.
+      url: https://github.com/bytefish/TinyCsvParser
+    - title: Wire
+      description: Binary serializer for POCO objects.
+      url: https://github.com/rogeralsing/Wire
+    - title: YamlDotNet
+      description: .NET
+      url: https://github.com/aaubry/YamlDotNet
+    - title: ZeroFormatter
+      description: Fast binary (de)serializer for .NET.
+      url: https://github.com/neuecc/ZeroFormatter
+    - title: Utf8Json
+      description: "Definitely Fastest and Zero Allocation JSON Serializer for C#(NET, .NET Core, Unity, Xamarin)."
+      url: https://github.com/neuecc/Utf8Json
+    - title: YAXLib
+      description: XML Serialization Library for the .NET Framework and .NET Core. Extremely flexible and powerful.
+      url: https://github.com/sinairv/YAXLib
+  - title: Template Engine
+    links:
+    - title: dotliquid
+      description: .NET Port of Tobias Lütke's Liquid template language.
+      url: https://github.com/dotliquid/dotliquid
+    - title: fluid
+      description: Open-source .NET template engine that is as close as possible to the Liquid template language.
+      url: https://github.com/sebastienros/fluid
+    - title: Portable.Xaml
+      description: Portable .NET library for reading/writing xaml files.
+      url: https://github.com/cwensley/Portable.Xaml
+    - title: Razor
+      description: Parser and code generator for CSHTML files used in view pages for MVC web apps.
+      url: https://github.com/aspnet/Razor
+    - title: RazorLight
+      description: Template engine based on Microsoft's Razor parsing engine for .NET Core.
+      url: https://github.com/toddams/RazorLight
+    - title: Scriban
+      description: A fast, powerful, safe and lightweight text templating language and engine for .NET.
+      url: https://github.com/lunet-io/scriban
+  - title: Testing
+    links:
+    - title: Atata
+      description: Web UI test automation full-featured framework based on Selenium WebDriver. [https://atata.io](https://atata.io)
+      url: https://github.com/atata-framework/atata
+    - title: Bogus
+      description: "Simple and sane fake data generator for C#. Based on and ported from the famed faker.js."
+      url: https://github.com/bchavez/Bogus
+    - title: CoreBDD
+      description: BDD framework for xUnit.net
+      url: https://github.com/stevenknox/CoreBDD
+    - title: FakeItEasy
+      description: The easy mocking library for .NET.
+      url: https://github.com/FakeItEasy/FakeItEasy
+    - title: FluentAssertions
+      description: Set of .NET extension methods that allow you to more naturally specify the expected outcome of a TDD or BDD-style test.
+      url: https://github.com/fluentassertions/fluentassertions
+    - title: GenFu
+      description: Library you can use to generate realistic test data.
+      url: https://github.com/MisterJames/GenFu
+    - title: LightBDD
+      description: BDD framework allowing to create easy to read and maintain tests.
+      url: https://github.com/LightBDD/LightBDD
+    - title: mockhttp
+      description: Testing layer for Microsoft's HttpClient library.
+      url: https://github.com/richardszalay/mockhttp
+    - title: moq.netcore
+      description: Most popular and friendly mocking framework for .NET.
+      url: https://github.com/Moq/moq4
+    - title: MSpec
+      description: Popular testing framework for writing BDD-style tests.
+      url: https://github.com/machine/machine.specifications
+    - title: MyTested.AspNetCore.Mvc
+      description: Fluent testing framework for ASP.NET Core MVC.
+      url: https://github.com/ivaylokenov/MyTested.AspNetCore.Mvc
+    - title: Netling
+      description: Load tester client for easy web testing.
+      url: https://github.com/hallatore/Netling
+    - title: NSpec
+      description: "Battle hardened testing framework for C# that's heavily inspired by Mocha and RSpec."
+      url: https://github.com/nspec/NSpec
+    - title: NSubstitute
+      description: A friendly substitute for .NET mocking frameworks.
+      url: https://github.com/nsubstitute/NSubstitute
+    - title: nunit
+      description: NUnit test runner for .NET Core.
+      url: https://github.com/nunit/dotnet-test-nunit
+    - title: shouldly
+      description: "Should testing for .NET - the way Asserting *Should* be! [http://shouldly.readthedocs.org/en/latest](http://shouldly.readthedocs.org/en/latest)"
+      url: https://github.com/shouldly/shouldly
+    - title: SpecFlow
+      description: Pragmatic BDD solution for .NET. It uses the Gherkin specification language and integrates to Visual Studio.
+      url: https://github.com/techtalk/SpecFlow
+    - title: Storyteller
+      description: Executable Specifications for .NET [http://storyteller.github.io](http://storyteller.github.io).
+      url: https://github.com/storyteller/Storyteller
+    - title: Stubbery
+      description: A simple library for creating and running Api stubs in .NET.
+      url: https://markvincze.github.io/Stubbery/
+    - title: Testavior
+      description: Testavior is a lightweight solution to help you develop Behavior Tests for ASP.NET Core.
+      url: https://github.com/geeklearningio/Testavior
+    - title: TestStack.BDDfy
+      description: The simplest BDD framework EVER!
+      url: https://github.com/TestStack/TestStack.BDDfy
+    - title: xBehave.net
+      description: An xUnit.net extension for describing your tests using natural language. [http://xbehave.github.io](http://xbehave.github.io)
+      url: https://github.com/xbehave/xbehave.net
+    - title: xUnit.net
+      description: A free, open source, community-focused unit testing tool for the .NET Framework.
+      url: https://github.com/xunit/xunit
+  - title: Tools
+    links:
+    - title: CliFx
+      description: Declarative framework for building command line interfaces.
+      url: https://github.com/Tyrrrz/CliFx
+    - title: CommandLineUtils
+      description: Command line parsing and utilities for .NET Core and .NET Framework.
+      url: https://github.com/natemcmaster/CommandLineUtils
+    - title: docfx
+      description: Tools for building and publishing API documentation for .NET projects [http://dotnet.github.io/docfx](http://dotnet.github.io/docfx)
+      url: https://github.com/dotnet/docfx
+    - title: dotnetfiddle
+      description: .NET sandbox for developers to quickly try out code and share code snippets.
+      url: https://dotnetfiddle.net
+    - title: dotnet-tools
+      description: A list of tool extensions for .NET Core Command Line (dotnet CLI).
+      url: https://github.com/natemcmaster/dotnet-tools
+    - title: LibMan CLI
+      description: Client-side content manager for web apps.
+      url: https://github.com/aspnet/LibraryManager
+    - title: EntryPoint
+      description: Composable CLI (Command Line) Argument Parser for .Net Core & .Net Framework 4.5+.
+      url: https://github.com/Nick-Lucas/EntryPoint
+    - title: Fake JSON Server
+      description: Fake REST API for prototyping or as a CRUD Back End. No need to define types, uses dynamic typing. Data is stored to a single JSON file. Has authentication, WebSocket notifications, async long running operations, random generation for errors/delays and experimental GraphQL support.
+      url: https://github.com/ttu/dotnet-fake-json-server
+    - title: gitignore.io
+      description: Create useful .gitignore files for your project [https://www.gitignore.io](https://www.gitignore.io).
+      url: https://github.com/joeblau/gitignore.io
+    - title: ICanHasDotnetCore
+      description: Scans uploaded packages.config files or GitHub repository and determines whether the nuget packages target .NET Standard.
+      url: https://github.com/OctopusDeploy/ICanHasDotnetCore
+    - title: json2csharp
+      description: "Generate C# classes from JSON."
+      url: http://json2csharp.com
+    - title: letsencrypt-win-simple
+      description: A Simple ACME Client for Windows.
+      url: https://github.com/Lone-Coder/letsencrypt-win-simple
+    - title: Linq_Faster
+      description: Linq-like extension functions for Arrays, Span<T>, and List<T> that are faster and allocate less.
+      url: https://github.com/jackmott/LinqFaster
+    - title: mRemoteNG
+      description: The next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager
+      url: https://github.com/mRemoteNG/mRemoteNG
+    - title: NJsonSchema
+      description: NJsonSchema is a .NET library to read, generate and validate JSON Schema draft v4+ schemas.
+      url: https://github.com/RSuter/NJsonSchema
+    - title: NuKeeper
+      description: Automagically update nuget packages in .NET projects.
+      url: https://github.com/NuKeeperDotNet/NuKeeper
+    - title: NuGetPackageExplorer
+      description: Create, update and deploy Nuget Packages with a GUI.
+      url: https://github.com/NuGetPackageExplorer/NuGetPackageExplorer
+    - title: NugetVisualizer
+      description: Visualize all of the nuget packages and their corresponding versions for a set of given git repositories or folders.
+      url: https://github.com/sepharg/NugetVisualizer
+    - title: OctoLinker
+      description: Navigate through `projects.json` files efficiently with the OctoLinker browser extension for GitHub.
+      url: https://github.com/OctoLinker/browser-extension
+    - title: posh-dotnet
+      description: "`PowerShell` tab completion for the [dotnet CLI](https://github.com/dotnet/cli)."
+      url: https://github.com/bergmeister/posh-dotnet
+    - title: Rin
+      description: Request/response Inspector middleware for ASP.NET Core. like Glimpse.
+      url: https://github.com/mayuki/Rin
+    - title: scoop
+      description: A command-line installer for Windows.
+      url: https://github.com/lukesampson/scoop
+    - title: SerilogAnalyzer
+      description: Roslyn-based analysis for code using the Serilog logging library. Checks for common mistakes and usage problems.
+      url: https://github.com/Suchiman/SerilogAnalyzer
+    - title: SharpZipLib
+      description: "#ziplib is a Zip, GZip, Tar and BZip2 library written entirely in C# for the .NET platform."
+      url: https://github.com/icsharpcode/SharpZipLib
+    - title: ShareX
+      description: Free and open source program that lets you capture or record any area of your screen and share it with a single press of a key. It also allows uploading images, text or other types of files to over 80 supported destinations you can choose from. [https://getsharex.com](https://getsharex.com)
+      url: https://github.com/ShareX/ShareX
+    - title: SharpLab
+      description: .NET code playground that shows intermediate steps and results of code compilation. [https://sharplab.io](https://sharplab.io)
+      url: https://github.com/ashmind/SharpLab
+    - title: SmartCode
+      description: SmartCode= IDataSource -> IBuildTask -> IOutput => Build Everything!!! (Including [Code generator])
+      url: https://github.com/Ahoo-Wang/SmartCode
+    - title: sourcelink
+      description: "SourceLink is a language- and source-control agnostic system for providing first-class source debugging experiences for binaries."
+      url: https://github.com/dotnet/sourcelink
+    - title: System.CommandLine
+      description: System.CommandLine, a set of libraries for command line parsing, invocation, and rendering of terminal output.
+      url: https://github.com/dotnet/command-line-api
+    - title: Typin
+      description: Simple to use declarative framework for interactive CLI applications and command line tools (direct mode) that has its roots in CliFx.
+      url: https://github.com/adambajguz/Typin
+    - title: X.Web.Sitemap
+      description: Simple sitemap generator for .NET and .NET Core
+      url: https://github.com/dncuug/X.Web.Sitemap
+    - title: X.Web.RSS
+      description: Simple RSS Feed generator for .NET and .NET Core
+      url: https://github.com/dncuug/X.Web.RSS
+  - title: Web Framework
+    links:
+    - title: Blazor
+      description: UI framework running .NET in the browser via WebAssembly.
+      url: https://github.com/SteveSanderson/Blazor
+    - title: Awesome Blazor
+      description: Collection of awesome resources (samples, components, articles, videos and others) about Blazor.
+      url: https://github.com/AdrienTorris/awesome-blazor
+    - title: Blazor Redux
+      description: Connecting a Redux state store with Blazor.
+      url: https://github.com/torhovland/blazor-redux
+    - title: Ooui
+      description: Small cross-platform UI library that brings the simplicity of native UI development to the web.
+      url: https://github.com/praeclarum/Ooui
+    - title: ReactJS.NET
+      description: .NET library for JSX compilation and server-side rendering of React components.
+      url: https://github.com/reactjs/React.NET
+    - title: redux.NET
+      description: Predictable state container for .NET apps. Inspired by [https://github.com/reactjs/redux](https://github.com/reactjs/redux).
+      url: https://github.com/GuillaumeSalles/redux.NET
+  - title: Web Socket
+    links:
+    - title: Fleck
+      description: "Fleck is a WebSocket server implementation in C#. Fleck requires no inheritance, container, or additional references."
+      url: https://github.com/statianzo/Fleck
+    - title: SignalR Server
+      description: Real-time web functionality for web apps, including server-side push.
+      url: https://github.com/aspnet/signalr
+    - title: SuperSocket
+      description: Light weight, cross platform and extensible socket server application framework.
+      url: https://github.com/kerryjiang/SuperSocket
+    - title: WampSharp
+      description: "C# implementation of [The Web Application Messaging Protocol](http://wamp-proto.org/) - Protocol that provides messaging patterns of Remote Procedure Calls and Publish/Subscribe over WebSockets."
+      url: https://github.com/Code-Sharp/WampSharp
+    - title: websocket-manager
+      description: Real-Time library for ASP .NET Core.
+      url: https://github.com/radu-matei/websocket-manager
+  - title: Windows Service
+    links:
+    - title: dotnet-win32-service
+      description: Set up and run as Windows Service directly from .NET Core.
+      url: https://github.com/dasMulli/dotnet-win32-service
+    - title: Topshelf
+      description: Easy service hosting framework for building Windows services using .NET.
+      url: https://github.com/Topshelf/Topshelf
+  - title: Workflow
+    links:
+    - title: CoreWF
+      description: Port of Windows Workflow Foundation (WF) to .NET Core.
+      url: https://github.com/dmetzgar/corewf/
+    - title: workflow-core
+      description: Lightweight workflow engine for .NET Standard.
+      url: https://github.com/danielgerlag/workflow-core
+    - title: WorkflowEngine.NET
+      description: Component that adds workflow in your application.
+      url: https://github.com/optimajet/WorkflowEngine.NET
+    - title: Wexflow
+      description: A high performance, extensible, modular and cross-platform workflow engine.
+      url: https://github.com/aelassas/Wexflow
+- title: Roadmaps
+  links:
+  - title: ASP.NET Core Developer Roadmap
+    description: Roadmap to becoming an ASP.NET Core developer in 2019.
+    url: https://github.com/MoienTajik/AspNetCore-Developer-Roadmap
+- title: Starter Kits
+  links:
+  - title: Arch
+    description: The collection of .NET Core libraries that are created by software architects who embrace all the new stuff in .NET Core.
+    url: https://github.com/Arch
+  - title: AutoHistory
+    description: A plugin for Microsoft.EntityFrameworkCore to support automatically recording data changes history.
+    url: https://github.com/Arch/AutoHistory
+  - title: AspNetCore-Angular2-Universal
+    description: "Cross-platform - w/ server-side rendering for SEO, Bootstrap, i18n internationalization (ngx-translate), Webpack, TypeScript, unit testing w/ Karma, WebAPI REST setup, SignalR, Swagger docs, and more!"
+    url: https://github.com/MarkPieszak/aspnetcore-angular2-universal
+  - title: ASP.NET Core Starter Kit
+    description: "Opinionated boilerplate for web development based on .NET Core, Kestrel, GraphQL on the backend and Babel, Webpack, React and Redux on the frontend. This boilerplate comes in both C# and F# flavors."
+    url: https://github.com/kriasoft/aspnet-starter-kit
+  - title: aspnetcore-spa generator
+    description: Yeoman generator to build a brand-new ASP.NET Core single page application that uses Angular 2 / React / React With Redux / Knockout / Aurelia on the client.
+    url: https://github.com/aspnet/JavaScriptServices
+  - title: ASP.Net Core Vue Starter
+    description: Asp.NETCore 2.0 Vue 2 (ES6) SPA Starter kit, contains routing, Vuex, and more!.
+    url: https://github.com/MarkPieszak/aspnetcore-Vue-starter
+  - title: bitwarden-core
+    description: The core infrastructure backend (API, database, etc) [https://bitwarden.com](https://bitwarden.com).
+    url: https://github.com/bitwarden/core
+  - title: dotNetify
+    description: "Simple, lightweight, yet powerful way to build real-time HTML5/C# .NET web apps."
+    url: https://github.com/dsuryd/dotNetify
+  - title: generator-aspnet
+    description: yo generator for ASP.NET Core.
+    url: https://github.com/OmniSharp/generator-aspnet
+  - title: Nucleus
+    description: Vue startup application template that uses ASP.NET Core API layered architecture at the back-end and JWT based authentication
+    url: https://github.com/alirizaadiyahsi/Nucleus
+  - title: react-aspnet-boilerplate
+    description: Starting point for building isomorphic React applications with ASP.NET Core 1, leveraging existing techniques.
+    url: https://github.com/pauldotknopf/react-aspnet-boilerplate
+  - title: saaskit
+    description: Developer toolkit for building SaaS applications.
+    url: https://github.com/saaskit/saaskit
+  - title: serverlessDotNetStarter
+    description: starter kit for development and deployment of lambda functions in the AWS cloud based on serverless framework.
+    url: https://github.com/pharindoko/serverlessDotNetStarter
+- title: Sample Projects
+  links:
+  - title: clean-architecture-dotnet
+    description: Apply Minimal Clean Architecture with DDD-lite, CQRS-lite, and just enough Cloud-native patterns on eCommerce sample business domain
+    url: https://github.com/thangchung/clean-architecture-dotnet
+  - title: coolstore-microservices
+    description: A Kubernetes-based polyglot microservices application with Istio service mesh
+    url: https://github.com/vietnam-devs/coolstore-microservices
+  - title: distributed-playground
+    description: Distributed service playground with Vagrant, Consul, Docker & ASP.NET Core.
+    url: https://github.com/jvandevelde/distributed-playground
+  - title: DNC-DShop
+    description: Distributed .NET Core project and free course. (DDD, CQRS, RabbitMQ, MongoDB, Redis, Monitoring, Logging, CI, CD)
+    url: https://github.com/devmentors
+  - title: dotnetcore-microservices-poc
+    description: simplified insurance sales system made in a microservices architecture using .NET Core (EF Core, MediatR, Marten, Eureka, Ocelot, RabbitMQ, Polly, ElasticSearch, Dapper) with blog post series.
+    url: https://github.com/asc-lab/dotnetcore-microservices-poc
+  - title: eShop
+    description: A reference .NET application implementing an eCommerce site.
+    url: https://github.com/dotnet/eShop
+  - title: InMemoryCQRSReplication
+    description: "Akka.NET Reference Architecture - CQRS + Sharding + In-Memory Replication"
+    url: https://github.com/Aaronontheweb/InMemoryCQRSReplication
+  - title: magazine-website
+    description: Magazine website (using .NET Core, ASP.NET Core, EF Core) with DDD, CQRS, microservices, asynchronous programming applied.
+    url: https://github.com/thangchung/magazine-website
+  - title: microservices-in-dotnetcore
+    description: The code sample from the second edition of [Microservices in .NET Core](https://www.manning.com/books/microservices-in-net-core-second-edition).
+    url: https://github.com/horsdal/microservices-in-dotnet-book-second-edition
+  - title: Practical.CleanArchitecture
+    description: Full-stack .Net 8 Clean Architecture (Microservices, Modular Monolith, Monolith), Blazor, Angular 18, React 18, Vue 3, BFF with YARP, Domain-Driven Design, CQRS, SOLID, Asp.Net Core Identity Custom Storage, OpenID Connect, Entity Framework Core, OpenTelemetry, SignalR, Hosted Services, Health Checks, Rate Limiting, Cloud Services (Azure, AWS, GCP).
+    url: https://github.com/phongnguyend/Practical.CleanArchitecture
+  - title: practical-dapr
+    description: Full-stack .NET microservices build on Dapr and Tye.
+    url: https://github.com/thangchung/practical-dapr
+  - title: ReactiveTraderCloud
+    description: Real-time trading platform demo showcasing reactive programming principles applied across the full application stack.
+    url: https://github.com/AdaptiveConsulting/ReactiveTraderCloud
+  - title: AlbumViewerVNext
+    description: West Wind Album Viewer ASP.NET 5 Sample.
+    url: https://github.com/RickStrahl/AlbumViewerVNext
+  - title: allReady
+    description: Open-source solution focused on increasing awareness, efficiency and impact of preparedness campaigns as they are delivered by humanitarian and disaster response organizations in local communities. [http://www.htbox.org/projects/allready](http://www.htbox.org/projects/allready)
+    url: https://github.com/HTBox/allReady
+  - title: AspNet5GeoElasticsearch
+    description: ASP.NET Core MVC Geo Elasticsearch Swashbuckle Swagger.
+    url: https://github.com/damienbod/AspNet5GeoElasticsearch
+  - title: aspnet-servicediscovery-patterns
+    description: Samples of implementing Service Discovery patterns with ASP.NET Core.
+    url: https://github.com/cecilphillip/aspnet-servicediscovery-patterns
+  - title: AspNetAuthorizationWorkshop
+    description: A workshop for moving through the various new pieces in ASP.NET Core Authorization
+    url: https://github.com/blowdart/AspNetAuthorizationWorkshop
+  - title: BikeSharing360 Suite of Apps from Microsoft
+    description: "Presented December Connect 2016 Conference, a compreshsive set of interworking apps for both enterprise users and the consumers (bike riders): [Mobile Apps](https://github.com/Microsoft/BikeSharing360_MobileApps), [Backend Services](https://github.com/Microsoft/BikeSharing360_BackendServices), [Websites](https://github.com/Microsoft/BikeSharing360_Websites), [Single Container Apps](https://github.com/Microsoft/BikeSharing360_SingleContainer), [Multi Container Apps](https://github.com/Microsoft/BikeSharing360_MultiContainer), [Cognitive Services Kiosk App](https://github.com/Microsoft/BikeSharing360_CognitiveServicesKioskApp), [Azure Bot App](https://github.com/Microsoft/BikeSharing360_BotApps)."
+    url: https://blogs.msdn.microsoft.com/visualstudio/2016/12/14/connectdemos-2016-bikesharing360-on-github/
+  - title: Clean Architecture Manga
+    description: "Clean Architecture sample with .NET Core 3.0 and C# 8. Use cases as central organising structure, completely testable, decoupled from frameworks."
+    url: https://github.com/ivanpaulovich/clean-architecture-manga
+  - title: cloudscribe
+    description: ASP.NET Core Multi-tenant web application foundation.
+    url: https://github.com/cloudscribe/cloudscribe
+  - title: CoreCodeCamp
+    description: An Open Source Website for running small, local development events.
+    url: https://github.com/shawnwildermuth/CoreCodeCamp
+  - title: DotNetClub
+    description: Tiny club written in ASP.NET Core.
+    url: https://github.com/scheshan/DotNetClub
+  - title: eShopOnWeb
+    description: A layered application architecture with monolithic deployment model.
+    url: https://github.com/dotnet-architecture/eShopOnWeb
+  - title: Entropy
+    description: "Chaotic experimental playground for new features and ideas - check here for small and simple samples for individual features."
+    url: https://github.com/aspnet/Entropy
+  - title: EquinoxProject
+    description: Full ASP.NET Core 2.0 application with DDD, CQRS and Event Sourcing.
+    url: https://github.com/EduardoPires/EquinoxProject
+  - title: GenVue
+    description: a hostable, web application that lets confidential users upload and share private files build on Vue.js, Vuetifyjs and NetCore WebAPI stack
+    url: https://github.com/herbat73/GenVue
+  - title: guidance-identity-management-for-multitenant-apps
+    description: How to manage user identities in a multitenant app on Microsoft Azure, using Azure Active Directory for authentication.
+    url: https://github.com/Azure-Samples/guidance-identity-management-for-multitenant-apps
+  - title: JustA.ML
+    description: A web application that lets you share files/URL/text between your devices written in ASP.NET Core 2.0. Open source, live at [https://justa.ml](https://justa.ml)
+    url: https://github.com/mustakimali/JustA.ML
+  - title: MegaMine
+    description: Open source mining solution that helps miners in extracting Gold, Quartz, Granite etc. This solution is built using ASP.NET Core and AngularJS utilizing multiple light weight components in a Microservices way.
+    url: https://github.com/Nootus/MegaMine
+  - title: MusicStore
+    description: Sample MusicStore application that uses MVC and Entity Framework.
+    url: https://github.com/dotnet/aspnetcore/tree/master/src/MusicStore
+  - title: NLayerAppV3
+    description: NLayerAppV3 N-Layered Architecture with .NET Core Preview 2.
+    url: https://github.com/cesarcastrocuba/nlayerappv3
+  - title: NorthwindTraders
+    description: Northwind Traders is a sample application built using ASP.NET Core and Entity Framework Core.
+    url: https://github.com/JasonGT/NorthwindTraders
+  - title: "Orchard Core - Modular and Multi-tenant applications"
+    description: Use Orchard Core Framework to create Modular and Multi-tenant applications.
+    url: https://github.com/OrchardCMS/OrchardCore.Samples
+  - title: PhotoGallery
+    description: Cross-platform Single Page Applications with ASP.NET Core, Angular 2 & TypeScript [http://wp.me/p3mRWu-11L](http://wp.me/p3mRWu-11L).
+    url: https://github.com/chsakell/aspnet5-angular2-typescript
+  - title: PokeR
+    description: Realtime scrum poker using SignalR and Angular in ASP.NET Core's SPA hosting. Includes Docker support. [Demo](https://planning.halomademeapc.com)
+    url: https://github.com/halomademeapc/pokeR
+  - title: Practical ASP.NET Core
+    description: A daily updated micro samples of ASP.NET Core features and facilities.
+    url: https://github.com/dodyg/practical-aspnetcore
+  - title: Practical.CleanArchitecture
+    description: Full-stack .Net 8 Clean Architecture (Microservices, Modular Monolith, Monolith), Blazor, Angular 18, React 18, Vue 3, BFF with YARP, Domain-Driven Design, CQRS, SOLID, Asp.Net Core Identity Custom Storage, OpenID Connect, Entity Framework Core, OpenTelemetry, SignalR, Hosted Services, Health Checks, Rate Limiting, Cloud Services (Azure, AWS, GCP).
+    url: https://github.com/phongnguyend/Practical.CleanArchitecture
+  - title: Sample .NET Core CQRS REST API
+    description: .NET Core REST API CQRS implementation with raw SQL and DDD using Clean Architecture.
+    url: https://github.com/kgrzybek/sample-dotnet-core-cqrs-api
+  - title: StarWars
+    description: GraphQL 'Star Wars' example using GraphQL for .NET, ASP.NET Core, Entity Framework Core.
+    url: https://github.com/JacekKosciesza/StarWars
+- title: Articles
+  links:
+  - title: Microsoft architectural overview of comprehensive BikeSharing360 suite of demo apps with related videos
+    description: ""
+    url: https://blogs.msdn.microsoft.com/visualstudio/2016/12/14/connectdemos-2016-bikesharing360-on-github/
+  - title: Porting a .NET Framework library to .NET Core
+    description: ""
+    url: https://www.codeproject.com/Articles/1190475/Porting-a-NET-Framework-library-to-NET-Core
+  - title: The 68 things the CLR does before executing a single line of your code
+    description: ""
+    url: http://mattwarren.org/2017/02/07/The-68-things-the-CLR-does-before-executing-a-single-line-of-your-code/
+  - title: Understanding ASP.NET Core Initialization
+    description: ""
+    url: http://developer.telerik.com/featured/understanding-asp-net-core-initialization/
+  - title: Why you should join .NET Core and ASP.NET Core train
+    description: ""
+    url: https://codingblast.com/why-you-should-join-asp-net-core/
+  - title: Configuring the AWS SDK in .NET Core
+    description: ""
+    url: https://aws.amazon.com/blogs/developer/configuring-aws-sdk-with-net-core/
+  - title: "Serverless Architecture using C# and AWS Amazon Gateway Api/Lambda"
+    description: ""
+    url: https://www.codeproject.com/Articles/1178781/Serverless-Architecture-using-Csharp-and-AWS-Amazo
+  - title: "Using C# and .NET Core in Amazon Web Services (AWS) Lambda"
+    description: ""
+    url: https://aws.amazon.com/blogs/compute/announcing-c-sharp-support-for-aws-lambda/
+  - title: .NET project structure
+    description: ""
+    url: https://gist.github.com/davidfowl/ed7564297c61fe9ab814
+  - title: Adding Travis CI builds to a .NET Core app
+    description: ""
+    url: http://andrewlock.net/adding-travis-ci-to-a-net-core-app/
+  - title: "ASP.NET Core 1.0 - Configure ApplicationInsights"
+    description: ""
+    url: http://social.technet.microsoft.com/wiki/contents/articles/35918.asp-net-core-1-0-configure-applicationinsights.aspx
+  - title: haproxy, nginx, Angular 2, ASP.NET Core, Redis and Docker
+    description: ""
+    url: http://tattoocoder.azurewebsites.net/legion-of-heroes-haproxy-nginx-angular2-aspnetcore-redis-docker/
+  - title: Project.json to MSBuild conversion guide
+    description: ""
+    url: http://www.natemcmaster.com/blog/2017/01/19/project-json-to-csproj/
+  - title: Publishing a .NET project with Appveyor and NuGet
+    description: ""
+    url: https://few-lines-of-code.blogspot.com/2016/03/publishing-net-project-with-appveyor.html
+  - title: The New Configuration Model in ASP.NET Core
+    description: ""
+    url: http://developer.telerik.com/featured/new-configuration-model-asp-net-core/
+  - title: .NET Core Data Access
+    description: ""
+    url: https://blogs.msdn.microsoft.com/dotnet/2016/11/09/net-core-data-access/
+  - title: A very good example about EF Core
+    description: ""
+    url: https://github.com/rowanmiller/Demo-EFCore
+  - title: Connect to Postgres with EF Core
+    description: ""
+    url: http://en.otomatikmuhendis.com/2017/05/05/connect-to-postgres-with-ef-core/
+  - title: Getting started with Orchard Core as a NuGet package
+    description: ""
+    url: http://www.ideliverable.com/blog/getting-started-with-orchard-core-as-a-nuget-package
+  - title: How to export HTML to PDF in ASP.NET Core
+    description: ""
+    url: https://code.msdn.microsoft.com/How-to-export-HTML-to-PDF-c5afd0ce
+  - title: Vue.js server side rendering with ASP.NET Core
+    description: ""
+    url: http://mgyongyosi.com/2016/Vuejs-server-side-rendering-with-aspnet-core/
+  - title: .NET Continuous Delivery Microservices
+    description: ""
+    url: http://stackshare.io/tomstaijen/net-continuous-delivery-microservices
+  - title: ASP.NET Core 2.0 Authentication and Authorization System Demystified
+    description: ""
+    url: https://digitalmccullough.com/posts/aspnetcore-auth-system-demystified.html
+  - title: A walk-through for an ASP.NET Authorization Lab
+    description: ""
+    url: https://github.com/blowdart/AspNetAuthorizationWorkshop
+  - title: Authentication in ASP.NET Core
+    description: ""
+    url: https://stormpath.com/blog/authentication-asp-net-core
+  - title: Selenium with .NET Core
+    description: ""
+    url: http://www.dotnetcatch.com/2016/11/23/selenium-with-net-core/
+  - title: InfoQ .NET articles
+    description: Collection of best .NET articles on InfoQ site
+    url: https://www.infoq.com/dotnet
+- title: Books
+  links:
+  - title: .NET Core in Action
+    description: ""
+    url: https://manning.com/books/dotnet-core-in-action
+  - title: "ASP.NET Core Application Development: Building an application in four sprints (Developer Reference)"
+    description: ""
+    url: https://www.amazon.com/ASP-NET-Core-Application-Development-application/dp/1509304061
+  - title: ASP.NET Core in Action
+    description: ""
+    url: https://www.manning.com/books/asp-net-core-in-action
+  - title: ASP.NET Core 1.0 High Performance
+    description: ""
+    url: https://www.amazon.com/ASP-NET-Core-1-0-High-Performance/dp/1785881892
+  - title: "Building Microservices with ASP.NET Core: Develop, Test, and Deploy Cross-Platform Services in the Cloud"
+    description: ""
+    url: https://www.amazon.com/Building-Microservices-ASP-NET-Core-Cross-Platform/dp/1491961732
+  - title: "C# 6 and .NET Core 1.0: Modern Cross-Platform Development"
+    description: ""
+    url: https://www.amazon.com/NET-Core-1-0-Cross-Platform-Development/dp/1785285696
+  - title: "C# in Depth 4"
+    description: ""
+    url: https://www.amazon.com/C-Depth-Jon-Skeet/dp/1617294535
+  - title: Dependency Injection in .NET Core, 2nd edition
+    description: ""
+    url: https://www.manning.com/books/dependency-injection-in-dot-net-second-edition
+  - title: "Essencial C# 7.0"
+    description: ""
+    url: https://www.amazon.com/Essential-7-0-Addison-Wesley-Microsoft-Technology/dp/1509303588
+  - title: "Exploring .NET Core with Microservices, ASP.NET Core, and Entity Framework Core - free eBook sampler"
+    description: ""
+    url: https://www.manning.com/books/exploring-dot-net-core
+  - title: "Microservices in .NET Core: with C#, the Nancy framework, and OWIN middleware"
+    description: ""
+    url: https://www.amazon.com/Microservices-NET-Core-framework-middleware/dp/1617293377
+  - title: "Professional C# 6 and .NET Core 1.0"
+    description: ""
+    url: https://www.amazon.com/Professional-NET-Core-Christian-Nagel/dp/111909660X
+  - title: The little ASP.NET Core
+    description: ""
+    url: https://www.recaffeinate.co/book
+- title: Videos
+  links:
+  - title: Channel9
+    description: MSDN
+    url: https://channel9.msdn.com
+  - title: Channel9
+    description: YouTube
+    url: https://www.youtube.com/channel/UCsMica-v34Irf9KVTh6xx-g
+  - title: Microsoft Learning Center
+    description: ""
+    url: https://dotnet.microsoft.com/learn/aspnet
+  - title: ASP.NET Monsters
+    description: ""
+    url: https://channel9.msdn.com/Series/aspnetmonsters
+  - title: Visual Studio
+    description: ""
+    url: https://www.youtube.com/user/VisualStudio/channels
+- title: Podcasts
+  links:
+  - title: .NET Rocks
+    description: ""
+    url: https://www.dotnetrocks.com
+  - title: Merge Conflict
+    description: ""
+    url: http://www.mergeconflict.fm/
+  - title: The sound of .NET
+    description: ""
+    url: http://thesoundof.net/?q=.NET+Core
+- title: Community
+  links:
+  - title: .NET Foundation
+    description: ""
+    url: http://forums.dotnetfoundation.org
+  - title: .NET Blog
+    description: ""
+    url: https://devblogs.microsoft.com/dotnet/
+  - title: /r/CoolGithubProjects
+    description: ""
+    url: https://www.reddit.com/r/coolgithubprojects
+  - title: ASP.NET
+    description: ""
+    url: https://forums.asp.net
+  - title: Channel9
+    description: ""
+    url: https://channel9.msdn.com
+  - title: Awesome .NET open source & community resources
+    description: ""
+    url: https://discoverdot.net
+  - title: Slack
+    description: ""
+    url: http://tattoocoder.com/aspnet-slack-sign-up
+  - title: BuiltWithDot.Net
+    description: ""
+    url: https://builtwithdot.net
+  - title: awesome-copilot
+    description: ""
+    url: https://github.com/github/awesome-copilot
+  - title: .NET Core
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/.net-core
+  - title: CoreCLR
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/coreclr
+  - title: ASP.NET Core
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/asp.net-core
+  - title: ASP.NET Core MVC
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/asp.net-core-mvc
+  - title: ASP.NET Core 1.0
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/asp.net-core-1.0
+  - title: Entity Framework Core
+    description: ""
+    url: https://stackoverflow.com/questions/tagged/entity-framework-core
+  - title: Trending .NET repositories on GitHub today
+    description: ""
+    url: https://github.com/trending?l=csharp

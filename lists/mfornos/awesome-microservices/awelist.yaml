@@ -1,0 +1,1267 @@
+- title: Platforms
+  links:
+  - title: 1Backend
+    description: AI-native microservices platform.
+    url: https://github.com/1backend/1backend
+  - title: Jolie
+    description: Open source microservice-oriented programming language.
+    url: https://jolie-lang.org
+  - title: OpenWhisk
+    description: Serverless, open source cloud platform that executes functions in response to events at any scale.
+    url: https://github.com/apache/openwhisk
+  - title: Pulumi
+    description: SDK for cloud native infrastructure as code. Use your favorite language to preview and manage updates to your apps and infrastructure, and continuously deploy to any cloud (no YAML required).
+    url: https://pulumi.io/
+  - title: Triton
+    description: Open-source cloud management platform that delivers next generation, container-based, service-oriented infrastructure across one or more data centers.
+    url: https://github.com/joyent/triton
+- title: Frameworks / Runtimes
+  links:
+  - title: Akka
+    description: Toolkit and runtime for building highly concurrent, distributed, and resilient message-driven applications on the JVM.
+    url: http://akka.io/
+  - title: Axon (c)
+    description: An end-to-end development and infrastructure platform for easy development and running of any DDD, CQRS and Event Sourcing applications on JVM.
+    url: https://axoniq.io/
+  - title: Ballerina
+    description: Cloud native programming language.
+    url: https://ballerina.io
+  - title: Bun
+    description: Fast all-in-one JavaScript runtime.
+    url: https://bun.sh/
+  - title: Dapr
+    description: Open source runtime for writing highly performant microservices using any programming language.
+    url: https://dapr.io
+  - title: Deno
+    description: JavaScript, TypeScript, and WebAssembly runtime with secure defaults and a great developer experience.
+    url: https://deno.land/
+  - title: Eclipse Microprofile
+    description: An open forum to optimize Enterprise Java for a microservices architecture by innovating across multiple implementations and collaborating on common areas of interest with a goal of standardization.
+    url: https://microprofile.io/
+  - title: Erlang/OTP
+    description: Programming language used to build massively scalable soft real-time systems with requirements on high availability.
+    url: https://github.com/erlang/otp
+  - title: Finagle
+    description: Extensible RPC system for the JVM, used to construct high-concurrency servers.
+    url: http://twitter.github.io/finagle
+  - title: Gleam
+    description: A friendly language for building type-safe, scalable systems.
+    url: https://gleam.run/
+  - title: GraalVM
+    description: High-performance runtime that provides significant improvements in application performance and efficiency which is ideal for microservices.
+    url: https://www.graalvm.org/
+  - title: Helidon
+    description: Collection of Java libraries for writing microservices that run on a fast web core powered by Netty.
+    url: https://helidon.io/
+  - title: Ice
+    description: "Comprehensive RPC framework with support for C++, C#, Java, JavaScript, Python, and more."
+    url: https://github.com/zeroc-ice/ice
+  - title: Light-4j
+    description: A high throughput, low latency, small memory footprint and more productive microservices platform.
+    url: https://github.com/networknt/light-4j
+  - title: Micronaut
+    description: A modern, JVM-based, full-stack framework for building modular, easily testable microservice applications.
+    url: http://micronaut.io/
+  - title: Moleculer
+    description: Fast & powerful microservices framework for Node.js, Java, Go and Ruby.
+    url: http://moleculer.services/
+  - title: Open Liberty
+    description: A lightweight open framework for building fast and efficient cloud-native Java microservices.
+    url: https://openliberty.io/
+  - title: Pears
+    description: Peer-to-peer runtime, development and deployment.
+    url: https://github.com/holepunchto/pear
+  - title: SmallRye
+    description: APIs and implementations tailored for cloud development, including Eclipse MicroProfile.
+    url: https://smallrye.io/
+  - title: Spin
+    description: An open source framework for building and running fast, secure, and composable cloud microservices with WebAssembly.
+    url: https://github.com/fermyon/spin
+  - title: ScaleCube
+    description: "Toolkit for building reactive microservices for the JVM: low-latency, high-throughput, scalable and resilient."
+    url: https://github.com/scalecube/scalecube
+  - title: Vert.X
+    description: Toolkit for building reactive applications on the JVM.
+    url: http://vertx.io/
+  - title: Vert.X Toolbox
+    description: A set of Vert.x components to build reactive microservice applications.
+    url: https://github.com/vert-x3/vertx-microservices-toolbox
+  - title: Wangle
+    description: A framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.
+    url: https://github.com/facebook/wangle
+- title: Service Toolkits
+  subcategories:
+  - title: Polyglot
+    links:
+    - title: GRPC
+      description: "A high performance, open source, general RPC framework that puts mobile and HTTP/2 first. Libraries in C, C++, Java, Go, Node.js, Python, Ruby, Objective-C, PHP and C#."
+      url: http://www.grpc.io/
+  - title: C
+    links:
+    - title: Lwan
+      description: High-performance and scalable web server.
+      url: http://lwan.ws/
+    - title: uSockets
+      description: Miniscule cross-platform eventing, networking & crypto for async applications.
+      url: https://github.com/uNetworking/uSockets
+  - title: C++
+    links:
+    - title: Cap’n Proto RPC
+      description: The Cap’n Proto C++ RPC implementation.
+      url: https://capnproto.org/cxxrpc.html
+    - title: C++ Micro Services
+      description: An OSGi-like C++ dynamic module system and service registry.
+      url: https://github.com/CppMicroServices/CppMicroServices
+    - title: Enduro/X
+      description: XATMI based service framework for GNU/Linux.
+      url: https://github.com/endurox-dev/endurox/
+    - title: Pistache
+      description: A high-performance REST toolkit written in C++.
+      url: https://github.com/oktal/pistache
+    - title: Poco
+      description: C++ class libraries for building network-based applications and servers.
+      url: http://pocoproject.org/
+    - title: Sogou Workflow
+      description: Enterprise-grade programming engine aimed to satisfy most of the backend development requirements.
+      url: https://github.com/sogou/workflow
+    - title: uWebSockets
+      description: Simple, secure & standards compliant web server for the most demanding of applications.
+      url: https://github.com/uNetworking/uWebSockets
+  - title: CSharp
+    links:
+    - title: Awesome Microservices .NET Core
+      description: "star: - A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for microservices in .NET Core."
+      url: https://github.com/mjebrahimi/Awesome-Microservices-NetCore
+  - title: D
+    links:
+    - title: Vibe.d
+      description: Asynchronous I/O that doesn’t get in your way, written in D.
+      url: http://vibed.org/
+  - title: Erlang VM
+    subcategories:
+    - title: Elixir
+      links:
+      - title: Phoenix
+        description: Framework for building HTML5 apps, API backends and distributed systems.
+        url: http://www.phoenixframework.org/
+      - title: Plug
+        description: A specification and conveniences for composable modules between web applications.
+        url: https://github.com/elixir-lang/plug
+    - title: Erlang
+      links:
+      - title: Cowboy
+        description: Small, fast, modular HTTP server written in Erlang.
+        url: https://github.com/ninenines/cowboy
+      - title: Mochiweb
+        description: Erlang library for building lightweight HTTP servers.
+        url: https://github.com/mochi/mochiweb
+  - title: Go
+    links:
+    - title: Chi
+      description: Lightweight, idiomatic and composable router for building Go HTTP services.
+      url: https://github.com/go-chi/chi
+    - title: Echo
+      description: Fast and unfancy HTTP server framework for Go. Up to 10x faster than the rest.
+      url: https://echo.labstack.com/
+    - title: Fiber
+      description: Express inspired web framework built on top of Fasthttp, the fastest HTTP engine for Go. Designed to ease things up for fast development with zero memory allocation and performance in mind.
+      url: https://github.com/gofiber/fiber
+    - title: Gin
+      description: Gin is a HTTP web framework written in Go (Golang). It features a Martini-like API with much better performance, up to 40 times faster.
+      url: https://github.com/gin-gonic/gin
+    - title: Goa
+      description: Design-based HTTP microservices in Go.
+      url: https://github.com/goadesign/goa
+    - title: GoFr
+      description: An opinionated microservice development framework emphasizing scalability and robustness. Designed to simplify the development of microservices.
+      url: https://github.com/gofr-dev/gofr
+    - title: Go Chassis
+      description: A framework for rapid development of microservices in Go that is easy to integrate with some cloud ecosystems.
+      url: https://github.com/go-chassis/go-chassis
+    - title: Go-micro
+      description: A distributed systems development framework.
+      url: https://github.com/micro/go-micro
+    - title: Go-zero
+      description: A web and rpc distributed system development framework.
+      url: https://github.com/tal-tech/go-zero
+    - title: Gorilla
+      description: Web toolkit for the Go programming language.
+      url: http://www.gorillatoolkit.org/
+    - title: Iris
+      description: Fast, simple and efficient micro web framework for Go.
+      url: https://github.com/kataras/iris
+    - title: Lura
+      description: Framework to build ultra performance API Gateways with middlewares.
+      url: https://github.com/luraproject/lura
+    - title: RPCX
+      description: A distributed RPC service framework based on NET/RPC like Alibaba Dubbo and Weibo Motan.
+      url: https://github.com/smallnest/rpcx
+  - title: Haskell
+    links:
+    - title: Scotty
+      description: Micro web framework inspired by Ruby's Sinatra, using WAI and Warp.
+      url: https://github.com/scotty-web/scotty
+    - title: Servant
+      description: Type-level web DSL.
+      url: https://github.com/haskell-servant/servant
+    - title: Yesod
+      description: The Haskell RESTful web framework.
+      url: https://github.com/yesodweb/yesod
+  - title: Java VM
+    subcategories:
+    - title: Clojure
+      links:
+      - title: Compojure
+        description: A concise routing library for Ring/Clojure.
+        url: https://github.com/weavejester/compojure
+      - title: Duct
+        description: A server-side framework for Clojure.
+        url: https://duct-framework.org/
+      - title: System
+        description: Built on top of Stuart Sierra's component library, offers a set of readymade components.
+        url: https://github.com/danielsz/system
+      - title: Tesla
+        description: Common basis for some of Otto.de's Clojure microservices.
+        url: https://github.com/otto-de/tesla-microservice
+    - title: Java
+      links:
+      - title: ActiveJ
+        description: Lightweight and fast library for complex high-load distributed applications and Memcached-like solutions.
+        url: https://github.com/activej/activej
+      - title: Airlift
+        description: Framework for building REST services in Java.
+        url: https://github.com/airlift/airlift
+      - title: Armeria
+        description: Open-source asynchronous HTTP/2 RPC/REST client/server library built on top of Java 8, Netty, Thrift and gRPC.
+        url: https://line.github.io/armeria/
+      - title: Disruptor
+        description: High-performance inter-thread messaging library.
+        url: https://github.com/LMAX-Exchange/disruptor
+      - title: Dropwizard
+        description: Java framework for developing ops-friendly, high-performance, RESTful web services.
+        url: https://github.com/dropwizard/dropwizard
+      - title: Dubbo
+        description: A high-performance, java based RPC framework open-sourced by Alibaba.
+        url: https://github.com/apache/dubbo
+      - title: Conjure
+        description: Opinionated set of libraries for defining and creating RESTish/RPC servers and clients based on Feign or Retrofit as a client and Dropwizard/Jersey with JAX-RS service definitions as a server.
+        url: https://github.com/palantir/conjure-java-runtime
+      - title: Jersey
+        description: RESTful services in Java. JAX-RS reference implementation.
+        url: https://github.com/eclipse-ee4j/jersey
+      - title: Quarkus
+        description: A Kubernetes Native Java stack tailored for OpenJDK HotSpot and GraalVM, crafted from the best of breed Java libraries and standards.
+        url: https://quarkus.io/
+      - title: Ratpack
+        description: Set of Java libraries that facilitate fast, efficient, evolvable and well tested HTTP applications. specific support for the Groovy language is provided.
+        url: https://ratpack.io/
+      - title: Spring Boot
+        description: Makes it easy to create stand-alone, production-grade Spring based applications.
+        url: http://projects.spring.io/spring-boot/
+    - title: Kotlin
+      links:
+      - title: Http4k
+        description: Lightweight but fully-featured HTTP toolkit written in pure Kotlin that enables the serving and consuming of HTTP services in a functional and consistent way.
+        url: https://www.http4k.org/
+      - title: Ktor
+        description: Framework for building asynchronous servers and clients in connected systems using the Kotlin programming language.
+        url: https://ktor.io/
+    - title: Scala
+      links:
+      - title: Finatra
+        description: Fast, testable, Scala HTTP services built on Twitter-Server and Finagle.
+        url: http://twitter.github.io/finatra/
+      - title: Http4s
+        description: A minimal, idiomatic Scala interface for HTTP
+        url: http://http4s.org/
+      - title: Play
+        description: The high velocity web framework for Java and Scala.
+        url: https://www.playframework.com/
+  - title: Node.js
+    links:
+    - title: Actionhero
+      description: Multi-transport Node.js API server with integrated cluster capabilities and delayed tasks.
+      url: http://www.actionherojs.com/
+    - title: Express
+      description: Fast, unopinionated, minimalist web framework for Node.js
+      url: http://expressjs.com/
+    - title: Fastify
+      description: Fastify, Fast and low overhead web framework, for Node.js.
+      url: https://www.fastify.io/
+    - title: FeathersJS
+      description: An open source REST and realtime API layer for modern applications.
+      url: http://feathersjs.com/
+    - title: Hono
+      description: Small, simple, and ultrafast web framework for the Edges. It works on any JavaScript runtime.
+      url: https://hono.dev/
+    - title: Koa
+      description: Next generation web framework for Node.js
+      url: http://koajs.com/
+    - title: Loopback
+      description: Node.js framework for creating APIs and easily connecting to backend data sources.
+      url: http://loopback.io/
+    - title: NestJS
+      description: A Node.js framework for building efficient and scalable server-side applications with a built-in microservices support.
+      url: https://docs.nestjs.com/
+    - title: Seneca
+      description: A microservices toolkit for Node.js
+      url: https://github.com/senecajs/seneca
+    - title: Serverless
+      description: Build and maintain web, mobile and IoT applications running on AWS Lambda and API Gateway (formerly known as JAWS).
+      url: https://github.com/serverless/serverless
+    - title: tRPC
+      description: End-to-end typesafe APIs.
+      url: https://github.com/trpc/trpc
+  - title: Perl
+    links:
+    - title: Cro
+      description: Libraries for creating reactive distributed systems using Perl 6.
+      url: http://cro.services/
+    - title: Mojolicious
+      description: Next generation web framework for Perl.
+      url: https://mojolicious.org/
+  - title: PHP
+    links:
+    - title: API Platform
+      description: API-first web framework on top of Symfony with JSON-LD, Schema.org and Hydra support.
+      url: https://api-platform.com/
+    - title: Ecotone
+      description: Framework based on architectural principles of DDD, CQRS and Event Sourcing that provides building blocks to create scalable and extensible applications.
+      url: https://docs.ecotone.tech/
+    - title: Hyperf
+      description: Hyperf is an extremely performant and flexible PHP CLI framework based on Swoole 4.5+, powered by the state-of-the-art coroutine server and a large number of battle-tested components.
+      url: https://github.com/hyperf/hyperf
+    - title: Lumen
+      description: Stunningly fast micro-framework.
+      url: https://lumen.laravel.com/
+    - title: Slim
+      description: Micro-framework that helps you quickly write simple yet powerful web applications and APIs.
+      url: http://www.slimframework.com/
+    - title: Spiral
+      description: Framework designed for long-running applications using [RoadRunner](https://roadrunner.dev/). It offers advanced features like integration with the [Temporal](https://temporal.io/) workflow engine and [Centrifugo](https://centrifugal.dev/) websocket server. It is particularly effective for microservices architecture, providing robust support for REST APIs and gRPC services.
+      url: https://spiral.dev/
+    - title: Swoft
+      description: PHP microservices coroutine framework for building high-performance web systems, APIs, middleware, and basic services.
+      url: https://github.com/swoft-cloud/swoft/
+    - title: Symfony
+      description: Micro-framework based on the Symfony components.
+      url: https://symfony.com/
+  - title: Python
+    links:
+    - title: Aiohttp
+      description: HTTP client/server for asyncio.
+      url: https://github.com/aio-libs/aiohttp
+    - title: Bottle
+      description: Fast, simple and lightweight WSGI micro web-framework for Python.
+      url: https://bottlepy.org
+    - title: Connexion
+      description: Swagger/OpenAPI framework for Python on top of Flask with automatic endpoint validation and OAuth2 support.
+      url: https://github.com/zalando/connexion
+    - title: Falcon
+      description: Bare-metal Python web API framework for building very fast app backends and microservices.
+      url: https://falconframework.org/
+    - title: FastAPI
+      description: Modern, fast (high-performance), web framework for building APIs with Python 3.6+ based on standard Python type hints.
+      url: https://fastapi.tiangolo.com/
+    - title: Flask
+      description: Python framework for microservices based on Werkzeug and Jinja 2.
+      url: http://flask.pocoo.org/
+    - title: Nameko
+      description: Python framework for building microservices.
+      url: https://github.com/onefinestay/nameko
+    - title: Sanic
+      description: Sanic is a Flask-like Python 3.5+ web server that's written to go fast.
+      url: https://github.com/sanic-org/sanic
+    - title: Tornado
+      description: Web framework and asynchronous networking library.
+      url: http://www.tornadoweb.org/
+    - title: Twisted
+      description: Event-driven network programming engine.
+      url: https://twisted.org/
+    - title: Web.py
+      description: Minimalist web framework for Python.
+      url: https://github.com/webpy/webpy/
+  - title: Ruby
+    links:
+    - title: Grape
+      description: An opinionated framework for creating REST-like APIs
+      url: https://github.com/ruby-grape/grape
+    - title: Hanami
+      description: A modern web framework for Ruby.
+      url: https://github.com/hanami
+    - title: Praxis
+      description: Framework for both designing and implementing APIs.
+      url: https://github.com/rightscale/praxis
+    - title: Scorched
+      description: Light-weight web framework for Ruby.
+      url: https://github.com/wardrop/Scorched
+    - title: Sinatra
+      description: Sinatra is a DSL for quickly creating web applications in Ruby with minimal effort.
+      url: http://www.sinatrarb.com/
+  - title: Rust
+    links:
+    - title: Are we web yet?
+      description: "star: - A summary of the current state of web programming in Rust."
+      url: https://www.arewewebyet.org/
+    - title: Actix
+      description: Powerful, pragmatic, and extremely fast web framework for Rust.
+      url: https://actix.rs/
+    - title: Tarpc
+      description: RPC framework for Rust with a focus on ease of use.
+      url: https://github.com/google/tarpc
+    - title: Tokio
+      description: Asynchronous runtime for writing network applications.
+      url: https://tokio.rs
+    - title: Tower
+      description: Library of modular and reusable components for building robust networking clients and servers.
+      url: https://github.com/tower-rs/tower
+    - title: Wtx
+      description: HTTP/2 client/server framework.
+      url: https://github.com/c410-f3r/wtx
+- title: Frontend / UI
+  links:
+  - title: Awesome Micro Frontends
+    description: "star: - A curated list of resources about Micro Frontends."
+    url: https://github.com/ChristianUlbrich/awesome-microfrontends
+  - title: Electrode
+    description: Universal React/Node.js application platform.
+    url: https://github.com/electrode-io
+  - title: Micro Frontends
+    description: Extending the microservice idea to frontend development.
+    url: https://micro-frontends.org
+  - title: MiniApp White Paper
+    description: MiniApp standardization white paper.
+    url: https://w3c.github.io/miniapp-white-paper/
+- title: Capabilities
+  subcategories:
+  - title: API Gateways / Edge Services
+    links:
+    - title: Ambassador (c)
+      description: Kubernetes-native API gateway for microservices built on Envoy.
+      url: https://www.getambassador.io
+    - title: Apache APISIX
+      description: High-performance, real-time API gateway and AI gateway built on NGINX and etcd, with hot-reloaded routing and 100+ plugins.
+      url: https://apisix.apache.org/
+    - title: APIcast
+      description: APIcast is an API gateway built on top of NGINX. It is part of the Red Hat 3scale API Management Platform.
+      url: https://github.com/3scale/APIcast
+    - title: Bunker Web
+      description: Web app hosting and reverse proxy secure by default.
+      url: https://github.com/bunkerity/bunkerweb
+    - title: Caddy
+      description: Extensible HTTP/2 web server with automatic HTTPS.
+      url: https://caddyserver.com/
+    - title: Camel
+      description: Empowers you to define routing and mediation rules in a variety of domain-specific languages, including a Java-based fluent API, Spring or Blueprint XML configuration files, and a Scala DSL.
+      url: http://camel.apache.org/
+    - title: Envoy
+      description: Open source edge and service proxy, from the developers at Lyft.
+      url: https://github.com/lyft/envoy
+    - title: HAProxy
+      description: Reliable, high Performance TCP/HTTP load balancer.
+      url: https://github.com/haproxy/haproxy
+    - title: Istio
+      description: An open platform to connect, manage, and secure microservices.
+      url: https://istio.io/
+    - title: Keepalived
+      description: Simple and robust facilities for loadbalancing and high-availability to Linux system and Linux based infrastructures.
+      url: http://www.keepalived.org/
+    - title: Kong
+      description: Open source management layer for APIs.
+      url: https://github.com/kong/kong
+    - title: KrakenD
+      description: Open source ultra performance API Gateway.
+      url: http://krakend.io/
+    - title: Kuma
+      description: Platform agnostic open source control plane for service mesh and microservices.
+      url: https://kuma.io/
+    - title: Linkerd
+      description: Resilient service mesh for cloud native apps.
+      url: https://linkerd.io/
+    - title: Neutrino
+      description: Extensible software load balancer.
+      url: https://github.com/eBay/Neutrino
+    - title: OpenResty
+      description: Fast web application server built on top of Nginx.
+      url: http://openresty.org/
+    - title: Open Service Mesh
+      description: Lightweight and extensible cloud native service mesh.
+      url: https://openservicemesh.io/
+    - title: Otoroshi
+      description: Modern HTTP reverse proxy with lightweight API management.
+      url: https://www.otoroshi.io/
+    - title: Pingora
+      description: A library for building fast, reliable and evolvable network services.
+      url: https://github.com/cloudflare/pingora
+    - title: Skipper
+      description: HTTP router useful for decoupling routing from service logic.
+      url: https://github.com/zalando/skipper
+    - title: Spring Cloud Gateway
+      description: API Gateway on top of Spring MVC. Aims to provide a simple, yet effective way to route to APIs.
+      url: https://cloud.spring.io/spring-cloud-gateway/
+    - title: Tengine
+      description: A distribution of Nginx with some advanced features.
+      url: http://tengine.taobao.org/
+    - title: Træfɪk
+      description: A modern HTTP reverse proxy and load balancer made to deploy microservices with ease.
+      url: http://traefik.io/
+    - title: Traffic Server
+      description: High-performance building block for cloud services.
+      url: https://github.com/apache/trafficserver
+    - title: Tyk
+      description: Open source, fast and scalable API gateway, portal and API management platform.
+      url: https://tyk.io/
+    - title: Vulcand
+      description: Programmatic load balancer backed by Etcd.
+      url: https://github.com/vulcand/vulcand
+    - title: Zuul
+      description: An edge service that provides dynamic routing, monitoring, resiliency, security, and more.
+      url: https://github.com/Netflix/zuul
+  - title: Configuration & Discovery
+    links:
+    - title: Central Dogma
+      description: Open-source highly-available version-controlled service configuration repository based on Git, ZooKeeper and HTTP/2.
+      url: https://line.github.io/centraldogma/
+    - title: Consul
+      description: Service discovery and configuration made easy. Distributed, highly available, and datacenter-aware.
+      url: https://www.consul.io/
+    - title: Etcd
+      description: Highly-available key-value store for shared configuration and service discovery.
+      url: https://github.com/coreos/etcd
+    - title: Eureka
+      description: REST based service that is primarily used in the AWS cloud for locating services for the purpose of load balancing and failover of middle-tier servers.
+      url: https://github.com/Netflix/eureka/wiki/Eureka-at-a-glance
+    - title: Microconfig
+      description: Modern and simple way of microservice configuration management.
+      url: https://microconfig.io
+    - title: Nacos
+      description: Easy-to-use dynamic service discovery, configuration and service management platform.
+      url: https://github.com/alibaba/nacos
+    - title: SkyDNS
+      description: Distributed service for announcement and discovery of services built on top of etcd. It utilizes DNS queries to discover available services.
+      url: https://github.com/skynetservices/skydns
+    - title: Spring Cloud Config
+      description: Provides server and client-side support for externalized configuration in a distributed system.
+      url: http://cloud.spring.io/spring-cloud-config/
+    - title: ZooKeeper
+      description: Open source server which enables highly reliable distributed coordination.
+      url: https://zookeeper.apache.org/
+  - title: Workflow Orchestration
+    links:
+    - title: AWS Step Functions (c)
+      description: Coordinate the components of distributed applications and microservices using visual workflows.
+      url: https://aws.amazon.com/step-functions/
+    - title: Cadence
+      description: Fault-oblivious stateful code platform.
+      url: https://cadenceworkflow.io/
+    - title: Conductor
+      description: A microservices orchestration engine.
+      url: https://github.com/Netflix/conductor
+    - title: Inngest
+      description: Durable functions for reliable background logic, from background jobs to complex workflows.
+      url: https://github.com/inngest/inngest
+    - title: Kestra
+      description: Open source microservices event-driven, language-agnostic orchestration and scheduling platform.
+      url: https://github.com/kestra-io/kestra
+    - title: Temporal
+      description: Open source microservices orchestration platform for running mission critical code at any scale.
+      url: https://github.com/temporalio/temporal
+    - title: Zeebe
+      description: Define, orchestrate, and monitor business processes across microservices.
+      url: https://camunda.com/platform/zeebe/
+  - title: Elasticity
+    links:
+    - title: Hazelcast
+      description: Open source in-memory data-grid. Allows you to distribute data and computation across servers, clusters and geographies, and to manage very large data sets or high data ingest rates. Mature technology.
+      url: http://hazelcast.org/
+    - title: Helix
+      description: Generic cluster management framework used for the automatic management of partitioned, replicated and distributed resources hosted on a cluster of nodes.
+      url: http://helix.apache.org/
+    - title: Ignite
+      description: High-performance, integrated and distributed in-memory platform for computing and transacting on large-scale data sets in real-time, orders of magnitude faster than possible with traditional disk-based or flash technologies.
+      url: http://ignite.apache.org/
+    - title: Libp2p
+      description: A framework and suite of protocols for building peer-to-peer network applications.
+      url: https://libp2p.io/
+    - title: Mesos
+      description: Abstracts CPU, memory, storage, and other compute resources away from machines (physical or virtual), enabling fault-tolerant and elastic distributed systems to easily be built and run effectively.
+      url: https://mesos.apache.org/
+    - title: Nomad
+      description: Distributed, highly available, datacenter-aware scheduler.
+      url: https://www.nomadproject.io/
+    - title: Redisson
+      description: Distributed and scalable Java data structures on top of Redis server.
+      url: https://github.com/mrniko/redisson
+    - title: Serf
+      description: Decentralized solution for cluster membership, failure detection and orchestration.
+      url: https://www.serf.io/
+    - title: Valkey
+      description: A new project to resume development on the formerly open-source Redis project.
+      url: https://github.com/valkey-io/valkey
+    - title: Zenoh
+      description: Pub/sub/query protocol unifying data in motion, data at rest and computations. Efficiently blends traditional pub/sub with geo distributed storage, queries and computations.
+      url: https://zenoh.io/
+  - title: Job Schedulers / Workload Automation
+    links:
+    - title: Celery
+      description: Asynchronous task queue/job queue based on distributed message passing. Focused on real-time operation and supports scheduling.
+      url: https://github.com/celery/celery
+    - title: Dkron
+      description: Distributed, fault tolerant job scheduling system.
+      url: http://dkron.io/
+    - title: Faktory
+      description: Language-agnostic persistent background job server.
+      url: https://github.com/contribsys/faktory
+    - title: Rundeck (c)
+      description: Job scheduler and runbook automation. Enable self-service access to existing scripts and tools.
+      url: http://rundeck.org/
+    - title: Schedulix
+      description: Open source enterprise job scheduling system lays down ground-breaking standards for the professional automation of IT processes in advanced system environments.
+      url: https://github.com/schedulix/schedulix
+  - title: Local Development
+    links:
+    - title: mirrord
+      description: Run local code as if it were a pod in a remote Kubernetes cluster.
+      url: https://metalbear.com/mirrord/
+  - title: Logging
+    links:
+    - title: Fluentd
+      description: Open source data collector for unified logging layer.
+      url: http://www.fluentd.org/
+    - title: Graylog
+      description: Fully integrated open source log management platform.
+      url: https://www.graylog.org/
+    - title: Kibana
+      description: Flexible analytics and visualization platform.
+      url: https://www.elastic.co/products/kibana
+    - title: LogDNA (c)
+      description: Centralized log management software. Instantly collect, centralize, and analyze logs in real-time from any platform, at any volume.
+      url: https://logdna.com/
+    - title: Logstash
+      description: Tool for managing events and logs.
+      url: https://www.elastic.co/logstash
+    - title: Loki
+      description: Like Prometheus, but for logs.
+      url: https://github.com/grafana/loki
+  - title: Messaging
+    links:
+    - title: ØMQ
+      description: Brokerless intelligent transport layer.
+      url: http://zeromq.org/
+    - title: ActiveMQ
+      description: Powerful open source messaging and integration patterns server.
+      url: http://activemq.apache.org/
+    - title: Aeron
+      description: Efficient reliable UDP unicast, UDP multicast, and IPC message transport.
+      url: https://github.com/real-logic/Aeron
+    - title: Beanstalk
+      description: Simple, fast work queue.
+      url: https://beanstalkd.github.io/
+    - title: Bull
+      description: Fast and reliable Redis-based queue for Node.
+      url: https://github.com/OptimalBits/bull
+    - title: Crossbar
+      description: Open source networking platform for distributed and microservice applications. It implements the open Web Application Messaging Protocol (WAMP).
+      url: https://github.com/crossbario/crossbar
+    - title: Kafka
+      description: Publish-subscribe messaging rethought as a distributed commit log.
+      url: http://kafka.apache.org/
+    - title: Malamute
+      description: ZeroMQ enterprise messaging broker.
+      url: https://github.com/zeromq/malamute
+    - title: Mosquitto
+      description: Open source message broker that implements the MQTT protocol.
+      url: http://mosquitto.org/
+    - title: NATS
+      description: Open source, high-performance, lightweight cloud messaging system.
+      url: https://nats.io/
+    - title: NSQ
+      description: A realtime distributed messaging platform.
+      url: http://nsq.io/
+    - title: Pulsar
+      description: Distributed pub-sub messaging system.
+      url: https://pulsar.apache.org/
+    - title: RabbitMQ
+      description: Open source Erlang-based message broker that just works.
+      url: https://www.rabbitmq.com/
+    - title: Redpanda
+      description: "Streaming data platform for developers: Kafka API compatible, 10x faster, no ZooKeeper and no JVM."
+      url: https://github.com/redpanda-data/redpanda/
+    - title: RocketMQ
+      description: A low latency, reliable, scalable, easy to use message oriented middleware born from alibaba massive messaging business.
+      url: https://github.com/apache/incubator-rocketmq
+  - title: Monitoring & Debugging
+    links:
+    - title: Beats
+      description: Lightweight shippers for Elasticsearch & Logstash.
+      url: https://www.elastic.co/beats/
+    - title: Elastalert
+      description: Easy & flexible alerting for Elasticsearch.
+      url: https://github.com/yelp/elastalert
+    - title: Ganglia
+      description: A scalable distributed monitoring system for high-performance computing systems such as clusters and grids.
+      url: http://ganglia.info/
+    - title: Grafana
+      description: An open source, feature rich metrics dashboard and graph editor for Graphite, InfluxDB & OpenTSDB.
+      url: http://grafana.org/
+    - title: Graphite
+      description: Scalable realtime graphing.
+      url: http://graphite.wikidot.com/
+    - title: IOpipe (c)
+      description: Application performance monitoring for Amazon Lambda.
+      url: https://www.iopipe.com/
+    - title: Jaeger
+      description: An open source, end-to-end distributed tracing
+      url: https://www.jaegertracing.io/
+    - title: OpenTelemetry
+      description: High-quality, ubiquitous, and portable telemetry to enable effective observability.
+      url: https://opentelemetry.io/
+    - title: Prometheus
+      description: An open source service monitoring system and time series database.
+      url: http://prometheus.io/
+    - title: Riemann
+      description: Monitors distributed systems.
+      url: http://riemann.io/
+    - title: Sensu
+      description: Monitoring for today's infrastructure.
+      url: https://github.com/sensu
+    - title: SkyWalking
+      description: Application performance monitor tool for distributed systems, especially designed for microservices, cloud native and container-based (Docker, K8s, Mesos) architectures.
+      url: https://skywalking.apache.org/
+    - title: Zabbix
+      description: Open source enterprise-class monitoring solution.
+      url: http://www.zabbix.com/
+    - title: Zipkin
+      description: Distributed tracing system.
+      url: http://zipkin.io
+  - title: Reactivity
+    links:
+    - title: Arroyo
+      description: Distributed stream processing engine to transform, filter, aggregate, and join data streams by writing SQL.
+      url: https://github.com/ArroyoSystems/arroyo
+    - title: Reactor.io
+      description: A second-generation Reactive library for building non-blocking applications on the JVM based on the Reactive Streams Specification.
+      url: https://github.com/reactor
+    - title: Reactive Kafka
+      description: Reactive Streams API for Apache Kafka.
+      url: https://github.com/akka/alpakka-kafka
+    - title: ReactiveX
+      description: "API for asynchronous programming with observable streams. Available for idiomatic Java, Scala, C#, C++, Clojure, JavaScript, Python, Groovy, JRuby, and others."
+      url: http://reactivex.io/
+    - title: RSocket
+      description: Application protocol providing Reactive Streams semantics.
+      url: https://rsocket.io/
+  - title: Resilience
+    links:
+    - title: Awesome Chaos Engineering
+      description: "star: - A curated list of awesome chaos engineering resources."
+      url: https://github.com/dastergon/awesome-chaos-engineering
+    - title: Raft Consensus
+      description: Consensus algorithm that is designed to be easy to understand. It's equivalent to Paxos in fault-tolerance and performance.
+      url: https://raft.github.io/
+    - title: Resilience4j
+      description: Fault tolerance library designed for Java8 and functional programming.
+      url: https://github.com/resilience4j/resilience4j
+    - title: Svix
+      description: Webhooks service that sends webhooks to your users with full retry schedules, exponential backoff, signature verification, and event types.
+      url: https://svix.com
+  - title: Security
+    links:
+    - title: Cerbos Hub
+      description: Authorization management system for authoring, testing, and deploying access policies. Built scalable, fine-grained authorization in a microservice architecture.
+      url: https://www.cerbos.dev/product-cerbos-hub
+    - title: Dex
+      description: Opinionated auth/directory service with pluggable connectors. OpenID Connect provider and third-party OAuth 2.0 delegation.
+      url: https://github.com/coreos/dex
+    - title: JWT
+      description: JSON Web Tokens are an open, industry standard RFC 7519 method for representing claims securely between two parties.
+      url: http://jwt.io/
+    - title: Keycloak
+      description: Full-featured and extensible auth service. OpenID Connect provider and third-party OAuth 2.0 delegation.
+      url: https://github.com/keycloak/keycloak
+    - title: OAuth
+      description: Provides specific authorization flows for web applications, desktop applications, mobile phones, and living room devices. Many implementations.
+      url: http://oauth.net/2/
+    - title: OpenID Connect
+      description: Libraries, products, and tools implementing current OpenID specifications and related specs.
+      url: https://openid.net/certified-open-id-developer-tools/
+    - title: Open Ziti
+      description: Zero trust security and overlay networking as pure open source software.
+      url: https://openziti.io/
+    - title: ORY
+      description: Open source identity infrastructure and services.
+      url: https://www.ory.sh/
+    - title: OWASP Agent Memory Guard
+      description: Runtime defense layer for AI agent memory poisoning (OWASP ASI06). Detects tampered memory entries, prompt injection in memory paths, and secret leakage. YAML policies, microsecond latency, zero external dependencies.
+      url: https://github.com/OWASP/www-project-agent-memory-guard
+    - title: SCIM
+      description: System for Cross-domain Identity Management.
+      url: https://simplecloud.info/
+    - title: Vault
+      description: Secures, stores, and tightly controls access to tokens, passwords, certificates, API keys, and other secrets in modern computing.
+      url: https://www.vaultproject.io/
+  - title: Serialization
+    links:
+    - title: Avro
+      description: Apache data serialization system providing rich data structures in a compact, fast, binary data format.
+      url: https://avro.apache.org/
+    - title: Bond
+      description: Cross-platform framework for working with schematized data, broadly used at Microsoft in high scale services.
+      url: https://github.com/microsoft/bond/
+    - title: BooPickle
+      description: Binary serialization library for efficient network communication. For Scala and Scala.js
+      url: https://github.com/ochrons/boopickle
+    - title: Cap’n Proto
+      description: Insanely fast data interchange format and capability-based RPC system.
+      url: https://capnproto.org/
+    - title: CBOR
+      description: Implementations of the CBOR standard (RFC 7049) in many languages.
+      url: http://cbor.io/
+    - title: Cereal
+      description: C++11 library for serialization.
+      url: http://uscilab.github.io/cereal/
+    - title: Cheshire
+      description: Clojure JSON and JSON SMILE encoding/decoding.
+      url: https://github.com/dakrone/cheshire
+    - title: Etch
+      description: Cross-platform, language and transport-independent framework for building and consuming network services.
+      url: http://etch.apache.org/
+    - title: Fastjson
+      description: Fast JSON Processor.
+      url: https://github.com/alibaba/fastjson
+    - title: Ffjson
+      description: Faster JSON serialization for Go.
+      url: https://github.com/pquerna/ffjson
+    - title: FST
+      description: Fast java serialization drop in-replacement.
+      url: https://github.com/RuedigerMoeller/fast-serialization
+    - title: Jackson
+      description: A multi-purpose Java library for processing JSON data format.
+      url: https://github.com/FasterXML/jackson
+    - title: Jackson Afterburner
+      description: Jackson module that uses bytecode generation to further speed up data binding (+30-40% throughput for serialization, deserialization).
+      url: https://github.com/FasterXML/jackson-module-afterburner
+    - title: Kryo
+      description: "Java serialization and cloning: fast, efficient, automatic."
+      url: https://github.com/EsotericSoftware/kryo
+    - title: Lite³
+      description: JSON-compatible zero-copy serialization format.
+      url: https://github.com/fastserial/lite3
+    - title: MessagePack
+      description: Efficient binary serialization format.
+      url: http://msgpack.org/
+    - title: Protostuff
+      description: A serialization library with built-in support for forward-backward compatibility (schema evolution) and validation.
+      url: https://github.com/protostuff/protostuff
+    - title: SBinary
+      description: Library for describing binary formats for Scala types.
+      url: https://github.com/harrah/sbinary
+    - title: Thrift
+      description: The Apache Thrift software framework, for scalable cross-language services development.
+      url: http://thrift.apache.org/
+    - title: yyjson
+      description: The fastest JSON library in C.
+      url: https://github.com/ibireme/yyjson
+  - title: Storage
+    links:
+    - title: Apache Cassandra
+      description: Column-oriented and providing high availability with no single point of failure.
+      url: http://cassandra.apache.org
+    - title: Aerospike (c)
+      description: High performance NoSQL database delivering speed at scale.
+      url: http://www.aerospike.com/
+    - title: ArangoDB
+      description: A distributed free and open source database with a flexible data model for documents, graphs, and key-values.
+      url: https://www.arangodb.com/
+    - title: Citus
+      description: Distributed PostgreSQL as an extension.
+      url: https://github.com/citusdata/citus
+    - title: CockroachDB (c)
+      description: A cloud-native SQL database modelled after Google Spanner.
+      url: https://www.cockroachlabs.com/
+    - title: Couchbase
+      description: A distributed database engineered for performance, scalability, and simplified administration.
+      url: https://github.com/couchbase
+    - title: Crate (c)
+      description: Scalable SQL database with the NoSQL goodies.
+      url: https://crate.io/
+    - title: Druid
+      description: Fast column-oriented distributed data store.
+      url: http://druid.io/
+    - title: Elasticsearch
+      description: Open source distributed, scalable, and highly available search server.
+      url: https://www.elastic.co/elasticsearch
+    - title: Geode
+      description: Open source, distributed, in-memory database for scale-out applications.
+      url: http://geode.incubator.apache.org/
+    - title: Infinispan
+      description: Highly concurrent key/value datastore used for caching.
+      url: http://infinispan.org/
+    - title: InfluxDB
+      description: Scalable datastore for metrics, events, and real-time analytics.
+      url: https://github.com/influxdata/influxdb
+    - title: RethinkDB
+      description: Open source, scalable database that makes building realtime apps easier.
+      url: http://rethinkdb.com/
+    - title: TiKV
+      description: Distributed transactional key-value database.
+      url: https://github.com/tikv
+    - title: TimescaleDB
+      description: A time-series database for high-performance real-time analytics packaged as a Postgres extension.
+      url: https://github.com/timescale/timescaledb
+    - title: Trino
+      description: Fast distributed SQL query engine for big data analytics that helps you explore your data universe.
+      url: https://trino.io/
+  - title: Testing
+    links:
+    - title: Goreplay
+      description: A tool for capturing and replaying live HTTP traffic into a test environment.
+      url: https://github.com/buger/goreplay
+    - title: Keploy
+      description: Open-source tool for API testing and mocking by capturing real traffic and converting it into test cases and stubs, enabling reliable microservice testing.
+      url: https://keploy.io
+    - title: Mitmproxy
+      description: An interactive console program that allows traffic flows to be intercepted, inspected, modified and replayed.
+      url: https://mitmproxy.org/
+    - title: MockServer
+      description: Mocking, debugging proxy and chaos engineering for multiple protocols (HTTP, gRPC, GraphQL, LLM, MCP, Kafka, TCP and more); mock dependencies, record/replay traffic, verify requests, and inject faults for integration and resilience testing.
+      url: https://www.mock-server.com
+    - title: Mountebank
+      description: Cross-platform, multi-protocol test doubles over the wire.
+      url: http://www.mbtest.org/
+    - title: Pact
+      description: Contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems.
+      url: https://docs.pact.io
+    - title: RestQA
+      description: A tool to manage microservices mocking, unit and performance testing locally with best in class developer experience.
+      url: https://github.com/restqa/restqa
+    - title: Specmatic
+      description: Converts API specifications (OpenAPI, AsyncAPI, GraphQL, gRPC etc) into executable contracts for automated testing, service virtualisation, and backward compatibility validation without writing code.
+      url: https://specmatic.io
+    - title: VCR
+      description: Record your test suite's HTTP interactions and replay them during future test runs for fast, deterministic, accurate tests. See the list of ports for implementations in other languages.
+      url: https://github.com/vcr/vcr
+    - title: Wilma
+      description: Combined HTTP/HTTPS service stub and transparent proxy solution.
+      url: https://github.com/epam/Wilma
+    - title: WireMock
+      description: Flexible library for stubbing and mocking web services. Unlike general purpose mocking tools it works by creating an actual HTTP server that your code under test can connect to as it would a real web service.
+      url: http://wiremock.org/
+    - title: Hoverfly
+      description: Lightweight service virtualization/API simulation tool for developers and testers.
+      url: https://github.com/spectolabs/hoverfly
+- title: Continuous Integration & Delivery
+  links:
+  - title: Awesome CI/CD DevOps
+    description: "star: - A curated list of awesome tools for continuous integration, continuous delivery and DevOps."
+    url: https://github.com/ciandcd/awesome-ciandcd
+- title: Web API Modeling & Documentation
+  subcategories:
+  - title: Async
+    links:
+    - title: AsyncAPI
+      description: AsyncAPI specification, the industry standard for defining asynchronous APIs.
+      url: https://github.com/asyncapi/spec
+  - title: GraphQL
+    links:
+    - title: GraphQL
+      description: Query language designed to build client applications by providing an intuitive and flexible syntax and system for describing their data requirements and interactions.
+      url: http://graphql.org/
+  - title: JSON
+    links:
+    - title: JSON:API
+      description: A specification for how a client should request that resources be fetched or modified, and how a server should respond to those requests.
+      url: https://jsonapi.org/
+  - title: REST
+    links:
+    - title: API Blueprint
+      description: Tools for your whole API lifecycle. Use it to discuss your API with others. Generate documentation automatically. Or a test suite. Or even some code.
+      url: https://apiblueprint.org/
+    - title: OpenAPI
+      description: The OpenAPI Specification (OAS) provides a consistent means to carry information through each stage of the API lifecycle.
+      url: https://www.openapis.org/
+    - title: RAML
+      description: RESTful API Modeling Language, a simple and succinct way of describing practically-RESTful APIs.
+      url: http://raml.org/
+    - title: ReDoc
+      description: OpenAPI/Swagger-generated API Documentation.
+      url: https://github.com/Redocly/redoc
+    - title: Scalar
+      description: "Open-source API platform: beautiful API references and 1st-class OpenAPI/Swagger support."
+      url: https://github.com/scalar/scalar
+    - title: Slate
+      description: Beautiful static documentation for your API.
+      url: https://github.com/slatedocs/slate
+    - title: Spring REST Docs
+      description: Document RESTful services by combining hand-written documentation with auto-generated snippets produced with Spring MVC Test.
+      url: http://projects.spring.io/spring-restdocs/
+    - title: Swagger
+      description: A simple yet powerful representation of your RESTful API.
+      url: https://swagger.io/
+- title: Standards / Recommendations
+  subcategories:
+  - title: World Wide Web
+    links:
+    - title: W3C.REC-Webarch
+      description: Architecture of the World Wide Web, Volume One.
+      url: http://www.w3.org/TR/webarch/
+    - title: RFC3986
+      description: "Uniform Resource Identifier (URI): Generic Syntax."
+      url: https://tools.ietf.org/html/rfc3986
+    - title: RFC6570
+      description: URI Template.
+      url: https://tools.ietf.org/html/rfc6570
+    - title: RFC7320
+      description: URI Design and Ownership.
+      url: https://tools.ietf.org/html/rfc7320
+  - title: Self-sovereignty & Decentralisation
+    links:
+    - title: DID
+      description: "W3C specification of Decentralized identifiers (DIDs): a new type of identifier that enables verifiable, decentralized digital identity."
+      url: https://www.w3.org/TR/did-core/
+    - title: DIDComm
+      description: Private communication methodology built atop the decentralized design of DIDs.
+      url: https://github.com/decentralized-identity/didcomm-messaging
+    - title: DIDComm Protocols
+      description: Registry of protocols built on DIDComm, for high-trust, self-sovereign interactions over any transport.
+      url: https://didcomm.org/
+    - title: IDSA
+      description: The International Data Spaces Association (IDSA) is on a mission to create the future of the global, digital economy with International Data Spaces (IDS), a secure, sovereign system of data sharing in which all participants can realize the full value of their data.
+      url: https://internationaldataspaces.org/
+  - title: HTTP/1.1
+    links:
+    - title: RFC7230
+      description: Message Syntax and Routing.
+      url: https://tools.ietf.org/html/rfc7230
+    - title: RFC7231
+      description: Semantics and Content.
+      url: https://tools.ietf.org/html/rfc7231
+    - title: RFC7232
+      description: Conditional Requests.
+      url: https://tools.ietf.org/html/rfc7232
+    - title: RFC7233
+      description: Range Requests.
+      url: https://tools.ietf.org/html/rfc7233
+    - title: RFC7234
+      description: Caching.
+      url: https://tools.ietf.org/html/rfc7234
+    - title: RFC7235
+      description: Authentication.
+      url: https://tools.ietf.org/html/rfc7235
+    - title: RFC7807
+      description: Problem Details for HTTP APIs.
+      url: https://tools.ietf.org/html/rfc7807
+  - title: HTTP/2
+    links:
+    - title: RFC7540
+      description: Hypertext Transfer Protocol Version 2.
+      url: https://tools.ietf.org/html/rfc7540
+  - title: QUIC
+    links:
+    - title: QUIC-WG
+      description: IETF Working Group that is chartered to deliver the next transport protocol for the Internet.
+      url: https://quicwg.org/
+    - title: QUIC-Transport
+      description: A UDP-based multiplexed and secure transport.
+      url: https://tools.ietf.org/html/draft-ietf-quic-transport-27
+  - title: RPC
+    links:
+    - title: JSON-RPC 2.0
+      description: A stateless, light-weight remote procedure call (RPC) protocol.
+      url: http://www.jsonrpc.org/specification
+    - title: Open RPC
+      description: The OpenRPC Specification defines a standard, programming language-agnostic interface description for JSON-RPC 2.0 APIs.
+      url: https://open-rpc.org/
+  - title: Messaging
+    links:
+    - title: AMQP
+      description: Advanced Message Queuing Protocol.
+      url: https://www.amqp.org/
+    - title: MQTT
+      description: MQ Telemetry Transport.
+      url: https://mqtt.org/
+    - title: STOMP
+      description: Simple Text Oriented Messaging Protocol.
+      url: https://stomp.github.io/
+  - title: Security
+    links:
+    - title: GNAP
+      description: Grant Negotiation and Authorization Protocol defines a mechanism for delegating authorization to a piece of software, and conveying that delegation to the software. This delegation can include access to a set of APIs as well as information passed directly to the software.<sup>DRAFT</sup>
+      url: https://datatracker.ietf.org/doc/html/draft-ietf-gnap-core-protocol
+    - title: OIDCONN
+      description: OpenID Connect 1.0 is a simple identity layer on top of the OAuth 2.0 protocol. It allows clients to verify the identity of the end-user based on the authentication performed by an Authorization Server, as well as to obtain basic profile information about the end-user in an interoperable and REST-like manner.
+      url: http://openid.net/connect/
+    - title: PASETO
+      description: Paseto is everything you love about JOSE (JWT, JWE, JWS) without any of the many design deficits that plague the JOSE standards. <sup>DRAFT</sup>
+      url: https://paseto.io/
+    - title: RFC5246
+      description: The Transport Layer Security (TLS) Protocol Version 1.2.
+      url: https://tools.ietf.org/html/rfc5246
+    - title: RFC6066
+      description: TLS Extensions.
+      url: https://tools.ietf.org/html/rfc6066
+    - title: RFC6347
+      description: Datagram Transport Layer Security Version 1.2.
+      url: https://tools.ietf.org/html/rfc6347
+    - title: RFC6749
+      description: The OAuth 2.0 authorization framework.
+      url: https://tools.ietf.org/html/rfc6749
+    - title: RFC6962
+      description: Certificate transparency.
+      url: https://tools.ietf.org/html/rfc6962
+    - title: RFC7515
+      description: JSON Web Signature (JWS) represents content secured with digital signatures or Message Authentication Codes (MACs) using JSON-based data structures.
+      url: https://tools.ietf.org/html/rfc7515
+    - title: RFC7519
+      description: JSON Web Token (JWT) is a compact, URL-safe means of representing claims to be transferred between two parties.
+      url: https://tools.ietf.org/html/rfc7519
+    - title: RFC7642
+      description: "SCIM: Definitions, overview, concepts, and requirements."
+      url: https://tools.ietf.org/html/rfc7642
+    - title: RFC7643
+      description: "SCIM: Core Schema, provides a platform-neutral schema and extension model for representing users and groups."
+      url: https://tools.ietf.org/html/rfc7643
+    - title: RFC7644
+      description: "SCIM: Protocol, an application-level, REST protocol for provisioning and managing identity data on the web."
+      url: https://tools.ietf.org/html/rfc7644
+  - title: Service Discovery
+    links:
+    - title: DNS-SD
+      description: Mechanism for clients to discover a list of named instances of a service, using standard DNS queries.
+      url: https://datatracker.ietf.org/doc/html/rfc6763
+    - title: RFC2782
+      description: A DNS RR for specifying the location of services (DNS SRV).
+      url: https://datatracker.ietf.org/doc/html/rfc2782
+  - title: Data Formats
+    links:
+    - title: RFC4627
+      description: JavaScript Object Notation (JSON).
+      url: https://tools.ietf.org/html/rfc4627
+    - title: RFC7049
+      description: Concise Binary Object Representation (CBOR).
+      url: https://tools.ietf.org/html/rfc7049
+    - title: BSON
+      description: Binary JSON (BSON).
+      url: http://bsonspec.org/
+    - title: JSON-LD
+      description: JSON for Linking Data.
+      url: http://json-ld.org/
+    - title: SBE
+      description: Simple Binary Encoding (SBE).
+      url: https://github.com/FIXTradingCommunity/fix-simple-binary-encoding
+    - title: MSGPACK
+      description: MessagePack Specification.
+      url: https://github.com/msgpack/msgpack/blob/master/spec.md
+  - title: Vocabularies
+    links:
+    - title: JSON Schema
+      description: Vocabulary that allows you to annotate and validate JSON documents.
+      url: http://json-schema.org/
+    - title: Schema.org
+      description: Collaborative, community activity with a mission to create, maintain, and promote schemas for structured data on the Internet, on web pages, in email messages, and beyond.
+      url: http://schema.org/
+  - title: Unicode
+    links:
+    - title: UNIV8
+      description: "The Unicode Consortium. The Unicode Standard, Version 8.0.0, (Mountain View, CA: The Unicode Consortium, 2015. ISBN 978-1-936213-10-8)."
+      url: http://www.unicode.org/versions/Unicode8.0.0/
+    - title: RFC3629
+      description: UTF-8, a transformation format of ISO 10646.
+      url: https://tools.ietf.org/html/rfc3629
+- title: Organization Design / Team Dynamics
+  links:
+  - title: How Do Committees Invent?
+    description: "small_orange_diamond:<sup>PDF</sup> - Melvin E. Conway, Datamation magazine 1968. The original article defining Conway's Law."
+    url: http://www.melconway.com/Home/pdf/committees.pdf
+  - title: Service per Team
+    description: Each team is responsible for one or more business functions (e.g. business capabilities). A team owns a code base consisting of one or more modules. Its code base is sized so as to not exceed the cognitive capacity of team. The team deploys its code as one or more services. A team should have exactly one service unless there is a proven need to have multiple services.
+    url: https://microservices.io/patterns/decomposition/service-per-team.html
+  - title: "Start with Team Cognitive Load - Team Topologies"
+    description: "small_red_triangle:<sup>YT</sup> - DOES19 London. The \"monoliths vs microservices\" debate often focuses on technological aspects, ignoring strategy and team dynamics. Instead of technology, smart-thinking organizations are beginning with team cognitive load as the guiding principle for modern software. In this talk, we explain how and why, illustrated by real case studies."
+    url: https://www.youtube.com/watch?v=haejb5rzKsM
+- title: Enterprise & Verticals
+  links:
+  - title: Commercetools
+    description: Headless commerce platform.
+    url: https://commercetools.com/
+  - title: Equinox
+    description: Infosys Equinox is a human-centric commerce and marketing platform that supports rich, hyper-personalized experiences across any channel and touchpoint.
+    url: https://www.infosysequinox.com/
+  - title: Flamingo
+    description: Framework to build flexible and modern e-commerce applications.
+    url: https://www.flamingo.me/
+  - title: Medusa
+    description: Headless open source commerce platform.
+    url: https://medusajs.com/
+- title: Theory
+  subcategories:
+  - title: Articles & Papers
+    links:
+    - title: Autonomy, Hyperconnectivity, and Residual Causality
+      description: Philosophical introduction to the design of adaptive hyperliminal systems through complexity science theories.
+      url: https://www.mdpi.com/2409-9287/6/4/81
+    - title: Awesome Scalability
+      description: "star: - An updated and organized reading list for illustrating the patterns of scalable, reliable, and performant large-scale systems. Concepts are explained in the articles of prominent engineers and credible references. Case studies are taken from battle-tested systems that serve millions to billions of users."
+      url: https://github.com/binhnguyennus/awesome-scalability
+    - title: AKF Scale Cube
+      description: Model depicting the dimensions to scale a service.
+      url: http://akfpartners.com/techblog/2008/05/08/splitting-applications-or-services-for-scale/
+    - title: CALM
+      description: "small_orange_diamond:<sup>PDF</sup> - Consistency as logical monotonicity."
+      url: http://db.cs.berkeley.edu/papers/cidr11-bloom.pdf
+    - title: Canary Release
+      description: Technique to reduce the risk of introducing a new software version in production by slowly rolling out the change to a small subset of users before rolling it out to the entire infrastructure and making it available to everybody.
+      url: http://martinfowler.com/bliki/CanaryRelease.html
+    - title: CAP Theorem
+      description: "States that it is impossible for a distributed computer system to simultaneously provide all three of the following guarantees: Consistency, Availability and Partition tolerance."
+      url: http://blog.thislongrun.com/2015/03/the-cap-theorem-series.html
+    - title: Formal Foundations of Serverless Computing
+      description: "small_orange_diamond:<sup>PDF</sup> - The serverless computing abstraction exposes several low-level operational details that make it hard for programmers to write and reason about their code. This paper sheds light on this problem by presenting λ, an operational semantics of the essence of serverless computing."
+      url: https://arxiv.org/pdf/1902.05870.pdf
+    - title: Microservice Architecture
+      description: Particular way of designing software applications as suites of independently deployable services.
+      url: http://martinfowler.com/articles/microservices.html
+    - title: "Microservices - From Design to Deployment"
+      description: "small_orange_diamond:<sup>PDF</sup> - F5's seven-part series on microservices."
+      url: https://www.f5.com/content/dam/f5/corp/global/pdf/ebooks/Microservices_Designing_Deploying.pdf
+    - title: Microservices – Please, don’t
+      description: Critical advice about some problems regarding a microservices approach.
+      url: https://riak.com/posts/technical/microservices-please-dont/
+    - title: Microservices Trade-Offs
+      description: Guide to ponder costs and benefits of the mircoservices architectural style.
+      url: http://martinfowler.com/articles/microservice-trade-offs.html
+    - title: Reactive Manifesto
+      description: Reactive systems definition.
+      url: http://www.reactivemanifesto.org/
+    - title: Reactive Streams
+      description: Initiative to provide a standard for asynchronous stream processing with non-blocking back pressure.
+      url: http://www.reactive-streams.org/
+    - title: ROCAS
+      description: "small_orange_diamond:<sup>PDF</sup> - Resource Oriented Computing for Adaptive Systems."
+      url: http://resources.1060research.com/docs/2015/Resource-Oriented-Computing-Adaptive-Systems-ROCAS-1.2.pdf
+    - title: SECO
+      description: "small_orange_diamond:<sup>PDF</sup> - Understanding software ecosystems: a strategic modeling approach."
+      url: http://ceur-ws.org/Vol-746/IWSECO2011-6-DengYu.pdf
+    - title: Testing Strategies in a Microservice Architecture
+      description: Approaches for managing the additional testing complexity of multiple independently deployable components.
+      url: http://martinfowler.com/articles/microservice-testing/
+    - title: Your Server as a Function
+      description: "small_orange_diamond:<sup>PDF</sup> - Describes three abstractions which combine to present a powerful programming model for building safe, modular, and efficient server software: Composable futures, services and filters."
+      url: http://monkey.org/~marius/funsrv.pdf
+  - title: Sites & Organizations
+    links:
+    - title: Cloud Native Computing Foundation
+      description: The Cloud Native Computing Foundation builds sustainable ecosystems and fosters a community around a constellation of high-quality projects that orchestrate containers as part of a microservices architecture.
+      url: https://www.cncf.io/
+    - title: CNCF Cloud Native Interactive Landscape
+      description: Interactive landscape of cloud native technologies.
+      url: https://landscape.cncf.io/
+    - title: Microservices Resource Guide
+      description: Martin Fowler's choice of articles, videos, books, and podcasts that can teach you more about the microservices architectural style.
+      url: http://martinfowler.com/microservices/
+    - title: Microservice Patterns
+      description: Microservice architecture patterns and best practices.
+      url: http://microservices.io/
+    - title: Microservice Antipatterns and Pitfalls
+      description: Microservice mostly known antipatterns and pitfalls.
+      url: https://www.oreilly.com/ideas/microservices-antipatterns-and-pitfalls

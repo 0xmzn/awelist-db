@@ -1,0 +1,542 @@
+- title: Hadoop
+  links:
+  - title: Apache Hadoop
+    description: Apache Hadoop
+    url: http://hadoop.apache.org/
+  - title: Apache Hadoop Ozone
+    description: An Object Store for Apache Hadoop
+    url: http://hadoop.apache.org/ozone/
+  - title: Apache Tez
+    description: A Framework for YARN-based, Data Processing Applications In Hadoop
+    url: http://tez.apache.org/
+  - title: SpatialHadoop
+    description: SpatialHadoop is a MapReduce extension to Apache Hadoop designed specially to work with spatial data.
+    url: http://spatialhadoop.cs.umn.edu/
+  - title: GIS Tools for Hadoop
+    description: Big Data Spatial Analytics for the Hadoop Framework
+    url: http://esri.github.io/gis-tools-for-hadoop/
+  - title: Elasticsearch Hadoop
+    description: Elasticsearch real-time search and analytics natively integrated with Hadoop. Supports Map/Reduce, Cascading, Apache Hive and Apache Pig.
+    url: https://github.com/elastic/elasticsearch-hadoop
+  - title: hadoopy
+    description: Python MapReduce library written in Cython.
+    url: https://github.com/bwhite/hadoopy
+  - title: mrjob
+    description: mrjob is a Python 2.5+ package that helps you write and run Hadoop Streaming jobs.
+    url: https://github.com/Yelp/mrjob/
+  - title: pydoop
+    description: Pydoop is a package that provides a Python API for Hadoop.
+    url: http://pydoop.sourceforge.net/
+  - title: hdfs-du
+    description: HDFS-DU is an interactive visualization of the Hadoop distributed file system.
+    url: https://github.com/twitter/hdfs-du
+  - title: White Elephant
+    description: Hadoop log aggregator and dashboard
+    url: https://github.com/linkedin/white-elephant
+  - title: Genie
+    description: Genie provides REST-ful APIs to run Hadoop, Hive and Pig jobs, and to manage multiple Hadoop resources and perform job submissions across them.
+    url: https://github.com/Netflix/genie
+  - title: Apache Kylin
+    description: Apache Kylin is an open source Distributed Analytics Engine from eBay Inc. that provides SQL interface and multi-dimensional analysis (OLAP) on Hadoop supporting extremely large datasets
+    url: http://kylin.incubator.apache.org/
+  - title: Crunch
+    description: Go-based toolkit for ETL and feature extraction on Hadoop
+    url: https://github.com/jondot/crunch
+  - title: Apache Ignite
+    description: Distributed in-memory platform
+    url: http://ignite.apache.org/
+- title: YARN
+  links:
+  - title: Apache Slider
+    description: Apache Slider is a project in incubation at the Apache Software Foundation with the goal of making it possible and easy to deploy existing applications onto a YARN cluster.
+    url: http://slider.incubator.apache.org/
+  - title: Apache Twill
+    description: Apache Twill is an abstraction over Apache Hadoop® YARN that reduces the complexity of developing distributed applications, allowing developers to focus more on their application logic.
+    url: http://twill.incubator.apache.org/
+  - title: mpich2-yarn
+    description: Running MPICH2 on Yarn
+    url: https://github.com/alibaba/mpich2-yarn
+- title: NoSQL
+  description: "Next Generation Databases mostly addressing some of the points: being non-relational, distributed, open-source and horizontally scalable."
+  links:
+  - title: Apache HBase
+    description: Apache HBase
+    url: http://hbase.apache.org
+  - title: Apache Phoenix
+    description: A SQL skin over HBase supporting secondary indices
+    url: http://phoenix.apache.org/
+  - title: happybase
+    description: A developer-friendly Python library to interact with Apache HBase.
+    url: https://github.com/wbolster/happybase
+  - title: Hannibal
+    description: Hannibal is tool to help monitor and maintain HBase-Clusters that are configured for manual splitting.
+    url: https://github.com/sentric/hannibal
+  - title: Haeinsa
+    description: Haeinsa is linearly scalable multi-row, multi-table transaction library for HBase
+    url: https://github.com/VCNC/haeinsa
+  - title: hindex
+    description: Secondary Index for HBase
+    url: https://github.com/Huawei-Hadoop/hindex
+  - title: Apache Accumulo
+    description: The Apache Accumulo™ sorted, distributed key/value store is a robust, scalable, high performance data storage and retrieval system.
+    url: https://accumulo.apache.org/
+  - title: OpenTSDB
+    description: The Scalable Time Series Database
+    url: http://opentsdb.net/
+  - title: Apache Cassandra
+    description: ""
+    url: http://cassandra.apache.org/
+- title: SQL on Hadoop
+  description: SQL on Hadoop
+  links:
+  - title: Apache Hive
+    description: The Apache Hive data warehouse software facilitates reading, writing, and managing large datasets residing in distributed storage using SQL
+    url: http://hive.apache.org
+  - title: Apache Phoenix
+    description: A SQL skin over HBase supporting secondary indices
+    url: http://phoenix.apache.org
+  - title: Apache HAWQ (incubating)
+    description: Apache HAWQ is a Hadoop native SQL query engine that combines the key technological advantages of MPP database with the scalability and convenience of Hadoop
+    url: http://hawq.incubator.apache.org/
+  - title: Lingual
+    description: SQL interface for Cascading (MR/Tez job generator)
+    url: http://www.cascading.org/projects/lingual/
+  - title: Apache Impala
+    description: Apache Impala is an open source massively parallel processing (MPP) SQL query engine for data stored in a computer cluster running Apache Hadoop. Impala has been described as the open-source equivalent of Google F1, which inspired its development in 2012.
+    url: https://impala.apache.org/
+  - title: Presto
+    description: Distributed SQL Query Engine for Big Data. Open sourced by Facebook.
+    url: https://prestodb.io/
+  - title: Apache Tajo
+    description: Data warehouse system for Apache Hadoop
+    url: http://tajo.apache.org/
+  - title: Apache Drill
+    description: Schema-free SQL Query Engine
+    url: https://drill.apache.org/
+  - title: Apache Trafodion
+    description: ""
+    url: http://trafodion.apache.org/
+- title: Data Management
+  links:
+  - title: Apache Calcite
+    description: A Dynamic Data Management Framework
+    url: http://calcite.apache.org/
+  - title: Apache Atlas
+    description: Metadata tagging & lineage capture suppoting complex business data taxonomies
+    url: http://atlas.incubator.apache.org/
+  - title: Apache Kudu
+    description: Kudu provides a combination of fast inserts/updates and efficient columnar scans to enable multiple real-time analytic workloads across a single storage layer, complementing HDFS and Apache HBase.
+    url: https://kudu.apache.org/
+  - title: Confluent Schema registry for Kafka
+    description: Schema Registry provides a serving layer for your metadata. It provides a RESTful interface for storing and retrieving Avro schemas.
+    url: https://github.com/confluentinc/schema-registry
+  - title: Hortonworks Schema Registry
+    description: Schema Registry is a framework to build metadata repositories.
+    url: https://github.com/hortonworks/registry
+- title: Workflow, Lifecycle and Governance
+  links:
+  - title: Apache Oozie
+    description: Apache Oozie
+    url: http://oozie.apache.org
+  - title: Azkaban
+    description: ""
+    url: http://azkaban.github.io/
+  - title: Apache Falcon
+    description: Data management and processing platform
+    url: http://falcon.apache.org/
+  - title: Apache NiFi
+    description: A dataflow system
+    url: http://nifi.apache.org/
+  - title: Apache AirFlow
+    description: Airflow is a workflow automation and scheduling system that can be used to author and manage data pipelines
+    url: https://github.com/apache/incubator-airflow
+  - title: Luigi
+    description: Python package that helps you build complex pipelines of batch jobs
+    url: http://luigi.readthedocs.org/en/latest/
+- title: Data Ingestion and Integration
+  links:
+  - title: Apache Flume
+    description: Apache Flume
+    url: http://flume.apache.org
+  - title: Suro
+    description: Netflix's distributed Data Pipeline
+    url: https://github.com/Netflix/suro
+  - title: Apache Sqoop
+    description: Apache Sqoop
+    url: http://sqoop.apache.org
+  - title: Apache Kafka
+    description: Apache Kafka
+    url: http://kafka.apache.org/
+  - title: Gobblin from LinkedIn
+    description: Universal data ingestion framework for Hadoop
+    url: https://github.com/linkedin/gobblin
+- title: DSL
+  links:
+  - title: Apache Pig
+    description: Apache Pig
+    url: http://pig.apache.org
+  - title: Apache DataFu
+    description: A collection of libraries for working with large-scale data in Hadoop
+    url: http://datafu.incubator.apache.org/
+  - title: vahara
+    description: Machine learning and natural language processing with Apache Pig
+    url: https://github.com/thedatachef/varaha
+  - title: packetpig
+    description: Open Source Big Data Security Analytics
+    url: https://github.com/packetloop/packetpig
+  - title: akela
+    description: Mozilla's utility library for Hadoop, HBase, Pig, etc.
+    url: https://github.com/mozilla-metrics/akela
+  - title: seqpig
+    description: "Simple and scalable scripting for large sequencing data set(ex: bioinfomation) in Hadoop"
+    url: http://seqpig.sourceforge.net/
+  - title: Lipstick
+    description: Pig workflow visualization tool. [Introducing Lipstick on A(pache) Pig](http://techblog.netflix.com/2013/06/introducing-lipstick-on-apache-pig.html)
+    url: https://github.com/Netflix/Lipstick
+  - title: PigPen
+    description: PigPen is map-reduce for Clojure, or distributed Clojure. It compiles to Apache Pig, but you don't need to know much about Pig to use it.
+    url: https://github.com/Netflix/PigPen
+- title: Libraries and Tools
+  links:
+  - title: Kite Software Development Kit
+    description: A set of libraries, tools, examples, and documentation
+    url: http://kitesdk.org/
+  - title: gohadoop
+    description: Native go clients for Apache Hadoop YARN.
+    url: https://github.com/hortonworks/gohadoop
+  - title: Hue
+    description: A Web interface for analyzing data with Apache Hadoop.
+    url: http://gethue.com/
+  - title: Apache Zeppelin
+    description: A web-based notebook that enables interactive data analytics
+    url: https://zeppelin.incubator.apache.org/
+  - title: Apache Thrift
+    description: ""
+    url: http://thrift.apache.org/
+  - title: Apache Avro
+    description: Apache Avro is a data serialization system.
+    url: http://avro.apache.org/
+  - title: Elephant Bird
+    description: Twitter's collection of LZO and Protocol Buffer-related Hadoop, Pig, Hive, and HBase code.
+    url: https://github.com/twitter/elephant-bird
+  - title: Spring for Apache Hadoop
+    description: ""
+    url: http://projects.spring.io/spring-hadoop/
+  - title: "hdfs - A native go client for HDFS"
+    description: ""
+    url: https://github.com/colinmarc/hdfs
+  - title: Oozie Eclipse Plugin
+    description: A graphical editor for editing Apache Oozie workflows inside Eclipse.
+    url: https://marketplace.eclipse.org/content/oozie-eclipse-plugin
+  - title: snakebite
+    description: A pure python HDFS client
+    url: https://pypi.python.org/pypi/snakebite/
+  - title: Apache Parquet
+    description: Apache Parquet is a columnar storage format available to any project in the Hadoop ecosystem, regardless of the choice of data processing framework, data model or programming language.
+    url: https://parquet.apache.org/
+  - title: Apache Superset (incubating)
+    description: Apache Superset (incubating) is a modern, enterprise-ready business intelligence web application
+    url: https://superset.incubator.apache.org/
+  - title: Schema Registry UI
+    description: Web tool for the Confluent Schema Registry in order to create / view / search / evolve / view history & configure Avro schemas of your Kafka cluster.
+    url: https://github.com/Landoop/schema-registry-ui
+- title: Realtime Data Processing
+  links:
+  - title: Apache Storm
+    description: ""
+    url: http://storm.apache.org/
+  - title: Apache Samza
+    description: ""
+    url: http://samza.apache.org/
+  - title: Apache Spark
+    description: ""
+    url: http://spark.apache.org/streaming/
+  - title: Apache Flink
+    description: Apache Flink is a platform for efficient, distributed, general-purpose data processing. It supports exactly once stream processing.
+    url: https://flink.apache.org
+  - title: Apache Pulsar (incubating)
+    description: Apache Pulsar (incubating) is a highly scalable, low latency messaging platform running on commodity hardware. It provides simple pub-sub semantics over topics, guaranteed at-least-once delivery of messages, automatic cursor management for subscribers, and cross-datacenter replication.
+    url: http://pulsar.incubator.apache.org/
+  - title: Apache Druid (incubating)
+    description: A high-performance, column-oriented, distributed data store.
+    url: http://druid.incubator.apache.org/
+- title: Distributed Computing and Programming
+  links:
+  - title: Apache Spark
+    description: ""
+    url: http://spark.apache.org/
+  - title: Spark Packages
+    description: A community index of packages for Apache Spark
+    url: http://spark-packages.org/
+  - title: SparkHub
+    description: A community site for Apache Spark
+    url: https://sparkhub.databricks.com/
+  - title: Apache Crunch
+    description: ""
+    url: http://crunch.apache.org
+  - title: Cascading
+    description: Cascading is the proven application development platform for building data applications on Hadoop.
+    url: http://www.cascading.org/
+  - title: Apache Flink
+    description: Apache Flink is a platform for efficient, distributed, general-purpose data processing.
+    url: http://flink.apache.org/
+  - title: Apache Apex (incubating)
+    description: Enterprise-grade unified stream and batch processing engine.
+    url: http://apex.incubator.apache.org/
+  - title: Apache Livy (incubating)
+    description: Apache Livy (incubating) is web service that exposes a REST interface for managing long running Apache Spark contexts in your cluster. With Livy, new applications can be built on top of Apache Spark that require fine grained interaction with many Spark contexts.
+    url: https://livy.incubator.apache.org/
+- title: Packaging, Provisioning and Monitoring
+  links:
+  - title: Apache Bigtop
+    description: "Apache Bigtop: Packaging and tests of the Apache Hadoop ecosystem"
+    url: http://bigtop.apache.org/
+  - title: Apache Ambari
+    description: Apache Ambari
+    url: http://ambari.apache.org/
+  - title: Ganglia Monitoring System
+    description: ""
+    url: http://ganglia.sourceforge.net/
+  - title: ankush
+    description: A big data cluster management tool that creates and manages clusters of different technologies.
+    url: https://github.com/impetus-opensource/ankush
+  - title: Apache Zookeeper
+    description: Apache Zookeeper
+    url: http://zookeeper.apache.org/
+  - title: Apache Curator
+    description: ZooKeeper client wrapper and rich ZooKeeper framework
+    url: http://curator.apache.org/
+  - title: inviso
+    description: Inviso is a lightweight tool that provides the ability to search for Hadoop jobs, visualize the performance, and view cluster utilization.
+    url: https://github.com/Netflix/inviso
+  - title: Logit.io
+    description: Send logs from Hadoop to Elasticsearch for monitoring and alerting.
+    url: https://logit.io/
+- title: Search
+  links:
+  - title: ElasticSearch
+    description: ""
+    url: https://www.elastic.co/
+  - title: Apache Solr
+    description: Apache Solr is an open source search platform built upon a Java library called Lucene.
+    url: http://lucene.apache.org/solr/
+  - title: Banana
+    description: Kibana port for Apache Solr
+    url: https://github.com/LucidWorks/banana
+- title: Search Engine Framework
+  links:
+  - title: Apache Nutch
+    description: Apache Nutch is a highly extensible and scalable open source web crawler software project.
+    url: http://nutch.apache.org/
+- title: Security
+  links:
+  - title: Apache Ranger
+    description: Ranger is a framework to enable, monitor and manage comprehensive data security across the Hadoop platform.
+    url: http://ranger.incubator.apache.org/
+  - title: Apache Sentry
+    description: An authorization module for Hadoop
+    url: https://sentry.incubator.apache.org/
+  - title: Apache Knox Gateway
+    description: A REST API Gateway for interacting with Hadoop clusters.
+    url: https://knox.apache.org/
+- title: Benchmark
+  links:
+  - title: Big Data Benchmark
+    description: ""
+    url: https://amplab.cs.berkeley.edu/benchmark/
+  - title: HiBench
+    description: ""
+    url: https://github.com/intel-hadoop/HiBench
+  - title: YCSB
+    description: The Yahoo! Cloud Serving Benchmark (YCSB) is an open-source specification and program suite for evaluating retrieval and maintenance capabilities of computer programs. It is often used to compare relative performance of NoSQL database management systems.
+    url: https://github.com/brianfrankcooper/YCSB
+- title: Machine learning and Big Data analytics
+  links:
+  - title: Apache Mahout
+    description: ""
+    url: http://mahout.apache.org
+  - title: Oryx 2
+    description: Lambda architecture on Spark, Kafka for real-time large scale machine learning
+    url: https://github.com/OryxProject/oryx
+  - title: MLlib
+    description: MLlib is Apache Spark's scalable machine learning library.
+    url: https://spark.apache.org/mllib/
+  - title: R
+    description: R is a free software environment for statistical computing and graphics.
+    url: http://www.r-project.org/
+  - title: RHadoop
+    description: including RHDFS, RHBase, RMR2, plyrmr
+    url: https://github.com/RevolutionAnalytics/RHadoop/wiki
+  - title: Apache Lens
+    description: ""
+    url: http://lens.apache.org/
+  - title: Apache SINGA (incubating)
+    description: SINGA is a general distributed deep learning platform for training big deep learning models over large datasets
+    url: https://singa.incubator.apache.org/
+  - title: BigDL
+    description: BigDL is a distributed deep learning library for Apache Spark; with BigDL, users can write their deep learning applications as standard Spark programs, which can directly run on top of existing Spark or Hadoop clusters.
+    url: https://bigdl-project.github.io/
+  - title: Apache Hivemall (incubating)
+    description: Apache Hivemall is a scalable machine learning library that runs on Apache Hive, Spark and Pig.
+    url: http://hivemall.incubator.apache.org/
+- title: Misc.
+  links:
+  - title: https://github.com/edwardcapriolo/hive_cassandra_udfs
+    description: ""
+    url: https://github.com/edwardcapriolo/hive_cassandra_udfs
+  - title: https://github.com/livingsocial/HiveSwarm
+    description: ""
+    url: https://github.com/livingsocial/HiveSwarm
+  - title: https://github.com/ThinkBigAnalytics/Hive-Extensions-from-Think-Big-Analytics
+    description: ""
+    url: https://github.com/ThinkBigAnalytics/Hive-Extensions-from-Think-Big-Analytics
+  - title: https://github.com/twitter/elephant-bird
+    description: Twitter
+    url: https://github.com/twitter/elephant-bird
+  - title: https://github.com/lovelysystems/ls-hive
+    description: ""
+    url: https://github.com/lovelysystems/ls-hive
+  - title: https://github.com/klout/brickhouse
+    description: ""
+    url: https://github.com/klout/brickhouse
+  - title: https://github.com/dvasilen/Hive-Cassandra
+    description: ""
+    url: https://github.com/dvasilen/Hive-Cassandra
+  - title: https://github.com/yc-huang/Hive-mongo
+    description: ""
+    url: https://github.com/yc-huang/Hive-mongo
+  - title: https://github.com/balshor/gdata-storagehandler
+    description: ""
+    url: https://github.com/balshor/gdata-storagehandler
+  - title: https://github.com/chimpler/hive-solr
+    description: ""
+    url: https://github.com/chimpler/hive-solr
+  - title: https://github.com/bfemiano/accumulo-hive-storage-manager
+    description: ""
+    url: https://github.com/bfemiano/accumulo-hive-storage-manager
+  - title: https://github.com/forward3d/rbhive
+    description: ""
+    url: https://github.com/forward3d/rbhive
+  - title: https://github.com/synctree/activerecord-hive-adapter
+    description: ""
+    url: https://github.com/synctree/activerecord-hive-adapter
+  - title: https://github.com/hrp/sequel-hive-adapter
+    description: ""
+    url: https://github.com/hrp/sequel-hive-adapter
+  - title: https://github.com/forward/node-hive
+    description: ""
+    url: https://github.com/forward/node-hive
+  - title: https://github.com/recruitcojp/WebHive
+    description: ""
+    url: https://github.com/recruitcojp/WebHive
+  - title: shib
+    description: "WebUI for query engines: Hive and Presto"
+    url: https://github.com/tagomoris/shib
+  - title: https://github.com/dmorel/Thrift-API-HiveClient2
+    description: "(Perl - HiveServer2)"
+    url: https://github.com/dmorel/Thrift-API-HiveClient2
+  - title: PyHive
+    description: Python interface to Hive and Presto
+    url: https://github.com/dropbox/PyHive
+  - title: https://github.com/recruitcojp/OdbcHive
+    description: ""
+    url: https://github.com/recruitcojp/OdbcHive
+  - title: HiveRunner
+    description: An Open Source unit test framework for hadoop hive queries based on JUnit4
+    url: https://github.com/klarna/HiveRunner
+  - title: Beetest
+    description: A super simple utility for testing Apache Hive scripts locally for non-Java developers.
+    url: https://github.com/kawaa/Beetest
+  - title: Hive_test
+    description: Unit test framework for hive and hive-service
+    url: https://github.com/edwardcapriolo/hive_test
+  - title: Flume MongoDB Sink
+    description: ""
+    url: https://github.com/leonlee/flume-ng-mongodb-sink
+  - title: Flume RabbitMQ source and sink
+    description: ""
+    url: https://github.com/jcustenborder/flume-ng-rabbitmq
+  - title: Flume UDP Source
+    description: ""
+    url: https://github.com/whitepages/flume-udp-source
+  - title: .Net FlumeNG Clients
+    description: ""
+    url: https://github.com/marksl/DotNetFlumeNG.Clients
+- title: Resources
+  description: Various resources, such as books, websites and articles.
+  subcategories:
+  - title: Websites
+    description: Useful websites and articles
+    links:
+    - title: Hadoop Weekly
+      description: ""
+      url: http://www.hadoopweekly.com/
+    - title: The Hadoop Ecosystem Table
+      description: ""
+      url: http://hadoopecosystemtable.github.io/
+    - title: Hadoop illuminated
+      description: Open Source Hadoop Book
+      url: http://hadoopilluminated.com/
+    - title: AWS BigData Blog
+      description: ""
+      url: http://blogs.aws.amazon.com/bigdata/
+    - title: Hadoop360
+      description: ""
+      url: http://www.hadoop360.com/
+    - title: How to monitor Hadoop metrics
+      description: ""
+      url: https://www.datadoghq.com/blog/monitor-hadoop-metrics/
+  - title: Presentations
+    links:
+    - title: Apache Hadoop In Theory And Practice
+      description: ""
+      url: http://www.slideshare.net/AdamKawa/hadoop-intheoryandpractice
+    - title: Hadoop Operations at LinkedIn
+      description: ""
+      url: http://www.slideshare.net/allenwittenauer/2013-hadoopsummitemea
+    - title: Hadoop Performance at LinkedIn
+      description: ""
+      url: http://www.slideshare.net/allenwittenauer/2012-lihadoopperf
+    - title: Docker based Hadoop provisioning
+      description: ""
+      url: http://www.slideshare.net/JanosMatyas/docker-based-hadoop-provisioning
+  - title: Books
+    links:
+    - title: "Hadoop: The Definitive Guide"
+      description: ""
+      url: http://www.amazon.com/gp/product/1449311520/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1449311520&linkCode=as2&tag=matratsblo-20
+    - title: Hadoop Operations
+      description: ""
+      url: http://www.amazon.com/gp/product/1449327052/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1449327052&linkCode=as2&tag=matratsblo-20
+    - title: Apache Hadoop Yarn
+      description: ""
+      url: http://www.amazon.com/dp/0321934504?tag=matratsblo-20
+    - title: "HBase: The Definitive Guide"
+      description: ""
+      url: http://shop.oreilly.com/product/0636920014348.do
+    - title: Programming Pig
+      description: ""
+      url: http://shop.oreilly.com/product/0636920018087.do
+    - title: Programming Hive
+      description: ""
+      url: http://shop.oreilly.com/product/0636920023555.do
+    - title: Hadoop in Practice, Second Edition
+      description: ""
+      url: http://www.manning.com/holmes2/
+    - title: Hadoop in Action, Second Edition
+      description: ""
+      url: http://www.manning.com/lam2/
+  - title: Hadoop and Big Data Events
+    links:
+    - title: ApacheCon
+      description: ""
+      url: http://www.apachecon.com/
+    - title: Strata + Hadoop World
+      description: ""
+      url: http://conferences.oreilly.com/strata
+    - title: DataWorks Summit
+      description: ""
+      url: https://dataworkssummit.com/
+    - title: Spark Summit
+      description: ""
+      url: https://databricks.com/sparkaisummit

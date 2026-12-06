@@ -1,0 +1,1202 @@
+- title: Community
+  links:
+  - title: Official OCaml Website
+    description: ""
+    url: https://ocaml.org/
+  - title: OCaml Discourse Web Forum
+    description: ""
+    url: https://discuss.ocaml.org/
+  - title: OCaml Discord Chat
+    description: ""
+    url: https://discord.gg/ZBgYuvR
+  - title: Official OCaml Mailing List
+    description: ""
+    url: https://inbox.ocaml.org/caml-list/
+  - title: OCaml Planet
+    description: ""
+    url: https://ocaml.org/community/planet/
+  - title: OCaml SubReddit
+    description: ""
+    url: https://www.reddit.com/r/ocaml/
+- title: Algorithms and Data Structures
+  links:
+  - title: "Comparing a Machine Learning Algorithm Implemented in F# and OCaml"
+    description: ""
+    url: https://philtomson.github.io/blog/2014-05-29-comparing-a-machine-learning-algorithm-implemented-in-f-sharp-and-ocaml/
+  - title: OCamlgraph
+    description: A generic graph library for OCaml.
+    url: https://github.com/backtracking/ocamlgraph
+  - title: ods
+    description: A large collection of data structures and algorithms for OCaml.
+    url: https://github.com/owainlewis/ods
+  - title: combine
+    description: OCaml library for combinatorics <https://www.lri.fr/~filliatr/combine/>.
+    url: https://github.com/backtracking/combine
+  - title: Decompress
+    description: A pure OCaml implementation of Zlib.
+    url: https://github.com/mirage/decompress
+  - title: Ke
+    description: Fast implementation of queue (FIFO) in OCaml.
+    url: https://github.com/mirage/ke
+  - title: Duff
+    description: Implementation of Rabin's fingerprint and delta compression by P. MacDonald in OCaml (same as [libXdiff](http://www.xmailserver.org/xdiff-lib.html)
+    url: https://github.com/mirage/duff
+  - title: ORaft
+    description: Library of [Raft consensus algorithm](https://raft.github.io/raft.pdf) implemented in OCaml
+    url: https://github.com/komamitsu/oraft
+  - title: ODiff
+    description: Library of [YIQ NTSC transmission image difference alghoritm](http://www.progmat.uaem.mx:8080/artVol2Num2/Articulo3Vol2Num2.pdf) implemented in OCaml and ReasonML.
+    url: https://github.com/dmtrKovalenko/odiff
+- title: Application Libraries
+  links:
+  - title: Batteries Included
+    description: A community-maintained foundation library for your OCaml projects.
+    url: https://github.com/ocaml-batteries-team/batteries-included
+  - title: Cmdliner
+    description: Declarative definition of command line interfaces for OCaml.
+    url: https://github.com/dbuenzli/cmdliner
+  - title: Core
+    description: "Jane Street Capital's full-fledged standard library overlay. A portable subset of Core is also available: [Core_kernel](https://github.com/janestreet/core_kernel)."
+    url: https://github.com/janestreet/core
+  - title: Base
+    description: Jane Street Capital's dependency-free, quick-compiling, fully-portable across any environment that can run OCaml code standard library.
+    url: https://github.com/janestreet/base
+  - title: React
+    description: React is an OCaml module for functional reactive programming (FRP). It provides support for programs with time-varying values, declarative events, and signals.
+    url: http://erratique.ch/software/react
+  - title: Minicli
+    description: Minimalist library for command-line parsing.
+    url: https://github.com/UnixJunkie/minicli
+  - title: easy-format
+    description: Pretty-printing library for OCaml.
+    url: https://github.com/mjambon/easy-format
+  - title: ocaml-rpc
+    description: Light library to deal with RPCs in OCaml.
+    url: https://github.com/mirage/ocaml-rpc
+  - title: ocaml-containers
+    description: A lightweight, modular standard library extension, string library, and interfaces to various libraries (bigarrays, Unix, etc.) BSD license.
+    url: https://github.com/c-cube/ocaml-containers
+- title: Benchmarking
+  links:
+  - title: core_bench
+    description: "Micro-benchmarking library for OCaml by Jane Street. - [Getting Started with Core_bench](https://github.com/janestreet/core_bench/wiki/Getting-Started-with-Core_bench)"
+    url: https://github.com/janestreet/core_bench
+  - title: benchmark
+    description: Benchmarking functions for measuring the run-time of functions using latency or throughput.
+    url: https://github.com/Chris00/ocaml-benchmark
+- title: Blogs
+  links:
+  - title: Gagallium
+    description: ""
+    url: http://gallium.inria.fr/blog/
+  - title: Type OCaml – Many things about OCaml
+    description: ""
+    url: http://typeocaml.com/
+  - title: OCaml Platform
+    description: ""
+    url: https://opam.ocaml.org/blog/
+  - title: Drup's Thingies
+    description: ""
+    url: https://drup.github.io/
+  - title: Thomas Letan’s articles about OCaml
+    description: ""
+    url: https://soap.coffee/~lthms/tags/ocaml.html
+- title: Books
+  links:
+  - title: "More OCaml: Algorithms, Methods, and Diversions"
+    description: In More OCaml, John Whitington takes a meandering tour of functional programming with OCaml, introducing various language features and describing some classic algorithms. The book ends with a large-scale example dealing with the production of PDF files. There are questions for each chapter, along with worked-out answers and hints.
+    url: https://www.amazon.com/More-OCaml-Algorithms-Methods-Diversions/dp/0957671113/
+  - title: How to Think Like a (Functional) Programmer
+    description: by Allen Downey and Nicholas Monje – How to Think Like a Computer Scientist is an introductory programming textbook based on the OCaml language. It is a modified version of Think Python by Allen Downey. It is intended for newcomers to programming and also those who know some programming but want to learn programming in the function-oriented paradigm, or those who simply want to learn OCaml.
+    url: http://www.greenteapress.com/thinkocaml/index.html
+  - title: OCaml from the Very Beginning
+    description: "by J. Whitington - OCaml from the Very Beginning will appeal both to new programmers and experienced programmers eager to explore functional languages such as OCaml."
+    url: http://ocaml-book.com/
+  - title: Pearls of Functional Algorithm Design
+    description: "by Richard Bird - It summarizes 30 hard algorithmic problems in the function programming world. Although it is for Haskell, the algorithm problems are very interesting, and trying to solve them in OCaml also helps the thinking of functional programming. Partial solutions in OCaml are [here](https://github.com/MassD/pearls)."
+    url: https://www.amazon.co.uk/Pearls-Functional-Algorithm-Design-Richard/dp/0521513383
+  - title: Real World OCaml
+    description: "by Y. Minsky, A. Madhavapeddy, and J. Hickey - Functional Programming for the masses."
+    url: https://realworldocaml.org/
+  - title: Unix System Programming in OCaml
+    description: by X. Leroy and D. Rémy – Introduction to Unix Systems Programming, with an emphasis on communications between processes.
+    url: https://ocaml.github.io/ocamlunix/
+  - title: Using, Understanding, and Unraveling OCaml
+    description: This book describes both the OCaml language and the theoretical grounds behind its powerful type system.
+    url: https://caml.inria.fr/pub/docs/u3-ocaml
+  - title: Purely Functional Data Structures
+    description: This is the first or only book focus on various data structures in FP world. A must-read one.
+    url: https://www.amazon.co.uk/Purely-Functional-Structures-Chris-Okasaki/dp/0521631246/ref=sr_1_1?ie=UTF8&qid=1406279836&sr=8-1&keywords=functional+data+structures
+  - title: OCaml for Scientists
+    description: by Jon Harrop.
+    url: http://www.ffconsultancy.com/products/ocaml_for_scientists/
+  - title: "OCaml Programming: Correct + Efficient + Beautiful"
+    description: "Textbook on Functional Programming and Data Structures in OCaml - by Michael R. Clarkson et al."
+    url: https://cs3110.github.io/textbook
+- title: Code Analysis and Linters
+  links:
+  - title: Mascot
+    description: Mascot is a style-checker for OCaml sources.
+    url: http://mascot.x9c.fr/
+  - title: pfff
+    description: pfff is a set of tools and APIs to perform some static analysis, dynamic analysis, code visualizations, code navigations, or style-preserving source-to-source transformations such as refactorings on source code.
+    url: https://github.com/returntocorp/pfff
+  - title: Infer
+    description: Infer is a static analyzer for Java, C and Objective-C
+    url: https://github.com/facebook/infer
+  - title: Frama-C
+    description: Frama-C is a static analysis and formal proof framework for C and C++.
+    url: http://frama-c.com
+  - title: flow
+    description: flow is a static type checker for JavaScript.
+    url: https://github.com/facebook/flow
+  - title: SLAyer
+    description: SLAyer is an automatic formal verification tool that uses separation logic to verify memory safety of C programs.
+    url: https://github.com/Microsoft/SLAyer
+  - title: MemCAD
+    description: MemCAD is an abstract interpreter for shape analysis. MemCAD can verify C programs manipulating complex data structures.
+    url: https://github.com/Antique-team/memcad
+  - title: Camelot
+    description: Camelot is a modular and fully configurable OCaml linter and stylechecker.
+    url: https://github.com/upenn-cis1xx/camelot
+  - title: coq-of-ocaml
+    description: Translator from OCaml to Coq to formally verify OCaml code.
+    url: https://github.com/formal-land/coq-of-ocaml
+  - title: MOPSA
+    description: MOPSA is a generic framework for building sound static analyzers based on the theory of abstract interpretation.
+    url: https://gitlab.com/mopsa/mopsa-analyzer
+- title: Program analysis
+  links:
+  - title: BAP
+    description: BAP is a reverse engineering and program analysis platform that targets binary programs.
+    url: https://github.com/BinaryAnalysisPlatform/bap
+  - title: BinCat
+    description: BinCat is a binary code static analysis toolkit.
+    url: https://github.com/airbus-seclab/bincat
+  - title: cwe_checker
+    description: cwe_checker finds vulnerable patterns in binary executables.
+    url: https://github.com/fkie-cad/cwe_checker
+  - title: Owi
+    description: Owi is a toolchain for working with WebAssembly (Wasm) in OCaml, featuring a powerful, parallel symbolic execution engine for Wasm. It also provides frontends for compiling and analyzing C and Rust programs.
+    url: https://github.com/OCamlPro/owi
+  - title: Smt.ml
+    description: Smt.ml is a frontend OCaml library that interfaces with multiple SMT solvers, enabling seamless integration of solvers like Z3, cvc5, Colibri2, Bitwuzla, and Alt-Ergo within OCaml programs.
+    url: https://github.com/formalsec/smtml
+- title: Compilers and Compiler Tools
+  links:
+  - title: Caramel
+    description: Caramel is a functional language for building type-safe, scalable, and maintainable applications.
+    url: https://caramel.run/
+  - title: cDuce
+    description: cDuce is a modern XML-oriented functional language with innovative features.
+    url: http://www.cduce.org/
+  - title: Compcert C Compiler
+    description: It is a C Compiler supporting most of the ISO C90 and C99 / ANSI C features.
+    url: http://compcert.inria.fr/
+  - title: Eff Programming Language
+    description: Eff is a functional language with handlers of not only exceptions, but also of other computational effects such as state or I/O.
+    url: http://www.eff-lang.org/
+  - title: Hack Programming Language
+    description: ""
+    url: https://hacklang.org/
+  - title: Haxe Programming Language
+    description: ""
+    url: https://haxe.org/
+  - title: Neko Programming Language
+    description: Originally the compiler was written in OCaml.
+    url: https://nekovm.org/
+  - title: Mazeppa
+    description: A modern supercompiler for call-by-value functional languages.
+    url: https://github.com/mazeppa-dev/mazeppa
+  - title: Mezzo Programming Language
+    description: Mezzo is a programming language in the ML tradition, which places strong emphasis on the control of aliasing and access to mutable memory.
+    url: https://protz.github.io/mezzo/
+  - title: OCaml-Java
+    description: OCaml to Java bytecode compiler.
+    url: http://www.ocamljava.org/
+  - title: Opa Programming Language
+    description: ""
+    url: http://opalang.org/
+  - title: Rhine
+    description: A Lisp on LLVM written in OCaml.
+    url: https://github.com/artagnon/rhine-ml
+  - title: Rust Programming Language
+    description: Originally written in OCaml before bootstrapping.
+    url: https://www.rust-lang.org/
+  - title: "Quick C-- Target Language"
+    description: It is now a dead project. [Github Repo](https://github.com/nrnrnr/qc--). [Alternative website](http://www.cs.tufts.edu/~nr/c--/qc--.html).
+    url: http://www.cminusminus.org/
+  - title: tis-interpreter
+    description: An interpreter for finding subtle bugs in programs written in standard C
+    url: https://github.com/TrustInSoft/tis-interpreter
+  - title: Reason
+    description: Friendly syntax & toolchain for OCaml by Facebook.
+    url: http://facebook.github.io/reason/
+  - title: RaML
+    description: Resource Aware ML (RaML) is a tool that automatically and statically computes resource-use bounds for OCaml programs.
+    url: http://raml.co/index.html
+  - title: Liquid ML
+    description: Shopify's Liquid Templating language for OCaml.
+    url: https://github.com/benfaerber/liquid-ml
+  - title: Opal
+    description: Self-contained monadic parser combinators for OCaml.
+    url: https://github.com/pyrocat101/opal
+  - title: Sedlex
+    description: "is a modern, encoding-agnostic (read: Unicode-supporting) lexer generator (the ppx-based successor to [ulex](http://www.cduce.org/download.html#side).)"
+    url: https://github.com/ocaml-community/sedlex
+  - title: Menhir
+    description: Menhir is a LR(1) parser generator for OCaml.
+    url: http://gallium.inria.fr/~fpottier/menhir/
+  - title: ocamllex/ocamlyacc
+    description: lex and yacc implementation for OCaml.
+    url: http://caml.inria.fr/pub/docs/manual-ocaml-4.01/lexyacc.html
+  - title: Angstrom
+    description: Parser combinators built for speed and memory efficiency
+    url: https://github.com/inhabitedtype/angstrom
+  - title: "Kaleidoscope: Implementing a Language with LLVM in Objective Caml¶"
+    description: ""
+    url: http://llvm.org/docs/tutorial/OCamlLangImpl1.html
+- title: Concurrency
+  description: "Before OCaml 5.0, there were two libraries for concurrent programming: _Lwt_ and _Async_. They provide very similar functionality but make radically different decisions with regards to error handling and internal implementation details (see the links below for more details). [Real World OCaml](https://realworldocaml.org/) uses Async, but a version of the [code examples translated to Lwt](https://github.com/dkim/rwo-lwt) is also available."
+  links:
+  - title: Eio
+    description: effects-based direct-style IO for multicore OCaml.
+    url: https://github.com/ocaml-multicore/eio
+  - title: Miou
+    description: a simple scheduler for OCaml 5.
+    url: https://github.com/robur-coop/miou
+  - title: Lwt
+    description: A cooperative threads library for OCaml.
+    url: http://ocsigen.org/lwt/
+  - title: Async
+    description: A monadic concurrence library to go with the Core library.
+    url: https://opensource.janestreet.com/async/
+  - title: The blog post that introduced Async
+    description: ""
+    url: https://blog.janestreet.com/announcing-async/
+  - title: A user gives up on Async
+    description: ""
+    url: http://rgrinberg.com/posts/abandoning-async/
+  - title: "Cooperative Concurrency in OCaml: A Core.Std.Async Example"
+    description: .
+    url: http://philtomson.github.io/blog/2014/07/09/core-dot-async-example/
+- title: Databases
+  links:
+  - title: Dbm
+    description: A binding to the NDBM/GDBM Unix "databases".
+    url: https://forge.ocamlcore.org/projects/camldbm/
+  - title: Mongo.ml
+    description: An OCaml driver for Mongodb
+    url: https://massd.github.io/mongo/
+  - title: PG'OCaml
+    description: A type-safe interface to PostgreSQL in pure OCaml.
+    url: http://pgocaml.forge.ocamlcore.org/
+  - title: ppx_pgsql
+    description: A syntax extension for embedded SQL queries using PG'OCaml.
+    url: https://github.com/tizoc/ppx_pgsql
+  - title: PostgreSQL-OCaml
+    description: An interface to PostgreSQL through the C API (`libpq`).
+    url: https://mmottl.github.io/postgresql-ocaml/
+  - title: SQLite3
+    description: OCaml bindings to the SQLite3 database.
+    url: https://github.com/mmottl/sqlite3-ocaml
+  - title: Sqlite3EZ
+    description: Thin wrapper for SQLite3 with a simplified interface.
+    url: https://mlin.github.io/ocaml-sqlite3EZ/
+  - title: ocaml-redis
+    description: Redis bindings for OCaml.
+    url: https://github.com/0xffea/ocaml-redis
+  - title: mariadb
+    description: Bindings to MariaDB/MySQL, supporting the nonblocking API
+    url: https://github.com/ocaml-community/ocaml-mariadb
+  - title: pgx
+    description: A pure OCaml PostgreSQL client library.
+    url: https://github.com/arenadotio/pgx
+  - title: mysql_protocol
+    description: Implementation of MySQL Protocol with the Bitstring library.
+    url: https://github.com/slegrand45/mysql_protocol
+  - title: Irmin
+    description: A distributed database that follows the same design principles as Git.
+    url: https://github.com/mirage/irmin
+  - title: Obigstore
+    description: A database with BigTable-like data model atop LevelDB.
+    url: http://obigstore.forge.ocamlcore.org/
+  - title: RunOrg
+    description: It is a WIP database server written in OCaml.
+    url: https://github.com/RunOrg/RunOrg
+  - title: dokeysto
+    description: dumb OCaml key-value store, string keys and string values. Optional on-the-fly LZ4 compression of values or tokyocabinet backend.
+    url: https://github.com/UnixJunkie/dokeysto
+  - title: Sequoia
+    description: Sequoia is a type-safe query builder for MySQL/MariaDB and PostgreSQL
+    url: https://github.com/andrenth/sequoia
+  - title: Macaque
+    description: Macaque is a library for safe and flexible database queries using comprehensions on top of PG'OCaml.
+    url: https://github.com/ocsigen/macaque
+  - title: ORM
+    description: ORM for SQLite.
+    url: https://github.com/mirage/orm
+  - title: Caqti
+    description: Cooperative-threaded access to relational data
+    url: https://github.com/paurkedal/ocaml-caqti
+  - title: Caqti setence preparation, ppx_rapper
+    description: ""
+    url: https://github.com/roddyyaga/ppx_rapper
+  - title: Implementing the Binary Memcached Protocol with Ocaml and Bitstring
+    description: ""
+    url: https://andreas.github.io/2014/08/22/implementing-the-binary-memcached-protocol-with-ocaml-and-bitstring/
+  - title: Interfacing OCaml and PostgreSQL with Caqti
+    description: ""
+    url: https://medium.com/@bobbypriambodo/interfacing-ocaml-and-postgresql-with-caqti-a92515bdaa11
+  - title: Finally, Type-Safe, Extensible and Efficient Language Integrated Query
+    description: by Oleg and Co. The proposed approach is to describe SQL queries in type-safe manner and optimize them (using term rewriting or normalization-by evaluation) before sending to database engine. It potentially could optimize O(n^2) queries to O(n) ones.
+    url: https://www.cs.tsukuba.ac.jp/~kam/papers/pepm2016a.pdf
+- title: Datetime
+  links:
+  - title: ISO8601
+    description: ""
+    url: https://github.com/sagotch/ISO8601.ml
+  - title: calendar
+    description: ""
+    url: http://calendar.forge.ocamlcore.org/
+  - title: odate
+    description: ""
+    url: https://github.com/hhugo/odate
+  - title: ptime
+    description: ""
+    url: http://erratique.ch/software/ptime
+- title: Developer Tools
+  links:
+  - title: Try OCaml
+    description: Try OCaml in your web browser.
+    url: https://try.ocamlpro.com/
+  - title: learn-ocaml
+    description: . Web app (written in OCaml) underlying the learn-ocaml-corpus. Can be customized to serve lectures (with Markdown slides), playgrounds (with a toplevel prelude), and interactive exercises (with OCaml tests). MIT License.
+    url: https://github.com/ocaml-sf/learn-ocaml
+  - title: learn-ocaml.el
+    description: . Minor mode for Emacs that can display exercise topics and grade exercise solutions, after logging to a Learn-OCaml instance. MIT License.
+    url: https://github.com/pfitaxel/learn-ocaml.el
+  - title: BetterOCaml
+    description: An efficient, intuitive, and cross-platform web IDE with your OCaml code interpreted and running in your browser!
+    url: https://betterocaml.ml
+  - title: codingground
+    description: Compile and execute OCaml code online.
+    url: https://www.tutorialspoint.com/compile_ocaml_online.php
+  - title: "OCaml: Learn & Code iOS app"
+    description: Learn and execute OCaml code from your iPhone/iPad/Mac.
+    url: https://apps.apple.com/app/ocaml-learn-code/id1547506826
+  - title: Jupyter
+    description: An OCaml kernel for the Jupyter notebook.
+    url: https://github.com/akabe/ocaml-jupyter
+  - title: utop
+    description: Universal toplevel for OCaml with support for multiline edition, history, real-time and context-sensitive completion, colors, and more.
+    url: https://github.com/ocaml-community/utop
+  - title: ocamlformat
+    description: A command-line tool to format OCaml code.
+    url: https://github.com/ocaml-ppx/ocamlformat
+  - title: ocamlbrowser
+    description: A source and compiled interface browser, written using LablTk. Included in the standard distribution for ocaml <= 4.01 and with labltk for ocaml >= 4.02.
+    url: http://caml.inria.fr/pub/docs/manual-ocaml/browser.html
+  - title: ghim
+    description: A command-line tool to manage Github Issues.
+    url: https://github.com/samoht/ghim
+  - title: OCaml Yeoman Generator
+    description: Yeoman generator to scaffold OCaml modules.
+    url: https://github.com/mabrasil/generator-ocaml
+  - title: puml2xml
+    description: A PlantUML (**.puml**) to XML (**.xmi**) converter.
+    url: https://github.com/khalidbelk/puml2xml
+  - title: ctypes
+    description: Library for binding to C libraries using pure OCaml.
+    url: https://github.com/ocamllabs/ocaml-ctypes
+  - title: ocaml-main-program-in-c
+    description: Example build system for making mixed C/Ocaml binaries where the main program is in C.
+    url: https://github.com/johnwhitington/ocaml-main-program-in-c
+  - title: Modular foreign function bindings
+    description: ""
+    url: http://openmirage.org/blog/modular-foreign-function-bindings
+  - title: Py.ml
+    description: OCaml bindings for Python.
+    url: https://github.com/thierry-martinez/pyml
+  - title: ocaml-lsp
+    description: An LSP language server for OCaml that integrates with any editor that understands LSP like [VSCode](https://github.com/microsoft/vscode), Vim and Emacs.
+    url: https://github.com/ocaml/ocaml-lsp
+  - title: merlin
+    description: Context sensitive completion for OCaml in Vim and Emacs.
+    url: https://github.com/ocaml/merlin
+  - title: tuareg
+    description: OCaml mode for Emacs that can run the toplevel and the debugger within Emacs.
+    url: https://github.com/ocaml/tuareg
+  - title: opam-switch-mode
+    description: Minor mode for Emacs that extends Tuareg and Merlin with menus to change or reset the opam switch in the ambient Emacs session.
+    url: https://github.com/ProofGeneral/opam-switch-mode
+  - title: merlin-eldoc
+    description: Emacs package to provide merlin's features through eldoc.
+    url: https://github.com/Khady/merlin-eldoc
+  - title: vscode-ocaml
+    description: extension that provides OCaml language support for [VSCode](https://github.com/microsoft/vscode)
+    url: https://github.com/hackwaly/vscode-ocaml
+  - title: OCaml Debugger
+    description: extension that provides OCaml Debugger for [VSCode](https://github.com/microsoft/vscode)
+    url: https://github.com/hackwaly/ocamlearlybird
+  - title: Sublime better ocaml
+    description: Better OCaml mode for Sublime Text.
+    url: https://github.com/whitequark/sublime-better-ocaml
+  - title: Sublime text package
+    description: ""
+    url: https://github.com/def-lkb/sublime-text-merlin
+  - title: ocp-index
+    description: Easy access to the interface information of installed OCaml libraries. Provides standalone tools like `ocp-browser` and `ocp-grep`.
+    url: http://www.typerex.org/ocp-index.html
+  - title: ocp-browser
+    description: Small ncurses-based API and documentation browser.
+    url: "http://www.typerex.org/ocp-index.html#ocp-browser"
+  - title: ocp-index-top
+    description: Toplevel directive for looking up documentation using ocp-index.
+    url: https://github.com/reynir/ocp-index-top
+  - title: Sublime text package
+    description: ""
+    url: https://sublime.wbond.net/packages/OCaml%20Autocompletion
+  - title: ocp-indent
+    description: Indentation tool for OCaml, to be used from editors like Emacs and Vim.
+    url: http://www.typerex.org/ocp-indent.html
+  - title: Vim plugin
+    description: .
+    url: https://github.com/def-lkb/ocp-indent-vim
+  - title: Bisect_ppx
+    description: ""
+    url: https://github.com/aantron/bisect_ppx
+- title: Exercises and Short Examples
+  links:
+  - title: 99 problems
+    description: . 99% of the solutions are [here](https://github.com/MassD/99).
+    url: https://ocaml.org/learn/tutorials/99problems.html
+  - title: learn-ocaml-corpus
+    description: . Corpus of beginner-to-advanced online exercises (including those from the OCaml MOOC) with automatic grading tests.
+    url: "https://ocaml-sf.org/learn-ocaml-public/#activity=exercises"
+  - title: Rosetta Code
+    description: ""
+    url: http://rosettacode.org/wiki/Category:OCaml
+  - title: OCaml at Exercism
+    description: Exercism is your place to engage in thoughtful conversations about code. Explore simplicity, idiomatic language features, and expressive, readable code. [Solutions](https://github.com/exercism/xocaml).
+    url: http://exercism.io/languages/ocaml
+  - title: Programming Language Examples Alike Cookbook
+    description: The OCaml section of the book is a free reference for solving common programming problems using OCaml.
+    url: http://pleac.sourceforge.net/pleac_ocaml/index.html
+- title: Formal Software Verification
+  links:
+  - title: Coq
+    description: Coq is a formal proof management system. It provides a formal language to write mathematical definitions, executable algorithms, and theorems, together with an environment for semi-interactive development of machine-checked proofs.
+    url: https://coq.inria.fr/
+  - title: Why3
+    description: Why3 is a platform for deductive program verification. It provides a rich language for specification and programming, called WhyML, and relies on external theorem provers, both automated and interactive, to discharge verification conditions.
+    url: http://why3.lri.fr/
+  - title: Alt-Ergo
+    description: Alt-Ergo is an open-source SMT solver dedicated to the proof of mathematical formulas generated in the context of program verification.
+    url: http://alt-ergo.lri.fr/
+- title: General
+  links:
+  - title: Functional Programming with OCaml
+    description: ""
+    url: https://haifengl.wordpress.com/2014/06/17/ocaml-introduction/
+  - title: "Python to OCaml: retrospective"
+    description: ""
+    url: http://roscidus.com/blog/blog/2014/06/06/python-to-ocaml-retrospective/
+  - title: OCaml for the Masses
+    description: ""
+    url: http://queue.acm.org/detail.cfm?id=2038036
+  - title: Why We Use OCaml
+    description: ""
+    url: https://espertech.wordpress.com/2014/07/15/why-we-use-ocaml
+  - title: Xen – OCaml Coding Considerations
+    description: ""
+    url: http://wiki.xen.org/wiki/OCaml_Coding_Considerations
+  - title: Monads are a class of hard drugs
+    description: ""
+    url: http://lambda-diode.com/programming/monads-are-a-class-of-hard-drugs
+  - title: Beginner's guide to OCaml
+    description: ""
+    url: http://blog.nullspace.io/beginners-guide-to-ocaml-beginners-guides.html
+  - title: Why OCaml, why now?
+    description: ""
+    url: http://spyder.wordpress.com/2014/03/16/why-ocaml-why-now/
+  - title: A blog about game development in OCaml
+    description: ""
+    url: http://cranialburnout.blogspot.ca/
+  - title: (Functional) Alternatives to inheritance
+    description: ""
+    url: http://ocamltutorials.blogspot.se/2013/06/alternatives-to-subtyping.html
+  - title: camlPDF
+    description: OCaml library for reading, writing and modifying PDF files.
+    url: https://github.com/johnwhitington/camlpdf
+  - title: slacko
+    description: A neat interface for Slack in OCaml.
+    url: https://github.com/Leonidas-from-XIV/slacko
+  - title: Learn X in Y minutes
+    description: Where X=OCaml.
+    url: https://learnxinyminutes.com/docs/ocaml/
+- title: Graphics
+  links:
+  - title: archimedes
+    description: 2D plotting library.
+    url: http://archimedes.forge.ocamlcore.org/
+  - title: cairo2
+    description: Binding to Cairo, a 2D Vector Graphics Library. Integrates well with lablgtk.
+    url: https://github.com/Chris00/ocaml-cairo
+  - title: Vg
+    description: Declarative 2D vector graphics for OCaml.
+    url: https://github.com/dbuenzli/vg
+  - title: glMLite
+    description: OpenGL bindings for OCaml. Provides an (experimental) functional API. ([homepage](http://decapode314.free.fr/ocaml/GL/))
+    url: https://github.com/fccm/glMLite
+  - title: lablgl
+    description: Interface to OpenGL. Integrates well with lablgtk.
+    url: https://forge.ocamlcore.org/projects/lablgl/
+  - title: tgls
+    description: Thin bindings OpenGL 3.{2,3},4.{0,1,2,3,4} and OpenGL ES {2,3}.
+    url: http://erratique.ch/software/tgls
+- title: Internationalization
+  links:
+  - title: Camomile
+    description: A Unicode library for OCaml.
+    url: https://github.com/yoriyuki/Camomile/
+  - title: ocaml-m17n
+    description: Multilingualization for OCaml source code. Allows using Unicode identifiers in OCaml source code.
+    url: https://github.com/whitequark/ocaml-m17n
+  - title: Uucd
+    description: Unicode character database decoder for OCaml.
+    url: https://github.com/dbuenzli/uucd
+  - title: Uucp
+    description: Unicode character properties for OCaml.
+    url: https://github.com/dbuenzli/uucp
+  - title: Uunf
+    description: Unicode text normalization for OCaml.
+    url: https://github.com/dbuenzli/uunf
+  - title: Uuseg
+    description: Unicode text segmentation for OCaml.
+    url: https://github.com/dbuenzli/uuseg
+  - title: Uutf
+    description: Non-blocking streaming Unicode codec for OCaml.
+    url: https://github.com/dbuenzli/uutf
+- title: User Interface
+  links:
+  - title: lablgtk
+    description: GTK2 and GTK3 bindings for OCaml with various higher-level facilities to define GUIs.
+    url: https://garrigue.github.io/lablgtk/
+  - title: lablqml
+    description: QML Qt5 bindings for OCaml.
+    url: https://github.com/Kakadu/lablqml
+  - title: labltk
+    description: Interface to the Tcl/Tk GUI framework. In the standard distribution for ocaml <= 4.01.
+    url: https://forge.ocamlcore.org/projects/labltk/
+  - title: TSDL
+    description: Tsdl is an OCaml module providing thin bindings to the cross-platform SDL library.
+    url: http://erratique.ch/software/tsdl
+  - title: Lambda-Term
+    description: Lambda-Term is a cross-platform library for manipulating the terminal. It provides an abstraction for keys, mouse events, and colors, as well as a set of widgets to write curses-like applications.
+    url: https://github.com/ocaml-community/lambda-term
+  - title: Notty
+    description: Notty is a declarative terminal library for OCaml, structured around the notion of composable images.
+    url: https://github.com/ocaml-community/notty-community
+  - title: ocaml-linenoise
+    description: Self-contained OCaml bindings to linenoise; easy high-level readline functionality in OCaml.
+    url: https://github.com/ocaml-community/ocaml-linenoise
+- title: Language-related
+  links:
+  - title: Higher-Rank Polymorphism in OCaml
+    description: ""
+    url: http://devmusings.legiasoft.com/blog/2008/05/23/higher-rank_polymorphism_in_ocaml
+  - title: mikmatch
+    description: OCaml pattern-matching extended with regexps
+    url: https://github.com/mjambon/mikmatch
+  - title: Inlined records in constructors
+    description: ""
+    url: https://www.lexifi.com/ocaml/inlined-records-constructors/
+  - title: Algebraic Data Types
+    description: ""
+    url: https://espertech.wordpress.com/2014/07/30/algebraic-data-types/
+  - title: XEN – OCaml Best Practices for Developers
+    description: ""
+    url: http://wiki.xen.org/wiki/OCaml_Best_Practices_for_Developers
+  - title: OCaml Style Guide (by Jane Street)
+    description: "See also: [[1]](https://www.seas.upenn.edu/~cis500/cis500-f06/resources/programming_style.html), [[2]](http://www.cs.cornell.edu/Courses/cs312/2001sp/style.html), [[3]](https://www.seas.upenn.edu/~cis120/20fa/ocaml_style/)."
+    url: https://opensource.janestreet.com/standards/
+  - title: A safe but strange way of modifying OCaml compiler
+    description: ""
+    url: https://camlspotter.blogspot.com/2012/09/a-safe-but-strange-way-of-modifying.html
+  - title: Fiddling with the OCaml Type System
+    description: ""
+    url: https://technotroph.wordpress.com/2013/10/25/fiddling-with-the-ocaml-type-system/
+- title: Large Source Code Examples
+  links:
+  - title: Base
+    description: Standard library for OCaml
+    url: https://github.com/janestreet/base
+  - title: cil
+    description: C Intermediate Language
+    url: https://github.com/cil-project/cil
+  - title: coq
+    description: formal proof management system
+    url: https://github.com/coq/coq
+  - title: frama-c
+    description: platform dedicated to the analysis of source code written in C
+    url: https://git.frama-c.com/pub/frama-c
+  - title: libguestfs
+    description: library and tools for accessing and modifying virtual machine disk images
+    url: https://github.com/libguestfs/libguestfs
+  - title: Liquidsoap
+    description: a swiss-army knife for multimedia streaming, notably used for netradios and webtvs
+    url: https://github.com/savonet/liquidsoap
+  - title: mirage
+    description: library operating system that constructs unikernels for secure, high-performance network applications across a variety of cloud computing and mobile platforms
+    url: https://github.com/mirage/mirage
+  - title: MLDonkey
+    description: cross-platform multi-network peer-to-peer daemon
+    url: https://github.com/ygrek/mldonkey
+  - title: Oni2
+    description: Native, lightweight modal code editor.
+    url: https://github.com/onivim/oni2
+  - title: pfff
+    description: an OCaml API to write static analysis, dynamic analysis, code visualizations, code navigations, or style-preserving source-to-source transformations such as refactorings on source code.
+    url: https://github.com/returntocorp/pfff
+  - title: Tezos
+    description: a self-upgradable Proof of Stake blockchain
+    url: https://gitlab.com/tezos/tezos
+  - title: WHY3
+    description: platform for deductive program verification
+    url: https://gitlab.inria.fr/why3/why3
+  - title: xen-api
+    description: management stack that configures and controls Xen-enabled hosts and resource pools, and co-ordinates resources within the pool.
+    url: https://github.com/xapi-project/xen-api
+- title: Logging
+  links:
+  - title: dolog
+    description: A dumb OCaml logger.
+    url: https://github.com/UnixJunkie/dolog
+  - title: Volt
+    description: A variant of the Bolt OCaml logging tool.
+    url: https://github.com/codinuum/volt
+  - title: Logs
+    description: Logs provides a logging infrastructure for OCaml.
+    url: http://erratique.ch/software/logs
+- title: Machine Learning
+  links:
+  - title: Ocaml-sklearn
+    description: scikit-learn for OCaml.
+    url: https://github.com/lehy/ocaml-sklearn
+  - title: Owl
+    description: Scientific library with neural networks, algorithmic differentiation and ONNX support.
+    url: https://ocaml.xyz/
+  - title: Object detection convolutional neural network with OCaml (based on Owl)
+    description: .
+    url: https://github.com/owlbarn/owl_mask_rcnn
+  - title: PyTorch bindings
+    description: "OCaml bindings for PyTorch. - [Ocaml-NN](https://github.com/ck090/ocaml-nn/tree/main) - Fully functional monadic implementation of a Neural Network (FCNNs) in OCaml"
+    url: https://github.com/LaurentMazare/ocaml-torch
+  - title: Chatoyant
+    description: SDK for LLM providers (OpenAI, Anthropic, xAI, OpenRouter and local servers) built on Eio, with typed tool calling, structured outputs and streaming.
+    url: https://github.com/Anonyfox/chatoyant
+  - title: Deep Learning with OCaml (PyTorch bindings)
+    description: .
+    url: https://blog.janestreet.com/deep-learning-experiments-in-ocaml/
+  - title: Transfer Learning with OCaml (PyTorch bindings)
+    description: .
+    url: https://blog.janestreet.com/of-pythons-and-camels/
+  - title: Reinforcement Learning with OCaml (PyTorch bindings)
+    description: .
+    url: https://blog.janestreet.com/playing-atari-games-with-ocaml-and-deep-rl/
+- title: Messaging
+  links:
+  - title: ocaml-zmq
+    description: ZeroMQ bindings for OCaml with Async and Lwt wrappers.
+    url: https://github.com/issuu/ocaml-zmq
+  - title: onanomsg
+    description: nanomsg bindings for OCaml.
+    url: https://github.com/rgrinberg/onanomsg
+  - title: Kafka
+    description: OCaml bindings for Apache Kafka.
+    url: https://github.com/didier-wenzek/ocaml-kafka
+  - title: AMQP
+    description: AMQP client library for Async and Lwt.
+    url: https://github.com/andersfugmann/amqp-client
+  - title: MPI
+    description: Message Passing Interface bindings for OCaml.
+    url: https://github.com/xavierleroy/ocamlmpi
+  - title: MQTT
+    description: OCaml implementation of the MQTT pubsub protocol.
+    url: https://github.com/j0sh/ocaml-mqtt
+  - title: capnp-ocaml
+    description: OCaml code generator plugin for the Cap'n Proto serialization framework.
+    url: https://github.com/capnproto/capnp-ocaml
+- title: Metaprogramming
+  links:
+  - title: A Guide to Extension Points in OCaml
+    description: ""
+    url: http://whitequark.org/blog/2014/04/16/a-guide-to-extension-points-in-ocaml/
+  - title: Extension Points, or how OCaml is becoming more like Lisp
+    description: ""
+    url: https://blogs.janestreet.com/extension-points-or-how-ocaml-is-becoming-more-like-lisp
+  - title: "Syntax extensions without Camlp4: let's do it!"
+    description: ""
+    url: https://www.lexifi.com/ocaml/syntax-extensions-without-camlp4-lets-do-it/
+  - title: Reading Camlp4 – Ambassador to the Computers
+    description: ""
+    url: https://ambassadortothecomputers.blogspot.com/p/reading-camlp4.html
+  - title: ppx_import
+    description: Import is a syntax extension that allows to pull in types or signatures from other compiled interface files.
+    url: https://github.com/ocaml-ppx/ppx_import
+  - title: ppx_string_interpolate
+    description: A simple ppx filter to support string interpolation like `[%str "value of foo is $(foo)"]`.
+    url: https://github.com/sheijk/ppx_string_interpolate
+  - title: ppx_monad
+    description: Monad syntax extension for OCaml.
+    url: https://github.com/rizo/ppx_monad
+  - title: ppx_deriving_yojson
+    description: A Yojson codec generator for OCaml.
+    url: https://github.com/whitequark/ppx_deriving_yojson
+  - title: MetaOCaml
+    description: an OCaml dialect for multi-stage programming.
+    url: http://okmij.org/ftp/ML/MetaOCaml.html
+  - title: Fan
+    description: Fan is a compile-time metaprogramming system for OCaml, originally inspired from Camlp4. It's a combination of OCaml and Lispy Macros. It shares the same concrete syntax with OCaml.
+    url: http://bobzhang.github.io/fan/
+  - title: camlp5
+    description: Camlp5 is a preprocessor-pretty-printer of OCaml.
+    url: https://camlp5.github.io/
+  - title: camlp4
+    description: Camlp4 is part of the standard OCaml distribution and is different from Camlp5.
+    url: http://caml.inria.fr/pub/docs/manual-camlp4/manual002.html
+- title: Metrics
+  links:
+  - title: prometheus
+    description: OCaml client library for Prometheus monitoring.
+    url: https://github.com/mirage/prometheus
+- title: Mobile Applications
+  links:
+  - title: OCaml on iOS 7 Released
+    description: ""
+    url: http://psellos.com/2014/08/2014.08.ocamlxarm-402.html
+  - title: OCaml + Cordova = more secured, typed and hybrid mobile applications
+    description: ""
+    url: https://dannywillems.github.io/2016/07/14/ocaml-cordova-secured-typed-hybrid-mobile-applications.html
+  - title: Cordova plugins
+    description: List of bindings to Cordova plugins. Get access to native device components like accelerometer, SMS, geolocation, etc in OCaml.
+    url: https://github.com/dannywillems/ocaml-cordova-plugin-list
+- title: Networking
+  links:
+  - title: ocaml-cohttp
+    description: Very lightweight HTTP server using Lwt or Async.
+    url: https://github.com/mirage/ocaml-cohttp
+  - title: ocurl
+    description: OCaml bindings to libcurl.
+    url: https://github.com/ygrek/ocurl
+  - title: httpaf
+    description: A high performance, memory efficient, and scalable web server written in OCaml.
+    url: https://github.com/inhabitedtype/httpaf
+  - title: piaf
+    description: Client/server library for HTTP/1.X / HTTP/2 written entirely in OCaml.
+    url: https://github.com/anmonteiro/piaf
+  - title: ocaml-dns
+    description: A pure OCaml implementation of the DNS protocol.
+    url: https://github.com/mirage/ocaml-dns
+  - title: fluent-logger
+    description: Fluentd logger for OCaml.
+    url: https://github.com/fluent/fluent-logger-ocaml
+  - title: charrua-unix
+    description: charrua-unix is a Unix DHCP daemon based on [charrua-core](https://github.com/haesbaert/charrua-core).
+    url: https://github.com/haesbaert/charrua-unix
+- title: Online Courses
+  links:
+  - title: "OCaml MOOC: Introduction to Functional Programming in OCaml"
+    description: Videos available in [this playlist](https://www.youtube.com/playlist?list=PLTBEN441uEY36t5CCrJkdTSv588d3nWN5) of the [OCaml Software Foundation](https://ocaml-sf.org/) YouTube channel.
+    url: https://www.fun-mooc.fr/en/courses/introduction-functional-programming-ocaml/
+  - title: Cornell University – Data Structures and Functional Programming
+    description: .
+    url: http://www.cs.cornell.edu/Courses/cs3110/2014fa/course_info.php
+  - title: "Princeton University - Functional programming in OCaml"
+    description: .
+    url: http://www.cs.princeton.edu/~dpw/courses/cos326-12/
+  - title: University of Illinois
+    description: Course that uses OCaml to teach functional programming and programming language design
+    url: https://courses.engr.illinois.edu/cs421/fa2014/
+- title: Package Management
+  links:
+  - title: OPAM
+    description: A flexible Git-friendly package manager with multiple compiler support.
+    url: http://opam.ocamlpro.com/
+  - title: ocamlfind
+    description: Local OCaml library manager. Used by most of the OCaml ecosystem.
+    url: http://projects.camlcity.org/projects/findlib.html
+  - title: OCaml for Windows
+    description: opam repository and experimental build for Windows (deprecated since 2021).
+    url: https://fdopen.github.io/opam-repository-mingw
+  - title: Diskuv OCaml
+    description: Diskuv OCaml distribution for Windows.
+    url: "https://github.com/diskuv/dkml-installer-ocaml#readme"
+  - title: makorel
+    description: Release OPAM packages easily.
+    url: https://github.com/sagotch/makorel
+  - title: esy
+    description: package.json workflow for native development with Reason/OCaml.
+    url: https://github.com/esy/esy
+  - title: dune
+    description: A composable and opinionated build system for OCaml (former jbuilder)
+    url: https://github.com/ocaml/dune
+  - title: Oasis
+    description: A tool to integrate a configure, build and install system in your OCaml project. It helps to create standard entry points in your build system and allows external tools to analyse your project easily.
+    url: http://oasis.forge.ocamlcore.org/
+  - title: oasis2opam
+    description: Tool to convert OASIS metadata to OPAM package descriptions.
+    url: https://github.com/ocaml/oasis2opam
+  - title: obuild
+    description: Simple package build system for ocaml.
+    url: https://github.com/ocaml-obuild/obuild
+  - title: ocaml-makefile
+    description: Easy to use Makefile for small to medium-sized OCaml-projects.
+    url: https://github.com/mmottl/ocaml-makefile
+  - title: topkg
+    description: OPAM-aware packaging system using ocamlbuild.
+    url: https://github.com/dbuenzli/topkg
+  - title: Bazel
+    description: OCaml rules for [Bazel](https://bazel.build/), Google's multi-language and platform build tool.
+    url: https://github.com/jin/rules_ocaml
+- title: Parallelism
+  description: "(_Note: Sorted from the easier to use to the more flexible._)"
+  links:
+  - title: Parmap
+    description: Provides easy-to-use parallel map and fold functions.
+    url: http://rdicosmo.github.io/parmap/
+  - title: ForkWork
+    description: A simple library for forking child processes to perform work on multiple cores.
+    url: https://github.com/mlin/forkwork
+  - title: Functory
+    description: A distributed computing library which facilitates distributed execution of parallelizable computations in a seamless fashion.
+    url: http://functory.lri.fr/About.html
+  - title: Rpc.Parallel
+    description: A library for spawning processes on a cluster of machines, and passing typed messages between them.
+    url: https://github.com/janestreet/rpc_parallel
+  - title: Ocamlnet
+    description: An enhanced system platform library. Contains the `netmulticore` library to compute tasks on as many cores of the machine as needed.
+    url: http://projects.camlcity.org/projects/ocamlnet.html
+  - title: Nproc
+    description: Process pool implementation for OCaml.
+    url: https://github.com/MyLifeLabs/nproc
+  - title: Parany
+    description: Parallelize computation over independent items, even if there is an infinite number of them.
+    url: https://github.com/UnixJunkie/parany
+  - title: Sklml
+    description: Functional parallel skeleton compiler and programming system for OCaml programs.
+    url: http://sklml.inria.fr
+  - title: SPOC
+    description: Libraries and syntax extensions to offload intensive computations to parallel accelerators (multicore CPUs, GPUs and other accelerators compatible with GPGPU frameworks).
+    url: https://github.com/mathiasbourgoin/SPOC
+  - title: What is the state of OCaml's parallelization abilities?
+    description: ""
+    url: https://stackoverflow.com/questions/6588500/what-is-the-state-of-ocamls-parallelization-abilities
+  - title: Parallel programming in multicore OCaml
+    description: ""
+    url: https://github.com/ocaml-multicore/parallel-programming-in-multicore-ocaml
+  - title: Parallelism programming
+    description: from the officiel OCaml manual
+    url: https://v2.ocaml.org/releases/5.0/htmlman/parallelism.html
+  - title: Awesome multicore OCaml
+    description: . A compilation of resources
+    url: https://github.com/ocaml-multicore/awesome-multicore-ocaml
+- title: Printers helpers
+  links:
+  - title: Dum
+    description: ""
+    url: "https://github.com/mjambon/dum#readme"
+  - title: Inspect
+    description: ""
+    url: "https://github.com/krohrer/caml-inspect#readme"
+  - title: ppx_deriving
+    description: ’s `[@@deriving show]`.
+    url: "https://github.com/ocaml-ppx/ppx_deriving#usage"
+  - title: refl
+    description: ", a ppx_deriving-like."
+    url: "https://github.com/thierry-martinez/refl#basic-usage"
+  - title: lrt
+    description: ", another ppx_deriving-like."
+    url: "https://github.com/LexiFi/lrt#getting-started"
+  - title: tpf
+    description: ", again a ppx_deriving-like."
+    url: "https://github.com/pqwy/tpf#readme"
+  - title: typerep
+    description: ", probably a ppx_deriving-like with ppx_typerep_conv."
+    url: https://github.com/janestreet/typerep
+  - title: repr
+    description: ", which appears to have the user build the type representation manually from combinators in addition to also having the user pass it where needed."
+    url: "https://mirage.github.io/repr/repr/Repr/index.html#val-pp_json"
+  - title: data-encoding
+    description: ", also fully manual."
+    url: "https://gitlab.com/nomadic-labs/data-encoding/-/blob/master/src/tutorial.md#how-to-build-an-encoding"
+  - title: cmon
+    description: ", fully manual."
+    url: "https://github.com/let-def/cmon#documentation"
+  - title: dyn
+    description: in Dune. It appears to also be fully manual.
+    url: https://github.com/ocaml/dune/blob/4b95cd3d1b3a62e69a9a9db2bc4af2f9fd2e56d8/otherlibs/dyn/dyn.mli
+  - title: Genprint
+    description: ""
+    url: "https://github.com/progman1/genprintlib#readme"
+  - title: OCaml@p
+    description: ""
+    url: "https://github.com/tsubame-sp/ocaml_at_p#readme"
+- title: Project Starter Templates
+  links:
+  - title: drom
+    description: The drom tool is a wrapper over opam/dune in an attempt to provide a cargo-like user experience.
+    url: https://github.com/OCamlPro/drom/
+  - title: spin
+    description: Reason and Ocaml project generator
+    url: https://github.com/tmattio/spin
+  - title: modern-ocaml
+    description: Template for an ocaml project with modern tooling
+    url: https://github.com/Khady/modern-ocaml
+- title: Questions
+  links:
+  - title: OCaml polymorphism example other than template function?
+    description: ""
+    url: https://stackoverflow.com/questions/14440531/ocaml-polymorphism-example-other-than-template-function
+  - title: "OCaml - polymorphic print and type losing"
+    description: ""
+    url: https://stackoverflow.com/questions/7442449/ocaml-polymorphic-print-and-type-losing
+- title: Science and Technical Computing
+  links:
+  - title: biocaml
+    description: OCaml Bioinformatics Library <http://biocaml.org>.
+    url: https://github.com/biocaml/biocaml
+  - title: bistro
+    description: OCaml library for building bioinformatics pipelines.
+    url: https://github.com/pveber/bistro
+  - title: lacaml
+    description: OCaml bindings for BLAS/LAPACK (high-performance linear algebra Fortran libraries).
+    url: https://mmottl.github.io/lacaml/
+  - title: obandit
+    description: OCaml library for multi-armed bandits.
+    url: http://freux.fr/oss/obandit.html
+  - title: onumerical
+    description: Numerical library for OCaml.
+    url: https://github.com/cheshire/onumerical
+  - title: oml
+    description: OCaml library for general numerical work.
+    url: https://github.com/hammerlab/oml
+  - title: ocephes
+    description: Bindings to frequently used `C` special functions library.
+    url: https://github.com/rleonid/ocephes
+  - title: slap
+    description: A linear algebra library in OCaml with type-based static size checking for matrix operations.
+    url: https://github.com/akabe/slap
+  - title: tensorflow-ocaml
+    description: OCaml bindings for TensorFlow.
+    url: https://github.com/LaurentMazare/tensorflow-ocaml
+  - title: owl
+    description: "OCaml numerical library: dense and sparse matrix, linear algebra, regressions, maths and stats functions."
+    url: https://github.com/owlbarn/owl
+  - title: WHIZARD
+    description: A system designed for the efficient calculation of multi-particle scattering cross sections and simulated event samples.
+    url: https://whizard.hepforge.org/
+  subcategories:
+  - title: Regular Expressions
+    links:
+    - title: Re
+      description: a pure OCaml regular expressions library with combinators, supporting several formats (glob, posix, str, etc.).
+      url: https://github.com/ocaml/ocaml-re
+    - title: ocaml-pcre
+      description: bindings to the PCRE library (perl-compatible regular expressions)
+      url: https://github.com/mmottl/pcre-ocaml
+    - title: Humane-re
+      description: Humane-re attempts to provide an easy interface for 90% of your regex needs. Courtesy of ocaml-re.
+      url: https://github.com/rgrinberg/humane-re
+    - title: Tyre
+      description: Tyre is a set of combinators to build type-safe regular expressions, allowing automatic extraction and modification of matched groups.
+      url: https://github.com/Drup/tyre
+  - title: Security and Cryptography
+    links:
+    - title: ocaml-tls
+      description: TLS in pure OCaml.
+      url: https://github.com/mirleft/ocaml-tls
+    - title: Digestif
+      description: Hash algorithms (like SHA* or BLAKE2*) in OCaml and C.
+      url: https://github.com/mirage/digestif
+    - title: cryptokit
+      description: The Cryptokit library for OCaml provides a variety of cryptographic primitives that can be used to implement cryptographic protocols in security-sensitive applications.
+      url: https://github.com/xavierleroy/cryptokit
+    - title: nocoiner
+      description: A Commitment scheme library for Multi-party computations such as online auctions and gambling.
+      url: https://github.com/marcoonroad/nocoiner
+    - title: nocrypto
+      description: A small cryptographic library behind the ocaml-tls project. It is built to be straightforward to use, adhere to functional programming principles, and able to run in a Xen-based unikernel.
+      url: https://github.com/mirleft/ocaml-nocrypto
+  - title: Semantic Technology
+    links:
+    - title: OCaml-RDF
+      description: OCaml library to manipulate RDF graphs and execute Sparql queries.
+      url: https://framagit.org/zoggy/ocaml-rdf
+  - title: Serialization
+    links:
+    - title: atdgen
+      description: A serialization compiler for multiple languages (OCaml, Java, Python, Scala, Typescript) with a Binou or JSON format
+      url: https://github.com/ahrefs/atd
+    - title: bencode
+      description: Bencode (.torrent file format) reader/writer.
+      url: https://github.com/rgrinberg/bencode
+    - title: biniou
+      description: Extensible binary data format, like JSON but faster.
+      url: https://github.com/mjambon/biniou
+    - title: cbor
+      description: OCaml native [CBOR](https://cbor.io/) decoder/encoder.
+      url: https://github.com/ygrek/ocaml-cbor
+    - title: jsonm
+      description: Non-blocking streaming JSON codec for OCaml.
+      url: http://erratique.ch/software/jsonm
+    - title: xmlm
+      description: A streaming codec to decode and encode the XML data format.
+      url: http://erratique.ch/software/xmlm
+    - title: yojson
+      description: An optimized parsing and printing library for the JSON format.
+      url: https://github.com/ocaml-community/yojson
+    - title: sexplib
+      description: A S-expression parser and printer
+      url: https://github.com/janestreet/sexplib
+  - title: System Programming
+    links:
+    - title: Mirage OS
+      description: Mirage is a programming framework for constructing secure, high-performance network applications across a variety of cloud computing and mobile platforms.
+      url: https://github.com/mirage/mirage
+    - title: ocaml-fat
+      description: Read and write FAT-format filesystems from OCaml.
+      url: https://github.com/mirage/ocaml-fat
+    - title: ocaml-git
+      description: Pure OCaml low-level git bindings.
+      url: https://github.com/mirage/ocaml-git
+    - title: ocaml-vchan
+      description: Pure OCaml implementation of the "vchan" shared-memory communication protocol.
+      url: https://github.com/mirage/ocaml-vchan
+    - title: OMicroB
+      description: A virtual machine designed to run OCaml bytecode on AVR (Arduino for instance) micro-controlers.
+      url: https://github.com/stevenvar/omicrob
+    - title: OCaPIC
+      description: An OCaml virtual machine for PIC18 micro-controlers.
+      url: http://www.algo-prog.info/ocapic/web/index.php?id=OCAPIC:OCAPIC
+    - title: ocaml-esp32
+      description: A compiler for ESP32 SoC.
+      url: https://github.com/sadiqj/ocaml-esp32
+  - title: Testing
+    links:
+    - title: Alcotest
+      description: A lightweight and colourful test framework.
+      url: https://github.com/mirage/alcotest
+    - title: OUnit
+      description: OUnit is a unit test framework for OCaml. It allows one to easily create unit-tests for OCaml code. It is based on HUnit, a unit testing framework for Haskell.
+      url: http://ounit.forge.ocamlcore.org/
+    - title: QCheck
+      description: QCheck is a property testing library inspired from Haskell's QuickCheck
+      url: https://github.com/c-cube/qcheck
+    - title: iTeML
+      description: (formerly known as [qtest](http://batteries.vhugot.com/qtest/)) — supports inline pragma's to generate tests.
+      url: https://github.com/vincent-hugot/iTeML
+    - title: Kaputt
+      description: comprehensive testing framework.
+      url: http://kaputt.x9c.fr/
+    - title: Pa_test
+      description: General inline testing macro's.
+      url: https://ocaml.janestreet.com/ocaml-core/111.28.00/doc/pa_test
+    - title: TestSimple
+      description: A lightweight unit testing framework compatible with the [Test Anything Protocol](https://testanything.org/).
+      url: https://github.com/hcarty/ocaml-testsimple
+    - title: expect-test
+      description: A framework for writing tests in OCaml, similar to [Cram](https://bitheap.org/cram/), developed by [JaneStreet](https://blog.janestreet.com/testing-with-expectations/).
+      url: https://github.com/janestreet/ppx_expect
+  - title: Utilities
+    links:
+    - title: ocaml-cuid
+      description: Collision-resistant IDs for server scalability & database performance.
+      url: https://github.com/marcoonroad/ocaml-cuid
+    - title: Validate
+      description: PPX deriver designed to streamline the process of validating records.
+      url: https://github.com/Axot017/validate
+    - title: Uuidm
+      description: Uuidm is an OCaml module implementing 128-bit universally unique identifiers version 3, 5 (name based with MD5, SHA-1 hashing) and 4 (random based) according to RFC 4122.
+      url: https://erratique.ch/software/uuidm
+    - title: sqids-ocaml
+      description: Official OCaml port of Sqids. Generate short unique IDs from numbers.
+      url: https://github.com/sqids/sqids-ocaml
+  - title: Web Development
+    links:
+    - title: Opium
+      description: Sinatra like web toolkit for OCaml.
+      url: https://github.com/rgrinberg/opium
+    - title: Ocsigen Eliom
+      description: "Eliom is a full-featured multi-tier framework, for developing multi-platform Web and mobile apps as 100% OCaml distributed applications. It can also be used for more traditional Web or mobile apps: Web sites, single page applications, REST API, etc."
+      url: http://ocsigen.org/eliom/
+    - title: Dream
+      description: Tidy Web framework for OCaml and ReasonML
+      url: https://camlworks.github.io/dream/
+    - title: webmachine
+      description: A REST toolkit for OCaml. OCaml webmachine is a layer on top of cohttp that implements a state-machine-based HTTP request processor. It's particularly well-suited for writing RESTful APIs. As the name suggests, this is an OCaml port of the webmachine project.
+      url: https://github.com/inhabitedtype/ocaml-webmachine
+    - title: incr_dom
+      description: A library for building dynamic webapps, using Js_of_ocaml
+      url: https://github.com/janestreet/incr_dom
+    - title: fmlib_browser
+      description: a library which helps to write web applications which run in the browser in a pure functional style.
+      url: https://hbr.github.io/fmlib/odoc/fmlib_browser/doc_overview.html
+    - title: ocaml-vdom
+      description: Elm architecture and (V)DOM for OCaml
+      url: https://github.com/LexiFi/ocaml-vdom
+    - title: COW
+      description: Caml on the Web (COW) is a set of parsers and syntax extensions to let you manipulate HTML, CSS, XML, JSON and Markdown directly from OCaml code.
+      url: https://github.com/mirage/ocaml-cow
+    - title: Ocamlnet
+      description: has many relevant web libraries — [Nethtml](http://projects.camlcity.org/projects/dl/ocamlnet-4.0.4/doc/html-main/Nethtml.html) html parser, [Netasn1](http://projects.camlcity.org/projects/dl/ocamlnet-4.0.4/doc/html-main/Netasn1.html) for ASN.1 parsing, [Netencoding](http://projects.camlcity.org/projects/dl/ocamlnet-4.0.4/doc/html-main/Netencoding.html) for Base64, Quoted Printable, URL encoding and HTML escaping, [Netmime](http://projects.camlcity.org/projects/dl/ocamlnet-4.0.4/doc/html-main/Netmime.html) for MIME processing, etc. See the [list of modules](http://projects.camlcity.org/projects/dl/ocamlnet-4.0.4/doc/html-main/index.html) in Ocamlnet's manual.
+      url: http://projects.camlcity.org/projects/ocamlnet.html
+    - title: tyxml
+      description: Library to build valid (according to the W3C spec) Html and Svg trees.
+      url: http://ocsigen.org/tyxml
+    - title: js_of_ocaml
+      description: Js_of_ocaml is a compiler of OCaml bytecode to Javascript. It makes it possible to run Ocaml programs in a Web browser.
+      url: http://ocsigen.org/js_of_ocaml
+    - title: commonjs_of_ocaml
+      description: Easily import and export CommonJS modules from a js_of_ocaml project.
+      url: https://github.com/AngryLawyer/commonjs_of_ocaml
+    - title: ReScript
+      description: ReScript is a robustly typed language that compiles to efficient and human-readable JavaScript.
+      url: https://rescript-lang.org/
+    - title: ocaml-uri
+      description: RFC3986 URI parsing library.
+      url: https://github.com/mirage/ocaml-uri
+    - title: Goji
+      description: An OCaml bindings generator for JavaScript libraries.
+      url: https://github.com/klakplok/goji
+    - title: Syndic
+      description: RSS and Atom feed parsing
+      url: https://github.com/Cumulus/Syndic
+    - title: ocaml-mustache
+      description: mustache.js logic-less templates in OCaml.
+      url: https://github.com/rgrinberg/ocaml-mustache
+    - title: atdjs
+      description: atd code generator (serialization) for OCaml/js_of_ocaml.
+      url: https://github.com/barko/atdjs
+    - title: jingoo
+      description: OCaml template engine almost compatible with jinja2.
+      url: https://github.com/tategakibunko/jingoo
+    - title: dispatch
+      description: "Path-based dispatching for client- and server-side applications."
+      url: https://github.com/inhabitedtype/ocaml-dispatch
+    - title: Lambda Soup
+      description: Functional HTML scraping and manipulation with CSS selectors, à la Python's Beautiful Soup.
+      url: https://github.com/aantron/lambda-soup
+    - title: Markup.ml
+      description: Error-recovering streaming HTML5 and XML parsers, serializers.
+      url: https://github.com/aantron/markup.ml
+    - title: gen_js_api
+      description: gen_js_api aims at simplifying the creation of OCaml bindings for Javascript libraries.
+      url: https://github.com/LexiFi/gen_js_api
+    - title: routes
+      description: Typed routes for OCaml/ReasonML web applications.
+      url: https://github.com/anuragsoni/routes
+    - title: Cumulus
+      description: Hacker news like website with the OCaml framework Ocsigen
+      url: https://github.com/Cumulus/Cumulus

@@ -1,0 +1,510 @@
+- title: Websites
+  subcategories:
+  - title: Official websites
+    links:
+    - title: WebGPU.org
+      description: Resource hub for browser support, learning materials, and developer tools.
+      url: https://webgpu.org/
+    - title: GPUWeb
+      description: Official GitHub repository.
+      url: https://github.com/gpuweb/gpuweb
+    - title: Official WebGPU Explainer
+      description: ""
+      url: https://gpuweb.github.io/gpuweb/explainer/
+  - title: WebGPU Specifications
+    links:
+    - title: History
+      description: ""
+      url: https://www.w3.org/standards/history/webgpu/
+    - title: Editor's Draft
+      description: ""
+      url: https://gpuweb.github.io/gpuweb/
+  - title: WGSL (WebGPU Shading Language) Specifications
+    links:
+    - title: Published specification
+      description: ""
+      url: https://www.w3.org/TR/WGSL/
+    - title: Editor's Draft
+      description: ""
+      url: https://gpuweb.github.io/gpuweb/wgsl/
+  - title: API documentations
+    links:
+    - title: API quick reference and documentation
+      description: WebGPU.rocks.
+      url: https://webgpu.rocks/
+    - title: MDN
+      description: WebGPU API reference.
+      url: https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API
+  - title: Misc
+    links:
+    - title: Google Developers Site
+      description: ""
+      url: https://developer.chrome.com/docs/web-platform/webgpu
+    - title: "r/WebGPU - Reddit"
+      description: WebGPU Subreddit.
+      url: https://www.reddit.com/r/webgpu/
+    - title: compute.toys
+      description: Compute shader playground (like shadertoy).
+      url: https://compute.toys/
+    - title: Shadeup
+      description: Language/website that makes experimenting with WebGPU easier.
+      url: https://shadeup.dev/
+    - title: Tour of WGSL
+      description: A quick introduction to the WebGPU Shading Language.
+      url: https://google.github.io/tour-of-wgsl/
+    - title: WebGPU Experts Blog
+      description: News and articles about WebGPU.
+      url: https://www.webgpuexperts.com/blog
+- title: Browser support
+  description: Availability depends on the browser version, operating system, GPU, and driver.
+  links:
+  - title: WebGPU Report
+    description: Inspect the WebGPU features and limits available on your device.
+    url: https://webgpureport.org/
+  - title: Implementation status
+    description: Platform support and rollout details maintained by GPUWeb.
+    url: https://github.com/gpuweb/gpuweb/wiki/Implementation-Status
+  - title: WebGPU browser support overview
+    description: Browser compatibility tables.
+    url: https://caniuse.com/webgpu
+  subcategories:
+  - title: Chromium
+    links:
+    - title: Chrome
+      description: Enabled on supported Windows, macOS, ChromeOS, Android, and Linux configurations; consult the implementation status for hardware and operating system requirements.
+      url: https://www.google.com/chrome/
+    - title: Edge
+      description: Chromium-based browser with WebGPU support on supported devices and operating systems.
+      url: https://www.microsoft.com/edge/
+  - title: Firefox
+    links:
+    - title: Firefox
+      description: Enabled on Windows and Apple Silicon Macs; other platforms have different rollout schedules.
+      url: https://www.firefox.com/
+    - title: Firefox Nightly
+      description: Preview implementation for testing upcoming support, including Linux and other Mac configurations.
+      url: https://nightly.mozilla.org/
+  - title: Safari
+    links:
+    - title: Safari 26 release notes
+      description: WebGPU ships enabled on macOS Tahoe 26, iOS 26, iPadOS 26, and visionOS 26.
+      url: https://developer.apple.com/documentation/safari-release-notes/safari-26-release-notes
+    - title: Safari Technology Preview
+      description: Preview browser for testing upcoming implementation changes.
+      url: https://developer.apple.com/safari/resources/
+- title: Articles
+  links:
+  - title: "Figma rendering: Powered by WebGPU"
+    description: Production renderer migration case study covering shaders, batching, and fallbacks (2025).
+    url: https://www.figma.com/blog/figma-rendering-powered-by-webgpu/
+  - title: Compatibility mode and transient attachments
+    description: Chrome 146 implementation update covering broader hardware support and attachment optimizations (2026).
+    url: https://developer.chrome.com/blog/new-in-webgpu-146
+  - title: Immediates in Chrome 149–150
+    description: Browser implementation update on passing small amounts of frequently changed shader data (2026).
+    url: https://developer.chrome.com/blog/new-in-webgpu-149-150
+  - title: WebGPU
+    description: Wikipedia article.
+    url: https://en.wikipedia.org/wiki/WebGPU
+  - title: Graphics on the web and beyond with WebGPU
+    description: By [Damien Seguin](https://dmnsgn.medium.com/).
+    url: https://dmnsgn.medium.com/13c4ba049039
+  - title: From WebGL to WebGPU in Construct
+    description: By Ashley Gullen.
+    url: https://www.construct.net/en/blogs/ashleys-blog-2/webgl-webgpu-construct-1519
+  - title: WebGPU texture best practices
+    description: By Brandon Jones.
+    url: https://toji.dev/webgpu-best-practices/img-textures
+  - title: WebGPU Buffer upload best practices
+    description: By Brandon Jones.
+    url: https://toji.dev/webgpu-best-practices/buffer-uploads
+  - title: "Efficiently rendering glTF models - A WebGPU Case Study"
+    description: By [Brandon Jones](https://github.com/toji).
+    url: https://toji.dev/webgpu-gltf-case-study/
+  - title: "WebGPU - All of the cores, none of the canvas"
+    description: Compute concepts and browser support as of 2022, by [Surma](https://github.com/surma).
+    url: https://surma.dev/things/webgpu/index.html
+  - title: WebGPU Fundamentals
+    description: A set of articles to help learn WebGPU.
+    url: https://webgpufundamentals.org/
+  - title: "PBR in WebGPU: implementation details"
+    description: By [Tomasz Czajecki](https://github.com/tchayen).
+    url: https://tchayen.com/pbr-in-webgpu-implementation-details
+  - title: From WebGL to WebGPU
+    description: By Google.
+    url: https://developer.chrome.com/docs/web-platform/webgpu/from-webgl-to-webgpu
+  - title: WebGPU for Dummies
+    description: By Amir Sojoodi.
+    url: https://people.distributive.network/amir/WebGPU-For-Dummies.html
+  - title: WebGPU Timestamps
+    description: By Amir Sojoodi.
+    url: https://amirsojoodi.github.io/posts/WebGPU-Timestamp/
+  - title: WebAssembly and WebGPU
+    description: Browser machine-learning performance enhancements, by Google.
+    url: https://developer.chrome.com/blog/io24-webassembly-webgpu-2
+- title: Tutorials
+  links:
+  - title: Your first WebGPU app
+    description: Google codelab introducing rendering and compute with a Game of Life simulation.
+    url: https://codelabs.developers.google.com/your-first-webgpu-app
+  - title: Get started with GPU Compute on the Web
+    description: Tutorial on how to use WebGPU for non-graphical applications, by [François Beaufort](https://github.com/beaufortfrancois).
+    url: https://developer.chrome.com/docs/capabilities/web-apis/gpu-compute
+  - title: "From 0 to glTF with WebGPU: Series"
+    description: "[(repository)](https://github.com/Twinklebear/webgpu-0-to-gltf?tab=readme-ov-file) - A tutorial to create a glTF model viewer, by [Will Usher](https://github.com/Twinklebear)."
+    url: https://www.willusher.io/graphics/2023/04/10/0-to-gltf-triangle/
+  - title: Learn wgpu
+    description: Tutorial and examples on wgpu, a Rust implementation of WebGPU, by [@sotrh](https://github.com/sotrh)
+    url: https://sotrh.github.io/learn-wgpu/
+  - title: LearningWebGPU 教程 (Chinese)
+    description: Tutorials using WGSL; the older GLSL-to-SPIR-V branch is deprecated.
+    url: https://github.com/hjlld/LearningWebGPU
+  - title: Build a compute rasterizer in WebGPU
+    description: How to build a complete rasterizer using compute shaders, by [Omar Shehata](https://github.com/OmarShehata).
+    url: https://github.com/OmarShehata/webgpu-compute-rasterizer/blob/main/how-to-build-a-compute-rasterizer.md
+  - title: Learn WebGPU for native C++ development
+    description: A tutorial on WebGPU for Desktop applications using wgpu or Dawn, by [@eliemichel](https://github.com/eliemichel).
+    url: https://eliemichel.github.io/LearnWebGPU
+  - title: Learn vgpu
+    description: Interactive introduction to the vgpu API with live WGSL editing.
+    url: https://endash.us/apps/learn-vgpu
+- title: Books
+  links:
+  - title: Practical WebGPU Graphics
+    description: by [Jack Xu](https://github.com/jack1232)
+    url: https://books.google.com/books?id=tPQyEAAAQBAJ&printsec=frontcover
+- title: Libraries
+  links:
+  - title: luma.gl
+    description: Graphics and compute toolkit with WebGPU and WebGL backends.
+    url: https://luma.gl/
+  - title: webgpu-utils
+    description: Helpers for buffer layouts, textures, mipmaps, and bind groups.
+    url: https://github.com/greggman/webgpu-utils
+  - title: Emdawnwebgpu
+    description: Dawn-maintained WebGPU bindings for Emscripten applications.
+    url: https://github.com/google/dawn/blob/main/src/emdawnwebgpu/pkg/README.md
+  - title: wgpu-native
+    description: Native C interface to the Rust wgpu implementation.
+    url: https://github.com/gfx-rs/wgpu-native
+  - title: Vello
+    description: Experimental Rust 2D vector renderer using wgpu and GPU compute.
+    url: https://github.com/linebender/vello
+  - title: Babylon.js
+    description: Open game and rendering engine.
+    url: https://doc.babylonjs.com/setup/support/webGPU
+  - title: Three.js
+    description: 3D library with WebGPURenderer and Three.js Shading Language (TSL) for shader authoring.
+    url: https://threejs.org/
+  - title: PlayCanvas
+    description: Web-based game engine with WebGPU support.
+    url: https://playcanvas.com/
+  - title: PixiJS
+    description: 2D rendering engine with a WebGPU renderer.
+    url: https://pixijs.com/
+  - title: Dawn
+    description: Google implementation that powers WebGPU in Chromium, can be used as a standalone package.
+    url: https://dawn.googlesource.com/dawn
+  - title: wgpu
+    description: Cross-platform Rust graphics API based on WebGPU, used by Firefox and native applications.
+    url: https://github.com/gfx-rs/wgpu
+  - title: webgpu-headers
+    description: C/C++ headers.
+    url: https://github.com/webgpu-native/webgpu-headers
+  - title: sokol
+    description: Simple STB-style cross-platform libraries for C and C++.
+    url: https://github.com/floooh/sokol/
+  - title: RedGPU
+    description: JavaScript WebGPU library, by [@redcamel](https://github.com/redcamel).
+    url: https://github.com/redcamel/RedGPU
+  - title: WebGPU .NET
+    description: Browser-focused .NET bindings for the Emscripten WebGPU API.
+    url: https://github.com/EvergineTeam/WebGPU.NET
+  - title: Deno
+    description: JavaScript and TypeScript runtime with WebGPU support through the `--unstable-webgpu` flag.
+    url: https://docs.deno.com/runtime/desktop/webgpu/
+  - title: RedCube
+    description: glTF viewer based on a WebGPU backend.
+    url: https://github.com/Reon90/redcube
+  - title: hwoa-rang-gpu
+    description: Micro WebGPU rendering & compute library.
+    url: https://github.com/gnikoloff/hwoa-rang-gpu
+  - title: wgsl_reflect
+    description: A WebGPU Shading Language parser and reflection library for JavaScript.
+    url: https://github.com/brendan-duncan/wgsl_reflect
+  - title: WebGPU-C++
+    description: A single-file zero-overhead C++ idiomatic wrapper, by @eliemichel.
+    url: https://github.com/eliemichel/WebGPU-Cpp
+  - title: Use.GPU
+    description: Reactive/declarative WebGPU runtime.
+    url: https://usegpu.live
+  - title: GEngine
+    description: A basic rendering engine based on WebGPU, by junwei.gu.
+    url: https://github.com/GEngine-js/GEngine
+  - title: Thimbleberry
+    description: Reusable WebGPU shaders and support functions.
+    url: https://github.com/mighdoll/thimbleberry
+  - title: WebRTX
+    description: Experimental ray-tracing layer implemented with WebGPU compute shaders.
+    url: https://github.com/codedhead/webrtx
+  - title: React Native WebGPU
+    description: React Native implementation of WebGPU using Dawn.
+    url: https://github.com/wcandillon/react-native-webgpu
+  - title: TypeGPU
+    description: Type-safe toolkit for GPU resources and shaders authored in TypeScript.
+    url: https://docs.swmansion.com/TypeGPU/
+  - title: WESL
+    description: Community WGSL extensions for `import`, `@if`, and more.
+    url: https://github.com/webgpu-tools/wesl-spec
+  - title: WebGpGpu.ts
+    description: A WebGPU framework to access compute shaders, browser or server-side, without the steep learning curve.
+    url: https://github.com/eddow/webgpgpu
+  - title: spark.js
+    description: A real-time GPU texture compression library for WebGPU.
+    url: https://ludicon.com/sparkjs/
+  - title: zephyr3d
+    description: A TypeScript-based 3D rendering engine with WebGPU/WebGL support.
+    url: https://zephyr3d.org/
+  - title: ChartGPU
+    description: Interactive charting library using WebGPU for rendering.
+    url: https://github.com/chartgpu/chartgpu
+  - title: vgpu
+    description: TypeScript WebGPU library with typed WGSL imports and a shared API for browsers, Node.js, and tests.
+    url: https://vgpu.sh/
+  - title: RunMat
+    description: GPU-accelerated numerical computing runtime for MATLAB-syntax programs, with browser execution through WebAssembly and WebGPU.
+    url: https://github.com/runmat-org/runmat
+  - title: Vienna WebGPU Engine
+    description: Educational C++ game engine built on WebGPU, with rendering tutorials and native and browser backends.
+    url: https://github.com/hlavacs/Vienna-WebGPU-Engine
+  - title: Points
+    description: Generative art library built with WebGPU.
+    url: https://github.com/Absulit/points
+  - title: fisheye.js
+    description: WebGPU compute library for fisheye image and video correction using WebCodecs.
+    url: https://github.com/GyeongHoKim/fisheye.js
+- title: AI libraries
+  links:
+  - title: WebLLM
+    description: Browser language-model inference engine accelerated with WebGPU.
+    url: https://webllm.mlc.ai/
+  - title: ONNX Runtime Web
+    description: Browser inference runtime with a WebGPU execution provider for ONNX models.
+    url: https://onnxruntime.ai/docs/tutorials/web/ep-webgpu.html
+  - title: Transformers.js
+    description: JavaScript machine-learning library with WebGPU acceleration through ONNX Runtime.
+    url: https://huggingface.co/docs/transformers.js/en/guides/webgpu
+- title: Debuggers and Profilers
+  links:
+  - title: WebGPU Dev Extension
+    description: Browser extension for validation diagnostics, memory tracking, and redundant-state detection.
+    url: https://github.com/greggman/webgpu-dev-extension
+  - title: WebGPUReconstruct
+    description: Capture browser commands and replay them through native implementations for graphics debugging and profiling.
+    url: https://github.com/Chainsawkitten/WebGPUReconstruct
+  - title: webgpu-inspector
+    description: Inspection debugger for WebGPU.
+    url: https://github.com/brendan-duncan/webgpu_inspector
+  - title: wgpu-profiler
+    description: GPU timing and profiling utilities for Rust applications using wgpu.
+    url: https://github.com/Wumpf/wgpu-profiler
+- title: Gists
+  links:
+  - title: 2D
+    description: "and [3D SDF Primitives](https://gist.github.com/munrocket/f247155fc22ecb8edf974d905c677de1) - Signed distance field primitives in WGSL, by [@munrocket](https://github.com/munrocket)."
+    url: https://gist.github.com/munrocket/30e645d584b5300ee69295e54674b3e4
+- title: Demos
+  description: Demo compatibility depends on browser support and the features required by each application.
+  links:
+  - title: WebGPU Samples
+    description: "A set of samples and demos demonstrating the use of the WebGPU API - [Repository](https://github.com/webgpu/webgpu-samples)"
+    url: https://webgpu.github.io/webgpu-samples/
+  - title: Darkly.art
+    description: "Open-source photo editor with an advanced WebGPU compositor written in Rust + WebAssembly - [Repository](https://github.com/darkly-art/darkly)"
+    url: https://demo.darkly.art
+  - title: WebGPU first-person exploration of the Sponza Palace
+    description: "Scene render comparison between WebGL, WebGL 2.0 and WebGPU, by Brandon Jones - [Repository](https://github.com/toji/webgpu-test)"
+    url: https://toji.github.io/webgpu-test/
+  - title: WebGPU Clustered Shading
+    description: "By Brandon Jones - [Repository](https://github.com/toji/webgpu-clustered-shading)"
+    url: https://toji.github.io/webgpu-clustered-shading/
+  - title: WebGPU Metaballs
+    description: "By Brandon Jones - [Repository](https://github.com/toji/webgpu-metaballs)"
+    url: https://toji.github.io/webgpu-metaballs/
+  - title: Online WGSL Editor
+    description: "By [Takahiro](https://github.com/takahirox) - [Repository](https://github.com/takahirox/online-wgsl-editor)"
+    url: https://takahirox.github.io/online-wgsl-editor/
+  - title: Three.js WebGPU examples
+    description: "A collection of examples from three.js using the WebGPU renderer - [Repository](https://github.com/mrdoob/three.js/tree/dev/examples#:~:text=webgpu_compute.html)"
+    url: https://threejs.org/examples/?q=webgpu
+  - title: Spookyball
+    description: "A Halloween-themed, open source Breakout clone, by Brandon Jones - [Repository](https://github.com/toji/spookyball)"
+    url: https://spookyball.com
+  - title: Babylon.js Playground
+    description: "By [Babylon.js](https://www.babylonjs.com/) (Note: Select `WebGPU` in the top right corner)."
+    url: https://playground.babylonjs.com/
+  - title: PlayCanvas WebGPU Demos
+    description: "By [PlayCanvas](https://playcanvas.com/) (Note: Select `WebGPU` in the top right corner)."
+    url: https://playcanvas.vercel.app/
+  - title: WebGPU Particles
+    description: "Calculate and render particles, by [Daniel Toplak](https://github.com/hsimpson) - [Repository](https://github.com/hsimpson/webgpu-particles)"
+    url: https://hsimpson.github.io/webgpu-particles/
+  - title: WebGPU Examples
+    description: "A few examples of rendering algorithms implemented in WebGPU, by [Tarek Sherif](https://github.com/tsherif) - [Repository](https://github.com/tsherif/webgpu-examples)"
+    url: https://tsherif.github.io/webgpu-examples/
+  - title: wgpu examples
+    description: "Official list of examples from the [wgpu](https://wgpu.rs) library - [Repository](https://github.com/gfx-rs/wgpu/tree/trunk/examples)"
+    url: https://wgpu.rs/examples/
+  - title: Forest WebGPU
+    description: A scene built with Babylon.js.
+    url: https://www.babylonjs.com/Demos/WebGPU/forestWebGPU.html
+  - title: WebGPU-Playground
+    description: "A playground to experiment with WebGPU, by [@06wj](https://github.com/06wj) - [Repository](https://github.com/06wj/WebGPU-Playground)"
+    url: https://06wj.github.io/WebGPU-Playground/
+  - title: WebGPU 2D Fluid Simulation
+    description: "An implementation of \"Real-Time Fluid Dynamics for Games\" paper, by [kishimisu](https://github.com/kishimisu) - [Repository](https://github.com/kishimisu/WebGPU-Fluid-Simulation)"
+    url: https://kishimisu.github.io/WebGPU-Fluid-Simulation/
+  - title: WebGPU-Lab
+    description: "Demos and experiments, focused on compute shaders, by [Sebastian Macke](https://github.com/s-macke) - [Repository](https://github.com/s-macke/WebGPU-Lab)"
+    url: https://s-macke.github.io/WebGPU-Lab/
+  - title: WebGPU Live Demo Editor
+    description: "A collection of WebGPU examples by [Hepp Maccoy](https://github.com/hepp) - [Repository](https://github.com/hepp/webgpu-examples)"
+    url: https://www.wgsl.dev/editor
+  - title: Thimbleberry Image Transform Demo
+    description: "An Image processing app built using Thimbleberry, by [mighdoll](https://vis.social/@mighdoll) - [Repository](https://github.com/mighdoll/thimbleberry/tree/main/image-demo)"
+    url: https://thimbleberry.dev
+  - title: Shadowray Playground
+    description: Demo of an experimental ray-tracing layer implemented with WebGPU compute shaders.
+    url: https://www.shadowray.gl/
+  - title: Web Stable Diffusion
+    description: Early browser image-generation demo using WebGPU, with [source code](https://github.com/mlc-ai/web-stable-diffusion).
+    url: https://websd.mlc.ai/
+  - title: Shader Graph WGSL
+    description: "A node based shader editor, by [deepkolos](https://github.com/deepkolos) - [Repository](https://github.com/deepkolos/shader-graph-wgsl)"
+    url: https://deepkolos.github.io/shader-graph-wgsl/
+  - title: WebGPU Memory Model Testing
+    description: "Memory models testing suite, by [Reese Levine](https://github.com/reeselevine) et al., UC Santa Cruz - [Repository](https://github.com/reeselevine/webgpu-litmus)"
+    url: https://gpuharbor.ucsc.edu/webgpu-mem-testing/
+  - title: Marching Cubes WebGPU
+    description: "Marching cubes implementation, by [Conor O'Malley](https://github.com/conorpo) - [Repository](https://github.com/conorpo/marching-cubes-webgpu)"
+    url: https://conorpo.github.io/marching-cubes-webgpu/
+  - title: WebGPU Path Tracing
+    description: "A path tracer powered by WebGPU compute shaders, by [Fermin Lozano](https://github.com/ferminLR) - [Repository](https://github.com/ferminLR/webgpu-path-tracing)"
+    url: https://iamferm.in/webgpu-path-tracing/
+  - title: WebGPU real-time ray tracer
+    description: A real-time ray tracer implementing the ReSTIR algorithm.
+    url: https://github.com/C-none/Web-RTRT/
+  - title: Real-Time GPU Texture Compression Demo
+    description: Showcases the advantages of real-time texture compression. Compares models using KTX2 textures against AVIF + Spark.
+    url: https://ludicon.com/sparkjs/gltf-demo/
+  - title: vgpu Shader on Live HTML
+    description: Shader demo applying WebGPU effects to HTML content; requires the experimental canvas-draw-element browser flag.
+    url: https://html-in-canvas.dev/demos/vgpu-shader/
+  - title: RunMat Browser Sandbox
+    description: Browser playground for MATLAB-syntax numerical programs accelerated with WebGPU.
+    url: https://runmat.com/sandbox
+  - title: DoG Studio
+    description: WebGPU image and video processing demo for configurable Difference-of-Gaussians line art and screentone effects, with [source code](https://github.com/dpfens/dogpack).
+    url: https://dougfenstermacher.com/dogpack/
+  - title: Points examples
+    description: Generative art demos covering particles, render passes, and other WebGPU techniques.
+    url: https://absulit.github.io/points/examples/index.html
+- title: Videos
+  links:
+  - title: WebGL to WebGPU (playlist)
+    description: By [SketchpunkLabs](https://www.youtube.com/c/SketchpunkLabs)
+    url: https://www.youtube.com/playlist?list=PLMinhigDWz6f5Nm_GYGREYnaf9mzoNdjX
+  - title: WebGPU (playlist)
+    description: By [Genka](https://www.youtube.com/channel/UCBTwKzJg-BR56tKWO5CT7XA)
+    url: https://www.youtube.com/playlist?list=PLnTPVrg9-a1Ou2KXUniDr1HC7qgL2JD2x
+  - title: WebGPU Graphics Programming Step-by-Step (playlist)
+    description: By [Practical Programming with Dr. Xu](https://www.youtube.com/channel/UCg14XfqXim0vpgabU3T7tRg)
+    url: https://www.youtube.com/playlist?list=PL_UrKDEhALdKh0118flOjuAnVIGKFUJXN
+  - title: "Introducing WebGPU: Unlocking modern GPU access for JavaScript"
+    description: By Google.
+    url: https://www.youtube.com/watch?v=m6T-Mq1BPXg
+  - title: A proper look at WebGPU for native games
+    description: By [Madrigal](https://www.madrigalgames.com/)
+    url: https://www.youtube.com/watch?v=DdMl4E7xQEY
+- title: Community
+  links:
+  - title: GPU for the web community group
+    description: W3C Community.
+    url: https://www.w3.org/community/gpu/
+  - title: Public GPU
+    description: W3C Mailing list.
+    url: https://lists.w3.org/Archives/Public/public-gpu/
+  - title: Matrix WebGPU
+    description: General community chat.
+    url: "https://matrix.to/#/#WebGPU:matrix.org"
+- title: Bug reporting
+  links:
+  - title: Webkit
+    description: ""
+    url: https://bugs.webkit.org/buglist.cgi?bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&component=WebGPU
+  - title: Firefox
+    description: ""
+    url: https://bugzilla.mozilla.org/buglist.cgi?product=Core&component=Graphics%3A%20WebGPU
+  - title: Chromium
+    description: ""
+    url: https://issues.chromium.org/savedsearches/6760928
+- title: Historical resources
+  description: These resources document earlier implementations, obsolete API versions, or experimental forks. Code and setup instructions may require substantial changes for current WebGPU.
+  links:
+  - title: A Taste of WebGPU in Firefox
+    description: Mozilla.org article by Dzmitry Malyshau.
+    url: https://hacks.mozilla.org/2020/04/experimental-webgpu-in-firefox/
+  - title: Point of WebGPU native
+    description: By Dzmitry Malyshau.
+    url: https://kvark.github.io/web/gpu/native/2020/05/03/point-of-webgpu-native
+  - title: Implementing WebGPU in Gecko
+    description: By [Dzmitry Malyshau](https://github.com/kvark).
+    url: https://kvark.github.io/web/gpu/gecko/2019/12/10/gecko-webgpu
+  - title: A brief history of graphics on the web and WebGPU
+    description: By Ashley Gullen.
+    url: https://www.construct.net/en/blogs/ashleys-blog-2/brief-history-graphics-web-1517
+  - title: wgpu-rs on the web
+    description: Rust Graphics Mages.
+    url: https://gfx-rs.github.io/2020/04/21/wgpu-web
+  - title: Compiling Machine Learning to WebAssembly and WebGPU with Apache TVM
+    description: By [Tianqi Chen](https://github.com/tqchen) & [Jared Roesch](https://github.com/jroesch).
+    url: https://tvm.apache.org/2020/05/14/compiling-machine-learning-to-webassembly-and-webgpu
+  - title: Next-generation 3D Graphics on the web
+    description: Webkit.org article by [Dean Jackson](https://twitter.com/grorgwork).
+    url: https://webkit.org/blog/7380/next-generation-3d-graphics-on-the-web/
+  - title: Raw WebGPU
+    description: An overview on how to write a WebGPU application, by [Alain Galvan](https://github.com/alaingalvan).
+    url: https://alain.xyz/blog/raw-webgpu
+  - title: Basic WebGPU Rendering
+    description: Summary of the steps to render a scene, by [@ndesmic](https://github.com/ndesmic).
+    url: https://dev.to/ndesmic/basic-webgpu-rendering-2kob
+  - title: WebGPU for Metal Developers Part 1
+    description: "and [Part 2](https://metalbyexample.com/webgpu-part-two/) - Introduction to WebGPU from Apple's GPU API, Metal, by [Warren Moore](https://twitter.com/warrenm)."
+    url: https://metalbyexample.com/webgpu-part-one/
+  - title: Real-Time Ray-Tracing in WebGPU
+    description: Building a Ray tracer using a modified version of WebGPU implementation with Vulkan and DX12 ray tracing extensions, by [Felix Maier](https://github.com/maierfelix).
+    url: https://maierfelix.github.io/2020-01-13-webgpu-ray-tracing/
+  - title: webgpu-devtools
+    description: Legacy alpha browser extension.
+    url: https://github.com/takahirox/webgpu-devtools
+  - title: webgpu-debugger
+    description: Legacy alpha debugger.
+    url: https://github.com/webgpu/webgpu-debugger
+  - title: Dawn RT
+    description: A fork of dawn with Ray tracing extensions, by Felix Maier.
+    url: https://github.com/maierfelix/dawn-ray-tracing
+  - title: wgpu-load-test
+    description: A wgpu stress test, by [Alexis Andre](https://github.com/MacTuitui).
+    url: https://github.com/MacTuitui/wgpu-load-test
+  - title: "From WebGL to WebGPU: A perspective from Babylon js by David Catuhe"
+    description: ""
+    url: https://www.youtube.com/watch?v=A2FxeEl4nWw
+  - title: Next-Generation 3D Graphics on the Web (Google I/O 2019)
+    description: ""
+    url: https://www.youtube.com/watch?v=K2JzIUIHIhc
+  - title: Building WebGPU with Rust
+    description: By Dzmitry Malyshau from Mozilla.
+    url: https://archive.fosdem.org/2020/schedule/event/rust_webgpu/
+  - title: YC Point of WebGPU on native
+    description: Discussion regarding this article.
+    url: https://news.ycombinator.com/item?id=23079200

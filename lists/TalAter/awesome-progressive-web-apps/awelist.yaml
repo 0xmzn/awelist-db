@@ -1,0 +1,160 @@
+- title: Must Reads
+  links:
+  - title: "Building Progressive Web Apps - O'Reilly Media"
+    description: A deep dive into progressive web apps, service workers, push notifications, background sync, IndexedDB, offline first and much more.
+    url: https://pwabook.com/oreillyapwa
+  - title: Offline Web Applications Using IndexedDB & Service Worker
+    description: A free Udacity course introducing the basic concepts of building a progressive web app.
+    url: https://www.udacity.com/course/offline-web-applications--ud899
+- title: Learning Resources
+  links:
+  - title: "Google Developers - Your First Progressive Web App"
+    description: A step-by-step guide to building a progressive web apps using the app shell pattern.
+    url: https://developers.google.com/web/fundamentals/getting-started/your-first-progressive-web-app/?hl=en
+  - title: Awesome Service Workers
+    description: A collection of awesome resources for learning service workers.
+    url: https://github.com/TalAter/awesome-service-workers
+  - title: Service Workers W3C Specification
+    description: The official service workers spec.
+    url: https://www.w3.org/TR/service-workers/
+- title: Browser Support
+  links:
+  - title: "Can I Use - Service Workers"
+    description: Up-to-date browser support table of ServiceWorker API.
+    url: "http://caniuse.com/#feat=serviceworkers"
+  - title: Is Service Worker ready?
+    description: Current status of ServiceWorker support in different browsers.
+    url: https://jakearchibald.github.io/isserviceworkerready/
+- title: Videos
+  links:
+  - title: "Instant Loading: Building offline-first Progressive Web Apps - Google I/O 2016"
+    description: A quick dive into the most common technologies and techniques for building progressive web apps.
+    url: https://youtu.be/cmGr0RszHc8
+  - title: Intro To Progressive Web Apps
+    description: This free Udacity course by Google covers intro to PWAs, service workers and web app manifests.
+    url: https://www.udacity.com/course/intro-to-progressive-web-apps--ud811
+  - title: Offline Web Applications Using IndexedDB & Service Worker
+    description: This free Udacity course is a must if you're planning to dive deep into service workers.
+    url: https://www.udacity.com/course/offline-web-applications--ud899
+  - title: Progressive Web Apps (Chrome Dev Summit 2015)
+    description: An introduction to progressive web apps by Alex Russell and Andreas Bovens.
+    url: https://www.youtube.com/watch?v=MyQ8mtR9WxI
+  - title: "Polymer and Progressive Web Apps: Building on the modern web - Google I/O 2016"
+    description: Using Polymer to build progressive web apps.
+    url: https://www.youtube.com/watch?v=fFF2Yup2dMM
+- title: Case Studies
+  links:
+  - title: Building the Google I/O 2016 Progressive Web App
+    description: Building and launching a progressive web app using web components, Polymer, and material design.
+    url: https://developers.google.com/web/showcase/2016/iowa2016
+  - title: AliExpress Case Study
+    description: AliExpress increases conversion rate for new users by 104% with new progressive web apps.
+    url: https://developers.google.com/web/showcase/2016/aliexpress
+  - title: eXtra Electronics Case Study
+    description: United eXtra Electronics grows eCommerce sales by 100% with Web Push Notifications.
+    url: https://developers.google.com/web/showcase/2016/extra
+  - title: Jumia Case Study
+    description: Push Notifications help Jumia reverse cart abandonment and increase conversions by 9X.
+    url: https://developers.google.com/web/showcase/2016/jumia
+  - title: Konga Case Study
+    description: Konga cuts data usage 92% with new Progressive Web App.
+    url: https://developers.google.com/web/showcase/2016/konga
+  - title: Suumo Case Study
+    description: Japan's top real estate site supercharges new listings with web Push Notifications and sees a 31% open rate for notifications.
+    url: https://developers.google.com/web/showcase/2016/suumo
+- title: Specific Technologies
+  subcategories:
+  - title: Service Workers
+    links:
+    - title: Awesome Service Workers
+      description: A curated collection of the finest service worker resources.
+      url: https://github.com/TalAter/awesome-service-workers/
+  - title: CacheStorage API
+    links:
+    - title: Offline Storage for Progressive Web Apps
+      description: The current state of offline storage in the browser
+      url: https://medium.com/@addyosmani/offline-storage-for-progressive-web-apps-70d52695513c
+    - title: CacheStorage API
+      description: API docs, and sample code from Mozilla.
+      url: https://developer.mozilla.org/en-US/docs/Web/API/Cache
+  - title: Background Sync
+    links:
+    - title: Introducing Background Sync
+      description: A gentle introduction to background sync, along with some great videos and code samples.
+      url: https://developers.google.com/web/updates/2015/12/background-sync
+    - title: Background Sync Explained
+      description: The official "explainer" document for background sync, including one-off synchronization and periodic synchronization.
+      url: https://github.com/WICG/BackgroundSync/blob/master/explainer.md
+    - title: Background Sync Spec
+      description: The WIP spec for Background Sync.
+      url: https://wicg.github.io/BackgroundSync/spec/
+  - title: Push Notifications
+    links:
+    - title: "Can I Use - Push API"
+      description: Up-to-date browser support table of Push API.
+      url: "http://caniuse.com/#feat=push-api"
+    - title: "Chrome Platform Status - Web Notifications"
+      description: Implementation status for Chrome and other browsers.
+      url: https://www.chromestatus.com/feature/5480344312610816
+    - title: "PWA Dev Summit 2016 codelab - Push Notifications"
+      description: Up-to-date getting started tutorial for Progressive Web App, Push Notifications and service worker basics.
+      url: https://developers.google.com/web/fundamentals/getting-started/push-notifications/?hl=en
+    - title: Using the Push API
+      description: An article introducing Push API.
+      url: https://developer.mozilla.org/en-US/docs/Web/API/Push_API/Using_the_Push_API
+    - title: web-push-libs
+      description: A collection of useful libraries for web push in different technologies (Node.js, PHP, Python, etc.)
+      url: https://github.com/web-push-libs
+  - title: IndexedDB
+    links:
+    - title: IndexedDB API
+      description: API docs, key concepts, and sample code from Mozilla.
+      url: https://developer.mozilla.org/en/docs/Web/API/IndexedDB_API
+  - title: Installable Web Apps
+    links:
+    - title: Increasing Engagement with Web App Install Banners
+      description: An intro to App Install Banners and making sure Chrome offers your web app to your users.
+      url: https://developers.google.com/web/updates/2015/03/increasing-engagement-with-app-install-banners-in-chrome-for-android?hl=en
+    - title: Installable Web Apps with the Web App Manifest in Chrome for Android
+      description: An introduction to installable Web Apps in Chrome for Android.
+      url: https://developers.google.com/web/updates/2014/11/Support-for-installable-web-apps-with-webapp-manifest-in-chrome-38-for-Android
+    subcategories:
+    - title: App Icons
+      links:
+      - title: RealFaviconGenerator
+        description: A great way to generate all the images, favicons, and associated files needed to display your app icon across different browsers.
+        url: http://realfavicongenerator.net/
+      - title: "Android Asset Studio - Launcher Icon Generator"
+        description: Generate Android style icons.
+        url: https://romannurik.github.io/AndroidAssetStudio/icons-launcher.html
+  - title: Web Share APIs
+    links:
+    - title: Introducing the Web Share API
+      description: High level introduction to the Web Share API.
+      url: https://developers.google.com/web/updates/2016/10/navigator-share
+    - title: Web Share API explainer
+      description: An explanation of the API, along with some examples. Part of the proposal doc.
+      url: https://github.com/WICG/web-share/blob/master/docs/explainer.md
+    - title: Web Share Target API
+      description: The proposal for the Web Share Target API, as well as a high level [explainer](https://github.com/WICG/web-share-target/blob/master/docs/explainer.md).
+      url: https://github.com/WICG/web-share-target
+- title: Awesome Performance
+  links:
+  - title: "Web Fundamentals - Performance"
+    description: Google's performance learning portal, containing a wealth of knowledge on optimizing your web apps for perfomance.
+    url: https://developers.google.com/web/fundamentals/performance/
+  - title: "Introducing RAIL: A User-Centric Model For Performance"
+    description: The seminal introduction to RAIL by the Gang of Pauls.
+    url: https://www.smashingmagazine.com/2015/10/rail-user-centric-model-performance/
+  - title: Website Performance Optimization
+    description: A free Udacity course on optimizing websites for speed.
+    url: https://udacity.com/ud884
+  - title: Browser Rendering Optimization
+    description: A free Udacity course helping you create web apps that maintain jank-free 60fps performance.
+    url: https://udacity.com/ud860
+  - title: The PRPL Pattern
+    description: A new pattern for structuring and serving Progressive Web Apps, with an emphasis on performance.
+    url: https://developers.google.com/web/fundamentals/performance/prpl-pattern/
+  - title: Browser Rendering Performance
+    description: Understand how HTML, JavaScript and CSS is handled by the browser, and how to optimize your page accordingly.
+    url: https://developers.google.com/web/fundamentals/performance/rendering/

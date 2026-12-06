@@ -1,0 +1,156 @@
+- title: Introductions
+  links:
+  - title: Awesome Recursion Schemes
+    description: A curation of useful resources for learning about and using recursion schemes.
+    url: https://github.com/passy/awesome-recursion-schemes
+  - title: Practical Recursion Schemes
+    description: Introduction to pattern functors, fix points, anamorphisms, catamorphisms, paramorphisms and hylomorphisms, requiring very little prior knowledge.
+    url: https://jtobin.io/practical-recursion-schemes
+  - title: An Introduction to Recursion Schemes
+    description: Three-part series in which you discover recursion schemes from scratch and implement a small subset of Edward Kmett's library.
+    url: http://blog.sumtypeofway.com/an-introduction-to-recursion-schemes/
+  - title: Understanding Algebras
+    description: Bartosz Milewski explains F-algebras and shows how to use them in the context of catamorphisms.
+    url: https://www.schoolofhaskell.com/user/bartosz/understanding-algebras
+  - title: Recursion Schemes in JavaScript and Flow
+    description: Series introducing recursion schemes and related concepts in JavaScript, aimed at developers with a minimal functional programming background.
+    url: https://medium.com/@JosephJnk/recursion-schemes-in-javascript-and-flow-with-static-land-recursision-schemes-97cf10599fb7
+- title: Articles
+  links:
+  - title: "Recursion Schemes: A Field Guide (Redux)"
+    description: List of various recursion schemes with code samples.
+    url: http://comonad.com/reader/2009/recursion-schemes/
+  - title: Catamorphisms
+    description: Definition on the Haskell Wiki.
+    url: https://wiki.haskell.org/Catamorphisms
+  - title: Catamorphisms
+    description: Short definition with code on School of Haskell by Edward Kmett.
+    url: https://www.schoolofhaskell.com/user/edwardk/recursion-schemes/catamorphisms
+  - title: Rotating Squares
+    description: Using a hylomorphism to rotate a quadtree by Jared Tobin.
+    url: https://jtobin.io/rotating-squares
+  - title: "Recursion Schemes, Part V: Hello, Hylomorphisms"
+    description: ""
+    url: http://blog.sumtypeofway.com/recursion-schemes-part-v/
+  - title: Promorphisms, Pre and Post
+    description: "Practical examples of pre- and postpromorphisms by Jared Tobin."
+    url: https://jtobin.io/promorphisms-pre-post
+  - title: Time Traveling Recursion Schemes
+    description: Exploring histo and futu by example by Jared Tobin.
+    url: https://jtobin.io/time-traveling-recursion
+  - title: "Recursion Schemes, Part IV: Time is of the Essence"
+    description: Practical article about histomorphism and the futumorphism.
+    url: http://blog.sumtypeofway.com/recursion-schemes-part-iv-time-is-of-the-essence/
+  - title: Cheat Sheet
+    description: Map of various recursion schemes and their duals.
+    url: https://github.com/sellout/recursion-scheme-talk/blob/master/cheat%20sheet.pdf
+  - title: Correcting the Visitor pattern
+    description: Showing that the Visitor pattern implements an f-algebra for use with a catamorphism (in Java).
+    url: http://logji.blogspot.co.uk/2012/02/correcting-visitor-pattern.html
+  - title: Recursion Schemes in Scala
+    description: Introduces the fixpoint combinator, anamorphism, catamorphism, hylomorphism, paramorphism, apomorphism, histomorphism, dynamorphism and futumorphism.
+    url: https://free.cofree.io/2017/11/13/recursion/
+  - title: "What's in a Fold: The Basic Catamorphism in recursion-schemes"
+    description: Introduces catamorphism as a generalization of fold.
+    url: https://duplode.github.io/posts/whats-in-a-fold.html
+  subcategories:
+  - title: Hylomorphisms in the Wild
+    description: Articles by Bartosz Milewski about solving small, practical problems by applying a hylomorphism.
+    links:
+    - title: Stalking a Hylomorphism in the Wild
+      description: Advent of Code 2017, Domino challenge
+      url: https://bartoszmilewski.com/2017/12/29/stalking-a-hylomorphism-in-the-wild/
+    - title: Open Seasons on Hylomorphisms
+      description: Advent of Code 2018, String comparison challenge
+      url: https://bartoszmilewski.com/2018/12/20/open-season-on-hylomorphisms/
+- title: Papers
+  links:
+  - title: Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire, 1991, Meijer et al.
+    description: The original paper most of this is based on.
+    url: http://maartenfokkinga.github.io/utwente/mmf91m.pdf
+  - title: A Duality of Sorts, 2013, Hinze et al.
+    description: Shows that many basic sorting algorithms exist as a pair, and that these pairs arise naturally out of the duality between folds and unfolds.
+    url: http://www.cs.ox.ac.uk/ralf.hinze/publications/Sorting.pdf
+  - title: Sorting with Bialgebras and Distributive Laws, 2012, Hinze et al.
+    description: Shows how paramorphisms and apomorphisms can be used for more efficient implementations of sorting algorithms.
+    url: http://www.cs.ox.ac.uk/people/daniel.james/sorting/sorting.pdf
+  - title: "Scrap your boilerplate: a practical design pattern for generic programming, 2003, SPJ et al."
+    description: Design pattern for writing programs that traverse data structures built from rich mutually-recursive data types.
+    url: http://research.microsoft.com/en-us/um/people/simonpj/Papers/hmap/hmap.ps
+- title: Presentations
+  links:
+  - title: Slidedecks by Tim Philip Williams
+    description: "\"Recursion Schemes by Example\" and \"Exotic Tools for Exotic Trades\" provide concise definitions as well as practical examples of many recursion schemes."
+    url: http://www.timphilipwilliams.com/slides.html
+  - title: Unifying Structured Recursion Schemes
+    description: 12 min presentation by Ralf Hinze, Nicolas Wu, and Jeremy Gibbons.
+    url: https://www.youtube.com/watch?v=9EGYSb9vov8
+  - title: Recursion Schemes
+    description: Presented by Tim Williams at the London Haskell meetup.
+    url: https://www.youtube.com/watch?v=Zw9KeP3OzpU
+  - title: "F-algebras or: How I Learned to Stop Worrying and Love the Type System"
+    description: Presented by Anthony Burzillo at the NYC Haskell User's Group.
+    url: https://www.youtube.com/watch?v=PK4SOaAGVfg
+  - title: A Gentle Introduction to Recursion Schemes
+    description: Presented by Jean Remi Desjardins at Lambdaconf 2016.
+    url: https://www.youtube.com/watch?v=i5A2Amfcir8
+  - title: recursion-scheme-talk
+    description: Collection of slide decks about recursion schemes.
+    url: https://github.com/sellout/recursion-scheme-talk
+  - title: "Bracer: Transforming Real-World Languages with Coproducts and Recursion Schemes"
+    description: High-level talk about structuring programs with coproducts and recursion schemes by Patrick Thomson.
+    url: https://www.youtube.com/watch?v=5Kr7IykGMzU
+  - title: "Recursion: Where Functional Programming Hits Bottom"
+    description: Introduction to recursive fix point data structures and recursion schemes in Haskell and Scala by Greg Pfeil.
+    url: https://www.youtube.com/watch?v=24UoRaoKLjM
+  - title: Programming with algebras
+    description: Bartosz Milewski's article in talk form, presented at LambdaCon.
+    url: https://www.youtube.com/watch?v=-98fR9VmLbQ
+  - title: "Peeling the Banana: Recursion Schemes from First Principles"
+    description: Zainab Ali's Introductory talk presented at LambdaWorld.
+    url: https://www.youtube.com/watch?v=XZ9nPZbaYfE&t=3s
+- title: Cheat Sheets
+  links:
+  - title: The Hitchhiker's Guide to Morphisms
+    description: Overview of different morphisms including a printable PDF.
+    url: https://ipfs.io/ipfs/QmTppu1VDAQWsdiyVSZX6qb8PErdpwzNP2oKfEhcgaBvWR/guide-to-morphisms.pdf
+- title: Podcasts
+  links:
+  - title: Magic Read Along
+    description: Casual discussions about category theory that often bring up recursion schemes, including [episode 33](http://www.magicreadalong.com/episode/33) which talks about Histomorphisms and Futumorphisms.
+    url: http://www.magicreadalong.com/
+  - title: Scala Love
+    description: Podcast about Scala that brings up recursion schemes in [the second episode](https://scala.love/happy-valentin/).
+    url: https://scala.love/
+  - title: The Haskell Cast
+    description: Recursion schemes come up in [Episode 13 with John Wiegley](https://www.haskellcast.com/episode/013-john-wiegley-on-categories-and-compilers).
+    url: https://www.haskellcast.com/
+- title: Implementations
+  links:
+  - title: recursion-schemes
+    description: "for Haskell - The canonical implementation by Edward Kmett."
+    url: https://github.com/ekmett/recursion-schemes/
+  - title: Matryoshka
+    description: "for Scala using Scalaz - Generalized folds, unfolds, and traversals for fixed point data structures."
+    url: https://github.com/slamdata/matryoshka
+  - title: andyscott/droste
+    description: "for Scala using Cats - Generalized folds, unfolds, and traversals for fixed point data structures."
+    url: https://github.com/andyscott/droste
+  - title: "recursion\\_schemes"
+    description: for Idris, based off Edward Kmett's Haskell library.
+    url: https://github.com/vmchale/recursion_schemes/
+  - title: purescript-matryoshka
+    description: "for PureScript - Work-in-process port of matryoshka."
+    url: https://github.com/slamdata/purescript-matryoshka
+  - title: recursion
+    description: "for ATS - Demonstration of recursion schemes in ATS."
+    url: https://github.com/vmchale/recursion
+  - title: dada
+    description: "for Dhall - a library for recursion schemes in Dhall."
+    url: https://github.com/sellout/dada
+  - title: static-land-recursion-schemes
+    description: "for JavaScript/Flow - Schemes for data structures written in the style of [flow-static-land](https://github.com/gcanti/flow-static-land)."
+    url: https://github.com/JosephJNK/static-land-recursion-schemes
+  - title: Katalyst
+    description: "for Kotlin - a re-envisioning based off Matryoshka using lightweight higher kinded polymorphism."
+    url: https://github.com/aedans/Katalyst

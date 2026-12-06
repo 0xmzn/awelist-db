@@ -1,0 +1,317 @@
+- title: Basics
+  links:
+  - title: Official documentation
+    description: ""
+    url: https://neo4j.com/docs/
+  - title: Cypher Refcard
+    description: ""
+    url: https://neo4j.com/docs/cypher-refcard/current/
+  - title: Developer resources
+    description: ""
+    url: https://neo4j.com/developer/get-started/
+  - title: Gists
+    description: With Neo4j GraphGists you can describe and model your domain in a simple text file and render it as a rich, interactive page in any browser. Perfect to document a specific domain, use-case, question or graph problem.
+    url: http://graphgist.neo4j.com/
+  - title: Neo4j Examples
+    description: Examples for Neo4j and Library Usage.
+    url: https://github.com/neo4j-examples
+- title: Related project
+  links:
+  - title: openCypher
+    description: "openCypher is an open source project to bring a new public implementation of the industry’s most widely adopted graph query language: Cypher."
+    url: http://www.opencypher.org/
+  - title: Bolt Protocol
+    description: The Bolt network protocol is a highly efficient, lightweight client-server protocol designed for database applications.
+    url: https://boltprotocol.org
+- title: Connectors
+  subcategories:
+  - title: Bolt
+    links:
+    - title: neo4j-java-driver
+      description: Java driver for Neo4j binary protocol.
+      url: https://github.com/neo4j/neo4j-java-driver
+    - title: neo4j-python-driver
+      description: Python driver for Neo4j binary protocol.
+      url: https://github.com/neo4j/neo4j-python-driver
+    - title: neo4j-javascript-driver
+      description: JavaScript driver for Neo4j binary protocol.
+      url: https://github.com/neo4j/neo4j-javascript-driver
+    - title: neo4j-dotnet-driver
+      description: .Net driver for Neo4j (Bolt).
+      url: https://github.com/neo4j/neo4j-dotnet-driver
+    - title: neo4j-bolt-php
+      description: PHP driver for Neo4j binary protocol.
+      url: https://github.com/graphaware/neo4j-bolt-php
+    - title: libneo4j-client
+      description: libneo4j-client is a client library written in C for Neo4j. It is not intended as a complete driver, but rather as a foundation on which basic tools and drivers for various languages may be built. libneo4j-client takes care of all the detail of establishing a session with a Neo4j server, sending statements for evaluation, and retrieving results.
+      url: https://github.com/cleishm/libneo4j-client
+    - title: neo4j-spark-connector
+      description: Neo4j-Spark-Connector based on Neo4j 3.0's Bolt protocol
+      url: https://github.com/neo4j-contrib/neo4j-spark-connector
+    - title: neo4j-elixir-driver
+      description: Elixir driver for the neo4j bolt protocol
+      url: https://github.com/mschae/boltex
+    - title: neo4j-elixir-wrapper
+      description: Neo4j driver for Elixir, wrapped around the Bolt protocol. Fork of the Boltex.
+      url: https://github.com/florinpatrascu/bolt_sips
+  - title: REST API
+    subcategories:
+    - title: Java
+      links:
+      - title: neo4j-ogm
+        description: Object-Graph Mapping Library for Neo4j.
+        url: https://github.com/neo4j/neo4j-ogm
+      - title: spring-data-neo4j
+        description: Provides support to increase developer productivity in Java when using the neo4j graph database.
+        url: https://github.com/spring-projects/spring-data-neo4j
+      - title: neo4j-jdbc
+        description: Neo4j JDBC driver.
+        url: https://github.com/neo4j-contrib/neo4j-jdbc
+      - title: jcypher
+        description: Java access to Neo4J graph databases at multiple levels of abstraction.
+        url: https://github.com/Wolfgang-Schuetzelhofer/jcypher
+    - title: Ruby
+      links:
+      - title: neo4jrb
+        description: An active model wrapper for the Neo4j Graph Database for Ruby.
+        url: https://github.com/neo4jrb/neo4j
+      - title: neography
+        description: A thin Ruby wrapper to the Neo4j Rest API.
+        url: https://github.com/maxdemarzi/neography
+    - title: Python
+      links:
+      - title: py2neo
+        description: Py2neo is a comprehensive toolkit for working with Neo4j from within Python applications or from the command line.
+        url: https://github.com/nigelsmall/py2neo
+      - title: neomodel
+        description: An Object Graph Mapper (OGM) for the neo4j graph database, built on the awesome py2neo.
+        url: https://github.com/neo4j-contrib/neomodel
+    - title: PHP
+      links:
+      - title: Neo4j-PHP-OGM
+        description: Doctrine style Object Graph Mapper for Neo4j
+        url: https://github.com/graphaware/neo4j-php-ogm
+      - title: neo4jphp
+        description: PHP wrapper of the Neo4j REST interface.
+        url: https://github.com/jadell/neo4jphp
+      - title: NeoEloquent
+        description: "A Neo4j ORM - Based on Eloquent."
+        url: https://github.com/Vinelab/NeoEloquent
+      - title: neo4j-php-client
+        description: PHP Client for Neo4j leveraging the Http and Bolt protocols.
+        url: https://github.com/graphaware/neo4j-php-client/tree/4.0
+      - title: Spider
+        description: A simple, flexible, and beautiful graph-data abstraction for php.
+        url: https://github.com/spider/spider
+    - title: Other
+      links:
+      - title: node-neo4j
+        description: REST API client for Node.
+        url: https://github.com/thingdom/node-neo4j
+      - title: Neo4jClient
+        description: .NET client binding.
+        url: https://github.com/Readify/Neo4jClient
+      - title: neoism
+        description: Client for Golang.
+        url: https://github.com/jmcvetta/neoism
+      - title: neocons
+        description: A feature rich idiomatic Clojure client for the REST API.
+        url: https://github.com/michaelklishin/neocons
+      - title: RNeo4j
+        description: Driver for R.
+        url: https://github.com/nicolewhite/RNeo4j
+      - title: AnormCypher
+        description: Scala library based on Anorm in the Play Framework.
+        url: https://github.com/AnormCypher/AnormCypher
+- title: Cloud
+  links:
+  - title: GrapheneDB
+    description: The world's first fully managed Neo4j graph database.
+    url: https://www.graphenedb.com/
+  - title: GraphStory
+    description: Neo4j enterprise cloud provider
+    url: https://www.graphstory.com/
+- title: Packages
+  links:
+  - title: Debian Packages
+    description: ""
+    url: http://debian.neo4j.org/
+  - title: Yum Repo
+    description: ""
+    url: http://yum.neo4j.org/stable/
+- title: Docker
+  links:
+  - title: docker-neo4j
+    description: Docker Images for the Neo4j Graph Database.
+    url: https://github.com/neo4j/docker-neo4j
+  - title: docker-neo4j-cluster
+    description: Up & Running Neo4j cluster in no time.
+    url: https://github.com/ekino/docker-neo4j-cluster
+- title: Full-text search
+  links:
+  - title: GraphAware Neo4j Elasticsearch Integration
+    description: GraphAware Framework Module for Integrating Neo4j with Elasticsearch.
+    url: https://github.com/graphaware/neo4j-to-elasticsearch
+  - title: GraphAware Graph-Aided Search
+    description: Elasticsearch plugin offering Neo4j integration for Personalized Search.
+    url: https://github.com/graphaware/graph-aided-search
+  - title: neo4j-elasticsearch
+    description: Neo4j ElasticSearch Integration.
+    url: https://github.com/neo4j-contrib/neo4j-elasticsearch
+- title: Import
+  links:
+  - title: GraphAware Neo4j Importer
+    description: Java importer skeleton for complicated, business-logic-heavy high-performance Neo4j imports directly from SQL databases, CSV files, etc.
+    url: https://github.com/graphaware/neo4j-importer
+  - title: neo4j-csv-firehose
+    description: Enables Neo4j’s `LOAD CSV` Cypher command to load from other datasources as well.
+    url: https://github.com/sarmbruster/neo4j-csv-firehose
+  - title: neo4j-rdbms-import
+    description: An automatic importer for relational databases into Neo4j.
+    url: https://github.com/jexp/neo4j-rdbms-import
+  - title: Doc manager for Neo4j
+    description: The Neo4j Doc Manager takes MongoDB documents and makes it easy to query them for relationships by making them available in a Neo4j graph structure, following the format specified by Mongo Connector.
+    url: https://github.com/neo4j-contrib/neo4j_doc_manager
+  - title: neoloadcsvskelgen
+    description: Will output a skeleton of LOAD CSV Cypher code, from very little input (filename, separator, hints). Save time, avoid typos.
+    url: https://github.com/wadael/neoloadcsvskelgen
+- title: Benchmarking
+  links:
+  - title: neoprofiler
+    description: Neo4J database profiling utility.
+    url: https://github.com/moxious/neoprofiler
+- title: Extensions
+  links:
+  - title: GraphAware Neo4j UUID
+    description: GraphAware Runtime Module that assigns a UUID to all nodes in the graph transparently.
+    url: https://github.com/graphaware/neo4j-uuid
+  - title: GraphAware Neo4j ChangeFeed
+    description: A GraphAware Framework Runtime Module allowing users to find out what were the latest changes performed on the graph.
+    url: https://github.com/graphaware/neo4j-changefeed
+  - title: GraphAware Neo4j TimeTree
+    description: Java and REST APIs for working with time-representing tree in Neo4j.
+    url: https://github.com/graphaware/neo4j-timetree
+  - title: GraphAware Neo4j Recommendation Engine
+    description: Neo4j-based recommendation engine module with real-time and pre-computed recommendations.
+    url: https://github.com/graphaware/neo4j-reco
+  - title: GraphAware Neo4j Algorithms
+    description: Custom graph algorithms for Neo4j with own Java and REST APIs.
+    url: https://github.com/graphaware/neo4j-algorithms
+  - title: GraphAware Neo4j Warmup
+    description: Simple library that warms up Neo4j caches with a single REST call.
+    url: https://github.com/graphaware/neo4j-warmup
+  - title: GraphAware Neo4j RestTest
+    description: GraphAware RestTest is a simple library for testing code that talks to Neo4j running in standalone server mode.
+    url: https://github.com/graphaware/neo4j-resttest
+  - title: GraphAware Neo4j Expire
+    description: GraphAware Expire is a simple library that automatically deletes nodes and relationships from the database when they've reached their expiration date or time-to-live (TTL).
+    url: https://github.com/graphaware/neo4j-expire
+  - title: Spatial
+    description: Neo4j Spatial is a library of utilities for Neo4j that faciliates the enabling of spatial operations on data.
+    url: https://github.com/neo4j-contrib/spatial
+  - title: Graphify
+    description: Graphify is a Neo4j unmanaged extension used for document and text classification using graph-based hierarchical pattern recognition.
+    url: https://github.com/Graphify/graphify
+  - title: neo4j-tx-participation
+    description: This is a Neo4j Server Extension to make Neo4j REST-API participate in transactions started by the transactional Cypher endpoint.
+    url: https://github.com/jexp/neo4j-tx-participation
+- title: Stored Procedures
+  links:
+  - title: "Apoc : Awesome Procedures on Cypher"
+    description: Collection of useful procedures for Neo4j 3.x
+    url: https://github.com/neo4j-contrib/neo4j-apoc-procedures
+  - title: Graphgen
+    description: Neo4j procedure for generating test data easily with Cypher
+    url: https://github.com/graphaware/neo4j-graphgen-procedure
+- title: Development
+  links:
+  - title: Maven repositories
+    description: Neo4j Maven repositories (releases, snapshots).
+    url: https://m2.neo4j.org/index.html
+  - title: GraphAware Neo4j Framework
+    description: GraphAware Framework speeds up development with Neo4j by providing a platform for building useful generic as well as domain-specific functionality, analytical capabilities, (iterative) graph algorithms, etc.
+    url: https://github.com/graphaware/neo4j-framework
+  - title: cypher-dsl
+    description: A Java DSL for the Cypher Query Language and an optional Query DSL mode.
+    url: https://github.com/neo4j-contrib/cypher-dsl
+  - title: Liquigraph
+    description: Database migrations management tool, based on how Liquibase works.
+    url: https://github.com/liquigraph/liquigraph
+  - title: blueprints
+    description: Blueprints is a collection of interfaces, implementations, ouplementations, and test suites for the property graph data model. Blueprints is analogous to the JDBC, but for graph databases.
+    url: https://github.com/tinkerpop/blueprints
+  - title: structr
+    description: Graph Application Platform based on Neo4j.
+    url: https://github.com/structr/structr
+  - title: Reco4PHP
+    description: Neo4j based Recommendation Engine Framework for PHP.
+    url: https://github.com/graphaware/reco4php
+- title: Editors
+  links:
+  - title: jetbrains-plugin-graph-database-support
+    description: Graph Databases support for Jetbrains family IDE's.
+    url: https://github.com/neueda/jetbrains-plugin-graph-database-support
+  - title: cypher-vim-syntax
+    description: Very basic Vim syntax for Cypher.
+    url: https://github.com/neo4j-contrib/cypher-vim-syntax
+- title: Shell
+  links:
+  - title: cycli
+    description: A Command Line Interface for Cypher.
+    url: https://github.com/nicolewhite/cycli
+  - title: neo4j-shell-tools
+    description: A bunch of import/export tools for the neo4j-shell.
+    url: https://github.com/jexp/neo4j-shell-tools
+- title: Visualization
+  links:
+  - title: neoclipse
+    description: Neoclipse is a tool to view, edit and explore Neo4j databases.
+    url: https://github.com/neo4j-contrib/neoclipse
+  - title: Gephi
+    description: Gephi is an award-winning open-source platform for visualizing and manipulating large graphs.
+    url: https://github.com/gephi/gephi
+  - title: Linkurious
+    description: Linkurious helps search and visualize your graph data through a simple web-based interface.
+    url: https://linkurio.us/
+  - title: yFiles for HTML
+    description: "yFiles is a commercial generic graph visualization programming library that comes with [a demo to visualize your neo4j databases in JavaScript](http://live.yworks.com/demos/#neo4j). It's also the basis for the [free neo4j Graph Explorer app](https://www.yworks.com/neo4j-explorer/)."
+    url: https://www.yworks.com/products/yfiles-for-html
+- title: Tools
+  links:
+  - title: Graphgen
+    description: Graph Generation engine based on the Cypher DSL.
+    url: http://graphgen.graphaware.com
+  - title: store-utils
+    description: Utilities to compact, copy, fix, analyse Neo4j stores.
+    url: https://github.com/jexp/store-utils
+  - title: ineo
+    description: A simple but useful Neo4j instance manager.
+    url: https://github.com/cohesivestack/ineo
+  - title: yFiles neo4j Graph Explorer
+    description: A simple, free online tool to visualize your graph data and database schema.
+    url: https://www.yworks.com/blog/neo4j-node-design
+  subcategories:
+  - title: Learn
+    links:
+    - title: Getting Started with Neo4j
+      description: ""
+      url: https://neo4j.com/graphacademy/online-training/getting-started-graph-databases-using-neo4j/
+    - title: Neo4j in Production
+      description: ""
+      url: https://neo4j.com/graphacademy/online-training/neo4j-production/
+    - title: Neo4j Koans
+      description: A koan-style tutorial in Java for Neo4j.
+      url: https://github.com/jimwebber/neo4j-tutorial
+  - title: Certification
+    links:
+    - title: Neo4j Certification
+      description: Become a Neo4j-Certified Professional.
+      url: https://neo4j.com/graphacademy/neo4j-certification/
+  - title: Miscellaneous
+    links:
+    - title: Neo4j's Idea board
+      description: ""
+      url: https://trello.com/b/2zFtvDnV/public-idea-board
+    - title: Hardware Sizing Calculator
+      description: ""
+      url: https://neo4j.com/hardware-sizing-calculator/

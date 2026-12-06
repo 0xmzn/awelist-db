@@ -1,0 +1,238 @@
+- title: News & Blog Posts
+  links:
+  - title: MiniCouchDB in Rust
+    description: ""
+    url: https://www.garrensmith.com/blogs/mini-couch-hack-week
+  - title: "The Road to CouchDB 3.0: Prepare for 4.0"
+    description: _(02-26-2020)_
+    url: https://blog.couchdb.org/2020/02/26/the-road-to-couchdb-3-0-prepare-for-4-0/
+- title: Patterns & Best Practices
+  links:
+  - title: Best Practices
+    description: Best Practices, eHealth Africa.
+    url: http://ehealthafrica.github.io/couchdb-best-practices/
+  - title: Pagination strategies with PouchDB
+    description: ""
+    url: https://pouchdb.com/2014/04/14/pagination-strategies-with-pouchdb.html
+  - title: 12 pro tips for better code with PouchDB
+    description: ""
+    url: https://pouchdb.com/2014/06/17/12-pro-tips-for-better-code-with-pouchdb.html
+  - title: Linux tuning for better CouchDB performance
+    description: ""
+    url: https://github.com/assafmo/couchdb-linux-performance
+  subcategories:
+  - title: Map/Reduce
+    links:
+    - title: "PouchDB - Secondary Indexes"
+      description: ""
+      url: https://pouchdb.com/2014/05/01/secondary-indexes-have-landed-in-pouchdb.html
+    - title: "Cloudant - MapReduce Primer"
+      description: Great intro on reduce, group, group_level.
+      url: "https://cloudant.com/blog/mapreduce-from-the-basics-to-the-actually-useful/#.WIDBfRsrKUl"
+    - title: Using View Collation
+      description: Index mapping (emits) for data joins.
+      url: "http://docs.couchdb.org/en/2.0.0/couchapp/views/joins.html#using-view-collation"
+    - title: Views Collation
+      description: More documentation on "View Collation".
+      url: http://docs.couchdb.org/en/2.0.0/couchapp/views/collation.html
+    - title: "Cloudant - MapReduce and the Secondary Index (Video)"
+      description: Great videos here on mapReduce, secondary indexes, and complex keys.
+      url: https://developer.ibm.com/clouddataservices/docs/cloudant/get-started/mapreduce-and-the-secondary-index/
+    - title: "Cloudant - Design Documents"
+      description: Cloudant's documentation is also great resource for learning concepts of CouchDB.
+      url: https://docs.cloudant.com/design_documents.html
+    - title: "Cloudant - Design Document Management"
+      description: How to manage design doc changes in production.
+      url: https://docs.cloudant.com/design_document_management.html
+  - title: Joins
+    links:
+    - title: Joins with Views
+      description: Must read for understanding approach on doing efficient joins for CouchDB/PouchDB.
+      url: "http://docs.couchdb.org/en/2.0.0/couchapp/views/joins.html#joins-with-views"
+    - title: Grouping related documents together in Cloudant
+      description: An approach that leverages CouchDB high availability nature.
+      url: https://docs.cloudant.com/transactions.html
+  - title: Document Versioning
+    links:
+    - title: Document Revisions (from wiki)
+      description: ""
+      url: https://wiki.apache.org/couchdb/Document_revisions?action=show&redirect=DocumentRevisions
+    - title: Simple Document Versioning
+      description: ""
+      url: http://web.archive.org/web/20100701165612/http://blog.couch.io/post/632718824/simple-document-versioning-with-couchdb
+- title: Blogs
+  links:
+  - title: Official Blog
+    description: ""
+    url: https://blog.couchdb.org/
+- title: Docs
+  links:
+  - title: Official Docs
+    description: ""
+    url: http://docs.couchdb.org/
+  - title: FAQ (old wiki)
+    description: Seems to have more faqs than the [new wiki](https://cwiki.apache.org/confluence/display/COUCHDB/Frequently+Asked+Questions).
+    url: https://wiki.apache.org/couchdb/Frequently_asked_questions
+- title: Books
+  links:
+  - title: The Definitive Guide
+    description: CouchDB's _"Dog"_ Book.
+    url: http://guide.couchdb.org/
+  - title: List of books on the Wiki
+    description: ""
+    url: https://cwiki.apache.org/confluence/display/COUCHDB/Books
+- title: Videos
+  links:
+  - title: 10 Common Misconceptions
+    description: More videos from this [conference](http://conf.couchdb.org/).
+    url: https://www.youtube.com/watch?v=BKQ9kXKoHS810
+  - title: The NoSQL Tapes
+    description: "CouchDB is discussed on [Volume 5 - CouchDB](http://nosqltapes.com/video/hoffman-and-kocoloski-on-cloudant-and-couchdb), [Volume 8 - MapReduce](http://nosqltapes.com/video/understanding-mapreduce-with-mike-miller)."
+    url: http://nosqltapes.com
+  - title: Scaling Out with BigCouch
+    description: O'Reilly video on scaling out with BigCouch.
+    url: http://www.oreilly.com/pub/e/1760
+  - title: "IBM - The New Builders Webinar Series"
+    description: ""
+    url: https://event.on24.com/eventRegistration/EventLobbyServlet?target=reg20.jsp&partnerref=cdc&eventid=1240121&sessionid=1&key=9E23B44802902EAD0BB2603F0434742E&regTag=35370&sourcepage=register
+- title: Libraries
+  links:
+  - title: Jaki
+    description: A simple ClojureScript CouchDB client
+    url: https://github.com/pandeiro/jaki
+- title: Community
+  links:
+  - title: IRC
+    description: "`irc://irc.freenode.net/couchdb`"
+    url: http://webchat.freenode.net/?channels=couchdb
+  - title: Apache CouchDB Conf
+    description: Lots of video links.
+    url: http://conf.couchdb.org/
+  - title: Bylaws
+    description: ", [Minutes](https://whimsy.apache.org/board/minutes/CouchDB.html)"
+    url: http://couchdb.apache.org/bylaws.html
+  subcategories:
+  - title: Mailing List
+    links:
+    - title: Mailing Lists
+      description: ""
+      url: "https://mail-archives.apache.org/mod_mbox/#couchdb"
+    - title: Mailing Lists Description
+      description: ""
+      url: http://svn.apache.org/repos/asf/couchdb/site/htdocs/community/lists.html?p=900000
+    - title: Grokbase
+      description: Mailing lists in a [Stack Overflow](http://stackoverflow.com/questions/tagged/couchdb)-like interface.
+      url: http://grokbase.com/s/couchdb
+  - title: Companies
+    links:
+    - title: eHealth Africa
+      description: Big user of CouchDB, check out their [best practices](https://github.com/eHealthAfrica/couchdb-best-practices).
+      url: https://github.com/eHealthAfrica
+    subcategories:
+    - title: Hosting
+      links:
+      - title: Cloudant
+        description: Distributed database as a service (DBaaS).
+        url: https://cloudant.com/
+      - title: Fly.io
+        description: use this [Guide](https://www.canrau.com/en/fly-couchdb) to host
+        url: https://fly.io
+      - title: Bitnami Launchpad for Google Cloud Platform
+        description: Host CouchDB on Google Cloud Platform.
+        url: https://bitnami.com/stack/couchdb/cloud/google
+  - title: Related Projects
+    links:
+    - title: PouchDB
+      description: A pocket-sized database.
+      url: https://pouchdb.com/
+    - title: FoundationDB
+      description: CouchDB 4.0 will utilize FoundationDB.
+      url: https://www.foundationdb.org/
+    - title: Hoodie
+      description: A backend for Offline First applications.
+      url: http://hood.ie/
+    - title: Couchbase
+      description: NoSQL database.
+      url: https://www.couchbase.com/
+    - title: Migrating from Apache CouchDB
+      description: Comparison of CouchDB and CouchBase
+      url: https://docs.couchbase.com/server/current/install/migrate-couchdb.html
+    - title: RxDB
+      description: NoSQL-database for JavaScript Applications. RxDB provides modules for realtime replication with any CouchDB compliant endpoint and also with custom GraphQL endpoints.
+      url: https://rxdb.info/
+- title: Misc/Technical
+  links:
+  - title: Dynamo and CouchDB Clusters
+    description: Article about scaling CouchDB, using clusters.
+    url: "https://web.archive.org/web/20160311144130/https://cloudant.com/blog/dynamo-and-couchdb-clusters/#.WIEp4xsrKUk"
+  - title: Google’s paper on Sawzall
+    description: Exotic Reductions Examples.
+    url: http://research.google.com/archive/sawzall.html
+  - title: What Every Developer Should Know About CouchDB
+    description: Article about lessons learned.
+    url: http://www.dimagi.com/blog/what-every-developer-should-know-about-couchdb/
+  - title: CouchDB Maximum Database Size
+    description: ""
+    url: http://www.nosql.se/2011/09/couchdb-maximum-database-size/
+  - title: NOSQL Patterns
+    description: ""
+    url: http://horicky.blogspot.com/2009/11/nosql-patterns.html
+  - title: Persistent Trees in git, Clojure and CouchDB
+    description: ""
+    url: https://eclipsesource.com/blogs/2009/12/13/persistent-trees-in-git-clojure-and-couchdb-data-structure-convergence/
+  - title: "CouchDB - JSON and B-trees and REST, oh my!"
+    description: ""
+    url: https://pozorvlak.livejournal.com/176385.html
+  subcategories:
+  - title: Attachments
+    links:
+    - title: "PouchDB - Attachments are overrated"
+      description: "_\"Update: since this post was written, the stability and performance of attachments in PouchDB has greatly improved. ...\"_"
+      url: https://pouchdb.com/2014/06/17/12-pro-tips-for-better-code-with-pouchdb.html
+    - title: "Cloudant - Attachments Performance Considerations"
+      description: ""
+      url: "https://docs.cloudant.com/attachments.html#performance-considerations"
+    - title: Are attachments duplicated for each revision?
+      description: Mailing list discussion about attachments across revisions.
+      url: http://grokbase.com/t/couchdb/user/14a1phbzrb/are-attachments-duplicated-for-each-revision-as-well
+  - title: Backups
+    links:
+    - title: Simple CouchDB and Cloudant Backup
+      description: Article on IBM about backups.
+      url: https://developer.ibm.com/clouddataservices/2016/03/22/simple-couchdb-and-cloudant-backup/
+    - title: Cloudant Backup Guide
+      description: Cloudant docs on backups.
+      url: https://docs.cloudant.com/backup-guide.html
+  - title: CouchApps
+    links:
+    - title: List of CouchApps
+      description: ""
+      url: https://couchapp.readthedocs.io/en/latest/user/list-of-couchapps.html
+    - title: Ddoc Lab
+      description: Create couchapps and CouchDB design docs right in your browser.
+      url: http://ddoc.me/
+  - title: Scaling
+    links:
+    - title: Bitnami CouchDB
+      description: Bitnami makes it easy to run CouchDB in the cloud.
+      url: https://bitnami.com/stack/couchdb
+- title: Resource Lists
+  links:
+  - title: Official CouchDB Wiki
+    description: ""
+    url: https://cwiki.apache.org/confluence/display/COUCHDB/Apache+CouchDB+Wiki
+  - title: Official CouchDB Wiki (old)
+    description: Some things aren't on new wiki yet.
+    url: https://wiki.apache.org/couchdb/
+  - title: Cloudant Official Guides
+    description: Applicable to CouchDB.
+    url: https://docs.cloudant.com/guides.html
+  - title: List of CouchDB Clients
+    description: ""
+    url: https://cwiki.apache.org/confluence/display/COUCHDB/CouchDB+clients
+  - title: List of CouchDB Useful Utilities
+    description: ""
+    url: https://cwiki.apache.org/confluence/display/COUCHDB/Useful+utilities
+  - title: Old Wiki's Related Projects List
+    description: ""
+    url: https://wiki.apache.org/couchdb/Related_Projects

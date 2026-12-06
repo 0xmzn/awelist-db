@@ -1,0 +1,1077 @@
+- title: Another module list
+  description: We also recommend these lists.
+  links:
+  - title: Task::Kensho
+    description: ""
+    url: https://github.com/EnlightenedPerlOrganisation/task-kensho
+  - title: "Perlres - A list of resources about Perl"
+    description: ""
+    url: https://github.com/thibaultduponchelle/perlres
+  - title: PerlMaven.com list of Perl Software
+    description: ""
+    url: http://perlmaven.com/perl-based-open-source-products
+  - title: Slaven's CPAN in a nutshell
+    description: ""
+    url: https://github.com/eserte/srezic-misc/blob/master/cpan_in_a_nutshell/cpan_in_a_nutshell.pod
+- title: Args
+  description: Libraries for argument manifestation and validation.
+  links:
+  - title: Data::Validator
+    description: Rule based validator on type constraint system.
+    url: https://metacpan.org/pod/Data::Validator
+  - title: Params::Util
+    description: Simple, compact and correct param-checking functions.
+    url: https://metacpan.org/pod/Params::Util
+  - title: Params::ValidationCompiler
+    description: Validate method/function parameters.
+    url: https://metacpan.org/pod/Params::ValidationCompiler
+  - title: Smart::Args
+    description: ""
+    url: https://metacpan.org/pod/Smart::Args
+- title: Audio
+  links:
+  - title: Audio::CD
+    description: Interface to libcdaudio (cd + cddb)
+    url: https://metacpan.org/pod/Audio::CD
+  - title: Audio::Wav
+    description: Modules for reading & writing Microsoft WAV files.
+    url: https://metacpan.org/pod/Audio::Wav
+  - title: Audio::SndFile
+    description: Perl library for reading and writing sound files
+    url: https://metacpan.org/pod/Audio::SndFile
+  - title: Audio::Ao
+    description: A Perl wrapper for the Ao audio library
+    url: https://metacpan.org/pod/Audio::Ao
+  - title: MIDI::ALSA
+    description: the perl ALSA library, plus some interface functions
+    url: https://metacpan.org/pod/MIDI::ALSA
+  subcategories:
+  - title: DSP
+    links:
+    - title: Audio::Analyzer
+      description: Demodulate Audio through FFT and perl!
+      url: https://metacpan.org/pod/Audio::Analyzer
+    - title: Audio::Analyzer::ToneDetect
+      description: Detect freq of tones in an audio file or stream
+      url: https://metacpan.org/pod/Audio::Analyzer::ToneDetect
+- title: Benchmarks
+  description: Libraries for benchmarking
+  links:
+  - title: Benchmark
+    description: ""
+    url: https://metacpan.org/pod/Benchmark
+  - title: Dumbbench
+    description: ""
+    url: https://metacpan.org/pod/Dumbbench
+  - title: Parallel::Benchmark
+    description: Benchmark in multiprocesses
+    url: https://metacpan.org/pod/Parallel::Benchmark
+- title: Caches
+  description: Libraries to talk to Cache Softwares
+  links:
+  - title: CHI
+    description: Unified cache handling interface, think DBI for caches
+    url: https://metacpan.org/pod/CHI
+  - title: CHI::Driver::DBI
+    description: DBI driver for CHI
+    url: https://metacpan.org/pod/CHI::Driver::DBI
+  - title: CHI::Driver::DBIC
+    description: DBIx::Class driver for CHI
+    url: https://metacpan.org/pod/CHI::Driver::DBIC
+  - title: CHI::Driver::Memcached
+    description: Memcached driver for CHI
+    url: https://metacpan.org/pod/CHI::Driver::Memcached
+  - title: CHI::Driver::MongoDB
+    description: MongoDB driver for CHI
+    url: https://metacpan.org/pod/CHI::Driver::MongoDB
+  - title: CHI::Driver::Redis
+    description: Redis driver for CHI
+    url: https://metacpan.org/pod/CHI::Driver::Redis
+  - title: Catalyst::Plugin::Session::Store::CHI
+    description: Use CHI module to handle storage backend for session data
+    url: https://metacpan.org/pod/Catalyst::Plugin::Session::Store::CHI
+  - title: CGI::Application::Plugin::CHI
+    description: CGI-App plugin for CHI caching interface
+    url: https://metacpan.org/pod/CGI::Application::Plugin::CHI
+  - title: Mojolicious::Plugin::CHI
+    description: Interact with CHI caches
+    url: https://metacpan.org/pod/Mojolicious::Plugin::CHI
+- title: Class Builder
+  description: Libraries to support writing classes and meta programming
+  links:
+  - title: Class::Accessor::Lite
+    description: Simple accessor generator.
+    url: https://metacpan.org/pod/Class::Accessor::Lite
+  - title: Class::Accessor::Lite::Lazy
+    description: Generate lazy accessors.
+    url: https://metacpan.org/pod/Class::Accessor::Lite::Lazy
+  - title: Homer
+    description: Simple Prototype-based object system.
+    url: https://metacpan.org/pod/Homer
+  - title: Mo
+    description: Micro Objects. Mo is less.
+    url: https://metacpan.org/pod/Mo
+  - title: Moo
+    description: Class builder supporting meta programming.
+    url: https://metacpan.org/pod/Moo
+  - title: Moose
+    description: The one and only, Moose.
+    url: https://metacpan.org/pod/Moose
+  - title: Mouse
+    description: Yet another class builder like Moo/Moose.
+    url: https://metacpan.org/pod/Mouse
+  - title: Object::Pad
+    description: "`class Example { has $x; method reader { return $x } }`, experimental proving-ground for [Cor](https://gist.github.com/Ovid/68b33259cb81c01f9a51612c7a294ede)"
+    url: https://metacpan.org/pod/Object::Pad
+  - title: Object::Tiny
+    description: A class builder that is terse, fast, and tiny.
+    url: https://metacpan.org/pod/Object::Tiny
+- title: CLI
+  description: Libraries for developing CLI applications
+  links:
+  - title: App::Cmd
+    description: Write command line apps with less suffering.
+    url: https://metacpan.org/pod/App::Cmd
+  - title: Getopt::Long
+    description: Extended processing of command line options.
+    url: https://metacpan.org/pod/Getopt::Long
+- title: Cloud
+  links:
+  - title: AWS::CloudFront
+    description: Lightweight interface to Amazon CloudFront CDN
+    url: https://metacpan.org/pod/AWS::CloudFront
+  - title: AWS::S3
+    description: Lightweight interface to Amazon S3 (Simple Storage Service)
+    url: https://metacpan.org/pod/AWS::S3
+  - title: Net::Amazon::EC2
+    description: Interface to the Amazon Elastic Compute Cloud (EC2) environment.
+    url: https://metacpan.org/pod/Net::Amazon::EC2
+  - title: Net::AWS::SES
+    description: Perl extension that implements Amazon Simple Email Service (SES) client
+    url: https://metacpan.org/pod/Net::AWS::SES
+  - title: WebService::DigitalOcean
+    description: Access the DigitalOcean RESTful API (v2)
+    url: https://metacpan.org/pod/WebService::DigitalOcean
+  - title: WebService::Dropbox
+    description: Interface to Dropbox API
+    url: https://metacpan.org/pod/WebService::Dropbox
+- title: Cryptography
+  links:
+  - title: Bitcoin::Crypto
+    description: Bitcoin cryptography in Perl
+    url: https://metacpan.org/pod/Bitcoin::Crypto
+  - title: CryptX
+    description: Cryptographic toolkit
+    url: https://metacpan.org/pod/CryptX
+- title: Commercial WebServices
+  links:
+  - title: Net::Xero
+    description: Interface to Xero accounting
+    url: https://metacpan.org/pod/Net::Xero
+  - title: PagerDuty::Agent
+    description: A perl PagerDuty client
+    url: https://metacpan.org/pod/PagerDuty::Agent
+  - title: WebService::Spotify
+    description: A simple interface to the Spotify Web API
+    url: https://metacpan.org/pod/WebService::Spotify
+  - title: WebService::Xero
+    description: Access Xero Accounting Package Public and Private Application API
+    url: https://metacpan.org/pod/WebService::Xero
+  - title: WWW::Shopify
+    description: object representing acess to a particular Shopify store
+    url: https://metacpan.org/pod/WWW::Shopify
+  - title: WWW::Spotify
+    description: Spotify Web API Wrapper
+    url: https://metacpan.org/pod/WWW::Spotify
+- title: Container
+  description: Libraries for Singleton Pattern implementation.
+  links:
+  - title: Object::Container
+    description: ""
+    url: https://metacpan.org/pod/Object::Container
+- title: Data Format
+  description: Libraries for serializing, formatting and parsing
+  links:
+  - title: BSON
+    description: Binary JSON format
+    url: https://metacpan.org/pod/BSON
+  - title: CBOR::Free
+    description: Support for [CBOR](https://tools.ietf.org/html/rfc7049), IETF’s “binary JSON”
+    url: https://metacpan.org/pod/CBOR::Free
+  - title: Data::Dumper::Simple
+    description: Reduce and faster Data::Dumper and eval() equivalent
+    url: https://metacpan.org/pod/Data::Dumper::Simple
+  - title: Data::MessagePack
+    description: ""
+    url: https://metacpan.org/pod/Data::MessagePack
+  - title: JSON::PP
+    description: ""
+    url: https://metacpan.org/pod/JSON::PP
+  - title: JSON::XS
+    description: ""
+    url: https://metacpan.org/pod/JSON::XS
+  - title: Sereal
+    description: ""
+    url: https://metacpan.org/pod/Sereal
+  - title: Storable
+    description: ""
+    url: https://metacpan.org/pod/Storable
+  - title: Text::CSV
+    description: ""
+    url: https://metacpan.org/pod/Text::CSV
+  - title: Text::CSV_XS
+    description: ""
+    url: https://metacpan.org/pod/Text::CSV_XS
+  - title: Text::Markdown
+    description: ""
+    url: https://metacpan.org/pod/Text::Markdown
+  - title: TOML
+    description: ""
+    url: https://metacpan.org/pod/TOML
+  - title: XML::LibXML
+    description: ""
+    url: https://metacpan.org/pod/XML::LibXML
+  - title: XML::Compile::Schema
+    description: "Interpret schema elements and types: create processors for XML messages."
+    url: https://metacpan.org/pod/XML::Compile::Schema
+  - title: XML::Compile::SOAP
+    description: Implements the SOAP 1.1 protocol, client side.
+    url: https://metacpan.org/pod/XML::Compile::SOAP
+  - title: XML::Compile::WSDL
+    description: Use SOAP with a WSDL version 1.1 communication specification file.
+    url: https://metacpan.org/pod/XML::Compile::WSDL
+  - title: YAML
+    description: ""
+    url: https://metacpan.org/pod/YAML
+- title: Database
+  description: Libraries for dealing with relational databases
+  links:
+  - title: DBI
+    description: ""
+    url: https://metacpan.org/pod/DBI
+  - title: DBIx::Connector
+    description: Fast, safe DBI connection and transaction management
+    url: https://metacpan.org/pod/DBIx::Connector
+  - title: DBIx::Handler
+    description: Fork-safe DBI handler
+    url: https://metacpan.org/pod/DBIx::Handler
+  - title: DBIx::Inspector
+    description: ""
+    url: https://metacpan.org/pod/DBIx::Inspector
+  - title: DBIx::QueryLog
+    description: ""
+    url: https://metacpan.org/pod/DBIx::QueryLog
+  - title: DBIx::Sunny
+    description: Useful DBI Wrapper
+    url: https://metacpan.org/pod/DBIx::Sunny
+  - title: DBIx::TransactionManager
+    description: ""
+    url: https://metacpan.org/pod/DBIx::TransactionManager
+- title: Database Drivers
+  description: Libraries for using specific database products
+  subcategories:
+  - title: Relational Databases
+    links:
+    - title: DBD::CSV
+      description: ""
+      url: https://metacpan.org/pod/DBD::CSV
+    - title: DBD::Firebird
+      description: ""
+      url: https://metacpan.org/pod/DBD::Firebird
+    - title: DBD::MariaDB
+      description: MariaDB and MySQL driver for the Perl5 Database Interface (DBI)
+      url: https://metacpan.org/pod/DBD::MariaDB
+    - title: DBD::mysql
+      description: ""
+      url: https://metacpan.org/pod/DBD::mysql
+    - title: DBD::ODBC
+      description: Any ODBC Driver. MS-SQL w/ placeholders
+      url: https://metacpan.org/pod/DBD::ODBC
+    - title: DBD::Oracle
+      description: Oracle database driver for the DBI module
+      url: https://metacpan.org/pod/DBD::Oracle
+    - title: DBD::Pg
+      description: PostgreSQL driver for DBI.
+      url: https://metacpan.org/pod/DBD::Pg
+    - title: DBD::SQLite
+      description: ""
+      url: https://metacpan.org/pod/DBD::SQLite
+    - title: DBD::Sybase
+      description: Sybase and MS-SQL. No placeholders w/ MS-SQL though
+      url: https://metacpan.org/pod/DBD::Sybase
+  - title: NoSQL Databases
+    links:
+    - title: Cache::Memcached::Fast
+      description: ""
+      url: https://metacpan.org/pod/Cache::Memcached::Fast
+    - title: Mango
+      description: Pure-Perl non-blocking I/O MongoDB driver
+      url: https://metacpan.org/pod/Mango
+    - title: Redis
+      description: ""
+      url: https://metacpan.org/pod/Redis
+    - title: Redis::Fast
+      description: Perl wrapper around hiredis driver
+      url: https://metacpan.org/pod/Redis::Fast
+    - title: Search::Elasticsearch
+      description: Offical Elasticsearch client library
+      url: https://metacpan.org/pod/Search::Elasticsearch
+    - title: UnQLite
+      description: ""
+      url: https://metacpan.org/pod/UnQLite
+- title: Date & Time
+  description: Libraries for working with dates and times
+  links:
+  - title: DateTime
+    description: ""
+    url: https://metacpan.org/pod/DateTime
+  - title: Time::Moment
+    description: ""
+    url: https://metacpan.org/pod/Time::Moment
+  - title: Time::Piece
+    description: ""
+    url: https://metacpan.org/pod/Time::Piece
+- title: Devices
+  description: Libraries to talk to physical devices
+  links:
+  - title: Device::SerialPort
+    description: Generic Serial Port library for serial line communication
+    url: https://metacpan.org/pod/Device::SerialPort
+  - title: Device::Modem
+    description: Talk to modem devices conneted via serial port
+    url: https://metacpan.org/pod/Device::Modem
+  - title: Device::Onkyo
+    description: Control Onkyo/Integra AV equipment via LAN or Serial
+    url: https://metacpan.org/pod/Device::Onkyo
+  - title: Chipcard::PCSC::Card
+    description: Control Smart card using perl and PCSC
+    url: https://metacpan.org/pod/distribution/pcsc-perl/Card/Card.pod
+  - title: Device::XBee::API
+    description: Control XBee Device using pure perl code
+    url: https://metacpan.org/pod/Device::XBee::API
+  - title: Device::Firmata
+    description: module for controlling Firmata devices like Arduino
+    url: https://metacpan.org/pod/Device::Firmata
+- title: DevOps Tools
+  description: Libraries that help when you want to deploy software across networks on several hosts/are working across computer networks
+  links:
+  - title: Rex
+    description: Remote Execution
+    url: https://metacpan.org/pod/Rex
+- title: Email
+  description: Libraries that implement email creation and sending
+  links:
+  - title: Email::Sender
+    description: ""
+    url: https://metacpan.org/pod/Email::Sender
+  - title: Email::Reply
+    description: ""
+    url: https://metacpan.org/pod/Email::Reply
+  - title: Email::Stuffer
+    description: ""
+    url: https://metacpan.org/pod/Email::Stuffer
+- title: Event Loops
+  description: Libraries for various event loops. Asynchronous programming if you like
+  links:
+  - title: AE
+    description: Simpler, faster, newer AnyEvent API
+    url: https://metacpan.org/pod/AE
+  - title: AnyEvent
+    description: the DBI of event loop programming
+    url: https://metacpan.org/pod/AnyEvent
+  - title: EV
+    description: Uses libev, very fast and popular. Default for AnyEvent if present
+    url: https://metacpan.org/pod/EV
+  - title: Event
+    description: Works well, but older
+    url: https://metacpan.org/pod/Event
+  - title: IO::Async
+    description: Asynchronous event-driven programming
+    url: https://metacpan.org/pod/IO::Async
+  - title: POE
+    description: Common interface for several event loops
+    url: https://metacpan.org/pod/POE
+  - title: Promise::XS
+    description: Promises in Perl
+    url: https://metacpan.org/pod/Promise::XS
+- title: Exception Handling
+  description: Libraries that assist with and/or provide alternatives to eval{ die() }
+  links:
+  - title: autodie
+    description: Replace functions with ones that succeed or die with lexical scope
+    url: https://metacpan.org/pod/autodie
+  - title: Exception::Class
+    description: A module that allows you to declare real exception classes in Perl
+    url: https://metacpan.org/pod/Exception::Class
+  - title: Syntax::Keyword::Try
+    description: a try/catch/finally syntax for perl
+    url: https://metacpan.org/pod/Syntax::Keyword::Try
+  - title: Throwable
+    description: a role for classes that can be thrown
+    url: https://metacpan.org/pod/Throwable
+  - title: Try::Tiny
+    description: minimal try/catch with proper preservation of $@
+    url: https://metacpan.org/pod/Try::Tiny
+  - title: TryCatch
+    description: first class try catch semantics for Perl, without source filters
+    url: https://metacpan.org/pod/TryCatch
+- title: DOM Manipulation
+  links:
+  - title: HTML5::DOM
+    description: Super fast html5 DOM library with css selectors (based on Modest/MyHTML).
+    url: https://metacpan.org/pod/HTML5::DOM
+- title: File Manipulation
+  links:
+  - title: File::Util
+    description: Easy, versatile, portable file handling.
+    url: https://metacpan.org/pod/File::Util
+  - title: Path::Tiny
+    description: Simple object-oriented file manipulation.
+    url: https://metacpan.org/pod/Path::Tiny
+- title: Form Frameworks
+  description: Libraries that take the boredom & repetition out of (web and UI) forms
+  links:
+  - title: Catalyst::Controller::HTML::FormFu
+    description: Use HTML::FormFu in Catalyst.
+    url: https://metacpan.org/pod/Catalyst::Controller::HTML::FormFu
+  - title: CGI::FormBuilder
+    description: Easily generate and process stateful forms.
+    url: https://metacpan.org/pod/CGI::FormBuilder
+  - title: Form::Sensible
+    description: A sensible way to handle form based user interface.
+    url: https://metacpan.org/pod/Form::Sensible
+  - title: Form::Tiny
+    description: Forms reusing Type::Tiny type constraints.
+    url: https://metacpan.org/pod/Form::Tiny
+  - title: Form::Toolkit
+    description: A toolkit to build Data centric Forms.
+    url: https://metacpan.org/pod/Form::Toolkit
+  - title: HTML::FormFu
+    description: HTML Form Creation, Rendering and Validation Framework.
+    url: https://metacpan.org/pod/HTML::FormFu
+  - title: HTML::FormFu::ExtJS
+    description: ExtJS form generation from HTML::FormFu config files.
+    url: https://metacpan.org/pod/HTML::FormFu::ExtJS
+  - title: HTML::FormHandler
+    description: HTML forms using Moose.
+    url: https://metacpan.org/pod/HTML::FormHandler
+  - title: Mojolicious::Plugin::FormFields
+    description: Lightweight, flexible form builder with validation and filtering.
+    url: https://metacpan.org/pod/Mojolicious::Plugin::FormFields
+  - title: WWW::Form
+    description: Simple and extendable module that allows developers to handle HTML form input validation and display flexibly and consistently.
+    url: https://metacpan.org/pod/WWW::Form
+- title: Images
+  description: Libraries for manipulating images
+  links:
+  - title: Image::Magick
+    description: An object-oriented interface to ImageMagick's image composing libraries.
+    url: https://metacpan.org/pod/Image::Magick
+  - title: Imager
+    description: ""
+    url: https://metacpan.org/pod/Imager
+  - title: GD
+    description: Interface to Gd Graphics Library
+    url: https://metacpan.org/pod/GD
+  - title: Image::Info
+    description: Get image informations
+    url: https://metacpan.org/pod/Image::Info
+  - title: Image::PNG::Libpng
+    description: Perl interface for libpng
+    url: https://metacpan.org/pod/release/BKB/Image-PNG-Libpng-0.52_03/lib/Image/PNG/Libpng.pm
+  - title: Graphics::TIFF
+    description: Perl wrapper for libtiff
+    url: https://metacpan.org/pod/Graphics::TIFF
+  - title: Image::BMP
+    description: Perl bitmap image parser and viewer
+    url: https://metacpan.org/pod/Image::BMP
+- title: List Manipulation
+  description: Libraries for manipulation lists (arrays)
+  links:
+  - title: Array::Unique
+    description: Tie-able array that allows only unique values
+    url: https://metacpan.org/pod/Array::Unique
+  - title: List::AllUtils
+    description: Combines List::Util, List::SomeUtils and List::UtilsBy in one bite-sized package
+    url: https://metacpan.org/pod/List::AllUtils
+  - title: List::Compare
+    description: Compare elements of two or more lists
+    url: https://metacpan.org/pod/List::Compare
+  - title: List::Gen
+    description: Provides functions for generating lists
+    url: https://metacpan.org/pod/List::Gen
+  - title: List::MoreUtils
+    description: Provide the stuff missing in List::Util
+    url: https://metacpan.org/pod/List::MoreUtils
+  - title: List::SomeUtils
+    description: Provide the stuff missing in List::Util
+    url: https://metacpan.org/pod/List::SomeUtils
+  - title: List::Util
+    description: A selection of general-utility list subroutines
+    url: https://metacpan.org/pod/List::Util
+  - title: List::UtilsBy
+    description: higher-order list utility functions
+    url: https://metacpan.org/pod/List::UtilsBy
+- title: Logging
+  description: Libraries for generating and working with log files
+  links:
+  - title: Log::Dispatch
+    description: ""
+    url: https://metacpan.org/pod/Log::Dispatch
+  - title: Log::Log4perl
+    description: ""
+    url: https://metacpan.org/pod/Log::Log4perl
+  - title: Log::Minimal
+    description: ""
+    url: https://metacpan.org/pod/Log::Minimal
+- title: Module Development
+  description: Libraries that simplify and improve Perl module development
+  links:
+  - title: Dist::Zilla
+    description: <http://dzil.org/>
+    url: https://metacpan.org/pod/Dist::Zilla
+  - title: Minilla
+    description: CPAN module authoring tool
+    url: https://metacpan.org/pod/Minilla
+- title: Network
+  description: Libraries that help when you are dealing with computer networks
+  links:
+  - title: DOCSIS::ConfigFile
+    description: Decodes and encodes DOCSIS config files
+    url: https://metacpan.org/pod/DOCSIS::ConfigFile
+  - title: NetAddr::MAC
+    description: Handle MAC addresses
+    url: https://metacpan.org/pod/NetAddr::MAC
+  - title: Net::SSH::Perl
+    description: SSH client implemented in Perl.
+    url: https://metacpan.org/pod/Net::SSH::Perl
+  - title: Net::SSH2
+    description: Wrapper for [libssh2](https://libssh2.org/).
+    url: https://metacpan.org/pod/Net::SSH2
+  - title: Net::OpenSSH
+    description: Run commands remotely using the [OpenSSH](http://www.openssh.com/) client.
+    url: https://metacpan.org/pod/Net::OpenSSH
+  - title: Net::OpenSSH::Parallel
+    description: Run remote commands in parallel using the OpenSSH client.
+    url: https://metacpan.org/pod/Net::OpenSSH::Parallel
+  - title: Net::SSH::Any
+    description: Run remote commands using any module or binary client available.
+    url: https://metacpan.org/pod/Net::SSH::Any
+  - title: Net::SFTP::Foreign
+    description: SFTP client for remote file access.
+    url: https://metacpan.org/pod/Net::SFTP::Foreign
+  - title: Object::Remote
+    description: Run Perl code on remote machines.
+    url: https://metacpan.org/pod/Object::Remote
+  - title: Net::CLI::Interact
+    description: Automates interactive programs.
+    url: https://metacpan.org/pod/Net::CLI::Interact
+  - title: Net::Appliance::Session
+    description: Automates interaction with appliances.
+    url: https://metacpan.org/pod/Net::Appliance::Session
+- title: ORM
+  description: Libraries that implement Object-Relational Mapping or datamapping techniques
+  links:
+  - title: DBIx::Class
+    description: ""
+    url: https://metacpan.org/pod/DBIx::Class
+  - title: Rose::DB
+    description: ""
+    url: https://metacpan.org/pod/Rose::DB
+  - title: Teng
+    description: ""
+    url: https://metacpan.org/pod/Teng
+- title: Package Management
+  description: Libraries for package and dependency management
+  links:
+  - title: App::cpanminus
+    description: ""
+    url: https://metacpan.org/pod/App::cpanminus
+  - title: Carton
+    description: ""
+    url: https://metacpan.org/pod/Carton
+  - title: Pinto
+    description: Powerful local CPAN repos
+    url: https://metacpan.org/pod/Pinto
+- title: Processes and Threads
+  description: Libraries for managing processes and threads
+  links:
+  - title: Parallel::ForkManager
+    description: A simple parallel processing fork manager
+    url: https://metacpan.org/pod/Parallel::ForkManager
+  - title: Parallel::Prefork
+    description: A simple prefork server framework
+    url: https://metacpan.org/pod/Parallel::Prefork
+  - title: Proclet
+    description: Minimalistic supervisor, a Perl port of [foreman](https://github.com/ddollar/foreman)
+    url: https://metacpan.org/pod/Proclet
+- title: Profiling
+  description: Libraries for examining run-time activity of your program
+  links:
+  - title: Devel::KYTProf
+    description: Very light profiler for I/Os such as HTTP request-responses and SQL queries.
+    url: https://metacpan.org/pod/Devel::KYTProf
+  - title: Devel::NYTProf
+    description: Code profiler.
+    url: https://metacpan.org/pod/Devel::NYTProf
+- title: Protocol
+  description: Protocol clients and libraries
+  links:
+  - title: Furl
+    description: Faster HTTP(S) Client
+    url: https://metacpan.org/pod/Furl
+  - title: HTTP::Tiny
+    description: Minimal and fast client. Included in the standard packages.
+    url: https://metacpan.org/pod/HTTP::Tiny
+  - title: LWP::UserAgent
+    description: Popular HTTP(S) Client
+    url: https://metacpan.org/pod/LWP::UserAgent
+  - title: Net::Curl
+    description: (libcurl)[https://curl.se/libcurl/] integration
+    url: https://metacpan.org/pod/Net::Curl
+  - title: Net::DHCP
+    description: Send and receive DHCP packets
+    url: https://metacpan.org/pod/Net::DHCP
+  - title: Net::DNS
+    description: Resolve DNS host names
+    url: https://metacpan.org/pod/Net::DNS
+  - title: Protocol::DBus
+    description: D-Bus in (pure) Perl
+    url: https://metacpan.org/pod/Protocol::DBus
+- title: Queueing
+  description: Message Queue, Job Queue System..
+  links:
+  - title: Gearman
+    description: ""
+    url: https://metacpan.org/pod/Gearman
+  - title: Minion
+    description: Pure-Perl job queue
+    url: https://docs.mojolicious.org/Minion
+  - title: Net::RabbitMQ
+    description: ""
+    url: https://metacpan.org/pod/Net::RabbitMQ
+  - title: Net::Stomp
+    description: ""
+    url: https://metacpan.org/pod/Net::Stomp
+  - title: Qudo
+    description: ""
+    url: https://metacpan.org/pod/Qudo
+  - title: Resque
+    description: ""
+    url: https://metacpan.org/pod/Resque
+  - title: TheSchwartz
+    description: ""
+    url: https://metacpan.org/pod/TheSchwartz
+- title: Science/Numerics
+  description: Hand-picked modules for research, science, numerics and hyper-computing
+  links:
+  - title: BioPerl
+    description: ""
+    url: https://metacpan.org/pod/BioPerl
+  - title: Chart::Clicker
+    description: Powerful, extensible charting
+    url: https://metacpan.org/pod/Chart::Clicker
+  - title: PDL
+    description: ""
+    url: http://pdl.perl.org/
+  - title: PDL (CPAN)
+    description: ""
+    url: https://metacpan.org/pod/PDL
+  - title: PDL::Graphics::Gnuplot
+    description: ""
+    url: https://metacpan.org/pod/PDL::Graphics::Gnuplot
+  - title: PDL::IO::*
+    description: ""
+    url: https://metacpan.org/search?q=PDL%3A%3AIO&size=20
+  - title: PDL::LinearAlgebra
+    description: ""
+    url: https://metacpan.org/pod/PDL::LinearAlgebra
+  - title: PDL::Stats
+    description: ""
+    url: https://metacpan.org/pod/PDL::Stats
+  - title: Physics::*
+    description: ""
+    url: https://metacpan.org/search?q=physics%3A%3A&size=20
+- title: Stream Manipulation
+  description: Libraries for manipulating event streams
+  links:
+  - title: RxPerl
+    description: Perl implementation of [Reactive Extensions](http://reactivex.io) / rxjs
+    url: https://metacpan.org/pod/RxPerl
+- title: REST Frameworks
+  description: Libraries for developing REST applications
+  links:
+  - title: Catalyst::Action::REST
+    description: Automated REST Method Dispatching
+    url: https://metacpan.org/pod/Catalyst::Action::REST
+  - title: Dancer2::Plugin::REST
+    description: A plugin for writing RESTful apps with Dancer2
+    url: https://metacpan.org/pod/Dancer2::Plugin::REST
+  - title: Dancer::Plugin::REST
+    description: A plugin for writing RESTful apps with Dancer
+    url: https://metacpan.org/pod/Dancer::Plugin::REST
+  - title: Raisin
+    description: a REST API micro framework for Perl
+    url: https://metacpan.org/pod/Raisin
+  - title: Squatting
+    description: A Camping-inspired Web Microframework for Perl
+    url: https://metacpan.org/pod/Squatting
+- title: Template Engines
+  description: Libraries and tools for templating
+  links:
+  - title: HTML::Template
+    description: Templates for web pages
+    url: https://metacpan.org/pod/HTML::Template
+  - title: Template::Alloy
+    description: TT2/3, HT, HTE, Tmpl, and Velocity Engine
+    url: https://metacpan.org/pod/Template::Alloy
+  - title: Template::Toolkit
+    description: Very Popular Template Processing System
+    url: https://metacpan.org/pod/Template::Toolkit
+  - title: Text::MicroTemplate
+    description: Fast, simple and safe template engine written in pure-Perl and core modules.
+    url: https://metacpan.org/pod/Text::MicroTemplate
+  - title: Text::MicroTemplate::Extended
+    description: Extended Text::MicroTemplate.
+    url: https://metacpan.org/pod/Text::MicroTemplate::Extended
+  - title: Text::Template
+    description: Templates with embedded perl
+    url: https://metacpan.org/pod/Text::Template
+  - title: Text::Xslate
+    description: Faster template engine with XS. Supports multiple syntaxes.
+    url: https://metacpan.org/pod/Text::Xslate
+  - title: Tiffany
+    description: Generic interface for template engines. It makes it easy to use multiple template engines.
+    url: https://metacpan.org/pod/Tiffany
+  - title: Template::Magic
+    description: Magic merger of runtime values with templates.
+    url: https://metacpan.org/pod/Template::Magic
+- title: Testing
+  description: Libraries for testing codebases and generating test data.
+  subcategories:
+  - title: Testing Frameworks
+    links:
+    - title: Test::Base
+      description: A Data Driven Testing Framework
+      url: https://metacpan.org/pod/Test::Base
+    - title: Test::Base::Less
+      description: Limited version of Test::Base
+      url: https://metacpan.org/pod/Test::Base::Less
+    - title: Test::BDD::Cucumber
+      description: Implementation of the popular Cucumber framework in Perl
+      url: https://metacpan.org/pod/Test::BDD::Cucumber
+    - title: Test::Class
+      description: Class-based testing. Support "setup" and "teardown".
+      url: https://metacpan.org/pod/Test::Class
+    - title: Test::Deep
+      description: Test deep and complex data structures with great flexibility.
+      url: https://metacpan.org/pod/Test::Deep
+    - title: Test::Deep::Matcher
+      description: ""
+      url: https://metacpan.org/pod/Test::Deep::Matcher
+    - title: Test::Harness
+      description: Run Perl standard test scripts with statistics
+      url: https://metacpan.org/pod/Test::Harness
+    - title: Test::Kantan
+      description: simple, flexible, fun "Testing framework"
+      url: https://metacpan.org/pod/Test::Kantan
+    - title: Test::More
+      description: ""
+      url: https://metacpan.org/pod/Test::More
+  - title: Test Double
+    links:
+    - title: Test::Exception
+      description: ""
+      url: https://metacpan.org/pod/Test::Exception
+    - title: Test::Fatal
+      description: Simple module for verifying exceptions.
+      url: https://metacpan.org/pod/Test::Fatal
+    - title: Test::Mock::Guard
+      description: Mocking package subroutines.
+      url: https://metacpan.org/pod/Test::Mock::Guard
+    - title: Test::MockTime
+      description: ""
+      url: https://metacpan.org/pod/Test::MockTime
+    - title: Test::mysqld
+      description: ""
+      url: https://metacpan.org/pod/Test::mysqld
+    - title: Test::TCP
+      description: Launch temporary TCP Server
+      url: https://metacpan.org/pod/Test::TCP
+    - title: Test::Time
+      description: Simple module for faking system time.
+      url: https://metacpan.org/pod/Test::Time
+  - title: Coverage
+    links:
+    - title: Devel::Cover
+      description: ""
+      url: https://metacpan.org/pod/Devel::Cover
+    - title: Devel::Cover::Report::Coveralls
+      description: Report to Coveralls
+      url: https://metacpan.org/pod/Devel::Cover::Report::Coveralls
+- title: Tools
+  description: Some useful tools
+  links:
+  - title: App::Ack
+    description: ack is a tool like grep, optimized for programmers.
+    url: https://metacpan.org/pod/App::Ack
+  - title: App::Nopaste
+    description: Post to various pastebins from the CLI
+    url: https://metacpan.org/pod/App::Nopaste
+  - title: Daiku
+    description: Make for Perl.
+    url: https://metacpan.org/pod/Daiku
+  - title: Data::Printer
+    description: Colored pretty-print of Perl data structures and objects.
+    url: https://metacpan.org/pod/Data::Printer
+  - title: Reply
+    description: Read-eval-print-loop(REPL) command-line tool.
+    url: https://metacpan.org/pod/Reply
+  - title: Riji
+    description: Static site generator using markdown and git mainly for blogging.
+    url: https://metacpan.org/pod/Riji
+  - title: Smart::Comments
+    description: Comments that do more than just sit there.
+    url: https://metacpan.org/pod/Smart::Comments
+  - title: Toolbox::Simple
+    description: Simplfy some common tasks in Perl.
+    url: https://metacpan.org/pod/Toolbox::Simple
+  - title: Script::Toolbox
+    description: Framework for the daily business scripts.
+    url: https://metacpan.org/pod/Script::Toolbox
+  - title: Devel::Kit
+    description: Handy toolbox of things to ease development/debugging.
+    url: https://metacpan.org/pod/Devel::Kit
+  - title: Config::Tiny
+    description: Read/Write .ini style files with as little code as possible
+    url: https://metacpan.org/pod/Config::Tiny
+- title: Type checking
+  links:
+  - title: MooseX::Types
+    description: Moose types management tool
+    url: https://metacpan.org/pod/MooseX::Types
+  - title: Type::Tiny
+    description: Tiny, yet comprehensive type library
+    url: https://metacpan.org/pod/Type::Tiny
+- title: Video
+  links:
+  - title: FFmpeg
+    description: Interface to FFmpeg, a video converter written in C
+    url: https://metacpan.org/pod/FFmpeg
+  - title: Video::Info
+    description: "Retrieve video properties such as: height width codec fps"
+    url: https://metacpan.org/pod/Video::Info
+  - title: Vlc::Engine
+    description: use Vlc media player with Perl
+    url: https://metacpan.org/pod/Vlc::Engine
+  - title: VideoLAN::LibVLC
+    description: Perl bindings for libvlc.so
+    url: https://metacpan.org/pod/VideoLAN::LibVLC
+  - title: Video::Generator
+    description: Perl class for video generation
+    url: https://metacpan.org/pod/Video::Generator
+- title: Web Frameworks
+  description: Libraries for developing Web applications
+  links:
+  - title: Amon2
+    description: ""
+    url: https://metacpan.org/pod/Amon2
+  - title: Catalyst
+    description: Overflowing with features. Very popular.
+    url: https://metacpan.org/pod/Catalyst
+  - title: Dancer
+    description: ([Official site](http://perldancer.org/))
+    url: https://metacpan.org/pod/Dancer
+  - title: Dancer2
+    description: ""
+    url: https://metacpan.org/pod/Dancer2
+  - title: Gantry
+    description: "Web application framework for mod\\_perl, cgi, etc."
+    url: https://metacpan.org/pod/Gantry
+  - title: Kelp
+    description: Plack-focused Perl web framework
+    url: https://metacpan.org/pod/Kelp
+  - title: Kossy
+    description: A Web framework with simple interface.
+    url: https://metacpan.org/pod/Kossy
+  - title: Mojolicious
+    description: An all in one framework.
+    url: https://metacpan.org/pod/Mojolicious
+  - title: Poet
+    description: a modern Perl web framework for Mason developers
+    url: https://metacpan.org/pod/Poet
+  subcategories:
+  - title: Middlewares
+    description: Libraries for creating HTTP middlewares
+    links:
+    - title: Gazelle
+      description: Preforked Plack Handler for performance freaks
+      url: https://metacpan.org/pod/Gazelle
+    - title: Plack
+      description: PSGI server implementation and utilities for Web applications.
+      url: https://metacpan.org/pod/Plack
+    - title: Server::Starter
+      description: Process manager with the "graceful restart" feature.
+      url: https://metacpan.org/pod/Server::Starter
+    - title: Starlet
+      description: High-performance PSGI Server
+      url: https://metacpan.org/pod/Starlet
+    - title: Starman
+      description: High-performance preforking PSGI/Plack web server
+      url: https://metacpan.org/pod/Starman
+    - title: Twiggy
+      description: Event-driven PSGI application server
+      url: https://metacpan.org/pod/Twiggy
+- title: Web Frameworks-Like
+  description: Somewhere between templates and full on frameworks
+  links:
+  - title: Embperl
+    description: Building dynamic Websites with Perl (sort of like Perl crossed with PHP)
+    url: https://metacpan.org/pod/Embperl
+  - title: Mason
+    description: Powerful, high-performance templating for the web and beyond
+    url: https://metacpan.org/pod/Mason
+- title: Web Scraping
+  description: Libraries for extracting some information from websites
+  links:
+  - title: Web::Scraper
+    description: ""
+    url: https://metacpan.org/pod/Web::Scraper
+  - title: WWW::Mechanize
+    description: ""
+    url: https://metacpan.org/pod/WWW::Mechanize
+  - title: WWW::Mechanize::PhantomJS
+    description: automate the PhantomJS browser
+    url: https://metacpan.org/pod/WWW::Mechanize::PhantomJS
+  - title: WWW::Scripter
+    description: For scripting web sites that have scripts
+    url: https://metacpan.org/pod/distribution/WWW-Scripter/lib/WWW/Scripter.pod
+  - title: WWW::Selenium
+    description: ""
+    url: https://metacpan.org/pod/WWW::Selenium
+- title: Network Security
+  description: Some great libraries for starting the world of Network security with Perl
+  links:
+  - title: Net::Pcap
+    description: Interface to the pcap LBL packet capture library
+    url: https://metacpan.org/pod/Net::Pcap
+  - title: Net::Ncap
+    description: Perl binding to the ncap network data capture library
+    url: https://metacpan.org/pod/Net::Ncap
+  - title: Net::Frame
+    description: Perl framework for frame crafting
+    url: https://metacpan.org/pod/Net::Frame
+  - title: NetPacket
+    description: assemble/disassemble network packets at the protocol level
+    url: https://metacpan.org/pod/NetPacket
+  - title: Net::Write
+    description: portable interface to open and send raw data to network
+    url: https://metacpan.org/pod/Net::Write
+  - title: Net::Analysis
+    description: Perl library for analysing network traffic
+    url: https://metacpan.org/pod/Net::Analysis
+  - title: Net::Silk
+    description: Perl's Interface to the SiLK network flow library
+    url: https://metacpan.org/pod/Net::Silk
+  - title: Net::Inspect
+    description: Perl library for inspection of data on various network layers
+    url: https://metacpan.org/pod/Net::Inspect
+  - title: Net::Tshark
+    description: Perl interface for Tshark network capture utility
+    url: https://metacpan.org/pod/Net::Tshark
+  - title: Net::Sharktools
+    description: Wireshark's packet inspection capabilities in Perl
+    url: https://metacpan.org/pod/Net::Sharktools
+  - title: File::PCAP
+    description: Read, Write and manipulate PCAP file format through Perl
+    url: https://metacpan.org/pod/File::PCAP
+  - title: Net::P0f
+    description: Perl interface to p0f utility, usefull for finger-printing os
+    url: https://metacpan.org/pod/Net::P0f
+  - title: Net::Pcap::Reassemble
+    description: Perl IP fragment reassembly for Net::Pcap
+    url: https://metacpan.org/pod/Net::Pcap::Reassemble
+  - title: Nagios::NRPE
+    description: Pure perl Nagios NRPE implementation
+    url: https://metacpan.org/pod/Nagios::NRPE
+  - title: Monitoring::Plugin
+    description: A family of perl modules to streamline writing Naemon, Nagios, Icinga or Shinken (and compatible) plugins
+    url: https://metacpan.org/pod/Monitoring::Plugin
+  - title: Net::Connection::Sniffer
+    description: practical Perl library for MiTM connections
+    url: https://metacpan.org/pod/Net::Connection::Sniffer
+  - title: Net::ARP
+    description: Library for crafting ARP packets
+    url: https://metacpan.org/pod/Net::ARP
+  - title: SNMPMonitor
+    description: Perl extension for writing SNMP Monitors
+    url: https://metacpan.org/pod/SNMPMonitor
+  - title: Net::LibNIDS
+    description: Perl interface for the Network Intrusion Detection System library
+    url: https://metacpan.org/pod/Net::LibNIDS
+  - title: Parse::Snort
+    description: Perl Snort rules parser
+    url: https://metacpan.org/pod/Parse::Snort
+  - title: Net::Wireless::802_11::WPA::CLI
+    description: Perl WPA_CLI interface
+    url: https://metacpan.org/pod/Net::Wireless::802_11::WPA::CLI
+  - title: IO::Socket::SSL::Intercept
+    description: library for intercepting SSL connections through Perl
+    url: https://metacpan.org/IO::Socket::SSL::Intercept
+- title: Metadata Forensics
+  description: General Metadata files parser, usefull during forensics investigations
+  links:
+  - title: Image::ExifTool
+    description: General metadata parser and viewer framework
+    url: https://metacpan.org/pod/distribution/Image-ExifTool/exiftool
+- title: Reverse Engineering
+  description: Libraries used for disassembly assembly operations, ELF files and bytecode
+  links:
+  - title: Disassembly
+    description: Decompiles binary bytecode to readable and recompilable bytecode assembler
+    url: https://metacpan.org/pod/distribution/B-C/script/disassemble
+  - title: Python::Bytecode
+    description: Parse Python bytecode
+    url: https://metacpan.org/pod/Python::Bytecode
+  - title: B::Bytecode
+    description: Compiles a Perl script into a bytecode format that could be loaded later
+    url: https://metacpan.org/pod/B::Bytecode
+  - title: Perf::ARM
+    description: Use ARM instructions in Perl
+    url: https://metacpan.org/pod/Perf::ARM
+  - title: Asm::Z80::Table
+    description: assemble / disassemble all Z80 CPU assembly instructions with Perl
+    url: https://metacpan.org/pod/Asm::Z80::Table
+  - title: X86::Disasm
+    description: Disassemble Intel x86 instructions with Perl
+    url: https://metacpan.org/pod/X86::Disasm
+  - title: Disassemble::X86
+    description: Another library for disassembe X86 instructions
+    url: https://metacpan.org/pod/Disassemble::X86
+  - title: X86::Udis86
+    description: Interface for the C Udis disassembler
+    url: https://metacpan.org/pod/X86::Udis86
+  - title: Asm::X86
+    description: List of instructions and registers of x86-compatible processors, validating and converting instructions and memory references
+    url: https://metacpan.org/pod/Asm::X86
+  - title: ELF::Writer
+    description: write and read executable ELF files
+    url: https://metacpan.org/pod/ELF::Writer
+- title: Other Awesome Lists
+  description: "Other amazingly awesome lists can be found in:"
+  links:
+  - title: bayandin/awesome-awesomeness
+    description: ""
+    url: https://github.com/bayandin/awesome-awesomeness
+  - title: emijrp/awesome-awesome
+    description: ""
+    url: https://github.com/emijrp/awesome-awesome
+  - title: fleveque/awesome-awesomes
+    description: ""
+    url: https://github.com/fleveque/awesome-awesomes
+  - title: sindresorhus/awesome
+    description: ""
+    url: https://github.com/sindresorhus/awesome
+  - title: t3chnoboy/awesome-awesome-awesome
+    description: ""
+    url: https://github.com/t3chnoboy/awesome-awesome-awesome

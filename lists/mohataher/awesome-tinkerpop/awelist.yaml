@@ -1,0 +1,270 @@
+- title: TinkerPop3 Libraries
+  subcategories:
+  - title: Implementations
+    links:
+    - title: TinkerPop3 implementation
+      description: Mirror of Apache TinkerPop.
+      url: https://github.com/apache/tinkerpop
+    - title: sqlg
+      description: Sqlg is a implementation of TinkerPop3 on a RDBMS.
+      url: https://github.com/pietermartin/sqlg
+    - title: blazegraph
+      description: TinkerPop3 [implementation](https://github.com/blazegraph/tinkerpop3) for Blaze Graph; a high performance graph database.
+      url: https://github.com/blazegraph/database
+    - title: tinkergraph-js
+      description: A pure JavaScript implementation of TinkerPop's TinkerGraph in-memory graph database.
+      url: https://github.com/jbmusso/tinkergraph-js
+    - title: gremlin-javascript
+      description: JavaScript graph database client for TinkerPop3 Gremlin Server.
+      url: https://github.com/jbmusso/gremlin-javascript
+    - title: Elastic Gremlin
+      description: TinkerPop3 implementation on Elasticsearch backend.
+      url: https://github.com/rmagen/elastic-gremlin
+    - title: Hadoop (Giraph)
+      description: OLAP graph processor using Giraph.
+      url: "http://tinkerpop.apache.org/docs/current/reference/#giraphgraphcomputer"
+    - title: Hadoop (Spark)
+      description: OLAP graph processor using Spark.
+      url: "http://tinkerpop.apache.org/docs/current/reference/#sparkgraphcomputer"
+    - title: IBM Graph
+      description: OLTP graph database as a service.
+      url: https://console.ng.bluemix.net/catalog/services/ibm-graph/
+    - title: Neo4j
+      description: OLTP graph database.
+      url: "http://tinkerpop.apache.org/docs/currentg/#neo4j-gremlin"
+    - title: Stardog
+      description: RDF graph database with OLTP and OLAP support.
+      url: http://stardog.com/
+    - title: TinkerGraph
+      description: In-memory OLTP and OLAP reference implementation.
+      url: "http://tinkerpop.apache.org/docs/current/reference/#tinkergraph-gremlin"
+    - title: Unipop
+      description: OLTP Elasticsearch and JDBC backed graph.
+      url: https://github.com/rmagen/unipop
+    - title: DuctileDB
+      description: Ductile DB is a graph database based on Hadoop/HBase which provides a vast set of features.
+      url: https://github.com/PureSolTechnologies/DuctileDB
+    - title: hgraphdb
+      description: HBase as a TinkerPop Graph Database.
+      url: https://github.com/rayokota/hgraphdb
+    - title: JanusGraph
+      description: "JanusGraph: an open-source, distributed graph database http://janusgraph.org"
+      url: https://github.com/JanusGraph/janusgraph
+    - title: JanusGraph for DynamoDB (Amazon)
+      description: The Amazon DynamoDB storage backend for JanusGraph.
+      url: https://github.com/awslabs/dynamodb-janusgraph-storage-backend
+    - title: orientdb-gremlin
+      description: TinkerPop3 Graph Structure Implementation for OrientDB.
+      url: https://github.com/orientechnologies/orientdb-gremlin
+  - title: Wrappers/Clients
+    subcategories:
+    - title: "C# .NET"
+      links:
+      - title: Teva Gremlin
+        description: "(.NET - C#) - A Gremlin Server driver for .NET."
+        url: https://www.nuget.org/packages/Teva.Common.Data.Gremlin/
+    - title: Clojure
+      links:
+      - title: ogre
+        description: Clojure library for querying TinkerPop graphs.
+        url: https://github.com/clojurewerkz/ogre
+      - title: scalajs-gremlin-client
+        description: "(scala) - A Gremlin-Server client with ad-hoc extensible, reactive, typeclass based API."
+        url: https://github.com/viagraphs/scalajs-gremlin-client
+    - title: Go
+      links:
+      - title: go-gremlin
+        description: Go graph database client for TinkerPop3 Gremlin Server.
+        url: https://github.com/go-gremlin/gremlin
+      - title: Gremgo
+        description: A fast, efficient, and easy-to-use Go client for the TinkerPop graph database stack.
+        url: https://github.com/qasaur/gremgo
+      - title: grammes
+        description: A Go package built to communicate with Apache TinkerPop™ Graph computing framework using Gremlin.
+        url: https://github.com/northwesternmutual/grammes
+    - title: Haskell
+      links:
+      - title: greskell-websocket
+        description: Haskell client for TinkerPop3 Gremlin Server.
+        url: https://github.com/debug-ito/greskell
+    - title: Java
+      links:
+      - title: gremlin-driver
+        description: "(java) - A Gremlin Server driver for Java."
+        url: "http://tinkerpop.apache.org/docs/current/reference/#connecting-via-java"
+      - title: neo4j-tinkerpop-api
+        description: Apache Licensed Neo4j API for TinkerPop3.
+        url: https://github.com/neo4j-contrib/neo4j-tinkerpop-api
+      - title: neo4j-gremlin-bolt
+        description: Allows use of the Apache Tinkerpop Java API with the neo4j server using the BOLT protocol.
+        url: https://github.com/SteelBridgeLabs/neo4j-gremlin-bolt
+      - title: Ferma
+        description: An ORM / OGM for the TinkerPop graph stack.
+        url: https://github.com/Syncleus/Ferma
+    - title: Javascript
+      links:
+      - title: ts-tinkerpop
+        description: Utilities for using TinkerPop3 via the node-java API in Typescript.
+        url: https://github.com/RedSeal-co/ts-tinkerpop
+      - title: gremlin-javascript
+        description: "(js) - A Gremlin Server driver for JavaScript."
+        url: https://github.com/jbmusso/gremlin-javascript
+    - title: PHP
+      links:
+      - title: gremlin-php
+        description: gremlin-server php driver compatible with TinkerPop3. It will allow you to connect to gremlin-server and it's backends (Neo4J, Titan, etc.).
+        url: https://github.com/PommeVerte/gremlin-php
+    - title: Python
+      links:
+      - title: Mogwai
+        description: TinkerPop3 Graph Database Library for Python.
+        url: https://github.com/platinummonkey/mogwai
+      - title: python-gremlin-rest
+        description: A REST-based client for Gremlin Server.
+        url: https://github.com/windj007/python-gremlin-rest
+      - title: gremlinclient
+        description: "An asynchronous Python 2/3 client for Gremlin Server that allows for flexible coroutine syntax - Trollius, Tornado, Asyncio."
+        url: https://github.com/davebshow/gremlinclient
+      - title: aiogremlin
+        description: "(python) - A Python 3 library based on asyncio and aiohttp that uses websockets to communicate with the Gremlin Server."
+        url: https://github.com/davebshow/aiogremlin
+      - title: gremlinrestclient
+        description: "(python) - Python 2/3 library that uses HTTP to communicate with the Gremlin Server over REST."
+        url: http://gremlinrestclient.readthedocs.org/en/latest/
+      - title: goblin
+        description: OGM for TinkerPop3 Gremlin Server.
+        url: https://github.com/ZEROFAIL/goblin
+      - title: goblin 3.5
+        description: A Python 3.5 rewrite of the TinkerPop 3 OGM Goblin.
+        url: https://github.com/davebshow/goblin
+    - title: Reactive
+      links:
+      - title: reactive-gremlin
+        description: "(scala) - An Akka HTTP Websocket Connector."
+        url: https://github.com/coreyauger/reactive-gremlin
+    - title: Scala
+      links:
+      - title: Gremlin Scala
+        description: Scala wrapper for Apache TinkerPop3 Graph DSL.
+        url: https://github.com/mpollmeier/gremlin-scala
+      - title: blueprints-scala
+        description: Tinkerpop Blueprints Scala.
+        url: https://github.com/anvie/blueprints-scala
+  - title: Query Languages
+    links:
+    - title: gremlin-py
+      description: Write pure Python Gremlin that can be sent to Gremlin Server.
+      url: https://github.com/emehrkay/gremlinpy
+    - title: gremlin-scala
+      description: A Scala language wrapper for TinkerPop3.
+      url: https://github.com/mpollmeier/gremlin-scala
+    - title: gremlin-template-string
+      description: A Javascript Gremlin language builder.
+      url: https://github.com/jbmusso/gremlin-template-string
+    - title: ipython-gremlin
+      description: Gremlin in IPython and Jupyter.
+      url: https://github.com/davebshow/ipython-gremlin
+    - title: ogre
+      description: A Clojure language wrapper for TinkerPop3.
+      url: http://ogre.clojurewerkz.org/
+    - title: Peapod
+      description: A new object-graph-wrapper for the Tinkerpop3 graph stack.
+      url: https://github.com/bayofmany/peapod
+    - title: sparql-gremlin
+      description: A SPARQL to Gremlin traversal compiler.
+      url: https://github.com/dkuppitz/sparql-gremlin
+    - title: sql-gremlin
+      description: A SQL to Gremlin traversal compiler.
+      url: https://github.com/twilmes/sql-gremlin
+    - title: greskell
+      description: Haskell binding for Gremlin graph query language
+      url: https://github.com/debug-ito/greskell
+    - title: Cypher for Gremlin
+      description: Cypher for Gremlin adds Cypher support to any Gremlin graph database.
+      url: https://github.com/opencypher/cypher-for-gremlin
+- title: TinkerPop 2 Libraries
+  links:
+  - title: Ferma
+    description: An ORM / OGM for the TinkerPop graph stack.
+    url: https://github.com/Syncleus/Ferma
+  - title: Frames
+    description: An Object to Graph Framework.
+    url: https://github.com/tinkerpop/frames
+  - title: Archimedes
+    description: Clojure library for Blueprints (part of the TinkerPop graph stack).
+    url: https://github.com/clojurewerkz/archimedes
+  - title: AccumuloGraph
+    description: An implementation of TinkerPop Blueprints using Accumulo.
+    url: https://github.com/JHUAPL/AccumuloGraph
+  - title: Frontenac
+    description: A .NET port of the TinkerPop Stack.
+    url: https://github.com/Loupi/Frontenac
+  - title: Mogwai
+    description: TinkerPop 2 Graph Database Library for Python.
+    url: https://github.com/platinummonkey/mogwai
+  - title: spring-data-gremlin
+    description: Spring data gremlin makes it easier to implement Graph based repositories. This module extends Spring Data to allow support for potentially any Graph database that implements the TinkerPop Blueprints 2.x API.
+    url: https://github.com/gjrwebber/spring-data-gremlin
+  - title: blueprints-scala
+    description: TinkerPop Blueprints Scala.
+    url: https://github.com/anvie/blueprints-scala
+- title: Communities
+  links:
+  - title: Gremlin-users
+    description: Mailing list for Gremlin users.
+    url: "https://groups.google.com/forum/#!forum/gremlin-users"
+  - title: Stack Overflow
+    description: Stack Overflow has a relatively active community.
+    url: http://stackoverflow.com/questions/tagged/tinkerpop3
+  - title: TinkerPop-dev
+    description: Mailing list for TP3 deverlopers.
+    url: http://mail-archives.apache.org/mod_mbox/incubator-tinkerpop-dev/
+- title: People to Follow
+  links:
+  - title: Marko Rodriguez
+    description: Founder of TinkerPop and Aurelius.
+    url: https://markorodriguez.com/
+  - title: Stephen Mallette
+    description: Senior developer for Gremlin, TinkerPop and Titan DB.
+    url: https://twitter.com/spmallette?lang=en-gb
+  - title: Daniel Kuppitz
+    description: One of the main developers of Gremlin.
+    url: https://about.me/daniel.kuppitz
+  - title: Jason Plurad
+    description: Senior Developer at IBM. TinkerPop committer and active on the community.
+    url: https://github.com/pluradj
+- title: Tutorials and Resources
+  links:
+  - title: Introduction to Gremlin
+    description: Official introduction to the Gremlin language.
+    url: http://tinkerpop.apache.org/gremlin.html
+  - title: Datastax Introduction
+    description: A tutorial provided by Datastax to Gremlin and TinkerPop3.
+    url: https://academy.datastax.com/resources/getting-started-tinkerpop-and-gremlin
+  - title: TinkerPop Book
+    description: A long promised book for Tinkeprop but never fulfilled until now. You cans till request a notification.
+    url: http://www.tinkerpopbook.com/
+  - title: Linux Foundation Presentation
+    description: A presentation by Linux Foundation given by David Robinson at IBM aboit Apache TinkerPop3.
+    url: http://events.linuxfoundation.org/sites/events/files/slides/ApacheCon2015TinkerPop3.pdf
+  - title: Getting Started with TinkerPop
+    description: Learn the basics of getting up and going with TinkerPop.
+    url: http://tinkerpop.apache.org/docs/current/tutorials/getting-started/
+  - title: The Gremlin Console
+    description: Discusses uses cases of the Gremlin Console and usage patterns.
+    url: http://tinkerpop.apache.org/docs/current/tutorials/the-gremlin-console/
+  - title: Gremlin Recipes
+    description: Reference for common traversal patterns and style.
+    url: http://tinkerpop.apache.org/docs/3.2.1-SNAPSHOT/recipes/
+  - title: Gremlin Language Variants
+    description: Learn how to embed Gremlin in a host programming language.
+    url: http://tinkerpop.apache.org/docs/3.2.1-SNAPSHOT/tutorials/gremlin-language-variants/
+  - title: SQL2Gremlin
+    description: Learn Gremlin using typical patterns found when querying data with SQL.
+    url: http://sql2gremlin.com/
+  - title: Getting Started with Graph Databases
+    description: Compares relational databases to graph databases and SQL to Gremlin.
+    url: https://academy.datastax.com/demos/getting-started-graph-databases
+  - title: Graph
+    description: "Graph Databases, Gremlin and TinkerPop - A Tutorial."
+    url: https://github.com/krlawrence/graph

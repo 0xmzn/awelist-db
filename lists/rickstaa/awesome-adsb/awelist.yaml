@@ -1,0 +1,205 @@
+- title: Docs and Quickstarts
+  links:
+  - title: ADS-B Docker guide
+    description: Everything you want to know about ADS-B reception, decoding and sharing.
+    url: https://sdr-enthusiasts.gitbook.io/ads-b/
+  - title: ADS-B equipment guide
+    description: A excellent ADS-B hardware guide written by the community.
+    url: https://sdr-enthusiasts.gitbook.io/ads-b/intro/equipment-needed
+  - title: PiAware ADS-B tutorial
+    description: FlightAware's ADS-B setup tutorial.
+    url: https://flightaware.com/adsb/piaware/build/
+  - title: ADSB-B transponders guide
+    description: A guide explaining the difference between 978 and 1090 MHz transponders.
+    url: https://www.sportys.com/blog/ads-b-out-questions-1090-978/
+- title: Books and Articles
+  links:
+  - title: "The 1090 Megahertz Riddle - Junzi Sun"
+    description: A Guide to Decoding Mode S and ADS-B Signals.
+    url: https://mode-s.org/decode/index.html
+- title: ADS-B Aggregators
+  subcategories:
+  - title: Open source orientated
+    links:
+    - title: airplanes.live
+      description: The mission of Airplanes.Live is to aggregate and provide access to a comprehensive repository of unfiltered aviation data. Offers map and free API.
+      url: https://airplanes.live
+    - title: ADSB One
+      description: A one-stop resource for all aero-related information and a community-driven aggregator for aero-feed data legally dedicated to the public interest.
+      url: https://adsb.one
+    - title: adsb.fi
+      description: A community-driven flight tracker with hundreds of feeders worldwide that provides open and unfiltered access to worldwide air traffic data.
+      url: https://adsb.fi
+    - title: ADSB.lol
+      description: A completely open-source and community-driven flight tracker that displays and provides [ODbL-licensed](https://opendatacommons.org/licenses/odbl/summary/) data via a [free API](https://api.adsb.lol/) as well as [free historical data](https://github.com/adsblol/globe_history).
+      url: https://adsb.lol
+  - title: Community driven
+    links:
+    - title: ADSBHub.org
+      description: A service for real-time ADS-B data sharing and exchange between plane tracking enthusiasts, plane spotters, radio amateurs and professionals interested in developing ADS-B-related software.
+      url: https://www.adsbhub.org
+    - title: TheAirTraffic
+      description: A community-driven ADS-B aggregator dedicated to keeping the air-tracking data on their site open and unfiltered.
+      url: https://theairtraffic.com
+    - title: PlaneSpotters.net
+      description: A civil aviation database and aggregator with a large collection of aircraft photos and information.
+      url: https://www.planespotters.net
+    - title: Plane.watch
+      description: A community hosted flight tracker.
+      url: https://www.plane.watch
+    - title: www.live-military-mode-s.eu
+      description: A community driven flight tracker that is focused at tracking military aircraft.
+      url: https://www.live-military-mode-s.eu
+    - title: adsb.chaos-consulting.de
+      description: A non-commercial tracker for flights, ships, and radiosondes managed by enthusiasts. Focuses on the contributions of individual feeding stations.
+      url: https://adsb.chaos-consulting.de
+  - title: Non-profits
+    links:
+    - title: Opensky Network
+      description: The OpenSky Network is a non-profit association based in Switzerland that provides open access to flight tracking control data. It was set up as a research project by several universities and government entities to improve the security, reliability and efficiency of the airspace.
+      url: https://opensky-network.org
+  - title: Commercial
+    links:
+    - title: FlightAware
+      description: "[^1] - An American multinational technology company that provides real-time, historical, and predictive flight tracking data and products."
+      url: https://flightaware.com
+    - title: FlightRadar24
+      description: "[^1] - A Swedish internet-based service that shows real-time aircraft flight tracking information on a map."
+      url: https://www.flightradar24.com
+    - title: RadarBox
+      description: "[^1] - A Tampa-based global flight tracking and data services company that offers worldwide commercial and general aviation flight tracking."
+      url: https://www.radarbox.com
+    - title: ADS-B Exchange
+      description: A flight tracking company that offers high fidelity, stable, and secure flight tracking service. It was started by volunteers and flight enthusiasts but was recently acquired by [JETNET](https://www.jetnet.com/).
+      url: https://www.adsbexchange.com/
+    - title: PlaneFinder.net
+      description: "[^1] - A United Kingdom-based real-time flight tracking service shows global flight data like flight numbers, how fast an aircraft moves, elevation, and travel destination."
+      url: https://planefinder.net
+    - title: AvDelphi
+      description: An aviation data and services company that shows airframes, registrations, types, airports and flights, radar and nav points, and owner and flight histories.
+      url: https://www.avdelphi.com
+    - title: RadarVirtuel
+      description: A flight data collector that offers premium features. Its primary focus is collecting information about traffic around smaller airports worldwide.
+      url: https://www.radarvirtuel.com
+  - title: Other
+    links:
+    - title: Airframes.io
+      description: Airframes is an aircraft-related aggregation service that receives ACARS, VDL, HFDL, and SATCOM data from volunteers worldwide. It collaborates closely with ADS-B aggregators and works with ADS-B data internally.
+      url: https://app.airframes.io/
+    - title: gcmb.io
+      description: ADS-B data from ABSBHub.org published via the MQTT protocol.
+      url: https://gcmb.io/adsb/adsb
+- title: Software
+  subcategories:
+  - title: General
+    links:
+    - title: readsb
+      description: ADS-B decoder swiss knife.
+      url: https://github.com/wiedehopf/readsb
+    - title: dump1090
+      description: A simple Mode S decoder for RTLSDR devices.
+      url: https://github.com/MalcolmRobb/dump1090
+    - title: flightmon
+      description: Simple command-line "GUI" for showing current dump1090/readsb data.
+      url: https://github.com/mik3y/flightmon
+    - title: sdr-enthusiasts/plane-alert-db
+      description: "A list of exciting aircraft - Governments, Dictators, Military, Historical and just plain odd."
+      url: https://github.com/sdr-enthusiasts/plane-alert-db
+    - title: junzis/pyModeS
+      description: A python decoder for Mode S and ADS-B signals.
+      url: https://github.com/junzis/pyModeS
+    - title: adsb_actions
+      description: Python tool to detect, act on, and visualize ADS-B traffic and events.
+      url: https://github.com/eastham/adsb_actions
+  - title: Feeding
+    links:
+    - title: sdr-enthusiasts/docker-adsb-ultrafeeder
+      description: All-in-one ADSB container with readsb, tar1090, graphs1090, autogain, multi-feeder, and mlat-hub built in.
+      url: https://github.com/sdr-enthusiasts/docker-adsb-ultrafeeder
+    - title: adsbfi/adsb-fi-scripts
+      description: Easy to use feeder install script for feeding to adsb.fi.
+      url: https://github.com/adsbfi/adsb-fi-scripts
+    - title: adsblol/feed
+      description: Easy to use, container-based MLAT/ADS-B/ACARS/VDL2 multi feed client. Powered by [SDR-Enthusiasts](https://github.com/sdr-enthusiasts) images.
+      url: https://github.com/adsblol/feed
+    - title: adsb.im
+      description: Simple to use ADS-B Feeder Images. Setup a single board computer (such as Raspberry Pi) to receive and share aircraft ADS-B position reports without command line/terminal skills required. Allows sharing data with both open-source and commercial flight tracking websites.
+      url: https://adsb.im/home
+  - title: Visualisation
+    links:
+    - title: wiedehopf/tar1090
+      description: A great way to view your ADS-B data.
+      url: https://github.com/wiedehopf/tar1090
+    - title: amnesica/BelugaProject
+      description: A web application that displays data of one or multiple, local ADS-B feeders and AIS-data along with additional information on a map interface in the browser.
+      url: https://github.com/amnesica/BelugaProject
+    - title: Grafana
+      description: Open source analytics and monitoring solution for every database.
+      url: https://grafana.com/
+    - title: AndrewCTF/velocity
+      description: A self-hosted flight and ship tracker on a 3D globe that records every position it sees so you can replay any moment, and folds in your own receiver's tar1090 or readsb feed.
+      url: https://github.com/AndrewCTF/velocity
+    - title: blindp3w/readsbstats
+      description: Self-hosted flight history and statistics web UI for readsb. Stores positions in SQLite with per-flight track maps, a flagged aircraft gallery, a watchlist, a Telegram bot and receiver metrics.
+      url: https://github.com/blindp3w/readsbstats
+  - title: Apps
+    links:
+    - title: d4rken/adsb-meta-tracker
+      description: An Android ADS-B Meta Tracker that shows metadata about ADS-B aggregators.
+      url: https://github.com/d4rken/adsb-meta-tracker
+    - title: AirPing
+      description: An iOS app that turns your tar1090 or readsb instance into a mobile flight tracker.
+      url: https://airping.app
+    - title: Overhead 1090
+      description: Native iPhone, iPad and Apple TV client for PiAware/dump1090-compatible receivers with a live radar map, logbook, daily reports and notable-sighting alerts. Local-network only, paid app.
+      url: https://overhead1090.com
+  - title: Social
+    links:
+    - title: docker-planefence
+      description: A little tool that can be used to log, display and tweet the aircraft that come within range of your receiver (i.e. the fence).
+      url: https://github.com/kx1t/docker-planefence
+    - title: Jxck-S/plane-notify
+      description: Notify if a selected plane has taken off or landed using OpenSky or ADS-B Exchange data.
+      url: https://github.com/Jxck-S/plane-notify
+- title: ADS-B Derived Data
+  links:
+  - title: aircraft-flight-schedules
+    description: Open-source datasets featuring global, high-level flight schedules extracted from worldwide aircraft ADS-B position transmissions (2024+ onwards). Covers all flights globally as long as within coverage of the [ADSBlol](https://adsb.lol/) initiative.
+    url: https://github.com/MrAirspace/aircraft-flight-schedules
+- title: Hardware
+  subcategories:
+  - title: SBC
+    links:
+    - title: Raspberry Pi
+      description: Small single-board computers developed in the United Kingdom.
+      url: https://www.raspberrypi.org/
+    - title: Orange Pi
+      description: Single-board computers created using OS cost-effective hardware.
+      url: http://www.orangepi.org/html/hardWare/computerAndMicrocontrollers/details/Orange-Pi-5.html
+    - title: Banana Pi
+      description: Single-bard computers created by a Chinese open-source hardware community.
+      url: https://banana-pi.org/
+  - title: Receivers
+    links:
+    - title: FlightAware ADS-B USB receivers
+      description: ADS-B USB receivers made by FlightAware.
+      url: https://flightaware.store/collections/radio-dongles
+    - title: AirNav RadarBox ADS-B USB receivers
+      description: ADS-B USB receivers made by RadarBox.
+      url: https://www.radarbox.com/store
+    - title: RTL-SDR DONGLES
+      description: A premium RTL-SDR dongle provider focused on maintaining fair retail pricing.
+      url: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/
+  - title: Filters
+    links:
+    - title: FlightAware Signal filters
+      description: Different signal filters made by FlightAware.
+      url: https://flightaware.store/collections/signal-filters
+  - title: Antennas
+    links:
+    - title: Vinnant antennas
+      description: Specialized premium antennas made in Slovakia.
+      url: https://vinnant.sk/
+    - title: DPD antennas
+      description: High-quality antennas for various radio services produced in the USA.
+      url: https://dpdproductions.com/

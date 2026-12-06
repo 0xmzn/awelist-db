@@ -1,0 +1,667 @@
+- title: Getting Started
+  links:
+  - title: React Native
+    description: Official documentation, including environment setup, guides, and API reference.
+    url: https://reactnative.dev
+  - title: Expo
+    description: "The recommended framework for building React Native apps: file-based routing, native modules, builds, and updates out of the box."
+    url: https://expo.dev
+  - title: React Native Directory
+    description: Searchable, filterable directory of React Native libraries with maintenance and New Architecture compatibility signals.
+    url: https://reactnative.directory
+  - title: Upgrade Helper
+    description: Web tool that shows the exact diff between two React Native versions for painless upgrades.
+    url: https://github.com/react-native-community/upgrade-helper
+  - title: rn-diff-purge
+    description: The raw version-to-version diffs powering Upgrade Helper.
+    url: https://github.com/react-native-community/rn-diff-purge
+  - title: Expo Examples
+    description: Example projects demonstrating Expo APIs and integrations.
+    url: https://github.com/expo/examples
+- title: AI-Assisted Development
+  description: Tools for building React Native apps with AI agents, and for putting AI inside your apps.
+  subcategories:
+  - title: Agents & Skills
+    links:
+    - title: Expo AI Agents Guide
+      description: "Expo's official documentation for AI-native development: agent setup, llms.txt, and best practices."
+      url: https://docs.expo.dev/agents/
+    - title: Claude Code + Expo
+      description: Official guide for building, debugging, and deploying Expo apps with Claude Code.
+      url: https://docs.expo.dev/agents/claude/
+    - title: Expo Skills
+      description: Agent skills that give coding agents Expo-specific knowledge and best practices.
+      url: https://github.com/expo/skills
+    - title: Agent Skills
+      description: Anthropic's public repository of agent skills, usable with Claude Code and other agents.
+      url: https://github.com/anthropics/skills
+  - title: MCP Servers
+    links:
+    - title: Expo MCP
+      description: "Expo-hosted MCP server: EAS logs, documentation search, and deployment workflows from any MCP-capable agent."
+      url: https://docs.expo.dev/mcp/
+    - title: mobile-mcp
+      description: MCP server for mobile automation on iOS, Android, emulators, simulators, and real devices.
+      url: https://github.com/mobile-next/mobile-mcp
+    - title: ios-simulator-mcp
+      description: "MCP server for driving the iOS simulator: interact with UI, take screenshots, inspect the view hierarchy."
+      url: https://github.com/joshuayoes/ios-simulator-mcp
+    - title: Maestro
+      description: E2E testing framework with a built-in MCP server, letting agents run flows and control devices.
+      url: https://maestro.dev
+  - title: On-Device AI
+    links:
+    - title: react-native-executorch
+      description: Declarative on-device AI inference powered by ExecuTorch, from Software Mansion.
+      url: https://github.com/software-mansion/react-native-executorch
+    - title: llama.rn
+      description: React Native binding of llama.cpp for running LLMs on device.
+      url: https://github.com/mybigday/llama.rn
+    - title: react-native-fast-tflite
+      description: High-performance TensorFlow Lite inference with GPU acceleration.
+      url: https://github.com/mrousavy/react-native-fast-tflite
+    - title: AI SDK
+      description: The AI toolkit for TypeScript; works in Expo and React Native apps for chat, streaming, and tool use.
+      url: https://github.com/vercel/ai
+  - title: AI App Builders
+    links:
+    - title: a0.dev
+      description: Generates complete React Native apps from a prompt and ships them to the app stores.
+      url: https://a0.dev
+    - title: Rork
+      description: AI app builder that generates Expo/React Native projects compiling to native iOS, Android, and web.
+      url: https://rork.com
+- title: Components
+  subcategories:
+  - title: UI
+    links:
+    - title: react-native-paper
+      description: Material Design components for Android and iOS.
+      url: https://github.com/callstack/react-native-paper
+    - title: React Native Elements
+      description: Cross-platform UI toolkit with themed, composable components.
+      url: https://github.com/react-native-elements/react-native-elements
+    - title: Tamagui
+      description: Universal UI kit and style system with an optimizing compiler, 100% parity between React Native and web.
+      url: https://github.com/tamagui/tamagui
+    - title: gluestack-ui
+      description: Copy-paste components and patterns built on Tailwind-style utility classes.
+      url: https://github.com/gluestack/gluestack-ui
+    - title: react-native-ui-kitten
+      description: UI library based on the Eva Design System with theming support.
+      url: https://github.com/akveo/react-native-ui-kitten
+    - title: NativeBase
+      description: Mobile-first, accessible component library for React Native and web.
+      url: https://github.com/GeekyAnts/NativeBase
+    - title: Shoutem UI
+      description: Customizable set of styled components for React Native.
+      url: https://github.com/shoutem/ui
+    - title: react-native-vector-icons
+      description: Customizable icon sets with support for styling and image sources.
+      url: https://github.com/oblador/react-native-vector-icons
+    - title: lottie-react-native
+      description: Render After Effects animations natively.
+      url: https://github.com/lottie-react-native/lottie-react-native
+    - title: react-native-svg
+      description: SVG rendering for React Native and web.
+      url: https://github.com/software-mansion/react-native-svg
+    - title: react-native-svg-transformer
+      description: Import SVG files as components, like on the web.
+      url: https://github.com/kristerkari/react-native-svg-transformer
+    - title: react-native-modal
+      description: Enhanced, animated, customizable modal.
+      url: https://github.com/react-native-modal/react-native-modal
+    - title: react-native-blur
+      description: Native blur view component.
+      url: https://github.com/margelo/react-native-blur
+    - title: react-native-blurhash
+      description: Colorful blurry placeholders while content loads.
+      url: https://github.com/mrousavy/react-native-blurhash
+    - title: react-native-calendars
+      description: Feature-rich calendar components.
+      url: https://github.com/wix/react-native-calendars
+    - title: react-native-date-picker
+      description: Native date and time picker for Android and iOS.
+      url: https://github.com/henninghall/react-native-date-picker
+    - title: react-native-reanimated-carousel
+      description: Swiper/carousel built entirely on Reanimated, the successor to snap-carousel.
+      url: https://github.com/dohooo/react-native-reanimated-carousel
+    - title: react-native-pager-view
+      description: Native ViewPager and UIPageViewController wrapper.
+      url: https://github.com/callstack/react-native-pager-view
+    - title: react-native-copilot
+      description: Step-by-step walkthrough tooltips for onboarding.
+      url: https://github.com/mohebifar/react-native-copilot
+    - title: react-native-super-grid
+      description: Responsive grid view.
+      url: https://github.com/saleel/react-native-super-grid
+    - title: react-native-circular-progress
+      description: Animated circular progress indicators.
+      url: https://github.com/bartgryszko/react-native-circular-progress
+    - title: react-native-progress-steps
+      description: Customizable progress stepper.
+      url: https://github.com/colbymillerdev/react-native-progress-steps
+    - title: react-native-confirmation-code-field
+      description: OTP/confirmation code input for iOS, Android, and web.
+      url: https://github.com/retyui/react-native-confirmation-code-field
+    - title: react-native-qrcode-svg
+      description: QR code generator based on react-native-svg.
+      url: https://github.com/Expensify/react-native-qrcode-svg
+    - title: react-native-country-picker-modal
+      description: Country picker with flags, search, and localization.
+      url: https://github.com/xcarpentier/react-native-country-picker-modal
+    - title: react-native-hole-view
+      description: Cut touch-through holes anywhere, perfect for onboarding highlights.
+      url: https://github.com/ibitcy/react-native-hole-view
+  - title: Lists
+    links:
+    - title: FlashList
+      description: Shopify's fast and performant list, a drop-in replacement for FlatList.
+      url: https://github.com/Shopify/flash-list
+    - title: Legend List
+      description: High-performance list in pure JS, built for the New Architecture.
+      url: https://github.com/LegendApp/legend-list
+    - title: recyclerlistview
+      description: The recycling listview that pioneered high-performance lists in React Native.
+      url: https://github.com/Flipkart/recyclerlistview
+  - title: Navigation
+    links:
+    - title: React Navigation
+      description: The standard routing and navigation library for React Native.
+      url: https://github.com/react-navigation/react-navigation
+    - title: Expo Router
+      description: File-based routing for universal React Native apps, built on React Navigation.
+      url: https://docs.expo.dev/router/introduction/
+    - title: react-native-navigation
+      description: Wix's fully native navigation solution.
+      url: https://github.com/wix/react-native-navigation
+    - title: react-native-screens
+      description: Native navigation primitives that back React Navigation's native stack.
+      url: https://github.com/software-mansion/react-native-screens
+    - title: react-native-bottom-tabs
+      description: Truly native bottom tab bars (SwiftUI and Material) for React Native.
+      url: https://github.com/callstack/react-native-bottom-tabs
+  - title: Sheets, Menus & Toasts
+    links:
+    - title: react-native-bottom-sheet
+      description: Performant, interactive bottom sheet with configurable gestures.
+      url: https://github.com/gorhom/react-native-bottom-sheet
+    - title: react-native-true-sheet
+      description: The true native bottom sheet experience.
+      url: https://github.com/lodev09/react-native-true-sheet
+    - title: react-native-actions-sheet
+      description: Cross-platform ActionSheet with a flexible API.
+      url: https://github.com/ammarahm-ed/react-native-actions-sheet
+    - title: Zeego
+      description: Menus for React Native done right — truly native dropdown and context menus.
+      url: https://github.com/nandorojo/zeego
+    - title: Burnt
+      description: Native toasts and alerts for iOS and Android.
+      url: https://github.com/nandorojo/burnt
+    - title: react-native-root-toast
+      description: Pure JavaScript toast solution.
+      url: https://github.com/magicismight/react-native-root-toast
+    - title: react-native-flash-message
+      description: Flashbar and top-notification alerts.
+      url: https://github.com/lucasferreira/react-native-flash-message
+    - title: react-native-notifier
+      description: Fast and simple in-app notifications.
+      url: https://github.com/seniv/react-native-notifier
+    - title: react-native-popup-menu
+      description: Extensible popup menu component.
+      url: https://github.com/instea/react-native-popup-menu
+  - title: Forms & Keyboard
+    links:
+    - title: React Hook Form
+      description: Performant form state management and validation for React and React Native.
+      url: https://github.com/react-hook-form/react-hook-form
+    - title: Formik
+      description: Build forms without the tears.
+      url: https://github.com/jaredpalmer/formik
+    - title: react-native-keyboard-controller
+      description: Keyboard manager that works identically on iOS and Android.
+      url: https://github.com/kirillzyusko/react-native-keyboard-controller
+    - title: react-native-picker-select
+      description: Picker emulating the native select interface.
+      url: https://github.com/lawnstarter/react-native-picker-select
+    - title: react-native-autocomplete-input
+      description: Pure JavaScript autocomplete input.
+      url: https://github.com/byteburgers/react-native-autocomplete-input
+    - title: react-native-masked-text
+      description: Masked text and input components.
+      url: https://github.com/bhrott/react-native-masked-text
+    - title: react-native-credit-card-input
+      description: Cross-platform credit card input.
+      url: https://github.com/sbycrosz/react-native-credit-card-input
+    - title: react-native-multiple-select
+      description: Simple multi-select component.
+      url: https://github.com/toystars/react-native-multiple-select
+  - title: Text & Rich Content
+    links:
+    - title: react-native-live-markdown
+      description: Drop-in TextInput replacement with live Markdown formatting, by Expensify.
+      url: https://github.com/Expensify/react-native-live-markdown
+    - title: react-native-markdown-display
+      description: 100% CommonMark-compatible Markdown renderer.
+      url: https://github.com/iamacup/react-native-markdown-display
+    - title: react-native-hyperlink
+      description: Make URLs, emails, and fuzzy links clickable.
+      url: https://github.com/obipawan/react-native-hyperlink
+    - title: react-native-html-to-pdf
+      description: Convert HTML strings to PDF documents.
+      url: https://github.com/christopherdro/react-native-html-to-pdf
+    - title: react-native-responsive-fontsize
+      description: Responsive font sizes based on device screen size.
+      url: https://github.com/heyman333/react-native-responsive-fontsize
+  - title: Image & Camera
+    links:
+    - title: react-native-vision-camera
+      description: Powerful, high-performance camera library with frame processors.
+      url: https://github.com/mrousavy/react-native-vision-camera
+    - title: expo-image
+      description: Fast, modern image component with caching and blurhash support.
+      url: https://docs.expo.dev/versions/latest/sdk/image/
+    - title: react-native-image-picker
+      description: Native UI for selecting photos and videos.
+      url: https://github.com/react-native-image-picker/react-native-image-picker
+    - title: react-native-image-crop-picker
+      description: Image picker with camera, cropping, and compression.
+      url: https://github.com/ivpusic/react-native-image-crop-picker
+    - title: react-native-camera-kit
+      description: High-performance camera library with barcode scanning, by Tesla.
+      url: https://github.com/teslamotors/react-native-camera-kit
+    - title: react-native-image-resizer
+      description: Resize local images natively.
+      url: https://github.com/bamlab/react-native-image-resizer
+  - title: Video & Audio
+    links:
+    - title: react-native-video
+      description: The Video component for React Native.
+      url: https://github.com/TheWidlarzGroup/react-native-video
+    - title: expo-video
+      description: Modern video playback built for Expo and the New Architecture.
+      url: https://docs.expo.dev/versions/latest/sdk/video/
+    - title: react-native-track-player
+      description: "Full-featured audio player: background playback, Android Auto, CarPlay, lock-screen controls."
+      url: https://github.com/doublesymmetry/react-native-track-player
+    - title: react-native-audio-api
+      description: High-performance audio engine implementing the Web Audio API.
+      url: https://github.com/software-mansion/react-native-audio-api
+    - title: react-native-sound
+      description: Play sound clips natively.
+      url: https://github.com/zmxv/react-native-sound
+    - title: react-native-webrtc
+      description: WebRTC for React Native.
+      url: https://github.com/react-native-webrtc/react-native-webrtc
+  - title: Maps & Location
+    links:
+    - title: react-native-maps
+      description: MapView components for iOS and Android.
+      url: https://github.com/react-native-maps/react-native-maps
+    - title: rnmapbox/maps
+      description: Mapbox maps for custom map experiences.
+      url: https://github.com/rnmapbox/maps
+    - title: react-native-background-geolocation
+      description: Battery-conscious background location with motion detection.
+      url: https://github.com/transistorsoft/react-native-background-geolocation
+    - title: react-native-map-link
+      description: Open the user's preferred maps app.
+      url: https://github.com/tschoffelen/react-native-map-link
+    - title: react-native-google-places-autocomplete
+      description: Customizable Google Places autocomplete.
+      url: https://github.com/FaridSafi/react-native-google-places-autocomplete
+  - title: Charts
+    links:
+    - title: victory-native-xl
+      description: Charting built on Skia and Reanimated with a focus on performance.
+      url: https://github.com/FormidableLabs/victory-native-xl
+    - title: react-native-graph
+      description: Beautiful, high-performance line graphs built with Skia.
+      url: https://github.com/margelo/react-native-graph
+    - title: react-native-gifted-charts
+      description: Bar, line, area, pie, donut, and stacked charts.
+      url: https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts
+  - title: Animation & Gestures
+    links:
+    - title: react-native-reanimated
+      description: The standard for performant animations, running on the UI thread.
+      url: https://github.com/software-mansion/react-native-reanimated
+    - title: react-native-gesture-handler
+      description: Declarative, native-driven gesture system.
+      url: https://github.com/software-mansion/react-native-gesture-handler
+    - title: react-native-skia
+      description: High-performance 2D graphics with the Skia rendering engine.
+      url: https://github.com/Shopify/react-native-skia
+    - title: Moti
+      description: Universal animation library powered by Reanimated, with a Framer Motion-like API.
+      url: https://github.com/nandorojo/moti
+    - title: react-native-animatable
+      description: Declarative transitions and standard animations.
+      url: https://github.com/oblador/react-native-animatable
+    - title: TypeGPU
+      description: Type-safe WebGPU toolkit for advanced GPU work.
+      url: https://github.com/software-mansion/TypeGPU
+  - title: Styling & Design Systems
+    links:
+    - title: NativeWind
+      description: Tailwind CSS for React Native.
+      url: https://github.com/nativewind/nativewind
+    - title: Unistyles
+      description: C++-powered StyleSheet superset with themes and breakpoints, built for the New Architecture.
+      url: https://github.com/jpudysz/react-native-unistyles
+    - title: styled-components
+      description: CSS-in-JS styling that also targets React Native.
+      url: https://github.com/styled-components/styled-components
+    - title: Emotion
+      description: High-performance CSS-in-JS style composition.
+      url: https://github.com/emotion-js/emotion
+    - title: react-native-typography
+      description: Pixel-perfect, native-looking typographic styles.
+      url: https://github.com/hectahertz/react-native-typography
+    - title: Stacks
+      description: Layout primitives for building consistent UIs.
+      url: https://github.com/grapp-dev/stacks
+    - title: react-native-edge-to-edge
+      description: Effortless edge-to-edge display on Android.
+      url: https://github.com/zoontek/react-native-edge-to-edge
+    - title: react-native-safe-area-context
+      description: Flexible safe area inset handling.
+      url: https://github.com/AppAndFlow/react-native-safe-area-context
+  - title: Internationalization
+    links:
+    - title: react-native-localize
+      description: "Toolbox for app localization: locales, timezones, currencies."
+      url: https://github.com/zoontek/react-native-localize
+  - title: System & Device
+    links:
+    - title: react-native-device-info
+      description: Device information for iOS and Android.
+      url: https://github.com/react-native-device-info/react-native-device-info
+    - title: react-native-permissions
+      description: Unified permissions API.
+      url: https://github.com/zoontek/react-native-permissions
+    - title: react-native-keychain
+      description: Secure keychain and keystore access.
+      url: https://github.com/oblador/react-native-keychain
+    - title: react-native-config
+      description: Expose environment config to your JS and native code.
+      url: https://github.com/react-native-config/react-native-config
+    - title: react-native-contacts
+      description: Native contacts access.
+      url: https://github.com/morenoh149/react-native-contacts
+    - title: react-native-calendar-events
+      description: Calendar event access for iOS and Android.
+      url: https://github.com/wmcmahan/react-native-calendar-events
+    - title: react-native-share
+      description: Native share sheet and social sharing.
+      url: https://github.com/react-native-share/react-native-share
+    - title: react-native-haptic-feedback
+      description: Haptics that feel right, including Core Haptics patterns.
+      url: https://github.com/mkuczera/react-native-haptic-feedback
+    - title: react-native-sensors
+      description: Developer-friendly access to device sensors.
+      url: https://github.com/react-native-sensors/react-native-sensors
+    - title: react-native-background-fetch
+      description: Periodic background callbacks on iOS and Android.
+      url: https://github.com/transistorsoft/react-native-background-fetch
+    - title: react-native-background-downloader
+      description: Download and upload large files, even when the app is backgrounded.
+      url: https://github.com/kesha-antonov/react-native-background-downloader
+    - title: document-picker
+      description: Document picker and viewer.
+      url: https://github.com/react-native-documents/document-picker
+    - title: expo-quick-actions
+      description: Home screen quick actions and custom app icons.
+      url: https://github.com/EvanBacon/expo-quick-actions
+    - title: react-native-ssl-pinning
+      description: SSL pinning and cookie handling.
+      url: https://github.com/MaxToyberman/react-native-ssl-pinning
+  - title: Notifications
+    links:
+    - title: Expo Notifications
+      description: Push and local notifications for Expo apps.
+      url: https://docs.expo.dev/versions/latest/sdk/notifications/
+    - title: react-native-firebase
+      description: Includes FCM messaging alongside the full Firebase suite.
+      url: https://github.com/invertase/react-native-firebase
+    - title: react-native-notifications
+      description: Wix's notification handling library.
+      url: https://github.com/wix/react-native-notifications
+    - title: react-native-onesignal
+      description: OneSignal push notification SDK.
+      url: https://github.com/OneSignal/react-native-onesignal
+  - title: Web & WebViews
+    links:
+    - title: react-native-webview
+      description: The community WebView component.
+      url: https://github.com/react-native-webview/react-native-webview
+    - title: react-native-inappbrowser
+      description: In-app browser using Chrome Custom Tabs and SFSafariViewController.
+      url: https://github.com/proyecto26/react-native-inappbrowser
+    - title: react-native-web
+      description: Run React Native components and APIs on the web.
+      url: https://github.com/necolas/react-native-web
+    - title: Solito
+      description: React Native + Next.js, unified navigation for universal apps.
+      url: https://github.com/nandorojo/solito
+  - title: Other Platforms
+    links:
+    - title: react-native-windows
+      description: Build native Windows apps with React.
+      url: https://github.com/microsoft/react-native-windows
+    - title: react-native-macos
+      description: Build native macOS apps with React.
+      url: https://github.com/microsoft/react-native-macos
+- title: Data
+  subcategories:
+  - title: State Management
+    links:
+    - title: Zustand
+      description: Bear necessities for state management.
+      url: https://github.com/pmndrs/zustand
+    - title: Jotai
+      description: Primitive and flexible atomic state.
+      url: https://github.com/pmndrs/jotai
+    - title: Redux Toolkit
+      description: The official, batteries-included Redux toolset.
+      url: https://github.com/reduxjs/redux-toolkit
+    - title: Legend State
+      description: Super fast state with fine-grained reactivity and built-in sync.
+      url: https://github.com/LegendApp/legend-state
+  - title: Storage & Databases
+    links:
+    - title: react-native-mmkv
+      description: The fastest key/value storage for React Native, ~30x faster than AsyncStorage.
+      url: https://github.com/mrousavy/react-native-mmkv
+    - title: AsyncStorage
+      description: Simple, asynchronous, persistent key-value storage.
+      url: https://github.com/react-native-async-storage/async-storage
+    - title: op-sqlite
+      description: The fastest SQLite library for React Native.
+      url: https://github.com/OP-Engineering/op-sqlite
+    - title: expo-sqlite
+      description: SQLite database access in Expo, with support for Drizzle ORM.
+      url: https://docs.expo.dev/versions/latest/sdk/sqlite/
+    - title: Drizzle ORM
+      description: TypeScript ORM with first-class Expo/React Native SQLite support.
+      url: https://github.com/drizzle-team/drizzle-orm
+    - title: WatermelonDB
+      description: Reactive and asynchronous database for powerful apps that scale.
+      url: https://github.com/Nozbe/WatermelonDB
+    - title: RxDB
+      description: Local-first, reactive database that replicates with your backend.
+      url: https://github.com/pubkey/rxdb
+    - title: Realm
+      description: Mobile object database, an alternative to SQLite.
+      url: https://github.com/realm/realm-js
+  - title: Networking
+    links:
+    - title: TanStack Query
+      description: Powerful async state management and data fetching.
+      url: https://github.com/TanStack/query
+    - title: apisauce
+      description: Axios with standardized errors and request/response transforms.
+      url: https://github.com/infinitered/apisauce
+    - title: react-native-netinfo
+      description: Network state and connectivity info.
+      url: https://github.com/react-native-netinfo/react-native-netinfo
+    - title: react-native-network-logger
+      description: In-app HTTP request monitor.
+      url: https://github.com/alexbrazier/react-native-network-logger
+    - title: react-native-quick-crypto
+      description: Fast native implementation of Node's crypto module.
+      url: https://github.com/margelo/react-native-quick-crypto
+- title: Services & Integrations
+  links:
+  - title: react-native-firebase
+    description: Well-tested, feature-rich modular Firebase implementation.
+    url: https://github.com/invertase/react-native-firebase
+  - title: sentry-react-native
+    description: Official Sentry SDK for crash reporting and performance monitoring.
+    url: https://github.com/getsentry/sentry-react-native
+  - title: react-native-app-auth
+    description: PKCE-compliant OAuth2 client based on AppAuth.
+    url: https://github.com/FormidableLabs/react-native-app-auth
+  - title: google-signin
+    description: Google Sign-In for React Native.
+    url: https://github.com/react-native-google-signin/google-signin
+- title: Payments & Monetization
+  links:
+  - title: stripe-react-native
+    description: Official Stripe SDK for payments in React Native.
+    url: https://github.com/stripe/stripe-react-native
+  - title: react-native-purchases
+    description: RevenueCat SDK for in-app purchases and subscriptions.
+    url: https://github.com/RevenueCat/react-native-purchases
+- title: Development Tools
+  subcategories:
+  - title: Tooling & IDE
+    links:
+    - title: Radon IDE
+      description: VSCode/Cursor extension that turns your editor into a full-featured React Native IDE with an embedded simulator.
+      url: https://github.com/software-mansion/radon-ide
+    - title: EAS CLI
+      description: Build, submit, and update iOS and Android apps from the command line.
+      url: https://github.com/expo/eas-cli
+    - title: react-native-rename
+      description: Rename a React Native app with one command.
+      url: https://github.com/junedomingo/react-native-rename
+    - title: react-native-bundle-visualizer
+      description: See which packages inflate your bundle size.
+      url: https://github.com/callstack/react-native-bundle-visualizer
+    - title: Re.Pack
+      description: Webpack/Rspack-based toolkit with code splitting and Module Federation for React Native.
+      url: https://github.com/callstack/repack
+  - title: Debugging
+    links:
+    - title: Reactotron
+      description: "Desktop app for inspecting React Native apps: state, API requests, performance."
+      url: https://github.com/infinitered/reactotron
+    - title: Buoy
+      description: Devtools that live in your app — and answer to your AI agent.
+      url: https://github.com/Buoy-gg/buoy
+  - title: Testing
+    links:
+    - title: Maestro
+      description: Painless declarative E2E automation for mobile.
+      url: https://github.com/mobile-dev-inc/Maestro
+    - title: Detox
+      description: Gray-box end-to-end testing and automation framework.
+      url: https://github.com/wix/Detox
+    - title: React Native Testing Library
+      description: Testing utilities that encourage good practices.
+      url: https://github.com/callstack/react-native-testing-library
+    - title: Loki
+      description: Visual regression testing for Storybook.
+      url: https://github.com/oblador/loki
+  - title: Builds, Deployment & OTA Updates
+    links:
+    - title: EAS
+      description: "Expo Application Services: cloud builds, app store submission, and OTA updates."
+      url: https://expo.dev/eas
+    - title: hot-updater
+      description: Self-hostable OTA update solution, a CodePush alternative.
+      url: https://github.com/gronxb/hot-updater
+    - title: Fastlane
+      description: Automate building, screenshots, and releasing for iOS and Android.
+      url: https://fastlane.tools
+  - title: Building Libraries
+    links:
+    - title: create-react-native-library
+      description: Scaffold and build React Native libraries for distribution.
+      url: https://github.com/callstack/react-native-builder-bob
+    - title: Nitro Modules
+      description: Insanely fast native C++, Swift, or Kotlin modules with statically compiled bindings.
+      url: https://github.com/mrousavy/nitro
+- title: Starters & Boilerplates
+  links:
+  - title: Ignite
+    description: Infinite Red's battle-tested boilerplate with CLI and generators.
+    url: https://github.com/infinitered/ignite
+  - title: react-native-boilerplate
+    description: TheCodingMachine's template for solid, scalable applications.
+    url: https://github.com/thecodingmachine/react-native-boilerplate
+  - title: Expo Templates
+    description: Official Expo templates, from blank to tabs to full navigation setups.
+    url: https://docs.expo.dev/more/create-expo/
+- title: Open Source Apps
+  description: Production apps you can learn from.
+  links:
+  - title: Bluesky
+    description: The Bluesky social app for web, iOS, and Android.
+    url: https://github.com/bluesky-social/social-app
+  - title: Expensify
+    description: "New Expensify: financial collaboration, chat-centered."
+    url: https://github.com/Expensify/App
+  - title: Joplin
+    description: Privacy-focused note-taking app with sync, on every platform.
+    url: https://github.com/laurent22/joplin
+  - title: Mattermost
+    description: Mattermost's mobile apps.
+    url: https://github.com/mattermost/mattermost-mobile
+  - title: Rocket.Chat
+    description: Rocket.Chat's mobile client.
+    url: https://github.com/RocketChat/Rocket.Chat.ReactNative
+  - title: Artsy
+    description: The art world in your pocket.
+    url: https://github.com/artsy/eigen
+  - title: YouTrack Mobile
+    description: JetBrains' YouTrack client for iOS and Android.
+    url: https://github.com/JetBrains/youtrack-mobile
+- title: Learning
+  links:
+  - title: React Native Docs
+    description: The official guides, always the right place to start.
+    url: https://reactnative.dev/docs/getting-started
+  - title: Expo Tutorial
+    description: Official hands-on tutorial building a universal app.
+    url: https://docs.expo.dev/tutorial/introduction/
+  - title: React Native Express
+    description: Guided walkthrough of the React Native ecosystem.
+    url: https://www.reactnative.express
+  - title: Start React Native
+    description: William Candillon's in-depth course on gestures and animations.
+    url: https://start-react-native.dev
+  - title: Can it be done in React Native?
+    description: William Candillon's YouTube series rebuilding famous UIs.
+    url: https://www.youtube.com/@wcandillon
+- title: Staying Up to Date
+  links:
+  - title: This Week In React
+    description: Weekly newsletter covering React and React Native.
+    url: https://thisweekinreact.com
+  - title: React Native Newsletter
+    description: Occasional newsletter of React Native news and articles.
+    url: https://reactnativenewsletter.com
+  - title: React Native Radio
+    description: The long-running React Native podcast, by Infinite Red.
+    url: https://reactnativeradio.com
+  - title: Chain React
+    description: The US React Native conference, Portland, OR.
+    url: https://chainreactconf.com
+  - title: App.js Conf
+    description: Expo and React Native conference, Kraków, Poland.
+    url: https://appjs.co
+  - title: React Universe Conf
+    description: Callstack's conference (formerly React Native EU), Wrocław, Poland.
+    url: https://www.reactuniverseconf.com

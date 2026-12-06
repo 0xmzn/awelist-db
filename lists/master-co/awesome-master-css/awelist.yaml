@@ -1,0 +1,143 @@
+- title: Official Resources
+  links:
+  - title: Website
+    description: Homepage and documentation.
+    url: https://css.master.co
+  - title: Repository
+    description: Source code of the language, compiler, integrations and tooling.
+    url: https://github.com/master-co/css
+  - title: Releases
+    description: Version history and release notes.
+    url: https://github.com/master-co/css/releases
+  - title: "`@master/css`"
+    description: The core package on npm.
+    url: https://www.npmjs.com/package/@master/css
+  - title: Master CSS 2.0 Film
+    description: Launch film for Master CSS 2.0.
+    url: https://youtu.be/lQLEHN-AiBw
+- title: Learning
+  links:
+  - title: Introduction
+    description: What Master CSS is and how it works.
+    url: https://css.master.co/guide/introduction
+  - title: Installation
+    description: Add Master CSS to a new or existing project.
+    url: https://css.master.co/guide/installation
+  - title: Syntax Tutorial
+    description: Read and write Master CSS classes step by step.
+    url: https://css.master.co/guide/syntax-tutorial
+  - title: Reference
+    description: Every utility, token, directive and selector the preset supports.
+    url: https://css.master.co/reference
+  - title: Migration
+    description: Move from Tailwind CSS, Bootstrap, Sass, CSS-in-JS, Material UI, shadcn/ui or plain CSS one route at a time.
+    url: https://css.master.co/guide/migration
+  - title: Benchmarks
+    description: How much delivered CSS a page uses, generated CSS compared for the same UI, and build and runtime costs.
+    url: https://css.master.co/benchmarks
+  - title: "`llms.txt`"
+    description: The documentation as plain text for language models.
+    url: https://css.master.co/llms.txt
+- title: Framework Integrations
+  links:
+  - title: Astro
+    description: "`@master/css-astro` integration."
+    url: https://css.master.co/guide/installation/astro
+  - title: Next.js
+    description: "`@master/css-next` integration for the App Router, with pre-rendered and request-time pages."
+    url: https://css.master.co/guide/installation/nextjs
+  - title: Nuxt
+    description: "`@master/css-nuxt` module with static, browser or Nitro response rendering."
+    url: https://css.master.co/guide/installation/nuxtjs
+  - title: SvelteKit
+    description: "`@master/css-svelte` integration, installed with `npx sv add @master/css-svelte-addon`."
+    url: https://css.master.co/guide/installation/svelte
+  - title: Vite
+    description: "`@master/css-vite` plugin for Vite, React, Vue, React Router and TanStack Start."
+    url: https://css.master.co/guide/installation/vite
+  - title: Webpack
+    description: "`@master/css-webpack` plugin for Webpack, Rspack and Rsbuild."
+    url: https://css.master.co/guide/installation/webpack
+  - title: Angular
+    description: CLI-generated CSS, or the optional browser runtime.
+    url: https://css.master.co/guide/installation/angular
+  - title: Lit
+    description: Style shadow roots with static CSS or a runtime that follows the component lifecycle.
+    url: https://css.master.co/guide/installation/lit
+  - title: Storybook
+    description: Load application styles into the Storybook preview with the Vite builder.
+    url: https://css.master.co/guide/installation/storybook
+  - title: Server-Rendered Apps
+    description: Build with Vite and load the CSS from PHP, Laravel, Rails, WordPress, Shopify, ASP.NET Core, Blazor or Express templates.
+    url: https://css.master.co/guide/installation/server-rendered
+- title: Tools
+  links:
+  - title: "`create-css`"
+    description: Add Master CSS to an existing project with `npm create @master/css`.
+    url: https://www.npmjs.com/package/@master/create-css
+  - title: "`@master/css-cli`"
+    description: Scan sources and generate static CSS from the command line.
+    url: https://www.npmjs.com/package/@master/css-cli
+  - title: "`@master/css-runtime`"
+    description: Generate CSS in the browser as classes appear.
+    url: https://www.npmjs.com/package/@master/css-runtime
+  - title: "`@master/css-server`"
+    description: Render the CSS for server-generated HTML.
+    url: https://www.npmjs.com/package/@master/css-server
+  - title: ESLint Plugin
+    description: Sort classes and report invalid, non-canonical or conflicting classes with `@master/eslint-plugin-css`.
+    url: https://css.master.co/guide/code-linting
+- title: Editor Support
+  links:
+  - title: Visual Studio Code
+    description: Official extension with completion, hover previews, syntax highlighting, color tools and diagnostics.
+    url: https://marketplace.visualstudio.com/items?itemName=masterco.master-css-vscode
+  - title: Language Server
+    description: "`@master/css-language-server` for editors that speak the Language Server Protocol."
+    url: https://github.com/master-co/css/tree/main/packages/language-server
+  - title: Language Service Guide
+    description: Set up and tune editor support for your project.
+    url: https://css.master.co/guide/language-service
+- title: AI Coding
+  links:
+  - title: AI Coding Guide
+    description: Work with coding agents and verify what they change.
+    url: https://css.master.co/guide/ai-coding
+  - title: MCP Server
+    description: "`@master/css-mcp` lets agents inspect classes, render CSS, lint, preview fixes and read design system contracts."
+    url: https://github.com/master-co/css/tree/main/packages/mcp
+  - title: Agent Skill
+    description: Teach coding agents Master CSS with `npx skills add master-co/css --skill master-css`.
+    url: https://github.com/master-co/css/tree/main/skills/master-css
+- title: Examples
+  links:
+  - title: Starter Projects
+    description: Minimal setups for Angular, Astro, Laravel, Lit, Next.js, Nuxt, React, Svelte, Vite, Webpack, the CDN and more.
+    url: https://github.com/master-co/css/tree/main/examples
+- title: Articles
+  links:
+  - title: Master CSS 2.0
+    description: Expressive classes, CSS-defined tokens, and tools that understand your design system.
+    url: https://master.co/blog/master-css-v2
+  - title: "Master CSS with Next.js: When to Use Progressive Rendering"
+    description: Pre-rendered HTML, later classes in the browser, and the boundary for dynamic SSR.
+    url: https://master.co/blog/master-css-next
+  - title: "Master CSS with Vite: Choose When to Generate CSS"
+    description: Follow one app through source scanning, emitted HTML and the connected DOM.
+    url: https://master.co/blog/bootstrapping-master-css-with-vite
+- title: Related Libraries
+  links:
+  - title: Styled
+    description: Create reusable styled elements in one line for React and Vue.
+    url: https://github.com/master-co/styled
+- title: Community
+  links:
+  - title: GitHub Discussions
+    description: Ask questions, discuss ideas and share your work. English and Chinese are welcome.
+    url: https://github.com/master-co/css/discussions
+  - title: GitHub Issues
+    description: Report reproducible bugs.
+    url: https://github.com/master-co/css/issues
+  - title: Discord
+    description: Chat with the community.
+    url: https://discord.com/invite/sZNKpAAAw6

@@ -1,0 +1,287 @@
+- title: UI Frameworks
+  description: UI frameworks (libraries?) provide declarative templates, event bindings, and observable state to update the view. I've been generous and expanded the size limit for this category to 4.5 kB (if you're boring, count them as 2 libraries), but also increased the star limit to 2K.
+  links:
+  - title: preact
+    description: React-like API (pre-hooks). Cool ecosystem of similarly tiny tools and components. Highly recommended. <img align="top" height="24" src="./img/preact.svg">
+    url: https://github.com/preactjs/preact
+  - title: hyperapp
+    description: vDOM framework with pure JS syntax and immutable state, <img align="top" height="24" src="./img/hyperapp.svg">
+    url: https://github.com/jorgebucaran/hyperapp
+  - title: redom
+    description: Hyperapp-style templates with _imperative_ event listeners and updates, <img align="top" height="24" src="./img/redom.svg">
+    url: https://github.com/redom/redom
+  - title: fre
+    description: React-like library with hooks and concurrency, <img align="top" height="24" src="./img/fre.svg">
+    url: https://github.com/frejs/fre
+  - title: van
+    description: vDOM-based framework optimized for no-build setups, <img align="top" height="24" src="./img/vanjs-core.svg">
+    url: https://github.com/vanjs-org/van
+  - title: superfine
+    description: Hyperapp with state & effect hooks removed, <img align="top" height="24" src="./img/superfine.svg">
+    url: https://github.com/jorgebucaran/superfine
+  - title: arrowjs
+    description: Tagged templates + reactive data, <img align="top" height="24" src="./img/arrow-jscore.svg">
+    url: https://github.com/justin-schroeder/arrow-js
+  - title: umbrella
+    description: jQuery-style DOM manipulation library, <img align="top" height="24" src="./img/umbrellajs.svg">
+    url: https://github.com/franciscop/umbrella
+- title: Event Emitters
+  description: Event emitter pattern is fairly easy to implement yourself, but why bother when you have these cool tools? With an arms race to build the smallest one, the limit is 0.5 kB.
+  links:
+  - title: mitt
+    description: Plain event emitter that I use on most projects, <img align="top" height="24" src="./img/mitt.svg">
+    url: https://github.com/developit/mitt
+  - title: nanoevents
+    description: Nicer unsubscribe API, but no `*` event, <img align="top" height="24" src="./img/nanoevents.svg">
+    url: https://github.com/ai/nanoevents
+  - title: onfire.js
+    description: Also has `.once` method, <img align="top" height="24" src="./img/onfirejs.svg">
+    url: https://github.com/hustcc/onfire.js
+- title: State Managers
+  description: State managers combine observable state with actions and framework bindings, intended for app-wide state.
+  links:
+  - title: zustand
+    description: Simple stores with pleasant actions and selectors. Vanilla <img align="top" height="24" src="./img/zustandvanilla.svg">, React <img align="top" height="24" src="./img/zustand.svg">
+    url: https://github.com/pmndrs/zustand
+  - title: nanostores
+    description: Modular store with good tree-shaking support, <img align="top" height="24" src="./img/nanostores.svg"> vanilla, + React <img align="top" height="24" src="./img/nanostoresreact.svg"> extra. Supports all the top frameworks.
+    url: https://github.com/nanostores/nanostores
+  - title: exome
+    description: Atomic stores with lots of framework connectors, <img align="top" height="24" src="./img/exome.svg"> + React <img align="top" height="24" src="./img/exomereact.svg"> extra. Supports all the top frameworks.
+    url: https://github.com/marcisbee/exome
+  - title: storeon
+    description: Minimal redux-styled store with lots of framework connectors, <img align="top" height="24" src="./img/storeon.svg">. React extra <img align="top" height="24" src="./img/storeonreact.svg"> + Vue, Svelte, Angular.
+    url: https://github.com/storeon/storeon
+  - title: unistore
+    description: Centralized store with actions, <img align="top" height="24" src="./img/unistore.svg"> + React <img align="top" height="24" src="./img/unistorereact.svg">
+    url: https://github.com/developit/unistore
+  - title: teaful
+    description: Store with useState-like API, <img align="top" height="24" src="./img/teaful.svg">, including React / preact connector.
+    url: https://github.com/teafuljs/teaful
+  subcategories:
+  - title: Signals
+    description: A signal-styled state manager provides observable values (aka _signals_), derived values and effects.
+    links:
+    - title: "@preact/signals"
+      description: The OG signals from preact <img align="top" height="24" src="./img/preactsignals-core.svg"> core, <img align="top" height="24" src="./img/preactsignals-react.svg"> with react integration.
+      url: https://github.com/preactjs/signals
+    - title: usignal
+      description: A smaller signal implementation, <img align="top" height="24" src="./img/usignal.svg">
+      url: https://github.com/WebReflection/usignal
+    - title: hyperactiv
+      description: 4 functions to make objects observable and listen to changes, <img align="top" height="24" src="./img/hyperactiv.svg">
+      url: https://github.com/elbywan/hyperactiv
+    - title: flimsy
+      description: "Signals from Solid (it _almost_ fit into UI frameworks category itself). Author warning: _it's probably buggy._ <img align=\"top\" height=\"24\" src=\"./img/flimsy.svg\">"
+      url: https://github.com/fabiospampinato/flimsy
+  - title: Reactive Programming
+    description: "Another well-known state management approach is reactive programmning — operating on event streams, applying filters and transforms to end up with an observable value. Think RxJS, but tiny:"
+    links:
+    - title: flyd
+      description: Rx-styled event streams, <img align="top" height="24" src="./img/flyd.svg">
+      url: https://github.com/paldepind/flyd
+    - title: callbag-basics
+      description: Rx-style event streams, <img align="top" height="24" src="./img/callbag-basics.svg">
+      url: https://github.com/staltz/callbag-basics
+- title: Routers and URL Utils
+  description: "Do stuff on URL / history changes, with path matching and parsing:"
+  links:
+  - title: wouter
+    description: "Declarative router for React / preact, <img align=\"top\" height=\"24\" src=\"./img/wouter.svg\">, also available as a standalone hook: <img align=\"top\" height=\"24\" src=\"./img/wouteruse-browser-location.svg\">"
+    url: https://github.com/molefrog/wouter
+  - title: "@nanostores/router"
+    description: Routes as a nanostores store (framework-agnostic), <img align="top" height="24" src="./img/nanostoresrouter.svg">
+    url: https://github.com/nanostores/router
+  - title: navaid
+    description: History-based observable router, <img align="top" height="24" src="./img/navaid.svg">
+    url: https://github.com/lukeed/navaid
+  - title: matchit
+    description: Route parser and matcher in <img align="top" height="24" src="./img/matchit.svg">
+    url: https://github.com/lukeed/matchit
+  - title: regexparam
+    description: Convert path to regexp in <img align="top" height="24" src="./img/regexparam.svg">
+    url: https://github.com/lukeed/regexparam
+  - title: qss
+    description: Parse querystrings in <img align="top" height="24" src="./img/qss.svg">. Not sure you need it, [URL API](https://developer.mozilla.org/en-US/docs/Web/API/URL) support is good.
+    url: https://github.com/lukeed/qss
+- title: API Layer
+  description: "`fetch` API has some boilerplate associated with it: serialize & parse data, reject on non-200 response, etc. These tiny packages handle it for you:"
+  links:
+  - title: redaxios
+    description: Drop-in axios replacement for modern browsers, <img align="top" height="24" src="./img/redaxios.svg">
+    url: https://github.com/developit/redaxios
+  - title: wretch
+    description: Chainable API with error processing and lots of extra plugins, <img align="top" height="24" src="./img/wretch.svg">
+    url: https://github.com/elbywan/wretch
+  - title: gretchen
+    description: Chainable API with type-safe errors, <img align="top" height="24" src="./img/gretchen.svg">
+    url: https://github.com/truework/gretchen
+  - title: unfetch
+    description: Loose fetch polyfill, <img align="top" height="24" src="./img/unfetch.svg">
+    url: https://github.com/developit/unfetch
+- title: I18N
+  description: "A map of strings might seem enough to translate an app, but these tools also handle interpolation and some extra goodies:"
+  links:
+  - title: "@nanostores/i18n"
+    description: Detect locale, load dictionaries, format dates / numbers, <img align="top" height="24" src="./img/nanostoresin.svg"> including nanostores.
+    url: https://github.com/nanostores/i18n
+  - title: eo-locale
+    description: Interpolation and dates / numbers, <img align="top" height="24" src="./img/eo-localecore.svg">, or <img align="top" height="24" src="./img/eo-localereact.svg"> with react bindings.
+    url: https://github.com/ibitcy/eo-locale
+  - title: rosetta
+    description: Bare-bones template strings (`{{hello}}, {{username}}`) and custom functions for everyting else, <img align="top" height="24" src="./img/rosetta.svg">
+    url: https://github.com/lukeed/rosetta
+  - title: lingui
+    description: Small core with template strings, <img align="top" height="24" src="./img/linguicore.svg">
+    url: https://github.com/lingui/js-lingui
+- title: Dates and Time
+  description: "Date and time manipulation in pure JS is verbose. Luckily, two of the top date libraries have sensible size:"
+  links:
+  - title: date-fns
+    description: Not tiny as a whole, but [most functions](https://bundlephobia.com/package/date-fns) are under 1 kB each (format and parse are quite heavy).
+    url: https://github.com/date-fns/date-fns/
+  - title: dayjs
+    description: _Almost_ moment.js-compatible API, covers most use cases, <img align="top" height="24" src="./img/dayjsesm.svg">
+    url: https://github.com/iamkun/dayjs
+  - title: tinytime
+    description: "Simple date / time formatter: `{h}:{mm} -> 9:33`, <img align=\"top\" height=\"24\" src=\"./img/tinytime.svg\">"
+    url: https://github.com/aweary/tinytime
+  - title: tinydate
+    description: Date / time formatter, only supports padded numeric output (`September -> 09`), <img align="top" height="24" src="./img/tinydate.svg">
+    url: https://github.com/lukeed/tinydate
+  - title: time-stamp
+    description: More of the same, <img align="top" height="24" src="./img/time-stamp.svg">
+    url: https://github.com/jonschlinkert/time-stamp
+  - title: ms
+    description: Parse & format ms durations, e.g. `"1m" <-> 60000`, <img align="top" height="24" src="./img/ms.svg">
+    url: https://github.com/vercel/ms
+  - title: timeago.js
+    description: Format dates into stuff like _X minutes ago_ or _in X hours,_ <img align="top" height="24" src="./img/timeagojs.svg">
+    url: https://github.com/hustcc/timeago.js
+  - title: fromnow
+    description: More of the same, <img align="top" height="24" src="./img/fromnow.svg">
+    url: https://github.com/lukeed/fromnow
+- title: Generic Utilities
+  description: Something you'd find in lodash or ramda, but smaller. Most are pretty similar and very small, with minor differences in package structure (single / package-per-helper) and tree shaking vs direct helper import.
+  links:
+  - title: remeda
+    description: 90 tree-shakable helpers [(list).](https://bundlephobia.com/package/remeda)
+    url: https://github.com/remeda/remeda
+  - title: rambda
+    description: 187 tree-shakable helpers [(list).](https://bundlephobia.com/package/rambda)
+    url: https://github.com/selfrefactor/rambda
+  - title: just
+    description: 82 helpers in separate packages [(list).](https://anguscroll.com/just/)
+    url: https://github.com/angus-c/just
+  - title: "@fxts/core"
+    description: 96 tree-shakable helpers. Lazy evaluation support.
+    url: https://github.com/marpple/FxTS
+- title: Validation
+  description: To check if an object matches an expected schema, you'd often use zod, yup, joi or ajv. But 90% of the time you can get what you need in under 2 kB. _Note:_ I compare a base validation subset (core + object / array + string / number / boolean) under tree-shaking to avoid punishing libs that have more features.
+  links:
+  - title: v8n
+    description: "zod-style API with fine-grained checks: `v8n().string().minLength(5).first(\"H\").last(\"o\")`. No tree shaking, <img align=\"top\" height=\"24\" src=\"./img/vn.svg\">"
+    url: https://github.com/imbrn/v8n
+  - title: banditypes
+    description: "The smallest validation library: <img align=\"top\" height=\"24\" src=\"./img/banditypes.svg\">"
+    url: https://github.com/thoughtspile/banditypes
+  - title: superstruct
+    description: The most popular modular validation library with good tree-shaking, <img align="top" height="24" src="./img/superstruct.svg">
+    url: https://github.com/ianstormtaylor/superstruct
+  - title: valibot
+    description: Another modular validation library, <img align="top" height="24" src="./img/valibot.svg">
+    url: https://github.com/fabian-hiller/valibot
+  - title: deep-waters
+    description: Composable functional validators, <img align="top" height="24" src="./img/deep-waterscompose-deep-watershasShape-deep-watersarrayOf-deep-watersisString-deep-watersisNumber-deep-watersisBoolean.svg">.
+    url: https://github.com/antonioru/deep-waters
+- title: Unique ID Generation
+  description: Unique ID generation does not take a lot of code, but it's not someting I'd want to write myself. Limit is 500 bytes. Also note that the [native `crypto.randomUUID`](https://developer.mozilla.org/en-US/docs/Web/API/Crypto/randomUUID) has [OK support.](https://caniuse.com/mdn-api_crypto_randomuuid)
+  links:
+  - title: "@lukeed/uuid"
+    description: Real UUIDs, <img align="top" height="24" src="./img/lukeeduuid.svg">
+    url: https://github.com/lukeed/uuid
+  - title: nanoid
+    description: Random IDs with larger alphabet, <img align="top" height="24" src="./img/nanoid.svg">
+    url: https://github.com/ai/nanoid
+  - title: uid
+    description: More of the same, <img align="top" height="24" src="./img/uid.svg">
+    url: https://github.com/lukeed/uid
+  - title: hexoid
+    description: Hexadecimal IDs, <img align="top" height="24" src="./img/hexoid.svg">
+    url: https://github.com/lukeed/hexoid
+- title: Colors
+  description: "Color manipulation is rare in pure UI development, but very helpful for data visualization, and uses [freaky math.](https://en.wikipedia.org/wiki/HSL_and_HSV#Color_conversion_formulae) Don't fry your brain, take these:"
+  links:
+  - title: colord
+    description: Manipulate colors and convert between spaces, <img align="top" height="24" src="./img/colord.svg">. Extra features come as plugins, 150b to 1.5 kB each.
+    url: https://github.com/omgovich/colord
+  - title: colr
+    description: More of the same, <img align="top" height="24" src="./img/colr.svg" >
+    url: https://github.com/stayradiated/colr
+  - title: polychrome
+    description: More of the same, <img align="top" height="24" src="./img/polychrome.svg">
+    url: https://github.com/cdonohue/polychrome
+  - title: randomcolor
+    description: Attractive random colors with configuration. <img align="top" height="24" src="./img/randomcolor.svg">
+    url: https://github.com/davidmerfield/randomColor
+- title: Touch Gestures
+  description: "Touch gestures like swipe, drag, pinch or doubletap are a staple of mobile UX, but recognizing a series of touchmove / pointer events as a gesture is tricky, and testing is painful. Here are two libraries that do the heavy lifting for you:"
+  links:
+  - title: alloyfinger
+    description: Pan, swipe, tap, doubletap, longpress, _and_ pinch / rotate. My personal favorite. <img align="top" height="24" src="./img/alloyfinger.svg">.
+    url: https://github.com/AlloyTeam/AlloyFinger
+  - title: tinygesture
+    description: Configurable pan, swipe, tap, doubletap, longpress. <img align="top" height="24" src="./img/tinygesture.svg">.
+    url: https://github.com/sciactive/tinygesture
+  - title: pointer-tracker
+    description: Unified interface for mouse, touch and pointer events, <img align="top" height="24" src="./img/pointer-tracker.svg">
+    url: https://github.com/GoogleChromeLabs/pointer-tracker
+  - title: detect-it
+    description: Detect present and primary input method (touch / mouse) and supported events, <img align="top" height="24" src="./img/detect-it.svg">
+    url: https://github.com/rafgraph/detect-it
+- title: Text Search
+  description: "Text search is important for client-side filtering and autosuggests. Naive `option.includes(search)` has no sensible order on the results, and ignoring word boundaries gives unexpected matches like _spa -> newSPAper._ First, here are some libraries that prioritize word matches:"
+  links:
+  - title: js-search
+    description: "Feature-rich and customizable: multi-field indices, stop words, custom stemmers and tokenizers. <img align=\"top\" height=\"24\" src=\"./img/js-search.svg\">"
+    url: https://github.com/bvaughn/js-search
+  - title: ndx
+    description: Similar to js-search, differs in [ranking](https://kmwllc.com/index.php/2020/03/20/understanding-tf-idf-and-bm-25/) and is less strict for multi-word queries [(compare)](https://leeoniya.github.io/uFuzzy/demos/compare.html?libs=js-search,ndx,Wade&search=twilight%20sag). Supports field weights. <img align="top" height="24" src="./img/ndx-ndxquery.svg">
+    url: https://github.com/localvoid/ndx
+  - title: wade
+    description: Also similar, [(compare)](https://leeoniya.github.io/uFuzzy/demos/compare.html?libs=js-search,Wade,ndx&search=twilight%20sag) <img align="top" height="24" src="./img/wade.svg">
+    url: https://github.com/kbrsh/wade
+  - title: libsearch
+    description: Index-free search (slower, but easier to use) with sane ordering <img align="top" height="24" src="./img/libsearch.svg">
+    url: https://github.com/thesephist/libsearch
+  - title: stemmer
+    description: <img align="top" height="24" src="./img/stemmer.svg">
+    url: https://github.com/words/stemmer
+  - title: porter-stemmer
+    description: <img align="top" height="24" src="./img/porter-stemmer.svg">
+    url: https://github.com/jedp/porter-stemmer
+  subcategories:
+  - title: Fuzzy search
+    description: "__Fuzzy search__ is another take on inexact matching — the words can be modified. First, we have libraries that only allow insertion: spacecat -> SPACECrAfT. Not perfect for general-purpose text search, but great for filename, command, or URL lookups."
+    links:
+    - title: fuzzy
+      description: Index-free, can highlight matches. <img align="top" height="24" src="./img/fuzzy.svg">
+      url: https://github.com/mattyork/fuzzy
+    - title: fuzzy-search
+      description: With stateful index. <img align="top" height="24" src="./img/fuzzy-search.svg">
+      url: https://github.com/wouterrutgers/fuzzy-search
+    - title: fzy.js
+      description: Matches one string at a time, tree-shakeable scores and match highlighting. <img align="top" height="24" src="./img/fzyjs.svg"> total, or ~150 bytes for `hasMatch` only.
+      url: https://github.com/jhawthorn/fzy.js
+    - title: fuzzysearch
+      description: One string at a time, does not compute score / rank. <img align="top" height="24" src="./img/fuzzysearch.svg">
+      url: https://github.com/bevacqua/fuzzysearch
+    - title: liquidmetal
+      description: Quicksilver algorithm, prioritizes matches at start of word for command abbreviations (e.g. `gp` -> `git push`). One string at a time. <img align="top" height="24" src="./img/liquidmetal.svg">
+      url: https://github.com/rmm5t/liquidmetal
+    - title: quick-score
+      description: Another quicksilver-based lib, tweaked for long strings. Built-in list filtering and sorting, <img align="top" height="24" src="./img/quick-score.svg"> or 1.2 kB for single-string scoring.
+      url: https://github.com/fwextensions/quick-score
+    - title: fuzzyset
+      description: Find misspellings, e.g. missipissi -> Missisipi, <img align="top" height="24" src="./img/fuzzyset.svg"> Commercial usage costs $42.
+      url: https://github.com/Glench/fuzzyset.js

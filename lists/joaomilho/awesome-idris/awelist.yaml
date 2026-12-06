@@ -1,0 +1,174 @@
+- title: Official resources
+  links:
+  - title: Official website
+    description: ""
+    url: https://www.idris-lang.org/
+  - title: Official repo
+    description: ""
+    url: https://github.com/idris-lang/Idris-dev
+- title: Articles
+  links:
+  - title: 10 things Idris improved over Haskell
+    description: ""
+    url: https://deque.blog/2017/06/14/10-things-idris-improved-over-haskell/
+  - title: Meet Idris, a language that will change the way you think about programming
+    description: ""
+    url: https://crufter.com/idris-a-language-that-will-change-the-way-you-think-about-programming
+  - title: Tests vs. Types
+    description: ""
+    url: http://kevinmahoney.co.uk/articles/tests-vs-types/
+- title: Books
+  links:
+  - title: Type Driven Development With Idris
+    description: Most important book published so far.
+    url: https://www.manning.com/books/type-driven-development-with-idris
+  - title: Type Theory and Functional Programming
+    description: ""
+    url: https://www.cs.kent.ac.uk/people/staff/sjt/TTFP/
+  - title: Programming in Martin-Löf's Type Theory
+    description: ""
+    url: http://www.cse.chalmers.se/research/group/logic/book/book.pdf
+  - title: Software Foundations
+    description: Repo is [here](https://github.com/idris-hackers/software-foundations).
+    url: https://idris-hackers.github.io/software-foundations/pdf/sf-idris-2018.pdf
+  - title: Gentle Introduction to Dependent Types with Idris
+    description: ""
+    url: https://leanpub.com/gidti
+- title: Papers
+  links:
+  - title: "Elaborator Reflection: Extending Idris in Idris"
+    description: David Christiansen and Edwin Brady, 2016.
+    url: https://eb.host.cs.st-andrews.ac.uk/drafts/elab-reflection.pdf
+  - title: Cross-platform Compilers for Functional Languages
+    description: Edwin Brady, 2015.
+    url: https://eb.host.cs.st-andrews.ac.uk/drafts/compile-idris.pdf
+  - title: Programming and Reasoning with Side-Effects in Idris
+    description: Edwin Brady, 2014.
+    url: https://eb.host.cs.st-andrews.ac.uk/drafts/eff-tutorial.pdf
+  - title: "Idris, a General Purpose Dependently Typed Programming Language: Design and Implementation"
+    description: Edwin Brady, 2013.
+    url: https://pdfs.semanticscholar.org/1407/220ca09070233dca256433430d29e5321dc2.pdf
+  - title: Programming and Reasoning with Algebraic Effects and Dependent Types
+    description: Edwin Brady, 2013.
+    url: https://eb.host.cs.st-andrews.ac.uk/drafts/effects.pdf
+  - title: Sequential decision problems, dependently typed solutions
+    description: Nicola Botta, Cezar Ionescu and Edwin Brady, 2013.
+    url: http://eb.host.cs.st-andrews.ac.uk/writings/plmms13.pdf
+  - title: "Programming in Idris: a tutorial"
+    description: Edwin Brady, 2012.
+    url: http://eb.host.cs.st-andrews.ac.uk/writings/idris-tutorial.pdf
+  - title: Idris — Systems Programming Meets Full Dependent Types
+    description: Edwin Brady, 2011.
+    url: https://eb.host.cs.st-andrews.ac.uk/writings/plpv11.pdf
+  - title: "Scrapping your Inefficient Engine: using Partial Evaluation to Improve Domain-Specific Language Implementation"
+    description: Edwin Brady and Kevin Hammond, 2010.
+    url: http://eb.host.cs.st-andrews.ac.uk/writings/icfp10.pdf
+  - title: "Correct-by-Construction Concurrency: using Dependent Types to Verify Implementations of Effectful Resource Usage Protocols"
+    description: Edwin Brady and Kevin Hammond, 2010.
+    url: http://eb.host.cs.st-andrews.ac.uk/writings/fi-cbc.pdf
+  - title: Domain Specific Languages (DSLs) for Network Protocols
+    description: Saleem Bhatti, Edwin Brady, Kevin Hammond and James McKinna, 2009.
+    url: http://eb.host.cs.st-andrews.ac.uk/drafts/ngna2009-dsl.pdf
+  - title: Lightweight Invariants with Full Dependent Types
+    description: Edwin Brady, Christoph Herrmann and Kevin Hammond, 2008.
+    url: http://eb.host.cs.st-andrews.ac.uk/drafts/tfp08.pdf
+- title: Presentations
+  links:
+  - title: "Idris: General Purpose Programming with Dependent Types"
+    description: Presentation by Edwin Brady, Idris' creator.
+    url: https://www.youtube.com/watch?v=vkIlW797JN8
+- title: Projects
+  links:
+  - title: GitHub's trending Idris repos
+    description: ""
+    url: https://github.com/trending/idris
+  - title: iridium
+    description: xmonad with the X11 abstracted and configured with Idris.
+    url: https://github.com/puffnfresh/iridium
+  - title: lightyear
+    description: Parser combinators for Idris.
+    url: https://github.com/ziman/lightyear
+  - title: quantities
+    description: Type-safe physical computations and unit conversions in Idris.
+    url: https://github.com/timjb/quantities
+  - title: idris-type-providers
+    description: Type provider library for Idris.
+    url: https://github.com/david-christiansen/idris-type-providers
+  - title: IdrisScript
+    description: FFI Bindings to interact with the unsafe world of JavaScript.
+    url: https://github.com/idris-hackers/IdrisScript
+  - title: idris-containers
+    description: Various data structures for use in the Idris Language.
+    url: https://github.com/jfdm/idris-containers
+  - title: IdrisSqlite
+    description: Effectful bindings for SQLite.
+    url: https://github.com/david-christiansen/IdrisSqlite
+  - title: idris-http
+    description: HTTP library for Idris.
+    url: https://github.com/uwap/idris-http
+  - title: RingIdris
+    description: Ring solver for Idris.
+    url: https://github.com/FranckS/RingIdris
+  - title: specdris
+    description: Test framework for Idris.
+    url: https://github.com/pheymann/specdris
+  - title: idris-config
+    description: Parsers for various configuration files written in Idris.
+    url: https://github.com/jfdm/idris-config
+  - title: probability
+    description: Probabilistic computation in Idris.
+    url: https://github.com/BlackBrane/probability
+  - title: idris-protobuf
+    description: Partial implementation of Protocol Buffers in Idris.
+    url: https://github.com/google/idris-protobuf
+  - title: idris-free
+    description: Free Monads and useful constructions to work with them.
+    url: https://github.com/idris-hackers/idris-free
+  - title: idris-ct
+    description: Formally verified category theory library
+    url: https://github.com/statebox/idris-ct
+  - title: typedefs
+    description: Programming language-agnostic, algebraic data type definition language
+    url: https://github.com/typedefs/typedefs
+- title: Backends
+  links:
+  - title: idris-jvm
+    description: JVM bytecode backend for Idris.
+    url: https://github.com/mmhelloworld/idris-jvm
+  - title: idris-llvm
+    description: LLVM backend.
+    url: https://github.com/idris-hackers/idris-llvm
+  - title: idris-erlang
+    description: Erlang backend.
+    url: https://github.com/lenary/idris-erlang
+  - title: idris-malfunction
+    description: Experimental Malfunction (OCaml internal representation) backend.
+    url: https://github.com/stedolan/idris-malfunction
+- title: Build tools | Package managers
+  links:
+  - title: Idris Rules
+    description: Idris rules for Bazel
+    url: http://idris.build
+  - title: Ikan
+    description: A package manager for idris, in idris
+    url: https://github.com/idris-industry/ikan
+  - title: Elba
+    description: A package manager for Idris
+    url: https://github.com/elba/elba
+  - title: idream
+    description: A simple build system for Idris
+    url: https://github.com/idream-build/idream
+- title: Community
+  links:
+  - title: Mailing list
+    description: ""
+    url: http://groups.google.com/group/idris-lang
+  - title: IRC
+    description: "#idris on [freenode.net](https://webchat.freenode.net/)"
+    url: https://webchat.freenode.net/
+  - title: GitHub organization
+    description: ""
+    url: https://github.com/idris-hackers
+  - title: Community Standards
+    description: ""
+    url: https://www.idris-lang.org/documentation/community-standards/

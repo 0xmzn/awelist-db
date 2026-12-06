@@ -1,0 +1,227 @@
+- title: Official resources
+  links:
+  - title: Docs
+    description: ""
+    url: https://github.com/yoshuawuyts/choo/blob/master/README.md
+  - title: Handbook
+    description: ""
+    url: https://github.com/yoshuawuyts/choo-handbook
+  - title: Repo
+    description: ""
+    url: https://github.com/yoshuawuyts/choo
+  - title: Website
+    description: ""
+    url: https://choo.io/
+  - title: Twitter thread
+    description: ""
+    url: https://twitter.com/yoshuawuyts/status/730087077803528193
+- title: Dependencies
+  description: "`choo` is a modular framework. These are the dependencies it glues together under the hood:"
+  links:
+  - title: bel
+    description: Create composable DOM elements using template strings.
+    url: https://github.com/shama/bel
+  - title: hyperx
+    description: Convert template strings to library backends.
+    url: https://github.com/substack/hyperx
+  - title: nanomorph
+    description: Hyper fast diffing algorithm for real DOM nodes.
+    url: https://github.com/choojs/nanomorph
+  - title: nanoraf
+    description: Only call RAF when needed.
+    url: https://github.com/yoshuawuyts/nanoraf
+  - title: nanorouter
+    description: Smol frontend router.
+    url: https://github.com/choojs/nanorouter
+  - title: nanobus
+    description: Tiny message bus.
+    url: https://github.com/choojs/nanobus
+  - title: nanolocation
+    description: Small window.location library.
+    url: https://github.com/choojs/nanolocation
+  - title: nanohref
+    description: Tiny href click handler library.
+    url: https://github.com/choojs/nanohref
+  - title: nanoquery
+    description: Tiny querystring module.
+    url: https://github.com/choojs/nanoquery
+  - title: nanotiming
+    description: Small timing library.
+    url: https://github.com/choojs/nanotiming
+- title: Demos
+  links:
+  - title: Input example
+    description: ([repo](https://github.com/yoshuawuyts/choo/tree/master/examples/title))
+    url: http://requirebin.com/?gist=e589473373b3100a6ace29f7bbee3186
+  - title: HTTP effects
+    description: ""
+    url: "https://hyperdev.com/#!/project/fork-fang"
+  - title: Mailbox routing
+    description: ""
+    url: https://github.com/yoshuawuyts/choo/tree/master/examples/mailbox
+  - title: TodoMVC
+    description: ([repo](https://github.com/shuhei/todomvc-choo))
+    url: http://shuheikagawa.com/todomvc-choo
+  - title: choo-firebase
+    description: ([repo](https://github.com/mw222rs/choo-firebase))
+    url: https://choo-firebase-2ec21.firebaseapp.com
+  - title: Grow
+    description: ([repo](https://github.com/sethvincent/grow))
+    url: https://grow.static.land
+  - title: Chatbot
+    description: ([repo](https://github.com/plaey/chatbot))
+    url: http://chootbot.herokuapp.com
+  - title: chat-random
+    description: ""
+    url: https://github.com/akiva/chat-random
+  - title: choo-leaflet-demo
+    description: ""
+    url: https://github.com/timwis/choo-leaflet-demo
+  - title: choo-scriber
+    description: ([repo](https://github.com/ZhouHansen/choo-scriber))
+    url: https://zhouhansen.github.io/choo-scriber
+- title: Community
+  links:
+  - title: Freenode
+    description: ""
+    url: https://webchat.freenode.net/?channels=choo
+- title: Plugins and addons
+  links:
+  - title: choo-location-electron
+    description: Fix `choo`'s router in electron.
+    url: https://github.com/bcomnes/choo-location-electron
+  - title: choo-log
+    description: Development logger for choo.
+    url: https://github.com/yoshuawuyts/choo-log
+  - title: choo-test
+    description: Easy choo app unit testing.
+    url: https://github.com/mantoni/choo-test
+  - title: choo-persist
+    description: Synchronize choo state with LocalStorage.
+    url: https://github.com/yoshuawuyts/choo-persist/
+  - title: choo-promise
+    description: Use promises in effects and subscriptions.
+    url: https://github.com/rahatarmanahmed/choo-promise
+  - title: choo-pull
+    description: Wrap handlers to use pull-stream in a choo plugin.
+    url: https://github.com/yoshuawuyts/choo-pull
+  - title: choo-redirect
+    description: Redirect a view to another view.
+    url: https://github.com/yoshuawuyts/choo-redirect
+  - title: choo-model
+    description: Experimental state management lib for choo.
+    url: https://github.com/yoshuawuyts/choo-model
+  - title: choo-resume
+    description: choo-resume + hot-rld = hot app reload in choo.
+    url: https://github.com/bengourley/choo-resume
+  - title: choo-detached
+    description: Use `choo` as a mountable, simple stand-alone component (no routing).
+    url: https://github.com/graforlock/choo-detached
+  - title: choo-service-worker
+    description: Service worker loader for `choo`.
+    url: https://github.com/choojs/choo-service-worker
+  - title: choo-websocket
+    description: Small wraper around WebSocket browser API, for `choo` apps.
+    url: https://github.com/YerkoPalma/choo-websocket
+  - title: choo-store
+    description: Lightweight state structure for choo apps.
+    url: https://github.com/ungoldman/choo-store
+- title: Elements
+  links:
+  - title: dom-notifications
+    description: Atom-inspired notifications component.
+    url: https://github.com/finnp/dom-notifications
+  - title: choodown
+    description: A simple markdown component for choo.
+    url: https://github.com/trainyard/choodown
+  - title: choo-md-editor
+    description: Lightweight markdown editor that can be used inside Choo app or as a standalone library.
+    url: https://github.com/dbtek/choo-md-editor
+  - title: choo-chartist
+    description: A little component for using [Chartist](https://gionkunz.github.io/chartist-js/) with the choo framework.
+    url: https://github.com/rexmortus/choo-chartist
+- title: CLI Templates
+  description: Templates for [choo-cli](https://github.com/trainyard/choo-cli)
+  links:
+  - title: trainyard/template-basic
+    description: ""
+    url: https://github.com/trainyard/template-basic
+  - title: haroenv/template-webpack
+    description: ""
+    url: https://github.com/haroenv/template-webpack
+  - title: simonwjackson/atomic-choo
+    description: An opinionated project seed to get started developing with electron, webpack and choo.
+    url: https://github.com/simonwjackson/atomic-choo
+  - title: graforlock/choo-bandwagon
+    description: ""
+    url: https://github.com/graforlock/choo-bandwagon
+- title: Resources
+  links:
+  - title: Your first choo app
+    description: :computer
+    url: https://yoshuawuyts.gitbooks.io/choo/content/02_your_first_app.html
+  - title: A better frontend experience
+    description: :book
+    url: https://medium.com/@yoshuawuyts/a-better-frontend-experience-7b0498c85658
+  - title: Composition in CycleJS, choo, React and Angular2
+    description: :book
+    url: http://blog.krawaller.se/posts/composition-in-cyclejs-choo-react-and-angular2
+  - title: Stupidly smart components in choo
+    description: :book
+    url: http://blog.krawaller.se/posts/stupidly-smart-components-in-choo
+- title: Projects using choo
+  links:
+  - title: boxcar
+    description: A choo-based grid/spreadsheet editor.
+    url: https://github.com/toddself/boxcar
+  - title: choo-sortable
+    description: Building sortable code with choo.
+    url: https://github.com/willkessler/choo-sortable
+  - title: hacker-choo
+    description: Hacker Typer clone written in choo.
+    url: https://github.com/mw222rs/hacker-choo
+  - title: footprint-rechoo
+    description: A choo rewrite of [footprint-review](http://github.com/sjcgis/footprint-review).
+    url: https://github.com/npeihl/footprint-rechoo
+  - title: minidocs
+    description: A documentation site generator built with choo.
+    url: https://github.com/freeman-lab/minidocs
+  - title: dataface
+    description: Desktop application to manage databases.
+    url: https://github.com/timwis/dataface
+  - title: BlankUp
+    description: Multiplatform markdown editor.
+    url: https://github.com/HoverBaum/BlankUp-Electron
+  - title: hackernews-choo
+    description: A Hacker News reader built with choo.
+    url: https://github.com/kvnneff/hackernews-choo
+  - title: tic-tac-choo
+    description: Progressive tic tac toe game, made with choo.
+    url: https://github.com/YerkoPalma/tic-tac-toe
+  - title: enviar
+    description: Chat interface for SMS / text messages.
+    url: https://github.com/timwis/enviar
+  - title: kaktus
+    description: A new minimalistic web browser, built on `choo` and IndexedDB.
+    url: https://github.com/kaktus/kaktus
+  - title: civicdr.org
+    description: Website for [CiviCDR](https://civicdr.org/).
+    url: https://github.com/CiviCDR/civicdr.org
+  - title: nekocafe
+    description: "Web chat room :cat: :speech_balloon:."
+    url: https://github.com/notenoughneon/nekocafe
+  - title: Robotopia
+    description: Introducing kids to coding with tiny virtual robots!
+    url: https://github.com/robotopia-x/robotopia
+  - title: busca
+    description: A small web-extension to search the current tab on reddit.
+    url: https://github.com/afk-mcz/busca
+  - title: choo-ban
+    description: Simple kanban to manage board tasks, built with `choo`.
+    url: https://github.com/luizbaldi/choo-ban
+  - title: boowa
+    description: A fun blog generator, built with `choo`.
+    url: https://github.com/boowajs/boowa
+  - title: hyperamp
+    description: Humble music player.
+    url: https://github.com/hypermodules/hyperamp
