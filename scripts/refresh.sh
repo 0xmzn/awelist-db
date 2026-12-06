@@ -20,7 +20,7 @@ read_lists() {
 select_lists() {
 	local i=0 repo
 	if [[ -n $only ]]; then
-		tr ' ,' '\n\n' <<<"$only" | sed '/^$/d'
+		tr ' ,' '\n' <<<"$only" | sed '/^$/d'
 		return
 	fi
 	while read -r repo; do
