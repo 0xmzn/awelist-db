@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/0xmzn/awelist-db/data/lists/avelino/awesome-go
 
 ## Schedule
 
-The [refresh workflow](.github/workflows/refresh.yml) runs daily. Lists are split into 7 shards, one shard per day, so each list is refreshed about once a week. It uses the workflow's built-in `GITHUB_TOKEN` and stays well under its rate limit. Links to other hosts (including GitLab, for now) are recorded as unsupported or not enriched.
+The [refresh workflow](.github/workflows/refresh.yml) runs daily. Lists are split into 7 shards by a checksum of their lowercased `owner/repo`, and one shard is refreshed per day, so each list is refreshed once a week on a fixed day. Adding or removing lists doesn't move the others to a different day. It uses the workflow's built-in `GITHUB_TOKEN` and stays well under its rate limit. Links to other hosts (including GitLab, for now) are recorded as unsupported or not enriched.
 
 Run it by hand from the Actions tab with:
 
@@ -59,4 +59,5 @@ Needs `gh`, `jq` and `awelist` on `PATH`, and `GITHUB_TOKEN` set:
 
 ```bash
 ONLY=sfischer13/awesome-ledger DATA_DIR=/tmp/awelist-db ./scripts/refresh.sh
+SHARD=3 DRY_RUN=1 ./scripts/refresh.sh    # print the lists in shard 3 without refreshing them
 ```

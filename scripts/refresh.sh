@@ -17,17 +17,22 @@ read_lists() {
 	grep -v '^[[:space:]]*#' "$lists_file" | sed -e 's/[[:space:]]//g' -e '/^$/d'
 }
 
+shard_of() {
+	local sum
+	sum=$(printf '%s' "${1,,}" | cksum)
+	echo $((${sum%% *} % shards))
+}
+
 select_lists() {
-	local i=0 repo
+	local repo
 	if [[ -n $only ]]; then
 		tr ' ,' '\n' <<<"$only" | sed '/^$/d'
 		return
 	fi
 	while read -r repo; do
-		if [[ $shard == all ]] || ((i % shards == shard)); then
+		if [[ $shard == all ]] || (($(shard_of "$repo") == shard)); then
 			echo "$repo"
 		fi
-		i=$((i + 1))
 	done < <(read_lists)
 }
 
@@ -143,8 +148,12 @@ main() {
 	if [[ $shard == auto ]]; then
 		shard=$((10#$(date -u +%j) % shards))
 	fi
-	mkdir -p "$data_dir/lists"
 	mapfile -t selected < <(select_lists)
+	if [[ -n ${DRY_RUN:-} ]]; then
+		printf '%s\n' "${selected[@]}"
+		return
+	fi
+	mkdir -p "$data_dir/lists"
 	log "refreshing ${#selected[@]} lists (shard $shard of $shards, awelist ${awelist_version:0:12})"
 
 	local repo failed=0
