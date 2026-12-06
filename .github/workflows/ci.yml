@@ -2,7 +2,6 @@ name: CI
 
 on:
   pull_request:
-    branches: [ "main" ]
   push:
     branches: [ "main" ]
 
@@ -29,6 +28,39 @@ jobs:
 
       - name: Validate awelist.version
         run: grep -Eq '^(v[0-9]+\.[0-9]+\.[0-9]+|[0-9a-f]{40})$' awelist.version
+
+  data-branch:
+    name: data branch scripts
+    runs-on: ubuntu-latest
+    needs: lint
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Publish twice to a local remote
+        run: |
+          git init -q --bare "$RUNNER_TEMP/origin.git"
+          git remote add local "$RUNNER_TEMP/origin.git"
+          git push -q local HEAD:refs/heads/main
+          export REMOTE=local
+
+          ./scripts/checkout-data.sh data
+          mkdir -p data/lists/a/b && echo 1 > data/lists/a/b/awelist.lock && echo '{}' > data/index.json
+          ./scripts/publish.sh data
+          git worktree remove --force data
+
+          ./scripts/checkout-data.sh data
+          test "$(cat data/lists/a/b/awelist.lock)" = 1
+          echo 2 > data/lists/a/b/awelist.lock
+          ./scripts/publish.sh data
+          git worktree remove --force data
+
+          origin="$RUNNER_TEMP/origin.git"
+          test "$(git --git-dir="$origin" rev-list --count data)" = 1
+          test "$(git --git-dir="$origin" ls-tree -r --name-only data | tr '\n' ' ')" = "index.json lists/a/b/awelist.lock "
+          test "$(git --git-dir="$origin" show data:lists/a/b/awelist.lock)" = 2
+          git --git-dir="$origin" cat-file -e main:lists.txt
 
   smoke:
     name: smoke test
