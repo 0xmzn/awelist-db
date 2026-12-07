@@ -10,8 +10,6 @@ For every list in [`lists.txt`](lists.txt), the refresh job:
 
 ## Using the data
 
-The `data` branch holds only the latest snapshot. It's a single commit that's replaced on every run, so its history doesn't grow.
-
 ```
 index.json                        one summary row per list
 lists/<owner>/<repo>/
@@ -20,12 +18,15 @@ lists/<owner>/<repo>/
   source.json                     README sha, awelist version, parse and enrichment summary
 ```
 
-Raw URLs:
+Raw URLs for the latest snapshot:
 
 ```
 https://raw.githubusercontent.com/0xmzn/awelist-db/data/index.json
 https://raw.githubusercontent.com/0xmzn/awelist-db/data/lists/avelino/awesome-go/awelist.lock
 ```
+
+For an earlier snapshot, a commit ID from the [commit history](../../commits/data)
+can be used in place of `data` in either URL.
 
 `awelist.lock` is keyed by normalized URL (`github.com/owner/repo`). See awelist's [lock file documentation](https://github.com/0xmzn/awelist#the-lock-file-awelistlock) for its format. Because the format is a flat map, lock files from several lists can be merged by merging their `repos` maps.
 
@@ -49,7 +50,7 @@ Run it by hand from the Actions tab with:
 
 ## Adding or removing a list
 
-Edit [`lists.txt`](lists.txt) in a pull request: one `owner/repo` per line, `#` for comments. A list that's removed from `lists.txt` has its data deleted on the next run.
+Edit [`lists.txt`](lists.txt) in a pull request: one `owner/repo` per line, `#` for comments. When a list is removed from `lists.txt`, its data is removed from the next snapshot.
 
 [`awelist.version`](awelist.version) pins the awelist release (or commit) used by the job. Changing it re-imports every list on its next refresh.
 
