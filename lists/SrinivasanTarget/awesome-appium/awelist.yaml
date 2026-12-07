@@ -448,6 +448,9 @@
   - title: Adding AI to Appium
     description: By test.ai
     url: https://medium.com/testdotai/adding-ai-to-appium-f8db38ea4fac
+  - title: Appium MCP Setup for Coding Agents
+    description: Configuring Appium MCP in Claude Code, Cursor and Codex, the drivers and toolchains it needs, and how it compares with Maestro MCP and mobile-mcp.
+    url: https://momentic.ai/blog/mobile-mcp-server-setup
 - title: Workshops
   links:
   - title: Appium Workshop Selnium Conf 2016
@@ -476,8 +479,14 @@
   - title: TestingBot
     description: Cloud based Device Farm, run Appium tests on physical Android and iOS devices.
     url: https://testingbot.com
+  - title: Hearth
+    description: Open-source, self-hosted device farm for Kubernetes that serves Appium for Android emulators and iOS simulators.
+    url: https://github.com/test-zeus-ai/testzeus-hearth
 - title: Cloud
   links:
+  - title: BenchFleet
+    description: Android phones in the cloud billed by the minute, plus a Hub for your own phones; a GitHub Action starts a phone, installs your APKs and runs tests.
+    url: https://benchfleet.com
   - title: TestMu AI
     description: AI-native cloud testing platform (formerly LambdaTest), run Appium tests in parallel on real Android and iOS devices.
     url: https://www.testmuai.com/lambdatest-appium/
@@ -515,6 +524,9 @@
   - title: Parallel Framework Java-Client
     description: Run appium tests in parallel across iOS and Android devices.
     url: https://github.com/saikrishna321/AppiumTestDistribution
+  - title: Ghost in the Droid
+    description: Python MCP server with 66 tools that lets AI agents drive real Android and iOS devices via ADB and WebDriverAgent, plus a hub of 117 replayable app skills. A complementary MCP/ADB-based approach to Appium's WebDriver layer. `pip install ghost-in-the-droid`
+    url: https://github.com/ghost-in-the-droid/android-agent
   - title: zosma-qa
     description: Unified QA platform with one CLI for Appium mobile testing, Playwright web E2E, and k6 load tests — includes zero-config scaffolding, WebdriverIO test helpers, and AI agents that autonomously plan, generate, and self-heal your test suites.
     url: https://github.com/zosmaai/zosma-qa
