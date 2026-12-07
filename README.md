@@ -5,7 +5,7 @@ Repository stats for the links in [awesome lists](https://github.com/sindresorhu
 For every list in [`lists.txt`](lists.txt), the refresh job:
 
 1. fetches the list's README and imports it with `awelist import` when the README or the awelist version changed,
-2. runs `awelist enrich`, which fetches stars, archived status and last commit date for GitHub repositories,
+2. runs `awelist enrich` to fetch metadata for GitHub and GitLab repositories,
 3. writes the results to the [`data`](../../tree/data) branch.
 
 ## Using the data
@@ -41,7 +41,10 @@ can be used in place of `data` in either URL.
 
 ## Schedule
 
-The [refresh workflow](.github/workflows/refresh.yml) runs daily. Lists are split into 7 shards by a checksum of their lowercased `owner/repo`, and one shard is refreshed per day, so each list is refreshed once a week on a fixed day. Adding or removing lists doesn't move the others to a different day. It uses the workflow's built-in `GITHUB_TOKEN` and stays well under its rate limit. Links to other hosts (including GitLab, for now) are recorded as unsupported or not enriched.
+The [refresh workflow](.github/workflows/refresh.yml) is run daily. One
+shard (group of lists) is checked per scheduled run. Each list is checked
+once a week on a fixed day. Links to hosts other than GitHub and GitLab are
+recorded as unsupported.
 
 Run it by hand from the Actions tab with:
 
@@ -56,7 +59,8 @@ Edit [`lists.txt`](lists.txt) in a pull request: one `owner/repo` per line, `#` 
 
 ## Running locally
 
-Needs `gh`, `jq` and `awelist` on `PATH`, and `GITHUB_TOKEN` set:
+`gh`, `jq`, and `awelist` must be available on `PATH`. `GITHUB_TOKEN` must be
+set. GitLab repositories are checked only if `GITLAB_TOKEN` is also set.
 
 ```bash
 ONLY=sfischer13/awesome-ledger DATA_DIR=/tmp/awelist-db ./scripts/refresh.sh
