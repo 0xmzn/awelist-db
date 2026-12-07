@@ -47,7 +47,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Publish twice to a local remote
+      - name: Keep both snapshots and reject a stale publish
         run: |
           git init -q --bare "$RUNNER_TEMP/origin.git"
           git remote add local "$RUNNER_TEMP/origin.git"
@@ -60,15 +60,32 @@ jobs:
           git worktree remove --force data
 
           ./scripts/checkout-data.sh data
+          ./scripts/checkout-data.sh stale
           test "$(cat data/lists/a/b/awelist.lock)" = 1
           echo 2 > data/lists/a/b/awelist.lock
           ./scripts/publish.sh data
           git worktree remove --force data
 
+          echo 3 > stale/lists/a/b/awelist.lock
+          if ./scripts/publish.sh stale; then
+            echo "stale publish was accepted" >&2
+            exit 1
+          fi
+          git worktree remove --force stale
+
+          ./scripts/checkout-data.sh data
+          echo 4 > data/lists/a/b/awelist.lock
+          ./scripts/publish.sh data
+          git worktree remove --force data
+
           origin="$RUNNER_TEMP/origin.git"
-          test "$(git --git-dir="$origin" rev-list --count data)" = 1
-          test "$(git --git-dir="$origin" ls-tree -r --name-only data | tr '\n' ' ')" = "index.json lists/a/b/awelist.lock "
-          test "$(git --git-dir="$origin" show data:lists/a/b/awelist.lock)" = 2
+          test "$(git --git-dir="$origin" rev-list --count data)" = 3
+          for snapshot in data data^ data^^; do
+            test "$(git --git-dir="$origin" ls-tree -r --name-only "$snapshot" | tr '\n' ' ')" = "index.json lists/a/b/awelist.lock "
+          done
+          test "$(git --git-dir="$origin" show data:lists/a/b/awelist.lock)" = 4
+          test "$(git --git-dir="$origin" show data^:lists/a/b/awelist.lock)" = 2
+          test "$(git --git-dir="$origin" show data^^:lists/a/b/awelist.lock)" = 1
           git --git-dir="$origin" cat-file -e main:lists.txt
 
   smoke:
