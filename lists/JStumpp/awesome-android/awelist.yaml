@@ -125,7 +125,7 @@
       url: https://github.com/androidx/media
     - title: CameraX
       description: Jetpack library that makes camera app development easier with consistent API across devices.
-      url: https://developer.android.com/training/camerax
+      url: https://developer.android.com/media/camera/camerax
   - title: JSON
     links:
     - title: kotlinx.serialization
@@ -177,6 +177,12 @@
     - title: Wire
       description: Protocol buffers and gRPC for Kotlin, Java and Kotlin Multiplatform.
       url: https://github.com/square/wire
+    - title: Okio
+      description: Modern I/O library for Kotlin and Java, the foundation of OkHttp and Moshi, with Kotlin Multiplatform support.
+      url: https://github.com/lysine-dev/okio
+    - title: Ktorfit
+      description: Retrofit-style HTTP client for Kotlin Multiplatform built on Ktor and KSP.
+      url: https://github.com/Foso/Ktorfit
   - title: Logger
     links:
     - title: timber
@@ -255,6 +261,9 @@
     - title: e2e
       description: End-to-end testing framework for Android and web apps that combines natural-language agent steps with locator-based assertions.
       url: https://github.com/e2e-inc/e2e
+    - title: mobile-mcp
+      description: MCP server that lets AI agents drive Android and iOS apps on devices, emulators and simulators.
+      url: https://github.com/mobile-next/mobile-mcp
   - title: Tracking
     links:
     - title: Countly
@@ -305,6 +314,9 @@
     - title: scrcpy
       description: Display and control Android devices connected via USB or TCP/IP.
       url: https://github.com/Genymobile/scrcpy
+    - title: QtScrcpy
+      description: Cross-platform desktop app to display and control Android devices in real time.
+      url: https://github.com/barry-ran/QtScrcpy
   - title: Wireless
     links:
     - title: Kable
@@ -360,7 +372,7 @@
       url: https://github.com/Kotlin/kotlinx.coroutines
     - title: WorkManager
       description: Schedule deferrable and guaranteed background work with a flexible API.
-      url: https://developer.android.com/topic/libraries/architecture/workmanager
+      url: https://developer.android.com/develop/background-work/background-tasks/persistent
     - title: Paging
       description: Load and display pages of data from a larger dataset with efficient memory usage.
       url: https://developer.android.com/topic/libraries/architecture/paging/v3-overview
@@ -435,9 +447,6 @@
   - title: Google Developers Training
     description: Google Developers Official Training page has list of various useful learning resources for beginner as well seasoned developer.
     url: https://developer.android.com/courses/
-  - title: Mindorks
-    description: Become a complete and happy Android developer.
-    url: https://mindorks.com/
   - title: AndroidVille
     description: Become a better Android Engineer. A website dedicated to Android Development covering advanced topics such as RxJava, Android Zygote and much more.
     url: https://ayusch.com/
@@ -473,9 +482,6 @@
     - title: Talking Kotlin
       description: A Podcast on Kotlin and more.
       url: https://talkingkotlin.com/
-    - title: Android Authority
-      description: Is a weekly Android podcast hosted by Adam Doud, Joe Hindy, and Jonathan Feist from the Android Authority team.
-      url: https://www.androidauthority.com/podcast/
   - title: More lists of libraries
     links:
     - title: Square libraries
@@ -484,9 +490,6 @@
     - title: Awesome Android @LibHunt
       description: Your go-to Android Toolbox.
       url: https://android.libhunt.com
-    - title: Android Store
-      description: Search Android Libraries, Projects, and Tools.
-      url: https://mindorks.com/android/store
 - title: Development Alternatives
   description: My personal recommendation is (for now) to use the Android SDK to build a native app. Scala and Kotlin are both options; multidex requirements depend on an app's method-reference count and minimum SDK level, not its language. Cross-platform alternatives can also be useful when they fit a project's requirements.
   subcategories:
@@ -539,6 +542,12 @@
     - title: Compose Hot Reload
       description: Hot reload for Compose Multiplatform, by JetBrains.
       url: https://github.com/JetBrains/compose-hot-reload
+    - title: SKIE
+      description: Improves Swift interop of Kotlin Multiplatform code, e.g. for Flows, sealed classes and suspend functions.
+      url: https://github.com/touchlab/SKIE
+    - title: Koog
+      description: Kotlin framework by JetBrains for building AI agents, including on Android and Kotlin Multiplatform.
+      url: https://github.com/JetBrains/koog
 - title: Build & Performance
   links:
   - title: R8
@@ -553,3 +562,8 @@
   - title: Booster
     description: An optimization toolkit for Android applications.
     url: https://github.com/didi/booster
+- title: Other Awesome Lists
+  links:
+  - title: kmp-awesome
+    description: Curated list of Kotlin Multiplatform libraries and resources.
+    url: https://github.com/terrakok/kmp-awesome
