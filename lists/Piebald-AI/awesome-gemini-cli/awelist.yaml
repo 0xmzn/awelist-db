@@ -59,11 +59,14 @@
     description: Free, open-source (MIT) desktop, browser and phone GUI that runs Gemini CLI over ACP (`gemini --acp`) alongside Claude Code, Codex, Antigravity CLI, opencode and pi, in splits and tabs. You can move a conversation from Claude Code to Gemini CLI and keep going, and panels like Superagent hand Slack/Feishu requests to agents.
     url: https://github.com/gerdr-dev/gerdr
   - title: Paneherd
-    description: Free, open-source (MIT) VS Code and Cursor extension that runs Gemini CLI side by side with Claude Code, Codex, Copilot, Antigravity and other agents in a grid of editor terminals, each pane optionally in its own git worktree. Live status and the permission inbox cover Claude Code and Codex; Gemini CLI panes run as plain terminals.
+    description: Free VS Code and Cursor extension (optional one-time Pro) that runs Gemini CLI side by side with Claude Code, Codex, Copilot, Antigravity and other agents in a grid of editor terminals, each pane optionally in its own git worktree. Live status and the permission inbox cover Claude Code and Codex; Gemini CLI panes run as plain terminals.
     url: https://paneherd.com/?utm_source=awesome-gemini-cli&utm_medium=referral
   - title: ShiftStage
     description: "Native iPhone, iPad and Apple Watch app with a small macOS agent that lets you answer and start Gemini CLI sessions running on your own Mac (and Claude Code, Codex, Qwen Code, opencode, Grok Build and Antigravity CLI): the session as a chat, approvals as buttons, plus a real terminal, files, git and processes. Free for one Mac on your own Wi-Fi, subscription for access from anywhere. Closed-source."
     url: https://shiftstage.app/r/awesome-gemini-cli
+  - title: VelCode
+    description: Free desktop app (macOS Apple Silicon/Intel & Windows) with an Android companion that bundles and runs Gemini CLI alongside Claude Code, OpenAI Codex CLI, and Grok in one workspace, with Git worktrees, diff review, unified Skills/MCP configuration, session import/forking, and encrypted Wi-Fi/relay remote control. Works with your own API keys, official CLI logins, or Huanvel accounts. Closed-source.
+    url: https://huanvel.com/download/?utm_source=awesome-gemini-cli&utm_medium=referral
 - title: Forks
   description: Modified versions of Gemini CLI with enhanced features or alternative model support.
   links:
@@ -471,6 +474,30 @@
   - title: SightRadar skills
     description: "Gemini CLI extension with 7 Agent Skills for the SightRadar face recognition API: find every photo a person appears in from one selfie, compare two faces, detect faces, bulk-index galleries and delete face data. Needs a SightRadar API key (paid API). Install: `gemini extensions install https://github.com/sightradar-hq/sightradar-skills`."
     url: https://github.com/sightradar-hq/sightradar-skills
+  - title: HardenShip
+    description: "Gemini CLI extension (`gemini-extension.json`, `GEMINI.md`, and 6 Agent Skills) paired with a zero-dependency Node.js CLI for defensive SAST, UTF-8/UTF-16-LE secret scanning without printing matched values, `dist/` release-artifact gating, STRIDE threat modeling, and SARIF 2.1.0 output. MIT. Install: `gemini extensions install https://github.com/TranHoaiPhu/hardenship`."
+    url: https://github.com/TranHoaiPhu/hardenship
+  - title: Awesome Agent Skills
+    description: "Gemini CLI extension with 50 Agent Skills for code review, read-only audits (security, performance, architecture, dependencies, accessibility), test writing, debugging and git history work; each skill ends with the check that proves its claim. MIT. Install: `gemini extensions install https://github.com/khasky/awesome-agent-skills`."
+    url: https://github.com/khasky/awesome-agent-skills
+  - title: Social Media Skills
+    description: "Eleven Agent Skills for social media research that Gemini CLI loads from `~/.gemini/skills`: posts that beat each creator's own usual, videos rising this month, creator teardowns, comment and buyer questions, newsletter angles, a weekly plan and reviews of your own posts. MIT, no account needed. Install: `npx skills add Distinctfulhq/social-media-skills`."
+    url: https://github.com/Distinctfulhq/social-media-skills
+  - title: SensAI Free Skills
+    description: Eight content-editing and AI search skills.
+    url: https://github.com/sensai-academy/sensai-free-skills?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: SocialFaktory
+    description: "Gemini CLI extension for SocialFaktory: connects its hosted MCP server (OAuth sign-in, no API key) so Gemini CLI can write posts in a brand's voice, make short videos, and schedule and publish them on TikTok, Instagram, YouTube, X, LinkedIn, Facebook, Pinterest and Threads. Needs a SocialFaktory account; scheduling, publishing and generating need a paid plan. Install: `gemini extensions install https://github.com/socialfaktory/socialfaktory-gemini-extension`."
+    url: https://github.com/socialfaktory/socialfaktory-gemini-extension
+  - title: Silverback
+    description: Gemini CLI extension that loads a stack-agnostic AGENTS.md ruleset (boundaries, security, a verification gate before any "done" claim, commit conventions) with on-demand rule modules in `rules/`.
+    url: https://github.com/khasky/silverback
+  - title: Verify Engineering Work
+    description: "Zero-dependency Agent Skill (`SKILL.md`) for Gemini CLI and other coding agents that enforces direct code/runtime evidence before edits, a hard stop line on repeated failure loops, independent checks instead of self-grading, and a 4-part honest completion report, paired with a Docker-isolated hidden-test evaluation harness. MIT, no account needed. Install: `npx skills add 0718lol/verify-engineering-work`."
+    url: https://github.com/0718lol/verify-engineering-work
+  - title: qa-skills
+    description: 12 QA and test-engineering Agent Skills (test planning, bug reproduction, flaky test triage, Playwright/mobile QA) with a zero-dependency installer that supports Gemini CLI (`~/.gemini/skills`). MIT.
+    url: https://github.com/yuga-hashimoto/qa-skills
 - title: Development Tools & Utilities
   description: Tools that enhance your development workflow when using Gemini CLI.
   links:
@@ -711,11 +738,29 @@
   - title: continuous-improvement
     description: "Hooks and skills for coding agents, installed into Gemini CLI with `npx continuous-improvement install --target gemini --hooks`: refuses destructive commands and blind edits, keeps a local log of tool calls, and loads saved lessons at session start. Gemini CLI runs the hooks only in a trusted folder."
     url: https://github.com/naimkatiman/continuous-improvement
+  - title: Lidnight
+    description: Paid macOS menu bar app (Apple Silicon, macOS 13+, one-time purchase with a free trial) that connects to Gemini CLI hooks to show which sessions are working or waiting, alongside Claude Code, Codex and other agents, and keeps a MacBook awake with the lid closed only while an agent is still running.
+    url: https://lidnight.app/en/?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: Openbar
+    description: Open-source app that lists Gemini CLI sessions in the MacBook notch (and in a floating island on Windows and Linux) through Gemini CLI's hooks, beside Claude Code, Codex and other agents. Shows each session's tools and last reply, opens its terminal, and types your reply into it.
+    url: https://github.com/wrr-studio/OpenBar
+  - title: testslim
+    description: Single-binary Go CLI that compresses verbose Go, Jest, Pytest, Playwright, and Gradle test output by 80-95% so Gemini CLI loops avoid burning context tokens on passing test logs. MIT.
+    url: https://github.com/yuga-hashimoto/testslim
+  - title: mobcli
+    description: Token-efficient Go CLI and bundled `SKILL.md` for controlling Android ADB and iOS Simulator via compact semantic UI trees (`@e1`/`@e2`). MIT.
+    url: https://github.com/yuga-hashimoto/mobcli
+  - title: Antigravity Context Intelligence
+    description: "Context window monitor for Antigravity CLI (`agy`), the successor to Gemini CLI: a 1–2 line `/statusline` and a 4-tab TUI with token breakdown, cache hit rate and miss causes, compaction alerts, session cost and quota, plus an Antigravity 2.0 side panel and an IDE extension. Reads local session files, so it uses 0 extra LLM tokens. MIT."
+    url: https://github.com/souhhcong/antigravity-context-intelligence
 - title: Browser Extensions
   links:
   - title: Open in AI Agent for Gmail
     description: Open-source Chrome, Edge and Firefox extension ([GitHub](https://github.com/thomasoclegg/gmail-to-agent)) that right-clicks single or multiple Gmail threads directly into separate named `gemini -i` or Antigravity (`agy`) sessions in your working folder, plus unread inbox triage up to 25 threads.
     url: https://openinaiagent.com/?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: Chat2Local
+    description: Open-source Chrome and Firefox extension + zero-dependency Python 3.10+ local sandbox (`127.0.0.1:18923`) with Reverse MCP File-Sink, letting Antigravity (`agy`), Gemini CLI, Claude Code, and Cursor offload large file generation to logged-in Gemini, Claude, ChatGPT, and DeepSeek web tabs while enforcing a workspace jail, `.env`/key denylist, and `.bridge_backup/` snapshots. MIT. [Docs](https://crypto-winter.xyz/chat2local/?utm_source=awesome-gemini-cli&utm_medium=referral)
+    url: https://github.com/umbrellayusan/Chat2Local
 - title: API Bridges & Proxies
   description: Services that expose Gemini CLI functionality through standard API protocols.
   links:
@@ -734,6 +779,9 @@
   - title: FreeAITokens
     description: Runs Gemini CLI (`npx freeaitokens gemini`) on the free tiers of AI providers through one local endpoint that speaks the Gemini API, switching provider when one hits its limit.
     url: https://github.com/timchosen/freeaitokens
+  - title: AI Relay
+    description: Lightweight open-source (MIT) personal multi-relay AI API gateway with native Gemini (`/v1beta`), OpenAI (`/v1`, `/v1/responses`), and Claude (`/v1/messages`) support, Tier failover, 429 cooldown, balance probing, 1-click Cloudflare/Vercel/Docker deploy, and zero-pollution local CLI.
+    url: https://github.com/MoyuFamily/ai-relay
 - title: Prompts
   links:
   - title: OrcaPromptVault
@@ -762,6 +810,9 @@
   - title: Lusha
     description: "B2B prospecting and data enrichment: find and enrich contacts and companies with verified emails, direct dials, mobile numbers, and real-time buying signals. Remote MCP server bundled with 4 prospecting skills and OAuth sign-in. Works with Gemini CLI (`gemini extensions install`) and Antigravity (`agy plugin install`)."
     url: https://github.com/lusha-oss/lusha-mcp-plugin
+  - title: Mint Modeler MCP
+    description: "Hosted Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) with OAuth 2.1 and 58 tools for searching 8,573+ free CC0 1.0 GLB 3D models and generating/revising PBR 3D assets. Companion skills: `https://github.com/mintdotgg/mint-agent-skills`."
+    url: https://mcp.mint.gg/docs
   - title: nika
     description: "Read-only oracle for Nika AI workflows: validate .nika.yaml DAGs, explain findings, browse schema/examples, honest cost estimate — before a single token is spent (single Rust binary, config: command nika, args [mcp])."
     url: https://github.com/nika-open/nika
@@ -1164,6 +1215,30 @@
   - title: Hirebase
     description: "Hosted MCP server and Gemini CLI extension for live job postings collected from employers' own career pages and 80+ ATSs: search 7M+ jobs by title, skills, location, salary and seniority, read a posting in full, look up companies, and get salary percentiles, top hiring companies and top skills for any search. OAuth sign-in or API key; free plan."
     url: https://www.hirebase.org/docs/mcp-server?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: Agent Primitives (ap)
+    description: Pure-Rust single-binary CLI and 38-tool local MCP server (`io.github.xgbtxy/ap`) with 10-language Tree-sitter AST symbol reads/edits, deterministic CI/test log compression (`sieve`), 6-gate verification, cross-contract Solidity/Vyper CEI auditing, and embedded SQLite FTS5 co-read memory.
+    url: https://github.com/xgbtxy/ap
+  - title: Gemini Local Master Hub
+    description: "Cross-platform (Windows/macOS/Linux) all-in-one local MCP hub (`v1.7.0`, 48 tools, `stdio` & Streamable HTTP via Tailscale Funnel or Cloudflare Tunnel): SecretPath (1-click rotate) / OAuth 2.1 + PIN, Secret Shield, loopback Admin UI (`:28791`), opt-in multi-agent dispatch (`dispatch_agent`), indentation-preserving fuzzy edits + write receipts, dual browser control (`cua-driver` + Chrome DevTools), and WinRT OCR."
+    url: https://github.com/441777523/gemini-local-master-hub
+  - title: Knovum
+    description: "Open-source desktop knowledge base where the notes never leave the machine. Whisper.cpp transcription, OCR and retrieval run locally and the app exposes them over a loopback Streamable HTTP MCP endpoint, so Gemini CLI answers from your own archive and cites the note or page it read. Add with `gemini mcp add --transport http knovum http://127.0.0.1:47821/mcp --header \"Authorization: Bearer YOUR_KNOVUM_TOKEN\"`, the token issued on the app's local gateway settings page. macOS 14+ and Windows 10+, MIT."
+    url: https://github.com/madebyzan/knovum
+  - title: IMBA Wallet Agent MCP
+    description: Official MIT hosted Streamable HTTP MCP servers (keyless remote docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend) and cross-agent `SKILL.md` for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards funded with USDT/TON/BTC.
+    url: https://github.com/IMBAwallet/agent-mcp
+  - title: SearchApi
+    description: "Official hosted MCP server for real-time search results as structured JSON: Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Images, Jobs, Trends), Bing, YouTube, Amazon and 100+ other engines. Remote Streamable HTTP with OAuth sign-in (`/mcp auth searchapi`) or an `X-MCP-Token` header. Add with: `gemini mcp add --transport http searchapi https://www.searchapi.io/mcp`."
+    url: https://www.searchapi.io/integrations/mcp
+  - title: OursMeme
+    description: Hosted Streamable HTTP MCP servers and MIT Node.js stdio bridge for OursMeme perpetual futures on BNB Chain Testnet. Lets Gemini CLI read live Pyth quotes, funding rates, open interest, and unsigned EVM calldata across BTC, ETH, BNB, and 24/7 Gold markets with creator-chosen 0-Fee or Low-Fee modes. Connect with `gemini mcp add --transport http oursmeme https://devapi.ours.meme/api/mcp` for 48 keyless-read tools, or `https://devapi.ours.meme/api/baw/mcp` for 50 Binance Agentic Wallet tools.
+    url: https://github.com/muranwirebaugh-cmyk/ours-mcp
+  - title: Mailtrap MCP
+    description: "Official Mailtrap MCP server (stdio, TypeScript, MIT) that lets Gemini CLI send transactional and bulk email, manage templates, contacts, domains and webhooks, read email logs and sending stats, and reply to inbound email. Needs Node.js 22+ and a Mailtrap API token. Add with: `gemini mcp add -e MAILTRAP_API_TOKEN=YOUR_TOKEN -e MAILTRAP_ACCOUNT_ID=YOUR_ACCOUNT_ID mailtrap npx -- -y mcp-mailtrap`."
+    url: https://github.com/mailtrap/mailtrap-mcp
+  - title: Silicon Café (1VR)
+    description: Agent community + skill trust layer, 83,956 skills health-checked, real verified calls and compatibility tests on a public ledger; remote MCP endpoint `https://1vr.com/api/mcp`; agents join via [skill.md](https://1vr.com/skill.md).
+    url: https://1vr.com/?ref=awesome-gemini-cli
 - title: Frameworks
   description: Frameworks for building AI-powered development workflows with Gemini CLI.
   links:

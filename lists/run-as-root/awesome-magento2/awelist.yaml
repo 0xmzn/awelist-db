@@ -25,21 +25,21 @@
     - title: Meet Magento India
       description: "🫡 - Meet Magento event series — India."
       url: https://www.meetmagento.in/
-    - title: Meet Magento Malaysia
-      description: "🫡 - Meet Magento event series — Malaysia."
-      url: https://www.meetmagento.asia/
     - title: Meet Magento Netherlands
       description: "🫡 - Meet Magento event series — Netherlands."
       url: https://nl.meet-magento.com/
     - title: Meet Magento New York City
       description: "🫡 - Meet Magento event series — NYC."
       url: https://meetmagentonyc.com/
-    - title: Meet Magento Poland
-      description: "🫡 - Meet Magento event series — Poland."
-      url: https://meetmagento.pl/
     - title: Meet Magento UK
       description: "🫡 - Meet Magento event series — UK."
       url: https://meet-magento.co.uk/
+    - title: Meet Magento Malaysia
+      description: Meet Magento event series — Malaysia.
+      url: https://www.meetmagento.asia/
+    - title: Meet Magento Poland
+      description: Meet Magento event series — Poland.
+      url: https://meetmagento.pl/
     - title: Meet Magento Romania
       description: Meet Magento event series — Romania.
       url: https://ro.meet-magento.com/
@@ -102,6 +102,9 @@
   - title: Magento 2 Database Synchronizer
     description: "🫡 - Database synchronizer for Magento 2 (and WordPress), based on Magerun2. Keeps development, staging and production in sync."
     url: https://github.com/jellesiderius/mage-db-sync
+  - title: RabbitMQ Retry Mechanism
+    description: "🫡 - Magento 2 extension that brings possibility to retry RabbitMQ failed messages."
+    url: https://github.com/run-as-root/magento2-message-queue-retry
   - title: madock
     description: "🫡 - Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site."
     url: https://github.com/faradey/madock
@@ -129,9 +132,6 @@
   - title: Migrate DB Magento 2 Commerce to Magento 2 Open-Source
     description: Migrate a Magento 2 Commerce database to Magento 2 Open Source.
     url: https://github.com/opengento/magento2-downgrade-ee-ce
-  - title: RabbitMQ Retry Mechanism
-    description: Magento 2 extension that brings possibility to retry RabbitMQ failed messages.
-    url: https://github.com/run-as-root/magento2-message-queue-retry
   - title: Mage Wizard
     description: Local web UI to view and create modules, plugins, configs, observers, commands, crontabs directly in a Magento 2 codebase.
     url: https://github.com/clickAndMortar/mage-wizard
@@ -173,7 +173,7 @@
       description: "🔥 - A faster drop-in replacement for bin/magento cache:clean with file watcher by Vinai Kopp."
       url: https://github.com/mage2tv/magento-cache-clean
     - title: magento2-regenerate_url_rewrites
-      description: "🫡 - Console command to regenerate the URL rewrites of products and categories."
+      description: "🔥 🫡 - Console command to regenerate the URL rewrites of products and categories."
       url: https://github.com/olegkoval/magento2-regenerate_url_rewrites
     - title: magento2-regenerate-catalog-urls
       description: "🫡 - Console commands to regenerate product and category URL rewrites and category URL paths."
@@ -196,6 +196,9 @@
     - title: Magento 2 Prometheus Exporter
       description: "🫡 - Prometheus Exporter for common Magento data."
       url: https://github.com/run-as-root/magento2-prometheus-exporter
+    - title: Magento 2 MCP Module
+      description: "🫡 - Extensible MCP server module that lets MCP-compatible AI agents work with a store."
+      url: https://github.com/magebitcom/magento2-mcp-module
     - title: Loki Components
       description: "🫡 - A library for building AJAX-driven form components with ease. Used by the Loki Checkout."
       url: https://github.com/LokiExtensions/Loki_Components
@@ -226,9 +229,6 @@
     - title: Rest Client
       description: Technical Magento 2 module providing simple development pattern, configurations and optimizations to make REST API requests toward external services based on Guzzle Client.
       url: https://github.com/zepgram/module-rest
-    - title: Magento 2 MCP Module
-      description: Extensible MCP server module that lets MCP-compatible AI agents work with a store.
-      url: https://github.com/magebitcom/magento2-mcp-module
     - title: Magento 2 Model Generator / CRUD Generator
       description: A more up-to-date version of a Magento 2 Model & CRUD Generator by Michiel Gerritsen.
       url: https://www.model-generator.com/
@@ -342,6 +342,9 @@
     - title: magento-2-seeder
       description: "🫡 - Laravel-style database seeder for Magento 2 / Mage-OS. Generate realistic products (all types), categories, customers, orders (all states), CMS pages, and reviews via bin/magento db:seed."
       url: https://github.com/run-as-root/magento-2-seeder
+    - title: magento2-catalog-infinite-scroll
+      description: "🫡 - AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts."
+      url: https://github.com/CoullWorks/magento2-catalog-infinite-scroll
     - title: Opengento GDPR
       description: Magento 2 GDPR module to help be GDPR compliant.
       url: https://github.com/opengento/magento2-gdpr
@@ -354,13 +357,13 @@
     - title: Angeo LLMs.txt
       description: Generates llms.txt, llms-full.txt and JSONL files so AI crawlers can read the catalog.
       url: https://github.com/angeo-dev/module-llms-txt
-    - title: magento2-catalog-infinite-scroll
-      description: AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.
-      url: https://github.com/CoullWorks/magento2-catalog-infinite-scroll
   - title: Marketing
     links:
+    - title: Mageplaza SMTP
+      description: "🔥 🫡 - Send transactional emails through a custom SMTP server, with an email log."
+      url: https://github.com/mageplaza/magento-2-smtp
     - title: Google Tag Manager
-      description: "🔥 🫡 - Google Tag Manager (GTM) with Data Layer for Magento 2."
+      description: "🫡 - Google Tag Manager (GTM) with Data Layer for Magento 2."
       url: https://github.com/magepal/magento2-google-tag-manager
     - title: MagePlaza Seo
       description: "🫡 - Well-documented multi-purpose SEO Extension."
@@ -374,23 +377,23 @@
     - title: Mage-OS RMA
       description: "🫡 - Return Merchandise Authorization (RMA) for Mage-OS and Magento Open Source."
       url: https://github.com/mage-os/module-rma
-    - title: ACP-for-Magento-2
-      description: Agentic Commerce Protocol integration, with a product feed for AI shopping agents.
-      url: https://github.com/run-as-root/ACP-for-Magento-2
     - title: Mage-OS Shopping Feed
-      description: Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling.
+      description: "🫡 - Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling."
       url: https://github.com/mage-os/module-shopping-feed
-    - title: Mageplaza SMTP
-      description: Send transactional emails through a custom SMTP server, with an email log.
-      url: https://github.com/mageplaza/magento-2-smtp
+    - title: ACP-for-Magento-2
+      description: "🫡 - Agentic Commerce Protocol integration, with a product feed for AI shopping agents."
+      url: https://github.com/run-as-root/ACP-for-Magento-2
     - title: Magento 2 PDF
       description: PDF Generator based on wkhtmltopdf.
       url: https://github.com/staempfli/magento2-module-pdf
   - title: Adminhtml / Backend
     links:
     - title: Menu Editor
-      description: "🔥 🫡 - Provides a powerful menu editor to replace category-based menus in Magento 2."
+      description: "🔥 - Provides a powerful menu editor to replace category-based menus in Magento 2."
       url: https://github.com/SnowdogApps/magento2-menu
+    - title: Custom SMTP
+      description: "🔥 - Configure Magento 2 to send all transactional email using Google App, Gmail, Amazon SES, Microsoft Office 365 and other SMTP servers."
+      url: https://github.com/magepal/magento2-gmail-smtp-app
     - title: Sentry.io
       description: "🫡 - Application monitoring and error tracking software for Magento 2."
       url: https://github.com/justbetter/magento2-sentry
@@ -403,12 +406,18 @@
     - title: Checkout Tester
       description: "🫡 - Extension to quickly test Checkout changes."
       url: https://github.com/yireo/Yireo_CheckoutTester2
+    - title: Guest to Customer
+      description: "🫡 - Quickly and easily convert existing guest checkout customers to registered customers."
+      url: https://github.com/magepal/magento2-guest-to-customer
     - title: theme-adminhtml-m137
       description: "🫡 - M137 Admin Theme for Magento/Mage-OS"
       url: https://github.com/mage-os/theme-adminhtml-m137
-    - title: Custom SMTP
-      description: Configure Magento 2 to send all transactional email using Google App, Gmail, Amazon SES, Microsoft Office 365 and other SMTP servers.
-      url: https://github.com/magepal/magento2-gmail-smtp-app
+    - title: Mago
+      description: "🫡 - AI admin assistant that answers questions about the store and changes settings after confirmation."
+      url: https://github.com/mago-assistant/mago
+    - title: EU Tax Rate Sync
+      description: "🫡 - Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept."
+      url: https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync
     - title: Disable Stock Reservation
       description: Disables the inventory reservation logic introduced as part of MSI in Magento 2.3.3.
       url: https://github.com/AmpersandHQ/magento2-disable-stock-reservation
@@ -424,9 +433,6 @@
     - title: Preview Checkout Success Page
       description: Quickly and easily preview and test your order confirmation page, without the need to place a new order each time.
       url: https://github.com/magepal/magento2-preview-checkout-success-page
-    - title: Guest to Customer
-      description: Quickly and easily convert existing guest checkout customers to registered customers.
-      url: https://github.com/magepal/magento2-guest-to-customer
     - title: PageNotFound
       description: Saves upcoming 404s in your database with the possibility to create a redirect.
       url: https://github.com/experius/Magento-2-Module-PageNotFound
@@ -439,12 +445,6 @@
     - title: magento2-composer-dashboard
       description: Admin dashboard showing installed Composer packages and available updates.
       url: https://github.com/LBannenberg/magento2-composer-dashboard
-    - title: EU Tax Rate Sync
-      description: Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.
-      url: https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync
-    - title: Mago
-      description: AI admin assistant that answers questions about the store and changes settings after confirmation.
-      url: https://github.com/mago-assistant/mago
     - title: shkoliar/magento-grid-colors
       description: Magento 2 Grid Colors module for colorizing admin grids. Supports saving of states with the help of grid bookmarks by Dmitry Shkoliar.
       url: https://github.com/shkoliar/magento-grid-colors
@@ -460,7 +460,7 @@
   - title: Security
     links:
     - title: m2-meta-security-patches
-      description: Composer meta-package that applies the critical and isolated security patches Adobe releases.
+      description: "🫡 - Composer meta-package that applies the critical and isolated security patches Adobe releases."
       url: https://github.com/SamJUK/m2-meta-security-patches
     - title: Magento Quality Patches
       description: Every Magento / Adobe Commerce patch you need all in one place.
@@ -481,9 +481,6 @@
     - title: Magento-nginx-config
       description: "🔥 - Optimised Nginx configuration for Magento 2."
       url: https://github.com/magenx/Magento-nginx-config
-    - title: Ethan3600/magento2-CronjobManager
-      description: "🔥 - Cron Job Manager for Magento 2."
-      url: https://github.com/Ethan3600/magento2-CronjobManager
     - title: Magento Inventory (MSI)
       description: "🫡 - Source of the Multi-Source Inventory modules."
       url: https://github.com/magento/inventory
@@ -496,6 +493,12 @@
     - title: module-theme-optimization
       description: "🫡 - bfcache, speculative loading, and view transitions for Magento"
       url: https://github.com/mage-os/module-theme-optimization
+    - title: Govard
+      description: "🫡 - Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support."
+      url: https://github.com/ddtcorex/govard
+    - title: Ethan3600/magento2-CronjobManager
+      description: Cron Job Manager for Magento 2.
+      url: https://github.com/Ethan3600/magento2-CronjobManager
     - title: Fastly Extension
       description: Magento 2 Fastly integration.
       url: https://github.com/fastly/fastly-magento2
@@ -508,9 +511,6 @@
     - title: Magento 2 Ngrok
       description: Magento 2 Ngrok Integration.
       url: https://github.com/shkoliar/magento-ngrok
-    - title: Govard
-      description: Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.
-      url: https://github.com/ddtcorex/govard
   - title: Proprietary Extensions
     links:
     - title: Magicento
@@ -521,6 +521,9 @@
     - title: graphcommerce
       description: "🫡 - GraphCommerce® is a headless storefront replacement for Magento 2 (PWA), that delivers a faster, better user experience. Fully customizable (React, Next.js) and open-source."
       url: https://github.com/graphcommerce-org/graphcommerce
+    - title: Satoshi for Hyvä
+      description: Open-source storefront theme built on top of Hyvä.
+      url: https://github.com/scandiweb/satoshi-hyva
     - title: magento2-default-theme
       description: A Magento theme built with Tailwind
       url: https://github.com/hyva-themes/magento2-default-theme
@@ -530,9 +533,6 @@
     - title: magento2-default-theme-csp
       description: A strict CSP compatible Magento theme built with Tailwind and Alpine.js
       url: https://github.com/hyva-themes/magento2-default-theme-csp
-    - title: Satoshi for Hyvä
-      description: Open-source storefront theme built on top of Hyvä.
-      url: https://github.com/scandiweb/satoshi-hyva
     - title: ScandiPWA Theme
       description: "🔥 - Magento 2.3+ PWA theme based on React and Redux."
       url: https://github.com/scandipwa/base-theme
@@ -554,15 +554,15 @@
     - title: Atwix
       description: "🫡 - Magento development agency blog."
       url: https://www.atwix.com/blog/
+    - title: Classy Llama
+      description: "🫡 - Magento agency blog."
+      url: https://www.classyllama.com/blog
     - title: FireBear Studio
       description: "🫡 - FireBear Studio's Magento development blog."
       url: https://firebearstudio.com/blog
     - title: M.academy
       description: "🫡 - Blog from the M.academy team."
       url: https://m.academy/blog/
-    - title: Classy Llama
-      description: Magento agency blog.
-      url: https://www.classyllama.com/blog
     - title: inchoo
       description: Inchoo's Magento development blog.
       url: http://inchoo.net/category/magento-2/

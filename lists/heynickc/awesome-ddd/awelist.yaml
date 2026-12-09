@@ -433,6 +433,9 @@
     - title: Better code with DDD building blocks
       description: solution presents usage of DDD tactical patterns to achieve better readability and expressiveness of the code. Applying DDD patterns together with ubiquitous language closes the gap between language spoken by experts and the team and language used in the code.
       url: https://github.com/asc-lab/better-code-with-ddd
+    - title: Clean Minimal API
+      description: A `dotnet new` template for an ASP.NET Core Minimal API on .NET 10 with Clean Architecture, CQRS via Mediator, EF Core, Scalar, and OpenTelemetry.
+      url: https://github.com/LeanMeanCleanApps/CleanMinimalApi
     - title: CQRS-DDD Example
       description: Domain Driven Design, CQRS, & Event Sourcing Example using GetEventStore, CommonDomain, NServiceBus, Entity Framework, SQL Server, SignalR.
       url: https://github.com/dcomartin/DDD-CQRS-ES-Example
@@ -653,6 +656,9 @@
     - title: ABP
       description: "Successor of ASP.NET Boilerplate - ASP.NET Core based application framework to create NLayered, Domain Driven Designed web applications with a microservice focused modular architecture"
       url: https://abp.io
+    - title: Arc
+      description: Opinionated CQRS framework for ASP.NET Core with commands, queries, validation, authorization, and generated TypeScript proxies.
+      url: https://github.com/Cratis/Arc
     - title: ASP.NET Boilerplate
       description: ASP.NET MVC, Web API and ASP.NET Core based application framework to create NLayered, Domain Driven Designed web Applications implementing best practices.
       url: http://aspnetboilerplate.com/
@@ -716,6 +722,9 @@
     - title: Projac
       description: Projac is a set of projection libraries that allow you to write projections targetting various backing stores.
       url: https://github.com/yreynhout/Projac
+    - title: Relevox
+      description: Source-generated mediator for commands, queries and notifications with MediatR 12's handler signatures. Dispatch is generated at build time and it works with NativeAOT.
+      url: https://github.com/tunahanaliozturk/relevox
     - title: shriek-fx
       description: An simple,elegant and useful Domain-Driven Design and CQRS framework developed using .NET Core 2.0.
       url: https://github.com/ElderJames/shriek-fx
@@ -742,6 +751,9 @@
       url: https:///events.deveel.org
   - title: Databases
     links:
+    - title: Chronicle
+      description: Open-source event sourcing database and processing runtime, with clients for .NET, TypeScript, Kotlin/Java, and Elixir.
+      url: https://github.com/Cratis/Chronicle
     - title: Event Store
       description: The open-source, functional database with Complex Event Processing in JavaScript.
       url: https://geteventstore.com
@@ -765,6 +777,9 @@
     - title: eventstore
       description: CQRS event store using PostgreSQL for persistence.
       url: https://github.com/slashdotdash/eventstore
+    - title: Vicander
+      description: Domain-Driven Design framework with entities, aggregates, specifications, commands, queries, a transactional event outbox, projections and an MCP server.
+      url: https://github.com/blackuprise/vicander
   - title: JavaScript / TypeScript
     links:
     - title: cqrs.js
@@ -785,6 +800,9 @@
     - title: nestjs-hexagonal
       description: Claude Code plugin for building NestJS bounded contexts with Hexagonal Architecture, DDD, CQRS, and event-driven patterns.
       url: https://github.com/Softtor/nestjs-hexagonal
+    - title: Bounda
+      description: Event sourcing and CQRS for TypeScript without the ceremony.
+      url: https://github.com/bounda-dev/bounda
   - title: JVM
     links:
     - title: akka-ddd
@@ -990,3 +1008,6 @@
   - title: DDD Toolbox
     description: Open-source collection of modern web-based tools including Domain Storytelling and Event Storming ([Source Code](https://github.com/poulainpi/ddd-toolbox)).
     url: https://dddtoolbox.com
+  - title: easement
+    description: "Architecture quality gate that keeps bounded contexts and layers apart in the code: declare components and their allowed dependencies, and the build fails when an import crosses a boundary. Works with Go, TypeScript, Python, Java, C#, Rust, PHP, Ruby and more."
+    url: https://github.com/mokevnin/easement
