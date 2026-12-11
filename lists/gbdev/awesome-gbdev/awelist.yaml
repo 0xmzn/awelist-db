@@ -320,6 +320,9 @@
     - title: wla-dx
       description: Yet Another GB-Z80/Z80/... Multi Platform Cross Assembler Package. [Documentation](http://www.villehelin.com/wla.txt).
       url: https://github.com/vhelin/wla-dx
+    - title: vasm
+      description: A portable and retargetable assembler, with source code [available by email](https://sun.hasenbraten.de/vasm/index.php?view=srcrel).
+      url: https://sun.hasenbraten.de/vasm/
   - title: Compilers
     links:
     - title: GBDK
@@ -340,6 +343,9 @@
     - title: LLVM-Z80
       description: "† - A fork of LLVM with a backend for the Game Boy CPU (SM83), supporting the latest C standards and LLVM’s excellent optimizations."
       url: https://github.com/llvm-z80/llvm-z80
+    - title: Z88DK
+      description: A development kit (C compiler, assembler, linker, libraries) for Z80 family machines including the Game Boy SM83.
+      url: https://github.com/z88dk/z88dk
     subcategories:
     - title: Experimental/Proof of Concepts
       links:
@@ -399,6 +405,12 @@
     - title: Emulicious
       description: Provides accurate emulation and includes powerful tools such as a profiler and source-level debugging for ASM and C via a [VS Code debug adapter](https://marketplace.visualstudio.com/items?itemName=emulicious.emulicious-debugger).
       url: https://emulicious.net/
+    - title: bsnes
+      description: A multi-platform emulator Super Nintendo (Super Famicom) emulator with true Super Game Boy emulation (using the SameBoy core).
+      url: https://github.com/bsnes-emu/bsnes
+    - title: higan
+      description: A multi-system emulator that includes proper Super Game Boy emulation.
+      url: https://github.com/higan-emu/higan
   - title: Tools
     subcategories:
     - title: Engines
@@ -426,6 +438,9 @@
       - title: romusage
         description: Command line tool for estimating usage (free space) of Game Boy ROMs from a .map, .noi or ihx file. Works with GBDK-2020 and RGBDS.
         url: https://github.com/bbbbbr/romusage
+      - title: GB ROM layout explorer
+        description: A Rust program that lets you explore your RGBDS ROM's layout interactively.
+        url: https://codeberg.org/ISSOtm/gb-rom-layout-explorer
       - title: awake
         description: Game Boy decompiler.
         url: https://github.com/devdri/awake
@@ -439,8 +454,14 @@
         description: A unit testing program for assembly code.
         url: https://github.com/eievui5/evunit
       - title: opcode_count
-        description: Generates statistics on which CPU instructions are run the most often using Python and Emulicious
+        description: Generates statistics on which CPU instructions are run the most often using Python and Emulicious.
         url: https://github.com/rondnelson99/opcode_count
+      - title: rgbenv
+        description: A version manager for RGBDS. Lets you switch between multiple versions of RGBDS to suit different projects.
+        url: https://github.com/gbdev/rgbenv
+      - title: rgbobj
+        description: A Rust program that allows examining RGBDS object files ("RGB objects") in a human-friendly manner.
+        url: https://github.com/gbdev/rgbobj
     - title: Graphics utilities
       links:
       - title: Game Boy Tile Data Generator
