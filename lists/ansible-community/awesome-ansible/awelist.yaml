@@ -46,7 +46,7 @@
     url: https://www.digitalocean.com/community/tags/ansible?subtype=tutorial
   - title: Ansible Tutorial by BlueBanquise team
     description: Basic Ansible tutorial.
-    url: http://bluebanquise.com/documentation/releases/1.5.0/training_ansible.html
+    url: https://bluebanquise.com/tutorials/sysadmin_ansible/
   - title: "Ansible Tutorial for Beginners: Playbook & Examples"
     description: Introduction to Ansible for beginners.
     url: https://spacelift.io/blog/ansible-tutorial
@@ -62,7 +62,7 @@
 - title: Books
   links:
   - title: Ansible for DevOps
-    description: This book helps to start using Ansible to provision and manage anywhere from one to thousands of servers. Free sample can be read [here](https://leanpub.com/ansible-for-devops/read_sample).
+    description: This book helps to start using Ansible to provision and manage anywhere from one to thousands of servers. Free sample can be read [here](https://leanpub.com/ansible-for-devops).
     url: https://www.ansiblefordevops.com/
   - title: Ansible for Kubernetes
     description: Deploy and maintain real-world massively-scalable and high-available applications with Ansible.
@@ -121,7 +121,10 @@
     url: https://github.com/foundata/ansible-docsmith
   - title: Ansible cmdb
     description: Takes the output of Ansible's fact gathering and converts it into a static HTML page.
-    url: https://github.com/fboender/ansible-cmdb
+    url: https://pypi.org/project/ansible-cmdb/
+  - title: Ansible Galaxy Collections MCP
+    description: Zero-key MCP server for querying Red Hat Ansible Galaxy collections, namespaces, and release versions.
+    url: https://github.com/theluckystrike/ansible-galaxy-collections-mcp
   - title: ARA
     description: Records Ansible playbooks and makes them easier to understand and troubleshoot with a reporting API, UI and CLI.
     url: https://github.com/ansible-community/ara
@@ -302,3 +305,6 @@
   - title: OrchidE
     description: Full-featured [Ansible language support](https://plugins.jetbrains.com/plugin/12626-orchide--ansible-language-support) for IntelliJ-based IDEs, with code completion, syntax highlighting, inspections, quick documentation, navigation across playbooks, roles and inventories, and integrated Ansible Vault support.
     url: https://www.orchide.dev
+  - title: Taskwright
+    description: Ansible support plugin for JetBrains IDEs, with module and option completion from your installed ansible-doc, checks and Jinja2 support. Paid, with a 30-day trial.
+    url: https://plugins.jetbrains.com/plugin/36680-taskwright-for-ansible

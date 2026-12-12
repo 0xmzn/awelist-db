@@ -1,5 +1,16 @@
 - title: Applications
   subcategories:
+  - title: Automotive
+    links:
+    - title: arxmodel
+      description: "AUTOSAR models from many ARXML files: merged by the AUTOSAR merge model, edits written back to the files they came from."
+      url: https://github.com/MartenH/arxmodel
+    - title: blobly_emb
+      description: "Embedded automotive ECU stack: multicore, simulation-first, with no dynamic memory allocation."
+      url: https://github.com/MartenH/blobly_emb
+    - title: blobly_net
+      description: "Automotive bus tester: live CAN trace with DBC decoding, ECU simulation, UDS/DoIP diagnostics, SOME/IP, and Lua and Python test scripting."
+      url: https://github.com/MartenH/blobly_net
   - title: Build Systems
     links:
     - title: clockwork
@@ -329,6 +340,11 @@
       url: https://github.com/Sharqo78/VTik
 - title: Libraries
   subcategories:
+  - title: Artificial intelligence
+    links:
+    - title: langchainv
+      description: Composable language model application framework for V, targeting LangChainGo feature parity.
+      url: https://github.com/vlang-science/langchainv
   - title: Audio
     links:
     - title: miniaudio
@@ -346,7 +362,7 @@
       description: A V language implementation of the W3C WebDriver protocol for browser automation.
       url: https://github.com/quaesitor-scientiam/v-webdriver
     - title: vrobot
-      description: Desktop automation for V. Only supports Windows.
+      description: Desktop automation for V.
       url: https://github.com/eioo/vrobot
   - title: Command line interface (CLI) / Terminal / Shell
     links:
@@ -511,10 +527,10 @@
       url: https://github.com/nsauzede/vsdl2
     - title: vsl.vcl
       description: VCL is a high level way of writing programs with OpenCL using V. These are highly opinionated OpenCL bindings for V. It tries to make GPU computing easy, with some sugar abstraction, V's concurrency and channels.
-      url: "https://github.com/vlang/vsl/tree/main/vcl#readme"
+      url: "https://github.com/vlang-science/vsl/tree/main/vcl#readme"
     - title: vsl.plot
       description: Plotting module for VSL with 85+ examples. Create line charts, scatter plots, 3D surfaces, bar charts, box plots, histograms, heatmaps, and more.
-      url: "https://github.com/vlang/vsl/tree/main/plot#readme"
+      url: "https://github.com/vlang-science/vsl/tree/main/plot#readme"
   - title: Interoperability
     links:
     - title: jni
@@ -565,6 +581,11 @@
     - title: winreg
       description: MS Windows Registry API. (WIP)
       url: https://github.com/ldedev/WindowsRegistry
+  - title: Quantum computing
+    links:
+    - title: vql
+      description: "V Quantum Library: pure-V quantum circuits, state-vector/density-matrix/Clifford simulators, QIS metrics, and QEC."
+      url: https://github.com/vlang-science/vql
   - title: Scientific computing
     links:
     - title: vplot
@@ -572,31 +593,40 @@
       url: https://github.com/erdetn/vplot
     - title: vsl
       description: A Scientific Library with a great variety of different modules. Although most modules offer pure-V definitions, it also provides modules that wrap known C libraries among other backends that allow high performance computing as an alternative. Also provides opinionated wrappers for OpenBLAS, LAPACKE, MPI, OpenCL among other libraries.
-      url: https://github.com/vlang/vsl
+      url: https://github.com/vlang-science/vsl
     - title: vsl.fft
       description: Fast Fourier Transform module for VSL. Includes real and complex FFT with multiple backend options.
-      url: "https://github.com/vlang/vsl/tree/main/fft#readme"
+      url: "https://github.com/vlang-science/vsl/tree/main/fft#readme"
     - title: vsl.ml
       description: Machine Learning module for VSL with K-means, KNN, linear/logistic regression, SVM, decision trees, random forest, and more.
-      url: "https://github.com/vlang/vsl/tree/main/ml#readme"
+      url: "https://github.com/vlang-science/vsl/tree/main/ml#readme"
     - title: vsl.quaternion
       description: Quaternion math module for VSL. Supports 3D rotations, spherical linear interpolation (slerp), and Julia fractal generation.
-      url: "https://github.com/vlang/vsl/tree/main/quaternion#readme"
+      url: "https://github.com/vlang-science/vsl/tree/main/quaternion#readme"
     - title: vstats
       description: A dependency-free Linear Algebra, Statistics, and Machine Learning library written from scratch in V.
       url: https://github.com/rodabt/vstats
     - title: vtl
       description: The V Tensor Library is a numerical computing library supporting n-dimensional data structure, backed by VSL.
-      url: https://github.com/vlang/vtl
+      url: https://github.com/vlang-science/vtl
     - title: vtl.autograd
       description: Automatic differentiation module for VTL. Enables gradient computation for machine learning and optimization.
-      url: "https://github.com/vlang/vtl/tree/main/autograd#readme"
+      url: "https://github.com/vlang-science/vtl/tree/main/autograd#readme"
     - title: vtl.datasets
       description: Datasets module for VTL providing built-in datasets for ML benchmarking and tutorials.
-      url: "https://github.com/vlang/vtl/tree/main/datasets#readme"
+      url: "https://github.com/vlang-science/vtl/tree/main/datasets#readme"
     - title: vtl.nn
       description: Neural Networks module for VTL. Build and train deep learning models with layers, activations, and optimizers.
-      url: "https://github.com/vlang/vtl/tree/main/nn#readme"
+      url: "https://github.com/vlang-science/vtl/tree/main/nn#readme"
+    - title: vdl
+      description: "V Data Library: columnar Series/DataFrames, Arrow IPC, Parquet subset, lazy queries, and vector tables in pure V."
+      url: https://github.com/vlang-science/vdl
+    - title: vsciml
+      description: Scientific Machine Learning (PINNs, Neural ODEs, FNO/DeepONet, SINDy, UQ) in pure V on top of VSL and VTL.
+      url: https://github.com/vlang-science/vsciml
+    - title: vsim
+      description: Physics, robotics, optimal control, and RL simulation in pure V (simulation-only default safety gate).
+      url: https://github.com/vlang-science/vsim
     - title: NeuralNetworks-V-Module
       description: This is a V module to create neural networks.
       url: https://github.com/Eliyaan/NeuralNetworks-V-Module
@@ -635,6 +665,9 @@
     - title: crayon
       description: Paint your terminal output like Picasso. 🖍️🎨
       url: https://github.com/thecodrr/crayon
+    - title: flatxml
+      description: Flat, zero-copy XML parser, with a merged view over many documents.
+      url: https://github.com/MartenH/flatxml
     - title: iconv
       description: Wrap iconv for vlang.
       url: https://github.com/fanlia/iconv
@@ -744,6 +777,9 @@
     - title: votp
       description: TOTP and HOTP implementation in v.
       url: https://github.com/OdaiGH/votp
+    - title: vpqc
+      description: "V Post-Quantum Cryptography: pure-V FIPS 203 ML-KEM, FIPS 204/205, X25519+ML-KEM-768 hybrid, and NIST IR 8547 migration tooling."
+      url: https://github.com/vlang-science/vpqc
   - title: Web
     links:
     - title: blobly
@@ -882,6 +918,9 @@
       - title: zed-v
         description: Support for V syntax highlighting in Zed.
         url: https://github.com/lv37/zed-v
+      - title: zed-vlang
+        description: "V language support for Zed: syntax highlighting, VLS language server, snippets and tasks."
+        url: https://github.com/metif12/zed-vlang
   - title: Forums
     links:
     - title: r/vlang
@@ -905,6 +944,9 @@
       url: https://github.com/ArtemkaKun/v-project-basement
   - title: IDEs with V
     links:
+    - title: studio
+      description: ""
+      url: https://github.com/vlang-science/studio
     - title: Vide
       description: ""
       url: https://github.com/IsaiahPatton/Vide

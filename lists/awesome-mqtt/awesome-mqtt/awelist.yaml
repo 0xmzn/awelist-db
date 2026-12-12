@@ -349,6 +349,9 @@
   - title: Python MQTT Client Shell
     description: Text console-based, interactive shell for exercising various tasks associated with MQTT client communications.
     url: https://github.com/bapowell/python-mqtt-client-shell
+  - title: rtu2mqtt
+    description: Reference design in portable C for an RS-485/Modbus RTU to MQTT gateway, with a flash store-and-forward queue tested with simulated power cuts and a minimal MQTT 3.1.1 QoS 1 client.
+    url: https://github.com/tethrio/rtu2mqtt
   - title: RunMQTT MQTT Topic ACL Linter
     description: Browser-based, local-only validator for MQTT topic-filter ACLs that checks wildcard breadth, tenant boundaries, publish/subscribe direction, placeholders, and overlapping rules. [Source and method](https://github.com/visoar/mqtt-acl-linter).
     url: https://runmqtt.com/mqtt-acl-linter
@@ -641,6 +644,9 @@
       - title: OpenMQTTGateway
         description: MQTT gateway for ESP8266, ESP32, Sonoff RF Bridge or Arduino with bidirectional 433mhz/315mhz/868mhz, Infrared communications, BLE, beacons detection, mi flora, mi jia, LYWSD02, LYWSD03MMC, Mi Scale compatibility, SMS & LORA.
         url: https://github.com/1technophile/OpenMQTTGateway
+      - title: OpenProfalux
+        description: ESP32 and CC1101 firmware exposing sub-GHz roller shutters and gates (Somfy RTS, CAME, KeeLoq) over MQTT, with Home Assistant discovery.
+        url: https://github.com/Isno-Open/OpenProfalux
       - title: Sonoff-Tasmota
         description: Firmware for ESP8266 devices with web-based configuration. ≈500 devices supported (not only Sonoffs).
         url: https://github.com/arendst/Tasmota
