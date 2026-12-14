@@ -930,6 +930,9 @@
   - title: claude-guard
     description: checks your egress IP before [Claude Code](https://docs.anthropic.com/en/docs/claude-code) starts. If the IP that claude.ai sees is not on your allowlist, claude stops and asks before it connects.
     url: https://github.com/jokerlin/claude-guard
+  - title: claude-redflag
+    description: Underlines in red what needs your attention in Claude Code — auto mode included.
+    url: https://github.com/remithomas/claude-redflag
   - title: claude-sandbox
     description: Points `CLAUDE_CONFIG_DIR` at a throwaway directory, so everything Claude Code reads and writes (settings, plugins, skills, history, credentials) stays inside that sandbox. Leave it, delete it, and your real setup is exactly as you left it.
     url: https://github.com/LordMauldascha/claude-sandbox
@@ -1569,6 +1572,9 @@
   - title: ghost-zeus
     description: Lets you use [zeus](https://github.com/burke/zeus) with normal rails commands.
     url: https://github.com/fontno/ghost_zeus
+  - title: ghostty-window-tint
+    description: Tints the [Ghostty](https://ghostty.org) background, titlebar and cursor with a color for each project (the git root of the current directory). Includes an optional pane border shader.
+    url: https://github.com/william-ricchiuti/Ghostty-Window-Tint
   - title: ghq-gh-wiki-clone
     description: A ZSH plugin that, after `ghq get` / `ghq clone` fetches a repository, automatically clones its GitHub Wiki (when the wiki has pages) into a .wiki subdirectory of that repository.
     url: https://github.com/shmokmt/ghq-gh-wiki-clone
@@ -2952,9 +2958,6 @@
   - title: rtfm
     description: Puts the manual under your thumb. Hit Tab, fuzzy-filter what you need, read the description, insert the token, without leaving the line, and without guessing.
     url: https://github.com/hoolies/RTFM
-  - title: rtm-reminder
-    description: Displays urgent [Remember The Milk](https://www.rememberthemilk.com/) tasks after each command execution. Clean, non-intrusive, and terminal-only.
-    url: https://github.com/aranel616/rtm-reminder-zsh
   - title: run-scripts
     description: Runs scripts from `package.json`.
     url: https://github.com/Aireck2/zsh-run-scripts
@@ -3975,6 +3978,9 @@
   - title: zsh-z (ptavares)
     description: Installs and loads [z](https://github.com/rupa/z.git).
     url: https://github.com/ptavares/zsh-z
+  - title: zsh-zeroshot
+    description: Rewrite quoted strings and command buffers inline in ZSH using ZeroShot writing lenses and optional local Ollama.
+    url: https://github.com/MikeClintonAI/zsh-zeroshot
   - title: zshange_directory_recent
     description: Change to a recent directory. Requires [fzf]( https://github.com/junegunn/fzf).
     url: https://github.com/Kjeldgaard/zshange_directory_recent
@@ -5099,9 +5105,6 @@
   - title: bref
     description: A simple prompt. It includes decorators to display `git` status asynchronously, a notification if the `ssh` session is remote, the battery level and the number of background jobs.
     url: https://github.com/mpostaire/bref-zsh-prompt
-  - title: bright-catpuccin
-    description: A vibrant, modern ZSH prompt built on the beautiful Catppuccin Mocha palette with bright color vibes. Includes decorators for `git` status, python `venv`, conda env, smart path truncation, command execution time for long-running commands, optional username@hostname, smart path truncation, background jobs and command exit status.
-    url: https://github.com/Tailung42/bright_catppuccin_zsh_theme
   - title: brisa
     description: Multiline theme based on [fino-time](https://github.com/ohmyzsh/ohmyzsh/blob/master/themes/fino-time.zsh-theme). Includes decorations for username, host, current directory, and `git` status.
     url: https://github.com/ambrisolla/oh-my-zsh-brisa-theme
@@ -6398,6 +6401,9 @@
   - title: metalmajor
     description: Includes `git` status decorations, shows exit code of last command if nonzero.
     url: https://github.com/deblauwetom/metalmajor-zsh-theme
+  - title: meteor
+    description: A sleek and minimal theme with decorators for current directory and `git` information.
+    url: https://github.com/piyushsarkar/zsh-meteor-theme
   - title: mexassi
     description: Checks the `/sys/class/power_supply` folders to determine if the system is installed on a laptop or desktop machine. Reads the battery percentage grepping acpi command and displays it in the prompt. Includes `git` decorations.
     url: https://github.com/Mexassi/mexassi-zsh-theme
@@ -6527,6 +6533,9 @@
   - title: multiline
     description: Powerline-esque theme based on [agnoster](https://github.com/agnoster/agnoster-zsh-theme).
     url: https://github.com/jan-auer/zsh-multiline
+  - title: musgo
+    description: "A calm, dark terminal colour scheme in mountain and forest tones: a background like damp forest soil, muted moss and pine greens, bark and soil browns, dry-grass ochre, clay red and a quiet glacier-lake blue. Earthy and low-glare, tuned to stay readable during long sessions."
+    url: https://github.com/fernandoarmengoldev/musgo-theme
   - title: muslim
     description: A simple minimal ZSH prompt theme.
     url: https://github.com/nksoff/muslim
@@ -8088,6 +8097,9 @@
     - title: suvadu
       description: Shell history in local SQLite with directory, exit code and AI agent commands, with a ZSH widget for Ctrl+R and Up-arrow recall.
       url: https://github.com/AppachiTech/suvadu
+    - title: vestige
+      description: Deterministic Rust safety kernel and causal proof OS for terminal coding agents; enforces 102+ pre-execution shell rules locally under 10ms, blocks broken-fix regressions with Chesterton's Fence, and seals every gate stop and commit receipt into a BLAKE3 hash-chained audit ledger.
+      url: https://github.com/samvallad33/vestige
     - title: zargparse
       description: Pass it a script that uses Python's `argparse` and it will write a ZSH completion to your current directory.
       url: https://github.com/ctil/zargparse
@@ -8123,11 +8135,3 @@
     - title: Terminals Are Sexy
       description: A curated list for CLI lovers.
       url: https://github.com/k4m4/terminals-are-sexy
-  - title: Other References
-    links:
-    - title: Complete Zsh Terminal Customization Guide
-      description: A comprehensive guide to transform your terminal with Zsh, Oh My Zsh, and Powerlevel10k theme — covering both DNF-based and APT-based distros
-      url: https://github.com/mostafa447/zsh-guide
-    - title: Mastering ZSH
-      description: is a great tutorial that builds on the basics to show you advanced ZSH usage, customizations, and practical examples.
-      url: https://github.com/rothgar/mastering-zsh

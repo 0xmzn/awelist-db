@@ -30,6 +30,9 @@
     - title: EDA
       description: Web application for data analysis and visualization. `AGPL-3.0` `Nodejs/Docker`
       url: https://github.com/jortilles/EDA
+    - title: ghstats
+      description: "`⚠` - Your own GitHub analytics. GitHub forgets your traffic after 14 days, ghstats keeps it forever. Track stars, views and clones, and show them off with cards and badges. `MIT` `Docker`"
+      url: https://github.com/vladkens/ghstats
     - title: GoAccess
       description: Real-time web log analyzer and interactive viewer that runs in a terminal. ([Source Code](https://github.com/allinurl/goaccess)) `GPL-2.0` `C`
       url: http://goaccess.io/
@@ -141,6 +144,9 @@
     - title: Activepieces
       description: No-code business automation tool like Zapier or Tray. For example, you can send a Slack notification for each new Trello card. ([Source Code](https://github.com/activepieces/activepieces)) `MIT` `Docker`
       url: https://www.activepieces.com
+    - title: AI-Git-Bot
+      description: "`⚠` - AI workflow automation for Git repositories — PR reviews, test generation, issue refinement, coding agents, docs and translation sync for Gitea, GitHub, GitLab, Bitbucket and Azure DevOps. ([Source Code](https://github.com/tmseidel/ai-git-bot/)) `MIT` `Java/Docker`"
+      url: https://gitbot.eu
     - title: Apache Airflow
       description: Platform to programmatically author, schedule, and monitor workflows. ([Source Code](https://github.com/apache/airflow/)) `Apache-2.0` `Python/Docker`
       url: https://airflow.apache.org/
@@ -1854,6 +1860,9 @@
     - title: LibreChat
       description: "`⚠` - Enhanced ChatGPT-compatible AI chat interface supporting multiple AI providers, with multi-user auth, message search, and plugin support. ([Demo](https://chat.librechat.ai), [Source Code](https://github.com/LibreChat-AI/LibreChat)) `MIT` `Nodejs/Docker`"
       url: https://www.librechat.ai
+    - title: llamafile
+      description: Portable C++ tool for bundling and running local LLMs as single-file executables with a web UI, OpenAI-compatible server, and CLI. ([Source Code](https://github.com/mozilla-ai/llamafile)) `Apache-2.0` `C++`
+      url: https://docs.mozilla.ai/llamafile/
     - title: LLM Harbor
       description: Containerized LLM toolkit. Run LLM backends, APIs, frontends, and additional services via a concise CLI. `Apache-2.0` `Docker/Shell`
       url: https://github.com/av/harbor
@@ -2235,6 +2244,9 @@
     - title: Lingarr
       description: Automatically translate subtitle files in your Radarr and Sonarr media libraries, using LibreTranslate, local AI models, or SaaS translation services. ([Source Code](https://github.com/lingarr-translate/lingarr)) `AGPL-3.0` `Docker`
       url: https://lingarr.com
+    - title: Maintainerr
+      description: Rule-based library maintenance tool that automates media cleanup for Plex, Jellyfin and Emby. ([Source Code](https://github.com/Maintainerr/Maintainerr)) `MIT` `Docker/K8S`
+      url: https://maintainerr.info
     - title: Medusa
       description: Automatic Video library manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic. ([Clients](https://github.com/medusajs/nextjs-starter-medusa)) `GPL-3.0` `Python`
       url: https://github.com/pymedusa/Medusa
@@ -3417,6 +3429,9 @@
     - title: Mother-of-All-Self-Hosting
       description: Ansible playbook which helps you host services as Docker containers on your own server. `AGPL-3.0` `Ansible/Docker`
       url: https://github.com/mother-of-all-self-hosting/mash-playbook
+    - title: MyGround
+      description: Self-hosting platform that installs and manages apps on your own hardware with a single command, handling Docker orchestration, Tailscale/Cloudflare networking, encrypted backups and GPU passthrough. ([Source Code](https://github.com/backmeupplz/myground)) `MIT` `Rust/deb`
+      url: https://myground.online
     - title: NextCloudPi
       description: Nextcloud preinstalled and preconfigured, with a text and web management interface and all the tools needed to self host private data. With installation images for Raspberry Pi, Odroid, Rock64, Docker, and a curl installer for Armbian/Debian. `GPL-2.0` `Shell/PHP`
       url: https://github.com/nextcloud/nextcloudpi
@@ -3427,7 +3442,7 @@
       description: Network attached storage (NAS) solution based on Debian Linux. It contains services like SSH, (S)FTP, SMB/CIFS, DAAP media server, RSync, BitTorrent client and many more. ([Source Code](https://github.com/openmediavault/openmediavault)) `GPL-3.0` `PHP`
       url: https://www.openmediavault.org/
     - title: Sandstorm
-      description: Personal server for running apps on your own hardware easily and securely. ([Demo](https://demo.sandstorm.io/), [Source Code](https://github.com/sandstorm-io/sandstorm)) `Apache-2.0` `C++/Shell`
+      description: Personal server for running apps on your own hardware easily and securely. ([Demo](https://demo.sandstorm.io/), [Source Code](https://github.com/sandstorm-org/sandstorm)) `Apache-2.0` `C++/Shell`
       url: https://sandstorm.io/
     - title: Self Host Blocks
       description: "`⚠` - Modular server management based on NixOS modules and focused on best practices. `AGPL-3.0` `Nix`"
@@ -3656,7 +3671,7 @@
       url: https://paca-ai.org
     - title: Pagure
       description: Lightweight, powerful, and flexible git-centric forge with features laying the foundation for federated and decentralized development. ([Demo](https://pagure.io/)) `GPL-2.0` `Docker/Python/deb`
-      url: https://pagure.io/pagure
+      url: https://forge.fedoraproject.org/apps/pagure
     - title: Phorge
       description: Community-driven platform for collaborating, managing, organizing and reviewing software development projects. ([Source Code](https://we.phorge.it/source/phorge/)) `Apache-2.0` `PHP`
       url: https://we.phorge.it/
@@ -3855,9 +3870,6 @@
     - title: TimeTracker
       description: Track time across projects and clients, with timers, kanban tasks, CRM, expense tracking, multi-currency invoicing (PDF, Peppol/ZugFerd e-invoicing), reports, OIDC/SSO, and a REST API. ([Source Code](https://github.com/drytrix/TimeTracker)) `GPL-3.0` `Docker`
       url: https://timetracker.drytrix.com/
-    - title: Traggo
-      description: Tag-based time tracking tool. In Traggo there are no tasks, only tagged time spans. ([Source Code](https://github.com/traggo/server)) `GPL-3.0` `Docker/Go`
-      url: https://traggo.net/
     - title: Wakapi
       description: Tracking tool for coding statistics, compatible with WakaTime. ([Source Code](https://github.com/muety/wakapi)) `GPL-3.0` `Go/Docker`
       url: https://wakapi.dev/
@@ -3895,7 +3907,7 @@
       description: Lightweight link shortener written in Rust, with features such as caching, spambot protection and phishing detection. ([Demo](https://s.42l.fr/)) `MPL-2.0` `Rust`
       url: https://git.42l.fr/42l/rs-short
     - title: Shlink
-      description: URL shortener with REST API and command line interface. Includes official progressive web application and docker images. ([Source Code](https://github.com/shlinkio/shlink), [Clients](https://shlink.io/apps)) `MIT` `PHP/Docker`
+      description: URL shortener with REST API and command line interface. Includes official progressive web application and docker images. ([Source Code](https://github.com/getshlink/shlink), [Clients](https://shlink.io/apps)) `MIT` `PHP/Docker`
       url: https://shlink.io
     - title: Simple-URL-Shortener
       description: KISS URL shortener, public or private (with account). Minimalist and lightweight. No dependencies. ([Demo](https://u.azlux.fr)) `MIT` `PHP`

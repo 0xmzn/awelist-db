@@ -1,8 +1,5 @@
 - title: Plugin Manager
   links:
-  - title: alyxshang/nuwa.nvim
-    description: A light package manager.
-    url: https://github.com/alyxshang/nuwa.nvim
   - title: lewis6991/pckr.nvim
     description: Spiritual successor of `wbthomason/packer.nvim`.
     url: https://github.com/lewis6991/pckr.nvim
@@ -99,9 +96,9 @@
   - title: stevearc/aerial.nvim
     description: A code outline window for skimming and quick navigation.
     url: https://github.com/stevearc/aerial.nvim
-  - title: hasansujon786/nvim-navbuddy
-    description: A simple popup display that provides breadcrumbs like navigation feature but in keyboard centric manner, inspired by the `ranger` file manager.
-    url: https://github.com/hasansujon786/nvim-navbuddy
+  - title: SmiteshP/nvim-navbuddy
+    description: A simple popup display that provides breadcrumbs like navigation features using LSP.
+    url: https://github.com/SmiteshP/nvim-navbuddy
   - title: tamago324/nlsp-settings.nvim
     description: Setup LSP with JSON or YAML files.
     url: https://github.com/tamago324/nlsp-settings.nvim
@@ -395,7 +392,7 @@
     description: Claude Code integration using the WebSocket-based MCP protocol, with selection and diagnostics context sharing plus inline diffs.
     url: https://github.com/coder/claudecode.nvim
   - title: hebercosfer/floating-claude.nvim
-    description: Floating terminal provider for [claudecode.nvim](https://github.com/coder/claudecode.nvim) that collapses into a corner notification while Claude edits and returns once idle.
+    description: Floating terminal for [claudecode.nvim](https://github.com/coder/claudecode.nvim) that hides into a corner message, plus an inline mode.
     url: https://github.com/hebercosfer/floating-claude.nvim
   - title: raymondware/herdr.nvim
     description: "Floating terminal and agent-state visibility for the herdr agent multiplexer: status float, statusline counts, and background polling."
@@ -481,6 +478,9 @@
   - title: milanglacier/minuet-ai.nvim
     description: Minuet offers code completion from LLM providers including OpenAI (compatible), Gemini, Claude, Ollama, Deepseek and more providers, with support for nvim-cmp, blink.cmp and virtual-text frontend.
     url: https://github.com/milanglacier/minuet-ai.nvim
+  - title: pyman666/agent-buffer.nvim
+    description: Run any CLI coding agent as a native terminal buffer.
+    url: https://github.com/pyman666/agent-buffer.nvim
   - title: yetone/avante.nvim
     description: Chat with your code as if you are in Cursor AI IDE.
     url: https://github.com/yetone/avante.nvim
@@ -565,6 +565,12 @@
   - title: ~foosoft/boomer.nvim
     description: Minimalist agent chat buffer for Codex and ACP agents such as Copilot CLI, Gemini CLI, and Claude Agent.
     url: https://git.sr.ht/~foosoft/boomer.nvim
+  - title: therestlesscat/agent-review.nvim
+    description: PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
+    url: https://github.com/therestlesscat/agent-review.nvim
+  - title: MikeClintonAI/zeroshot.nvim
+    description: Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.
+    url: https://github.com/MikeClintonAI/zeroshot.nvim
 - title: Programming Languages Support
   links:
   - title: alessio-vivaldelli/java-creator-nvim
@@ -1272,6 +1278,9 @@
   - title: Irdis/swimd
     description: A fast C-based fuzzy file finder with SIMD acceleration, Git integration, and file watching.
     url: https://github.com/Irdis/swimd
+  - title: hebercosfer/telescope-controlk.nvim
+    description: "Qt Creator-style locator: one Telescope picker with prefixes for files, symbols, CMake targets and more."
+    url: https://github.com/hebercosfer/telescope-controlk.nvim
 - title: File Explorer
   links:
   - title: nvim-tree/nvim-tree.lua
@@ -1553,6 +1562,9 @@
 - title: Colorscheme
   description: "Each colorscheme will have one or more of the tags listed below. If a tag is missing then it is not supported:"
   links:
+  - title: alibi85/blade-runner.nvim
+    description: "**_`[TS][LSP][Lua]`_** Neon-noir dark colorscheme with optional selective bloom shaders."
+    url: https://github.com/alibi85/blade-runner.nvim
   - title: ello-lithuania/steadfast.nvim
     description: "**_`[TS][LSP][Lua]`_** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast."
     url: https://github.com/ello-lithuania/steadfast.nvim
@@ -1814,9 +1826,6 @@
   - title: phha/zenburn.nvim
     description: "**_`[TS][Lua]`_** A low-contrast dark colorscheme with support for various plugins."
     url: https://github.com/phha/zenburn.nvim
-  - title: chrsm/paramount-ng.nvim
-    description: "**_`[TS][Lua]`_** A dark color scheme written using Lush. Tree-sitter supported."
-    url: https://github.com/chrsm/paramount-ng.nvim
   - title: qaptoR-nvim/chocolatier.nvim
     description: "**_`[TS][LSP][Lua]`_** An espresso/kimbie inspired chocolatey theme adapted from ellisonleao/gruvbox.nvim theme as a code template."
     url: https://github.com/qaptoR-nvim/chocolatier.nvim
@@ -2093,6 +2102,9 @@
     - title: j4flmao/themeforge_nvim
       description: Visual theme workbench to preview, blend, and tune editor colors without editing config files.
       url: https://github.com/j4flmao/themeforge_nvim
+    - title: cosmicbuffalo/tweaker.nvim
+      description: Tweak highlight groups live from a floating window, then bake your overrides into a standalone colorscheme.
+      url: https://github.com/cosmicbuffalo/tweaker.nvim
   - title: Colorscheme Switchers
     links:
     - title: DrKJeff16/which-colorscheme.nvim
@@ -2454,9 +2466,6 @@
   - title: zk-org/zk-nvim
     description: Provides integration with `zk`, a plain text note-taking assistant.
     url: https://github.com/zk-org/zk-nvim
-  - title: chrsm/impulse.nvim
-    description: Read Notion.so notes.
-    url: https://github.com/chrsm/impulse.nvim
   - title: obsidian-nvim/obsidian.nvim
     description: Plugin for Obsidian, written in Lua.
     url: https://github.com/obsidian-nvim/obsidian.nvim
@@ -4173,6 +4182,9 @@
   - title: Akmadan23/local-session.nvim
     description: A fast, minimal and implicit current-working-directory-based session manager with easy to configure session files in Lua.
     url: https://github.com/Akmadan23/local-session.nvim
+  - title: mamb0z/project-manager.nvim
+    description: Project sessions built on auto-session, opt-in per-project language servers, and workspace symbols and diagnostics across every server in the project.
+    url: https://github.com/mamb0z/project-manager.nvim
 - title: Remote Development
   links:
   - title: inhesrom/remote-ssh.nvim
@@ -4425,6 +4437,9 @@
   - title: jghauser/mkdir.nvim
     description: Automatically create missing directories when saving files.
     url: https://github.com/jghauser/mkdir.nvim
+  - title: jaipandya/vimninja.nvim
+    description: Coach that spots slow editing habits as you type and shows the faster Vim way, with lessons, a daily review and Vim golf.
+    url: https://github.com/jaipandya/vimninja.nvim
   subcategories:
   - title: Stats Tracking
     links:
@@ -4505,7 +4520,7 @@
     description: CosmicNvim is a lightweight and opinionated config for web development, specifically designed to provide a COSMIC programming experience.
     url: https://github.com/CosmicNvim/CosmicNvim
   - title: artart222/CodeArt
-    description: A fast general-purpose IDE written entirely in Lua with an installer for Linux/Windows/macOS and built-in `:CodeArtUpdate` command for updating it.
+    description: A batteries-included IDE with language packs, a setup wizard, and rollbackable updates.
     url: https://github.com/artart222/CodeArt
   - title: LazyVim/LazyVim
     description: Full-fledged IDE powered by **lazy.nvim** to make it easy to customize and extend your config.
@@ -4600,6 +4615,12 @@
   - title: LFSCamargo/nvim.setup
     description: Portable config with a file tree, editor tabs, and independent AI CLI chats in one window.
     url: https://github.com/LFSCamargo/nvim.setup
+  - title: sazardev/leader
+    description: A fast, opinionated configuration with its own GPU window (Rust + wgpu), Zed-like menus, project sessions and an inline AI agent.
+    url: https://github.com/sazardev/leader
+  - title: Ralpberry-Labs/neovim-starter-config
+    description: Small, documented starter configuration in Lua using the built-in `vim.pack`, native LSP with Mason, blink.cmp, Telescope and Tree-sitter, with every line explained.
+    url: https://github.com/Ralpberry-Labs/neovim-starter-config
 - title: External
   description: These tools are used externally to Neovim to enhance the experience.
   subcategories:
