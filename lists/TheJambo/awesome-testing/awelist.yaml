@@ -62,6 +62,9 @@
     - title: BestJSON JSON Diff
       description: Free browser tool for comparing saved JSON API responses by structure, with explicit array-order and record-ID matching rules.
       url: https://bestjson.com/json-diff
+    - title: 500Toolbox JSON Formatter
+      description: Free browser tool for formatting and validating JSON API payloads, with a tree view, exact error locations, auto repair and payload comparison. Processing is client-side.
+      url: https://www.500toolbox.com/tools/developer/json-formatter
     - title: Kunavo API Error Diagnoser
       description: Free browser tool for classifying saved AI API responses and SSE errors without sending requests.
       url: https://kunavo.com/tools/api-error-diagnoser
@@ -147,9 +150,6 @@
     - title: ScopeHaven
       description: Runs an AI agent's tasks against a local copy of your app, as different users, and checks whether "done" matches what the app's records show. Node CLI and GitHub Action, Apache-2.0.
       url: https://github.com/YusefSyed/scopehaven-oss
-    - title: Bite
-      description: "Open-source CLI that checks whether recent \"fixed\" commits are really guarded by tests: it takes each fix back out and runs the project's own tests to see if any fail. Free mode needs no API key."
-      url: https://github.com/connabyss/bite
     - title: judge-check
       description: Checks whether an LLM judge can tell good output from bad by mixing planted decoys and known-good answers into its real inputs, then reporting how often the decoys pass. Zero dependencies, with an offline demo.
       url: https://github.com/dylanpulver/judge-check
@@ -171,6 +171,21 @@
     - title: Open QA Protocol (OQP)
       description: An OpenAPI 3.1 standard for agentic software verification. Discover capabilities, query business rules, assess release risk, and execute autonomous testing workflows.
       url: https://github.com/OrangeproAI/open-qa-protocol
+    - title: SurfaceLoom
+      description: Experimental open-source (MIT) TypeScript framework (`@surfaceloom/*` on npm) for testing AI agent tool approvals and side effects in a real Playwright browser against a closed tool-call ledger and independent resource probes, with typed native desktop surfaces (macOS Accessibility, Windows UI Automation), a `stdio`/loopback MCP server for agent-triggered runs, and opt-in evidence-bound LLM-as-a-Judge checks.
+      url: https://github.com/LeonEvo1103/surfaceloom
+    - title: Agentiqa
+      description: "AI agent testing: connect an agent you built from the CLI, give it a task, and check what changed in the files and folders you name; checks you write can look for a false \"done\", wrong data, duplicate writes and partial writes. Free Community Edition with 20 runs a month."
+      url: https://agentiqa.com/
+    - title: pi-coding-harness
+      description: "Constraints and verification layer that turns a coding agent's \"done\" into a machine verdict: exit-code gates as the only completion criterion, a human-confirmation gate that blocks source edits until a human replies, enforced red-green TDD, and read-only review subagents. Built for the pi harness, portable by design; zero dependencies, MIT."
+      url: https://github.com/0xZeus1111/pi-coding-harness
+    - title: Agnost AI
+      description: "Evals for AI agents in production: checks every conversation against plain-English rules with an LLM judge, turns failures into eval datasets, and runs them as a CI check on pull requests."
+      url: https://agnost.ai/
+    - title: LEEVAR Battery
+      description: Open-source (MIT) Deno CLI that grades an AI agent's recorded transcripts on 18 behavior tests with a judge model you choose (a local Ollama model needs no key). Tests the transcripts cannot evidence are reported as NOT TESTED and left out of the grade; failed tests come with a fix section.
+      url: https://github.com/forevercrab321-svg/leevar-battery
   - title: Service Virtualization
     links:
     - title: Beeceptor
@@ -241,6 +256,9 @@
     - title: TestingBot
       description: Supports automated, manual, and visual testing.
       url: https://testingbot.com
+    - title: UI Caliper
+      description: Baseline-free visual layout and optical alignment analyzer for Web (Playwright), iOS, and Android that detects subtle pixel-rail drifts, spacing issues, overlaps, and contrast bugs via CLI or MCP.
+      url: https://github.com/ShellMonster/ui-caliper
     - title: VisualCI
       description: Visual and snapshot testing for PDFs, screenshots and data snapshots, reviewed by coding agents over MCP.
       url: https://github.com/DocSpring/visualci
@@ -265,6 +283,9 @@
     - title: lookci
       description: Open-source (Apache-2.0) CLI and MCP server for visual review of real iOS and Android app screens. It captures screens with Maestro, diffs them against baselines a person accepted, and flags accessibility issues.
       url: https://github.com/ychetra/lookci
+    - title: paprika3d
+      description: Headless Chrome visual inspection, screenshot diffing, stepped-clock playtesting, and frame-time profiling for Three.js, React Three Fiber, and WebGL pages (CLI & MCP server).
+      url: https://paprika3d.com
   - title: UI & End-to-End Testing
     links:
     - title: Polarity
@@ -396,9 +417,6 @@
     - title: agent-qa
       description: Self-improving QA agent for natural-language web and mobile tests, with execution memory and regression detection.
       url: https://github.com/vostride/agent-qa
-    - title: assay
-      description: Deterministic command-line QA tool that serves a local web page, drives every control it finds in Chromium through Playwright. No tests to write and no LLM, with a Python API, an HTML report, and a plugin for AI coding agent. MIT, Python.
-      url: https://github.com/awss1i/assay
     - title: Device Changer
       description: Applies device models, build fingerprints and identifiers to rooted Android test devices to reproduce device-specific bugs.
       url: https://deviceschanger.org
@@ -427,6 +445,9 @@
     - title: coverage
       description: GitHub Action that compares LCOV and Go coverage reports against the base branch and posts per-file changes as a sticky PR comment.
       url: https://github.com/xseman/coverage
+    - title: flaky-quarantine
+      description: Open-source (MIT) GitHub Action and CLI that finds flaky tests from JUnit XML reports and quarantines them, keeping its state on a Git branch instead of a server.
+      url: https://github.com/nathaniel-bishop/flaky-quarantine
     - title: junit-collision-check
       description: Offline Python CLI that detects duplicate test identities and conflicting outcomes across JUnit XML reports before CI report ingestion.
       url: https://github.com/sunxiuguo/junit-collision-check
@@ -462,6 +483,9 @@
     - title: wardenIQ
       description: "Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage."
       url: https://github.com/adlerqa/wardeniq
+    - title: workspace-qa-base
+      description: Open-source QA workspace that runs AI locally with Ollama, Qwen and Playwright MCP across the full testing flow, with a Windows setup guide and sample tests.
+      url: https://github.com/manu6691-creator/workspace-qa-base
   - title: Test Data Management
     links:
     - title: TempMailGrab
@@ -542,6 +566,9 @@
     - title: inbox-otp
       description: Open-source (MIT) library that waits for the email a test triggered in a local Mailpit or MailHog, or an IMAP mailbox, and returns the one-time code or link, with a Playwright fixture and Cypress commands.
       url: https://github.com/stavares843/inbox-otp
+    - title: market-data-sanity-checker
+      description: Open-source (MIT) CLI, TypeScript library and GitHub Action that tests daily market data fixtures and feeds (OHLCV, splits, dividends, fundamentals) against 39 rules, scores them 0-100 with evidence, and exits non-zero when a gate fails.
+      url: https://github.com/pacocartones/market-data-sanity-checker
   - title: Browser Extensions & Utilities
     links:
     - title: Anchor Browser
@@ -556,6 +583,9 @@
     - title: Check All
       description: Provides a "Select All" function where missing.
       url: https://chrispederick.com/work/web-developer/
+    - title: Chrome Secret Menus
+      description: Guide to Chrome's hidden chrome:// pages, like net-internals and version, for checking browser state and debugging issues.
+      url: https://github.com/sparkyrider/chrome-secret-menus
     - title: Deep Link Tester
       description: Builds shell-safe adb and xcrun simctl commands and a QR code for testing Android and iOS deep links, and shows which intent filter in a pasted manifest catches a link.
       url: https://bestlatestapps.com/tools/deep-link-tester/
@@ -588,6 +618,9 @@
     - title: a11ied
       description: "Accessibility testing CLI and library: WCAG and ARIA lookup, axe-core scans, and VoiceOver, NVDA, and TalkBack automation."
       url: https://github.com/hypothesi/a11ied
+    - title: AllyCat
+      description: Open-source CLI that checks JSX/TSX, Vue, Angular and HTML source for WCAG issues with axe-core rules, without a running app, and can fail CI only on new issues.
+      url: https://github.com/AllyCatHQ/allycat-core
     - title: AuditReady
       description: Runs 12 deterministic HTML checks on a page against WCAG 2.2 and returns the matching criterion and a suggested fix for each finding, then turns them into a printable report an agency can hand to its client. Free instant scan; the full report is a one-off $29.
       url: https://feaefe371424d0725b266468856c9101.ctonew.app/
@@ -702,6 +735,9 @@
     - title: Time-Provider
       description: JavaScript/TypeScript clock and timer injection with deterministic runtimes, so time-dependent tests run instantly and identically every time.
       url: https://github.com/jaenyf/time-provider
+    - title: Testence
+      description: Browser testing framework that checks UI results against API state and saves the evidence in an HTML report.
+      url: https://github.com/kiselas/testence
   - title: Screen Recording & Session Replays
     links:
     - title: Captura
@@ -746,6 +782,9 @@
     - title: stale-skips
       description: Open-source (MIT) Playwright reporter and CLI that find skipped and fixme tests whose Jira, Linear or GitHub issue is already resolved, with static scanning for Jest, Vitest, Mocha and Cypress.
       url: https://github.com/stavares843/stale-skips
+    - title: GitBills
+      description: Zero-dependency (MIT) CLI, GitHub Action, and Streamable-HTTP MCP server (`https://gitbills.com/mcp`) for PR security X-Ray (14-rule static preflight), `AGENTS.md` policy gating, and zero-network Linux `bwrap` fail-before/pass-after execution proofs.
+      url: https://github.com/fitzss/gitbills
 - title: Books
   links:
   - title: The Scrum Field Guide, Agile advice for your first year and beyond

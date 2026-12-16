@@ -835,6 +835,9 @@
   - title: TangleGuard
     description: "copyright: — Helps you understand and maintain a scalable software architecture. To do so, it generates a interactive, nested dependency graph out of the source code. You can choose the level of details and get the portion of your codebase that matters to you."
     url: https://tangleguard.com/
+  - title: vestige
+    description: Local Rust AI coding agent safety kernel, SARIF 2.1.0 security scanner, and deterministic causal audit engine.
+    url: https://samvallad33.github.io/vestige/
   - title: Bytebase
     description: Database DevSecOps platform with a built-in SQL Review engine that lints schema migrations and queries against 100+ configurable rules — naming conventions, anti-patterns, and safety checks — across MySQL, PostgreSQL, Oracle, SQL Server, Snowflake, and more.
     url: https://www.bytebase.com
@@ -1173,6 +1176,9 @@
   - title: parasoft
     description: "copyright: — Automated Software Testing Solutions for unit-, API-, and web UI testing. Complies with MISRA, OWASP, and others."
     url: https://www.parasoft.com/
+  - title: Perfloop
+    description: "copyright: — Perfloop analyzes repositories to find performance problems, concurrency and correctness bugs, and (on Pro and Enterprise once enabled) security flaws. Each performance change requires paired measurements against the original code, and each bug or security fix requires a check that fails before the fix and passes after it, verified independently before a pull request can open. Integrates with GitHub, GitLab, and coding agents over MCP."
+    url: https://perfloop.ai
   - title: pfff
     description: Facebook's tools for code analysis, visualizations, or style-preserving source transformation for many languages.
     url: https://github.com/facebookarchive/pfff/wiki/Main
@@ -1338,6 +1344,9 @@
   - title: AI Guard
     description: ESLint plugin and CLI for problems common in AI-generated JavaScript and TypeScript, such as floating promises, empty catch blocks, hardcoded secrets, SQL built from strings, routes without auth middleware, placeholder implementations and tests that cannot fail. Also reports changes that weaken checks, such as skipped tests or lowered coverage, and outputs SARIF for GitHub Code Scanning. Rules also run in Oxlint.
     url: https://getaiguard.dev
+  - title: Perfloop
+    description: "copyright: — Perfloop analyzes repositories to find performance problems, concurrency and correctness bugs, and (on Pro and Enterprise once enabled) security flaws. Each performance change requires paired measurements against the original code, and each bug or security fix requires a check that fails before the fix and passes after it, verified independently before a pull request can open. Integrates with GitHub, GitLab, and coding agents over MCP."
+    url: https://perfloop.ai
   - title: Skylos
     description: "Open-source PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that do not exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Deepest in Python, TypeScript/JavaScript and Java. Go, PHP and Dart get dead-code and security checks. Checks GitHub Actions, GitLab CI and Dockerfiles too. Runs locally without an account. GitHub Action, agent hooks for Claude Code, Codex and Cursor, VS Code extension and MCP server."
     url: https://skylos.dev
@@ -1569,6 +1578,9 @@
   - title: trentclaw
     description: Security assessment for your OpenClaw agent environment. Flags misconfigurations and risky skills — prompt injection, permission escalation, data exfiltration — and the chained attack paths between them, across gateway config, tool permissions, MCP servers, and plugins.
     url: https://trent.ai/
+  - title: vestige
+    description: Local Rust AI coding agent safety kernel, SARIF 2.1.0 security scanner, and deterministic causal audit engine.
+    url: https://samvallad33.github.io/vestige/
   - title: Violations Lib
     description: Java library for parsing report files from static code analysis. Used by a bunch of Jenkins, Maven and Gradle plugins.
     url: https://github.com/tomasbjerre/violations-lib
@@ -1878,6 +1890,9 @@
   - title: Tsunami Security Scanner
     description: A general purpose network security scanner with an extensible plugin system for detecting high severity RCE-like vulnerabilities with high confidence. Custom detectors for finding vulnerabilities (e.g. open APIs) can be added.
     url: https://github.com/google/tsunami-security-scanner
+  - title: vestige
+    description: Local Rust AI coding agent safety kernel, SARIF 2.1.0 security scanner, and deterministic causal audit engine.
+    url: https://samvallad33.github.io/vestige/
   - title: zanadir
     description: Audits CI configuration (GitHub Actions, GitLab CI, CircleCI, Bitbucket Pipelines, Azure Pipelines, Jenkins) for missing security and quality controls such as SCA, secrets detection, SAST, IaC and workflow security, and grades whether each present control can actually fail the build (continue-on-error, || true, --exit-code 0, push-only triggers). Outputs table, JSON, SARIF or Markdown and prints CI snippets for the gaps.
     url: https://mustachecase.github.io/
@@ -1929,6 +1944,9 @@
   - title: GuardLink
     description: Continuous threat modeling as code. Security annotations in source comments (threats, exposures, mitigations, flows) form a threat model that updates with the code and is validated and diffed against the base branch in CI. Without an LLM, it reports untrusted-entry-to-sink paths with no control, citing file:line, and tracks which claims are verified or stale. Open exposures become test templates to prove them. Any comment syntax; coding agents maintain it via MCP. Optional LLM threat reports.
     url: https://guardlink.bugb.io/
+  - title: Perfloop
+    description: "copyright: — Perfloop analyzes repositories to find performance problems, concurrency and correctness bugs, and (on Pro and Enterprise once enabled) security flaws. Each performance change requires paired measurements against the original code, and each bug or security fix requires a check that fails before the fix and passes after it, verified independently before a pull request can open. Integrates with GitHub, GitLab, and coding agents over MCP."
+    url: https://perfloop.ai
   - title: squirrelscan
     description: squirrelscan is a website QA tool built for coding agents such as Claude Code and Cursor. Its squirrel CLI crawls a live site and runs 260+ audit rules across SEO, performance, security, accessibility, structured data and agent experience, then returns exact source-mapped fixes. Runs from the terminal, CI, the cloud, or over MCP.
     url: https://squirrelscan.com

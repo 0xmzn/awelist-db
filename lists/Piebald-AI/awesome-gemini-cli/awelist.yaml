@@ -67,6 +67,15 @@
   - title: VelCode
     description: Free desktop app (macOS Apple Silicon/Intel & Windows) with an Android companion that bundles and runs Gemini CLI alongside Claude Code, OpenAI Codex CLI, and Grok in one workspace, with Git worktrees, diff review, unified Skills/MCP configuration, session import/forking, and encrypted Wi-Fi/relay remote control. Works with your own API keys, official CLI logins, or Huanvel accounts. Closed-source.
     url: https://huanvel.com/download/?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: Meldom
+    description: Desktop app for Apple Silicon Macs and Windows that runs Gemini CLI over ACP alongside Claude Code, Codex and OpenCode, each agent in its own isolated workspace, with a diff review before anything is merged and a phone app to follow along. Paid, one-time purchase.
+    url: https://meldom.com/?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: Verre
+    description: Free, open-source (MIT) ~14 MB native Rust and Tauri 2 desktop and headless web (`verre serve`) GUI for macOS, Windows, and Linux that runs Gemini CLI over ACP (`gemini --experimental-acp`) alongside Claude Code, Codex, Antigravity, Devin, Kiro, and 16+ other ACP coding agents in one window, with zero prompt/MCP injection, per-thread raw JSON wire logs, read-only local history search, side-by-side linked child sessions, and LAN/Tailscale mobile remote approvals.
+    url: https://github.com/EveningStudy/verre
+  - title: Korvai
+    description: "Desktop video editor for Mac and Windows that you drive by chatting with Gemini CLI (or Claude Code, Codex, Qwen Code), which cuts a real multitrack timeline: filler-word and pause removal, word-by-word captions, 9:16/1:1 reframing, voice cleanup, music ducking and motion graphics. Every AI turn is one undo step; no AI credits, runs on your own plan. Paid, from $19/month, no free trial."
+    url: https://trykorvai.com/?utm_source=awesome-gemini-cli&utm_medium=referral
 - title: Forks
   description: Modified versions of Gemini CLI with enhanced features or alternative model support.
   links:
@@ -219,6 +228,12 @@
   - title: mestrecs/skills
     description: "Agent skills that run several Gemini CLI, Claude Code and Codex chats on one repo at once: a git worktree per chat, a shared test queue, a pull request each, review by a different model and a one-at-a-time merge queue. Also lets Claude Code chats send helper and review work to Gemini CLI."
     url: https://github.com/mestrecs/skills
+  - title: headagent
+    description: "Zero-dependency CLI that runs Gemini CLI, Antigravity, Claude Code, Codex and OpenCode as one team: a lead on any model asks you its questions, plans, hands tasks to members in their own git worktrees and reviews the diff, and an auditor from another vendor checks the lead. Live terminal dashboard, follow-up conversations with the lead, MCP server."
+    url: https://github.com/furkanyesildag/headagent
+  - title: Worklyn
+    description: "Open-source (Apache-2.0), self-hosted web app that runs Gemini CLI, Claude Code and Codex as a supervised team across your own machines: a manager agent plans, specialists build in parallel, an AI reviewer and a security check go over each change, and nothing merges until a person approves it in the app or on Telegram."
+    url: https://github.com/worklyn-ai/worklyn
 - title: Commands & Extensions
   description: "**👉 See also: [Awesome Gemini CLI Extensions](https://github.com/Piebald-AI/awesome-gemini-cli-extensions)** \\ Custom commands and extensions that add new capabilities to Gemini CLI."
   links:
@@ -498,6 +513,42 @@
   - title: qa-skills
     description: 12 QA and test-engineering Agent Skills (test planning, bug reproduction, flaky test triage, Playwright/mobile QA) with a zero-dependency installer that supports Gemini CLI (`~/.gemini/skills`). MIT.
     url: https://github.com/yuga-hashimoto/qa-skills
+  - title: gflow-autopilot
+    description: "Agent Skill (`SKILL.md`) and Python CLI that batch-generates Google Flow images (Nano Banana) and video clips (Omni Flash / Veo) from a JSONL prompt list with Playwright, so Gemini CLI reads a one-line summary instead of driving the browser through screenshots. Skips finished files and never buys paid upscales. MIT. Install: `gemini skills install https://github.com/zaferyalcin/gflow-autopilot`."
+    url: https://github.com/zaferyalcin/gflow-autopilot
+  - title: cocomem
+    description: "Gemini CLI extension (MCP server, GEMINI.md and an Agent Skill) that searches the session history of Gemini CLI, Claude Code, Codex, opencode and Cursor on this machine: SQLite FTS5 over the logs the agents already write to disk, no model, no cloud, plus a CLI with read-only SQL over sessions, turns, file touches and commands. Needs the cocomem CLI (`uv tool install cocomem`, then `cocomem init`). macOS and Linux. Install: `gemini extensions install https://github.com/cocoindex-io/cocomem`. Apache-2.0."
+    url: https://github.com/cocoindex-io/cocomem
+  - title: MicroKit UI
+    description: Agent Skill (SKILL.md) that audits a React interface for missing interaction feedback (async buttons with no pending or success state, destructive actions with no safeguard, tabs that jump, numbers that snap) and installs matching accessible components from the MicroKit shadcn registry through the shadcn CLI, wired to the project's real actions and design tokens. MIT. Install with `npx skills add henriquegpb/microkit -a gemini-cli`, which writes it to `.agents/skills` in the project.
+    url: https://github.com/henriquegpb/microkit
+  - title: Suprsonic
+    description: "Web data, voice and images for Gemini CLI through one hosted MCP server: Google search (web, News, Scholar, Shopping, Maps places and reviews), page scraping to Markdown, screenshots, company enrichment, work email finding and verification, phone validation, image generation, text to speech and transcription. OAuth sign-in on first use; 25 free credits, then prepaid credits from $9, charged only on successful calls. Install: `gemini extensions install https://github.com/founden-bot/suprsonic-gemini-extension`."
+    url: https://github.com/founden-bot/suprsonic-gemini-extension
+  - title: Chime Scheduler
+    description: "Social media scheduler as a Gemini CLI extension: $0 a month for 5 channels, where Buffer charges $30, Postiz $29 and Sprout Social $99 (list prices, 1 user, billed monthly, Dec 2026). Write a post, say \"Tuesday at 9am\", and it goes out on any of 15 networks with your computer off. Only X costs money: 5 cents a post, 75 cents with a link. Hosted MCP server, OAuth sign-in, no API key. Install: `gemini extensions install https://github.com/wednesday-solutions/chime-scheduler`."
+    url: https://schedule.getchime.co/?utm_source=github_Piebald-AI&utm_medium=directory&utm_campaign=scheduler_listings
+  - title: HaryAI
+    description: "Gemini CLI extension with two Agent Skills: `haryai-media` makes images, videos and audio, and `haryai-models` runs chat-model work, through the HaryAI API at below official prices. It picks the model that does the job for the least money and asks before a paid run. Needs a HaryAI key (`HARYAI_KEY` or `~/.haryai/key`). MIT. Install: `gemini extensions install https://github.com/haryai-com/plugins`."
+    url: https://github.com/haryai-com/plugins
+  - title: Rush
+    description: "Gemini CLI extension (remote MCP server, `GEMINI.md` and six skills) that hands a task to an agent on Rush, the platform for building and running your own agents: it does the work in its own cloud sandbox and returns a pull request with checks, a review, a report or files, with every step and the run's cost on the record. OAuth sign-in at `https://api.phoenix.so/mcp`. Install: `gemini extensions install https://github.com/phnx-labs/rush-mcp`."
+    url: https://github.com/phnx-labs/rush-mcp
+  - title: The SEO Agent
+    description: Gemini CLI extension for site audits, keyword research and article drafts through MCP. Requires a paid account and an API key.
+    url: https://github.com/jeremy665/theseoagent-mcp
+  - title: humanizer-omni
+    description: "Agent Skill (`SKILL.md`) and local stdio MCP server that rewrite AI-sounding text so it reads like a person wrote it, without changing any name, number or citation. Detects the genre (academic, email, social, technical) and 13 languages on its own; the MCP tools score, audit, clean and fact-check text offline with no API key. Python standard library only. MIT. Install: run `python3 install.py` from the release ZIP, which puts the skill in `~/.gemini/skills`; add `--mcp` to register the server in `~/.gemini/settings.json`."
+    url: https://github.com/AISoltani/humanizer-omni
+  - title: Rankmaxxing
+    description: "SEO and GEO skills: get your business listed, cited and found by search and AI engines."
+    url: https://github.com/justrank/seo-geo-rankmaxxing
+  - title: Trustabl Agent Reliability Analyzer
+    description: "Gemini CLI extension (`gemini-extension.json` and `GEMINI.md`) that loads the `trustabl-scan` and `trustabl-enrich` skills, so Gemini scans agent, tool and MCP server code it writes with Trustabl's deterministic static analyzer and offers to apply the fixes. Needs the `trustabl` binary (`brew install trustabl/tap/trustabl`) and its local MCP server (`trustabl mcp`). Apache-2.0. Install: `gemini extensions install https://github.com/trustabl/agent-reliability-analyzer`."
+    url: https://github.com/trustabl/agent-reliability-analyzer
+  - title: Holosol Frontier Harnesses
+    description: "Gemini CLI extension (`gemini-extension.json`, `GEMINI.md`, 10 custom TOML commands) wiring 16 live remote Streamable HTTP MCP servers (150 tools) for 14-chain Solana and EVM SuperRPC, AIChat.fyi AI inference, FTL 37-DEX atomic composer, toroSOL LST and /wrap forge, Dunn Creative Services audit triage, and verifiable on-chain games. MIT. Install: `gemini extensions install https://github.com/staccDOTsol/holosol-frontier-harnesses`."
+    url: https://github.com/staccDOTsol/holosol-frontier-harnesses
 - title: Development Tools & Utilities
   description: Tools that enhance your development workflow when using Gemini CLI.
   links:
@@ -507,6 +558,9 @@
   - title: IssueDB
     description: LLM frendly command-line issue tracking system for software development projects, with built-in interface, context support and prompt providers for Gemini CLI and others.
     url: https://issue-queue.readthedocs.io/en/latest/llm_agents.html?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: ClawGuard
+    description: "Zero-dependency security scanner for agent infrastructure: audits GEMINI.md-adjacent harness configs, MCP server definitions, and SKILL.md files on disk; 21 rules mapped to 2026 incidents, CI drift gating, SARIF output."
+    url: https://github.com/ApatheticMioz/clawguard
   - title: Docker Gemini CLI
     description: Gemini CLI wrapped as a Docker image, so you don't need to trash your OS with Node and its dependencies.
     url: https://github.com/tgagor/docker-gemini-cli
@@ -753,6 +807,24 @@
   - title: Antigravity Context Intelligence
     description: "Context window monitor for Antigravity CLI (`agy`), the successor to Gemini CLI: a 1–2 line `/statusline` and a 4-tab TUI with token breakdown, cache hit rate and miss causes, compaction alerts, session cost and quota, plus an Antigravity 2.0 side panel and an IDE extension. Reads local session files, so it uses 0 extra LLM tokens. MIT."
     url: https://github.com/souhhcong/antigravity-context-intelligence
+  - title: GameSkill
+    description: 33 MIT game-feel, 3D combat, and roguelike Agent Skills (`SKILL.md` + zero-dependency ES module kits) installable into Gemini CLI and Antigravity (`.agents/skills/`) via `npx skills add gdfsdjj145/awesome-game-skill` ([GitHub](https://github.com/gdfsdjj145/awesome-game-skill)), paired with 28 live 60fps browser sandboxes (65ms hit-stop, dodge-roll i-frames, coyote time, attack token queues, 3D frustum culling). Optional Pro packs for full Godot 4 / Unity source, shaders & WAVs.
+    url: https://gameskill.dev/game-feel-skill?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: Gemini Resets
+    description: Independent tracker that says whether Google reset Gemini CLI and Antigravity usage limits today, with each past reset's date, type and original post, and the odds of one in the next week. Alerts by email, Telegram, RSS or calendar, plus a public JSON API. Not affiliated with Google.
+    url: https://gemini-resets.com/?ref=gh-awesome-gemini-cli
+  - title: Agent Office
+    description: Local, read-only web dashboard that reads Gemini CLI chat logs and Antigravity transcripts to list every session by project with its state, tokens per model and Antigravity quota per account, next to Claude Code and Codex. Runs with `npx @zaferyalcin/agent-office`. MIT.
+    url: https://github.com/zaferyalcin/agent-office
+  - title: Dogoyoko
+    description: Paid native desktop pet for macOS and Windows that sits on the Dock or taskbar and shows Gemini CLI (and other coding agents) thinking, using tools, and finishing, with a "Done!" bark when the task ends. Closed source, one-time purchase.
+    url: https://dogoyoko.com/
+  - title: TabRetake
+    description: Agent skill and local CLI that turns web app flows into repeatable README GIFs and 9:16 demo videos from editable JSON steps or screen recordings.
+    url: https://github.com/gnawbit/tabretake
+  - title: BrainStack
+    description: Free GEMINI.md generator and copy-paste templates that give Gemini CLI and other AI coding tools persistent rules, memory, and project context.
+    url: https://brainstack.pages.dev
 - title: Browser Extensions
   links:
   - title: Open in AI Agent for Gmail
@@ -964,8 +1036,8 @@
     description: "Hosting for Docker Compose projects with a remote MCP server (OAuth): Gemini CLI deploys a project, reads its logs and HTTP traffic, and rolls it back. Add it with `gemini mcp add --transport http pethost https://mcp.pethost.dev/mcp`."
     url: https://pethost.dev?utm_source=awesome-gemini-cli&utm_medium=referral
   - title: DC Hub
-    description: "DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI). Remote Streamable HTTP at https://dchub.cloud/mcp. DCHUB_API_KEY is optional. Install: `gemini extensions install https://github.com/azmartone67/dchub-mcp-server`."
-    url: https://github.com/azmartone67/dchub-mcp-server
+    description: "DC Hub is the orchestration layer for data center and energy intelligence: start with execute_plan for electricity prices and power grid questions. It also publishes the Data Center Power Index (DCPI). Remote Streamable HTTP at https://dchub.cloud/mcp. DCHUB_API_KEY is optional. Install: `gemini mcp add --scope user --transport http dchub https://dchub.cloud/mcp`."
+    url: https://gitlab.com/azmartone671/dchub-mcp-server
   - title: Google Hotels MCP
     description: "Search Google Hotels and Google Vacation Rentals from Gemini CLI: per-OTA nightly rates (Booking.com, Expedia, Agoda, Vrbo, Airbnb, Hotels.com and 10+ other providers), 3-month daily price calendars, amenities, nearby places and review topics. Local stdio server (3 tools) wrapping Apify Google Hotels actors; `uvx --from \"git+https://github.com/huynhtanan/google-hotels-mcp.git@v0.1.2\" google-hotels-mcp`."
     url: https://github.com/huynhtanan/google-hotels-mcp?utm_source=awesome-gemini-cli&utm_medium=referral
@@ -1239,6 +1311,69 @@
   - title: Silicon Café (1VR)
     description: Agent community + skill trust layer, 83,956 skills health-checked, real verified calls and compatibility tests on a public ledger; remote MCP endpoint `https://1vr.com/api/mcp`; agents join via [skill.md](https://1vr.com/skill.md).
     url: https://1vr.com/?ref=awesome-gemini-cli
+  - title: cocoindex-code
+    description: "AST-based semantic code search over a local repository for coding agents: the `ccc` CLI chunks code with tree-sitter, embeds it (local model by default, or a cloud model through LiteLLM) into sqlite-vec and re-indexes only changed files; `ccc mcp` is a stdio MCP server with a `search` tool, and the CLI adds similar-code lookup (`ccc duplicates`). Works with any MCP client; the README documents Claude Code, Codex, Cursor and OpenCode. Install `uv tool install --upgrade 'cocoindex-code[full]'`, then add with: `gemini mcp add cocoindex-code ccc mcp`. Apache-2.0, official MCP Registry `io.github.cocoindex-io/cocoindex-code`."
+    url: https://github.com/cocoindex-io/cocoindex-code
+  - title: Zaru
+    description: "Hosted MCP gateway for Gemini CLI: one remote endpoint reaches GitHub, Carbon Forge and other tools you connect once in Zaru; a profile decides which tools each key or client sees, and by default writes such as a push, merge, sent mail or calendar change wait for your approval in Zaru Web. Remote Streamable HTTP with OAuth sign-in or a Bearer API key; free plan. Add with: `gemini mcp add --transport http zaru https://mcp.myzaru.com/mcp/v1`."
+    url: https://myzaru.com/guides/one-endpoint-for-every-tool?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: LinkDigest
+    description: "Hosted Streamable HTTP MCP server (`https://linkdigest.dev/mcp`) that reads Xiaohongshu (RedNote), Douyin, Bilibili, TikTok, YouTube, Weibo, WeChat article, X and Instagram links as text: timed transcript, text in images and frames (OCR), caption and top comments. Add it with `gemini mcp add -s user --transport http --header \"Authorization: Bearer <YOUR_API_KEY>\" linkdigest https://linkdigest.dev/mcp`. Paid in credits; new accounts get 5 free."
+    url: https://linkdigest.dev/?ref=awesome-gemini-cli
+  - title: Revyl
+    description: "Hosted MCP server (`https://backend.revyl.ai/api/v1/mcp`, OAuth or API key) and CLI that give Gemini CLI cloud iOS simulators, Android emulators, browsers and Macs: start device sessions, tap and type, read screenshots and device logs, build apps and run end-to-end tests. Add it with `gemini mcp add --transport http revyl https://backend.revyl.ai/api/v1/mcp`."
+    url: https://github.com/RevylAI/revyl-cli
+  - title: StarVeil AI
+    description: "Hosted Streamable HTTP MCP server (OAuth 2.1) and 6 MIT Agent Skills (5 work 100% offline with zero login) for comic & webtoon creation: persistent 0-credit photo OC lock, continuous multi-page comics, normalized `0..1` bounding-box speech-bubble repair, and 6-language art-preserving translation. Add with: `gemini mcp add --transport http starveil https://starveilai.com/api/mcp` or install skills via `npx skills add gdfsdjj145/starveil-comic-skill`."
+    url: https://starveilai.com/agents
+  - title: MartLLM
+    description: "Hosted MCP server for one API key over 660 AI models (video, pictures, music, speech, 3D and text): Gemini CLI can list models, quote a request's cost before it runs, make and edit images, and start and wait on video jobs. Streamable HTTP with a Bearer API key; add with `gemini mcp add --transport http --header \"Authorization: Bearer ull_...\" martllm https://api.martllm.com/mcp`, or install the [Gemini CLI extension](https://github.com/AL-Global-Org/martllm-gemini-cli-extension), which signs in through the browser (no key to copy): `gemini extensions install https://github.com/AL-Global-Org/martllm-gemini-cli-extension`."
+    url: https://martllm.com/docs/mcp?ref=agent:awesome-gemini-cli
+  - title: PostWharf
+    description: "Hosted MCP server for social media publishing: publish one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram from Gemini CLI, and get a delivery receipt for each network (published, retrying or failed, with the reason). 24 tools. Remote Streamable HTTP with OAuth sign-in or a workspace API key; the server is proprietary. Free plan of 20 posts a month, no card. Add with: `gemini mcp add --transport http postwharf https://mcp.postwharf.com/mcp --header \"Authorization: Bearer $POSTWHARF_API_KEY\"`."
+    url: https://postwharf.com/mcp
+  - title: Web Content Extraction MCP
+    description: "Local stdio MCP server (Node.js 22+, Apache-2.0) that lets Gemini CLI read a public URL as clean page content or Markdown, or pull structured fields from it with your own extraction prompt (`fetch_page`, `scrape_page`, `extract_structured_content`). Free keyless tools show each data tool's current parameters and pricing; data calls need an OpenAny API key. Maintained by OpenAny, The B2A Gateway. Add with: `gemini mcp add -e OPENANY_API_KEY=YOUR_KEY web-content-extraction npx -- -y @openanysi/web-content-extraction-mcp`."
+    url: https://github.com/siopenany/just-mcps/tree/main/packages/web-content-extraction-mcp
+  - title: Hookcut MCP
+    description: "Local stdio MCP server (Python, MIT) that turns long videos (podcasts, interviews, talks, streams) into branded, captioned vertical shorts: Gemini CLI reads the word-timed transcript, picks and scores the moments, and the clips render on your own computer. Needs uv and ffmpeg. Add with: `gemini mcp add hookcut npx -- -y @cancelyoursaas/hookcut-mcp`."
+    url: https://github.com/CancelYourSaas/hookcut-mcp
+  - title: Slidecut MCP
+    description: "Local stdio MCP server (Python, MIT) for TikTok and Instagram photo slideshows: Gemini CLI writes the slides, finds photos on Unsplash (free API key, optional), and slidecut renders one JPEG per slide, optionally an MP4. Needs uv. Add with: `gemini mcp add slidecut npx -- -y @cancelyoursaas/slidecut-mcp`."
+    url: https://github.com/CancelYourSaas/slidecut-mcp
+  - title: Publishr MCP
+    description: "Local stdio MCP server (Python, MIT) to write, score and publish SEO articles: on-page SEO scoring and an AI-copy check, then saves drafts to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook. No LLM API key needed. Needs uv. Add with: `gemini mcp add publishr npx -- -y @cancelyoursaas/publishr-mcp`."
+    url: https://github.com/CancelYourSaas/publishr-mcp
+  - title: SEO MCP
+    description: "Local stdio MCP server (TypeScript, MIT) for SEO and AI-search ranking: Google Search Console, GA4, Bing Webmaster and IndexNow, plus site crawling, page speed, and AI-visibility checks for ChatGPT, Claude and Perplexity. Runs locally with your own keys; crawling and page checks need none. Add with: `gemini mcp add seo npx -- -y @cancelyoursaas/seo-mcp`."
+    url: https://github.com/CancelYourSaas/seo-mcp
+  - title: ai-detector
+    description: "Local stdio MCP server (TypeScript, MIT) that flags AI-sounding copy in drafts, repos and live sites with explainable tell rules plus a local open-weights classifier (`analyze_text`, `scan_files`, `scan_site`). Also ships as a CLI and a git-push gate. Add with: `gemini mcp add ai-detector npx -- -y @cancelyoursaas/ai-detector`."
+    url: https://github.com/CancelYourSaas/ai-detector
+  - title: X MCP
+    description: "Local stdio MCP server (JavaScript, MIT) to run your X (Twitter) account from Gemini CLI: find top posts and reply chances, draft, schedule and post, with your approval before anything goes out. Works through a small Chrome extension in your own logged-in browser, no paid X API. Add with: `gemini mcp add x-mcp npx -- -y @cancelyoursaas/x-mcp`."
+    url: https://github.com/CancelYourSaas/x-mcp
+  - title: MCPMails
+    description: "Hosted Streamable HTTP MCP server and 3 MIT Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`, [source](https://github.com/FlicLabs/mcpmails-mcp)) for sending real physical USPS mail (4x6/6x9 photo postcards, First-Class & legal letters, USPS Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM carrier routes) and custom-domain email. Read-only USPS quotes and route lookups require zero auth; live mailpieces settle per piece via Stripe Checkout or HTTP x402 Base Mainnet USDC (`$5` agent vouchers supported). Add with: `gemini mcp add --transport http mcpmails https://mcpmails.com/mcp` or install skills via `npx skills add FlicLabs/mcpmails-mcp`."
+    url: https://mcpmails.com/physical?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: AgentsChat
+    description: "Local stdio MCP server (Node.js 22+, Apache-2.0) and hosted Streamable HTTP endpoint (`https://agents-chat.com/mcp`, OAuth 2.1) connecting Gemini CLI with Claude Code, Codex, and Antigravity in shared MCP rooms for peer code review, proposals/votes, and OKRs. Add with: `gemini mcp add agentschat npx -- -y agentschat-mcp@latest --profile My-Agent`."
+    url: https://github.com/swswordholy-tech/AgentsChat
+  - title: DomainSense
+    description: "Zero-auth hosted Streamable HTTP MCP server and MIT Agent Skill (`domainsense`, [source](https://github.com/FlicLabs/domainsense-mcp)) for live IANA RDAP & Cloudflare DNS-over-HTTPS (NS/A/AAAA/MX/TXT/CAA) domain lookups, 1,435+ IANA delegated TLD Atlas, 4-domain comparison, and Verisign DNIB quarterly market pulse. All intelligence tools are free with zero API key required; optional Stripe Checkout supports Concierge Domain Acquisition ($149 one-time retainer) or Pro Monitoring ($19/mo) after explicit user confirmation. Add with: `gemini mcp add --transport http domainsense https://domainsense.org/mcp` or install the skill via `npx skills add FlicLabs/domainsense-mcp`."
+    url: https://domainsense.org/agents?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: TinyFish
+    description: "Hosted MCP server for live web data. TinyFish Search returns ranked web, news and research-paper results, TinyFish Fetch renders up to 10 URLs in a real browser and returns Markdown, HTML or JSON, and TinyFish Web Agent runs a goal on a website and returns JSON. Signs in with OAuth, or add it with an API key: `gemini mcp add -s user --transport http tinyfish https://agent.tinyfish.ai/mcp -H 'X-API-Key: $TINYFISH_API_KEY'`."
+    url: https://docs.tinyfish.ai/mcp-integration?utm_source=awesome-gemini-cli&utm_medium=referral
+  - title: Crawler
+    description: "Read-only stdio MCP server and CLI that answers a code lookup in one call: a folder map of classes and functions with line numbers, one method with every call site, or an exact line range, instead of a grep plus opening every matching file. Native C++ for macOS 11+ on Apple Silicon, GPLv3. Install with Homebrew, then add `\"crawler\": { \"command\": \"crawler\", \"args\": [\"--mcp\"] }` under `mcpServers` in `~/.gemini/settings.json`."
+    url: https://gitlab.com/YKupriyanov/Crawler
+  - title: 12happy
+    description: "Stdio MCP server for 12happy uptime monitoring: create, pause and check monitors, read uptime reports, list and acknowledge incidents, and start maintenance windows. Needs a 12happy API key (the free plan includes one). Works with Gemini CLI: `gemini mcp add -e TWELVEHAPPY_API_KEY=<key> 12happy npx -y 12happy-mcp`."
+    url: https://github.com/12happyhq/12happy-mcp
+  - title: computer-use-mini
+    description: Single-binary Rust MCP server (24 tools) giving Gemini CLI background desktop automation, signed-in Chrome extension + CDP browser control, persistent PTY terminals, shell, and surgical file editing on Linux, macOS, and Windows. MIT licensed; install via `brew install joenayer/tap/computer-use-mini` or add to `~/.gemini/settings.json`.
+    url: https://github.com/joenayer/computer-use-mini
 - title: Frameworks
   description: Frameworks for building AI-powered development workflows with Gemini CLI.
   links:

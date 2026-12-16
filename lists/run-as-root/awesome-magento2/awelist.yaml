@@ -31,15 +31,15 @@
     - title: Meet Magento New York City
       description: "🫡 - Meet Magento event series — NYC."
       url: https://meetmagentonyc.com/
+    - title: Meet Magento Poland
+      description: "🫡 - Meet Magento event series — Poland."
+      url: https://meetmagento.pl/
     - title: Meet Magento UK
       description: "🫡 - Meet Magento event series — UK."
       url: https://meet-magento.co.uk/
     - title: Meet Magento Malaysia
       description: Meet Magento event series — Malaysia.
       url: https://www.meetmagento.asia/
-    - title: Meet Magento Poland
-      description: Meet Magento event series — Poland.
-      url: https://meetmagento.pl/
     - title: Meet Magento Romania
       description: Meet Magento event series — Romania.
       url: https://ro.meet-magento.com/
@@ -184,6 +184,9 @@
     - title: Scope Hints
       description: "🫡 - Displays additional information in the Store Configuration by Andreas von Studnitz."
       url: https://github.com/avstudnitz/AvS_ScopeHint2
+    - title: Config ImportExport
+      description: "🫡 - CLI-based config management."
+      url: https://github.com/semaio/Magento2-ConfigImportExport
     - title: bitExpert/phpstan-magento
       description: "🫡 - Magento-specific extension for PHPStan."
       url: https://github.com/bitExpert/phpstan-magento
@@ -196,15 +199,15 @@
     - title: Magento 2 Prometheus Exporter
       description: "🫡 - Prometheus Exporter for common Magento data."
       url: https://github.com/run-as-root/magento2-prometheus-exporter
+    - title: Auto Cache Flush
+      description: "🫡 - Magento 2 module to automatically flush the cache."
+      url: https://github.com/yireo/Yireo_AutoFlushCache
     - title: Magento 2 MCP Module
       description: "🫡 - Extensible MCP server module that lets MCP-compatible AI agents work with a store."
       url: https://github.com/magebitcom/magento2-mcp-module
     - title: Loki Components
       description: "🫡 - A library for building AJAX-driven form components with ease. Used by the Loki Checkout."
       url: https://github.com/LokiExtensions/Loki_Components
-    - title: Developer Toolbar
-      description: Magento 2 Developer Toolbar.
-      url: https://github.com/mgtcommerce/Mgt_Developertoolbar
     - title: Advanced Template Hints
       description: Magento 2 Template Hints Helper.
       url: https://github.com/ho-nl/magento2-Ho_Templatehints
@@ -217,12 +220,6 @@
     - title: Cypress Testing Suite
       description: A community-driven Cypress testing suite for Magento 2.
       url: https://github.com/elgentos/magento2-cypress-testing-suite/
-    - title: Config ImportExport
-      description: CLI-based config management.
-      url: https://github.com/semaio/Magento2-ConfigImportExport
-    - title: Auto Cache Flush
-      description: Magento 2 module to automatically flush the cache.
-      url: https://github.com/yireo/Yireo_AutoFlushCache
     - title: Dot Env
       description: Magento 2 Environment Variable Component implementing Symfony Dotenv.
       url: https://github.com/zepgram/magento-dotenv
@@ -235,6 +232,9 @@
     - title: Simon's Troubleshooting Guide
       description: A list with the most common errors you encounter during development.
       url: https://gist.github.com/ProcessEight/000245eac361cbcfeb9daf6de3c1c2e4
+    - title: Developer Toolbar
+      description: Magento 2 Developer Toolbar.
+      url: https://github.com/mgtcommerce/Mgt_Developertoolbar
     - title: Magento 2 PHPStorm File Templates
       description: PHPStorm Magento 2 File Templates.
       url: https://github.com/lfolco/phpstorm-m2-filetemplates
@@ -342,6 +342,9 @@
     - title: magento-2-seeder
       description: "🫡 - Laravel-style database seeder for Magento 2 / Mage-OS. Generate realistic products (all types), categories, customers, orders (all states), CMS pages, and reviews via bin/magento db:seed."
       url: https://github.com/run-as-root/magento-2-seeder
+    - title: module-page-builder-widget
+      description: "🫡 - Native Magento Page Builder support for CMS Widgets"
+      url: https://github.com/mage-os/module-page-builder-widget
     - title: magento2-catalog-infinite-scroll
       description: "🫡 - AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts."
       url: https://github.com/CoullWorks/magento2-catalog-infinite-scroll
@@ -351,9 +354,6 @@
     - title: hyva-ai-tools
       description: AI-powered skills for Magento 2 development with Hyva Theme. These skills extend AI coding assistants with specialized knowledge for creating Hyva themes, modules, and CMS components.
       url: https://github.com/hyva-themes/hyva-ai-tools
-    - title: module-page-builder-widget
-      description: Native Magento Page Builder support for CMS Widgets
-      url: https://github.com/mage-os/module-page-builder-widget
     - title: Angeo LLMs.txt
       description: Generates llms.txt, llms-full.txt and JSONL files so AI crawlers can read the catalog.
       url: https://github.com/angeo-dev/module-llms-txt
@@ -368,9 +368,6 @@
     - title: MagePlaza Seo
       description: "🫡 - Well-documented multi-purpose SEO Extension."
       url: https://github.com/mageplaza/magento-2-seo-extension
-    - title: magento2-withdrawl
-      description: "🫡 - Magento 2 module providing a compliant EU withdrawal button required from June 19, 2026 (§356a BGB / Directive (EU) 2023/2673). Enables customers and guests to revoke orders via a simple form (name, order number, email), sends automatic confirmation emails, and allows admin management in the backend."
-      url: https://github.com/Zwernemann/magento2-withdrawl
     - title: module-blog
       description: "🫡 - Blog module for Mage-OS / Magento 2 with posts, categories, tags, authors, scheduled publishing, SEO, RSS, sitemap, 6 widgets, and a full GraphQL API. Luma + Hyvä."
       url: https://github.com/mage-os-lab/module-blog
@@ -383,6 +380,9 @@
     - title: ACP-for-Magento-2
       description: "🫡 - Agentic Commerce Protocol integration, with a product feed for AI shopping agents."
       url: https://github.com/run-as-root/ACP-for-Magento-2
+    - title: magento2-withdrawl
+      description: Magento 2 module providing a compliant EU withdrawal button required from June 19, 2026 (§356a BGB / Directive (EU) 2023/2673). Enables customers and guests to revoke orders via a simple form (name, order number, email), sends automatic confirmation emails, and allows admin management in the backend.
+      url: https://github.com/Zwernemann/magento2-withdrawl
     - title: Magento 2 PDF
       description: PDF Generator based on wkhtmltopdf.
       url: https://github.com/staempfli/magento2-module-pdf
@@ -392,7 +392,7 @@
       description: "🔥 - Provides a powerful menu editor to replace category-based menus in Magento 2."
       url: https://github.com/SnowdogApps/magento2-menu
     - title: Custom SMTP
-      description: "🔥 - Configure Magento 2 to send all transactional email using Google App, Gmail, Amazon SES, Microsoft Office 365 and other SMTP servers."
+      description: "🔥 🫡 - Configure Magento 2 to send all transactional email using Google App, Gmail, Amazon SES, Microsoft Office 365 and other SMTP servers."
       url: https://github.com/magepal/magento2-gmail-smtp-app
     - title: Sentry.io
       description: "🫡 - Application monitoring and error tracking software for Magento 2."
@@ -409,6 +409,9 @@
     - title: Guest to Customer
       description: "🫡 - Quickly and easily convert existing guest checkout customers to registered customers."
       url: https://github.com/magepal/magento2-guest-to-customer
+    - title: PageNotFound
+      description: "🫡 - Saves upcoming 404s in your database with the possibility to create a redirect."
+      url: https://github.com/experius/Magento-2-Module-PageNotFound
     - title: theme-adminhtml-m137
       description: "🫡 - M137 Admin Theme for Magento/Mage-OS"
       url: https://github.com/mage-os/theme-adminhtml-m137
@@ -433,9 +436,6 @@
     - title: Preview Checkout Success Page
       description: Quickly and easily preview and test your order confirmation page, without the need to place a new order each time.
       url: https://github.com/magepal/magento2-preview-checkout-success-page
-    - title: PageNotFound
-      description: Saves upcoming 404s in your database with the possibility to create a redirect.
-      url: https://github.com/experius/Magento-2-Module-PageNotFound
     - title: Reset UI Bookmarks
       description: Allows admin users to reset their own UI bookmarks such as filter state, column positions and applied sorting (e.g. Sales > Orders).
       url: https://github.com/magenizr/Magenizr_ResetUiBookmarks
