@@ -3,7 +3,7 @@
   - title: AI Gateway
     description: AI gateways apply API gateway concepts to AI workloads. They provide a unified entry point to multiple LLM providers and agent tools, handling cross-cutting concerns such as routing, failover, rate limiting, cost tracking, guardrails, and observability — increasingly including agent-oriented protocols like MCP and A2A.
     links:
-    - title: agentgateway (⭐6.5k)
+    - title: agentgateway (⭐6.7k)
       description: An open-source data plane for agentic AI connectivity, providing security, observability, and governance for agent-to-tool (MCP) and agent-to-agent (A2A) communication.
       url: https://github.com/agentgateway/agentgateway
     - title: Bifrost (⭐10k)
@@ -12,7 +12,7 @@
     - title: Docker MCP Gateway (⭐1.6k)
       description: Runs MCP servers as isolated containers with restricted privileges and managed secrets, exposing them to AI clients through one gateway endpoint.
       url: https://github.com/docker/mcp-gateway
-    - title: Envoy AI Gateway (⭐2.4k)
+    - title: Envoy AI Gateway (⭐2.5k)
       description: An open-source gateway built on Envoy Proxy to manage request traffic from application clients to GenAI services with unified API access and usage limits.
       url: https://github.com/envoyproxy/ai-gateway
     - title: IBM ContextForge (⭐4.9k)
@@ -45,7 +45,7 @@
     - title: Kiota (⭐3.8k)
       description: A command-line generator from Microsoft that turns an OpenAPI description into a lightweight, strongly typed API client in many languages.
       url: https://github.com/microsoft/kiota
-    - title: oasdiff (⭐1.4k)
+    - title: oasdiff (⭐1.5k)
       description: Compare OpenAPI specs and detect breaking changes, with changelog generation in multiple output formats.
       url: https://github.com/oasdiff/oasdiff
     - title: OpenAPI Diff (⭐1.1k)
@@ -54,7 +54,7 @@
     - title: OpenAPI Generator (⭐26k)
       description: Automate the creation of API client libraries, server stubs, documentation and config files with this powerful OpenAPI Spec tool.
       url: https://github.com/OpenAPITools/openapi-generator
-    - title: OpenAPI Style Validator (⭐237)
+    - title: OpenAPI Style Validator (⭐236)
       description: Ensure that your OpenAPI specs meet your organization's standards with this flexible and customizable style validator.
       url: https://github.com/OpenAPITools/openapi-style-validator
     - title: OpenAPI-GUI (⭐1.4k)
@@ -72,7 +72,7 @@
     - title: vacuum (⭐1.1k)
       description: An ultra-fast OpenAPI linter and quality analysis tool, compatible with Spectral rulesets.
       url: https://github.com/daveshanley/vacuum
-    - title: Zally (⭐948)
+    - title: Zally (⭐946)
       description: Ensure the quality of your OpenAPI specs with this linter tool that provides extensive analysis and feedback.
       url: https://github.com/zalando/zally
   - title: API Documentation
@@ -117,7 +117,7 @@
     - title: Swagger UI (⭐29k)
       description: Offers an interactive, in-browser tool for visualizing and testing APIs directly from OpenAPI specifications.
       url: https://github.com/swagger-api/swagger-ui
-    - title: Zudoku (⭐628)
+    - title: Zudoku (⭐634)
       description: A customizable framework built on OpenAPI, focused on delivering exceptional developer experiences through quality documentation.
       url: https://github.com/zuplo/zudoku
   - title: API Gateway
@@ -135,10 +135,10 @@
     - title: Apache ShenYu (⭐8.9k)
       description: A Java-native gateway excelling in protocol conversion, service proxying, and comprehensive API governance.
       url: https://github.com/apache/shenyu
-    - title: Envoy Gateway (⭐3.1k)
+    - title: Envoy Gateway (⭐3.2k)
       description: CNCF Envoy-based gateway with Gateway API, mTLS, JWT, and other built-ins.
       url: https://github.com/envoyproxy/gateway
-    - title: Higress (⭐9.8k)
+    - title: Higress (⭐9.9k)
       description: A next-generation cloud-native gateway based on Envoy and Istio, offering high performance, easy-to-use, and rich plugin extensibility.
       url: https://github.com/higress-group/higress
     - title: kgateway (⭐5.7k)
@@ -156,7 +156,7 @@
     - title: Spring Cloud Gateway (⭐4.9k)
       description: Leverages the Spring ecosystem to deliver robust routing, filtering, and security for microservices.
       url: https://github.com/spring-cloud/spring-cloud-gateway
-    - title: Traefik API Gateway (⭐65k)
+    - title: Traefik API Gateway (⭐66k)
       description: Combines Traefik Proxy, a fully declarative application proxy with enterprise-grade access control, distributed security, and premium integrations.
       url: https://github.com/traefik/traefik
     - title: Tyk API Gateway (⭐10k)
@@ -189,7 +189,7 @@
     - title: DigitMarket API Manager
       description: Transforms APIs into strategic business tools through end-to-end lifecycle management and enhanced operational insights.
       url: https://www.torryharris.com/products/digitmarket-api-manager-for-api-management
-    - title: Gravitee.io API Management (⭐474)
+    - title: Gravitee.io API Management (⭐480)
       description: A lightweight, open-source platform offering flexible API governance, robust security, and straightforward configuration.
       url: https://github.com/gravitee-io/gravitee-api-management
     - title: IBM API Connect
@@ -270,7 +270,7 @@
     - title: Wombat (⭐1.4k)
       description: A cross-platform desktop gRPC client with automatic proto parsing, TLS support, and intuitive UI for testing unary, streaming, and bidirectional gRPC requests.
       url: https://github.com/rogchap/wombat
-    - title: xh (⭐8.2k)
+    - title: xh (⭐8.3k)
       description: A fast, friendly CLI HTTP client that reimplements HTTPie's design with improved performance, HTTP/2 support, and built-in curl translation.
       url: https://github.com/ducaale/xh
     - title: Yaade (⭐1.9k)
@@ -282,13 +282,13 @@
     - title: Pact
       description: The de-facto standard for consumer-driven contract testing, with implementations in most major languages and a broker for sharing contracts between teams.
       url: https://docs.pact.io/
-    - title: Specmatic (⭐403)
+    - title: Specmatic (⭐406)
       description: Turns OpenAPI, AsyncAPI, and gRPC specifications into executable contracts for contract-driven development and testing.
       url: https://github.com/specmatic/specmatic
     - title: Spring Cloud Contract (⭐726)
       description: Consumer-driven contract testing for JVM applications, generating tests and stubs from Groovy or YAML contract definitions.
       url: https://github.com/spring-cloud/spring-cloud-contract
-    - title: JMSToolBox (⭐236)
+    - title: JMSToolBox (⭐235)
       description: A universal JMS client offering broad compatibility and streamlined messaging testing across various brokers.
       url: https://github.com/jmstoolbox/jmstoolbox
     - title: kcat (⭐5.7k)
@@ -372,7 +372,7 @@
   - title: B2B Integration
     description: Business-to-business (B2B) integration tools enable the electronic exchange of business documents (such as orders, invoices, and shipping notices) between trading partners, typically using EDI standards like X12 and EDIFACT over transport protocols such as AS2 and AS4.
     links:
-    - title: OpenAS2 (⭐243)
+    - title: OpenAS2 (⭐244)
       description: Java-based open-source implementation of the AS2 protocol for secure, signed, and encrypted document exchange over HTTP.
       url: https://github.com/OpenAS2/OpenAs2App
     - title: phase4 (⭐247)
@@ -471,10 +471,10 @@
     - title: CloverDX
       description: Enterprise ETL suite (formerly named CloverETL) offering robust data transformation and workflow orchestration for scalable integration.
       url: https://www.cloverdx.com/
-    - title: Conduit (⭐617)
+    - title: Conduit (⭐618)
       description: Lightweight data integration tool written in Go that streams data between systems using built-in or standalone connectors, with Kafka Connect compatibility.
       url: https://github.com/ConduitIO/conduit
-    - title: dlt (⭐6.1k)
+    - title: dlt (⭐6.2k)
       description: Open-source Python library for building data pipelines as code, with schema evolution and incremental loading out of the box.
       url: https://github.com/dlt-hub/dlt
     - title: Estuary Flow (⭐998)
@@ -510,7 +510,7 @@
     - title: Singer (⭐1.3k)
       description: Open-source standard for writing scripts that move data, defining a JSON-based protocol between extraction "taps" and loading "targets".
       url: https://github.com/singer-io/getting-started
-    - title: Sling (⭐929)
+    - title: Sling (⭐931)
       description: Fast ELT command-line tool and Go library for moving data between databases, files, and cloud storage across a wide set of connectors.
       url: https://github.com/slingdata-io/sling-cli
     - title: Stitch
@@ -576,7 +576,7 @@
     - title: UltraESB
       description: High-performance ESB engineered for extreme throughput with zero-copy proxying and non-blocking IO techniques.
       url: https://www.adroitlogic.com/products/ultraesb/
-    - title: "WSO2 Integrator: MI (⭐292)"
+    - title: "WSO2 Integrator: MI (⭐294)"
       description: The configuration-driven integration runtime of the WSO2 Integrator platform, supporting enterprise integration patterns in centralised and containerised deployments.
       url: https://github.com/wso2/product-integrator-mi
   - title: Integration Frameworks
@@ -615,7 +615,7 @@
     - title: Boomi Enterprise Platform
       description: Cloud-native, intelligent platform that connects systems effortlessly while automating integration processes.
       url: https://boomi.com/platform
-    - title: Camel K (⭐938)
+    - title: Camel K (⭐940)
       description: Lightweight Kubernetes-native integration platform built on Apache Camel that runs integration routes directly on Kubernetes and OpenShift as cloud-native serverless services.
       url: https://github.com/apache/camel-k
     - title: Celigo Integration Platform
@@ -646,7 +646,7 @@
       description: Flexible, API-led and event-driven platform that empowers you to integrate virtually any system quickly.
       url: https://docs.tibco.com/products/tibco-cloud-integration-ipaas
     - title: Tray.ai
-      description: Low-code automation platform with a drag-and-drop interface, making it simple to build scalable integrations and workflows.
+      description: Integration and automation platform for building workflows and AI agents, with native MCP support.
       url: https://tray.ai/
     - title: Workato
       description: Unified integration and workflow automation solution that simplifies complex processes and enhances operational efficiency.
@@ -729,7 +729,7 @@
     - title: Apache EventMesh (⭐1.7k)
       description: A dynamic event-driven application runtime that acts as a serverless event middleware for decoupling applications and backend brokers.
       url: https://github.com/apache/eventmesh
-    - title: Apache Iggy (⭐5.3k)
+    - title: Apache Iggy (⭐5.4k)
       description: Persistent message streaming platform written in Rust, supporting QUIC, TCP, and HTTP transports with high throughput and low latency.
       url: https://github.com/apache/iggy
     - title: Apache Kafka (⭐34k)
@@ -759,7 +759,7 @@
     - title: ElasticMQ (⭐2.9k)
       description: In-memory message queue with an Amazon SQS-compatible interface, offering stand-alone or embedded deployment with optional UI and queue persistence.
       url: https://github.com/softwaremill/elasticmq
-    - title: EMQX (⭐16k)
+    - title: EMQX (⭐17k)
       description: High-performance MQTT broker built for IoT and industrial applications, ensuring scalable message delivery.
       url: https://github.com/emqx/emqx
     - title: HiveMQ (⭐1.2k)
@@ -786,7 +786,7 @@
     - title: Oracle AQ
       description: Integrated messaging solution within Oracle databases, offering reliable and efficient message delivery.
       url: https://www.oracle.com/database/technologies/advanced-queuing.html
-    - title: RabbitMQ (⭐13k)
+    - title: RabbitMQ (⭐14k)
       description: Popular open-source broker implementing AMQP, known for reliability, clustering, and ease-of-use.
       url: https://github.com/rabbitmq/rabbitmq-server
     - title: Red Hat AMQ
@@ -909,7 +909,7 @@
   - title: Schema Registry
     description: Schema registries provide a central repository for managing and validating schemas for message and event data (such as Avro, JSON Schema, and Protobuf). They enforce compatibility rules as schemas evolve, enabling producers and consumers to exchange data safely in event-driven architectures.
     links:
-    - title: Apicurio Registry (⭐967)
+    - title: Apicurio Registry (⭐969)
       description: Open-source registry for API designs and schemas, supporting Avro, Protobuf, JSON Schema, OpenAPI, and AsyncAPI artifacts with configurable compatibility rules.
       url: https://github.com/Apicurio/apicurio-registry
     - title: AWS Glue Schema Registry
@@ -921,13 +921,13 @@
     - title: Confluent Schema Registry (⭐2.4k)
       description: Widely used registry for Kafka, providing a RESTful interface and compatibility checks for Avro, JSON Schema, and Protobuf schemas.
       url: https://github.com/confluentinc/schema-registry
-    - title: Karapace (⭐642)
+    - title: Karapace (⭐643)
       description: Open-source, drop-in replacement for Confluent Schema Registry and the Kafka REST API.
       url: https://github.com/Aiven-Open/karapace
   - title: Self-Service Integration
     description: Self-service and citizen integrator tools are designed to enable non-technical users to build integrations without the need for extensive programming knowledge. These tools typically feature drag-and-drop interfaces and pre-built connectors for popular applications and services.
     links:
-    - title: Activepieces (⭐25k)
+    - title: Activepieces (⭐26k)
       description: Open-source, self-hostable automation platform with a no-code visual builder and hundreds of connectors ("pieces"), positioned as a Zapier alternative.
       url: https://github.com/activepieces/activepieces
     - title: Automatisch (⭐14k)
@@ -945,7 +945,7 @@
     - title: Microsoft Power Automate
       description: Cloud-based service with an intuitive interface for creating automated workflows that seamlessly integrate diverse apps.
       url: https://powerautomate.microsoft.com
-    - title: n8n (⭐212k)
+    - title: n8n (⭐213k)
       description: Open-source workflow automation tool with 400+ connectors, giving you full control over your data and integrations.
       url: https://github.com/n8n-io/n8n
     - title: Node-RED (⭐23k)
@@ -978,7 +978,7 @@
     - title: Kafka Streams
       description: Client library for building streaming applications and microservices directly on top of Apache Kafka.
       url: https://kafka.apache.org/documentation/streams/
-    - title: ksqlDB (⭐320)
+    - title: ksqlDB (⭐321)
       description: Database purpose-built for stream processing applications on Kafka, queried with SQL.
       url: https://github.com/confluentinc/ksql
     - title: Numaflow (⭐2.8k)
@@ -1038,13 +1038,13 @@
     - title: Elsa Core (⭐7.9k)
       description: .NET Core library that integrates seamlessly into any application to execute and manage workflows.
       url: https://github.com/elsa-workflows/elsa-core
-    - title: Flowable (⭐9.6k)
+    - title: Flowable (⭐9.7k)
       description: Compact, efficient set of open-source engines for automating and scaling enterprise workflows.
       url: https://github.com/flowable/flowable-engine
     - title: Google Cloud Workflows
       description: Serverless orchestration to combine Google Cloud services and HTTP-based APIs into reliable, stateful workflows.
       url: https://cloud.google.com/workflows
-    - title: Inngest (⭐6k)
+    - title: Inngest (⭐6.1k)
       description: Event-driven durable execution platform that runs reliable step functions inside your existing services.
       url: https://github.com/inngest/inngest
     - title: jBPM (⭐1.7k)
@@ -1059,16 +1059,16 @@
     - title: Prefect (⭐24k)
       description: Modern, developer-friendly orchestration tool optimized for data pipelines and complex workflows.
       url: https://github.com/PrefectHQ/prefect
-    - title: Restate (⭐4.7k)
+    - title: Restate (⭐4.8k)
       description: Durable execution engine for building resilient workflows, event-driven services, and stateful handlers as plain code.
       url: https://github.com/restatedev/restate
     - title: StackStorm (⭐6.5k)
       description: Robust automation engine that combines sensors, triggers, and workflows to orchestrate complex IT processes.
       url: https://github.com/StackStorm/st2
-    - title: Temporal (⭐24k)
+    - title: Temporal (⭐25k)
       description: Open-source workflow-as-code platform designed for building reliable, scalable, and fault-tolerant applications.
       url: https://github.com/temporalio/temporal
-    - title: Windmill (⭐18k)
+    - title: Windmill (⭐19k)
       description: Open-source developer platform that turns scripts in Python, TypeScript, Go, and more into workflows, internal UIs, and scheduled jobs.
       url: https://github.com/windmill-labs/windmill
 - title: Integration Patterns
@@ -1694,7 +1694,7 @@
     - title: API Blueprint (⭐8.6k)
       description: A powerful high-level language for designing and documenting APIs that allows software engineers to easily collaborate and create efficient APIs.
       url: https://github.com/apiaryio/api-blueprint
-    - title: Arazzo Specification (⭐497)
+    - title: Arazzo Specification (⭐498)
       description: A standard, programming language-agnostic representation for describing sequences of API calls (workflows) and their dependencies.
       url: https://github.com/OAI/Arazzo-Specification
     - title: AsyncAPI (⭐5.3k)
@@ -2045,7 +2045,7 @@
     - title: JSON
       description: A lightweight and easy-to-read data format that is widely used for data exchange. It supports a wide range of data types and is compatible with many programming languages.
       url: https://datatracker.ietf.org/doc/html/rfc8259
-    - title: NDJSON (⭐855)
+    - title: NDJSON (⭐856)
       description: A standard for delimiting JSON objects in stream protocols. It allows for efficient processing of large JSON datasets and is widely used in big data processing.
       url: https://github.com/ndjson/ndjson-spec
     - title: JSON Lines
@@ -2063,7 +2063,7 @@
     - title: XML
       description: A flexible and widely used markup language that is used for storing and exchanging structured data. It supports rich data types and is compatible with many programming languages.
       url: https://www.w3.org/TR/xml11/
-    - title: YAML (⭐512)
+    - title: YAML (⭐513)
       description: A human-friendly and easy-to-read data serialization format that is widely used for configuration files and data exchange. It supports rich data types and is compatible with most programming languages.
       url: https://github.com/yaml/yaml-spec
   - title: Integration Styles
