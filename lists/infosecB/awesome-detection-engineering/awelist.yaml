@@ -60,6 +60,9 @@
   - title: ZettelForge
     description: Agentic memory system that treats Sigma and YARA rules as first-class memory entities, with an LLM rule explainer, STIX 2.1 knowledge graph of CTI entities, and offline-first RAG to connect rules to the actors and techniques they detect. Python, MIT.
     url: https://github.com/ThreatRecall/zettelforge
+  - title: Vigil SOC | DeepTempo
+    description: Open-source (Apache 2.0) SOC platform that scores detection coverage by ATT&CK technique, marking which are proven by emulation and which are blind spots or covered on paper only, with approval-gated attack emulation on listed hosts.
+    url: https://github.com/Vigil-SOC/vigil
 - title: Detection Content & Signatures
   links:
   - title: Rulehound
@@ -199,6 +202,9 @@
   - title: SOCTalk
     description: Open source, LLM driven SOC automation platform for MSPs and MSSPs built on Wazuh. Triages, investigates, and escalates alerts through a two tier AI pipeline with human in the loop review, multi tenant isolation, and a no code triage policy editor backed by deterministic execution. Apache 2.0.
     url: https://github.com/soctalk/soctalk
+  - title: Krawl | BlessedRebuS
+    description: Web honeypot that matches requests against YARA rules and classifies each source IP, with attacker lists exported in raw or iptables format.
+    url: https://github.com/BlessedRebuS/Krawl
 - title: General Resources
   links:
   - title: ATT&CK Navigator | MITRE
