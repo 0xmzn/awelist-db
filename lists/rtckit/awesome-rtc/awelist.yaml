@@ -79,6 +79,9 @@
   - title: Web SIP Phone
     description: Chrome extension maintaining SIP/WebRTC audio for server-controlled call center agents.
     url: https://github.com/rasonyang/web-sip-phone
+  - title: webrtc-sip-softphone
+    description: Browser SIP softphone (JsSIP over WebSocket, WebRTC audio, DTMF and live stats) with a docker-compose Kamailio and FreeSWITCH lab for echo, IVR and phone-to-phone tests.
+    url: https://github.com/AhmedElbashier/webrtc-sip-softphone
   - title: baresip
     description: Modular SIP user agent with command-line controls, audio/video calls and pluggable media modules.
     url: https://github.com/baresip/baresip
@@ -250,6 +253,9 @@
     - title: aiortc
       description: WebRTC and ORTC implementation for Python using asyncio.
       url: https://github.com/aiortc/aiortc
+    - title: baresip-python
+      description: Asyncio SIP client library for Python whose wheels contain baresip, so it needs no separate baresip install and no compiler.
+      url: https://github.com/daily-co/baresip-python
   - title: Erlang Libraries
     links:
     - title: ersip

@@ -1,6 +1,6 @@
 - title: Applications
   subcategories:
-  - title: AI (18)
+  - title: AI (25)
     links:
     - title: Agent Companion
       description: Menu bar app that lists every Claude Code session on your Mac with its state and usage quotas, and puts idle sessions to sleep to free memory. ([Website](https://agentcompanion.app)) — `Swift`
@@ -14,6 +14,9 @@
     - title: Bento
       description: "Learn how software works: lessons whose code runs, and any GitHub repo as one picture in plain words, using the AI plan you already have. ([Website](https://takeitapart.app)) — `JavaScript`"
       url: https://github.com/lhz56/bento
+    - title: CodePad
+      description: Drive Claude Code, Codex, OpenCode and Pi from an Xbox or PlayStation controller, with on-device speech-to-text. — `Swift`
+      url: https://github.com/Himanshu8881212/codepad
     - title: CresoEdit
       description: GPU-rendered code editor with Git, a terminal, and built-in chat for Claude Code, Codex, Cursor, and other coding agents. — `Rust`
       url: https://github.com/cresohq/cresoedit
@@ -29,15 +32,24 @@
     - title: GravityBox
       description: Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website](https://github.com/Enzoo404/gravitybox)) — `JavaScript` `TypeScript` `Swift`
       url: https://github.com/Enzoo404/gravitybox
+    - title: JadeAI
+      description: Local-first AI resume builder and mock interviewer with 50+ drag-and-drop templates, PDF/image resume parsing, JD ATS match analysis, and watermark-free PDF/Word export. ([Website](https://jadeai.cturing.cn/)) — `TypeScript`
+      url: https://github.com/LingyiChen-AI/JadeAI
     - title: Kagan
       description: Open-source desktop IDE for coding agents, with an isolated git worktree for every thread and the diff review in the same window. ([Website](https://kagan.sh)) — `Rust`
       url: https://github.com/kagan-sh/kagan
     - title: Krewbot
       description: "Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files. ([Website](https://www.krewbot.com)) — `Swift` `TypeScript`"
       url: https://github.com/krewbot-organization/LocalMuse
+    - title: kwant
+      description: Open-source, self-hosted team of AI bots that hand work to each other, run routines and ask before risky steps. Runs on your Mac, a VPS or Docker with your own Claude or OpenAI logins or a local model. ([Website](https://kwant.si)) — `Rust` `TypeScript`
+      url: https://github.com/alexsergivan/kwant
     - title: Meeting Me
       description: Free native Swift macOS meeting assistant with local MLX GPU and Apple Speech transcription, live bilingual captions, context-aware Q&A, Keychain-secured credentials, and window sharing protection. — `Swift`
       url: https://github.com/Zonghang-FU/Meeting-Me
+    - title: Miolo
+      description: Runs your personal AI bots in spaces, each with a Board you can see and click. Bots ask before they act and can use your Claude or ChatGPT plan. ([Website](https://mioloai.com)) — `TypeScript`
+      url: https://github.com/migsilva89/miolo
     - title: MLXL3
       description: Run EXL3-quantized LLMs locally on Apple Silicon, with an agent that works in your folders, image generation and an OpenAI-compatible server. ([Website](https://mlxl3.0xzknw.tech/)) — `Rust` `Swift`
       url: https://github.com/0xZKnw/mlxl3
@@ -50,13 +62,22 @@
     - title: OneBrain Rooms
       description: Local-first macOS workspace where Claude Code, Codex, and Gemini collaborate in one room, review each other's diffs, and share git-tracked Markdown memory on existing CLI subscriptions. ([Website](https://tzheng.dev/projects/onebrain/)) — `Rust` `TypeScript`
       url: https://github.com/0xTaoZ/onebrain-rooms
+    - title: PodLocal
+      description: Local-first AI podcast reader and studio for Apple Silicon macOS with 75x MLX speaker-diarized transcription, bilingual notes, mindmaps, timestamp-cited Ask AI, and Obsidian/Notion/Anki export. ([Website](https://podlocal.madvincent.app/)) — `Python` `Swift`
+      url: https://github.com/JinghaoZhao/podlocal
     - title: Resonant
       description: Free, MIT open-source local voice dictation and bot-free meeting transcription for macOS with an 11-tool MCP server. ([Website](https://www.onresonant.com)) — `Swift` `Rust` `TypeScript`
       url: https://github.com/tohmsc/resonant-community
+    - title: Tivano
+      description: Native macOS workspace that runs your coding-agent CLIs (Claude Code, Codex and more) as a lead plus sub-agent team. ([Website](https://tivano.app/)) — `Swift`
+      url: https://github.com/elijah7x/tivano
+    - title: TouchBar Layers
+      description: Shows Claude and Codex usage limits with reset times on the MacBook Pro Touch Bar, plus status, app dock and stock layers switched with Fn. ([Website](https://github.com/Genesius001/touchbar-layers)) — `Swift` `JavaScript`
+      url: https://github.com/Genesius001/touchbar-layers
     - title: Voxt
       description: "Voice input for macOS on local models: transcribe, translate and rewrite by voice in any app. ([Website](https://voxt.actnow.dev/)) — `Go` `Swift`"
       url: https://github.com/hehehai/voxt
-  - title: Audio (133)
+  - title: Audio (136)
     links:
     - title: akou
       description: Records calls and meetings, transcribes them on-device with speaker labels, and lets Claude Code or Codex question a call over MCP. ([Website](https://geiserx.github.io/akou/)) — `TypeScript` `Rust`
@@ -262,6 +283,9 @@
     - title: nastro
       description: Terminal call recorder for macOS that captures system audio and mic (no bot joins the call) and transcribes on-device with speaker diarization, via TUI or headless CLI. ([Website](https://github.com/scaccogatto/nastro)) — `Go` `Swift`
       url: https://github.com/scaccogatto/nastro
+    - title: Nightingale
+      description: Turns songs from your own music library into karaoke with stem separation, timed lyrics and pitch scoring. ([Website](https://nightingale.cafe)) — `Rust` `TypeScript`
+      url: https://github.com/rzru/nightingale
     - title: NoiseBuddy
       description: Control the listening mode on your AirPods Pro in the Touch Bar or Menu Bar. — `Swift`
       url: https://github.com/insidegui/NoiseBuddy
@@ -307,6 +331,9 @@
     - title: Plug
       description: Discover and listen to music from Hype Machine. ([Website](https://www.plugformac.com/)) — `Swift`
       url: https://github.com/wulkano/Plug
+    - title: PodLocal
+      description: Local-first AI podcast reader and studio for Apple Silicon macOS with 75x MLX speaker-diarized transcription, bilingual notes, mindmaps, timestamp-cited Ask AI, and Obsidian/Notion/Anki export. ([Website](https://podlocal.madvincent.app/)) — `Python` `Swift`
+      url: https://github.com/JinghaoZhao/podlocal
     - title: Pulp
       description: Audio Sample manager. — `Rust` `TypeScript`
       url: https://github.com/bazalp/pulp
@@ -427,6 +454,9 @@
     - title: Voicely
       description: Offline dictation into any app, call recording with speaker labels and audio/video file transcription, all on-device with a local speech model. ([Website](https://voicely.art)) — `Swift`
       url: https://github.com/StulkovLD/Voicely
+    - title: VoiceToText
+      description: Dictation app that pastes what you say into any app with Option+Space, transcribed on the Mac with Parakeet or Whisper, and records meetings with system audio and no bot. ([Website](https://voicetotext.cc)) — `Swift`
+      url: https://github.com/gug007/voice-to-text
     - title: Voltip
       description: Push-to-talk dictation that inserts text at the cursor, with on-device or cloud speech recognition, optional AI polish, a personal dictionary and an Android phone that can act as the microphone. ([Website](https://voltip.firlab.app/)) — `Rust` `TypeScript`
       url: https://github.com/sunerpy/voltip
@@ -686,7 +716,7 @@
     - title: Copay
       description: Bitpay Wallet (formerly Copay) is a secure Bitcoin and other crypto currencies wallet platform for both desktop and mobile devices. — `TypeScript`
       url: https://github.com/bitpay/wallet
-  - title: Database (23)
+  - title: Database (25)
     links:
     - title: Bdash
       description: Simple SQL Client for lightweight data analysis. — `JavaScript`
@@ -739,6 +769,9 @@
     - title: Robo 3T
       description: Robo 3T (formerly Robomongo) is the free lightweight GUI for MongoDB enthusiasts. — `C++`
       url: https://github.com/Studio3T/robomongo
+    - title: Rustable
+      description: Native database client for browsing data, running SQL queries, and reviewing edits before saving. ([Website](https://rustable.app)) — `Rust`
+      url: https://github.com/RustableApp/Rustable
     - title: Sequel Ace
       description: Sequel Ace is a fast, easy-to-use Mac database management application for working with MySQL & MariaDB databases. ([Website](https://sequel-ace.com/)) — `Objective-C`
       url: https://github.com/Sequel-Ace/Sequel-Ace
@@ -757,7 +790,10 @@
     - title: tablex
       description: Native database client written in Rust for PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, DuckDB, MongoDB, Redis and ClickHouse, with each database supported by a separate driver plugin. ([Website](https://tablex-org.github.io)) — `Rust`
       url: https://github.com/tablex-org/tablex
-  - title: Development (160)
+    - title: Tabularis
+      description: SQL client for MySQL/MariaDB, PostgreSQL and SQLite, with driver plugins for more databases, SQL notebooks and visual EXPLAIN. ([Website](https://tabularis.dev)) — `Rust` `TypeScript`
+      url: https://github.com/TabularisDB/tabularis
+  - title: Development (166)
     links:
     - title: AGASTHY
       description: "Maps your developer machine in one knowledge graph: repositories, runtimes, packages and AI coding agents, with token usage, impact analysis and safe disk cleanup. — `Rust` `TypeScript`"
@@ -780,6 +816,9 @@
     - title: AgentBar
       description: Menu bar and notch status for AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, Copilot CLI and others), with Allow and Deny for Claude Code, Codex and Copilot permission requests. ([Website](https://michalstrnadel.com/agentbar)) — `Swift` `JavaScript`
       url: https://github.com/michalstrnadel/AgentBar
+    - title: agy-switcher
+      description: Pure-local Swift CLI for switching Google Antigravity Desktop accounts without revoking refresh tokens or triggering macOS Keychain prompt spam, with zero network calls and transactional rollback. ([Website](https://github.com/ParsifalC/agy-switcher)) — `Swift`
+      url: https://github.com/ParsifalC/agy-switcher
     - title: AI Juggler
       description: Manage Claude Code and Codex sessions, accounts, usage limits, and resource usage in one local-first dashboard. ([Website](https://figurehead.ai/ai-juggler)) — `Rust` `TypeScript`
       url: https://github.com/figurehead-ai/AI-juggler
@@ -843,6 +882,9 @@
     - title: CodeBurn
       description: Menu bar app that shows what your AI coding tools cost, by project, model and task, across Claude Code, Codex, Cursor and 38 more. ([Website](https://codeburn.app)) — `TypeScript`
       url: https://github.com/getagentseal/codeburn
+    - title: CodePad
+      description: Drive Claude Code, Codex, OpenCode and Pi from an Xbox or PlayStation controller, with on-device speech-to-text. — `Swift`
+      url: https://github.com/Himanshu8881212/codepad
     - title: Codex Account Switcher
       description: Native macOS menu bar app for switching multiple Codex Desktop and CLI accounts and monitoring weekly usage. ([Website](https://liuzhao1225.github.io/codex-account-switcher/)) — `Swift`
       url: https://github.com/liuzhao1225/codex-account-switcher
@@ -933,6 +975,9 @@
     - title: Hmunmawi
       description: "A free, open-source command center for indie makers: what you won, what to watch, and what to do next, from the menu bar. ([Website](https://www.escapethematrix.app/#open-source)) — `Swift`"
       url: https://github.com/priyevsingh/hmunmawi
+    - title: Hunt
+      description: "`(macOS 13.0+)` - Shows which projects and terminal sessions own the dev servers running on your Mac. ([Website](https://github.com/Osama-Yusuf/hunt)) — `Rust` `JavaScript` `Swift` `Go`"
+      url: https://github.com/Osama-Yusuf/hunt
     - title: Hush
       description: Lets AI agents see and use any Mac app in the background, about 178 ms per action, without taking focus or moving your pointer. ([Website](https://github.com/OgnjenAdzic28/hush)) — `Rust`
       url: https://github.com/OgnjenAdzic28/hush
@@ -1185,6 +1230,9 @@
     - title: TernaryCode
       description: Native terminal workspace for many projects and the AI coding agents in them (Claude Code, Codex, OpenCode). Shows which agent is waiting for you, with a browser panel agents can drive, diff review and git worktrees. ([Website](https://ilhamnadhif.github.io/ternarycode/)) — `Rust`
       url: https://github.com/ilhamnadhif/ternarycode
+    - title: Tether
+      description: "The all-in-one device app for mobile developers: mirror and control iOS simulators, iPhones, iPads and Android devices in one window, with logs, network capture and a view inspector, and hand the same devices to coding agents through an MCP server and a CLI. ([Website](https://khoale.space/apps/tether/)) — `Swift` `Rust`"
+      url: https://github.com/ldakhoa/tether
     - title: ThinkWatch Lite
       description: Local gateway for Claude Code, Codex and other AI coding clients, with upstream switching, per-request cost records and redaction of API keys before requests leave. ([Website](https://thinkwat.ch/lite/)) — `Rust` `TypeScript`
       url: https://github.com/ThinkWatchProject/ThinkWatch-Lite
@@ -1194,6 +1242,9 @@
     - title: Tintpad
       description: Hotkey launcher that opens your terminal at the right repo with a coding agent (Claude Code, Codex) already running. ([Website](https://tintpad.com)) — `Swift`
       url: https://github.com/sorkila/tintpad
+    - title: Tivano
+      description: Native macOS workspace that runs your coding-agent CLIs (Claude Code, Codex and more) as a lead plus sub-agent team. ([Website](https://tivano.app/)) — `Swift`
+      url: https://github.com/elijah7x/tivano
     - title: TokenTracker
       description: Local-first menu bar app and CLI that tracks AI token usage and estimated cost across Claude Code, Codex, Cursor, Gemini, Copilot and more without reading prompts. ([Website](https://www.tokentracker.cc)) — `Swift` `TypeScript`
       url: https://github.com/xiufengsun/TokenTracker
@@ -1212,6 +1263,9 @@
     - title: Usagebar
       description: Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai and DeepSeek usage limits, plus when they reset. ([Website](https://bullfighterstudio.com/usagebar)) — `Swift`
       url: https://github.com/betoxf/Usagebar
+    - title: UsageBeacon
+      description: Native macOS menu bar app with widgets and a floating overlay for Claude, Codex and Cursor usage limits and budgets. ([Website](https://david-cohen974.github.io/usage-beacon/)) — `Swift`
+      url: https://github.com/David-Cohen974/usage-beacon
     - title: UTM
       description: Virtual machines for iOS and macOS. ([Website](https://getutm.app)) ([App Store](https://apps.apple.com/us/app/utm-virtual-machines/id1538878817)) — `Swift` `Objective-C`
       url: https://github.com/utmapp/UTM
@@ -1425,7 +1479,7 @@
       - title: stts
         description: macOS app for monitoring the status of cloud services. — `Swift`
         url: https://github.com/inket/stts
-    - title: iOS / macOS (34)
+    - title: iOS / macOS (36)
       links:
       - title: AppBox
         description: Tool for iOS developers to build and deploy Development, Ad-Hoc and In-house (Enterprise) applications directly to the devices from your Dropbox account. ([Website](https://getappbox.com)) — `Swift`
@@ -1487,6 +1541,9 @@
       - title: Localization Editor
         description: Simple macOS editor app to help you manage iOS app localizations by allowing you to edit all the translations side by side. — `Swift`
         url: https://github.com/igorkulman/iOSLocalizationEditor
+      - title: LocationPilot
+        description: Simulate your iPhone's GPS location and routes from your Mac using Xcode's devicectl. — `Swift`
+        url: https://github.com/mark-yuken/LocationPilot
       - title: LocationSimulator
         description: Application to spoof your iOS or iPhoneSimulator location. ([Website](https://schlaubischlump.github.io/LocationSimulator/)) — `Swift`
         url: https://github.com/Schlaubischlump/LocationSimulator
@@ -1517,6 +1574,9 @@
       - title: Stringz
         description: A lightweight and powerful editor for localizing iOS, macOS, tvOS, and watchOS applications. — `Swift`
         url: https://github.com/mohakapt/Stringz
+      - title: Tether
+        description: "The all-in-one device app for mobile developers: mirror and control iOS simulators, iPhones, iPads and Android devices in one window, with logs, network capture and a view inspector, and hand the same devices to coding agents through an MCP server and a CLI. ([Website](https://khoale.space/apps/tether/)) — `Swift` `Rust`"
+        url: https://github.com/ldakhoa/tether
       - title: UTM
         description: Virtual machines for iOS and macOS. ([Website](https://getutm.app)) ([App Store](https://apps.apple.com/us/app/utm-virtual-machines/id1538878817)) — `Swift` `Objective-C`
         url: https://github.com/utmapp/UTM
@@ -1679,7 +1739,7 @@
       - title: JsonStudio
         description: Local-first JSON workspace for formatting, editing, diffing, converting, validating, and extracting JSON from logs. ([Website](https://jsonstudio.js.org/)) — `Rust` `TypeScript` `Svelte`
         url: https://github.com/sundegan/JsonStudio
-    - title: Markdown (40)
+    - title: Markdown (42)
       links:
       - title: Backtickle
         description: Markdown reader and editor with side-by-side preview, six flavors, math, Mermaid diagrams, citations and PDF/Word export. ([Website](https://masud90.github.io/backtickle/)) — `TypeScript` `Rust`
@@ -1714,6 +1774,9 @@
       - title: Koodo Reader
         description: A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web. ([Website](https://koodoreader.com)) — `JavaScript` `TypeScript`
         url: https://github.com/koodo-reader/koodo-reader
+      - title: LeanMark
+        description: Read-only Markdown viewer that renders math and Mermaid diagrams offline and reloads when the file changes; the macOS build is a preview. ([Website](https://abooodbah.github.io/leanmark/)) — `C++` `JavaScript`
+        url: https://github.com/abooodbah/leanmark
       - title: linked
         description: 🧾 Your daily journal app, diary or anything else to unclutter your mind. Let linked help you get focused by writing down what is in your mind on a daily basis. ([Website](https://uselinked.com)) — `JavaScript` `Vue` `CSS`
         url: https://github.com/lostdesign/linked
@@ -1795,6 +1858,9 @@
       - title: Splat
         description: Markdown editor with a live, editable preview that turns edits in the preview into minimal changes to the source. ([Website](https://github.com/sventmueller/splat)) — `Rust`
         url: https://github.com/sventmueller/splat
+      - title: Textida
+        description: "Text editor for large files, with paged loading, text and hex views, and Markdown editing with a live preview. ([Website](https://textida.nks-hub.cz/en/)) — `C#`"
+        url: https://github.com/nks-hub/textida
       - title: Textus
         description: "The next-generation Markdown editor and knowledge tool, made for writing with AI: math, tables, Mermaid diagrams, plugins, and an AI whose every edit is a suggestion, with cloud or local models. ([Website](https://textus.md)) — `TypeScript` `Rust`"
         url: https://github.com/CatVinci-Studio/Textus
@@ -1809,7 +1875,7 @@
       - title: Oleafly
         description: Desktop editor for writing research papers, theses, reports and resumes in LaTeX, Typst and Markdown, with a built-in LaTeX engine and live PDF preview. ([Website](https://oleafly.com)) — `Rust` `TypeScript`
         url: https://github.com/Oleafly/Oleafly
-    - title: Text (17)
+    - title: Text (19)
       links:
       - title: CotEditor
         description: Lightweight Plain Text Editor for macOS. ([Website](https://coteditor.com)) — `Swift` `Html`
@@ -1823,6 +1889,9 @@
       - title: LiteEdit
         description: Fast, native macOS code editor under 1 MB built with Swift and AppKit, no Electron. ([Website](https://arietan.github.io/lite-edit/)) — `Swift`
         url: https://github.com/arietan/lite-edit
+      - title: MacPad
+        description: Native tabbed text editor with draft recovery, a split editor and Markdown preview. ([Website](https://nks-hub.cz/en/reference/repo-nks-macpad)) — `Swift`
+        url: https://github.com/nks-hub/nks-macpad
       - title: MacVim
         description: Text editor for macOS. ([Website](https://macvim.org)) — `Vim Script` `C`
         url: https://github.com/macvim-dev/macvim
@@ -1853,6 +1922,9 @@
       - title: SubEthaEdit
         description: General purpose plain text editor for macOS. Widely known for its live collaboration feature. — `Objective-C`
         url: https://github.com/subethaedit/SubEthaEdit
+      - title: Textida
+        description: "Text editor for large files, with paged loading, text and hex views, and Markdown editing with a live preview. ([Website](https://textida.nks-hub.cz/en/)) — `C#`"
+        url: https://github.com/nks-hub/textida
       - title: TextMate
         description: TextMate is a graphical text editor for macOS. — `Objective-C`
         url: https://github.com/textmate/textmate
@@ -1908,7 +1980,7 @@
     - title: PaperPull
       description: Downloads years of statements and receipts from banks, cards, stores and utilities as PDFs, signing in through a real browser and never paying or changing anything. ([Website](https://paperpull.net)) — `Python`
       url: https://github.com/rheeloaded/paperpull
-  - title: Finder (36)
+  - title: Finder (35)
     links:
     - title: Blankly
       description: Creates a new file or folder in the open Finder folder from a hotkey or the right-click menu, including your own templates. — `Swift`
@@ -1925,9 +1997,6 @@
     - title: CopyQ
       description: Clipboard manager with advanced features — `C++`
       url: https://github.com/hluk/CopyQ
-    - title: Dazzi
-      description: "⚠️ **[Source-available, not OSI]** - AI file manager that searches inside documents, chats and mail and answers with cited sources. ([Website](https://dazziapp.com)) — `TypeScript` `Rust`"
-      url: https://github.com/NomaDamas/AutoRAG-app
     - title: dupeGuru
       description: dupeGuru is a tool to find duplicate files on your computer. It can scan using file names and file contents. ([Website](https://dupeguru.voltaicideas.net/)) — `Objective-C`
       url: https://github.com/arsenetar/dupeguru/
@@ -2485,7 +2554,7 @@
     - title: Prism
       description: Health app that reads Apple Health and computes daily sleep, recovery, strain, stress, and energy scores on device. ([Website](https://www.somalabs.me/karla-health)) — `Swift`
       url: https://github.com/soma-intelligence/prism
-  - title: Menubar (411)
+  - title: Menubar (420)
     links:
     - title: Abendrot
       description: Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
@@ -2643,6 +2712,9 @@
     - title: Bye-AppQuit
       description: A minimal native macOS app to quickly view and Bulk kill running processes. ([Website](https://github.com/designsbymuzeer/Bye-Mac-App)) — `Swift`
       url: https://github.com/designsbymuzeer/Bye-Mac-App
+    - title: Cabinet
+      description: "`(macOS 27.0+)` - Give your menu bar a little cabinet. The icons you need to keep an eye on stay right on top. Tuck the rest away. One drawer for work, one for music, one for games. When the day changes pace, pull open another drawer. A new set of icons comes into view. Your menu bar, simple and quiet again. Apple silicon only. ([Website](https://q1ngsong.github.io/Cabinet/)) — `Swift`"
+      url: https://github.com/Q1ngSong/Cabinet
     - title: CablePeek
       description: Shows the USB-C link speed or charging wattage at the screen edge next to the port when you plug something in, with an eject button. ([Website](https://cablepeek.pages.dev)) — `Swift`
       url: https://github.com/diegobruegger-prog/cablepeek
@@ -2706,6 +2778,9 @@
     - title: ClipFlow
       description: Clipboard history manager for macOS with terminal-style navigation, image previews, and cursor-following popup. ([Website](https://github.com/praneeth552/clipflow)) — `Swift`
       url: https://github.com/praneeth552/clipflow
+    - title: Clipsa
+      description: Private clipboard manager with encrypted, searchable history, a keyboard quick picker, pins and snippets. ([Website](https://clipsa.dev)) — `Rust` `TypeScript`
+      url: https://github.com/mordamax/clipsa
     - title: Clipward
       description: Private clipboard manager with AES-256 encrypted history, auto-clearing clipboard and support for every data type. Works on macOS 10.13+. ([Website](https://github.com/ypankovych/clipward)) — `Swift`
       url: https://github.com/ypankovych/clipward
@@ -2901,6 +2976,9 @@
     - title: Grux
       description: AI agent that runs terminal sessions it can undo and reaches your mail, calendar, meetings, and files, using your own API key or a local model. ([Website](https://gruxai.com)) — `Swift`
       url: https://github.com/dotcomjack/grux
+    - title: Gzyms
+      description: Status bar for developers that shows notifications one banner at a time, with keys to open, dismiss or snooze. ([Website](https://gzyms.dev)) — `Swift`
+      url: https://github.com/zalewskigrzegorz/gzyms
     - title: Hammerdeck
       description: Keyboard window manager for large and multiple displays, with grid placement, moves and swaps between displays, one-key undo, and rules that rearrange windows when a display connects. ([Website](https://hammerdeck.peach-studio.com)) — `Swift` `Lua`
       url: https://github.com/kouxing2000/hammerdeck
@@ -2961,6 +3039,9 @@
     - title: iRemote
       description: Turns the first-generation Apple TV Siri Remote into a push-to-talk dictation microphone and trackpad, with on-device transcription by whisper.cpp. — `Swift` `Objective-C` `C`
       url: https://github.com/jono-shaw/iRemote
+    - title: Iris
+      description: Offline local-AI grammar checker and tone rewriter running on Apple Silicon via MLX. Select text in any Mac app and press a hotkey with zero cloud calls. ([Website](https://iris.imabhishek.fyi/)) — `Swift` `Rust`
+      url: https://github.com/imaxisXD/iris
     - title: Itsycal
       description: A tiny calendar for that lives in the Mac menu bar. ([Website](https://www.mowglii.com/itsycal/)) — `Objective-C`
       url: https://github.com/sfsam/Itsycal
@@ -3276,6 +3357,9 @@
     - title: ParrotFlow
       description: Scriptable local dictation that uses the text on your screen to fix names, and your rules to format numbers, dates, and links. ([Website](https://parrotflow.io/)) — `Swift` `Python`
       url: https://github.com/znat/parrotflow
+    - title: Paste It!
+      description: Local-first clipboard manager with visual cards, screenshot OCR search, custom folders, Paste Stack, and a read-only local MCP server. ([Website](https://paste-it.app)) — `Swift`
+      url: https://github.com/yipeng-git/paste-it
     - title: Perch
       description: "Keyboard-first MacBook notch app for Claude Code, Codex, OpenCode and pi sessions: see what each did, answer from the notch, and jump back to the exact window or terminal pane. ([Website](https://perchapp.dev)) — `Swift` `JavaScript`"
       url: https://github.com/asafofer/perch
@@ -3465,6 +3549,9 @@
     - title: Sony Hub
       description: Menu bar and desktop controller for Sony wireless headphones and earbuds with ANC, hardware EQ, listening modes, and multipoint switching. ([Website](https://gst537.github.io/SonyHub/)) — `Swift` `C++`
       url: https://github.com/gst537/SonyHub
+    - title: Spare
+      description: Shows CPU and memory use by the apps, projects, and AI agents you recognize, and helps you decide what's safe to close. ([Website](https://spareformac.com)) — `Swift`
+      url: https://github.com/coreyhaines31/spare
     - title: SpotAsk
       description: "One hotkey to ask any AI from the Mac menu bar: in-app answers with your own API key, or smart routing to web AI, CLI agents and desktop apps. ([Website](https://shiquda.github.io/SpotAsk/)) — `Swift`"
       url: https://github.com/shiquda/SpotAsk
@@ -3540,6 +3627,9 @@
     - title: ThinkWatch Lite
       description: Local gateway for Claude Code, Codex and other AI coding clients, with upstream switching, per-request cost records and redaction of API keys before requests leave. ([Website](https://thinkwat.ch/lite/)) — `Rust` `TypeScript`
       url: https://github.com/ThinkWatchProject/ThinkWatch-Lite
+    - title: Thrum
+      description: "`(macOS 14.2+)` - Haptic feedback for the MacBook trackpad: a tick as you scroll, a detent as you pinch, a thump when a desktop swipe lands and a knock at the screen edge. ([Website](https://nazaroff.studio/thrum)) — `Swift`"
+      url: https://github.com/aonetimeusername/thrum
     - title: TICS
       description: Menu bar app that plays mechanical keyboard sounds as you type, and mouse sounds as you click, drag and scroll. ([Website](https://www.yestoall.com/tics/en)) — `Swift`
       url: https://github.com/yestoall/tics
@@ -3564,6 +3654,9 @@
     - title: Tomoru
       description: Live bilingual subtitles for streams, anime, games, and meetings, plus instant screen text translation — works offline on your Mac or in the cloud, with glossaries that keep character names right. ([Website](https://tomoru.acane.dev)) — `Go` `Swift`
       url: https://github.com/ACAne0320/Tomoru
+    - title: Top Frame
+      description: Menu bar app that hides menu bar icons, monitors CPU, GPU, RAM, battery and network, and keeps your Mac awake. ([Website](https://ollama123.github.io/top-frame/)) — `Rust` `JavaScript`
+      url: https://github.com/OLLAMA123/top-frame
     - title: TopOff
       description: Menu bar app for Homebrew — a full beer mug when packages are fresh, half a mug when it's time to refill. ([Website](https://github.com/ihazgithub/TopOff)) — `Swift`
       url: https://github.com/ihazgithub/TopOff
@@ -3597,6 +3690,9 @@
     - title: Usagebar
       description: Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai and DeepSeek usage limits, plus when they reset. ([Website](https://bullfighterstudio.com/usagebar)) — `Swift`
       url: https://github.com/betoxf/Usagebar
+    - title: UsageBeacon
+      description: Native macOS menu bar app with widgets and a floating overlay for Claude, Codex and Cursor usage limits and budgets. ([Website](https://david-cohen974.github.io/usage-beacon/)) — `Swift`
+      url: https://github.com/David-Cohen974/usage-beacon
     - title: UTM
       description: Virtual machines for iOS and macOS. ([Website](https://getutm.app)) ([App Store](https://apps.apple.com/us/app/utm-virtual-machines/id1538878817)) — `Swift` `Objective-C`
       url: https://github.com/utmapp/UTM
@@ -3720,7 +3816,7 @@
     - title: Çentik
       description: Turns the MacBook notch into a live island for music, system stats, an AI chat with your own Claude, Gemini or Ollama, clipboard history, a file shelf and meeting alerts. ([Website](https://github.com/YusufEmreYazici/Centik)) — `Swift`
       url: https://github.com/YusufEmreYazici/Centik
-  - title: Music (39)
+  - title: Music (40)
     links:
     - title: AMR
       description: Bit-perfect Apple Music server with automatic DAC sample-rate switching, 64-bit DSD256/PCM DSP, room Auto-PEQ, and phone/tablet remote control. ([Website](https://amraudio.app)) — `Swift`
@@ -3773,6 +3869,9 @@
     - title: Needle
       description: "Shows what's playing in the empty corner beside the Dock: the cover, with the title in its own colour. ([Website](https://yorben.me/needle/)) — `Swift`"
       url: https://github.com/Yvsleyen00941/Needle
+    - title: Nightingale
+      description: Turns songs from your own music library into karaoke with stem separation, timed lyrics and pitch scoring. ([Website](https://nightingale.cafe)) — `Rust` `TypeScript`
+      url: https://github.com/rzru/nightingale
     - title: Nimbus
       description: Native SoundCloud client with gapless playback, a drag-and-drop queue, Chromecast and AirPlay, and a full-screen vinyl player. — `Swift`
       url: https://github.com/Dearonski/Nimbus
@@ -3850,7 +3949,7 @@
     - title: Vienna
       description: Vienna is a RSS/Atom newsreader for macOS. — `Objective-C`
       url: https://github.com/ViennaRSS/vienna-rss
-  - title: Notes (48)
+  - title: Notes (49)
     links:
     - title: AFFiNE
       description: Open source knowledge base combining docs, a whiteboard and databases. ([Website](https://affine.pro)) — `TypeScript`
@@ -3957,6 +4056,9 @@
     - title: Platypus Notes
       description: Local-first notes app that records meetings without a bot, transcribes them on-device with Whisper, and lets you chat with your notes using your own AI provider or Ollama. ([Website](https://platypusnotes.com)) — `Rust` `TypeScript`
       url: https://github.com/pixelsmasher13/platypus
+    - title: PodLocal
+      description: Local-first AI podcast reader and studio for Apple Silicon macOS with 75x MLX speaker-diarized transcription, bilingual notes, mindmaps, timestamp-cited Ask AI, and Obsidian/Notion/Anki export. ([Website](https://podlocal.madvincent.app/)) — `Python` `Swift`
+      url: https://github.com/JinghaoZhao/podlocal
     - title: QOwnNotes
       description: Plain-text file notepad and todo-list manager with markdown support and ownCloud / Nextcloud integration. ([Website](https://www.qownnotes.org/)) — `C++`
       url: https://github.com/pbek/QOwnNotes
@@ -4064,7 +4166,7 @@
     - title: Titer
       description: Scientific data analysis, simplified. A free, open-source and private alternative to GraphPad Prism for macOS. ([Website](https://titer.smitpatel.net)) — `TypeScript` `Rust`
       url: https://github.com/smitpatel316/Titer
-  - title: Player (22)
+  - title: Player (23)
     links:
     - title: BitSpring
       description: "Bit-perfect music player: native DSD, each track at its own sample rate up to 768 kHz, exclusive (hog) mode, gapless playback, and an optional parametric EQ with AutoEQ headphone profiles, crossfeed and upsampling. ([Website](https://bitspring.app)) — `Rust` `TypeScript`"
@@ -4105,6 +4207,9 @@
     - title: Muralume
       description: "`(macOS 14.0+)` - Lightweight native video player and dynamic desktop app with a refined interface, playlists, and synchronized or independent playback across displays. ([Website](https://hclgame.com/muralume)) ([App Store](https://apps.apple.com/app/id6799577992)) — `Swift`"
       url: https://github.com/MisakiHCL/Muralume
+    - title: Nightingale
+      description: Turns songs from your own music library into karaoke with stem separation, timed lyrics and pitch scoring. ([Website](https://nightingale.cafe)) — `Rust` `TypeScript`
+      url: https://github.com/rzru/nightingale
     - title: Nimbus
       description: Native SoundCloud client with gapless playback, a drag-and-drop queue, Chromecast and AirPlay, and a full-screen vinyl player. — `Swift`
       url: https://github.com/Dearonski/Nimbus
@@ -4132,7 +4237,7 @@
     - title: Vibe
       description: Fast, minimal music file player with a seekable waveform, a turntable-style pitch fader, DJ FX, and bit-perfect output. ([Website](https://vibeplayer.app)) — `Objective-C`
       url: https://github.com/cmicali/vibe
-  - title: Podcast (5)
+  - title: Podcast (7)
     links:
     - title: Cumulonimbus
       description: Simple, beautiful podcast app. — `JavaScript`
@@ -4143,13 +4248,19 @@
     - title: gPodder
       description: gPodder is a simple, open source podcast client. ([Website](https://gpodder.github.io/)) — `Python`
       url: https://github.com/gpodder/gpodder
+    - title: Listenjar
+      description: A podcast app that plays YouTube too. Every podcast and any YouTube video play free, with chapters, transcripts, and a sleep timer. ([Website](https://listenjar.com/)) — `Dart`
+      url: https://github.com/listenjar/app
     - title: mkchromecast
       description: Cast macOS and Linux Audio/Video to your Google Cast and Sonos Devices. — `Python`
       url: https://github.com/muammar/mkchromecast
     - title: Podlive for macOS
       description: macOS client to listen to live streaming podcasts (only). It currently supports all livestreams broadcasting via Ultraschall with [Studio Link On Air](https://studio-link.de). — `Objective-C`
       url: https://github.com/Podlive/podlive-macos
-  - title: Productivity (353)
+    - title: PodLocal
+      description: Local-first AI podcast reader and studio for Apple Silicon macOS with 75x MLX speaker-diarized transcription, bilingual notes, mindmaps, timestamp-cited Ask AI, and Obsidian/Notion/Anki export. ([Website](https://podlocal.madvincent.app/)) — `Python` `Swift`
+      url: https://github.com/JinghaoZhao/podlocal
+  - title: Productivity (360)
     links:
     - title: Abendrot
       description: Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
@@ -4277,6 +4388,9 @@
     - title: Clipnest
       description: Open-source clipboard history for macOS and Windows with keyboard-first search, pinned panels and on-device text recognition for screenshots. ([Website](https://clipnest.echovic.com/en/)) — `Go` `TypeScript`
       url: https://github.com/echoVic/clipnest
+    - title: Clipsa
+      description: Private clipboard manager with encrypted, searchable history, a keyboard quick picker, pins and snippets. ([Website](https://clipsa.dev)) — `Rust` `TypeScript`
+      url: https://github.com/mordamax/clipsa
     - title: Clipward
       description: Private clipboard manager with AES-256 encrypted history, auto-clearing clipboard and support for every data type. Works on macOS 10.13+. ([Website](https://github.com/ypankovych/clipward)) — `Swift`
       url: https://github.com/ypankovych/clipward
@@ -4349,9 +4463,6 @@
     - title: Dayside
       description: Menu bar world clock that paints each city's row in its real sky color and finds meeting times across time zones. — `Swift` `Rust`
       url: https://github.com/ninondev/Dayside
-    - title: Dazzi
-      description: "⚠️ **[Source-available, not OSI]** - AI file manager that searches inside documents, chats and mail and answers with cited sources. ([Website](https://dazziapp.com)) — `TypeScript` `Rust`"
-      url: https://github.com/NomaDamas/AutoRAG-app
     - title: Devot
       description: Local-first Markdown notes for Mac and iPhone with live preview, end-to-end encrypted sync, plugins, themes, and a built-in MCP bridge for AI tools. ([Website](https://devot.online)) — `TypeScript` `Rust` `Swift`
       url: https://github.com/devot-notes/devot
@@ -4490,6 +4601,9 @@
     - title: Grux
       description: AI agent that runs terminal sessions it can undo and reaches your mail, calendar, meetings, and files, using your own API key or a local model. ([Website](https://gruxai.com)) — `Swift`
       url: https://github.com/dotcomjack/grux
+    - title: Gzyms
+      description: Status bar for developers that shows notifications one banner at a time, with keys to open, dismiss or snooze. ([Website](https://gzyms.dev)) — `Swift`
+      url: https://github.com/zalewskigrzegorz/gzyms
     - title: Hammerspoon
       description: Staggeringly powerful macOS desktop automation with Lua. ([Website](http://www.hammerspoon.org)) — `Lua` `Objective-C`
       url: https://github.com/Hammerspoon/hammerspoon
@@ -4517,9 +4631,15 @@
     - title: InvokeAI
       description: Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven. ([Website](https://invoke.ai)) — `TypeScript` `Python`
       url: https://github.com/invoke-ai/InvokeAI
+    - title: Iris
+      description: Offline local-AI grammar checker and tone rewriter running on Apple Silicon via MLX. Select text in any Mac app and press a hotkey with zero cloud calls. ([Website](https://iris.imabhishek.fyi/)) — `Swift` `Rust`
+      url: https://github.com/imaxisXD/iris
     - title: Itsycal
       description: A tiny calendar for that lives in the Mac menu bar. ([Website](https://www.mowglii.com/itsycal/)) — `Objective-C`
       url: https://github.com/sfsam/Itsycal
+    - title: JadeAI
+      description: Local-first AI resume builder and mock interviewer with 50+ drag-and-drop templates, PDF/image resume parsing, JD ATS match analysis, and watermark-free PDF/Word export. ([Website](https://jadeai.cturing.cn/)) — `TypeScript`
+      url: https://github.com/LingyiChen-AI/JadeAI
     - title: jevme
       description: Voice control for any Mac app that acts while you're still talking and learns from its own AI decisions. ([Website](https://github.com/danielyedaniel/jevme)) — `Python`
       url: https://github.com/danielyedaniel/jevme
@@ -4571,6 +4691,9 @@
     - title: Kurenai
       description: Clipboard history with search, saved snippet lists and a paste queue that pastes copied items one by one with Cmd+V. Skips passwords and keeps history encrypted. ([Website](https://lorder19.github.io/kurenai/)) — `Swift`
       url: https://github.com/Lorder19/kurenai
+    - title: kwant
+      description: Open-source, self-hosted team of AI bots that hand work to each other, run routines and ask before risky steps. Runs on your Mac, a VPS or Docker with your own Claude or OpenAI logins or a local model. ([Website](https://kwant.si)) — `Rust` `TypeScript`
+      url: https://github.com/alexsergivan/kwant
     - title: Ladder
       description: Workspace for AI coding agents that runs Claude Code, Codex and ACP agents across many repos in one window, with approval cards, a git worktree per session and plan usage limits. ([Website](https://itsladder.dev)) — `TypeScript`
       url: https://github.com/nicolocardozo/ladder
@@ -4667,6 +4790,9 @@
     - title: Minute
       description: Records meetings without a bot, transcribes them on-device with Whisper, labels speakers, and writes summaries and action items with a local LLM. ([Website](https://minutenotes.app)) — `Rust` `TypeScript`
       url: https://github.com/mraza007/minute
+    - title: Miolo
+      description: Runs your personal AI bots in spaces, each with a Board you can see and click. Bots ask before they act and can use your Claude or ChatGPT plan. ([Website](https://mioloai.com)) — `TypeScript`
+      url: https://github.com/migsilva89/miolo
     - title: mm2t
       description: Meeting recorder with local storage and on-device speaker recognition, using your chosen services for transcripts and summaries. ([Website](https://mm2t.yuzen.dev/en/)) — `Swift`
       url: https://github.com/yuzen9622/mm2t
@@ -4808,6 +4934,9 @@
     - title: ParrotFlow
       description: Scriptable local dictation that uses the text on your screen to fix names, and your rules to format numbers, dates, and links. ([Website](https://parrotflow.io/)) — `Swift` `Python`
       url: https://github.com/znat/parrotflow
+    - title: Paste It!
+      description: Local-first clipboard manager with visual cards, screenshot OCR search, custom folders, Paste Stack, and a read-only local MCP server. ([Website](https://paste-it.app)) — `Swift`
+      url: https://github.com/yipeng-git/paste-it
     - title: PasteFerry
       description: Clipboard sync, searchable history and file transfer between Mac, Windows, Linux and Android, peer-to-peer and end-to-end encrypted. ([Website](https://pasteferry.cc/en/)) — `Dart` `Go`
       url: https://github.com/baiyuze/pasteferry
@@ -5126,6 +5255,9 @@
     - title: Voicely
       description: Offline dictation into any app, call recording with speaker labels and audio/video file transcription, all on-device with a local speech model. ([Website](https://voicely.art)) — `Swift`
       url: https://github.com/StulkovLD/Voicely
+    - title: VoiceToText
+      description: Dictation app that pastes what you say into any app with Option+Space, transcribed on the Mac with Parakeet or Whisper, and records meetings with system audio and no bot. ([Website](https://voicetotext.cc)) — `Swift`
+      url: https://github.com/gug007/voice-to-text
     - title: Volant
       description: Private, open-source launcher for apps, files, calculations, notes, clipboard history and coding agents, with sandboxed WebAssembly extensions. ([Website](https://usevolant.com)) — `Swift`
       url: https://github.com/mysticcoders/volant
@@ -5236,7 +5368,7 @@
     - title: Predator
       description: A predator-inspired clock screensaver for macOS — `Swift`
       url: https://github.com/vpeschenkov/Predator
-  - title: Security (40)
+  - title: Security (41)
     links:
     - title: AppLocker
       description: Kernel-level application locking tool built with Apple Endpoint Security and Liquid Glass UI. ([Website](https://github.com/TranPhuong319/AppLocker)) — `Swift`
@@ -5250,6 +5382,9 @@
     - title: ClearanceKit
       description: File-access control for macOS that protects sensitive user data from supply-chain attacks using Endpoint Security. ([Website](https://craigjbass.github.io/clearancekit/)) — `Swift`
       url: https://github.com/craigjbass/clearancekit
+    - title: Clipsa
+      description: Private clipboard manager with encrypted, searchable history, a keyboard quick picker, pins and snippets. ([Website](https://clipsa.dev)) — `Rust` `TypeScript`
+      url: https://github.com/mordamax/clipsa
     - title: Clipward
       description: Private clipboard manager with AES-256 encrypted history, auto-clearing clipboard and support for every data type. Works on macOS 10.13+. ([Website](https://github.com/ypankovych/clipward)) — `Swift`
       url: https://github.com/ypankovych/clipward
@@ -5477,7 +5612,7 @@
     - title: OpenCaptions
       description: Animated, word-by-word captions for your videos, transcribed on the Mac with Whisper or Parakeet, with nothing uploaded. ([Website](https://opencaptions.app)) — `Swift` `Rust`
       url: https://github.com/leogaudin/opencaptions
-  - title: System (102)
+  - title: System (106)
     links:
     - title: Abendrot
       description: Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
@@ -5728,6 +5863,9 @@
     - title: PurrCore
       description: Lightweight native macOS menu bar CPU, RAM, and per-core monitor with an animated running cat and zero idle wakeups. ([Website](https://github.com/alexandryasukaitisss-cmd/purrcore)) — `Swift`
       url: https://github.com/alexandryasukaitisss-cmd/purrcore
+    - title: QuickQuit
+      description: Asks all open Dock apps to quit with Control+Shift+Q, keeping the apps you choose open and never force quitting. ([Website](https://www.quickquit.site/)) — `Swift`
+      url: https://github.com/choudharyjayesh668/QuickQuit
     - title: Rake
       description: Disk map that explains each block before you clean it. Recognizes what AI agents leave behind (VMs, caches, local models). You review the exact list before anything moves. ([Website](https://jonasjoe233.github.io/rake-mac/)) — `Swift`
       url: https://github.com/JonasJoe233/rake-mac
@@ -5746,6 +5884,9 @@
     - title: SpaceMap
       description: Disk usage analyzer that draws your disk as a nested treemap you can zoom into, filling in live while the scan runs. — `Swift`
       url: https://github.com/renkagod/spacemap
+    - title: Spare
+      description: Shows CPU and memory use by the apps, projects, and AI agents you recognize, and helps you decide what's safe to close. ([Website](https://spareformac.com)) — `Swift`
+      url: https://github.com/coreyhaines31/spare
     - title: Spotter
       description: 🔭 Productivity tool to launch everything. — `Dart` `C++`
       url: https://github.com/spotter-application/spotter
@@ -5761,12 +5902,18 @@
     - title: TactileBar
       description: Precision menu bar telemetry instrument and 26-switch industrial command deck for macOS with 1-click Bluetooth RF, multi-volume disk management, and live Mach kernel CPU/RAM gauges. ([Website](https://github.com/tr0drigues/TactileBar)) — `Swift`
       url: https://github.com/tr0drigues/TactileBar
+    - title: TidyByte
+      description: Clean system and developer junk, find duplicates, uninstall apps with their leftovers and monitor the system, with every deletion going to the Trash. ([Website](https://tidybyte.site/mac)) — `Swift`
+      url: https://github.com/YORDINDIA/tidybyte
     - title: TidyLeft
       description: Uninstall apps with all their files, find leftovers of deleted apps, clear developer caches, see disk usage and reset broken settings, moving everything to the Trash. ([Website](https://github.com/seanay-sys/tidyleft)) — `Swift`
       url: https://github.com/seanay-sys/tidyleft
     - title: Tidymint
       description: Free Mac cleaner that shows what it found before you press Clean, moves everything to the Trash with Undo, and cleans caches, duplicates, app leftovers and per-app data. ([Website](https://tidymint.app)) — `Swift`
       url: https://github.com/HaiTrung-Workspace/tidymint
+    - title: Top Frame
+      description: Menu bar app that hides menu bar icons, monitors CPU, GPU, RAM, battery and network, and keeps your Mac awake. ([Website](https://ollama123.github.io/top-frame/)) — `Rust` `JavaScript`
+      url: https://github.com/OLLAMA123/top-frame
     - title: Turbo Boost Switcher
       description: Turbo Boost Switcher is a little application for Mac computers that allows to enable and/or disable the Turbo Boost feature. — `Objective-C`
       url: https://github.com/rugarciap/Turbo-Boost-Switcher
@@ -5785,7 +5932,7 @@
     - title: Yokoi
       description: Native cleaner for developers that reclaims disk space from node_modules, build artifacts, package caches, Docker images and old simulators, moving everything to the Trash with Put Back. ([Website](https://indieocean.github.io/yokoi/)) — `Swift`
       url: https://github.com/indieocean/yokoi
-  - title: Terminal (65)
+  - title: Terminal (66)
     links:
     - title: agent-manager
       description: Terminal UI that runs Claude Code, Codex and other coding-agent CLIs side by side in persistent tmux sessions, with live status and diff review. ([Website](https://agent-manager.dev)) — `Go`
@@ -5913,6 +6060,9 @@
     - title: reminal
       description: Streams every window and terminal to any browser with input; software closed-lid mode keeps the Mac awake headlessly. ([Website](https://reminal.app)) — `Go` `Swift`
       url: https://github.com/harshalgajjar/Reminal
+    - title: rmux
+      description: Terminal workspace that organizes Ghostty terminals by project, with split panes and keyboard navigation. ([Website](https://rmux.app)) — `Rust`
+      url: https://github.com/rmuxapp/rmux
     - title: RunWisp
       description: Cron job manager and process supervisor with a terminal UI, web dashboard and a history of every run. ([Website](https://runwisp.com)) — `Go`
       url: https://github.com/runwisp/runwisp
@@ -5982,7 +6132,7 @@
     - title: zoxide
       description: zoxide is a smarter cd command for your terminal. — `Rust`
       url: https://github.com/ajeetdsouza/zoxide
-  - title: Touch Bar (3)
+  - title: Touch Bar (4)
     links:
     - title: Core-Monitor
       description: Open-source macOS system monitor with menu bar stats, a full dashboard, optional fan control, and Touch Bar widgets. ([Website](https://github.com/offyotto/Core-Monitor)) — `Swift` `Python`
@@ -5993,7 +6143,10 @@
     - title: Pock
       description: Display macOS Dock in Touch Bar. ([Website](https://pock.app/)) — `Swift`
       url: https://github.com/pock/pock
-  - title: Utilities (488)
+    - title: TouchBar Layers
+      description: Shows Claude and Codex usage limits with reset times on the MacBook Pro Touch Bar, plus status, app dock and stock layers switched with Fn. ([Website](https://github.com/Genesius001/touchbar-layers)) — `Swift` `JavaScript`
+      url: https://github.com/Genesius001/touchbar-layers
+  - title: Utilities (497)
     links:
     - title: Abendrot
       description: Free open-source Mac screen warmer that cuts nighttime blue light and warms every display around local sunset. ([Website](https://abendrot.app)) — `Swift`
@@ -6016,6 +6169,9 @@
     - title: AgentCut
       description: Screen recorder for AI agents that turns one take into a polished video and a step-by-step guide. ([Website](https://github.com/AmirS2411/agentcut)) — `Swift`
       url: https://github.com/AmirS2411/agentcut
+    - title: agy-switcher
+      description: Pure-local Swift CLI for switching Google Antigravity Desktop accounts without revoking refresh tokens or triggering macOS Keychain prompt spam, with zero network calls and transactional rollback. ([Website](https://github.com/ParsifalC/agy-switcher)) — `Swift`
+      url: https://github.com/ParsifalC/agy-switcher
     - title: AI Gist
       description: Local-first AI prompt manager with variable filling, Jinja templates, AI generation, and WebDAV/iCloud backup. ([Website](https://getaigist.com)) — `TypeScript` `JavaScript`
       url: https://github.com/yarin-zhang/AI-Gist
@@ -6442,6 +6598,9 @@
     - title: Glass
       description: Low-latency remote desktop for Mac and Linux that you view from any browser, with nothing to install on the viewing device. ([Website](https://glassdesk.dev)) — `Rust`
       url: https://github.com/Ntarasiuk/glass
+    - title: Glide
+      description: Free, lightweight trackpad gestures, physical edge sliders, TrackPoint mode, and global shortcuts for macOS. ([Website](https://github.com/Vatsal057/Glide)) — `Swift`
+      url: https://github.com/Vatsal057/Glide
     - title: Glim
       description: Free, open-source macOS file viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace. ([Website](https://github.com/glimapp/glim)) — `Rust` `Swift`
       url: https://github.com/NeoPanic/Glim
@@ -6469,6 +6628,9 @@
     - title: Grux
       description: AI agent that runs terminal sessions it can undo and reaches your mail, calendar, meetings, and files, using your own API key or a local model. ([Website](https://gruxai.com)) — `Swift`
       url: https://github.com/dotcomjack/grux
+    - title: Gzyms
+      description: Status bar for developers that shows notifications one banner at a time, with keys to open, dismiss or snooze. ([Website](https://gzyms.dev)) — `Swift`
+      url: https://github.com/zalewskigrzegorz/gzyms
     - title: Hammerdeck
       description: Keyboard window manager for large and multiple displays, with grid placement, moves and swaps between displays, one-key undo, and rules that rearrange windows when a display connects. ([Website](https://hammerdeck.peach-studio.com)) — `Swift` `Lua`
       url: https://github.com/kouxing2000/hammerdeck
@@ -6550,6 +6712,9 @@
     - title: iRemote
       description: Turns the first-generation Apple TV Siri Remote into a push-to-talk dictation microphone and trackpad, with on-device transcription by whisper.cpp. — `Swift` `Objective-C` `C`
       url: https://github.com/jono-shaw/iRemote
+    - title: Iris
+      description: Offline local-AI grammar checker and tone rewriter running on Apple Silicon via MLX. Select text in any Mac app and press a hotkey with zero cloud calls. ([Website](https://iris.imabhishek.fyi/)) — `Swift` `Rust`
+      url: https://github.com/imaxisXD/iris
     - title: jevme
       description: Voice control for any Mac app that acts while you're still talking and learns from its own AI decisions. ([Website](https://github.com/danielyedaniel/jevme)) — `Python`
       url: https://github.com/danielyedaniel/jevme
@@ -6680,197 +6845,5 @@
       description: Lightweight menu-bar system monitor for RAM, CPU, network and disk that tracks memory pressure. — `Swift`
       url: https://github.com/Ahmadjondev/MacMonitor
     - title: Mac Sai
-      description: Free, open-source CleanMyMac alternative built with Swift 6 and SwiftUI. Smart Scan, junk cleanup, malware scanner, uninstaller with leftover detection, Space Lens treemap, duplicates, and a live menu bar monitor. ([Website](https://github.com/iliyami/MacSai)) — `Swift`
+      description: Free, open-source CleanMyMac alternative built with Swift 6 and SwiftUI. Smart Scan, junk cleanup, malware scanner, uninstaller with leftover detection, Space Lens treemap, duplicates, and a live menu bar monitor. ([Website](https://git
       url: https://github.com/iliyami/MacSai
-    - title: mac-sound-fix
-      description: Mac Sound Re-Enabler. ([Website](https://stojkovic.dev)) — `Swift`
-      url: https://github.com/dragstor/mac-sound-fix
-    - title: MacDirStat
-      description: Disk space analyzer that shows what's taking up space as an interactive treemap, inspired by WinDirStat. ([Website](https://github.com/phalladar/MacDirStat)) — `Swift`
-      url: https://github.com/phalladar/MacDirStat
-    - title: macleanup
-      description: "Safe-by-default cleanup from the terminal: 28 numbered sections, per-section confirmation and a real dry run that previews every path before anything is deleted. ([Website](https://macleanup.aoneahsan.com)) — `Shell` `JavaScript`"
-      url: https://github.com/aoneahsan/macleanup
-    - title: MacPacker
-      description: Archive manager for macOS. Preview (nested) archives without extracting them. Extract single files. ([Website](https://macpacker.app/en)) — `Swift`
-      url: https://github.com/sarensw/MacPacker/
-    - title: MacPass
-      description: Native macOS KeePass client. ([Website](http://macpass.app/)) — `Objective-C`
-      url: https://github.com/MacPass/MacPass
-    - title: MacSift
-      description: Transparent disk cleaner that groups reclaimable files by the app that owns them and moves them to the Trash instead of deleting them. ([Website](https://lcharvol.github.io/MacSift/)) — `Swift`
-      url: https://github.com/Lcharvol/MacSift
-    - title: MacSweep
-      description: Fast, lightweight Mac cleaner that removes junk, finds large files and fully uninstalls apps without touching user data. ([Website](https://github.com/nihal4/macsweep)) — `Rust`
-      url: https://github.com/nihal4/macsweep
-    - title: macup
-      description: Fast, DAG-parallel macOS update orchestrator for Homebrew, toolchains, editor extensions, and apps with a Bubble Tea TUI, silent launchd Autopilot, and offline rollback. ([Website](https://hmarzban.github.io/macup/)) — `Go`
-      url: https://github.com/HMarzban/macup
-    - title: MaCursor
-      description: Custom cursor themes for macOS. Replace any system cursor with custom artwork, with 75+ ready-to-apply themes and Windows .cur/.ani import. ([Website](https://writronic.com/macursor/)) — `Swift`
-      url: https://github.com/writronic/MaCursor
-    - title: MacYT
-      description: Native macOS app for downloading video and audio from any URL with format selection and SponsorBlock integration. ([Website](https://sameerbajaj.com/tools/macyt/)) — `Swift`
-      url: https://github.com/sameerbajaj/MacYT
-    - title: magpie
-      description: "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. ([Website](https://usemagpie.ai)) — `Go` `JavaScript`"
-      url: https://github.com/yetone/magpie
-    - title: MangoDisk
-      description: Safety-first disk cleaner and space analyzer with local scanning and review before deletion. ([Website](https://mangodisk.app/)) — `Rust` `TypeScript`
-      url: https://github.com/harry0703/MangoDisk
-    - title: markdown-quicklook
-      description: Rendered Markdown Quick Look preview with syntax highlighting, YAML front matter, configurable fonts/colors, and a menu bar toggle. ([Website](https://github.com/ruspg/markdown-quicklook)) — `Swift`
-      url: https://github.com/ruspg/markdown-quicklook
-    - title: MD QuickLook
-      description: Native Quick Look extension for Markdown with GFM, syntax highlighting, math, Mermaid diagrams and Finder thumbnails, without a web engine. ([Website](https://github.com/armamut/md-quicklook)) — `Swift` `Rust`
-      url: https://github.com/armamut/md-quicklook
-    - title: MeetingBar
-      description: Menu bar app for your calendar meetings — `Swift`
-      url: https://github.com/leits/MeetingBar
-    - title: MemStats
-      description: Menu bar memory monitor that splits RAM usage by user account, groups helper processes into apps, and shows memory pressure and swap. ([Website](https://memstats.chungxon.dev/)) — `Swift`
-      url: https://github.com/sown-oss/MemStats
-    - title: Menew
-      description: All-in-one menu bar app with a command palette, clipboard history, window manager, screenshots, system monitor and meeting minutes, using on-device AI. ([Website](https://menew.pururucos.com.br/)) — `Swift`
-      url: https://github.com/Quost/menew
-    - title: MeowOut
-      description: Lightweight macOS menu bar toolbox with clipboard manager, 2FA authenticator, and a pixel pet companion. ([Website](https://meow.huangy.top)) — `Swift`
-      url: https://github.com/huangy7/MeowOut
-    - title: mFix
-      description: Window snapping with layouts, a Cmd+Tab window switcher with live previews, Dock window previews and Cut and paste in Finder. — `Swift`
-      url: https://github.com/Zingzy/mFix
-    - title: MicStatusAI
-      description: Native macOS menu bar utility showing the default microphone's mute state and input volume, with mute controls and a configurable global hotkey. ([Website](https://github.com/Disconnecter/MicStatusAI)) — `Swift`
-      url: https://github.com/Disconnecter/MicStatusAI
-    - title: Middleclick
-      description: Emulate a scroll wheel click with three finger Click or Tap on MacBook trackpad and Magic Mouse — `C`
-      url: https://github.com/artginzburg/MiddleClick-Ventura
-    - title: MiddleDrag
-      description: Three-finger trackpad gestures for middle-click and middle-drag. — `Swift`
-      url: https://github.com/NullPointerDepressiveDisorder/MiddleDrag
-    - title: Mimer
-      description: Fast, private, developer-first clipboard manager with type-aware history, ⌘K transforms, and history encrypted at rest. ([Website](https://mimer.hasanjafri.com/)) — `Swift`
-      url: https://github.com/hasanjafri/Mimer
-    - title: Mimi
-      description: Live bilingual subtitles for videos, streams and online classes using system audio and configurable speech and translation services. ([Website](https://mimi.yuxino.cn/en/)) — `Rust` `TypeScript`
-      url: https://github.com/yuxino/mimi
-    - title: Mirrorcord
-      description: "Show and control a USB-connected iPhone in a window: click to tap, swipe with the trackpad, type, and hear the iPhone's sound. Works on Macs that can't run iPhone Mirroring, such as Intel Macs without a T2 chip. ([Website](https://az-13.github.io/mirrorcord/)) — `Swift`"
-      url: https://github.com/az-13/mirrorcord
-    - title: Mocker
-      description: Docker-compatible container CLI for macOS, built on Apple's Containerization framework. ([Website](https://github.com/us/mocker)) — `Swift`
-      url: https://github.com/us/mocker
-    - title: Mole
-      description: Clean, uninstall, analyze, optimize, and monitor your Mac from the terminal. ([Website](https://mole.fit)) — `Shell`
-      url: https://github.com/tw93/Mole
-    - title: MonitorControl
-      description: Control your external monitor brightness, contrast or volume directly from a menulet or with keyboard native keys. — `Swift` `Objective-C`
-      url: https://github.com/MonitorControl/MonitorControl
-    - title: Monolingual
-      description: Remove unnecessary language resources from macOS — `Swift`
-      url: https://github.com/IngmarStein/Monolingual
-    - title: MoonProxy
-      description: Cross-platform GUI desktop client for FRP (frpc) intranet exposure. Turn your local services into public addresses with one click. ([Website](https://moonproxy.app)) — `Rust` `TypeScript`
-      url: https://github.com/MoonProxyHQ/moonproxy-desktop
-    - title: Mos
-      description: Smooth your mouse's scrolling and reverse the mouse scroll direction — `Swift` `TypeScript`
-      url: https://github.com/Caldis/Mos
-    - title: MQTTX
-      description: An elegant Cross-platform MQTT 5.0 desktop client. — `JavaScript` `TypeScript`
-      url: https://github.com/emqx/MQTTX
-    - title: MultiScreenDock
-      description: Mirrors your live macOS Dock across all connected displays, including stacked upper monitors, with native Folder Stacks and a 120 Hz magnification wave. ([Website](https://multiscreendock.fgomsan.here.now)) ([App Store](https://apps.apple.com/app/multiscreendock/id6837227538)) — `Swift`
-      url: https://github.com/fgomsan/MultiScreenDock
-    - title: Music Router
-      description: Menu-bar utility that stops Music.app from auto-launching and routes media keys to the app you actually use, like Spotify. ([Website](https://github.com/drumandbytes/music-router)) — `Swift`
-      url: https://github.com/drumandbytes/music-router
-    - title: MyAgents
-      description: Desktop workspace for running AI agents with different runtimes and scheduling recurring tasks. ([Website](https://myagents.io/)) — `Rust` `TypeScript`
-      url: https://github.com/hAcKlyc/MyAgents
-    - title: MyHomeGames
-      description: Self-hosted web application for organizing a personal video game collection with libraries, collections, ratings, search, and optional IGDB metadata. ([Website](https://myhomegames.vige.it)) — `TypeScript` `JavaScript` `React`
-      url: https://github.com/myhomegames/myhomegames-server
-    - title: MyPack
-      description: Turn a website or local HTML project into a standalone desktop app for macOS, Windows, and Linux. ([Website](https://mypack.pages.dev)) — `Go`
-      url: https://github.com/sinhong2011/mypack
-    - title: Mythpen
-      description: Open-source AI-assisted novel writing desktop app with chapter management, world-building, characters, and timeline. The AI agent writes directly into your project. ([Website](https://mythpen.looplooptech.com/index.html)) — `TypeScript` `Rust` `JavaScript`
-      url: https://github.com/niyongsheng/mythpen
-    - title: Native Screen
-      description: Screen recorder and demo video editor with a multi-track timeline, automatic zooms that follow your clicks, on-device captions and hardware-accelerated export. ([Website](https://nativescreen.app)) — `Swift` `Metal`
-      url: https://github.com/maitrungduc1410/NativeScreen
-    - title: Needle
-      description: "Shows what's playing in the empty corner beside the Dock: the cover, with the title in its own colour. ([Website](https://yorben.me/needle/)) — `Swift`"
-      url: https://github.com/Yvsleyen00941/Needle
-    - title: NetMeter
-      description: Tiny menu bar app that shows your live upload and download speed. — `Swift`
-      url: https://github.com/pr4th4meshh/net-meter
-    - title: nfd2nfc
-      description: Watches folders and converts NFD filenames to NFC in the background, with a TUI and CLI. — `Rust`
-      url: https://github.com/elgar328/nfd2nfc
-    - title: NightKeys
-      description: Lights the MacBook keyboard backlight only when you type on the built-in keyboard. — `Swift` `Objective-C`
-      url: https://github.com/fratayaydn/nightkeys
-    - title: Nightwatch
-      description: Menu-bar app for amateur astronomers that says when tonight will be clear enough for a long imaging session, and what to point at. ([Website](https://delphi-dolphin.com/nightwatch)) — `Swift` `C`
-      url: https://github.com/rsutcliffe/nightwatch
-    - title: Nimclip
-      description: "`(macOS 15.0++)` - Native, local-first clipboard history manager with search, tags, image support, and quick paste. ([Website](https://hukdoesn.github.io/Nimclip/)) — `Swift`"
-      url: https://github.com/hukdoesn/Nimclip
-    - title: nix-package-manager
-      description: Nix is a reproducible package manager alternative to Homebrew, with over 80,000 packages. ([Website](https://nixos.org/explore/)) — `C++` `Shell` `Nix`
-      url: https://github.com/NixOS/nix
-    - title: Nmap
-      description: "Nmap - the Network Mapper. ([Website](https://nmap.org)) — `C++`"
-      url: https://github.com/nmap/nmap
-    - title: Nocturne
-      description: Makes the menu bar clock unreadable so it stops telling you how late it is, without hiding anything or asking for permissions. ([Website](https://dotcomjack.com/nocturne)) — `Swift`
-      url: https://github.com/dotcomjack/nocturne
-    - title: NoiseBuddy
-      description: Control the listening mode on your AirPods Pro in the Touch Bar or Menu Bar. — `Swift`
-      url: https://github.com/insidegui/NoiseBuddy
-    - title: NonSleep
-      description: Keeps a Mac awake with the lid closed while AI coding agents work, and sleeps the moment they finish. ([Website](https://nonsleep.vercel.app)) — `Swift`
-      url: https://github.com/Tran-Duc-Duy/nonsleep
-    - title: Nook
-      description: Turns the MacBook notch into a hub for Now Playing from any player including browsers, a volume and brightness HUD, a focus timer, Apple Reminders, tasks, Markdown notes and a file shelf, in English and Arabic. ([Website](https://github.com/siliconile/Nook)) — `Swift` `Objective-C`
-      url: https://github.com/siliconile/Nook
-    - title: noswoosh
-      description: Instant, animation-free switching between macOS Spaces with a 3-finger swipe or Ctrl+arrow keys. — `Swift`
-      url: https://github.com/mmathys/noswoosh
-    - title: Not Boring Notch
-      description: Notch app for coding agent status (Claude Code, Codex, pi, OpenCode), music with synced lyrics, a file shelf and an app launcher. ([Website](https://github.com/AllenReder/not-boring-notch)) — `Swift`
-      url: https://github.com/AllenReder/not-boring-notch
-    - title: Notch So Good
-      description: "Peek, a tiny 3D character, lives in your MacBook's notch and watches Claude Code and Codex: permission approvals and replies from the notch, and every session and usage limit at a glance. ([Website](https://github.com/deepshal99/notch-so-good)) — `Swift`"
-      url: https://github.com/deepshal99/notch-so-good
-    - title: NotchDeck
-      description: "Control center around the MacBook notch: system metrics, now playing, quick notes, screen recording and task profiles. ([Website](https://github.com/systemAdmin-ai/NotchDeck)) — `Swift`"
-      url: https://github.com/systemAdmin-ai/NotchDeck
-    - title: Notchi
-      description: Turn the MacBook notch into a place to ask AI, save notes, set reminders, or run coding agents. ([Website](https://notch.website/)) — `Swift`
-      url: https://github.com/cyrus-cai/notchi
-    - title: Notchly
-      description: Lightweight native macOS app that turns the MacBook notch into an interactive space for music controls, battery states, gestures, and custom HUDs. ([Website](https://notchly.xyz)) — `Swift`
-      url: https://github.com/Notchly/Notchly
-    - title: NotFinder
-      description: Fast, GPU-rendered Finder alternative for Windows switchers, with cut and paste, an Explorer-style folder tree and keymap, split panes, fuzzy search, and Android (MTP) and SFTP browsing. ([Website](https://notfinder.app)) — `Rust` `Swift`
-      url: https://github.com/PendelinP/NotFinder
-    - title: NTFSTool
-      description: Read and write NTFS drives on macOS using Apple's FSKit, with no kernel extension and no macFUSE. ([Website](https://ntfstool.com)) — `Swift`
-      url: https://github.com/ntfstool/ntfstool
-    - title: Numi
-      description: Beautiful calculator app for macOS ([Website](https://numi.app/)) — `JavaScript`
-      url: https://github.com/nikolaeu/numi
-    - title: NVM
-      description: "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. — `Shell`"
-      url: https://github.com/nvm-sh/nvm
-    - title: OCR
-      description: "Screen text recognition: the text of any selected area of the screen is copied to the clipboard. ([Website](https://geragaraza.com/apps/ocr/)) — `Swift`"
-      url: https://github.com/geragarazagh/ocr
-    - title: Octo
-      description: Jitouch-style trackpad gestures, Keep Awake, Clean Keyboard and Copy Text (OCR) in one menu bar app. — `Swift`
-      url: https://github.com/tom-bonte/Octo
-    - title: OffPDF
-      description: An offline PDF toolkit with 23 tools for editing, converting, organizing, OCR, and more. ([Website](https://offpdf.com)) — `TypeScript` `Rust`
-      url: https://github.com/McanKul/offpdf

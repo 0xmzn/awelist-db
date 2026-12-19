@@ -30,6 +30,9 @@
     - title: crepl
       description: Compile and execute C code on the fly as you type it.
       url: https://github.com/l1mey112/crepl
+    - title: Disposable Remote Container
+      description: Run a throwaway container of any Linux distribution on a remote host over SSH, with no shell in the way.
+      url: https://github.com/davlgd/drc
     - title: dupfind
       description: Find duplicate files by content. Pure V, zero dependencies, with JSON output.
       url: https://github.com/gabytz777/dupfind
@@ -45,15 +48,27 @@
     - title: httest
       description: A CGI-enabled HTTP test server for mocking backends, inspecting requests and simulating latency and failures.
       url: https://github.com/gechandesu/httest
+    - title: IETF Tools
+      description: CLI bundling tools to fetch, cache and search IETF RFCs and query the IETF Datatracker.
+      url: https://github.com/davlgd/ietf-tools
+    - title: JarVis
+      description: Multi-platform CLI assistant.
+      url: https://github.com/davlgd/JarVis
     - title: klonol
       description: CLI tool to help you "clone all" Git repositories belonging to you. Works with GitHub and Gitea.
       url: https://github.com/hungrybluedev/klonol
     - title: lsv
       description: "`ls` file lister in the spirit of exa, eza, lsd, pls, natls, ls-go and others."
       url: https://github.com/mike-ward/lsv
+    - title: lule
+      description: ANSI color generator for your terminal.
+      url: https://github.com/termworks/lule
     - title: minimax-v
       description: Local AI Agent runtime implemented in the V language.
       url: https://github.com/whiter001/minimax-v
+    - title: mrpenishot
+      description: Wayland screenshot utility.
+      url: https://github.com/dy-tea/mrpenishot
     - title: pfjson
       description: A CLI tool to convert OpenBSD Packet Filter configuration files (`pf.conf`) to JSON and vice versa.
       url: https://github.com/fleximus/pfjson
@@ -72,6 +87,9 @@
     - title: v_llama_cpp
       description: Lightweight V wrapper for Llama.cpp, enabling efficient LLM execution.
       url: https://github.com/sakana-ctf/v_llama_cpp
+    - title: valentine
+      description: Crash-resilient multi-pane terminal that restores shells, folders and scrollback.
+      url: https://github.com/Tuntii/valentine
     - title: vast
       description: A simple tool for vlang, generate v source file to AST json file.
       url: https://github.com/lydiandy/vast
@@ -114,6 +132,9 @@
     - title: vsqlite
       description: SQLite CLI and module replacement written in pure V.
       url: https://github.com/quaesitor-scientiam/vsqlite
+    - title: vWhois
+      description: RDAP-first WHOIS client and library, with WHOIS fallback for top-level domains without RDAP.
+      url: https://github.com/davlgd/vWhois
     - title: vzcc
       description: A CLI cross-compiling tool based on Zig CC for V.
       url: https://github.com/malisipi/vzcc
@@ -175,11 +196,17 @@
     - title: v-pong
       description: A classic paddle game brought back to life through the power of V.
       url: https://github.com/thebigsmileXD/v-pong
+    - title: Vedrock
+      description: "Lightweight Minecraft: Bedrock Edition server."
+      url: https://github.com/bedrock-v/Vedrock
   - title: Graphics
     links:
     - title: mpv-v
       description: World's Simplest Video Player.
       url: https://github.com/xjunko/mpv-v
+    - title: picview
+      description: Lightweight image viewer built with gg, with zoom and slideshow.
+      url: https://github.com/whiter001/picview
     - title: vpaint
       description: MS-Paint alternative written in V.
       url: https://github.com/pisaiah/vpaint
@@ -191,6 +218,9 @@
     - title: Aixt
       description: Programming framework for microcontrollers based on a V-based language and written in V.
       url: https://github.com/fermarsan/aixt
+    - title: c2v
+      description: Official C/C++ to V translator.
+      url: https://github.com/vlang/c2v
     - title: cotowali
       description: A statically typed scripting language that transpiles into POSIX sh.
       url: https://github.com/cotowali/cotowali
@@ -200,6 +230,9 @@
     - title: papyrus-compiler
       description: Open-source compiler for Bethesda's Papyrus scripting language (Skyrim SE/AE).
       url: https://github.com/russo-2025/papyrus-compiler
+    - title: py2v
+      description: Python to V transpiler.
+      url: https://github.com/vlang/py2v
     - title: stas
       description: A stack based compiled programming language. The bootstrap compiler is written in V.
       url: https://github.com/l1mey112/stas/tree/0.1.0-v-compiler
@@ -212,9 +245,12 @@
     - title: vbf
       description: A brainfuck interpreter/compiler.
       url: https://github.com/vpervenditti/vbf
-    - title: vcc
-      description: A C compiler written in V.
+    - title: vcc (lemoncmd)
+      description: Toy C compiler based on chibicc.
       url: https://github.com/lemoncmd/vcc
+    - title: vcc (vanadiume)
+      description: General-purpose C compiler for Linux x86-64.
+      url: https://github.com/vanadiume/vcc
     - title: Vork
       description: Alternative V compiler/interpreter written in Python.
       url: https://github.com/Itay2805/Vork
@@ -250,6 +286,9 @@
     - title: maple
       description: A very simple key-value config format wrote in V.
       url: https://github.com/emmathemartian/maple
+    - title: msgpack
+      description: MessagePack serialization library.
+      url: https://github.com/vlang/msgpack
     - title: v-toxml
       description: XML Serialization library for V.
       url: https://github.com/radare/v-toxml
@@ -267,12 +306,18 @@
     - title: boj-server
       description: Unified developer tool server using V for the network adapter layer. Exposes REST (port 7700), gRPC (7701), and GraphQL (7702) from a single V codebase. 18 capability cartridges loaded via Zig FFI with Idris2-verified interfaces.
       url: https://github.com/hyperpolymath/boj-server
+    - title: coreutils
+      description: Programs equivalent to GNU coreutils.
+      url: https://github.com/vlang/coreutils
     - title: emoji-mart-desktop
       description: An emoji picker created with V, webview and SvelteKit.
       url: https://github.com/ttytm/emoji-mart-desktop
     - title: qptorrent
       description: A minimal GUI/CLI BitTorrent client written in V + vlang/gui.
       url: https://github.com/qptorrent/qptorrent
+    - title: ripgrep.v
+      description: V translation of ripgrep.
+      url: https://github.com/vlang/ripgrep.v
     - title: unix-emulators-win
       description: Collection of 16 UNIX utilities rewritten in V for Windows.
       url: https://github.com/Ddiidev/unix-emulators-win
@@ -281,6 +326,9 @@
       url: https://github.com/fanlia/v-nodejs-addon
   - title: Web
     links:
+    - title: ghui
+      description: Native GitHub issue and pull request browser built with ui2.
+      url: https://github.com/vlang/ghui
     - title: Gitly
       description: A light and fast SCM alternative to GitHub/GitLab written in V.
       url: https://github.com/vlang/gitly
@@ -332,6 +380,9 @@
     - title: vorum
       description: Open-source blogging/forum software written in V.
       url: https://github.com/vlang/vorum
+    - title: vox
+      description: Browser engine written 100% in V.
+      url: https://github.com/vox-browser/vox
     - title: vss
       description: Easy-to-use static site generator.
       url: https://github.com/vssio/vss
@@ -345,6 +396,9 @@
     - title: langchainv
       description: Composable language model application framework for V, targeting LangChainGo feature parity.
       url: https://github.com/vlang-science/langchainv
+    - title: luroa-v
+      description: Zero-dependency V toolkit for dual-engine AI image (4K DPI) and MiniMax H3 native-audio video shot specs and A2A JSON-RPC payloads.
+      url: https://github.com/ck1387/luroa-v
   - title: Audio
     links:
     - title: miniaudio
@@ -358,6 +412,9 @@
       url: https://github.com/thecodrr/vspeech
   - title: Automation
     links:
+    - title: auto
+      description: Cross-platform mouse and keyboard manipulation.
+      url: https://github.com/islonely/auto
     - title: v-webdriver
       description: A V language implementation of the W3C WebDriver protocol for browser automation.
       url: https://github.com/quaesitor-scientiam/v-webdriver
@@ -404,6 +461,9 @@
     - title: mongodb
       description: A MongoDB driver for V.
       url: https://github.com/vlang/mongo
+    - title: MongrelDB-V
+      description: Pure V client for MongrelDB, an embedded and server database with SQL, vector and full-text search.
+      url: https://github.com/visorcraft/MongrelDB-V
     - title: redict
       description: Client for Redict, a LGPL-3.0-only fork of Redis (compatible with Redis <=7.2.4).
       url: https://github.com/einar-hjortdal/redict
@@ -489,6 +549,9 @@
       url: https://github.com/larpon/wren
   - title: Graphics
     links:
+    - title: imgui
+      description: Generated bindings for Dear ImGui and ImPlot.
+      url: https://github.com/antono2/imgui
     - title: sdl
       description: Official SDL2 & SDL3 bindings for V.
       url: https://github.com/vlang/sdl
@@ -501,6 +564,9 @@
     - title: V Earcut
       description: fast (real-time) polygon triangulation library based on [mapbox/Earcut](https://github.com/mapbox/earcut) to handle holes, twisted polygons, degeneracies and self-intersections.
       url: https://github.com/Larpon/earcut
+    - title: V3D
+      description: Software 3D engine that renders scenes to an RGB framebuffer.
+      url: https://github.com/trufae/v3d
     - title: vglyph
       description: High-performance text rendering engine for the V programming language, built on Pango, FreeType, and Sokol.
       url: https://github.com/vlang/vglyph
@@ -531,6 +597,9 @@
     - title: vsl.plot
       description: Plotting module for VSL with 85+ examples. Create line charts, scatter plots, 3D surfaces, bar charts, box plots, histograms, heatmaps, and more.
       url: "https://github.com/vlang-science/vsl/tree/main/plot#readme"
+    - title: vulkan
+      description: Generated Vulkan and Vulkan Video bindings.
+      url: https://github.com/antono2/vulkan
   - title: Interoperability
     links:
     - title: jni
@@ -588,6 +657,9 @@
       url: https://github.com/vlang-science/vql
   - title: Scientific computing
     links:
+    - title: vframes
+      description: Pandas-inspired data manipulation library, built on DuckDB.
+      url: https://github.com/rodabt/vframes
     - title: vplot
       description: V wrapper for GNU Plot (`gnuplot_i`).
       url: https://github.com/erdetn/vplot
@@ -709,6 +781,9 @@
     - title: bobatea
       description: TUI framework inspired by Bubble Tea.
       url: https://github.com/tauraamui/bobatea
+    - title: gui
+      description: Official immediate mode UI framework.
+      url: https://github.com/vlang/gui
     - title: iUI
       description: Isaiah's cross-platform GUI library for V. Inspired by the syntax of Java's Swing.
       url: https://github.com/isaiahpatton/ui
@@ -724,9 +799,15 @@
     - title: vig
       description: Bindings for [Dear ImGui](https://github.com/ocornut/imgui) GUI toolkit.
       url: https://github.com/nsauzede/vig
+    - title: v-imgui
+      description: "Dear ImGui (docking branch) and ImPlot for V: the whole API generated from cimgui, an idiomatic layer, and a GLFW + OpenGL 3 host on Linux, Windows and macOS."
+      url: https://github.com/MartenH/v-imgui
     - title: vnk
       description: Bindings for [Nuklear](https://github.com/vurtun/nuklear) GUI toolkit.
       url: https://github.com/nsauzede/vnk
+    - title: VTK
+      description: Terminal UI toolkit for building windowed applications with retro-style widgets and mouse and keyboard input.
+      url: https://github.com/trufae/vtk
     - title: V-WebUI
       description: A wrapper for WebUI. A lightweight library that allows you to use any web browser as a GUI, with V in the backend and HTML5 in the frontend.
       url: https://github.com/webui-dev/v-webui
@@ -741,9 +822,18 @@
     - title: dotenv
       description: Loads environment variables from a .env file for development purposes.
       url: https://github.com/einar-hjortdal/dotenv
+    - title: i18n
+      description: Internationalization (i18n) translation library.
+      url: https://github.com/nepinhum/i18n
     - title: json2v
       description: Convert a json to a struct in Vlang.
       url: https://github.com/ldedev/Json2V
+    - title: libsodium
+      description: Bindings for the libsodium cryptography library.
+      url: https://github.com/vlang/libsodium
+    - title: markdown
+      description: Convert Markdown to HTML, based on md4c.
+      url: https://github.com/vlang/markdown
     - title: objc
       description: V bindings to Objective-C runtime.
       url: https://github.com/magic003/objc
@@ -780,11 +870,20 @@
     - title: vpqc
       description: "V Post-Quantum Cryptography: pure-V FIPS 203 ML-KEM, FIPS 204/205, X25519+ML-KEM-768 hybrid, and NIST IR 8547 migration tooling."
       url: https://github.com/vlang-science/vpqc
+    - title: vschema
+      description: Fast JSON Schema validation.
+      url: https://github.com/gil-silva/vschema
   - title: Web
     links:
+    - title: autotouch
+      description: Official zero-dependency V SDK for the Autotouch AI B2B sales engagement REST API.
+      url: https://github.com/Autotouch-AI/autotouch-v
     - title: blobly
       description: Central file server.
       url: https://github.com/einar-hjortdal/blobly
+    - title: datastar-v
+      description: Datastar SDK, generating Server-Sent Events to patch DOM elements and signals.
+      url: https://github.com/nunsez/datastar-v
     - title: jsonrpcv
       description: JSON-RPC 2.0 client+server implementation in pure V.
       url: https://github.com/Te4nick/jsonrpcv
@@ -812,6 +911,9 @@
     - title: valval
       description: Web framework written in V, improved by vweb.
       url: https://github.com/taojy123/valval
+    - title: vanilla
+      description: Minimalist, high-performance HTTP server.
+      url: https://github.com/enghitalo/vanilla
     - title: vcurrency
       description: API wrapper (written in V) for [https://api.exchangeratesapi.io](https://api.exchangeratesapi.io).
       url: https://github.com/mehtaarn000/vcurrency
@@ -857,6 +959,9 @@
     - title: "Getting Started with V Programming - Navule Pavan Kumar Rao - Packt 2021 Dec"
       description: Introductory book on V.
       url: https://www.amazon.com/Getting-Started-Programming-end-end-ebook/dp/B09FKK3JL7/ref=sr_1_1?keywords=Getting+started+with+V+programming&qid=1639480830&sr=8-1
+    - title: The V Book
+      description: A complete, example-first guide to V, from the first program to memory, concurrency and shipping one binary. Every example is compiled and run, in 17 languages.
+      url: https://metif12.github.io/v-book/
   - title: Communities
     links:
     - title: V Community
@@ -867,6 +972,12 @@
     - title: tree-sitter-v
       description: Tree-sitter grammar for V language. Maintained fork with modern API, crates.io package, 244 node types.
       url: https://github.com/undivisible/tree-sitter-v
+    - title: visor
+      description: Feature-rich language server for V.
+      url: https://github.com/HuntedByTheIRS/visor
+    - title: vls
+      description: Official V language server.
+      url: https://github.com/vlang/vls
     subcategories:
     - title: Atom
       links:
@@ -979,6 +1090,9 @@
     - title: Advent of Code 2022
       description: Solution of Advent of Code 2022 in V.
       url: https://github.com/vlang/adventofcode
+    - title: Exercism V track
+      description: Exercism exercises in V.
+      url: https://github.com/exercism/vlang
     - title: Rosetta Code in V
       description: Solutions for Rosetta Code in V.
       url: https://rosettacode.org/wiki/Category:V_(Vlang)
@@ -998,6 +1112,9 @@
     - title: Learn V in Y Minutes
       description: ""
       url: https://github.com/v-community/learn_v_in_y_minutes
+    - title: tour-of-v
+      description: Interactive tour of V, built with veb.
+      url: https://github.com/metif12/tour-of-v
     - title: V by Example
       description: V book as [GitBook](https://v-community.gitbook.io/v-by-example/).
       url: https://github.com/v-community/v_by_example
@@ -1007,6 +1124,9 @@
     - title: V learning notes
       description: Personal learning notes in Chinese.
       url: https://github.com/lydiandy/vlang_note
+    - title: V Programming Comprehensive Guide
+      description: Zero-to-hero V tutorial, from variables to concurrency and the standard library.
+      url: https://github.com/codecaine-zz/V-Programming-Comprehensive-Guide
   - title: Videos
     links:
     - title: The V Programming Language

@@ -219,6 +219,9 @@
   - title: SamplerBox
     description: "Drop'n'play sampler: drop .WAV samples on the SD card, and play!"
     url: http://www.samplerbox.org/makeitsoftware
+  - title: screenRIG Player
+    description: Free digital signage image for the Pi 4 and 5 that boots straight into a Player your AI agent runs.
+    url: https://screenrig.ai/downloads/raspberry-pi?utm_source=github&utm_medium=community&utm_campaign=am-pi-image
   - title: Twister OS
     description: Skinned version of Raspberry Pi OS with preinstalled apps like box86 and Retropie to introduce noobs to Linux and Raspberry Pi.
     url: https://twisteros.com/
@@ -245,6 +248,9 @@
   - title: Alpha
     description: Remotely load, debug and test bare-metal programs using GDB with this system-level GDB server.
     url: https://github.com/farjump/raspberry-pi
+  - title: amneziawg-installer
+    description: One-command installer for AmneziaWG 2.0, a DPI-resistant WireGuard fork, with prebuilt kernel modules for Raspberry Pi 3/4/5.
+    url: https://github.com/bivlked/amneziawg-installer
   - title: ApplePi Baker
     description: macOS application to easily install/backup/restore images onto an SD card.
     url: https://www.tweaking4all.com/hardware/raspberry-pi/applepi-baker-v2/
@@ -272,6 +278,12 @@
   - title: Gearotons M17
     description: Integrated servomotor with the motor, driver, motion controller and encoder in one NEMA 17 body, driven from a Pi with a Python library, several motors on one RS-485 bus.
     url: https://github.com/tomrodinger/servomotor
+  - title: gpiodWrap
+    description: Lightweight, zero-heap C++ wrapper for libgpiod v2.x with Arduino-inspired syntax for GPIO control on Raspberry Pi.
+    url: https://github.com/raspino-org/gpiodWrap
+  - title: gpiodWrapV1
+    description: Lightweight, thread-safe, zero-heap C++17 wrapper library for libgpiod v1.6.x on Raspberry Pi.
+    url: https://github.com/raspino-org/gpiodWrapV1
   - title: Hardened Kernel Builder for RPi
     description: Cross-compile the Linux kernel for Raspberry Pi with enhanced security using a single command.
     url: https://github.com/tschaffter/raspberry-pi-kernel-hardened
@@ -293,6 +305,9 @@
   - title: OSMC Installer
     description: GUI based utility to download and install OSMC on to a variety of platforms.
     url: https://osmc.tv/download/
+  - title: Pi LLM Eval
+    description: "Benchmark of local LLMs on the Raspberry Pi 5 through Ollama: accuracy on 160 deterministic tasks, with tokens/sec, memory, swap and CPU temperature for every case."
+    url: https://github.com/monaj07/pi-llm-eval
   - title: Pi Temperature Exporter
     description: a CPU and GPU temperature exporter for Prometheus consumption.
     url: https://github.com/s-nagaev/pi-temperature-exporter
@@ -380,6 +395,9 @@
   - title: TorTiPi
     description: Shell script to automate the task of converting Raspberry Pi into a tor based wifi hotspot.
     url: https://github.com/r0hi7/tortipi
+  - title: USBAnywhere
+    description: Open-source USB-over-IP server and Windows/Linux/Android client to share unlimited USB devices from a Raspberry Pi over LAN or VPN.
+    url: https://github.com/oscarlosu-lab/USBAnywhere
   - title: WebStation SYSMON
     description: An intuitive remotely-accessible system performance monitoring and task management tool for servers and headless Raspberry Pi setups.
     url: https://github.com/t0xic0der/sysmon
@@ -436,6 +454,9 @@
   - title: Circle
     description: A C++ bare metal environment for Raspberry Pi.
     url: https://github.com/rsta2/circle
+  - title: clawtouch-hid
+    description: CircuitPython firmware that turns a Pico 2 into a USB keyboard and mouse driven by a program on another computer over a serial channel, with a frozen wire protocol and a host-side Python module.
+    url: https://github.com/tinqiao-oss/clawtouch-hid
   - title: Clock/Calendar Retrofit
     description: Retrofits a broken electronic clock/calendar with a Raspberry Pi Pico W, synced over Wi-Fi via NTP.
     url: https://github.com/Pakequis/Clock_PiW
@@ -457,6 +478,9 @@
   - title: Coffee Edition
     description: A two-page newspaper printed every morning by a Raspberry Pi Pico W or Pico 2 W, written overnight by a Claude Code routine, checked by GitHub Actions and streamed to a network printer over IPP.
     url: https://github.com/ierolsen/coffee-edition-kit
+  - title: Cosmic Ray Randomness Detector
+    description: Light-sealed Raspberry Pi 5 and Camera Module 3 that records dark frames, flags particle hits, and publishes live rates next to NOAA space weather.
+    url: https://geebs369.github.io/realaether/crrd/
   - title: DCS-BIOS
     description: Exports DCS World cockpit data (switches, lights, displays) over serial/UDP to Arduino, ESP32, or Raspberry Pi for physical panel builds.
     url: https://github.com/DCS-Skunkworks/dcs-bios
@@ -481,6 +505,9 @@
   - title: FruitNanny
     description: Baby monitor including custom case, server, and client source code.
     url: https://ivadim.github.io/2017-08-21-fruitnanny/
+  - title: Fugleramme
+    description: Listens for birds and draws the ones it hears as 1800s natural-history illustrations, on an e-ink panel, a TV or a browser.
+    url: https://github.com/arnegiacomo/fugleramme
   - title: Gaussmeter
     description: Project utilizing a Raspberry Pi Zero W, WS2812B Leds and the Tesla API to collect and display a Tesla's status.
     url: https://github.com/gaussmeter/gaussmeter
@@ -673,6 +700,9 @@
   - title: RPi Motor Library
     description: Python 3 library to connect various motors & servos to the Pi.
     url: https://github.com/gavinlyonsrepo/RpiMotorLib
+  - title: RPi System Info
+    description: A Flask‑based web interface for Raspberry Pi health monitoring. Displays details about the board and information for the CPU, RAM, Ethernet, Wi-Fi, Bluetooth, Disks (usage and inodes), SD card, running processes.
+    url: https://github.com/Nkeramov/rpi_system_info
   - title: RPI tempmon
     description: CPU GPU temperature monitor with various functions such as LED GPIO, Graph output, email, alarm limit, notifications and logging.
     url: https://github.com/gavinlyonsrepo/raspberrypi_tempmon
@@ -703,6 +733,9 @@
   - title: Sonus
     description: Node.js voice control for your Pi (and everything else) with customizable offline hotword detection.
     url: https://github.com/evancohen/sonus
+  - title: SortR
+    description: "Magic: The Gathering card scanner and sorting machine with a Raspberry Pi 5, Camera Module 3 and servos, plus a web app for the collection."
+    url: https://github.com/OutMyFocus/SortR
   - title: speed-camera
     description: Object Motion Tracking uses python, openCV, USB Cam or picamera module to record speed data.
     url: https://github.com/pageauc/speed-camera
@@ -712,15 +745,24 @@
   - title: Stratux
     description: Open source ADS-B receiver which feeds weather, traffic, GPS, and AHRS data to electronic flight bag software via wifi.
     url: https://github.com/cyoung/stratux
+  - title: Streaming-Rpi
+    description: Industrial-grade sub-300ms live video streaming, two-way audio talkback, and offline auto-sync for Raspberry Pi.
+    url: https://github.com/Guts1005/Streaming-Rpi
   - title: StreamPi
     description: A robust alternative to the Elgato Stream Deck, that can launch apps, scripts, websites and control applications like OBS.
     url: https://stream-pi.com/
+  - title: SuPi-8
+    description: A digital cartridge with a Pi Zero 2W for Super 8 Cameras.
+    url: https://github.com/Schwendilator/SuPi-8
   - title: TelePi
     description: Telepi allows you to monitor and control your Raspberry Pi via Telegram featuring file downloads, system monitoring, network insights, speed tests, and the ability to open web tunnels.
     url: https://github.com/besoeasy/telepi
   - title: TeslaCam
     description: Project utilizing a Raspberry Pi Zero W for USB Mass storage emulation and a PiJuice to collect and archive TeslaCam video.
     url: https://github.com/LelandSindt/teslacam
+  - title: TimeNest
+    description: Turns a Raspberry Pi with a USB 3 drive into a Time Capsule replacement for every Mac on your LAN.
+    url: https://github.com/momenbasel/timenest
   - title: Tiny Film Camera
     description: Open-source digital camera with physical controls, film-inspired looks, a 3D-printed enclosure, and a phone-friendly gallery. Supports Raspberry Pi Zero 2 W.
     url: https://github.com/SuveenE/tiny-film-camera
@@ -796,6 +838,9 @@
       - title: VNC Viewer
         description: To remotely control Raspberry Pi desktop. [Android](https://play.google.com/store/apps/details?id=com.realvnc.viewer.android&hl=en)
         url: https://play.google.com/store/apps/details?id=com.realvnc.viewer.android&hl=en
+      - title: Wardterm
+        description: SSH, Mosh and SFTP client with live CPU, memory and disk stats beside the terminal for keeping an eye on your Pis. [Android](https://play.google.com/store/apps/details?id=com.wardterm.android), [iOS](https://apps.apple.com/app/id6831190110)
+        url: https://play.google.com/store/apps/details?id=com.wardterm.android
     - title: iOS
       links:
       - title: RaspController
