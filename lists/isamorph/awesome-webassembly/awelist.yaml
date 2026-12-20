@@ -110,6 +110,9 @@
     - title: Wasmer
       description: WebAssembly runtime for desktop, cloud, and edge.
       url: https://wasmer.io/
+    - title: Forkwake
+      description: Closed local runtime that captures portable JavaScript and WebAssembly continuation cuts at named decisions to branch alternate outcomes.
+      url: https://github.com/nazeeh111/Forkwake
   - title: Libraries
     links:
     - title: wasm-bindgen
@@ -133,6 +136,12 @@
     - title: SpriteStudio Player for wgpu
       description: Rust player for SpriteStudio animations, shipped to the browser as a WebAssembly package that renders with WebGPU (an npm package and a `<ss-player-webgpu>` element).
       url: https://github.com/cri-middleware/SSPlayerForWgpu
+    - title: BTC Migration Kit
+      description: Rust library for Bitcoin wallets, also shipped as a WebAssembly module on npm (`@btcmigrationkit/wasm`), that classifies addresses and outputs under BIP 362 by whether the chain already shows their public key.
+      url: https://github.com/btcmigrationkit/btc-migration-kit
+    - title: PDF Bastion
+      description: TypeScript library that merges, redacts, signs, compresses and renders PDFs in the browser and Node.js, running PDFium and the jSquash image codecs as WebAssembly in workers, with Tesseract OCR as an optional package.
+      url: https://github.com/pdfbastion/pdfbastion
   - title: Tools
     links:
     - title: Wasm Explorer
@@ -165,6 +174,24 @@
     - title: Offline GIF Editor
       description: 100% client-side browser GIF editor, Discord/Slack compressor (gifsicle-wasm), background remover, and WebCodecs MP4/WebP converter with zero uploads.
       url: https://offlinegifeditor.com/
+    - title: VeilPress
+      description: Client-side forensic PDF redaction, self-hosted Tesseract WebAssembly OCR, Auto-PII scrubbing, and Bates exhibit stamping running 100% locally in browser RAM with zero uploads.
+      url: https://lukaslabs.top/veilpress/
+    - title: ZeroLog Proxy Converter
+      description: In-browser Rust/WebAssembly reverse proxy, API gateway, and Kubernetes Ingress/Gateway API config converter supporting 12 platforms (including NGINX, HAProxy, Caddy, Traefik, Envoy, Kong, APISIX, F5 BIG-IP, and NetScaler) with security-loss diagnostics.
+      url: https://github.com/ZerologCH/proxy-converter
+    - title: takhrij
+      description: Offline Rust-to-WebAssembly verification engine for Arabic scriptural citations (Quranic ayat, canonical hadith, and fabricated attribution advisories) compiled into a ~4.0 MB `.wasm` binary running 100% client-side.
+      url: https://codercor.github.io/takhrij/
+    - title: LocalFileKit
+      description: Free in-browser file toolkit whose video compression, video-to-GIF and audio extraction run on a self-hosted ffmpeg.wasm, alongside image and PDF tools; files stay on the device and nothing is uploaded.
+      url: https://www.getlocalfilekit.com/
+    - title: PitchShiftLab
+      description: Free browser-local audio pitch (±12 st, -31.77 ct A432 Hz) and pitch-locked BPM (0.50x–2.00x) studio running Signalsmith Stretch WebAssembly in an AudioWorklet with local WAV/MP3 export and zero server uploads.
+      url: https://pitchshiftlab.com/
+    - title: Qiayan PDF Password Protection
+      description: Sets an opening password on a PDF in the browser using qpdf compiled to WebAssembly.
+      url: https://tools.qiayanai.com/tools/protect-pdf/
   - title: Frameworks
     links:
     - title: Blazor

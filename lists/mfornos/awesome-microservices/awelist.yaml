@@ -213,6 +213,9 @@
       url: https://github.com/hyperium/tonic
 - title: Frontend / UI
   links:
+  - title: htmx
+    description: Library for composing hypermedia UIs from HTML fragments served by independent backend microservices.
+    url: https://htmx.org
   - title: Module Federation
     description: Architectural pattern and runtime for sharing code and micro-frontends.
     url: https://module-federation.io/
@@ -226,9 +229,6 @@
     - title: APISIX
       description: Dynamic, real-time, high-performance open-source cloud-native API gateway.
       url: https://apisix.apache.org/
-    - title: Emissary-ingress
-      description: Kubernetes-native API gateway built on Envoy Proxy.
-      url: https://www.getambassador.io/products/api-gateway
     - title: Envoy
       description: Cloud-native high-performance edge and service proxy.
       url: https://www.envoyproxy.io/
@@ -255,9 +255,6 @@
     - title: Nacos
       description: Dynamic service discovery, configuration, and service management platform.
       url: https://nacos.io/
-    - title: Spring Cloud Config
-      description: Server and client-side support for externalized configuration in a distributed system.
-      url: https://spring.io/projects/spring-cloud-config
     - title: ZooKeeper
       description: Centralized service for configuration, naming, and distributed synchronization.
       url: https://zookeeper.apache.org/
@@ -289,9 +286,6 @@
     - title: Valkey
       description: High-performance open-source in-memory key-value datastore.
       url: https://valkey.io/
-    - title: Zenoh
-      description: Pub/sub/query protocol unifying data in motion, data at rest, and computations.
-      url: https://zenoh.io/
   - title: Job Schedulers / Workload Automation
     links:
     - title: Apache Airflow
@@ -364,12 +358,18 @@
       url: https://prometheus.io/
   - title: Reactivity
     links:
+    - title: Feldera
+      description: Incremental view maintenance (IVM) engine built on DBSP that continuously computes SQL queries over changing data streams without full recomputation.
+      url: https://feldera.com
     - title: Project Reactor
       description: Non-blocking reactive foundation for the JVM.
       url: https://projectreactor.io/
     - title: ReactiveX
       description: Cross-language API for asynchronous programming with observable streams.
       url: https://reactivex.io/
+    - title: RisingWave
+      description: Open-source, PostgreSQL-compatible distributed SQL streaming database for processing real-time event streams and maintaining incremental views.
+      url: https://risingwave.com
   - title: Resilience
     links:
     - title: Chaos Mesh
@@ -415,9 +415,6 @@
     - title: CBOR
       description: Concise Binary Object Representation.
       url: https://cbor.io/
-    - title: Jackson
-      description: High-performance JSON and data-processing suite for the JVM.
-      url: https://github.com/FasterXML/jackson
     - title: MessagePack
       description: Efficient binary serialization format.
       url: https://msgpack.org/
@@ -438,9 +435,9 @@
     - title: CrateDB
       description: Distributed SQL database for real-time analytics.
       url: https://cratedb.com/
-    - title: Elasticsearch
-      description: Distributed search and analytics engine.
-      url: https://www.elastic.co/elasticsearch
+    - title: DuckDB
+      description: High-performance, in-process analytical SQL database system designed for fast local and embedded OLAP workloads.
+      url: https://duckdb.org
     - title: Infinispan
       description: Concurrent distributed key/value datastore used for caching.
       url: https://infinispan.org/
