@@ -1,0 +1,730 @@
+- title: Create
+  description: Tools used for creating CTF challenges
+  links:
+  - title: Kali Linux CTF Blueprints
+    description: Online book on building, testing, and customizing your own Capture the Flag challenges.
+    url: https://www.packtpub.com/eu/networking-and-servers/kali-linux-ctf-blueprints
+  subcategories:
+  - title: Forensics
+    description: Tools used for creating Forensics challenges
+    links:
+    - title: Dnscat2
+      description: Hosts communication through DNS.
+      url: https://github.com/iagox86/dnscat2
+    - title: Kroll Artifact Parser and Extractor (KAPE)
+      description: Triage program.
+      url: https://learn.duffandphelps.com/kape
+    - title: Magnet AXIOM
+      description: Artifact-centric DFIR tool.
+      url: https://www.magnetforensics.com/downloadaxiom
+    - title: Registry Dumper
+      description: Dump your registry.
+      url: http://www.kahusecurity.com/posts/registry_dumper_find_and_dump_hidden_registry_keys.html
+  - title: Platforms
+    description: Projects that can be used to host a CTF
+    links:
+    - title: CTFd
+      description: Platform to host jeopardy style CTFs from ISISLab, NYU Tandon.
+      url: https://github.com/isislab/CTFd
+    - title: echoCTF.RED
+      description: Develop, deploy and maintain your own CTF infrastructure.
+      url: https://github.com/echoCTF/echoCTF.RED
+    - title: FBCTF
+      description: Platform to host Capture the Flag competitions from Facebook.
+      url: https://github.com/facebook/fbctf
+    - title: Haaukins
+      description: A Highly Accessible and Automated Virtualization Platform for Security Education.
+      url: https://github.com/aau-network-security/haaukins
+    - title: HackTheArch
+      description: CTF scoring platform.
+      url: https://github.com/mcpa-stlouis/hack-the-arch
+    - title: Mellivora
+      description: A CTF engine written in PHP.
+      url: https://github.com/Nakiami/mellivora
+    - title: MotherFucking-CTF
+      description: Badass lightweight plaform to host CTFs. No JS involved.
+      url: https://github.com/andreafioraldi/motherfucking-ctf
+    - title: NightShade
+      description: A simple security CTF framework.
+      url: https://github.com/UnrealAkama/NightShade
+    - title: OpenCTF
+      description: CTF in a box. Minimal setup required.
+      url: https://github.com/easyctf/openctf
+    - title: PicoCTF
+      description: The platform used to run picoCTF. A great framework to host any CTF.
+      url: https://github.com/picoCTF/picoCTF
+    - title: PyChallFactory
+      description: Small framework to create/manage/package jeopardy CTF challenges.
+      url: https://github.com/pdautry/py_chall_factory
+    - title: RootTheBox
+      description: A Game of Hackers (CTF Scoreboard & Game Manager).
+      url: https://github.com/moloch--/RootTheBox
+    - title: Scorebot
+      description: Platform for CTFs by Legitbs (Defcon).
+      url: https://github.com/legitbs/scorebot
+    - title: SecGen
+      description: Security Scenario Generator. Creates randomly vulnerable virtual machines.
+      url: https://github.com/cliffe/SecGen
+  - title: Web
+    description: Tools used for creating Web challenges
+    links:
+    - title: Metasploit JavaScript Obfuscator
+      description: ""
+      url: https://github.com/rapid7/metasploit-framework/wiki/How-to-obfuscate-JavaScript-in-Metasploit
+    - title: Uglify
+      description: ""
+      url: https://github.com/mishoo/UglifyJS
+- title: Solve
+  description: Tools used for solving CTF challenges
+  subcategories:
+  - title: Attacks
+    description: Tools used for performing various kinds of attacks
+    links:
+    - title: Bettercap
+      description: Framework to perform MITM (Man in the Middle) attacks.
+      url: https://github.com/bettercap/bettercap
+    - title: Yersinia
+      description: Attack various protocols on layer 2.
+      url: https://github.com/tomac/yersinia
+  - title: Crypto
+    description: Tools used for solving Crypto challenges
+    links:
+    - title: CyberChef
+      description: Web app for analysing and decoding data.
+      url: https://gchq.github.io/CyberChef
+    - title: FeatherDuster
+      description: An automated, modular cryptanalysis tool.
+      url: https://github.com/nccgroup/featherduster
+    - title: Hash Extender
+      description: A utility tool for performing hash length extension attacks.
+      url: https://github.com/iagox86/hash_extender
+    - title: padding-oracle-attacker
+      description: A CLI tool to execute padding oracle attacks.
+      url: https://github.com/KishanBagaria/padding-oracle-attacker
+    - title: PkCrack
+      description: A tool for Breaking PkZip-encryption.
+      url: https://www.unix-ag.uni-kl.de/~conrad/krypto/pkcrack.html
+    - title: QuipQuip
+      description: An online tool for breaking substitution ciphers or vigenere ciphers (without key).
+      url: https://quipqiup.com
+    - title: RSACTFTool
+      description: A tool for recovering RSA private key with various attack.
+      url: https://github.com/Ganapati/RsaCtfTool
+    - title: RSATool
+      description: Generate private key with knowledge of p and q.
+      url: https://github.com/ius/rsatool
+    - title: XORTool
+      description: A tool to analyze multi-byte xor cipher.
+      url: https://github.com/hellman/xortool
+  - title: Bruteforcers
+    description: Tools used for various kind of bruteforcing (passwords etc.)
+    links:
+    - title: Hashcat
+      description: Password Cracker
+      url: https://hashcat.net/hashcat/
+    - title: Hydra
+      description: A parallelized login cracker which supports numerous protocols to attack
+      url: https://tools.kali.org/password-attacks/hydra
+    - title: John The Jumbo
+      description: Community enhanced version of John the Ripper.
+      url: https://github.com/magnumripper/JohnTheRipper
+    - title: John The Ripper
+      description: Password Cracker.
+      url: http://www.openwall.com/john/
+    - title: Nozzlr
+      description: Nozzlr is a bruteforce framework, trully modular and script-friendly.
+      url: https://github.com/intrd/nozzlr
+    - title: Ophcrack
+      description: Windows password cracker based on rainbow tables.
+      url: http://ophcrack.sourceforge.net/
+    - title: Patator
+      description: Patator is a multi-purpose brute-forcer, with a modular design.
+      url: https://github.com/lanjelot/patator
+    - title: Turbo Intruder
+      description: Burp Suite extension for sending large numbers of HTTP requests
+      url: https://portswigger.net/research/turbo-intruder-embracing-the-billion-request-attack
+  - title: Exploits
+    description: Tools used for solving Exploits challenges
+    links:
+    - title: DLLInjector
+      description: Inject dlls in processes.
+      url: https://github.com/OpenSecurityResearch/dllinjector
+    - title: libformatstr
+      description: Simplify format string exploitation.
+      url: https://github.com/hellman/libformatstr
+    - title: Metasploit
+      description: Penetration testing software.
+      url: http://www.metasploit.com/
+    - title: Cheatsheet
+      description: ""
+      url: https://www.comparitech.com/net-admin/metasploit-cheat-sheet/
+    - title: one_gadget
+      description: A tool to find the one gadget `execve('/bin/sh', NULL, NULL)` call.
+      url: https://github.com/david942j/one_gadget
+    - title: Pwntools
+      description: CTF Framework for writing exploits.
+      url: https://github.com/Gallopsled/pwntools
+    - title: Qira
+      description: QEMU Interactive Runtime Analyser.
+      url: https://github.com/BinaryAnalysisPlatform/qira
+    - title: ROP Gadget
+      description: Framework for ROP exploitation.
+      url: https://github.com/JonathanSalwan/ROPgadget
+    - title: V0lt
+      description: Security CTF Toolkit.
+      url: https://github.com/P1kachu/v0lt
+  - title: Forensics
+    description: Tools used for solving Forensics challenges
+    links:
+    - title: Aircrack-Ng
+      description: Crack 802.11 WEP and WPA-PSK keys.
+      url: http://www.aircrack-ng.org/
+    - title: Audacity
+      description: Analyze sound files (mp3, m4a, whatever).
+      url: http://sourceforge.net/projects/audacity/
+    - title: Bkhive and Samdump2
+      description: Dump SYSTEM and SAM files.
+      url: http://sourceforge.net/projects/ophcrack/files/samdump2/
+    - title: CFF Explorer
+      description: PE Editor.
+      url: http://www.ntcore.com/exsuite.php
+    - title: Creddump
+      description: Dump windows credentials.
+      url: https://github.com/moyix/creddump
+    - title: DVCS Ripper
+      description: Rips web accessible (distributed) version control systems.
+      url: https://github.com/kost/dvcs-ripper
+    - title: Exif Tool
+      description: Read, write and edit file metadata.
+      url: http://www.sno.phy.queensu.ca/~phil/exiftool/
+    - title: Extundelete
+      description: Used for recovering lost data from mountable images.
+      url: http://extundelete.sourceforge.net/
+    - title: Fibratus
+      description: Tool for exploration and tracing of the Windows kernel.
+      url: https://github.com/rabbitstack/fibratus
+    - title: Foremost
+      description: Extract particular kind of files using headers.
+      url: http://foremost.sourceforge.net/
+    - title: Fsck.ext4
+      description: Used to fix corrupt filesystems.
+      url: http://linux.die.net/man/8/fsck.ext3
+    - title: Malzilla
+      description: Malware hunting tool.
+      url: http://malzilla.sourceforge.net/
+    - title: NetworkMiner
+      description: Network Forensic Analysis Tool.
+      url: http://www.netresec.com/?page=NetworkMiner
+    - title: PDF Streams Inflater
+      description: Find and extract zlib files compressed in PDF files.
+      url: http://malzilla.sourceforge.net/downloads.html
+    - title: Pngcheck
+      description: Verifies the integrity of PNG and dump all of the chunk-level information in human-readable form.
+      url: http://www.libpng.org/pub/png/apps/pngcheck.html
+    - title: ResourcesExtract
+      description: Extract various filetypes from exes.
+      url: http://www.nirsoft.net/utils/resources_extract.html
+    - title: Shellbags
+      description: "Investigate NT\\_USER.dat files."
+      url: https://github.com/williballenthin/shellbags
+    - title: Snow
+      description: A Whitespace Steganography Tool.
+      url: https://sbmlabs.com/notes/snow_whitespace_steganography_tool
+    - title: USBRip
+      description: Simple CLI forensics tool for tracking USB device artifacts (history of USB events) on GNU/Linux.
+      url: https://github.com/snovvcrash/usbrip
+    - title: Volatility
+      description: To investigate memory dumps.
+      url: https://github.com/volatilityfoundation/volatility
+    - title: Wireshark
+      description: Used to analyze pcap or pcapng files
+      url: https://www.wireshark.org
+    - title: OfflineRegistryView
+      description: Simple tool for Windows that allows you to read offline Registry files from external drive and view the desired Registry key in .reg file format.
+      url: https://www.nirsoft.net/utils/offline_registry_view.html
+    - title: Registry Viewer®
+      description: Used to view Windows registries.
+      url: https://accessdata.com/product-download/registry-viewer-2-0-0
+  - title: Networking
+    description: Tools used for solving Networking challenges
+    links:
+    - title: Masscan
+      description: Mass IP port scanner, TCP port scanner.
+      url: https://github.com/robertdavidgraham/masscan
+    - title: Monit
+      description: A linux tool to check a host on the network (and other non-network activities).
+      url: https://linoxide.com/monitoring-2/monit-linux/
+    - title: Nipe
+      description: Nipe is a script to make Tor Network your default gateway.
+      url: https://github.com/GouveaHeitor/nipe
+    - title: Nmap
+      description: An open source utility for network discovery and security auditing.
+      url: https://nmap.org/
+    - title: Wireshark
+      description: Analyze the network dumps.
+      url: https://www.wireshark.org/
+    - title: Zeek
+      description: An open-source network security monitor.
+      url: https://www.zeek.org
+    - title: Zmap
+      description: An open-source network scanner.
+      url: https://zmap.io/
+  - title: Reversing
+    description: Tools used for solving Reversing challenges
+    links:
+    - title: Androguard
+      description: Reverse engineer Android applications.
+      url: https://github.com/androguard/androguard
+    - title: Angr
+      description: platform-agnostic binary analysis framework.
+      url: https://github.com/angr/angr
+    - title: Apk2Gold
+      description: Yet another Android decompiler.
+      url: https://github.com/lxdvs/apk2gold
+    - title: ApkTool
+      description: Android Decompiler.
+      url: http://ibotpeaches.github.io/Apktool/
+    - title: Barf
+      description: Binary Analysis and Reverse engineering Framework.
+      url: https://github.com/programa-stic/barf-project
+    - title: Binary Ninja
+      description: Binary analysis framework.
+      url: https://binary.ninja/
+    - title: BinUtils
+      description: Collection of binary tools.
+      url: http://www.gnu.org/software/binutils/binutils.html
+    - title: BinWalk
+      description: Analyze, reverse engineer, and extract firmware images.
+      url: https://github.com/devttys0/binwalk
+    - title: Boomerang
+      description: Decompile x86/SPARC/PowerPC/ST-20 binaries to C.
+      url: https://github.com/BoomerangDecompiler/boomerang
+    - title: ctf_import
+      description: run basic functions from stripped binaries cross platform.
+      url: https://github.com/docileninja/ctf_import
+    - title: cwe_checker
+      description: cwe_checker finds vulnerable patterns in binary executables.
+      url: https://github.com/fkie-cad/cwe_checker
+    - title: demovfuscator
+      description: A work-in-progress deobfuscator for movfuscated binaries.
+      url: https://github.com/kirschju/demovfuscator
+    - title: Frida
+      description: Dynamic Code Injection.
+      url: https://github.com/frida/
+    - title: GDB
+      description: The GNU project debugger.
+      url: https://www.gnu.org/software/gdb/
+    - title: GEF
+      description: GDB plugin.
+      url: https://github.com/hugsy/gef
+    - title: Ghidra
+      description: Open Source suite of reverse engineering tools. Similar to IDA Pro.
+      url: https://ghidra-sre.org/
+    - title: Hopper
+      description: Reverse engineering tool (disassembler) for OSX and Linux.
+      url: http://www.hopperapp.com/
+    - title: IDA Pro
+      description: Most used Reversing software.
+      url: https://www.hex-rays.com/products/ida/
+    - title: Jadx
+      description: Decompile Android files.
+      url: https://github.com/skylot/jadx
+    - title: Java Decompilers
+      description: An online decompiler for Java and Android APKs.
+      url: http://www.javadecompilers.com
+    - title: Krakatau
+      description: Java decompiler and disassembler.
+      url: https://github.com/Storyyeller/Krakatau
+    - title: Objection
+      description: Runtime Mobile Exploration.
+      url: https://github.com/sensepost/objection
+    - title: PEDA
+      description: GDB plugin (only python2.7).
+      url: https://github.com/longld/peda
+    - title: Pin
+      description: A dynamic binary instrumentaion tool by Intel.
+      url: https://software.intel.com/en-us/articles/pin-a-dynamic-binary-instrumentation-tool
+    - title: PINCE
+      description: GDB front-end/reverse engineering tool, focused on game-hacking and automation.
+      url: https://github.com/korcankaraokcu/PINCE
+    - title: PinCTF
+      description: A tool which uses intel pin for Side Channel Analysis.
+      url: https://github.com/ChrisTheCoolHut/PinCTF
+    - title: Plasma
+      description: An interactive disassembler for x86/ARM/MIPS which can generate indented pseudo-code with colored syntax.
+      url: https://github.com/joelpx/plasma
+    - title: Pwndbg
+      description: A GDB plugin that provides a suite of utilities to hack around GDB easily.
+      url: https://github.com/pwndbg/pwndbg
+    - title: radare2
+      description: A portable reversing framework.
+      url: https://github.com/radare/radare2
+    - title: Triton
+      description: Dynamic Binary Analysis (DBA) framework.
+      url: https://github.com/JonathanSalwan/Triton/
+    - title: Uncompyle
+      description: Decompile Python 2.7 binaries (.pyc).
+      url: https://github.com/gstarnberger/uncompyle
+    - title: WinDbg
+      description: Windows debugger distributed by Microsoft.
+      url: http://www.windbg.org/
+    - title: Xocopy
+      description: Program that can copy executables with execute, but no read permission.
+      url: http://reverse.lostrealm.com/tools/xocopy.html
+    - title: Z3
+      description: A theorem prover from Microsoft Research.
+      url: https://github.com/Z3Prover/z3
+    - title: Detox
+      description: A Javascript malware analysis tool.
+      url: http://relentless-coding.org/projects/jsdetox/install
+    - title: Revelo
+      description: Analyze obfuscated Javascript code.
+      url: http://www.kahusecurity.com/posts/revelo_javascript_deobfuscator.html
+    - title: RABCDAsm
+      description: Collection of utilities including an ActionScript 3 assembler/disassembler.
+      url: https://github.com/CyberShadow/RABCDAsm
+    - title: Swftools
+      description: Collection of utilities to work with SWF files.
+      url: http://www.swftools.org/
+    - title: Xxxswf
+      description: A Python script for analyzing Flash files.
+      url: https://bitbucket.org/Alexander_Hanel/xxxswf
+  - title: Services
+    description: Various kind of useful services available around the internet
+    links:
+    - title: CSWSH
+      description: Cross-Site WebSocket Hijacking Tester.
+      url: http://cow.cat/cswsh.html
+    - title: Request Bin
+      description: Lets you inspect http requests to a particular url.
+      url: https://requestbin.com/
+  - title: Steganography
+    description: Tools used for solving Steganography challenges
+    links:
+    - title: AperiSolve
+      description: Aperi'Solve is a platform which performs layer analysis on image (open-source).
+      url: https://aperisolve.fr/
+    - title: Convert
+      description: Convert images b/w formats and apply filters.
+      url: http://www.imagemagick.org/script/convert.php
+    - title: Exif
+      description: Shows EXIF information in JPEG files.
+      url: http://manpages.ubuntu.com/manpages/trusty/man1/exif.1.html
+    - title: Exiftool
+      description: Read and write meta information in files.
+      url: https://linux.die.net/man/1/exiftool
+    - title: Exiv2
+      description: Image metadata manipulation tool.
+      url: http://www.exiv2.org/manpage.html
+    - title: Image Steganography
+      description: Embeds text and files in images with optional encryption. Easy-to-use UI.
+      url: https://sourceforge.net/projects/image-steg/
+    - title: Image Steganography Online
+      description: This is a client-side Javascript tool to steganographically hide images inside the lower "bits" of other images
+      url: https://incoherency.co.uk/image-steganography
+    - title: ImageMagick
+      description: Tool for manipulating images.
+      url: http://www.imagemagick.org/script/index.php
+    - title: Outguess
+      description: Universal steganographic tool.
+      url: https://www.freebsd.org/cgi/man.cgi?query=outguess+&apropos=0&sektion=0&manpath=FreeBSD+Ports+5.1-RELEASE&format=html
+    - title: Pngtools
+      description: For various analysis related to PNGs.
+      url: https://packages.debian.org/sid/pngtools
+    - title: SmartDeblur
+      description: Used to deblur and fix defocused images.
+      url: https://github.com/Y-Vladimir/SmartDeblur
+    - title: Steganabara
+      description: Tool for stegano analysis written in Java.
+      url: https://www.openhub.net/p/steganabara
+    - title: SteganographyOnline
+      description: Online steganography encoder and decoder.
+      url: https://stylesuxx.github.io/steganography/
+    - title: Stegbreak
+      description: Launches brute-force dictionary attacks on JPG image.
+      url: https://linux.die.net/man/1/stegbreak
+    - title: StegCracker
+      description: Steganography brute-force utility to uncover hidden data inside files.
+      url: https://github.com/Paradoxis/StegCracker
+    - title: stegextract
+      description: Detect hidden files and text in images.
+      url: https://github.com/evyatarmeged/stegextract
+    - title: Steghide
+      description: Hide data in various kind of images.
+      url: http://steghide.sourceforge.net/
+    - title: StegOnline
+      description: Conduct a wide range of image steganography operations, such as concealing/revealing files hidden within bits (open-source).
+      url: https://georgeom.net/StegOnline/upload
+    - title: Stegsolve
+      description: Apply various steganography techniques to images.
+      url: http://www.caesum.com/handbook/Stegsolve.jar
+    - title: Zsteg
+      description: PNG/BMP analysis.
+      url: https://github.com/zed-0xff/zsteg/
+  - title: Web
+    description: Tools used for solving Web challenges
+    links:
+    - title: BurpSuite
+      description: A graphical tool to testing website security.
+      url: https://portswigger.net/burp
+    - title: Commix
+      description: Automated All-in-One OS Command Injection and Exploitation Tool.
+      url: https://github.com/commixproject/commix
+    - title: Hackbar
+      description: Firefox addon for easy web exploitation.
+      url: https://addons.mozilla.org/en-US/firefox/addon/hackbartool/
+    - title: OWASP ZAP
+      description: Intercepting proxy to replay, debug, and fuzz HTTP requests and responses
+      url: https://www.owasp.org/index.php/Projects/OWASP_Zed_Attack_Proxy_Project
+    - title: Postman
+      description: Add on for chrome for debugging network requests.
+      url: https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop?hl=en
+    - title: Raccoon
+      description: A high performance offensive security tool for reconnaissance and vulnerability scanning.
+      url: https://github.com/evyatarmeged/Raccoon
+    - title: SQLMap
+      description: Automatic SQL injection and database takeover tool. ```pip install sqlmap```
+      url: https://github.com/sqlmapproject/sqlmap
+    - title: W3af
+      description: Web Application Attack and Audit Framework.
+      url: https://github.com/andresriancho/w3af
+    - title: XSSer
+      description: Automated XSS testor.
+      url: http://xsser.sourceforge.net/
+- title: Resources
+  description: Where to discover about CTF
+  subcategories:
+  - title: Operating Systems
+    description: Penetration testing and security lab Operating Systems
+    links:
+    - title: Android Tamer
+      description: Based on Debian.
+      url: https://androidtamer.com/
+    - title: BackBox
+      description: Based on Ubuntu.
+      url: https://backbox.org/
+    - title: BlackArch Linux
+      description: Based on Arch Linux.
+      url: https://blackarch.org/
+    - title: Fedora Security Lab
+      description: Based on Fedora.
+      url: https://labs.fedoraproject.org/security/
+    - title: Kali Linux
+      description: Based on Debian.
+      url: https://www.kali.org/
+    - title: Parrot Security OS
+      description: Based on Debian.
+      url: https://www.parrotsec.org/
+    - title: Pentoo
+      description: Based on Gentoo.
+      url: http://www.pentoo.ch/
+    - title: URIX OS
+      description: Based on openSUSE.
+      url: http://urix.us/
+    - title: Wifislax
+      description: Based on Slackware.
+      url: http://www.wifislax.com/
+    - title: Flare VM
+      description: Based on Windows.
+      url: https://github.com/fireeye/flare-vm/
+    - title: REMnux
+      description: Based on Debian.
+      url: https://remnux.org/
+  - title: Starter Packs
+    description: Collections of installer scripts, useful tools
+    links:
+    - title: CTF Tools
+      description: Collection of setup scripts to install various security research tools.
+      url: https://github.com/zardus/ctf-tools
+    - title: LazyKali
+      description: A 2016 refresh of LazyKali which simplifies install of tools and configuration.
+      url: https://github.com/jlevitsk/lazykali
+  - title: Tutorials
+    description: Tutorials to learn how to play CTFs
+    links:
+    - title: CTF Field Guide
+      description: Field Guide by Trails of Bits.
+      url: https://trailofbits.github.io/ctf/
+    - title: CTF Resources
+      description: Start Guide maintained by community.
+      url: http://ctfs.github.io/resources/
+    - title: How to Get Started in CTF
+      description: Short guideline for CTF beginners by Endgame
+      url: https://www.endgame.com/blog/how-get-started-ctf
+    - title: Intro. to CTF Course
+      description: A free course that teaches beginners the basics of forensics, crypto, and web-ex.
+      url: https://www.hoppersroppers.org/courseCTF.html
+    - title: IppSec
+      description: Video tutorials and walkthroughs of popular CTF platforms.
+      url: https://www.youtube.com/channel/UCa6eh7gCkpPo5XXUDfygQQA
+    - title: LiveOverFlow
+      description: Video tutorials on Exploitation.
+      url: https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w
+    - title: MIPT CTF
+      description: A small course for beginners in CTFs (in Russian).
+      url: https://github.com/xairy/mipt-ctf
+  - title: Wargames
+    description: Always online CTFs
+    links:
+    - title: Backdoor
+      description: Security Platform by SDSLabs.
+      url: https://backdoor.sdslabs.co/
+    - title: Crackmes
+      description: Reverse Engineering Challenges.
+      url: https://crackmes.one/
+    - title: CryptoHack
+      description: Fun cryptography challenges.
+      url: https://cryptohack.org/
+    - title: echoCTF.RED
+      description: Online CTF with a variety of targets to attack.
+      url: https://echoctf.red/
+    - title: Exploit Exercises
+      description: Variety of VMs to learn variety of computer security issues.
+      url: https://exploit-exercises.lains.space/
+    - title: Exploit.Education
+      description: Variety of VMs to learn variety of computer security issues.
+      url: http://exploit.education
+    - title: Gracker
+      description: Binary challenges having a slow learning curve, and write-ups for each level.
+      url: https://github.com/Samuirai/gracker
+    - title: Hack The Box
+      description: Weekly CTFs for all types of security enthusiasts.
+      url: https://www.hackthebox.eu
+    - title: Hack This Site
+      description: Training ground for hackers.
+      url: https://www.hackthissite.org/
+    - title: Hacker101
+      description: CTF from HackerOne
+      url: https://www.hacker101.com/
+    - title: Hacking-Lab
+      description: Ethical hacking, computer network and security challenge platform.
+      url: https://hacking-lab.com/
+    - title: Hone Your Ninja Skills
+      description: Web challenges starting from basic ones.
+      url: https://honeyourskills.ninja/
+    - title: IO
+      description: Wargame for binary challenges.
+      url: http://io.netgarage.org/
+    - title: Microcorruption
+      description: Embedded security CTF.
+      url: https://microcorruption.com
+    - title: Over The Wire
+      description: Wargame maintained by OvertheWire Community.
+      url: http://overthewire.org/wargames/
+    - title: PentesterLab
+      description: Variety of VM and online challenges (paid).
+      url: https://pentesterlab.com/
+    - title: PicoCTF
+      description: All year round ctf game. Questions from the yearly picoCTF competition.
+      url: https://2019game.picoctf.com
+    - title: PWN Challenge
+      description: Binary Exploitation Wargame.
+      url: http://pwn.eonew.cn/
+    - title: Pwnable.kr
+      description: Pwn Game.
+      url: http://pwnable.kr/
+    - title: Pwnable.tw
+      description: Binary wargame.
+      url: https://pwnable.tw/
+    - title: Pwnable.xyz
+      description: Binary Exploitation Wargame.
+      url: https://pwnable.xyz/
+    - title: Reversin.kr
+      description: Reversing challenge.
+      url: http://reversing.kr/
+    - title: Ringzer0Team
+      description: Ringzer0 Team Online CTF.
+      url: https://ringzer0team.com/
+    - title: Root-Me
+      description: Hacking and Information Security learning platform.
+      url: https://www.root-me.org/
+    - title: ROP Wargames
+      description: ROP Wargames.
+      url: https://github.com/xelenonz/game
+    - title: SANS HHC
+      description: Challenges with a holiday theme released annually and maintained by SANS.
+      url: https://holidayhackchallenge.com/past-challenges/
+    - title: SmashTheStack
+      description: A variety of wargames maintained by the SmashTheStack Community.
+      url: http://smashthestack.org/
+    - title: Viblo CTF
+      description: Various amazing CTF challenges, in many different categories. Has both Practice mode and Contest mode.
+      url: https://ctf.viblo.asia
+    - title: VulnHub
+      description: VM-based for practical in digital security, computer application & network administration.
+      url: https://www.vulnhub.com/
+    - title: W3Challs
+      description: A penetration testing training platform, which offers various computer challenges, in various categories.
+      url: https://w3challs.com
+    - title: WebHacking
+      description: Hacking challenges for web.
+      url: http://webhacking.kr
+    - title: Damn Vulnerable Web Application
+      description: PHP/MySQL web application that is damn vulnerable.
+      url: http://www.dvwa.co.uk/
+    - title: Juice Shop CTF
+      description: Scripts and tools for hosting a CTF on [OWASP Juice Shop](https://www.owasp.org/index.php/OWASP_Juice_Shop_Project) easily.
+      url: https://github.com/bkimminich/juice-shop-ctf
+  - title: Websites
+    description: Various general websites about and on CTF
+    links:
+    - title: Awesome CTF Cheatsheet
+      description: CTF Cheatsheet.
+      url: "https://github.com/uppusaikiran/awesome-ctf-cheatsheet#awesome-ctf-cheatsheet-"
+    - title: CTF Time
+      description: General information on CTF occuring around the worlds.
+      url: https://ctftime.org/
+    - title: Reddit Security CTF
+      description: Reddit CTF category.
+      url: http://www.reddit.com/r/securityctf
+  - title: Wikis
+    description: Various Wikis available for learning about CTFs
+    links:
+    - title: Bamboofox
+      description: Chinese resources to learn CTF.
+      url: https://bamboofox.github.io/
+    - title: bi0s Wiki
+      description: Wiki from team bi0s.
+      url: https://teambi0s.gitlab.io/bi0s-wiki/
+    - title: CTF Cheatsheet
+      description: CTF tips and tricks.
+      url: https://uppusaikiran.github.io/hacking/Capture-the-Flag-CheatSheet/
+    - title: ISIS Lab
+      description: CTF Wiki by Isis lab.
+      url: https://github.com/isislab/Project-Ideas/wiki
+    - title: OpenToAll
+      description: CTF tips by OTA CTF team members.
+      url: https://github.com/OpenToAllCTF/Tips
+  - title: Writeups Collections
+    description: Collections of CTF write-ups
+    links:
+    - title: 0e85dc6eaf
+      description: Write-ups for CTF challenges by 0e85dc6eaf
+      url: https://github.com/0e85dc6eaf/CTF-Writeups
+    - title: Captf
+      description: Dumped CTF challenges and materials by psifertex.
+      url: http://captf.com/
+    - title: CTF write-ups (community)
+      description: CTF challenges + write-ups archive maintained by the community.
+      url: https://github.com/ctfs/
+    - title: CTFTime Scrapper
+      description: Scraps all writeup from CTF Time and organize which to read first.
+      url: https://github.com/abdilahrf/CTFWriteupScrapper
+    - title: HackThisSite
+      description: CTF write-ups repo maintained by HackThisSite team.
+      url: https://github.com/HackThisSite/CTF-Writeups
+    - title: Mzfr
+      description: CTF competition write-ups by mzfr
+      url: https://github.com/mzfr/ctf-writeups/
+    - title: pwntools writeups
+      description: A collection of CTF write-ups all using pwntools.
+      url: https://github.com/Gallopsled/pwntools-write-ups
+    - title: SababaSec
+      description: A collection of CTF write-ups by the SababaSec team
+      url: https://github.com/SababaSec/ctf-writeups
+    - title: Shell Storm
+      description: CTF challenge archive maintained by Jonathan Salwan.
+      url: http://shell-storm.org/repo/CTF/
+    - title: Smoke Leet Everyday
+      description: CTF write-ups repo maintained by SmokeLeetEveryday team.
+      url: https://github.com/smokeleeteveryday/CTF_WRITEUPS

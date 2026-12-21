@@ -58,9 +58,6 @@
     - title: Bazaar
       description: Discover and collaborate on internal projects within your organization.
       url: https://github.com/backstage/community-plugins/tree/main/workspaces/bazaar/plugins/bazaar
-    - title: backstage-aws-cloudformation-plugin
-      description: Manage AWS CloudFormation stacks.
-      url: https://github.com/purple-technology/backstage-aws-cloudformation-plugin
     - title: aws-lambda
       description: Manage and monitor your AWS Lambda functions.
       url: https://roadie.io/backstage/plugins/aws-lambda/
@@ -79,9 +76,9 @@
     - title: Port Plugin
       description: Sync data from across your stack into scorecards and dashboards.
       url: https://www.port.io/blog/top-5-backstage-plugins
-    - title: Env0 Plugin
+    - title: env zero Plugin
       description: Manage Infrastructure as Code (IaC) workflows and self-service provisioning.
-      url: https://www.env0.com/blog/new-backstage-plugin-manage-and-deploy-iac-from-your-internal-developer-portal
+      url: https://www.envzero.com/blog/new-backstage-plugin-manage-and-deploy-iac-from-your-internal-developer-portal
     - title: Tech Insights Scorecards
       description: Automate service maturity scorecards with centralized checks across your catalog.
       url: https://roadie.io/backstage/plugins/tech-insights/
@@ -151,7 +148,10 @@
     url: https://backstage.io/docs/local-dev/cli-overview
   - title: Upgrade Helper
     description: Compare versions and plan dependency updates for Backstage upgrades.
-    url: https://backstage.github.io/upgrade-helper/?to=1.54.0
+    url: https://backstage.github.io/upgrade-helper/?to=1.57.0
+  - title: Backstage Codemods
+    description: Official codemod recipes for automating Backstage and plugin upgrades.
+    url: https://github.com/backstage/codemods
   - title: Docker
     description: Run Backstage in Docker containers.
     url: https://github.com/backstage/backstage/blob/master/contrib/docker/
@@ -200,6 +200,9 @@
     - title: Creating a Plugin for Backstage
       description: Learn how to create a plugin for Backstage.
       url: https://www.youtube.com/watch?v=lLLw3tcBwWw
+    - title: BackstageCon 2026 Salt Lake City playlist
+      description: Recorded talks from the Salt Lake City conference.
+      url: https://www.youtube.com/watch?v=luQugrv4NUI&list=PLO73UYEHPMhA
     - title: BackstageCon 2026 Amsterdam playlist
       description: Recorded talks from the Amsterdam conference.
       url: https://www.youtube.com/watch?v=93M6jStFEf4&list=PL8iP9yIjU0Q0eZv3LncHLG3g5itFec995
@@ -220,6 +223,12 @@
     - title: BackstageCon + KubeCon EU 2026 Amsterdam
       description: Schedule, CFP, and maintainer sessions for the Amsterdam event.
       url: https://backstage.io/blog/2026/04/20/backstagecon-kubecon-26-amsterdam
+    - title: BackstageCon + KubeCon NA 2026 Salt Lake City
+      description: Highlights, talk links, and roadmap news from the Salt Lake City event.
+      url: https://backstage.io/blog/2026/12/01/backstagecon-kubecon-na-26-salt-lake-city
+    - title: How an AI Assistant Takes the First Pass at Backstage Support Questions
+      description: How maintainers use an AI assistant to answer community questions and improve docs.
+      url: https://backstage.io/blog/2026/12/15/ai-assistant-backstage-support
     - title: Backstage in Production Becomes a Platform Operating System
       description: What changes when your portal grows into the primary interface for onboarding, templates, and permissions.
       url: https://drodil.medium.com/backstage-in-production-becomes-a-platform-operating-system-f1ecd0b6fb7b
@@ -235,9 +244,12 @@
     - title: Backstage Does Not Need More Plugins, It Needs Better Gardens
       description: Why a few well-maintained integrations beat a large plugin count.
       url: https://drodil.medium.com/backstage-does-not-need-more-plugins-it-needs-better-gardens-3f9dfdc0d131
-    - title: Backstage v1.54.0 Release Notes
-      description: Latest stable minor release with platform updates and bug fixes ([v1.54.6](https://github.com/backstage/backstage/releases/tag/v1.54.6) latest patch).
-      url: https://backstage.io/docs/releases/v1.54.0/
+    - title: Automating Backstage Upgrades with Codemods
+      description: Official codemod recipes for the mechanical parts of Backstage upgrades.
+      url: https://backstage.io/blog/2026/10/02/automating-backstage-upgrades-with-codemods
+    - title: Backstage v1.57.0 Release Notes
+      description: Latest stable minor release with platform updates and bug fixes ([v1.57.4](https://github.com/backstage/backstage/releases/tag/v1.57.4) latest patch).
+      url: https://backstage.io/docs/releases/v1.57.0/
     - title: Backstage Security Audit 2024
       description: Independent security audit results, findings, and remediation summary.
       url: https://backstage.io/blog/2024/12/17/backstage-security-audit-2024/
@@ -264,6 +276,6 @@
   - title: KubeStellar Console
     description: Multi-cluster Kubernetes management portal complementary to Backstage; provides cluster health, GitOps, RBAC management and AI-assisted operations for platform engineering teams.
     url: https://github.com/kubestellar/console
-  - title: OpenChoreo
-    description: CNCF Sandbox open-source internal developer platform for Kubernetes with a Backstage-powered developer portal, CI/CD, GitOps, and observability built in.
-    url: https://openchoreo.dev/
+  - title: OpenRiti
+    description: CNCF Sandbox open-source internal developer platform for Kubernetes (formerly OpenChoreo) with a Backstage-powered developer portal, CI/CD, GitOps, and observability built in.
+    url: https://openriti.dev/

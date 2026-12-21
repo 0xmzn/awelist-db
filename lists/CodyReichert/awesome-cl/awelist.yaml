@@ -983,6 +983,27 @@
     - title: Native Android applications with Slime-style development
       description: see [evergreen-compose](https://github.com/atgreen/evergreen-compose)
       url: https://github.com/atgreen/evergreen-compose
+  - title: Targetting WASM
+    description: "WASM is the main or one of the available platform targets:"
+    links:
+    - title: Miricl
+      description: a Common Lisp implementation for browsers, Node.js and Wasmtime, with an interactive interpreter, a self-hosted native Wasm compiler, and a whole-program optimizer. LGPL3.
+      url: https://github.com/ak-coram/miricl
+    - title: browser REPL
+      description: ""
+      url: https://ak-coram.github.io/miricl/
+    - title: Clysm
+      description: Common Lisp implementation that compiles to WebAssembly GC. Runs on Node.js and in the browser at about the speed of SBCL. MIT.
+      url: https://github.com/cxxxr/clysm
+    - title: browser REPL
+      description: ""
+      url: https://cxxxr.github.io/clysm/
+    - title: Lem in the browser
+      description: (22MB)
+      url: https://cxxxr.github.io/lem/
+    - title: Clairn
+      description: A web browser written from scratch in Common Lisp. MIT.
+      url: https://github.com/cxxxr/clairn
   - title: Other implementations
     links:
     - title: AmiLisp

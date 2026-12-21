@@ -246,6 +246,9 @@
     - title: omz-plus
       description: pre-processes the builtin Oh-My-Zsh variables you're already using. By sourcing OMZ Plus! right before you source Oh-My-Zsh, it detects git-hosted plugins, handles cloning and symlinking, and then scrubs those variables back to the basics so that they are ready for [oh-my-zsh](https://ohmyz.sh/) to use
       url: https://github.com/mattmc3/omz-plus
+    - title: sashko-bash
+      description: ZSH and bash setup for macOS and Linux on Oh-My-Zsh and Starship, with short aliases for docker, git and tmux, a searchable menu of every command, 15 themes, a guided installer with backups and undo, and `ask` to send command output to a local Ollama model or an AI CLI.
+      url: https://github.com/strtp-org/sashko-bash
     - title: Sexy Shell Config
       description: One-command ZSH setup for Apple Silicon macOS, Ubuntu, Debian and WSL2, including Oh My Zsh, Powerlevel10k, Fastfetch, automatic dependency installation, built-in help and configuration backup and restore.
       url: https://github.com/Hype-Cloud/sexy-shell-config
@@ -789,6 +792,9 @@
   - title: blackbox
     description: Stack Exchange's toolkit for storing keys/credentials securely in a `git` repository.
     url: https://github.com/StackExchange/blackbox
+  - title: bm
+    description: Bookmarks directories and files. Jumps to a bookmarked directory or inserts bookmarks into the command line, using [fzf](https://github.com/junegunn/fzf).
+    url: https://github.com/Maxproto/zsh-bm
   - title: bob
     description: Plugin for [bob](https://github.com/MordechaiHadad/bob) a cross-platform and easy-to-use Neovim version manager.
     url: https://github.com/wintermi/zsh-bob
@@ -3162,9 +3168,6 @@
   - title: snr
     description: Passes the selected output of the first command to the next.
     url: https://github.com/raisedadead/zsh-snr
-  - title: SocialMediaScraper
-    description: Adds offline social-data request planning from JSON files and cached operation ID completion for ZSH.
-    url: https://github.com/shisan12323/zsh-socialmediascraper
   - title: solarized-man
     description: A modified version of [Oh-My-ZSH](https://ohmyz.sh/)'s plugin colored-man-pages, optimized for the [solarized dark](https://github.com/altercation/solarized/blob/master/iterm2-colors-solarized/Solarized%20Dark.itermcolors) theme in the terminal.
     url: https://github.com/zlsun/solarized-man
@@ -3234,6 +3237,9 @@
   - title: statify
     description: Plugin that does basic statistical analysis.
     url: https://github.com/vladmrnv/statify
+  - title: steve
+    description: "Press ? at an empty zsh prompt and ask for something. steve opens a box under the prompt and hands your request to a coding-agent CLI you already use (Claude Code by default). For a \"how do I…\" request the agent suggests one command: Tab puts it on your prompt, and Enter runs it (after the approval box if the command is not read-only)."
+    url: https://github.com/chasebank87/steve
   - title: sublime
     description: Same as the official [Sublime](https://www.sublimetext.com/) plugin for [Oh My Zsh](https://ohmyz.sh/), but this opens files in the current Sublime window, if there is one already open.
     url: https://github.com/valentinocossar/sublime
@@ -5807,6 +5813,9 @@
   - title: gozilla-lite
     description: "Based on [oh-my-zsh](https://ohmyz.sh)'s built-in [gozilla](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes#gozilla) theme. Includes decorators for the current directory, `git` branch, and a live `git` status in the right-hand prompt."
     url: https://github.com/jannik-el/gozilla-lite
+  - title: gpy
+    description: A small background agent watches your repositories, so the prompt shows git and language state without running git status on every command. Can import starship prompts, palettes (including [tinted-theming]b(https://github.com/tinted-theming/schemes) base16/base24 themes), displays language versions.
+    url: https://github.com/jpease/gpy
   - title: grayt
     description: Simple yet informative theme that includes `git` decorations and the return status of the last command.
     url: https://github.com/evanthegrayt/grayt-zsh-theme
@@ -6299,6 +6308,9 @@
   - title: llama
     description: Minimalist theme used by discerning llamas.
     url: https://github.com/PsychoLlama/llama.zsh-theme
+  - title: lodash
+    description: Includes decorators for current directory, git status and node version.
+    url: https://github.com/lucaspdroz/lodash-zsh-theme
   - title: logico
     description: Has `git` decorations. Shows remote status and indicator for vi-mode.
     url: https://github.com/logico/logico-zsh-theme
@@ -6338,6 +6350,9 @@
   - title: lunachar
     description: Minimalist theme.
     url: https://codeberg.org/ar-mo/armans-zsh-themes
+  - title: lyraline
+    description: Blazing-fast Powerline-style prompt with a pixel-art companion who cheers your streaks, panics at your stack traces, and levels up with you, one command at a time.
+    url: https://github.com/abhilash-asokan/lyraline
   - title: macos
     description: Includes `git` status decorations.
     url: https://github.com/alejandromume/macos-zsh-theme
@@ -6398,6 +6413,9 @@
   - title: megaprompt
     description: A maximalist prompt including keyboard mode, ownership info, and other contextual info, with λ as the prompt character. Requires the [hooks](https://github.com/willghatch/zsh-hooks) plugin.
     url: https://github.com/willghatch/zsh-megaprompt
+  - title: mehshell
+    description: A prompt engine for bromigOS, written in Go. Includes decorators for `git` status, current directory, version detection for Node.js, Python, Go, Rust, Ruby, and Java, Cloud context support for Kubernetes, AWS, Azure, and GCP profiles, terraform version, docker context, battery level and more.
+    url: https://github.com/bromigos-org/mehshell
   - title: metalmajor
     description: Includes `git` status decorations, shows exit code of last command if nonzero.
     url: https://github.com/deblauwetom/metalmajor-zsh-theme
@@ -6758,6 +6776,9 @@
   - title: panda
     description: Includes `git` and `root` status decorations. Best on a dark background.
     url: https://github.com/davymai/oh-my-zsh-panda-theme
+  - title: paneship
+    description: A fast, customizable command-line prompt written in Rust. It is designed for developers who work in terminal multiplexers such as tmux, manage large Git repositories, and expect the shell to stay responsive. Includes decorators for current directory, `git` status, Rust, Node, Bun, Deno, Go, Python, Ruby, PHP, and Java versions, plus Cargo package versions, Kubernetes context/namespace, container markers, AWS/GCP/Azure profiles, and Nix/Direnv state, long-running command durations such as 11ms or 1m20s.
+    url: https://github.com/anxng/paneship
   - title: papercolor
     description: Color scheme for ZSH, `vim` and `tmux`. Includes `git` status decorations.
     url: https://github.com/erikschreier/PaperColor-themes
@@ -7919,6 +7940,9 @@
   - title: zlambda
     description: Minimalist, includes `git` decorations without special font requirements.
     url: https://github.com/wdhg/zlambda
+  - title: zline
+    description: "Fast, modern, and flexible pure-Zsh prompt engine. Sub-millisecond synchronous rendering, zero subshell forks, Base16 palette harmony, and declarative array configuration. Includes 58 Built-In Segments: Rich ecosystem covering cloud (AWS, GCP, Azure, K8s, Terraform, Docker, Helm, Pulumi), runtimes (Node, Bun, Deno, Rust, Go, Python, Ruby, PHP, Java, .NET, Lua, Zig, Elixir, Crystal, Haskell, Scala, Kotlin, Swift, Dart, Julia, OCaml, Clojure, Erlang, Perl, R, Solidity), build tools (CMake, Meson, Bazel), version control (Git, Jujutsu / jj), environments (Mise, Nix, Direnv, OS/Distro, Containers, Shell Depth), text badges (text), modal editing (Vi-Mode), system metrics (RAM, Load, Battery), and universal .tool-versions detection."
+    url: https://github.com/casonadams/zline
   - title: zodiac
     description: Includes an emoji for the animal corresponding to the current year.
     url: https://github.com/adamalsen/zsh-zodiac
@@ -8080,58 +8104,5 @@
       description: Helps you create a custom prompt for `ZSH` or `bash`.
       url: https://github.com/kyletimmermans/shell-color-prompt-tool
     - title: shellSpec
-      description: A full-featured BDD unit testing framework for dash, bash, ksh, ZSH and all POSIX shells.
+      description: A full-featured BDD unit testing framework for das
       url: https://github.com/shellspec/shellspec
-    - title: shtab
-      description: Automatically generate shell tab completion scripts for Python CLI apps, supports `zsh`, `bash` and `tcsh`.
-      url: https://github.com/tqdm/shtab
-    - title: slowrc
-      description: Profiles your ZSH startup line by line, shows which lines of your `.zshrc` cost the most, and safely fixes the slow ones.
-      url: https://github.com/ArkaKhorchidian/slowrc
-    - title: smucd
-      description: Fuzzy typo-tolerant `cd` replacement with interactive selection UI.
-      url: https://github.com/pro555161rblxs/smucd
-    - title: speedrunner
-      description: Speeds up the start of Python, Ruby, PHP and Node CLIs by forking them from a preloaded daemon. Its ZSH hook starts the daemon while you type the command name.
-      url: https://github.com/anthonyGosme/speedrunner
-    - title: suvadu
-      description: Shell history in local SQLite with directory, exit code and AI agent commands, with a ZSH widget for Ctrl+R and Up-arrow recall.
-      url: https://github.com/AppachiTech/suvadu
-    - title: vestige
-      description: Deterministic Rust safety kernel and causal proof OS for terminal coding agents; enforces 102+ pre-execution shell rules locally under 10ms, blocks broken-fix regressions with Chesterton's Fence, and seals every gate stop and commit receipt into a BLAKE3 hash-chained audit ledger.
-      url: https://github.com/samvallad33/vestige
-    - title: zargparse
-      description: Pass it a script that uses Python's `argparse` and it will write a ZSH completion to your current directory.
-      url: https://github.com/ctil/zargparse
-    - title: zcolors
-      description: Uses your `$LS_COLORS` to generate a coherent theme for `git` and your ZSH prompt, completions and [ZSH syntax highlighting](https://github.com/zsh-users/zsh-syntax-highlighting).
-      url: https://github.com/marlonrichert/zcolors
-    - title: zsh-ai-completions
-      description: AI-generated ZSH completions
-      url: https://github.com/iloveitaly/zsh-ai-completions
-    - title: zsh-bench
-      description: "A benchmark for interactive ZSH. It measures user-visible latency of interactive `zsh`: input lag, command lag, etc."
-      url: https://github.com/romkatv/zsh-bench
-    - title: zshdb
-      description: A ZSH debugger.
-      url: https://github.com/rocky/zshdb
-    - title: zshelldoc
-      description: Doxygen for shell scripts. Parses ZSH and Bash scripts, outputs Asciidoc document with function lists, call trees, lists of exported variables, and more.
-      url: https://github.com/zdharma-continuum/zshelldoc
-    - title: zshist
-      description: A shell history daemon-free replacement for ZSH's built-in history. Stores every command in a JSONL file with directory, exit code, timestamp, and duration, and gives you [fzf](https://github.com/junegunn/fzf)-powered fuzzy search plus prefix-based up-arrow-style search.
-      url: https://github.com/kongo2002/zshist
-    - title: zunit
-      description: A powerful unit testing framework for ZSH.
-      url: https://github.com/zunit-zsh/zunit
-  - title: Other Useful Lists
-    links:
-    - title: awesome-devenv
-      description: A curated list of awesome tools, resources and workflow tips making an awesome development environment.
-      url: https://github.com/jondot/awesome-devenv
-    - title: awesome-sysadmin
-      description: A curated list of awesome open source sysadmin resources.
-      url: https://github.com/n1trux/awesome-sysadmin
-    - title: Terminals Are Sexy
-      description: A curated list for CLI lovers.
-      url: https://github.com/k4m4/terminals-are-sexy
