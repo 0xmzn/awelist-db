@@ -308,6 +308,9 @@
     - title: ng-checkup
       description: A one-minute modernization report for any Angular codebase.
       url: https://github.com/stefankuburovic/ng-checkup
+    - title: ng-zoneless-doctor
+      description: Find what will break before you remove zone.js from your Angular app.
+      url: https://github.com/white-devil1/ng-zoneless-doctor
 - title: Angular Pulse
   subcategories:
   - title: Community
@@ -863,9 +866,6 @@
     - title: luminara
       description: A modern, universal HTTP client built on native fetch, designed for reliable, scalable, and clear architecture.
       url: https://github.com/miller-28/luminara
-    - title: ngx-data-polling
-      description: Angular library with utilities to handle data polling in a declarative and type-safe way.
-      url: https://github.com/antonio-spinelli/ngx-data-polling
     - title: ngx-soap
       description: A lightweight SOAP client built on [node‑soap](https://github.com/vpulim/node-soap), fully compatible with Angular’s signals, standalone components, and modern features.
       url: https://github.com/seyfer/ngx-soap
@@ -941,6 +941,9 @@
     - title: mutation
       description: An Angular low-level Signal-based primitive for mutations (POST/PUT/DELETE).
       url: https://github.com/ngsignal/mutation
+    - title: ngx-offload-client
+      description: Move network requests, JSON parsing and IndexedDB caching off Angular's main thread, and get the results back as Signals.
+      url: https://github.com/atharva-tribhuwane/ngx-offload-client
   - title: Micro Frontends
     links:
     - title: angular-micro-frontends
@@ -1093,6 +1096,9 @@
     - title: a11y-devtools
       description: Dev-only accessibility devtools overlay/scanner for Angular.
       url: https://github.com/ngbracket/a11y-devtools
+    - title: AllyCat
+      description: Source-first accessibility CLI that scans Angular templates, Vue, JSX/TSX and HTML with axe-core rules without a running app, with exact line numbers and CI baselines.
+      url: https://github.com/AllyCatHQ/allycat-core
   - title: AI
     links:
     - title: Official AI docs
@@ -1185,6 +1191,12 @@
     - title: MacroQuest
       description: An Angular demo application showcasing CopilotKit Angular A2UI, CopilotKit chat controls, NgRx Signal Store, and a local Gemma 4 model server.
       url: https://github.com/Soverius-AI/angular-a2ui-macroquest
+    - title: "@marmicode/skills"
+      description: A collection of AI agent skills (Angular Testing) to fix trust issues.
+      url: https://github.com/marmicode/skills
+    - title: mcpify
+      description: MCP server for any installed Angular library, so AI assistants look up its real components, inputs and import paths.
+      url: https://github.com/ng-nomads/mcpify
     - title: mushi-mushi
       description: Plain-English AI app debugger delivering in-editor diagnoses and fixes.
       url: https://github.com/kensaurus/mushi-mushi
@@ -1227,6 +1239,9 @@
     - title: ngx-transformers
       description: "Run Hugging Face [Transformers.js](https://github.com/huggingface/transformers.js) models in Angular - on-device ML with a signals API."
       url: https://github.com/qwertymuzaffar/ngx-transformers
+    - title: Ochre
+      description: Free, MIT-licensed Angular 22+ components for AI products (chat, agent runs, tool calls), copied into your app by a CLI. Zero dependencies, plus an MCP server for coding agents. [Documentation](https://ochreui.dev).
+      url: https://github.com/ochreui/ochre
     - title: point-grab
       description: Point at any web app element to instantly send its full context—HTML, component name, source file, and ancestors—to your AI agent via MCP.
       url: https://github.com/Nacho-Labs-LLC/point-grab
@@ -1277,9 +1292,6 @@
     - title: kitbase
       description: A developer platform for product analytics and feature management.
       url: https://docs.kitbase.dev/sdks/angular
-    - title: litlyx
-      description: An open-source analytics tool — set up with one line of code.
-      url: https://github.com/Litlyx/litlyx
     - title: "@luzmo/ngx-embed"
       description: A library for embedding [Luzmo](https://www.luzmo.com/) dashboards in your Angular application.
       url: https://www.npmjs.com/package/@luzmo/ngx-embed
@@ -1334,6 +1346,9 @@
     - title: consent-analytics
       description: An MIT-licensed, privacy-focused browser analytics client with a built-in consent banner.
       url: https://github.com/clearideas/consent-analytics
+    - title: ngx-ui-watchtower
+      description: Angular telemetry adapter with DI providers and Observables, routing user-journey and BI events to AWS CloudWatch RUM and logs to a custom backend.
+      url: https://github.com/AbsaOSS/ui-watchtower/tree/main/projects/ngx-ui-watchtower
   - title: Code Analysis
     links:
     - title: angular-compiler-output
@@ -1384,9 +1399,6 @@
     - title: ngx-genie
       description: A tool to visualize the dependency injection tree, analyze service states, track component relationships, and identify memory or architectural issues.
       url: https://github.com/SparrowVic/ngx-genie
-    - title: ngx-html-bridge
-      description: Converts Angular templates into static HTML variants, enabling reliable validation and linting with any standard HTML tool.
-      url: https://github.com/nagashimam/ngx-html-bridge
     - title: ngx-locator
       description: Angular development utility to open components and templates from the browser like [LocatorJS](https://www.locatorjs.com/).
       url: https://github.com/Ea-st-ring/ngx-locator
@@ -1478,6 +1490,9 @@
     - title: ng-prism
       description: A component showcase for modern Angular, without story files.
       url: https://github.com/ng-prism/ng-prism
+    - title: neo-docs
+      description: Docs site generator for Angular libraries, with API tables, a playground and a live anatomy view of each component. [Demo](https://neodocs.ngnomads.dev/demo/).
+      url: https://github.com/ng-nomads/neo-docs
   - title: IDE Extensions
     links:
     - title: AngularCliPlus
@@ -1679,9 +1694,6 @@
     - title: ngx-atomic-i18n
       description: Angular translation library with lazy loading.
       url: https://github.com/viacharles/ngx-atomic-i18n
-    - title: ngx-bidi
-      description: Angular library for automatic or manual LTR/RTL text direction with directives, `NgxBidiService`, SCSS mixins, and module/standalone support.
-      url: https://github.com/ystolyarchuk/ngx-bidi
     - title: ngx-directo
       description: Angular 18+ Signals-based library for RTL/LTR directionality, Arabic localization, and Google Font orchestration.
       url: https://github.com/ahmaed0hakam/ngx-directo
@@ -1774,9 +1786,6 @@
     - title: eslint-plugin-ng-module-sort
       description: Auto-sorts Angular and NestJS module arrays to keep your modules clean and organized.
       url: https://github.com/ducktordanny/eslint-plugin-ng-module-sort
-    - title: ngx-html-bridge-markuplint
-      description: This library links Markuplint to Angular templates by reverse‑compiling them into HTML, enabling accurate linting with proper source‑mapped reporting.
-      url: https://github.com/nagashimam/ngx-html-bridge-markuplint
     - title: eslint-config-neon
       description: A comprehensive shareable ESLint configuration.
       url: https://github.com/iCrawl/eslint-config-neon
@@ -1810,6 +1819,9 @@
     - title: stylelint-angular-inline-styles
       description: This package lets Stylelint check and fix string literals in `@Component({ styles })` on top-level classes.
       url: https://github.com/artembelik/stylelint-angular-inline-styles
+    - title: eslint-plugin-stoic-angular
+      description: An ESLint plugin enforcing strict Angular design constraints based on *Five Lines of Code*.
+      url: https://github.com/lacolaco/stoic-angular
   - title: Performance
     links:
     - title: angular-rust-compiler
@@ -2364,6 +2376,9 @@
     - title: chain-store
       description: Event-based state manager with an Angular adapter.
       url: https://github.com/graverok/chain-store
+    - title: ngx-axon
+      description: A lightweight, signal-native Finite State Machine (FSM) engineered for Angular 22+.
+      url: https://github.com/ngx-axon/core
 - title: Testing
   subcategories:
   - title: E2E
@@ -2534,6 +2549,9 @@
     - title: vitest-auto-spy
       description: A drop-in replacement for [jest-auto-spies](https://github.com/hirezio/auto-spies).
       url: https://github.com/ASDAlexey/vitest-auto-spy
+    - title: "@surea11y/test-matchers"
+      description: Fail a Jest or Vitest test when a component has accessibility violations.
+      url: https://github.com/SureA11y/test-matchers
 - title: Site Templates
   subcategories:
   - title: Free Templates
@@ -2583,9 +2601,6 @@
     - title: angular-starter-kit
       description: Angular project template with Prettier, Linter, Git-Hooks and VS Code settings.
       url: https://github.com/svierk/angular-starter-kit
-    - title: fractal-boilerplate-lua-angular
-      description: "Basic Angular & Lua - FiveM Boilerplate: A streamlined starter kit for web and in-game development with hot builds and utility scripts."
-      url: https://github.com/FRACTAL-GAME-STUDIOS/fractal_boilerplate_lua_angular
     - title: angular-sample-app
       description: A sample Angular app integrating [Descope](https://www.descope.com) with login, user dashboard, and dynamic navigation.
       url: https://github.com/descope-sample-apps/angular-sample-app
@@ -2691,6 +2706,12 @@
     - title: angular-starter-ui
       description: "Angular starter for building a design system: a publishable component library (standalone, zoneless, signals) and a Storybook workshop."
       url: https://github.com/JoanRoucoux/angular-starter-ui
+    - title: Providentia
+      description: "SaaS analytics admin dashboard built with Angular 22 (signals, zoneless) and Tailwind CSS 4: role-based access, ECharts, mock or HTTP API with an OpenAPI spec, live demo."
+      url: https://github.com/rrstudioapps/providentia
+    - title: Emporia
+      description: "E-commerce admin dashboard built with Angular 22 (signals, zoneless) and Tailwind CSS 4: orders, products and variants, inventory, customers, discounts and roles, with an OpenAPI spec and live demo."
+      url: https://github.com/rrstudioapps/emporia
   - title: Paid Templates
     links:
     - title: Admin Mart
@@ -2775,6 +2796,9 @@
     - title: svg-scroll-draw
       description: Scroll-driven SVG drawing, reveals and split text for Angular, on CSS scroll timelines where supported.
       url: https://svg-scroll-draw.vercel.app/angular-scroll-animation
+    - title: auto-animate
+      description: A zero-config, drop-in animation utility that adds smooth transitions to your web app.
+      url: https://github.com/formkit/auto-animate
   - title: Calendars
     links:
     - title: angular-calendar
@@ -3029,6 +3053,15 @@
     - title: ngx-cx-graph
       description: An interactive Angular component for exploring directed graphs with pan, zoom, search, filtering, and node details.
       url: https://github.com/Nigelli/ngx-cx-graph
+    - title: ngx-mira-charts
+      description: Composable SVG charts built on Angular signals.
+      url: https://github.com/dhutaryan/ngx-mira-charts
+    - title: ngx-chart-kit
+      description: Accessible, signal-based Chart.js charts for Angular.
+      url: https://github.com/angx-libs/ngx-chart-kit
+    - title: ngx-vectra-charts
+      description: SVG chart library for Angular (>=17.1 <21), featuring Signals, OnPush change detection, outside-zone pointer delegation, SSR safety, WCAG AA contrast, and keyboard navigation.
+      url: https://github.com/abdulrasheed-a/ngx-vectra-charts
   - title: Cookies
     links:
     - title: ngx-cookie-service
@@ -3125,6 +3158,9 @@
     - title: uni-table
       description: Angular data grid built on signals for zero‑lag performance, combining advanced server‑side features with a streamlined configuration API.
       url: https://github.com/Unify-India/uni-table
+    - title: Infinite Table
+      description: A virtualized data grid built as standalone components with signal inputs, with grouping, pivoting, tree data, master-detail and Excel export. Commercial license, free with a "Powered by" link.
+      url: https://infinite-table.com/angular
     - title: ogrid
       description: The lightweight, multi-framework data grid with enterprise features and zero enterprise cost.
       url: https://github.com/alaarab/ogrid
@@ -3203,6 +3239,12 @@
     - title: stramien
       description: Framework-agnostic TypeScript data grid with a zero-dependency core engine, virtualized DOM renderer, and first-class Angular & React adapters.
       url: https://github.com/stramien/stramien
+    - title: AdaptTable
+      description: A headless TypeScript data table for React, Angular and Vue.
+      url: https://github.com/orwa-mahmoud/adapttable
+    - title: Table, Bro
+      description: "Pixel-perfect Material data tables for any framework and plain JavaScript. A Web Components table engine on top of existing UI components: Angular Material, React MUI, Solid SUID, Svelte M3, Vue Vuetify, Bootstrap, or a skin of your own."
+      url: https://github.com/table-bro/table-bro
   - title: Dates
     links:
     - title: ngx-date-fns
@@ -3415,9 +3457,6 @@
     - title: ngx-dashboard
       description: Modern Angular workspace for building drag-and-drop grid dashboards with resizable cells and customizable widgets.
       url: https://github.com/TobyBackstrom/ngx-dashboard
-    - title: ngx-dropzone-next
-      description: A maintained fork of `@peterfreeman/ngx-dropzone`, providing bug fixes and compatibility with newer Angular versions.
-      url: https://github.com/arturovt/ngx-dropzone-next
   - title: Editors
     links:
     - title: "@acrodata/code-editor"
@@ -3964,9 +4003,6 @@
     - title: validointi
       description: A library to help you validate your template driven forms.
       url: https://github.com/validointi/validointi
-    - title: ngx-validator-pack
-      description: A collection of validators designed to simplify usage and allow quick customization.
-      url: https://github.com/omnidyon/ngx-validator-pack
     - title: ngx-reactive-form-class-validator
       description: A lightweight library for dynamically validate Angular reactive forms using [class-validator](https://github.com/typestack/class-validator) library.
       url: https://github.com/abarghoud/ngx-reactive-form-class-validator
@@ -4074,6 +4110,12 @@
     - title: HubToolify
       description: A standalone `<hti-icon>` component for Angular 17+, with server rendering and TypeScript types.
       url: https://hubtoolify.com/docs/angular
+    - title: Shiru Icons
+      description: Tree-shakeable grouped SVG icons across 14 collections for Web/TypeScript/CSS applications.
+      url: https://shiru-icons.web.app/
+    - title: Popicons
+      description: Standalone Angular components for hand-drawn SVG icons in three matching styles.
+      url: https://popicons.cc/angular/
   - title: Images
     links:
     - title: cloudinary
@@ -4347,9 +4389,6 @@
     - title: ng-azure-maps
       description: Angular HTML-driven wrapper for azure-maps-controls, enabling easy integration into Angular applications.
       url: https://github.com/arnaudleclerc/ng-azure-maps
-    - title: ngx-gaia-gis
-      description: An Angular service that simplifies map creation and interaction using the powerful [OpenLayers](https://openlayers.org/) library.
-      url: https://github.com/Olympus-Analytics/ngx-gaia-gis
     - title: ngx-google-maps-places
       description: Angular wrapper for Google Maps Places API, simplifying Google Places integration.
       url: https://github.com/lekhmanrus/ngx-google-maps-places
@@ -4367,9 +4406,6 @@
       url: https://github.com/juanvieiraprado99/ng-mapcn
   - title: Markdown
     links:
-    - title: angular-markdown-editor
-      description: Angular Markdown Editor. All-in-one Markdown Editor and Preview.
-      url: https://github.com/ghiscoding/angular-markdown-editor
     - title: markular
       description: A lightweight Markdown editor for Angular.
       url: https://github.com/larswaechter/markular
@@ -4459,6 +4495,9 @@
     - title: PanelWave Player
       description: Open-source Angular library for rendering interactive graphic novels in the PanelWave JSON format.
       url: https://github.com/panelwave/player
+    - title: ngx-kito-player
+      description: Angular wrapper of [Kito Player](https://www.npmjs.com/package/kito-player-web), a fast YouTube-like video player Web Component.
+      url: https://github.com/ValereCode/kito-player-web
   - title: Mixed Utilities
     links:
     - title: Official Angular Components repository
@@ -4830,7 +4869,7 @@
       description: A customizable library for viewing PDFs and images using Mozilla’s [pdf.js](https://github.com/mozilla/pdf.js) engine for smooth previews.
       url: https://github.com/NiranjanKushwaha/imgPdfViewer_library_Angular
     - title: ng2-pdfjs-viewer
-      description: An Angular component for PDFJS and ViewerJS (Supports all versions of Angular).
+      description: A PDF viewer for Angular 16 to 22, built on Mozilla PDF.js 6, with annotations, forms, search and read-aloud.
       url: https://github.com/intbot/ng2-pdfjs-viewer
     - title: ngx-document-signer
       description: A reusable package that provides a PDF form creator and PDF signer.
@@ -4969,6 +5008,9 @@
     - title: ngx-urlik
       description: Type-safe URL parameters and navigation for Angular.
       url: https://github.com/tsopeh/ngx-urlik
+    - title: ng-typed-routes
+      description: Type-safe routing for Angular, generated from the `app.routes.ts` you already have.
+      url: https://github.com/asingh0601/ng-typed-routes
   - title: Scroll
     links:
     - title: ngx-ui-scroll
@@ -5087,6 +5129,9 @@
     - title: Strata Storage
       description: One get/set/remove/query/subscribe API over localStorage, sessionStorage, IndexedDB, cookies and the Cache API, with an optional Angular provider (`provideStrata`) and Capacitor native storage on iOS and Android.
       url: https://github.com/aoneahsan/strata-storage
+    - title: h5webstorage
+      description: HTML5 WebStorage API for Angular.
+      url: https://github.com/SirDarquan/h5webstorage
   - title: Tooltips
     links:
     - title: popover
@@ -5219,7 +5264,7 @@
       url: https://github.com/quix-it/quix-quang
     - title: ngx-vflow
       description: An open source library to build node-based UI with Angular.
-      url: https://github.com/artem-mangilev/ngx-vflow
+      url: https://github.com/vflowjs/vflow
     - title: ship-ui
       description: A modern, signal-based, zoneless-compatible UI library for Angular. Explore its features and documentation on [shipui.com](https://www.shipui.com).
       url: https://github.com/shipuicom/core
@@ -5373,6 +5418,15 @@
     - title: ExhaustiveUI
       description: MIT licensed Angular 22 component library, with every component on the Signals API; a fork of Optimus UI and PrimeNG v21.
       url: https://github.com/e-xiste/exhaustive-ui
+    - title: WarUI
+      description: An open-source, completely free component suite by WarlockCode featuring grids, charts, editors, and forms for data-intensive apps.
+      url: https://github.com/jmmana/WarUI
+    - title: CryptoRill Angular Components
+      description: Standalone Angular wrappers for CryptoRill's framework-agnostic crypto market-data components.
+      url: https://github.com/cryptorill/web-components/tree/main/packages/angular-components
+    - title: "@ng-pi"
+      description: Signal-first Angular 21+ UI component library built on a 4px design system with pure CSS tokens and localized geo inputs. [NPM packages](https://www.npmjs.com/org/ng-pi).
+      url: https://pi.tfe.id.vn
   - title: UI Libraries built on Bootstrap
     links:
     - title: angular-bootstrap-md
@@ -5470,6 +5524,12 @@
     - title: easy-mat-ui
       description: Data tables and reusable UI components for Angular Material.
       url: https://github.com/chaibiredouane/easy-mat-ui
+    - title: AtlasNG
+      description: A suite of modular UI components, utilities, and an underlying Material design-based design system optimized to work together for Angular-based web applications.
+      url: https://github.com/cns-iu/AtlasNG
+    - title: angular-ui-controls
+      description: 23 standalone Angular UI components built with Angular Material for Angular 20 forms and data-entry screens.
+      url: https://github.com/Abhilash-A-S/angular-ui-controls
   - title: UI Libraries built on Tailwind CSS
     links:
     - title: ngx-tailwind-ui
@@ -5556,6 +5616,9 @@
     - title: Styloviz
       description: Angular + Tailwind 4 dashboard components, 108 free under MIT.
       url: https://styloviz.dev
+    - title: Angular UI
+      description: Signal-based Angular components with Tailwind CSS 4, copied into your project (shadcn-style) so the code is yours to change.
+      url: https://github.com/growstudio-cl/angular-ui
   - title: UI Primitives
     links:
     - title: ng-primitives
@@ -5594,6 +5657,9 @@
     - title: hamur
       description: Headless components for React, Vue, Svelte, Angular, Solid and Web Components.
       url: https://github.com/productdevbook/hamur
+    - title: soxa-ui
+      description: "UI components with the logic written once: a framework-agnostic core and thin adapters that render it in Vue, React, Angular, Svelte, Solid and Web Components."
+      url: https://github.com/youra-h/soxa-ui
   - title: Viewers
     links:
     - title: ngx-diff
@@ -5722,6 +5788,9 @@
     - title: rxjs-course
       description: RxJS course from Angular University.
       url: https://github.com/angular-university/rxjs-course
+    - title: stateful-observable
+      description: A TypeScript utility for RxJS that manages loading states, errors, and reloads directly within your stream.
+      url: https://github.com/earthdmitriy/stateful-observable
     - title: subscribable-things
       description: A collection of reactive wrappers for various browser APIs.
       url: https://github.com/chrisguttandin/subscribable-things
@@ -5742,6 +5811,9 @@
     - title: DefinitelyTyped GitHub repository
       description: The repository for high quality TypeScript type definitions.
       url: https://github.com/DefinitelyTyped/DefinitelyTyped
+    - title: arktype
+      description: TypeScript runtime validator with types defined using TypeScript syntax.
+      url: https://github.com/arktypeio/arktype
     - title: guardz
       description: Lightweight, zero-dependency TypeScript type guards for runtime validation with structured error handling.
       url: https://github.com/thiennp/guardz
@@ -5769,9 +5841,6 @@
     - title: ts-pattern
       description: The exhaustive Pattern Matching library for TypeScript, with smart type inference.
       url: https://github.com/gvergnaud/ts-pattern
-    - title: tsconfig
-      description: SmartRecruiters' tsconfig contains all strict rules and improves your project type-safety.
-      url: https://github.com/smartrecruiters/tsconfig
     - title: typebox
       description: JSON Schema Type Builder with Static Type Resolution for TypeScript.
       url: https://github.com/sinclairzx81/typebox
@@ -5830,6 +5899,9 @@
     - title: ngx-react-interop
       description: Use React 19 components (MUI and others) in zoneless, signal-based Angular 22+ apps.
       url: https://github.com/mokeev1995/ngx-react-interop
+    - title: "@antheo/morph"
+      description: Compiler that converts React components (TypeScript, Tailwind, Radix, shadcn/ui, Framer Motion) into zero-runtime Angular components verified against `ngc` and browser diffs.
+      url: https://github.com/antheo-design/morph
   - title: External Integration
     links:
     - title: Sentry
@@ -5919,6 +5991,9 @@
     - title: LogBrew
       description: Angular providers and optional ErrorHandler capture that send errors, logs, and traces to LogBrew, which has a free plan.
       url: https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-angular
+    - title: brewpage-data
+      description: Signals wrapper for saving and reading visitor entries (forms, polls, guestbooks) on Angular apps published on [BrewPage](https://brewpage.app), with a local preview on `localhost`.
+      url: https://github.com/kochetkov-ma/brewpage-openapi/tree/main/packages/data
   - title: Wrappers
     links:
     - title: angular-billboard

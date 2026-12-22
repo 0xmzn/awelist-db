@@ -12,6 +12,9 @@
   - title: stratif.io
     description: Open-source, self-hosted, warehouse-native product analytics. Runs funnels, retention, and path analysis directly on DuckDB, Postgres, Snowflake, or ClickHouse — no ingestion, no SDK. ([Source Code](https://github.com/stratif-io/stratif.io)) `Apache-2.0` `Python/TypeScript`
     url: https://stratif.io
+  - title: Othor AI
+    description: "Nightly statistical engine for business data: looks across metrics and their breakdowns with false-discovery-rate control, forecasts each series, and sends a ranked Morning Brief each morning. Reads Postgres, MySQL and Google Sheets read-only; code computes every number and any night can be replayed exactly. ([Source Code](https://github.com/othorai/othor-ai)) `Apache-2.0` `Python`"
+    url: https://othor.ai
   - title: GrowthBook
     description: Open-source A/B testing and feature flagging that uses your existing data sources.([Source Code](https://github.com/growthbook/growthbook)) `MIT` `Typescript`
     url: https://growthbook.io
@@ -220,6 +223,9 @@
   - title: Betterloop
     description: Frontend analytics for rage clicks, dead controls, JavaScript errors and slow pages, with ranked insights accessible over MCP. Security and SEO findings use site audits or connected sources alongside the browser snippet. `©` `SaaS`
     url: https://betterloopai.com/
+  - title: AgentCake
+    description: A self-hosted AI agent traffic analytics platform. It records each visit as a session replay. `MIT` `Self-Hosted` `Python`
+    url: https://github.com/tartini-ai/agent-traffic-analytics
 - title: Endpoints
   links:
   - title: Census
@@ -281,8 +287,14 @@
   - title: CiteReady
     description: AI search visibility and citation readiness scanner auditing 10 AI crawlers (GPTBot, ClaudeBot, PerplexityBot), llms.txt compliance, and Schema.org JSON-LD entity graphs; free scan without signup, with open-source CLI. ([Source Code](https://github.com/zColdWater/citeready-cli)) `MIT` `SaaS`
     url: https://cite.shipbastion.com
+  - title: Marmalade
+    description: "Open-source AI visibility tracker: asks ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI the questions your buyers ask, records which brands each answer names and cites, and ranks the pages to write or fix. ([Source Code](https://github.com/AlexjComeau/marmalade)) `MIT` `Self-Hosted` `Python`"
+    url: https://github.com/AlexjComeau/marmalade
 - title: Privacy focused analytics
   links:
+  - title: DotRelay
+    description: Under-2 KB (1,836 B gzipped) cookie-less web analytics on Cloudflare's edge with built-in server-side Meta CAPI and TikTok Events API conversion relay, WhatsApp click tracking, and a hosted remote MCP server. ([Source Code](https://github.com/getdotrelay/tracker)) `©` `SaaS`
+    url: https://dotrelay.app/
   - title: Fathom
     description: Fathom Analytics provides simple, useful websites stats without tracking or storing personal data of your users `©` `SaaS`
     url: https://usefathom.com/
@@ -292,6 +304,9 @@
   - title: Owlytics
     description: Small, cookieless web analytics with one Rust executable and one SQLite database. No stored raw IP addresses. ([Source Code](https://github.com/kyrylo/owlytics)) `MIT` `Self-Hosted` `Rust`
     url: https://kyrylo.org/owlytics
+  - title: Onsightor
+    description: "Web analytics you host yourself on PHP and SQLite: no cookies, no stored IP addresses, AI assistant traffic and automatic backups. Free for up to 5 websites. ([Demo](https://onsightor.com/demo/)) `©` `Self-Hosted` `PHP`"
+    url: https://onsightor.com/
   - title: Plausible Analytics
     description: Lightweight and [open source](https://github.com/plausible-insights/plausible) web analytics. Doesn’t use cookies and doesn't track personal data. A privacy-friendly alternative to Google Analytics. ([Demo](https://plausible.io/plausible.io), [Source Code](https://github.com/plausible/analytics/)) `AGPL-3.0` `Elixir`
     url: https://plausible.io/
@@ -406,6 +421,9 @@
   - title: Globatics
     description: Real-time web analytics on a live globe, cookieless by default. `©` `SaaS`
     url: https://globatics.live
+  - title: Pomelo Analytics
+    description: Web analytics for one or many websites, with no measurement cookie and data hosted in Europe. ([Demo](https://app.pomeloanalytics.com/en/demo)) `©` `SaaS`
+    url: https://www.pomeloanalytics.com/en/
 - title: Heatmap analytics
   links:
   - title: Crazyegg
@@ -458,6 +476,9 @@
   - title: Trackingplan
     description: Digital analytics agent that audits the tracking your site sends (hits, dataLayer, consent and tag manager changes) and answers questions about it, showing the queries behind each answer. Has an MCP server for AI assistants. `©` `SaaS`
     url: https://www.trackingplan.com/
+  - title: ga4-event-lint
+    description: Checks Google Analytics 4 and Firebase Analytics events, parameters and user properties against Google's documented limits and reserved names, so a bad event fails in CI instead of being dropped or truncated in production. npm and Swift packages. `MIT` `TypeScript/Swift`
+    url: https://github.com/stavares843/ga4-event-lint
 - title: Mobile analytics
   description: The tools listed here are not necessarily mobile analytics tools only. However they show a strong mobile focus.
   links:
@@ -553,6 +574,9 @@
   - title: AsoBeast
     description: "Open-source ASO tool and keyword rank tracker for the App Store and Google Play: daily rankings, competitors, reviews and an MCP server. ([Source Code](https://github.com/AsoBeast/asobeast)) `AGPL-3.0` `TypeScript` `Self-Hosted` `SaaS`"
     url: https://asobeast.com
+  - title: ASOScan
+    description: "Complete App Store Optimization platform for the App Store and Google Play: keyword research with popularity and difficulty, daily rank tracking, competitor keywords and listing changes, review insights and ASO recommendations, in a web dashboard or from your AI assistant (ChatGPT app, MCP server, open-source skills pack). `©` `SaaS`"
+    url: https://asoscan.com/
   - title: GamerScroll
     description: Free, no-login site that saves App Store and Google Play top-grossing and free game charts (US, Japan, Korea, Taiwan, China) and Steam concurrent players every day, with per-game rank history, country × store chart pages, and embeddable rank badges. `©` `SaaS`
     url: https://gamerscroll.com/
@@ -588,6 +612,9 @@
   - title: Cascads UTM Builder
     description: free campaign URL builder for GA4 that lowercases values and builds one tagged link per channel, with nothing leaving the browser. `©` `SaaS`
     url: https://cascads.com/tools/utm-builder/
+  - title: UTM Redirect Hop Checker
+    description: "Browser tool for campaign attribution QA: identifies where a captured redirect drops or changes a UTM parameter from a local Chromium HAR or TSV, without crawling the live URL. `©` `SaaS`"
+    url: https://kit.chcbz.net/tools/redirect-utm-hop-check/
   - title: Appy
     description: Smart links and mobile SDKs for deep linking, install attribution, and in-app event and revenue tracking. SDK features require an Enterprise plan. `©` `SaaS`
     url: https://appy.to/
@@ -600,6 +627,9 @@
   - title: Get MCP Ads
     description: Hosted MCP server that connects Claude, ChatGPT and other AI assistants to 16 ad and analytics sources, including Meta, Google Ads, TikTok, GA4 and Search Console; every write is previewed and confirmed first, and the Free plan is read-only. `©` `SaaS`
     url: https://www.getmcpads.com
+  - title: 500Toolbox UTM Link Builder
+    description: free UTM campaign URL builder with platform presets, live preview, auto formatting and bulk variants for any analytics platform that reads UTM parameters. `©` `SaaS`
+    url: https://www.500toolbox.com/tools/marketing/utm-link-builder
 - title: Social media analytics
   description: Often there is no clear differentiation between social media management and analytics as most the tools provide analytics.
   links:
@@ -621,6 +651,9 @@
   - title: SocialBlade
     description: premiere YouTube statistics tracking. `©` `SaaS`
     url: http://socialblade.com/
+  - title: Gedi
+    description: Social analytics for connected Instagram, TikTok, and YouTube accounts; Free includes Instagram Insights for one professional account. Its separate 2,000 distinct-active-contact monthly limit is for messaging; eligible comment-to-DM depends on Meta access. `Free` `SaaS`
+    url: https://www.gedi.dev/
   - title: Open Channel Stats
     description: Browse real YouTube channels' full owner analytics — retention, CTR, traffic sources — published by the creators themselves, not estimated; connect your own free to compare. Daily refresh; each public channel exports as a documented SQLite file. `©` `SaaS`
     url: https://openchannelstats.com
@@ -660,9 +693,18 @@
   - title: Social Fetch
     description: "Social media data API: public profiles, posts, comments and transcripts from TikTok, Instagram, YouTube, X, Reddit and LinkedIn as JSON. `©` `SaaS`"
     url: https://www.socialfetch.dev
+  - title: GetYouTubeTranscript
+    description: "YouTube data API: transcripts in any caption language, channel uploads, Shorts, live streams and community posts, playlists, search and like/dislike estimates as JSON. `©` `SaaS`"
+    url: https://getyoutubetranscript.com/youtube-transcript-api
   - title: Adspy
     description: MCP server for researching brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT or Codex, answered with counts and dates (never spend or ROAS). `©` `SaaS`
     url: https://www.adspy.sh
+  - title: igtrackr Follower Tracker
+    description: "Instagram analytics for public accounts: on-demand profile analysis with a free account (1 a day); daily follower snapshots and email alerts are on the paid Pro plan. No Instagram login. `©` `SaaS`"
+    url: https://igtrackr.com/tools/follower-tracker
+  - title: Nolyn Reels Views Checker
+    description: Adds views, likes and comments to a supplied list of Instagram Reel links. `©` `SaaS`
+    url: https://www.nolyn.ai/tools/instagram-reels-views-checker
 - title: Developer analytics
   links:
   - title: Aidealy
@@ -689,12 +731,12 @@
   - title: Haystack
     description: Metrics and insights for engineering teams `©` `SaaS`
     url: https://usehaystack.io
+  - title: JavaScript Libraries
+    description: "Compare npm packages side by side: dependencies, TypeScript types, bundle size, security advisories and release history. `©` `SaaS`"
+    url: https://javascriptlibraries.com/compare
   - title: LogBrew
     description: Error tracking, logs, traces, metrics and product events for apps, with a free plan and an MCP server for AI coding agents. `©` `SaaS`
     url: https://logbrew.co/
-  - title: Moiva.io
-    description: A dashboard with charts and graphs to evaluate and compare any npm package. `©` `SaaS`
-    url: https://moiva.io/
   - title: Plandek
     description: Metrics and insights for software delivery `©` `SaaS`
     url: https://plandek.com
@@ -781,6 +823,9 @@
   - title: Web-to-Web BI Board
     description: "Cohort ROAS and LTV dashboard for subscription web funnels: payback from day 0 to day 360, sBG forecasts with 80 % intervals, real-time spend and a funnel map. Static, reads one JSON file, no backend. ([Demo](https://ua5er.github.io/web2web-bi-board/), [Source Code](https://github.com/ua5er/web2web-bi-board)) `MIT` `JavaScript`"
     url: https://www.roimobi.com/open-source/cohort-roas-ltv-dashboard
+  - title: DataLumio
+    description: "No-code AI analysis for spreadsheet and text data: upload a CSV or Excel file to get an interactive dashboard, descriptive statistics and plain-English summaries, or code open-ended survey and interview responses into themes. Free tier available. `©` `SaaS`"
+    url: https://datalumio.co/
 - title: Other Awesome Lists
   links:
   - title: awesome-awesomeness
@@ -798,6 +843,9 @@
   - title: awesome-bigdata
     description: Analytics .
     url: https://github.com/onurakpolat/awesome-bigdata
+  - title: awesome-privacy-analytics
+    description: Privacy-focused analytics .
+    url: https://github.com/open-lists/awesome-privacy-analytics
 - title: Resources and Comparisons
   links:
   - title: Analytics Compare
@@ -806,3 +854,6 @@
   - title: "Ditchly: Google Analytics alternatives"
     description: Free and open-source Google Analytics alternatives, scored on one checklist from public docs, with switch guides to Plausible, Matomo, and Umami.
     url: https://ditchly.co/alternatives/google-analytics
+  - title: Incrementality Testing Tools Compared
+    description: Comparison of 12 incrementality testing tools (geo lift, conversion lift, MMM calibration) with prices checked on each vendor's site in December 2026 and a free CSV download.
+    url: https://marketingtriangulation.com/blog/incrementality-testing-tools

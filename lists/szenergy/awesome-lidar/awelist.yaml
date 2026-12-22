@@ -617,11 +617,14 @@
       description: "](https://www.youtube.com/watch?v=2XNd7P6Qc2s)"
       url: https://www.youtube.com/watch?v=2XNd7P6Qc2s
     - title: MOLA
-      description: "](https://ingmec.ual.es/~jlblanco/papers/EMCEI_2024_Aguilar.pdf) - Modular system for Localization and Mapping, providing LiDAR Odometry (LO), LiDAR-inertial Odometry (LIO), SLAM, localization-only modes, and geo-referencing."
-      url: https://ingmec.ual.es/~jlblanco/papers/EMCEI_2024_Aguilar.pdf
+      description: "](https://arxiv.org/pdf/2407.20465) - Modular system for Localization and Mapping, providing LiDAR Odometry (LO), LiDAR-inertial Odometry (LIO), SLAM, localization-only modes, and geo-referencing."
+      url: https://arxiv.org/pdf/2407.20465
     - title: GitHub repository
       description: "](https://github.com/MOLAorg/mola)"
       url: https://github.com/MOLAorg/mola
+    - title: Documentation
+      description: "](https://docs.mola-slam.org/latest/)"
+      url: https://docs.mola-slam.org/latest/
     - title: YouTube video
       description: "](https://www.youtube.com/watch?v=sbakEOnsL6Y)"
       url: https://www.youtube.com/watch?v=sbakEOnsL6Y
@@ -803,6 +806,9 @@
     url: "https://github.com/danielcamposramos/awesome-ar#readme"
 - title: Others
   links:
+  - title: CADground
+    description: Open-source 3D agent harness for inspecting and measuring LiDAR point clouds, including E57 scans, and reconstructing editable CAD geometry with STEP export.
+    url: https://github.com/flatlogic/cadground
   - title: ARHeadsetKit
     description: Using $5 Google Cardboard to replicate Microsoft Hololens. Hosts the source code for research on [scene color reconstruction](https://github.com/philipturner/scene-color-reconstruction).
     url: https://github.com/philipturner/ARHeadsetKit
@@ -878,3 +884,18 @@
   - title: LidarKit
     description: Browser-based viewer and converter for LAS, LAZ, COPC and E57 that decodes files locally with WebAssembly (nothing is uploaded), with ground classification and DEM/orthophoto export.
     url: https://lidar-kit.com/
+  - title: argus-survey
+    description: "](https://github.com/smk762/argus-survey) ![](https://img.shields.io/github/stars/smk762/argus-survey?color=yellow&style=flat-square&logo=github) - Turns airborne, drone or terrestrial point clouds (LAS/LAZ/COPC/E57) into land-survey deliverables: QA, ground classification, DTM/DSM, contours, volumes and ASPRS vertical accuracy, with every datum, PROJ transformation and PDAL/GDAL command recorded."
+    url: https://github.com/smk762/argus-survey
+  - title: Dioramap Lab
+    description: "C engine and browser lab for aerial LiDAR: LoD2 roof reconstruction that recovers laser-beam directions from scan angle and flight strip and uses them as \"no roof here\" evidence, plus streamed three.js scenes of real places built from IGN LiDAR HD."
+    url: https://github.com/FL-AntoineDurand/dioramap-lab
+  - title: GitHub repository
+    description: "](https://github.com/FL-AntoineDurand/dioramap-lab)"
+    url: https://github.com/FL-AntoineDurand/dioramap-lab
+  - title: Terrain Viewer
+    description: "Browser app for airborne LiDAR terrain: hillshade, slope, local relief model, sky-view factor and contours on national LiDAR DEMs or your own COG, in 2D, 3D or globe, with DEM differencing and GeoTIFF export, all client-side."
+    url: https://terrain-viewer.iconem.com/
+  - title: GitHub repository
+    description: "](https://github.com/Iconem/terrain-viewer)"
+    url: https://github.com/Iconem/terrain-viewer

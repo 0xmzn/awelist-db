@@ -80,7 +80,7 @@
     url: https://github.com/beberlei/composer-monorepo-plugin
   - title: Composer-Patches-Plugin
     description: Enables you to provide patches for any package from any package. When the dependency is fetched, the patch is applied on top.
-    url: https://github.com/netresearch/composer-patches-plugin
+    url: https://github.com/lufox-digital/composer-patches-plugin
   - title: Composer-Patches
     description: The plugin applies a patch from a local or remote file to any required package.
     url: https://github.com/cweagans/composer-patches
@@ -466,6 +466,9 @@
     - title: fxpio/tug
       description: Enables you to host a private Composer registry on AWS Serverless serving your private PHP packages, which are hosted on GitHub or GitLab services.
       url: https://github.com/fxpio/tug
+    - title: Private Packages
+      description: Managed Composer repository for premium WordPress plugins. Stores license keys and automatically fetches WP plugin updates. Additionally tracks public and private GitHub repositories and exposes releases as Composer packages.
+      url: https://private-packages.com
   - title: Private Packagist
     links:
     - title: Private Packagist Cloud
@@ -523,6 +526,9 @@
   - title: Buddy
     description: Composer registry for private PHP packages in the Buddy.Works cloud. Packages are published from a pipeline with the Composer Publish action or with `bdy artifact composer publish`, and installed with `composer install` and an access token.
     url: https://buddy.works/blog/composer-private-packages
+  - title: Depot Packages
+    description: Managed private Composer repository that also caches Packagist. Publish your own packages to a private repository and install everything through one URL with Bearer token authentication.
+    url: https://depot.dev/docs/packages/composer
   subcategories:
   - title: Satis
     links:
