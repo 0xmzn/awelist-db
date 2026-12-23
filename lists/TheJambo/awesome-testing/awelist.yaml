@@ -69,7 +69,7 @@
       description: Free browser tool for classifying saved AI API responses and SSE errors without sending requests.
       url: https://kunavo.com/tools/api-error-diagnoser
     - title: Kerno
-      description: The AI Backend Runtime QA Engineer. Runs locally inside your coding agent's loop through MCP and tests each change against your running app and its real databases, queues and services.
+      description: "Continuous verification for AI-written code: verifies each AI change inside the coding-agent session against its tests, scans and policies, and records signed proof of what it passed."
       url: https://kerno.io
     - title: OpenAPI Breaking Change Checker
       description: Free browser tool that compares two Swagger 2.0 or OpenAPI 3.0/3.1 descriptions (JSON or YAML) and sorts each change into likely breaking, review-needed or compatible; the files stay in the browser.
@@ -77,6 +77,9 @@
     - title: Bifurc
       description: Local-first API client, mock server and traffic proxy for macOS, Windows and Linux, with a CLI for CI.
       url: https://github.com/HarshalKudale/bifurc
+    - title: Rigel
+      description: Open-source desktop app and CLI for end-to-end tests that chain HTTP, GraphQL, gRPC, SQL, Kafka, Redis and captured email steps, with a built-in MCP server so AI assistants can write and run the tests.
+      url: https://github.com/manish59/rigel
   - title: Security Testing
     links:
     - title: BeEF
@@ -103,6 +106,9 @@
     - title: PermissionProof
       description: Compares authorization rules with test evidence from the UI, API, and database.
       url: https://github.com/uniqueopensource/permissionproof
+    - title: BotRange
+      description: Open-source CLI that requests your pages as five automated visitors, from curl to automated Chrome, and reports which ones your bot defenses allowed or blocked, with an exit code for CI.
+      url: https://github.com/WebDecoy/botrange
   - title: AI & LLM Testing
     links:
     - title: promptfoo
@@ -162,9 +168,6 @@
     - title: EvalShift
       description: "Open-source CLI for regression testing LLM apps and agents before a model change: replays the same cases on two models and reports which outputs and tool calls regressed."
       url: https://github.com/evalshift/evalshift-cli
-    - title: Apex verify
-      description: "Checks whether an AI coding agent's change does what was asked: a second model writes checks from the task without seeing the change, proves they fail on the old code, and gives a verdict with evidence. CLI and GitHub Action, Apache-2.0."
-      url: https://github.com/apex-engine-dev/apex-verify
     - title: 100x Engineer Skill
       description: Skill and CLI that makes a coding agent state formal properties before building, checks them, and records second-model review evidence before the work can be called done.
       url: https://github.com/DeadInternetStudios/100x-engineer-skill
@@ -189,6 +192,18 @@
     - title: LEEVAR Battery
       description: Open-source (MIT) Deno CLI that grades an AI agent's recorded transcripts on 18 behavior tests with a judge model you choose (a local Ollama model needs no key). Tests the transcripts cannot evidence are reported as NOT TESTED and left out of the grade; failed tests come with a fix section.
       url: https://github.com/forevercrab321-svg/leevar-battery
+    - title: api-verify
+      description: Open-source (MIT), zero-dependency Node.js CLI and prebuilt ESM library for auditing LLM API gateways across native Anthropic, OpenAI, and Gemini protocols, cryptographic signature replay, tokenizer lineage, open-set behavioral fingerprints, and deterministic flagship sanity checks.
+      url: https://github.com/xiuai-labs/api-verify
+    - title: MySpec
+      description: Spec-driven development workspace (free tier available) that runs an architect Q&A to uncover edge cases and generate a 4-file spec contract (constitution, requirements, solution, tasks) with in-context reviews, human sign-off, and MCP sync for Cursor, Claude Code, and Antigravity.
+      url: https://myspec.dev/
+    - title: siever
+      description: Open-source (MIT) periodic GitHub Actions CI & fake-green test audit skill (`siever-ci`), thin 3-tool stdio MCP server, and frozen zero-cgo Go `--prove` CLI that combines microsecond-reconciled job/step timings and layered `actionlint`/`zizmor` security checks with LLM semantic triage, deterministic 3× Red-Green regression proofs, and an empirical post-mortem across 30 Go PRs and 12 historical bug replays.
+      url: https://github.com/LeonEvo1103/siever
+    - title: Evalkeeper
+      description: Open-source TypeScript library that keeps a person-confirmed answer key for each AI feature in your app, compares models on accuracy, must-pass misses, speed and cost, and reruns weekly to catch drift.
+      url: https://github.com/seanhudson/evalkeeper
   - title: Service Virtualization
     links:
     - title: Beeceptor
@@ -438,11 +453,23 @@
     - title: TWD
       description: Open-source (MIT) in-browser test runner that runs frontend tests inside your real dev app, with a live sidebar and built-in API mocking. Works with React, Vue, Angular, Solid and more, and a CLI runs the same tests headlessly in CI.
       url: https://twd.dev
+    - title: Qampanion
+      description: Open-source macOS tool for deterministic iOS and Android E2E testing with a visual editor, screenshot comparison, API and script steps, CLI, and MCP server.
+      url: https://github.com/qampanion/qampanion
   - title: Test Execution Infrastructure
     links:
+    - title: apksim
+      description: "Open-source (Apache-2.0) runner for Android instrumented tests (Espresso, Compose UI, UiAutomator) that needs no emulator: the app and its test APK run as one process on an Apple Silicon Mac, or in a Docker container on a Linux CI runner without KVM."
+      url: https://apksim.dev
+    - title: OpenDeviceRouter
+      description: Open-source (MIT) device and browser session router with reproducible GitHub Actions cold-boot and SDK session benchmarks plus verified teardown receipts.
+      url: https://github.com/QA-army/open-device-router
     - title: progon
       description: A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
       url: https://github.com/rebaseandpanic/progon
+    - title: Testcontainers
+      description: Library for integration tests that provides lightweight, throwaway instances of databases, message brokers, web browsers or anything else that can run in a Docker container.
+      url: https://github.com/testcontainers/testcontainers-java
   - title: Test Report Diagnostics
     links:
     - title: coverage
@@ -460,6 +487,9 @@
     - title: pytest-glow-report
       description: Open source (MIT) pytest plugin that writes HTML and JSON reports and keeps run history in SQLite.
       url: https://github.com/godhiraj-code/pytest-glow-report
+    - title: Qiayan Playwright Retry Report
+      description: Converts a Playwright JSON report to CSV with each test's attempt sequence, outcome and total duration.
+      url: https://tools.qiayanai.com/tools/playwright-retry-report/
     - title: Supercov
       description: Open source (MIT) per-test line, branch and MC/DC coverage and mutation testing for the test command a project already runs, in eight languages.
       url: https://github.com/supercorp-ai/supercov
@@ -648,6 +678,12 @@
     - title: Site Spell Checker
       description: Crawls a live website and flags spelling and grammar mistakes on every page, each shown in context with its page URL. Free one-page scan; the full-site scan is a one-off $99.
       url: https://sitespellchecker.com
+    - title: SpokesX Caption & SRT/VTT Pacing Checker
+      description: Free, no-account browser tool that checks WebVTT (.vtt) and SubRip (.srt) caption files locally for characters-per-line overflow, characters-per-second reading speed, cue dwell duration (0.8s-4.5s), mobile safe-zone width clearance, and numeric or compliance claim review without uploading files.
+      url: https://www.spokesx.com/tools/short-form-video-caption-pacing-checker
+    - title: SpokesX Video Thumbnail & Poster Contrast Checker
+      description: Free, no-account browser tool that audits WCAG 2.1/2.2 AA/AAA relative luminance contrast, solves minimum Porter-Duff translucent scrim opacity, checks 9:16 to 4:5/1:1 grid crop safe-zone clearance, and samples local image frames via HTML5 Canvas without uploading files.
+      url: https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker
     - title: squirrelscan
       description: Audits websites for accessibility, SEO, performance, and security with 260+ rules and returns exact fixes for your coding agent, from the CLI, cloud, or MCP.
       url: https://squirrelscan.com
@@ -711,6 +747,9 @@
     - title: Jumpstarter
       description: Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
       url: https://github.com/jumpstarter-dev/jumpstarter
+    - title: MorphProof
+      description: Compares numerical Python code with its Rust transformation in separate processes and reports mismatches with minimized counterexamples.
+      url: https://github.com/nazeeh111/MorphProof
     - title: Cerulion
       description: Open-source robot runtime that records each run and re-executes supported native recordings against new code, exiting 1 with the name of the topic that changed, so a recorded robot run becomes a CI regression test.
       url: https://github.com/cerulion-inc/cerulion
@@ -741,6 +780,9 @@
     - title: Testence
       description: Browser testing framework that checks UI results against API state and saves the evidence in an HTML report.
       url: https://github.com/kiselas/testence
+    - title: 9lives
+      description: Runs a single Playwright Test spec across Chromium, Android and iOS Simulator using a shared API. Native drivers are experimental.
+      url: https://github.com/Quality-Max/9lives-runner
   - title: Screen Recording & Session Replays
     links:
     - title: Captura
@@ -851,6 +893,9 @@
   - title: QA-ace
     description: Free glossary covering multiple ISTQB certifications, certification guides, and an interactive exam simulator.
     url: https://qa-ace.com/en
+  - title: CodeKru
+    description: Hands-on Selenium (Java, Python), Playwright and REST Assured exercises that run in the browser on real Chrome and are checked instantly, plus free online Selenium and Playwright compilers. The first lessons of each course are free.
+    url: https://tools.codekru.com/
 - title: Blogs
   links:
   - title: Janet Gregory

@@ -9,7 +9,7 @@
     url: https://web.archive.org/web/20200809095434/https://twitter.com/kmcquade3/status/1291801858676228098
   - title: IAM Is The Real Cloud Lock-In
     description: A little *click-baity*, but author admit that “It depends on how much you trust them to 1. Stay in business; 2. Not jack up your prices; 3. Not deprecate services out from under you; 4. Provide more value to you in business acceleration than they take away in flexibility.”
-    url: https://forrestbrazeal.com/2019/02/18/cloud-irregular-iam-is-the-real-cloud-lock-in/
+    url: https://web.archive.org/web/20260604031932/https://forrestbrazeal.com/2019/02/18/cloud-irregular-iam-is-the-real-cloud-lock-in/
 - title: Security
   description: Security is one of the most central pillar of IAM foundations. Here are some broad concepts.
   links:
@@ -279,8 +279,8 @@
       description: On token invalidation.
       url: https://auth0.com/blog/denylist-json-web-token-api-keys/
     - title: Stop using JWT for sessions
-      description: And [why your "solution" doesn't work](http://cryto.net/%7Ejoepie91/blog/2016/06/19/stop-using-jwt-for-sessions-part-2-why-your-solution-doesnt-work/), because [stateless JWT tokens cannot be invalidated or updated](https://news.ycombinator.com/item?id=18354141). They will introduce either size issues or security issues depending on where you store them. Stateful JWT tokens are functionally the same as session cookies, but without the battle-tested and well-reviewed implementations or client support.
-      url: http://cryto.net/~joepie91/blog/2016/06/13/stop-using-jwt-for-sessions/
+      description: And [why your "solution" doesn't work](https://web.archive.org/web/20260927025314/http://cryto.net/%7Ejoepie91/blog/2016/06/19/stop-using-jwt-for-sessions-part-2-why-your-solution-doesnt-work/), because [stateless JWT tokens cannot be invalidated or updated](https://news.ycombinator.com/item?id=18354141). They will introduce either size issues or security issues depending on where you store them. Stateful JWT tokens are functionally the same as session cookies, but without the battle-tested and well-reviewed implementations or client support.
+      url: https://web.archive.org/web/20260903012837/http://cryto.net/~joepie91/blog/2016/06/13/stop-using-jwt-for-sessions/
     - title: JWT, JWS and JWE for Not So Dummies!
       description: A signed JWT is known as a JWS (JSON Web Signature). In fact a JWT does not exist itself — either it has to be a JWS or a JWE (JSON Web Encryption). Its like an abstract class — the JWS and JWE are the concrete implementations.
       url: https://web.archive.org/web/20221112173931/https://medium.facilelogin.com/jwt-jws-and-jwe-for-not-so-dummies-b63310d201a3
@@ -673,9 +673,6 @@
     - title: "`hosts`"
       description: 🆓 Consolidates reputable hosts files, and merges them into a unified hosts file with duplicates removed.
       url: https://github.com/StevenBlack/hosts
-    - title: "`nextdns/metadata`"
-      description: 💸 Extensive collection of list for security, privacy and parental control.
-      url: https://github.com/nextdns/metadata
     - title: The Public Suffix List
       description: 🆓 Mozilla's registry of public suffixes, under which Internet users can (or historically could) directly register names.
       url: https://github.com/publicsuffix/list
