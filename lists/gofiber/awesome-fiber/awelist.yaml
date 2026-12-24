@@ -55,6 +55,9 @@
     - title: Idempotency
       description: Enables fault-tolerant APIs when duplicate requests occur.
       url: https://github.com/gofiber/fiber/tree/main/middleware/idempotency
+    - title: IP Filter
+      description: Admits or refuses requests by client IP address against lists of IP addresses and CIDR prefixes.
+      url: https://github.com/gofiber/fiber/tree/main/middleware/ipfilter
     - title: Keyauth
       description: Key auth middleware provides a key based authentication.
       url: https://github.com/gofiber/fiber/tree/main/middleware/keyauth
@@ -64,6 +67,9 @@
     - title: Logger
       description: HTTP request/response logger.
       url: https://github.com/gofiber/fiber/tree/main/middleware/logger
+    - title: OpenAPI
+      description: Generates an OpenAPI 3.0, 3.1 or 3.2 specification from the routes registered in the application.
+      url: https://github.com/gofiber/fiber/tree/main/middleware/openapi
     - title: Paginate
       description: Parses pagination parameters from the query string, supporting page-based, offset-based and cursor-based strategies.
       url: https://github.com/gofiber/fiber/tree/main/middleware/paginate
@@ -118,6 +124,9 @@
     - title: casbin
       description: Authorization middleware for Fiber powered by Casbin.
       url: https://github.com/gofiber/contrib/tree/main/v3/casbin
+    - title: cerbos
+      description: Authorization middleware for Fiber powered by a Cerbos policy decision point.
+      url: https://github.com/gofiber/contrib/tree/main/v3/cerbos
     - title: circuitbreaker
       description: Circuit breaker middleware for Fiber.
       url: https://github.com/gofiber/contrib/tree/main/v3/circuitbreaker
@@ -157,6 +166,9 @@
     - title: prometheus
       description: Middleware that instruments incoming requests and serves a metrics endpoint for Prometheus.
       url: https://github.com/gofiber/contrib/tree/main/v3/prometheus
+    - title: pydanticai
+      description: Serves pydantic-ai-go agents over AG-UI, the Vercel AI SDK protocol, JSON or as an MCP server.
+      url: https://github.com/gofiber/contrib/tree/main/v3/pydanticai
     - title: sentry
       description: Error monitoring and reporting integration for Fiber with Sentry.
       url: https://github.com/gofiber/contrib/tree/main/v3/sentry
@@ -373,6 +385,9 @@
   - title: gofiber/cli
     description: Official Fiber command line interface for project generation, live reloading and version migration.
     url: https://github.com/gofiber/cli
+  - title: gofiber/skills
+    description: Official agent skills that help coding agents write Fiber v3 code.
+    url: https://github.com/gofiber/skills
   - title: keploy/keploy
     description: Records real traffic to a Fiber app and replays it as tests with mocked SQL, Redis, and HTTP calls.
     url: https://github.com/keploy/keploy
