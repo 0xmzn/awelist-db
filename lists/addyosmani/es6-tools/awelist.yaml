@@ -1,0 +1,400 @@
+- title: Transpilers
+  links:
+  - title: Babel
+    description: Turn ES6+ code into vanilla ES5 with no runtime
+    url: https://github.com/babel/babel
+  - title: Traceur compiler
+    description: ES6 features > ES5. Includes classes, generators, promises, destructuring patterns, default parameters & more.
+    url: https://github.com/google/traceur-compiler
+  - title: es6ify
+    description: Traceur compiler wrapped as a [Browserify](http://browserify.org/) v2 transform
+    url: https://github.com/thlorenz/es6ify
+  - title: babelify
+    description: Babel transpiler wrapped as a [Browserify](http://browserify.org/) transform
+    url: https://github.com/babel/babelify
+  - title: es6-transpiler
+    description: ES6 > ES5. Includes classes, destructuring, default parameters, spread
+    url: https://github.com/termi/es6-transpiler
+  - title: defs
+    description: ES6 block-scoped const and let variables to ES3 vars
+    url: https://github.com/olov/defs
+  - title: es6_module_transpiler-rails
+    description: ES6 Modules in the Rails Asset Pipeline
+    url: https://github.com/DavyJonesLocker/es6_module_transpiler-rails
+  - title: Some Sweet.js macros
+    description: that compile from ES6 to ES5
+    url: https://github.com/jlongster/es6-macros
+  - title: regexpu
+    description: Transform Unicode-aware ES6 regular expressions to ES5
+    url: https://github.com/mathiasbynens/regexpu
+  - title: Lebab
+    description: Transformations for ES5 code to ES6 (approximates)
+    url: https://github.com/mohebifar/lebab
+- title: Build-time transpilation
+  subcategories:
+  - title: Gulp Plugins
+    links:
+    - title: gulp-babel
+      description: Babel
+      url: https://github.com/babel/gulp-babel
+    - title: gulp-traceur
+      description: Traceur
+      url: https://github.com/sindresorhus/gulp-traceur
+    - title: gulp-regenerator
+      description: Regenerator
+      url: https://github.com/sindresorhus/gulp-regenerator
+    - title: gulp-es6-module-transpiler
+      description: ES6 Module Transpiler
+      url: https://github.com/ryanseddon/gulp-es6-module-transpiler
+    - title: gulp-es6-transpiler
+      description: es6-transpiler ES6 → ES5
+      url: https://github.com/sindresorhus/gulp-es6-transpiler
+    - title: gulp-jstransform
+      description: es6-jstransform ES6 → ES5 using FB's [jstransform](https://github.com/facebook/jstransform)
+      url: https://github.com/hemanth/gulp-jstransform
+    - title: gulp-regexpu
+      description: regexpu
+      url: https://github.com/mathiasbynens/gulp-regexpu
+    - title: gulp-typescript
+      description: TypeScript
+      url: https://github.com/ivogabe/gulp-typescript
+  - title: Grunt Tasks
+    links:
+    - title: grunt-babel
+      description: Babel Turn ES6+ code into vanilla ES5 with no runtime
+      url: https://github.com/babel/grunt-babel
+    - title: grunt-traceur
+      description: Traceur ES6 > ES5 transpilation, [grunt-traceur-build](https://github.com/tarruda/grunt-traceur-build)
+      url: https://github.com/aaronfrost/grunt-traceur
+    - title: grunt-es6-module-transpiler
+      description: ES6 Module Transpiler
+      url: https://github.com/joefiorini/grunt-es6-module-transpiler
+    - title: grunt-regenerator
+      description: Regenerator ES6 generator functions to ES5
+      url: https://github.com/sindresorhus/grunt-regenerator
+    - title: grunt-microlib
+      description: tools for libs using ES6 module transpiler (sample [Gruntfile](https://github.com/jakearchibald/es6-promise/blob/c3336087fffc52e66cf5398e5b56b23a291080fc/Gruntfile.js))
+      url: https://github.com/thomasboyt/grunt-microlib
+    - title: grunt-defs
+      description: ES6 block scoped const and let variables, to ES3
+      url: https://github.com/EE/grunt-defs
+    - title: grunt-es6-transpiler
+      description: es6-transpiler ES6 → ES5
+      url: https://github.com/sindresorhus/grunt-es6-transpiler
+    - title: grunt-ts
+      description: TypeScript ES6+ > ES5/ES3 transpilation
+      url: https://github.com/TypeStrong/grunt-ts
+  - title: Broccoli Plugins
+    links:
+    - title: broccoli-babel-transpiler
+      description: Babel
+      url: https://github.com/babel/broccoli-babel-transpiler
+    - title: broccoli-traceur
+      description: Traceur
+      url: https://github.com/sindresorhus/broccoli-traceur
+    - title: broccoli-regenerator
+      description: Regenerator
+      url: https://github.com/sindresorhus/broccoli-regenerator
+    - title: broccoli-transpiler
+      description: ES6 Transpiler
+      url: https://github.com/sindresorhus/broccoli-es6-transpiler
+    - title: broccoli-es6-module-transpiler
+      description: ES6 Module Transpiler
+      url: https://github.com/mmun/broccoli-es6-module-transpiler
+    - title: broccoli-es6-arrow
+      description: ES6 fat arrow transpiler
+      url: https://github.com/hemanth/broccoli-es6-arrow.git
+    - title: broccoli-tsc
+      description: TypeScript
+      url: https://github.com/ngParty/broccoli-tsc
+  - title: Brunch Plugins
+    links:
+    - title: babel-brunch
+      description: Babel
+      url: https://github.com/babel/babel-brunch
+    - title: es6-module-transpiler-brunch
+      description: ES6 Module Transpiler
+      url: https://github.com/gcollazo/es6-module-transpiler-brunch
+    - title: typescript-brunch
+      description: TypeScript
+      url: https://github.com/joshheyse/typescript-brunch
+- title: Webpack plugins
+  links:
+  - title: babel-loader
+    description: Babel
+    url: https://github.com/babel/babel-loader
+  - title: traceur-compiler-loader
+    description: Traceur
+    url: https://github.com/gdi2290/traceur-compiler-loader
+  - title: awesome-typescript-loader
+    description: TypeScript
+    url: https://github.com/s-panferov/awesome-typescript-loader
+- title: Duo plugins
+  links:
+  - title: duo-babel
+    description: Babel
+    url: https://github.com/babel/duo-babel
+  - title: duo-typescript
+    description: TypeScript
+    url: https://github.com/frankwallis/duo-typescript
+- title: Connect plugins
+  links:
+  - title: babel-connect
+    description: Babel
+    url: https://github.com/babel/babel-connect
+  - title: typescript-middleware
+    description: TypeScript
+    url: https://github.com/brn/typescript-middleware
+- title: Gobble plugins
+  links:
+  - title: gobble-babel
+    description: Babel
+    url: https://github.com/babel/gobble-babel
+  - title: gobble-es6-transpiler
+    description: Traceur
+    url: https://github.com/gobblejs/gobble-es6-transpiler
+- title: Jade plugins
+  links:
+  - title: jade-babel
+    description: Babel
+    url: https://github.com/babel/jade-babel
+  - title: jade-traceur
+    description: Traceur
+    url: https://www.npmjs.com/package/jade-traceur
+- title: Jest plugins
+  links:
+  - title: babel-jest
+    description: Babel
+    url: https://github.com/babel/babel-jest
+- title: Karma plugins
+  links:
+  - title: karma-babel-preprocessor
+    description: Babel
+    url: https://github.com/babel/karma-babel-preprocessor
+  - title: karma-traceur-preprocessor
+    description: Traceur
+    url: https://github.com/karma-runner/karma-traceur-preprocessor
+  - title: karma-typescript-preprocessor
+    description: TypeScript
+    url: https://github.com/sergeyt/karma-typescript-preprocessor
+- title: Sprockets plugins
+  links:
+  - title: sprockets-es6
+    description: Babel
+    url: https://github.com/josh/sprockets-es6
+  - title: sprockets-traceur
+    description: Traceur
+    url: https://github.com/gunpowderlabs/sprockets-traceur
+  - title: typescript-rails
+    description: TypeScript
+    url: https://github.com/typescript-ruby/typescript-rails
+- title: Browser plugins
+  links:
+  - title: Scratch JS
+    description: A Chrome/Opera DevTools extension to run ES6 on a page with either Babel or Traceur
+    url: https://github.com/richgilbank/Scratch-JS
+  - title: generator-typescript
+    description: Yeoman generator for TypeScript apps
+    url: https://github.com/mrkev/generator-typescript
+- title: Mocha plugins
+  links:
+  - title: Mocha Traceur
+    description: A simple plugin for Mocha to pass JS files through the Traceur compiler
+    url: https://github.com/domenic/mocha-traceur
+- title: Module Loaders
+  links:
+  - title: js-loaders
+    description: Mozilla's spec-compliant loader prototype
+    url: https://github.com/jorendorff/js-loaders
+  - title: JSPM
+    description: ES6, AMD, CJS module loading/package management
+    url: http://jspm.io/
+  - title: Babel Module Loader
+    description: ""
+    url: https://github.com/babel/babel-loader
+  - title: beck.js
+    description: toolkit for ES6 Module Loader pipelines, shim for legacy environments
+    url: https://github.com/unscriptable/beck
+- title: Boilerplates
+  links:
+  - title: es6-boilerplate
+    description: Tooling to allow the community to use es6 now via traceur in conjunction with amd and browser global modules, with source maps, concatenation, minification, compression, and unit testing in real browsers.
+    url: https://github.com/davidjnelson/es6-boilerplate
+  - title: es6-jspm-gulp-boilerplate
+    description: Tooling to allow the community to use es6 now via babel in conjunction jspm, with source maps, concatenation, minification, compression, and unit testing in real browsers using es6.
+    url: https://github.com/alexweber/es6-jspm-gulp-boilerplate
+- title: Code generation
+  links:
+  - title: generator-node-esnext
+    description: Yeoman generator for Traceur apps
+    url: https://github.com/briandipalma/generator-node-esnext
+  - title: generator-es6-babel
+    description: Yeoman generator for Babel apps
+    url: https://github.com/HenriqueLimas/generator-es6-babel
+  - title: generator-gulp-babelify
+    description: Yeoman generator for [Babel](https://babeljs.io/), [Browserify](http://browserify.org/) and [Gulp](http://gulpjs.com/)
+    url: https://github.com/HenriqueLimas/generator-gulp-babelify
+  - title: grunt-init-es6
+    description: scaffold node modules with unit tests, authored in ES6
+    url: https://www.npmjs.com/package/grunt-init-es6
+  - title: Loom generators with ES6 ember modules
+    description: ""
+    url: https://github.com/ryanflorence/loom-generators-ember
+- title: Polyfills
+  links:
+  - title: core-js
+    description: Modular and compact polyfills for ES6 including Symbols, Map, Set, Iterators, Promises, setImmediate, Array generics, etc. The standard library used by [Babel](https://github.com/babel/babel).
+    url: https://github.com/zloirock/core-js
+  - title: es6-shim
+    description: almost all new ES6 methods — from Map, Set, String, Array, Object, Object.is and more.
+    url: https://github.com/paulmillr/es6-shim
+  - title: "WeakMap, Map, Set, HashMap - ES6 Collections"
+    description: ""
+    url: https://github.com/Benvie/harmony-collections
+  - title: "`String.prototype.startsWith`"
+    description: ""
+    url: https://github.com/mathiasbynens/String.prototype.startsWith
+  - title: "`String.prototype.endsWith`"
+    description: ""
+    url: https://github.com/mathiasbynens/String.prototype.endsWith
+  - title: "`String.prototype.at`"
+    description: ""
+    url: https://github.com/mathiasbynens/String.prototype.at
+  - title: "`String.prototype.repeat`"
+    description: ""
+    url: https://github.com/mathiasbynens/String.prototype.repeat
+  - title: "`String.prototype.includes`"
+    description: ""
+    url: https://github.com/mathiasbynens/String.prototype.includes
+  - title: "`String.prototype.codePointAt`"
+    description: ""
+    url: https://github.com/mathiasbynens/String.prototype.codePointAt
+  - title: "`String.fromCodePoint`"
+    description: ""
+    url: https://github.com/mathiasbynens/String.fromCodePoint
+  - title: "`Array.prototype.find`"
+    description: ""
+    url: https://github.com/paulmillr/Array.prototype.find
+  - title: "`Array.prototype.findIndex`"
+    description: ""
+    url: https://github.com/paulmillr/Array.prototype.findIndex
+  - title: "`Array.from`"
+    description: ""
+    url: https://github.com/mathiasbynens/Array.from
+  - title: "`Array.of`"
+    description: ""
+    url: https://github.com/mathiasbynens/Array.of
+  - title: "`Object.assign`"
+    description: ""
+    url: https://github.com/sindresorhus/object-assign
+  - title: "`Number.isFinite`"
+    description: ""
+    url: https://github.com/sindresorhus/is-finite
+  - title: "`Math.sign`"
+    description: ""
+    url: https://github.com/sindresorhus/math-sign
+  - title: "`RegExp.prototype.match`"
+    description: ""
+    url: https://github.com/mathiasbynens/RegExp.prototype.match
+  - title: "`RegExp.prototype.search`"
+    description: ""
+    url: https://github.com/mathiasbynens/RegExp.prototype.search
+  - title: es6-promise
+    description: polyfill for Promises matching the ES6 API
+    url: https://github.com/jakearchibald/es6-promise
+  - title: ES6 Map Shim
+    description: destructive shim that follows the latest specification as closely as possible.
+    url: https://github.com/eriwen/es6-map-shim
+  - title: "`Function.create`"
+    description: ""
+    url: https://github.com/walling/Function.create.js
+  - title: ES6 shim
+    description: ""
+    url: https://github.com/inexorabletash/polyfill/blob/master/es6.md
+  - title: ES6 Symbol polyfill
+    description: ""
+    url: https://github.com/medikoo/es6-symbol
+  - title: ES6 Map, Set, WeakMap
+    description: ""
+    url: https://github.com/EliSnow/Blitz-Collections
+  - title: harmony-reflect
+    description: ES6 [reflection module](http://wiki.ecmascript.org/doku.php?id=harmony:reflect_api) (contains the [Proxy API](http://soft.vub.ac.be/~tvcutsem/proxies/))
+    url: https://github.com/tvcutsem/harmony-reflect
+  - title: ES5 based shims in pure CJS style
+    description: Array, Object, Number, Math and String functions/methods, plus Map, Set, Symbol and WeakMap objects
+    url: "https://gist.github.com/medikoo/102b7d0e697627133788#list-of-ecmascript-6-shims"
+- title: Editors
+  links:
+  - title: Sublime Text and TextMate
+    description: ES6 syntax highlighting for
+    url: https://github.com/Benvie/JavaScriptNext.tmLanguage
+  - title: WebStorm
+    description: ES6 syntax support in and [PhpStorm](https://www.jetbrains.com/phpstorm/), compilation to ES5 with [file watchers or task runners](http://blog.jetbrains.com/webstorm/2015/05/ecmascript-6-in-webstorm-transpiling/)
+    url: https://www.jetbrains.com/webstorm/
+  - title: plugin
+    description: DocPad for Traceur
+    url: https://github.com/pflannery/docpad-plugin-traceur
+  - title: package
+    description: Grammar and transpilation for [Atom](https://atom.io/)
+    url: https://github.com/gandm/language-babel
+- title: Parsers
+  links:
+  - title: Esprima
+    description: JavaScript parser supporting ES6, parses to [ESTree AST format](https://github.com/estree/estree)
+    url: http://esprima.org
+  - title: Acorn
+    description: A small, fast, JavaScript-based JavaScript parser with ES6 support, parses to [SpiderMonkey AST](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/Parser_API) format.
+    url: https://github.com/ternjs/acorn
+  - title: esparse
+    description: ES6 parser written in ES6.
+    url: https://github.com/zenparsing/esparse
+  - title: Traceur compiler
+    description: also has built-in parser available under `traceur.syntax.Parser`.
+    url: https://github.com/google/traceur-compiler
+- title: Other
+  links:
+  - title: ES.next showcase
+    description: real-world usage examples of ES6 features
+    url: https://github.com/sindresorhus/esnext-showcase
+  - title: looper
+    description: static analysis tools for ES6
+    url: https://github.com/wycats/looper
+  - title: es6-module-packager
+    description: ""
+    url: https://www.npmjs.com/package/es6-module-packager
+  - title: es-dependency-graph
+    description: "and [grunt-es-dependency-graph](https://github.com/yahoo/grunt-es-dependency-graph) - Generate a list of imports and exports from ES6 module files, useful for preloading, bundling, etc."
+    url: https://github.com/yahoo/es-dependency-graph
+  - title: es6-import-validate
+    description: "and [grunt-es6-import-validate](https://github.com/sproutsocial/grunt-es6-import-validate) - validate matching named/default import statements in ES6 modules."
+    url: https://github.com/sproutsocial/es6-import-validate
+  - title: let-er
+    description: "transpiles [let-block block-scoping](http://wiki.ecmascript.org/doku.php?id=proposals:block_expressions#let_statement) (not accepted into ES6) into either ES3 or ES6"
+    url: https://github.com/getify/let-er
+  - title: Recast
+    description: Esprima-based JavaScript syntax tree transformer, conservative pretty-printer, and automatic source map generator. Used by several of the transpilers listed above, including [regenerator](https://github.com/facebook/regenerator) and [es6-arrow-function](https://github.com/esnext/es6-arrow-function).
+    url: https://github.com/benjamn/recast
+  - title: Paws on ES6
+    description: Minimalist examples of ES6 functionalities.
+    url: https://github.com/hemanth/paws-on-es6
+  - title: ES6 on node
+    description: How to use ES6 features in node.js.
+    url: http://h3manth.com/new/blog/2013/es6-on-nodejs/
+  - title: es6-translate
+    description: Uses the ES6 loader hooks to load (node flavored) commonjs packages in ES6.
+    url: https://github.com/calvinmetcalf/es6-translate
+  - title: Isparta
+    description: ""
+    url: https://github.com/douglasduteil/isparta
+  - title: babel-node
+    description: Run node cli with ES6 transpiling using Babel.
+    url: "https://babeljs.io/docs/usage/cli/#babel-node"
+  - title: ES6 Lab setup
+    description: A simple setup for transpiling ES6 to ES5 using `Babel` or `traceur` with `gulp` and `jasmine` support.
+    url: https://github.com/hemanth/es6-lab-setup
+  - title: TypeScript
+    description: A superset of ECMAScript with strict typing that aims to align with ES6
+    url: http://www.typescriptlang.org/
+  - title: Rollup
+    description: Rollup is a next-generation JavaScript module bundler. Author your app or library using ES2015 modules, then efficiently bundle them up into a single file for use in browsers and Node.js
+    url: http://rollupjs.org/

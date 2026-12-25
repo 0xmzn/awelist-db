@@ -1,0 +1,940 @@
+- title: Applications
+  links:
+  - title: Dadroit JSON Viewer
+    description: Very fast JSON Viewer, supporting huge (multi gigabytes) files, JSON log (JSON-Lines and ndjson).
+    url: https://dadroit.com
+  - title: JSON Design Studio
+    description: Professional schema authoring environment.
+    url: https://stevespringett.com/free-tools/json-design-studio/
+  - title: Visual JSON
+    description: simple JSON pretty-viewer for Mac OS X. (inactive)
+    url: https://github.com/youknowone/VisualJSON
+  - title: JSONExport
+    description: convert a object to a class of one of the currently supported languages.
+    url: https://github.com/Ahmed-Ali/JSONExport
+- title: Binary Serialization
+  links:
+  - title: BSON
+    description: Binary JSON.
+    url: https://bsonspec.org/
+  - title: MessagePack
+    description: An extremely efficient object serialization library.
+    url: https://msgpack.org/
+  - title: UBJSON
+    description: The universally compatible format specification for binary JSON.
+    url: https://ubjson.org/
+  - title: CBOR
+    description: Concise Binary Object Representation.
+    url: https://datatracker.ietf.org/doc/html/rfc7049
+  - title: PSON
+    description: Protocol JSON, super efficient binary serialization format.
+    url: https://github.com/dcodeIO/PSON
+  - title: JSON BinPack
+    description: Space-efficient binary JSON serialization format based on JSON Schema.
+    url: https://www.jsonbinpack.org
+- title: Browser Extensions
+  description: Chrome
+  links:
+  - title: JSON Formatter
+    description: "([github](https://github.com/callumlocke/json-formatter)) - Makes JSON easy to read. Open source."
+    url: https://chromewebstore.google.com/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa
+  - title: JSON Viewer
+    description: "([github](https://github.com/tulios/json-viewer)) - It is a Chrome extension for printing JSON and JSONP."
+    url: https://chromewebstore.google.com/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh
+  - title: JSON Finder
+    description: "([github](https://github.com/rapee/jsonfinder)) - Browse like you do it in Finder."
+    url: https://chromewebstore.google.com/detail/json-finder/flhdcaebggmmpnnaljiajhihdfconkbj
+  - title: JSON Viewer Pro
+    description: "([github](https://github.com/rbrahul/Awesome-JSON-Viewer) - An open source Chrome extension for browsing JSON with syntax highlighting and folding, or as a visual graph."
+    url: https://chromewebstore.google.com/detail/json-viewer-pro/eifflpmocdbdmepbjaopkkhbfmdgijcc
+  - title: Discoverable JSON
+    description: "([github](https://github.com/noitcudni/discoverable-json)) - Gron inspired Extension. Convert a JSON document into javascript expressions. Comes with filter, remove, find-and-replace capabilities."
+    url: https://chromewebstore.google.com/detail/json-manipulator-json-to/pcakbljjigdafljigcpbmjllkbhlncjg
+  - title: JSONView
+    description: "([github](https://github.com/bhollis/jsonview)) - View JSON documents in the browser."
+    url: https://addons.mozilla.org/en-US/firefox/addon/jsonview/
+  - title: JSONAce
+    description: "([github](https://github.com/acrogenesis/JSONAce)) - Formats & syntax highlights JSON viewed inside of the web browser using the ACE editor."
+    url: https://apps.apple.com/us/story/id1377753262?id=com.acrogenesis.jsonace-56Q494QF3LL
+  - title: JSONView
+    description: "([github](https://github.com/acrogenesis/jsonview-safari)) - A port of the JSONView Firefox extension that formats and syntax highlights JSON viewed inside of the browser"
+    url: https://apps.apple.com/us/story/id1377753262?id=com.acrogenesis.jsonview-56Q494QF3L
+- title: Command-line tools
+  links:
+  - title: dsq
+    description: Tool for running SQL queries against JSON, CSV, Excel, Parquet, and more.
+    url: https://github.com/multiprocessio/dsq
+  - title: fx
+    description: A interactive terminal tool.
+    url: https://github.com/antonmedv/fx
+  - title: jo
+    description: A small utility to create JSON objects
+    url: https://github.com/jpmens/jo
+  - title: jsoncat
+    description: Pretty-print Json in terminal with colors and adjusting tabs size.
+    url: https://github.com/pantuza/jsoncat
+  - title: jq
+    description: A lightweight and flexible command-line JSON processor.
+    url: https://github.com/jqlang/jq
+  - title: jaq
+    description: A jq clone focussed on correctness, speed, and simplicity. Written in Rust.
+    url: https://github.com/01mf02/jaq
+  - title: gojq
+    description: Pure Go implementation of jq. A bit faster and more portable.
+    url: https://github.com/itchyny/gojq
+  - title: JSONKit
+    description: "Swiss Army knife: format, validate, query via dot-notation, diff, flatten, convert to CSV, and stats. Zero dependencies, Python 3.10+."
+    url: https://github.com/vesper-astrena/jsonkit
+  - title: livejq
+    description: An alternative `jq` implementation in rust for continuous parsing without crashing on invalid JSON
+    url: https://github.com/kunalsin9h/livejq
+  - title: json
+    description: A "json" command for massaging JSON on your Unix command line.
+    url: http://trentm.com/json/
+  - title: json-search
+    description: A small tool to search for objects/values in json files.
+    url: https://github.com/cosmo-ray/json-search
+  - title: jshon
+    description: A parser designed for maximum convenience within the shell.
+    url: https://web.archive.org/web/20240206155217/http://kmkeen.com/jshon/
+  - title: jarg
+    description: Shorthand JSON and form encoding syntax in the shell.
+    url: http://jdp.github.io/jarg/
+  - title: jsawk
+    description: Like awk, but for JSON.
+    url: https://github.com/micha/jsawk
+  - title: json-dotenv
+    description: Manipulate and extract envfiles in json format.
+    url: https://github.com/decryptus/json-dotenv
+  - title: gron
+    description: Convert a JSON file into discrete assignments that are greppable.
+    url: https://github.com/tomnomnom/gron
+  - title: jid
+    description: Incremental Digger. Drill down JSON interactively by using filtering queries like jq.
+    url: https://github.com/simeji/jid
+  - title: jiq
+    description: It's `jid` with `jq`. You can drill down interactively by using `jq` filtering queries.
+    url: https://github.com/fiatjaf/jiq
+  - title: jv
+    description: jv (for jsonviewer) helps you view your JSON.
+    url: https://github.com/maxzender/jv
+  - title: jl
+    description: Functional sed for JSON.
+    url: https://github.com/chrisdone/jl
+  - title: oj
+    description: A fast and flexible command line JSON processor.
+    url: https://github.com/ohler55/ojg
+  - title: Parsrs
+    description: CSV, XML, and data text parsers and generators written in pure POSIX shellscript. Includes `parsrj.sh` and `makrj.sh`.
+    url: https://github.com/ShellShoccar-jpn/Parsrs
+  - title: visidata
+    description: A terminal spreadsheet-like tool for interactively exploring data.
+    url: https://github.com/saulpw/visidata
+  - title: jc
+    description: Converts the output of many CLI tools, file-types, and common strings into JSON
+    url: https://github.com/kellyjonbrazil/jc
+  - title: logdy
+    description: jq, tail, less, grep and awk merged together and available in a clean web UI.
+    url: https://github.com/logdyhq/logdy-core
+  - title: jsonskim
+    description: Extract structure by collapsing arrays and truncating strings. LLM-ready output.
+    url: https://github.com/rxzzh/jsonskim
+- title: Databases
+  links:
+  - title: MongoDB
+    description: an open-source document database, and the leading NoSQL database.
+    url: https://www.mongodb.com/
+  - title: RethinkDB
+    description: An open-source distributed document database with a pleasant and powerful query language.
+    url: https://rethinkdb.com/
+  - title: EJDB
+    description: Embedded JSON Database engine published under MIT license. (C)
+    url: https://github.com/Softmotions/ejdb
+  - title: lowdb
+    description: Flat file database built on lodash API. (Javascript)
+    url: https://github.com/typicode/lowdb
+  - title: Lawnchair
+    description: A lightweight clientside document store. (Javascript)
+    url: https://github.com/brianleroux/lawnchair
+  - title: JSON ODM
+    description: Object document mapper for JavaScript to use on the server or in the browser. (Javascript)
+    url: https://github.com/konsultaner/jsonOdm
+  - title: JSON Server
+    description: Get a full fake REST API with zero coding in less than 30 seconds.
+    url: https://github.com/typicode/json-server
+  - title: Kinto
+    description: A lightweight JSON storage service with synchronisation and sharing abilities.
+    url: https://github.com/Kinto/kinto
+  - title: CouchDB
+    description: Seamless multi-master sync, that scales from Big Data to Mobile, with an Intuitive HTTP/JSON API and designed for Reliability.
+    url: https://couchdb.apache.org/
+  - title: RxDB
+    description: Event-driven JSON-Database with JSON-Schema, mango-Query and CouchDB-sync. (Javascript)
+    url: https://github.com/pubkey/rxdb
+  - title: JSONlite
+    description: A simple, self-contained, serverless, zero-configuration, json document store. (Bash)
+    url: https://github.com/nodesocket/jsonlite
+- title: Datasets
+  links:
+  - title: country.io
+    description: Various country related datasets, as JSON inc currency, country codes, names and more
+    url: http://country.io/data/
+  - title: countries
+    description: World countries.
+    url: https://github.com/mledoze/countries
+  - title: MTG JSON
+    description: Up to date Magic the Gathering card data.
+    url: https://mtgjson.com/
+  - title: Heartstone JSON
+    description: Up to date Hearthstone card data.
+    url: https://hearthstonejson.com/
+  - title: getCountries()
+    description: Generator for custom Countries data.
+    url: https://peric.github.io/GetCountries/
+- title: Data modeling
+  links:
+  - title: JSONModel
+    description: Magical Data Modelling Framework. (Objective-C)
+    url: https://github.com/jsonmodel/jsonmodel
+- title: Data generation
+  links:
+  - title: jsonymize
+    description: Reads data from standard input, anonymizes, then writes to standard output.
+    url: https://github.com/cameronhunter/jsonymize
+  - title: dyson
+    description: Server for dynamic, fake JSON. (node.js)
+    url: https://github.com/webpro/dyson
+- title: Differencing
+  links:
+  - title: JSONPatch
+    description: A format for describing changes to a document.
+    url: https://jsonpatch.com/
+  - title: JSON-Patch
+    description: Lean and mean Javascript implementation of the JSON-Patch standard (RFC 6902). (Javascript)
+    url: https://github.com/Starcounter-Jack/JSON-Patch
+  - title: jiff
+    description: JSON Patch and diff based on rfc6902. (Javascript)
+    url: https://github.com/cujojs/jiff
+  - title: json-patch-php
+    description: implementation of JSON-patch (IETF RFC 6902) (PHP)
+    url: https://github.com/mikemccabe/json-patch-php
+  - title: dffptch
+    description: A micro library for diffing and patching using a compact diff format. (Javascript)
+    url: https://github.com/paldepind/dffptch
+  - title: jsondiffpatch
+    description: Diff & patch for JavaScript objects. (Javascript)
+    url: https://github.com/benjamine/jsondiffpatch
+- title: Editors
+  links:
+  - title: FrontAid CMS
+    description: Content Management System that supports arbitrary data model structures.
+    url: https://frontaid.io/
+  - title: JSON table editor
+    description: Display JSON array as table, provides search, filtering and edition features. It supports large files of multiple gigabytes. (Rust).
+    url: https://jsontable.app/
+  - title: JSONEdit
+    description: User friendly, visual editor built as an AngularJS directive.
+    url: http://mb21.github.io/JSONedit/
+  - title: JSON Crack
+    description: Display your JSON as a graph
+    url: https://jsoncrack.com/
+- title: Format Extensions
+  links:
+  - title: GeoJSON
+    description: A geospatial data interchange format.
+    url: https://geojson.org/
+  - title: JSON-LD
+    description: A lightweight Linked Data format.
+    url: https://json-ld.org/
+  - title: JSON-RPC
+    description: A stateless, light-weight remote procedure call (RPC) protocol.
+    url: https://www.jsonrpc.org/
+  - title: JSONP
+    description: Safer cross-domain Ajax with JSON-P/JSONP.
+    url: https://en.wikipedia.org/wiki/JSONP
+  - title: JsonML
+    description: A compact format for transporting XML-based markup as JSON which allows it to be losslessly converted back to its original form.
+    url: http://www.jsonml.org/
+  - title: JSON5
+    description: a extension that aims to make it easier for humans to write and maintain by hand.
+    url: https://json5.org/
+  - title: JSON6
+    description: JSON for Humans (ES6).
+    url: https://github.com/d3x0r/json6
+  - title: JSON 1.1/JSONX
+    description: An evolved version 1.1 with format extension for humans incl. comments, unquoted and multi-line strings, optional and trailing commas and more.
+    url: https://json-next.github.io/
+  - title: JSON Resume
+    description: The open source initiative to create standard for resumes.
+    url: https://jsonresume.org/
+  - title: JSON Web Tokens
+    description: A compact URL-safe means of representing claims to be transferred between two parties.
+    url: https://jwt.io/
+  - title: JSON API
+    description: A standard for building APIs.
+    url: https://jsonapi.org/
+  - title: JSON Activity Streams
+    description: A format for syndicating social activities around the web.
+    url: https://activitystrea.ms/
+  - title: JSON-stat
+    description: Simple lightweight format for data dissemination.
+    url: https://github.com/jsonstat/jsonstat
+  - title: /contribute.json
+    description: Making open source contribution information easier to access, across projects.
+    url: https://www.contributejson.org/
+  - title: NDJSON
+    description: "(Newline delimited JSON) - a standard for delimiting JSON in stream protocols."
+    url: https://github.com/ndjson/ndjson-spec
+  - title: survey.js
+    description: JSON based survey library.
+    url: https://surveyjs.io/form-library
+  - title: JSON Meta Application Protocol (JMAP)
+    description: A protocol for synchronising JSON-based data objects efficiently, with support for push and out-of-band binary data upload/download.
+    url: https://jmap.io/
+  - title: "JackSON: JSON secret keeper"
+    description: JSONic way of storing secrets in config file.
+    url: https://github.com/rosehgal/jackson
+  - title: Sequence JSON
+    description: A proposal for a standard way of creating music sequence data in JSON.
+    url: https://github.com/soundio/music-json/
+- title: Frontend components
+  links:
+  - title: JSON editor jQuery plugin
+    description: component for you web apps/pages. (jQuery)
+    url: https://github.com/DavidDurman/FlexiJsonEditor
+  - title: jqTree
+    description: Widget for displaying a tree structure in html. (jQuery)
+    url: http://mbraak.github.io/jqTree/
+  - title: jsTree
+    description: jquery plugin, that provides interactive trees. (jQuery)
+    url: https://www.jstree.com/docs/json/
+  - title: Dynatable.js
+    description: A funner, semantic, HTML5+JSON, interactive table plugin. (jQuery)
+    url: https://github.com/alfajango/jquery-dynatable
+  - title: JSON Formatter
+    description: Angular directive for collapsible JSON in HTML. (AngularJS)
+    url: https://github.com/mohsen1/json-formatter
+  - title: react-jsonschema-form
+    description: A React component for building Web forms from JSON Schema. (React)
+    url: https://rjsf-team.github.io/react-jsonschema-form/
+  - title: "@textea/json-viewer"
+    description: A React component for JSON viewer. (React)
+    url: https://github.com/TexteaInc/json-viewer
+  - title: ngx-formly
+    description: JSON powered / Dynamic forms for Angular
+    url: https://github.com/ngx-formly/ngx-formly
+  - title: SmarkForm
+    description: Enhance HTML forms to import/export any possible data, including arrays and subforms to any depth.
+    url: https://smarkform.bitifet.net
+- title: Libraries
+  description: C
+  links:
+  - title: codables
+    description: Declarative, type-rich (de)serializer able to handle almost any data type.
+    url: https://codableslib.com/
+  - title: Jansson
+    description: A C library for encoding, decoding and manipulating data.
+    url: https://github.com/akheron/jansson
+  - title: jsmn
+    description: A minimalistic parser in C. It can be easily integrated into the resource-limited projects or embedded systems.
+    url: https://zserge.com/jsmn.html
+  - title: json-build
+    description: A minimalistic serializer in C. It can be easily integrated into the resource-limited projects or embedded systems.
+    url: https://github.com/lcsmuller/json-build
+  - title: ojc
+    description: A fast JSON parser.
+    url: https://github.com/ohler55/ojc
+  - title: ArduinoJson
+    description: An efficient library for embedded systems.
+    url: https://github.com/bblanchon/ArduinoJson
+  - title: JSON++
+    description: A self contained Flex/Bison parser for C++11.
+    url: https://github.com/tunnuz/json
+  - title: json11
+    description: A tiny library for C++11.
+    url: https://github.com/dropbox/json11
+  - title: Nlohmann JSON
+    description: A C++11 header-only class.
+    url: https://github.com/nlohmann/json
+  - title: qjson
+    description: A fast library for C++17 that is header-only.
+    url: https://github.com/qinyonghang/json
+  - title: RapidJSON
+    description: A fast JSON parser/generator for C++ with both SAX/DOM style API
+    url: https://github.com/Tencent/rapidjson
+  - title: simdjson
+    description: Parsing gigabytes of JSON per second.
+    url: https://github.com/simdjson/simdjson
+  - title: data.json
+    description: parser/generator to/from Clojure data structures.
+    url: https://github.com/clojure/data.json
+  - title: JSON-Fortran
+    description: A Fortran library for writing, reading, and manipulating JSON files and data structures.
+    url: https://github.com/jacobwilliams/json-fortran
+  - title: ojg
+    description: A collection of high performance JSON processing and generating tool.
+    url: https://github.com/ohler55/ojg
+  - title: aeson-qq
+    description: JSON quasiquoter for Haskell.
+    url: https://github.com/sol/aeson-qq
+  - title: json-schema
+    description: JSON Schema library for Haskell
+    url: http://hackage.haskell.org/package/json-schema
+  - title: hjsonschema
+    description: JSON Schema Draft 4 library for Haskell
+    url: http://hackage.haskell.org/package/hjsonschema
+  - title: JSON-java
+    description: A reference implementation.
+    url: https://github.com/stleary/JSON-java
+  - title: Fast JSON Processor
+    description: ""
+    url: https://github.com/alibaba/fastjson
+  - title: Gson
+    description: A Java library to convert JSON to Java objects and vice-versa.
+    url: https://github.com/google/gson
+  - title: Jackson
+    description: A multi-purpose Java library for processing JSON data format.
+    url: https://github.com/FasterXML/jackson
+  - title: moshi
+    description: A modern JSON library for Android and Java.
+    url: https://github.com/square/moshi
+  - title: essential-json
+    description: A lightweight Java library for serialization, parsing and manipulation with a clean and precise API.
+    url: https://github.com/arkanovicz/essential-json
+  - title: dsl-json
+    description: A very fast streaming JSON library. Operates on byte arrays.
+    url: https://github.com/ngs-doo/dsl-json
+  - title: mjson
+    description: Lean JSON Library for Java, with a compact, elegant API.
+    url: https://github.com/bolerio/mjson
+  - title: JSON-js
+    description: JSON in JavaScript.
+    url: https://github.com/douglascrockford/JSON-js
+  - title: JSON 3
+    description: A modern implementation.
+    url: https://bestiejs.github.io/json3/
+  - title: oboe.js
+    description: A streaming approach, speeds up web applications by providing parsed objects before the response completes.
+    url: https://github.com/jimhigson/oboe.js
+  - title: FracturedJsonJs
+    description: A JSON formatter that produces human-readable but fairly compact output.
+    url: https://www.npmjs.com/package/fracturedjsonjs
+  - title: JsonHilo
+    description: Minimal lossless parse event streaming, akin to SAX.
+    url: https://github.com/xtao-org/jsonhilo
+  - title: JSONKit
+    description: Objective-C library.
+    url: https://github.com/johnezang/JSONKit
+  - title: SBJson
+    description: Parse one or more chunks of data.
+    url: https://github.com/SBJson/SBJson
+  - title: JSON::Tiny
+    description: Perl module for encoding and decoding JSON in a minimalistic way.
+    url: https://github.com/daoswald/JSON-Tiny
+  - title: PL/JSON
+    description: A generic JSON object written in PL/SQL.
+    url: https://github.com/pljson/pljson
+  - title: TOON PHP Lite
+    description: Lightweight TOON encoder/decoder for human-readable, LLM-friendly structured data. (PHP).
+    url: https://github.com/manojrammurthy/toon-php-lite
+  - title: Webmozart JSON
+    description: A robust decoder/encoder with support for schema validation.
+    url: https://github.com/webmozart/json
+  - title: simplejson
+    description: A simple, fast, extensible encoder/decoder
+    url: https://github.com/simplejson/simplejson
+  - title: jsonpickle
+    description: Library for serializing any arbitrary object graph.
+    url: http://jsonpickle.github.io/
+  - title: metamagic.json
+    description: An ultra-fast Python 3 implementation of a JSON encoder.
+    url: https://pypi.org/project/metamagic.json/
+  - title: oj
+    description: A fast JSON parser and Object marshaller as a Ruby gem.
+    url: https://github.com/ohler55/oj
+  - title: MultiJSON
+    description: A generic swappable back-end for JSON handling.
+    url: https://github.com/intridea/multi_json
+  - title: json2react
+    description: Use JSON to create React Stateless Components.
+    url: https://github.com/txgruppi/json2react
+  - title: jsonfx
+    description: serialization framework for .NET.
+    url: https://github.com/jsonfx/jsonfx
+  - title: jsonapi-consumer
+    description: Client framework for consuming JSONAPI based APIs on the [JSON API standard](https://jsonapi.org).
+    url: https://github.com/OKTAYKIR/jsonapi-consumer
+  - title: spray-json
+    description: A lightweight, clean and simple implementation in Scala.
+    url: https://github.com/spray/spray-json
+  - title: circe
+    description: Yet another JSON library for Scala.
+    url: https://github.com/circe/circe
+  - title: scala-jsonapi
+    description: Support library for integrating the JSON:API spec with Play, Spray and/or Circe backends.
+    url: https://github.com/scala-jsonapi/scala-jsonapi
+  - title: jsoniter-scala
+    description: Scala macros for compile-time generation of ultra-fast JSON codecs.
+    url: https://github.com/plokhotnyuk/jsoniter-scala
+  - title: jshn
+    description: JSON parsing and generation library in for shell scripts (Ash/Bash)
+    url: https://openwrt.org/docs/guide-developer/jshn
+  - title: SwiftyJSON
+    description: The better way to deal with data in Swift.
+    url: https://github.com/SwiftyJSON/SwiftyJSON
+  - title: yyjson
+    description: High performance parser and serializer in C.
+    url: https://github.com/ibireme/yyjson
+- title: Linters
+  links:
+  - title: jsonlint
+    description: Parser and validator with a CLI. (Javascript)
+    url: https://github.com/zaach/jsonlint
+  - title: JSON Lint
+    description: PHP linter. (PHP)
+    url: https://github.com/Seldaek/jsonlint
+- title: Online tools
+  links:
+  - title: Dadroit V Web
+    description: In-browser viewer for large files with tree view, RegEx search, and URL loading with auth. Fully client-side.
+    url: https://dadroit.com/vweb/
+  - title: DataFormatter Pro
+    description: Browser-based formatter, validator, diff, and converter with a tree view.
+    url: https://dataformatterpro.com/
+  - title: JSON Blob
+    description: An online tool to view, edit, format, and share data. Also has an API for making requests against stored blobs.
+    url: https://jsonblob.com/
+  - title: JSON Viewer Tool
+    description: Online tool to view, format, validate, minify, and convert data in the browser.
+    url: https://jsonviewertool.com/
+  - title: JSONLint
+    description: The JSON Validator.
+    url: https://jsonlint.com/
+  - title: JSONCompare
+    description: The Advanced Version of the JSON Linter.
+    url: https://jsoncompare.com/
+  - title: JSONMaster
+    description: Free online validator, formatter, minifier and viewer.
+    url: https://jsonmaster.com/
+  - title: JSONMate
+    description: JSON editor, inspector and beautifier.
+    url: https://www.jsonmate.com/
+  - title: JSON Editor online
+    description: A web-based tool to view, edit and format.
+    url: https://jsoneditoronline.org/
+  - title: Collapsible JSON Formatter
+    description: Formatter and Colorer of Raw Code.
+    url: http://www.bodurov.com/JsonFormatter/
+  - title: JSON Formatter and Validator
+    description: Formatter to help with debugging.
+    url: https://jsonformatter.curiousconcept.com/
+  - title: JSON Generator
+    description: Tool for generating random data.
+    url: https://json-generator.com/
+  - title: FakeJSON
+    description: Web API to quickly generate fake data for your application.
+    url: https://fakejson.com/
+  - title: JSON to CSV
+    description: A free, in-browser JSON to CSV converter.
+    url: https://konklone.io/json/
+  - title: CSV to JSON
+    description: Easy, privacy-friendly and offline-first online csv to json converter
+    url: https://alef.website/tools/csv-to-json
+  - title: json2csharp
+    description: "Generate c# classes from a json string or url."
+    url: https://json2csharp.com/
+  - title: JSON Utils
+    description: "Site for generating C#, VB.Net, and Javascript classes from JSON."
+    url: http://jsonutils.com/
+  - title: geojson.io
+    description: Simply edit GeoJSON map data.
+    url: https://geojson.io/
+  - title: jq play
+    description: A playground for jq.
+    url: https://jqplay.org/
+  - title: json2yaml
+    description: Convert JSON to YAML online.
+    url: https://www.json2yaml.com/
+  - title: JSON Selector Generator
+    description: A simple GUI for generating the selectors to access.
+    url: http://jsonselector.com/
+  - title: JSON.fr
+    description: Fully client-side validator and formatter.
+    url: https://www.json.fr/
+  - title: JSONtapose
+    description: Intuitive, beautiful and secure client-side comparison and visualization tool.
+    url: https://www.jsontapose.com/
+  - title: jsontosdk
+    description: Paste a data sample to get typed TypeScript interfaces and a Zod schema with LLM-named types. No signup.
+    url: https://jsontosdk.vercel.app
+  - title: ObjGen
+    description: Online live JSON generator.
+    url: https://www.objgen.com/json
+  - title: JSONPlaceholder
+    description: Fake Online REST API for Testing and Prototyping.
+    url: https://jsonplaceholder.typicode.com/
+  - title: Extends Class
+    description: Diff tool to compare two files.
+    url: https://extendsclass.com/json-diff.html
+  - title: JSON Schema Validate API
+    description: A simple and free JSON Schema Validation API.
+    url: https://assertible.com/json-schema-validation
+  - title: JSONPerf
+    description: A Visual, Unbiased and Up-to-Date JSON Performance Benchmark.
+    url: https://jsonperf.com
+  - title: FracturedJson
+    description: Formatter that produces human-readable but fairly compact output.
+    url: https://j-brooke.github.io/FracturedJson/
+  - title: Softwium
+    description: Fake and dummy REST API for testing.
+    url: https://softwium.com/fake-api/
+  - title: JSONing
+    description: A toolset including a formatter, comparer, JSONPath tester, patch generator, and data generator.
+    url: https://jsoning.com/
+- title: Schema Specifications
+  links:
+  - title: JSON Model
+    description: A lightweight featureful DSL for data modeling.
+    url: https://github.com/clairey-zx81/json-model
+  - title: JSON Schema
+    description: a JSON based format for defining the structure of JSON data.
+    url: https://json-schema.org/
+  - title: Itemscript
+    description: Language for validating and specifying values.
+    url: https://code.google.com/archive/p/itemscript/
+  - title: Kwalify
+    description: A parser, schema validator, and data binding tool
+    url: https://github.com/kvs/kwalify
+  - title: Rx
+    description: Simple, Extensible Schemata.
+    url: https://rx.codesimply.com/
+- title: Services
+  links:
+  - title: Exchange Rate API
+    description: A simple and free API for currency exchange rate data.
+    url: https://www.exchangerate-api.com
+  - title: ipinfo.io
+    description: JSON IP and GeoIP REST API.
+    url: https://ipinfo.io
+  - title: JSONProxy
+    description: Simple HTTP proxy that enables cross-domain requests to any JSON API.
+    url: https://github.com/afeld/jsonp
+  - title: Telize
+    description: JSON IP and GeoIP REST API.
+    url: https://www.telize.com/
+  - title: jsonpad
+    description: a simple JSON storage platform.
+    url: https://jsonpad.io/
+- title: Supersets
+  links:
+  - title: YAML
+    description: A human friendly data serialization standard for all programming languages.
+    url: https://yaml.org
+  - title: HanSON
+    description: "JSON for Humans - with unquoted identifiers, multi-line strings and comments."
+    url: https://github.com/timjansen/hanson
+  - title: μson
+    description: "(uson) - a shorthand for JSON."
+    url: https://github.com/burningtree/uson
+  - title: HOCON
+    description: Human-Optimized Config Object Notation.
+    url: https://github.com/lightbend/config/blob/master/HOCON.md
+  - title: ASON
+    description: A semantically complete superset of JSON (draft).
+    url: https://github.com/sadmac7000/libason
+  - title: TOML
+    description: A minimal configuration file format that's easy to read due to obvious semantics.
+    url: https://github.com/toml-lang/toml
+  - title: HCL
+    description: A structured configuration language that is both human and machine friendly.
+    url: https://github.com/hashicorp/hcl
+- title: Tutorials
+  links:
+  - title: Introducing JSON
+    description: ""
+    url: http://json.org/
+  - title: JSON Tutorial
+    description: An introductory tutorial on JavaScript Object Notation (JSON).
+    url: https://www.w3resource.com/JSON/introduction.php
+  - title: "JSON - Rosetta Code"
+    description: Basic operations in different languages (57 languages in this moment).
+    url: https://rosettacode.org/wiki/JSON
+  - title: What is JSON and how to use it
+    description: Video tutorial for beginners.
+    url: https://ilovecoding.org/lessons/json-what-is-json-and-how-to-use-it
+  - title: "jq Primer: Munging JSON Data"
+    description: How jq can be used to process JSON files just as effectively as traditional Unix tools.
+    url: https://andrew.gibiansky.com/
+- title: Related formats
+  links:
+  - title: AXON
+    description: A simple text based format for interchanging of objects, documents and data. It tries to combine the best of JSON, XML and YAML.
+    url: https://github.com/intellimath/pyaxon
+  - title: CSON
+    description: CoffeeScript-Object-Notation. JSON for CoffeeScript objects.
+    url: https://github.com/bevry/cson
+  - title: MSON
+    description: Markdown syntax compatible with describing JSON and JSON Schema.
+    url: https://github.com/apiaryio/mson
+  - title: ArchieML
+    description: Structured text format optimized for human writability.
+    url: http://archieml.org/
+- title: Resources
+  links:
+  - title: Type-o-rama
+    description: JS type systems interportability, comparison of different JS type systems and conversion between them.
+    url: https://github.com/stereobooster/type-o-rama
+  - title: Awesome jq
+    description: A curated list of awesome jq tools and resources.
+    url: https://github.com/fiatjaf/awesome-jq
+- title: Templates
+  links:
+  - title: Jsonnet
+    description: A domain specific configuration language that helps you define JSON data.
+    url: https://jsonnet.org/
+  - title: rabl
+    description: General ruby templating with json, bson, xml, plist and msgpack support. (Ruby)
+    url: https://github.com/nesquena/rabl
+  - title: json2html
+    description: HTML templating library with wrappers for both jQuery and Node.js. (Javascript)
+    url: http://json2html.com/
+- title: Testing
+  links:
+  - title: JSON Test
+    description: Testing platform for services utilizing JavaScript Object Notation (JSON).
+    url: http://www.jsontest.com/
+  - title: JSONassert
+    description: Write JSON unit tests in less code. Great for testing REST interfaces. (Java)
+    url: https://github.com/skyscreamer/JSONassert
+  - title: JsonUnit
+    description: A library that simplifies JSON comparison in unit tests. It's strongly inspired by XmlUnit.
+    url: https://github.com/lukas-krecan/JsonUnit
+  - title: JSON Parsing Test Suite
+    description: A very complete test suite and validation framework.
+    url: https://github.com/nst/JSONTestSuite
+- title: Text Editor Plugins
+  description: Emacs
+  links:
+  - title: JSON Reformat
+    description: Reformat tool.
+    url: https://github.com/gongo/json-reformat
+  - title: vim-json
+    description: "A better JSON for Vim: distinct highlighting of keywords vs values, JSON-specific (non-JS) warnings, quote concealing. Pathogen-friendly."
+    url: https://github.com/elzr/vim-json
+  - title: nvim-jqx
+    description: Browse and query json files in neovim from the quickfix window. (Lua)
+    url: https://github.com/gennaro-tedesco/nvim-jqx
+- title: Transformations
+  links:
+  - title: json-sharp
+    description: Javascript tool to process operations on pure JSON objects. (Javascript)
+    url: https://github.com/globocom/json-sharp
+  - title: json2json
+    description: Transform (reformat) structures from one to another. (Javascript)
+    url: https://github.com/joelvh/json2json
+  - title: trans
+    description: The ultimate object transformer. (Javascript)
+    url: https://github.com/gabesoft/trans
+  - title: osmtogeojson
+    description: Converts OSM data to GeoJSON. (Javascript)
+    url: https://github.com/tyrasd/osmtogeojson
+  - title: fast-xml-parser
+    description: Fast XML to JSON and vice versa javascript/JSON conversion.
+    url: https://github.com/NaturalIntelligence/fast-xml-parser
+  - title: x2js
+    description: XML to JSON and vice versa javascript conversion functions. (Javascript)
+    url: https://github.com/abdolence/x2js
+  - title: JSONC
+    description: JSON compressor and decompressor. (Javascript)
+    url: https://github.com/tcorral/JSONC
+  - title: JsonMapper
+    description: Map nested structures onto PHP classes (PHP)
+    url: https://github.com/cweiske/jsonmapper
+  - title: SassyJSON
+    description: Sass-powered API. (Sass)
+    url: https://github.com/KittyGiraudel/SassyJSON
+  - title: json.human.js
+    description: A small library to convert a JSON object into a human readable HTML representation that is easy to style for different purposes.
+    url: http://marianoguerra.github.io/json.human.js/
+  - title: fanci
+    description: Extract, rename and transform JSON based on a template. (node.js)
+    url: https://github.com/liip/fanci
+  - title: deepjson
+    description: A better way to load big json config files. (node.js)
+    url: https://www.npmjs.com/package/deepjson/
+  - title: jsontl
+    description: allow transformation using a JSON-based transformation language. (node.js)
+    url: https://github.com/DoublePrecisionSoftware/jsontl
+  - title: json-transforms
+    description: A recursive, pattern-matching, approach to transforming JSON structures.
+    url: https://github.com/ColinEberhardt/json-transforms
+  - title: normalizr
+    description: Normalizes nested JSON according to a schema. (Javascript)
+    url: https://github.com/paularmstrong/normalizr
+  - title: JSON-populate
+    description: Tool for populating JSON data with infinitely recursive circular references. Sort of like Falcor, but for plain JSON.
+    url: https://github.com/eiriklv/json-populate
+  - title: CircularJSON
+    description: JSON does not handle circular references. Now it does.
+    url: https://github.com/WebReflection/circular-json
+  - title: Sawmill
+    description: JSON transformation library (Java)
+    url: https://github.com/logzio/sawmill
+  - title: nimnjs
+    description: JSON to nimn bidirectional converter.
+    url: https://github.com/NaturalIntelligence/nimnjs
+  - title: stylops
+    description: CSS subset to JSON conversion. (node.js)
+    url: https://github.com/cruel-intentions/stylops
+- title: Queries
+  links:
+  - title: dasel
+    description: Query and update data structures using selectors from the command line. Comparable to [jq](https://github.com/jqlang/jq) / [yq](https://github.com/kislyuk/yq) but supports JSON, YAML, TOML and XML with zero runtime dependencies.
+    url: https://github.com/tomwright/dasel
+  - title: JMESPath
+    description: A query language for JSON.
+    url: https://jmespath.org/
+  - title: JSON Mask
+    description: Tiny language and engine for selecting specific parts of a JS object, hiding the rest. (Javascript)
+    url: https://github.com/nemtsov/json-mask
+  - title: JSONiq
+    description: The JSON Query Language.
+    url: https://www.jsoniq.org/
+  - title: ObjectPath
+    description: The agile query language for semi-structured data. (Python)
+    url: https://objectpath.org/
+  - title: DefiantJS
+    description: Lightning-fast searches using XPath expressions, and transform using XSL. (Javascript)
+    url: https://www.defiantjs.com/
+  - title: JSONSelect
+    description: CSS-like selectors. (Javascript)
+    url: https://github.com/lloyd/JSONSelect
+  - title: JSONPath
+    description: XPath implementation. (Javascript/PHP)
+    url: https://goessner.net/articles/JsonPath/
+  - title: searchjs
+    description: A library for filtering based on a json SQL-like language.
+    url: https://github.com/deitch/searchjs
+  - title: json-rel
+    description: Transparent references in JSON.
+    url: https://github.com/slurmulon/json-where
+  - title: JSONata
+    description: Query and transformation language used in Node-RED, supports function expressions.
+    url: https://jsonata.org/
+- title: JSON Schema Frontend components
+  links:
+  - title: JSON Editor
+    description: JSON Schema Based Editor. (jQuery)
+    url: https://github.com/jdorn/json-editor
+  - title: angular-schema-form
+    description: Generate forms. (AngularJS)
+    url: https://github.com/json-schema-form/angular-schema-form
+  - title: JSON Schema View
+    description: An AngularJS directive for rendering JSON Schema in HTML (AngularJS)
+    url: https://github.com/mohsen1/json-schema-view
+  - title: Angular JSON Schema Form
+    description: Angular directive for making forms out of JSON Schema. (AngularJS)
+    url: https://github.com/mohsen1/angular-json-schema-form
+  - title: AlpacaJS
+    description: Generates JSON Schema driven forms on top of Bootstrap, jQuery Mobile, jQuery UI and HTML (jQuery)
+    url: http://www.alpacajs.org
+- title: JSON Schema Tools
+  links:
+  - title: JSON Schema CLI
+    description: Command-line interface for formatting, linting, testing, bundling, and validating schema files for local development and CI/CD pipelines.
+    url: https://github.com/intelligence-ai/jsonschema
+  - title: prmd
+    description: Tools and doc generation for HTTP APIs.
+    url: https://github.com/interagent/prmd
+  - title: generate-schema
+    description: Effortlessly convert your JSON Object to JSON Schema, Mongoose Schema, or a Generic template for quick documentation / upstart.
+    url: https://github.com/Nijikokun/generate-schema
+  - title: Docson
+    description: Documentation for your types.
+    url: https://github.com/lbovet/docson
+  - title: Orderly JSON
+    description: A textual format for describing JSON compiled into JSONSchema.
+    url: https://github.com/lloyd/orderly
+  - title: jsonschema2pojo
+    description: Generates Java types and annotates those types for data-binding with Jackson 1.x or 2.x, Gson, etc.
+    url: https://github.com/joelittlejohn/jsonschema2pojo
+  - title: Matic
+    description: Build tool for generating HTML documentation.
+    url: https://github.com/mattyod/matic
+  - title: JSON Schema + Faker
+    description: Fake your schemas.
+    url: https://github.com/json-schema-faker/json-schema-faker
+  - title: DLL.js
+    description: Gets you a JSON Schema from PostgreSQL or SQLite3.
+    url: https://github.com/moll/js-ddl
+  - title: js-schema
+    description: A new way of describing object schemas in JavaScript. It has a clean and simple syntax, and it is capable of serializing to/from the popular JSON Schema format.
+    url: https://github.com/molnarg/js-schema
+  - title: JSON Schema $Ref Parser
+    description: Parse, resolve, and dereference JSON Schema $ref pointers
+    url: https://github.com/APIDevTools/json-schema-ref-parser
+- title: JSON Schema Resources
+  links:
+  - title: Learn JSON Schema
+    description: Open-source reference documentation for the schema specification.
+    url: https://www.learnjsonschema.com
+  - title: Understanding JSON Schema
+    description: A website aiming to provide more accessible documentation for JSON schema.
+    url: https://spacetelescope.github.io/understanding-json-schema/
+  - title: Using JSON Schema
+    description: a Book and GitHub project, showing how JSON Schema can be used for a variety of tasks and in different programming contexts.
+    url: http://usingjsonschema.com/
+  - title: Awesome JSON Schema
+    description: A curated list of awesome JSON Schema resources, tutorials, tools, and more.
+    url: https://github.com/sourcemeta/awesome-jsonschema
+- title: JSON Schema Validators
+  description: Javascript and Node.js
+  links:
+  - title: json-schema-benchmark
+    description: Performance benchmark for Node.js validators.
+    url: https://github.com/ebdrup/json-schema-benchmark
+  - title: is-my-json-valid
+    description: A validator that uses code generation to be extremely fast.
+    url: https://github.com/mafintosh/is-my-json-valid
+  - title: jsen
+    description: A validator built for speed.
+    url: https://github.com/bugventure/jsen
+  - title: themis
+    description: A blazing fast validator.
+    url: https://github.com/playlyfe/themis
+  - title: jsck
+    description: JSON Schema Compiled checK.
+    url: https://github.com/pandastrike/jsck
+  - title: z-schema
+    description: validator written in JavaScript for NodeJS and Browsers.
+    url: https://github.com/zaggino/z-schema
+  - title: jjv
+    description: Javascript Library for Schema Validation.
+    url: https://github.com/acornejo/jjv
+  - title: request-validator
+    description: Flexible request validator middleware for express and connect.
+    url: https://github.com/bugventure/request-validator
+  - title: tv4
+    description: Tiny Validator.
+    url: https://github.com/geraintluff/tv4
+  - title: ajv
+    description: The fastest schema validator. Supports draft-04/06/07/2019-09/2020-12.
+    url: https://github.com/ajv-validator/ajv
+  - title: Medeia Validator
+    description: Compliant (draft-04/06/07) and fast streaming validator written in Kotlin
+    url: https://github.com/worldturner/medeia-validator
+  - title: JSON Schema for PHP
+    description: PHP implementation of JSON schema.
+    url: https://github.com/justinrainbow/json-schema
+  - title: JSON Guard
+    description: A validator for JSON Schema Draft 4.
+    url: https://json-guard.thephpleague.com
+  - title: jsonschema
+    description: Python implementation of jsonschema.
+    url: https://github.com/python-jsonschema/jsonschema
+  - title: JSON Schema Toolkit
+    description: Programmatic building of JSON schemas (recursive field mappings) with validation, a Django JSON Field, and native PostgreSQL JSON type constraints.
+    url: https://github.com/petrounias/json-schema-toolkit
+  - title: Ruby JSON Schema Validator
+    description: validating against a JSON schema conforming to JSON Schema Draft 4.
+    url: https://github.com/voxpupuli/json-schema

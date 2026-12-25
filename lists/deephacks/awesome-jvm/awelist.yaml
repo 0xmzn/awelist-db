@@ -1,0 +1,1114 @@
+- title: Bytecode
+  description: Tools for bytecode manipulation and analysis.
+  links:
+  - title: asmtools
+    description: Used to develop tools for the production of Java .class files.
+    url: https://wiki.openjdk.java.net/display/CodeTools/asmtools
+  - title: Byte Buddy
+    description: Code generation library creating Java classes at runtime without the help of a compiler.
+    url: http://bytebuddy.net
+  - title: Jitescript
+    description: Bytecode generation library similar to BiteScript.
+    url: https://github.com/qmx/jitescript
+- title: Garbage collectors
+  description: Garbage collectors for the JVM.
+  links:
+  - title: Azul Pauseless Garbage Collection
+    description: Providing continuous, pauseless operation for Java applications.
+    url: https://www.azul.com/files/wp_pgc_zing_v52.pdf
+  - title: Balanced GC
+    description: GC policy available in the Java Virtual Machine for IBM WebSphere Application Server V8.
+    url: http://www.ibm.com/developerworks/websphere/techjournal/1108_sciampacone/1108_sciampacone.html
+  - title: Epsilon GC
+    description: Completely passive GC implementation with bounded allocation limit, and lowest runtime performance overhead possible.
+    url: http://openjdk.java.net/jeps/318
+  - title: G1
+    description: The Garbage-First Garbage Collector.
+    url: http://www.oracle.com/technetwork/java/javase/tech/g1-intro-jsp-135488.html
+  - title: Shenandoah
+    description: Ultra-Low-Pause-Time Garbage Collector.
+    url: http://openjdk.java.net/jeps/189
+  - title: The Garbage Collection Handbook
+    description: Book that addresses new challenges to garbage collection made by recent advances in hardware and software.
+    url: http://gchandbook.org
+  - title: ZGC
+    description: Garbage collector optimized for low latency and very large heaps.
+    url: http://mail.openjdk.java.net/pipermail/announce/2017-October/000237.html
+- title: Load tools
+  description: Tools that generate load and measure the system accurately without coordinated omission
+  links:
+  - title: Gatling
+    description: Asynchronous non-blocking scenario driven load testing tool for testing HTTP servers.
+    url: http://gatling.io
+  - title: wrk2
+    description: A constant throughput, correct latency recording variant of wrk.
+    url: https://github.com/giltene/wrk2
+- title: Languages
+  description: Languages running on the JVM.
+  links:
+  - title: Ceylon
+    description: Object-oriented, strong and static programming language with an emphasis on immutability, created by Red Hat.
+    url: http://ceylon-lang.org/
+  - title: Clojure
+    description: Dialect of Lisp created by Rich Hickey. Dynamically typed with emphasis on functional programming.
+    url: http://clojure.org/
+  - title: Erjang
+    description: A JVM-based Erlang VM.
+    url: http://www.erjang.org
+  - title: Eta
+    description: Pure, lazy, strongly typed functional programming language on the JVM.
+    url: http://eta-lang.org/
+  - title: Frege
+    description: Pure functional programming language in the spirit of Haskell.
+    url: https://github.com/Frege/frege
+  - title: gojava
+    description: Java bindings for Go packages.
+    url: https://github.com/sridharv/gojava
+  - title: Golo
+    description: A simple dynamic language that makes extensive usage of `invokedynamic`.
+    url: http://golo-lang.org/
+  - title: Groovy
+    description: Optionally typed and dynamic language, with static-typing and static compilation capabilities.
+    url: http://www.groovy-lang.org/
+  - title: Java
+    description: General-purpose, concurrent, strongly typed, class-based object-oriented language.
+    url: http://www.oracle.com/technetwork/java/javase/overview/index.html
+  - title: JRuby
+    description: Implementation of the Ruby language on the JVM.
+    url: http://jruby.org
+  - title: JPHP
+    description: PHP on the Java VM.
+    url: https://github.com/jphp-group/jphp
+  - title: Jython
+    description: Python for the Java Platform.
+    url: http://www.jython.org
+  - title: Kawa
+    description: Extension of the Scheme language, which is in the Lisp family of programming languages.
+    url: http://www.gnu.org/software/kawa/
+  - title: Kotlin
+    description: Statically typed programming language for the JVM, Android and the browser.
+    url: http://kotlinlang.org/
+  - title: LuaJ
+    description: Java-centric implementation of lua vm built to leverage standard Java features.
+    url: http://www.luaj.org/luaj/3.0/README.html
+  - title: Nashorn
+    description: Lightweight high-performance JavaScript runtime in Java with a native JVM.
+    url: http://openjdk.java.net/projects/nashorn/
+  - title: OCaml-Java
+    description: Supports OCaml language v4. Generates plain Java bytecode and have seamless integration with Java.
+    url: http://www.ocamljava.org/
+  - title: Rembulan
+    description: Rembulan is an implementation of Lua 5.3 for the JVM, written in pure Java with minimal dependencies.
+    url: https://github.com/mjanicek/rembulan
+  - title: Renjin
+    description: JVM-based interpreter for the R language for the statistical analysis
+    url: http://www.renjin.org/
+  - title: Scala
+    description: Strong and static programming language that combine object-oriented and functional programming ideas.
+    url: http://www.scala-lang.org/
+  - title: Xtend
+    description: Flexible and expressive dialect of Java, which compiles into Java 5 source code.
+    url: http://www.eclipse.org/xtend/
+- title: Machine Learning
+  links:
+  - title: Deeplearning4j
+    description: Open-Source, Distributed, Deep Learning Library for the JVM.
+    url: https://deeplearning4j.org/
+  - title: H2O
+    description: Fast statistical, machine learning & math runtime.
+    url: https://www.h2o.ai/
+  - title: Smile
+    description: Statistical Machine Intelligence & Learning Engine.
+    url: https://github.com/haifengl/smile
+- title: Memory and concurrency
+  description: Tools and data structures for efficient memory layout and concurrent access.
+  links:
+  - title: Agera
+    description: Reactive Programming for Android by Google.
+    url: https://github.com/google/agera
+  - title: Agrona
+    description: Library of data structures and utility methods that are a common need when building high-performance applications.
+    url: https://github.com/real-logic/Agrona
+  - title: Apache Arrow
+    description: A high-performance cross-system data layer for columnar in-memory analytics.
+    url: http://arrow.apache.org/
+  - title: bloofi
+    description: Java implementation of multidimensional Bloom filters
+    url: https://github.com/lemire/bloofi
+  - title: Cap’n Proto
+    description: Insanely fast data interchange format and capability-based RPC system.
+    url: https://capnproto.org/
+  - title: caffeine
+    description: A high performance caching library for Java 8.
+    url: https://github.com/ben-manes/caffeine
+  - title: Chronicle-Bytes
+    description: Low level memory access wrappers.
+    url: https://github.com/OpenHFT/Chronicle-Bytes
+  - title: Chronicle-Queue
+    description: Micro second messaging that stores everything to disk.
+    url: https://github.com/OpenHFT/Chronicle-Queue
+  - title: Chronicle-Map
+    description: In-memory key-value store designed for low-latency and/or multi-process applications.
+    url: https://github.com/OpenHFT/Chronicle-Map
+  - title: clj-ds
+    description: Clojure's data structures modified for use outside of Clojure.
+    url: https://github.com/krukow/clj-ds
+  - title: colfer
+    description: Binary serialization format and class generator.
+    url: https://github.com/pascaldekloe/colfer
+  - title: commons-math
+    description: Library of lightweight, self-contained mathematics and statistics components.
+    url: http://commons.apache.org/proper/commons-math
+  - title: CuckooFilter4J
+    description: Bloom filter replacement for approximated set-membership queries.
+    url: https://github.com/MGunlogson/CuckooFilter4J
+  - title: cyclops
+    description: Integration modules for RxJava, Reactor, FunctionalJava, Guava & Javaslang.
+    url: https://github.com/aol/cyclops
+  - title: Eclipse Collections
+    description: Collections framework for Java.
+    url: https://github.com/eclipse/eclipse-collections
+  - title: externalsortinginjava
+    description: Sort very large files using multiple cores and an external-memory algorithm.
+    url: https://github.com/lemire/externalsortinginjava
+  - title: failsafe
+    description: A lightweight, zero-dependency library for handling failures.
+    url: https://github.com/jhalterman/failsafe
+  - title: fasttuple
+    description: "Collections that are laid out adjacently in both on- and off-heap memory."
+    url: https://github.com/boundary/fasttuple
+  - title: fast-uuid
+    description: Java library for quickly and efficiently parsing and writing UUIDs.
+    url: https://github.com/jchambers/fast-uuid
+  - title: FlatBuffers
+    description: "Efficient cross platform serialization library for C++, C#, Go, Java, JavaScript, PHP, and Python."
+    url: http://google.github.io/flatbuffers/
+  - title: geohash
+    description: Java utility methods for geohashing.
+    url: https://github.com/davidmoten/geo
+  - title: gs-collections
+    description: Goldman Sachs collections framework.
+    url: https://github.com/goldmansachs/gs-collections
+  - title: hollow
+    description: Java library and comprehensive toolset for harnessing small to moderately sized in-memory datasets.
+    url: https://github.com/Netflix/hollow
+  - title: high-scale-lib
+    description: Cliff Click's High Scale Library.
+    url: https://github.com/boundary/high-scale-lib
+  - title: hppc
+    description: High Performance Primitive Collections.
+    url: https://github.com/carrotsearch/hppc
+  - title: injector
+    description: A new Executor for Java.
+    url: https://github.com/belliottsmith/injector
+  - title: java-concurrent-hash-trie-map
+    description: Java port of a concurrent trie hash map implementation from Scala collections.
+    url: https://github.com/romix/java-concurrent-hash-trie-map
+  - title: java-hll
+    description: Java library for the HyperLogLog algorithm.
+    url: https://github.com/aggregateknowledge/java-hll
+  - title: JavaFastPFOR
+    description: Library to compress and uncompress arrays of integers very fast.
+    url: https://github.com/lemire/JavaFastPFOR
+  - title: java-string-similarity
+    description: String similarity and distance measures, including Levenshtein edit distance and sibblings, Jaro-Winkler, Longest Common Subsequence, cosine similarity etc.
+    url: https://github.com/tdebatty/java-string-similarity
+  - title: JCTools
+    description: Concurrent data structures currently missing from the JDK.
+    url: http://jctools.github.io/JCTools/
+  - title: DSL-JSON
+    description: High performance JSON library with advanced compile-time databinding.
+    url: http://github.com/ngs-doo/dsl-json
+  - title: jsoniter
+    description: Claims to be the fastest JSON parser ever (copy of DSL-JSON).
+    url: http://jsoniter.com/
+  - title: jOOL
+    description: Useful extensions to Java 8 lambdas.
+    url: https://github.com/jOOQ/jOOL
+  - title: Koloboke
+    description: Java Collections til the last breadcrumb of memory and performance.
+    url: https://github.com/OpenHFT/Koloboke
+  - title: LevelDB
+    description: Rewrite (port) of LevelDB in Java.
+    url: https://github.com/dain/leveldb
+  - title: lightweight_trie
+    description: A very memory-efficient trie (radix tree) implementation.
+    url: https://github.com/bryanduxbury/lightweight_trie
+  - title: lmdbjni
+    description: Java API to LMDB (HawtJNI) which is an ultra-fast, ultra-compact key-value embedded data store written in C.
+    url: https://github.com/deephacks/lmdbjni
+  - title: lmdbjava
+    description: Java API to LMDB (JNR) which is an ultra-fast, ultra-compact key-value embedded data store written in C.
+    url: https://github.com/lmdbjava/lmdbjava
+  - title: low-gc-membuffers
+    description: In-memory circular buffers that use direct ByteBuffers to minimize GC overhead.
+    url: https://github.com/cowtowncoder/low-gc-membuffers
+  - title: lwjgl3
+    description: Java library that enables cross-platform access to popular native APIs useful in the development of graphics (OpenGL), audio (OpenAL) and parallel computing (OpenCL) applications.
+    url: https://github.com/LWJGL/lwjgl3
+  - title: MapDB
+    description: Collections backed by off-heap or on-disk storage.
+    url: http://www.mapdb.org
+  - title: mph-table
+    description: Minimal Perfect Hash Tables are an immutable key/value store with efficient space utilization and fast reads.
+    url: https://github.com/indeedeng/mph-table
+  - title: mug
+    description: A small, zero-dep functional util library originating from Google.
+    url: https://google.github.io/mug/
+  - title: netty-buffers
+    description: Memory buffer pool implementation similar to jemalloc.
+    url: "http://netty.io/wiki/using-as-a-generic-library.html#wiki-h2-1"
+  - title: ObjectLayout
+    description: A layout-optimized Java data structure package.
+    url: http://objectlayout.org
+  - title: ohc
+    description: Java large off heap cache developed for Apache Cassandra 3.0.
+    url: https://github.com/snazy/ohc
+  - title: okio
+    description: Modern Java IO library that do clever things to save CPU and memory.
+    url: https://github.com/square/okio
+  - title: onyx-java
+    description: Mirrors the Onyx Platform core API by providing a Java equivalent for each component of an Onyx workflow.
+    url: https://github.com/onyx-platform/onyx-java
+  - title: parquet
+    description: Columnar storage format that uses the record shredding and assembly algorithm described in the Dremel paper.
+    url: https://parquet.apache.org/
+  - title: PauselessHashMap
+    description: A java.util.HashMap compatible map that won't stall puts or gets when resizing.
+    url: https://github.com/giltene/PauselessHashMap
+  - title: pcollections
+    description: A Persistent Java Collections Library.
+    url: https://github.com/hrldcpr/pcollections
+  - title: protobuf
+    description: Google's data interchange format.
+    url: https://developers.google.com/protocol-buffers
+  - title: Quasar
+    description: Lightweight threads and actors for the JVM.
+    url: http://www.paralleluniverse.co/quasar/
+  - title: rtree
+    description: Immutable in-memory R-tree and R*-tree implementations in Java with reactive api.
+    url: https://github.com/davidmoten/rtree
+  - title: RTree2D
+    description: RTree2D is a 2D immutable R-tree with STR (Sort-Tile-Recursive) packing for ultra-fast nearest and intersection queries on plane and spherical surfaces.
+    url: https://github.com/Sizmek/rtree2d
+  - title: Reactive Streams
+    description: Standard for asynchronous stream processing with non-blocking back pressure.
+    url: http://www.reactive-streams.org/
+  - title: Reactive Streams Utilities
+    description: Future standard utilities library for Reactive Streams.
+    url: https://github.com/lightbend/reactive-streams-utils
+  - title: RoaringBitmap
+    description: A better compressed bitset in Java.
+    url: https://github.com/RoaringBitmap/RoaringBitmap
+  - title: rollinghashjava
+    description: Rolling hash functions in Java.
+    url: https://github.com/lemire/rollinghashjava
+  - title: Reactor
+    description: Reactive data applications on the JVM for Java, Groovy, Clojure and other.
+    url: http://projectreactor.io/
+  - title: RxJava
+    description: Library for composing asynchronous and event-based programs using observable sequences.
+    url: https://github.com/ReactiveX/RxJava
+  - title: SmoothieMap
+    description: java.util.Map impl with worst put latencies more than 100 times smaller than java.util.HashMap.
+    url: https://github.com/OpenHFT/SmoothieMap
+  - title: Simple Binary Encoding
+    description: High Performance Message Codec.
+    url: https://github.com/real-logic/simple-binary-encoding
+  - title: splitmap
+    description: A parallel bitmap implementation.
+    url: https://github.com/richardstartin/splitmap/
+  - title: DataSketches
+    description: A Java software library of stochastic streaming algorithms.
+    url: https://datasketches.github.io/
+  - title: stormpot
+    description: A fast object pool for the JVM.
+    url: https://github.com/chrisvest/stormpot
+  - title: stream-lib
+    description: A Java library for summarizing data in streams for which it is infeasible to store all events.
+    url: https://github.com/addthis/stream-lib
+  - title: streamvbyte
+    description: Fast integer compression in C using the StreamVByte codec.
+    url: https://github.com/lemire/streamvbyte
+  - title: TraneIO
+    description: High-performance implementation of the Future abstraction.
+    url: http://trane.io/
+  - title: transducers-java
+    description: Composable algorithmic transformations independent from the context of their input and output sources.
+    url: https://github.com/cognitect-labs/transducers-java
+  - title: VarInt
+    description: No-deps variable int implementation without deps (by Bazel).
+    url: https://github.com/bazelbuild/bazel/blob/master/src/main/java/com/google/devtools/build/lib/util/VarInt.java
+  - title: vavr
+    description: Functional Library for Java 8+.
+    url: http://www.vavr.io/
+  - title: wire
+    description: Clean, lightweight protocol buffers for Android and Java.
+    url: https://github.com/square/wire
+  - title: Zero-Allocation-Hashing
+    description: Hashing any sequences of bytes in Java, including all kinds of primitive arrays, buffers, CharSequences and more.
+    url: https://github.com/OpenHFT/Zero-Allocation-Hashing
+- title: Metaprogramming
+  description: Parsers, interpreters, compilers and source generation targeted for the JVM.
+  links:
+  - title: Antlr
+    description: Parser generator for reading, processing, executing, or translating structured text or binary files.
+    url: http://www.antlr.org/
+  - title: auto
+    description: A collection of source code generators for Java.
+    url: https://github.com/google/auto
+  - title: Apache Calcite
+    description: Dynamic data management framework and SQL parser plugin.
+    url: http://calcite.apache.org/docs/
+  - title: Checker Framework
+    description: Compiler plug-ins that find bugs or verify their absence.
+    url: http://types.cs.washington.edu/checker-framework/
+  - title: compile-testing
+    description: Testing tools for javac and annotation processors.
+    url: https://github.com/google/compile-testing
+  - title: derive4j
+    description: Algebraic data types constructors, pattern-matching, morphisms, optics and typeclasses.
+    url: https://github.com/derive4j/derive4j
+  - title: error-prone
+    description: Catch common Java mistakes as compile-time errors.
+    url: https://github.com/google/error-prone
+  - title: GHCVM
+    description: A Haskell to JVM compiler that supports GHC Haskell.
+    url: https://github.com/rahulmutt/ghcvm
+  - title: Graal
+    description: New experimental just-in-time compiler for Java that is integrated with the HotSpot virtual machine.
+    url: http://openjdk.java.net/projects/graal/
+  - title: grappa
+    description: Java fork of Parboiled. Write grammars with no preprocessing phase.
+    url: https://github.com/fge/grappa
+  - title: immutables
+    description: Generate simple, safe and consistent value objects.
+    url: http://immutables.github.io/
+  - title: javacc
+    description: Parser generator for use with Java.
+    url: https://javacc.java.net/
+  - title: javaparser
+    description: Java 1.8 Parser and Abstract Syntax Tree for Java.
+    url: https://github.com/javaparser/javaparser
+  - title: JavaPoet
+    description: A Java API for generating .java source files.
+    url: https://github.com/square/javapoet
+  - title: jparsec
+    description: Builds mini parsers in pure Java a la Haskell Parsec.
+    url: https://github.com/jparsec/jparsec
+  - title: JSweet
+    description: A transpiler from Java to TypeScript/JavaScript.
+    url: http://www.jsweet.org/
+  - title: MPS
+    description: Design and build extensible DSLs and editors.
+    url: https://www.jetbrains.com/mps/
+  - title: lombok
+    description: Reduce the amount of boilerplate code that is commonly written for Java classes.
+    url: https://projectlombok.org/
+  - title: parboiled
+    description: Parsing of arbitrary input text based on parsing expression grammars.
+    url: https://github.com/sirthias/parboiled
+  - title: Sulong
+    description: LLVM IR interpreter written in Java using Truffle and Graal.
+    url: https://github.com/graalvm/sulong
+  - title: TeaVM
+    description: Ahead-of-time translating compiler (transpiler) from Java bytecode to JavaScript.
+    url: https://github.com/konsoletyper/teavm
+  - title: Truffle
+    description: Framework for implementing languages as simple interpreters.
+    url: https://github.com/graalvm/truffle
+  - title: Xtext
+    description: Framework for development of programming languages and DSLs.
+    url: https://eclipse.org/Xtext/
+- title: Native
+  description: Interconnecting JVM and native code
+  links:
+  - title: hawtjni
+    description: A JNI code generator based on the JNI generator used in Eclipse SWT.
+    url: https://github.com/fusesource/hawtjni
+  - title: Java Grinder
+    description: Compile Java bytecode to microcontroller assembly.
+    url: https://github.com/mikeakohn/java_grinder
+  - title: j2v8
+    description: Java API for Google's V8 JavaScript engine.
+    url: https://github.com/eclipsesource/j2v8
+  - title: JavaCPP
+    description: JavaCPP provides efficient access to native C++ inside Java.
+    url: https://github.com/bytedeco/javacpp
+  - title: jnr-ffi
+    description: Load native libraries without writing JNI code by hand.
+    url: https://github.com/jnr/jnr-ffi
+  - title: jssembly
+    description: Execution of native assembly from Java.
+    url: https://github.com/dvx/jssembly
+  - title: NuProcess
+    description: A low-overhead, non-blocking I/O, external Process execution implementation for Java.
+    url: https://github.com/brettwooldridge/NuProcess
+  - title: Project Panama
+    description: Enriching the connections between the JVM and APIs used by C programmers.
+    url: http://openjdk.java.net/projects/panama/
+- title: Network
+  description: Tools for network programming, packet capture, monitoring, testing and resiliency.
+  links:
+  - title: Aeron
+    description: Efficient reliable UDP unicast, UDP multicast, and IPC message transport.
+    url: https://github.com/real-logic/Aeron
+  - title: armeria
+    description: Asynchronous RPC/API client/server library built on top of Java 8, Netty 4.1, HTTP/2, and Thrift.
+    url: https://github.com/line/armeria
+  - title: Chronicle-Network
+    description: A High Performance Network library.
+    url: https://github.com/OpenHFT/Chronicle-Network
+  - title: comcast
+    description: Simulating shitty network connections.
+    url: https://github.com/tylertreat/comcast
+  - title: gor
+    description: HTTP traffic replay in real-time.
+    url: https://github.com/buger/gor
+  - title: gRPC
+    description: A high performance, open source, general RPC framework that puts mobile and HTTP/2 first.
+    url: http://www.grpc.io/
+  - title: jRT
+    description: Measures response time of a java application to socket-based requests.
+    url: https://github.com/LatencyUtils/jRT
+  - title: JXIO
+    description: Java API over AccelIO (C library), a high-performance asynchronous reliable messaging and RPC library optimized for hardware acceleration.
+    url: https://github.com/accelio/JXIO
+  - title: K3PO
+    description: Create arbitrary network traffic and behavior to certify whether a network endpoint behaves correctly.
+    url: https://github.com/k3po/k3po
+  - title: muxy
+    description: Simulating real-world distributed system failures.
+    url: https://github.com/mefellows/muxy
+  - title: Netty
+    description: Async event-driven network library for high performance protocol servers & clients.
+    url: http://netty.io/
+  - title: okhttp
+    description: An HTTP+HTTP/2 client for Android and Java applications.
+    url: https://github.com/square/okhttp
+  - title: one-nio
+    description: library for building high performance Java servers.
+    url: https://github.com/odnoklassniki/one-nio
+  - title: proteus-java
+    description: Proteus Java Client based on RSocket.
+    url: https://github.com/netifi-proteus/proteus-java
+  - title: reactive-grpc
+    description: Reactive gRPC is a suite of libraries for using gRPC with Reactive Streams programming libraries.
+    url: https://github.com/salesforce/reactive-grpc
+  - title: RSocket
+    description: RSocket is a binary protocol for use on byte stream transports such as TCP, WebSockets, and Aeron.
+    url: http://rsocket.io/
+  - title: SimianArmy
+    description: Resiliency tool that helps ensure that your applications can tolerate random instance failures.
+    url: https://github.com/Netflix/SimianArmy
+  - title: pcap4j
+    description: Java library for capturing, crafting, and sending packets using libpcap.
+    url: https://github.com/kaitoy/pcap4j
+  - title: pig
+    description: A Linux packet crafting tool.
+    url: https://github.com/rafael-santiago/pig
+  - title: tcpdump
+    description: Packet analyzer for network traffic capture.
+    url: http://www.tcpdump.org/
+  - title: tcpflow
+    description: Captures TCP connections flows in a way that is convenient for protocol analysis and debugging.
+    url: https://github.com/simsong/tcpflow
+  - title: tcpreplay
+    description: Pcap editing and replay tools.
+    url: https://github.com/appneta/tcpreplay
+- title: Nix tools
+  description: Useful *nix tools when profiling the JVM and interaction with the host environment
+  links:
+  - title: atoptool
+    description: Logging of system and process activity for long-term analysis, highlighting overloaded system.
+    url: http://www.atoptool.nl/
+  - title: bcc
+    description: Tools for BPF-based Linux IO analysis, networking, monitoring, and more.
+    url: https://github.com/iovisor/bcc
+  - title: Flame Graphs
+    description: Visualization of profiled software, allowing the most frequent code-paths to be identified quickly and accurately.
+    url: http://www.brendangregg.com/flamegraphs.html
+  - title: ioping
+    description: Simple disk I/0 latency measuring tool.
+    url: https://github.com/koct9i/ioping
+  - title: javap
+    description: Disassembles class files into code that reflects the java bytecode.
+    url: http://docs.oracle.com/javase/8/docs/technotes/tools/unix/javap.html
+  - title: jhat
+    description: Java Heap Analysis Tool
+    url: http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jhat.html
+  - title: jhsdb
+    description: Launch a postmortem debugger to analyze the content of a core-dump from a crashed JVM.
+    url: https://docs.oracle.com/javase/9/tools/jhsdb.htm
+  - title: jinfo
+    description: Prints configuration information for a given process.
+    url: http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jinfo.html
+  - title: jstack
+    description: Prints stack traces of threads for a given Java process.
+    url: http://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstack.html
+  - title: jstat
+    description: Monitors GC and compiler statistics in the JVM.
+    url: https://docs.oracle.com/javase/8/docs/technotes/tools/unix/jstat.html
+  - title: hwloc
+    description: Reports the structure of the processor, number of cores, hyperthreads and cache size.
+    url: http://linux.die.net/man/7/hwloc
+  - title: likwid
+    description: Read hardware performance counters on Intel and AMD processors.
+    url: https://github.com/RRZE-HPC/likwid
+  - title: numactl
+    description: Control NUMA policy for processes or shared memory.
+    url: http://linux.die.net/man/8/numactl
+  - title: oprofile
+    description: System-wide hardware performance monitoring with easy-to-use interface at low overhead.
+    url: http://oprofile.sourceforge.net/news/
+  - title: perf
+    description: Linux profiling with performance counters.
+    url: https://perf.wiki.kernel.org/index.php/Main_Page
+  - title: perf-tools
+    description: Performance analysis tools based on Linux perf_events (aka perf) and ftrace.
+    url: https://github.com/brendangregg/perf-tools
+  - title: sysdig
+    description: Capture system state and activity from a running Linux instance, then save, filter and analyze.
+    url: http://www.sysdig.org/
+  - title: sysstat
+    description: Performance monitoring tools for Linux.
+    url: http://sebastien.godard.pagesperso-orange.fr
+  - title: taskset/process-affinity
+    description: Retrieve or set a processes’s CPU affinity.
+    url: https://www.glennklockwood.com/hpc-howtos/process-affinity.html
+  - title: tiptop
+    description: Like top but also shows instructions per cycle (IPC).
+    url: http://tiptop.gforge.inria.fr/
+- title: Profilers
+  description: Tools that provide profiling and tracing information to aid program optimization
+  links:
+  - title: allocation-instrumenter
+    description: Java agent that rewrites bytecode to instrument allocation sites.
+    url: https://github.com/google/allocation-instrumenter
+  - title: aprof
+    description: Java memory allocation profiler.
+    url: https://github.com/Devexperts/aprof
+  - title: async-profiler
+    description: Sampling CPU profiler for Java featuring AsyncGetCallTrace + perf_events.
+    url: https://github.com/jvm-profiling-tools/async-profiler
+  - title: BTrace
+    description: a safe, dynamic tracing tool for the Java platform.
+    url: https://github.com/jbachorik/btrace
+  - title: Byteman
+    description: tracing, monitoring and testing tool for Java
+    url: http://byteman.jboss.org/
+  - title: bytestacks
+    description: Turn JVM bytecode execution into flame graphs.
+    url: https://github.com/cl4es/bytestacks
+  - title: Chronon
+    description: Record your entire java program. Replay on any machine.
+    url: http://chrononsystems.com
+  - title: GCeasy
+    description: Machine learning guided Garbage collection log analysis tool. Auto-detect problems in the JVM GC logs and recommend solutions to it.
+    url: http://gceasy.io/
+  - title: GCViewer
+    description: GCViewer is a tool that visualizes verbose GC output.
+    url: https://github.com/chewiebug/GCViewer
+  - title: grav
+    description: A collection of tools to help visualise process execution.
+    url: https://github.com/epickrram/grav
+  - title: hawkshaw
+    description: Tools for tracking down memory / JVM problems & generating predictable-as-possible VM behaviour.
+    url: https://github.com/jClarity/hawkshaw
+  - title: HdrHistogram
+    description: A Histogram that supports recording and analyzing sampled data value counts.
+    url: http://hdrhistogram.github.io/HdrHistogram/
+  - title: hdrhistogram-metrics-reservoir
+    description: A Metrics Reservoir implementation backed by HdrHistogram.
+    url: https://bitbucket.org/marshallpierce/hdrhistogram-metrics-reservoir
+  - title: HdrLogProcessing
+    description: Utilities for HDR Histogram logs manipulation.
+    url: https://github.com/nitsanw/HdrLogProcessing
+  - title: heapster
+    description: Production heap profiling for the JVM.
+    url: https://github.com/mariusae/heapster
+  - title: honest-profiler
+    description: Sampling JVM profiler without the safepoint sample bias.
+    url: https://github.com/RichardWarburton/honest-profiler
+  - title: jamm
+    description: Measure actual object memory use including JVM overhead.
+    url: https://github.com/jbellis/jamm
+  - title: Java Flight Recorder (JFR)
+    description: Tool for collecting diagnostic and profiling data about a running Java application with almost no performance overhead.
+    url: http://www.oracle.com/technetwork/java/javaseproducts/mission-control/java-mission-control-1998576.html
+  - title: java-sizeof
+    description: Memory consumption estimator for Java.
+    url: https://github.com/dweiss/java-sizeof
+  - title: jcstress
+    description: Experimental harness and tests to aid the research in the correctness of concurrency support in the JVM, class libraries, and hardware.
+    url: http://openjdk.java.net/projects/code-tools/jcstress/
+  - title: jfr-flame-graph
+    description: Converting JFR Method Profiling Samples to FlameGraph compatible format.
+    url: https://github.com/chrishantha/jfr-flame-graph
+  - title: jfr-report-tool
+    description: Tool for creating reports from Java Flight Recorder dumps.
+    url: https://github.com/lhotari/jfr-report-tool
+  - title: jitwatch
+    description: Log analyser / visualiser for Java HotSpot JIT compiler.
+    url: https://github.com/AdoptOpenJDK/jitwatch
+  - title: jitwatch-intellij
+    description: JITWatch plugin for IntelliJ IDEA.
+    url: https://github.com/yole/jitwatch-intellij
+  - title: jHiccup
+    description: jHiccup is an open source tool designed to measure the pauses and stalls associated with an application’s underlying Java runtime platform.
+    url: http://www.azul.com/jhiccup/
+  - title: jmh
+    description: Micro benchmarks written in Java and other languages targetting the JVM.
+    url: http://openjdk.java.net/projects/code-tools/jmh/
+  - title: jmh-compare-gui
+    description: GUI for comparing JMH results.
+    url: https://github.com/akarnokd/jmh-compare-gui
+  - title: JOL
+    description: Analyze actual object layout schemes, footprint, and references in JVMs.
+    url: http://openjdk.java.net/projects/code-tools/jol/
+  - title: JProfiler
+    description: Helps resolve performance bottlenecks, pin down memory leaks and understand threading issues.
+    url: https://www.ej-technologies.com/products/jprofiler/overview.html
+  - title: JVMTI
+    description: Provide a native API to inspect the state and to control the execution of applications running in the JVM.
+    url: https://docs.oracle.com/javase/8/docs/technotes/guides/jvmti/
+  - title: jvmtop
+    description: Lightweight console application to monitor running jvms on a machine in top-like manner.
+    url: https://github.com/patric-r/jvmtop
+  - title: jvm-profiler
+    description: Java Agent to collect various metrics and stacktraces for Hadoop/Spark JVM processes in a distributed way.
+    url: https://github.com/uber-common/jvm-profiler
+  - title: MAT
+    description: Java heap analyzer that help find memory leaks and reduce memory consumption.
+    url: https://eclipse.org/mat/
+  - title: leakcanary
+    description: A memory leak detection library for Android and Java.
+    url: https://github.com/square/leakcanary
+  - title: metrics
+    description: Measure the behavior of critical components in production environment.
+    url: http://metrics.dropwizard.io/
+  - title: micrometer
+    description: An application metrics facade for the most popular monitoring tools.
+    url: https://github.com/micrometer-metrics/micrometer
+  - title: osquery
+    description: osquery is an instrumentation framework that expose the operating system as a high-performance relational database.
+    url: https://osquery.io/
+  - title: Overseer
+    description: Low-Level Hardware Monitoring and Management for Java.
+    url: http://www.peternier.com/projects/overseer/overseer.php
+  - title: OpenTracing
+    description: A vendor-neutral open standard for distributed tracing.
+    url: http://opentracing.io/
+  - title: perf-map-agent
+    description: Generate method mappings to use with the linux `perf` tool.
+    url: https://github.com/jrudolph/perf-map-agent
+  - title: perfj
+    description: Linux perf for java programs.
+    url: https://github.com/coderplay/perfj
+  - title: polarbear
+    description: A tool to help diagnose OutOfMemoryError conditions.
+    url: https://github.com/Cue/polarbear
+  - title: Riemann JVM Profiler
+    description: JVM agent which sends function-level profiler telemetry to a Riemann server for analysis, visualization, and storage.
+    url: https://github.com/riemann/riemann-jvm-profiler
+  - title: statsd-jvm-profiler
+    description: JVM agent profiler that sends profiling data to StatsD.
+    url: https://github.com/etsy/statsd-jvm-profiler
+  - title: Swiss Java Knife
+    description: Small set of tools for JVM troublshooting, monitoring and profiling.
+    url: https://github.com/aragozin/jvm-tools
+  - title: Takipi
+    description: Tells you when and why code breaks in production.
+    url: https://www.takipi.com/
+  - title: Tracer
+    description: Manages custom trace identifiers and carries them through distributed systems.
+    url: https://github.com/zalando/tracer
+  - title: YourKit
+    description: Fully featured, easy to use, low overhead profiler.
+    url: https://www.yourkit.com/
+  - title: Zipkin
+    description: A distributed tracing system gather timing data for disparate services developed by Twitter.
+    url: https://github.com/openzipkin/zipkin
+- title: Runtimes
+  description: Tools for managing jvm runtime processes
+  links:
+  - title: Capsule
+    description: Dead-Simple Packaging and Deployment for JVM Apps.
+    url: https://github.com/puniverse/capsule
+  - title: CRaSH
+    description: The shell for the Java Platform.
+    url: http://www.crashub.org/
+  - title: Drip
+    description: Fast JVM launching without the hassle of persistent JVMs.
+    url: https://github.com/ninjudd/drip
+  - title: HotswapAgent
+    description: Redefine classes at runtime and skip the redeploy process.
+    url: https://github.com/HotswapProjects/HotswapAgent
+  - title: jvmkill
+    description: Agent that forcibly terminates the JVM when it is unable to allocate memory or create a thread.
+    url: https://github.com/airlift/jvmkill
+  - title: Nailgun
+    description: Nailgun is a client, protocol, and server for running Java programs from the command line without incurring the JVM startup overhead.
+    url: http://martiansoftware.com/nailgun/
+- title: Virtual Machines
+  description: Virtual machines that implement the JVM specification or parts of it.
+  links:
+  - title: Avian
+    description: Lightweight highly portable JVM with an option for AOT compilation.
+    url: https://github.com/ReadyTalk/avian
+  - title: Dalvik
+    description: Android runtime (ART) is the managed runtime used by applications and some system services on Android.
+    url: https://source.android.com/devices/tech/dalvik/
+  - title: DCEVM
+    description: Modification of Java HotSwap VM with unlimited support for reloading classes at runtime.
+    url: http://dcevm.github.io
+  - title: HotSpot
+    description: HotSpot virtual machine maintained and distributed by Oracle Corporation.
+    url: http://openjdk.java.net/groups/hotspot/
+  - title: IBM J9
+    description: JVM developed by IBM.
+    url: http://www.ibm.com/developerworks/java/jdk/
+  - title: Eclipse OpenJ9
+    description: Eclipse OpenJ9.
+    url: https://github.com/eclipse/openj9
+  - title: J2ObjC
+    description: Translator from Java source to Objective-C code. Keeps shared code between iOS native apps and Android native apps.
+    url: https://github.com/google/j2objc
+  - title: jvm.go
+    description: A JVM written in Go.
+    url: https://github.com/zxh0/jvm.go
+  - title: ParparVM
+    description: An Open Source Java bytecode to C translator for iOS native development. Designed as a part of the [Codename One](https://www.codenameone.com/) WORA for mobile project.
+    url: https://github.com/codenameone/CodenameOne/tree/master/vm
+  - title: MobiDevelop's RoboVM Fork
+    description: Ahead of time compiler for JVM bytecode targeting iOS, Mac OSX and Linux.
+    url: https://github.com/MobiVM/robovm
+  - title: Zing
+    description: The only JVM that eliminates Java garbage collection pauses for large heap sizes.
+    url: https://www.azul.com/products/zing/
+  - title: Zulu
+    description: "The only certified multi-platform build of OpenJDK: Free, 100% open source Java."
+    url: https://www.azul.com/products/zulu/
+- title: Resources
+  subcategories:
+  - title: Documentation
+    description: Documentation related to JVM
+    links:
+    - title: TCP Tracepoints
+      description: Linux bcc/BPF using tcplife by Brendan Gregg
+      url: http://www.brendangregg.com/blog/2018-03-22/tcp-tracepoints.html
+    - title: Linux tracing workshop
+      description: JVM monitoring with BPF, examples and hands-on labs for Linux tracing tools workshops.
+      url: https://github.com/goldshtn/linux-tracing-workshop
+    - title: JVM Anatomy Park
+      description: mini-post series where every post goes deep for only a single topic by Aleksey Shipilёv.
+      url: https://shipilev.net/jvm-anatomy-park/
+    - title: Coordinated Omission problem
+      description: Discussion on Mechanical Sympathy.
+      url: "https://groups.google.com/forum/#!msg/mechanical-sympathy/icNZJejUHfE/BfDekfBEs_sJ"
+    - title: False sharing
+      description: Threads impact the performance of each other while modifying independent variables sharing the same cache line. Martin Thompson.
+      url: http://mechanical-sympathy.blogspot.se/2011/07/false-sharing.html
+    - title: The JVM specification
+      description: The Java Virtual Machine Specification Java SE 8 Edition.
+      url: https://docs.oracle.com/javase/specs/jvms/se8/jvms8.pdf
+    - title: The Java Memory Model
+      description: Starting point for discussions of and information concerning the Java Memory Model.
+      url: http://www.cs.umd.edu/~pugh/java/memoryModel/
+    - title: The JSR-133 Cookbook for Compiler Writers
+      description: Unofficial guide to implementing the new Java Memory Model (JMM) specified by JSR-133.
+      url: http://gee.cs.oswego.edu/dl/jmm/cookbook.html
+    - title: Garbage Collection Tuning Guide
+      description: HotSpot Virtual Machine Garbage Collection Tuning Guide.
+      url: http://docs.oracle.com/javase/8/docs/technotes/guides/vm/gctuning/
+    - title: Safepoints
+      description: Where is my safepoint? Nitsan Wakart.
+      url: http://psy-lob-saw.blogspot.se/2014/03/where-is-my-safepoint.html
+    - title: Topics in High-Performance Messaging
+      description: Design decisions, experience and constraints explained in high performance messaging systems.
+      url: https://www.informatica.com/downloads/1568_high_perf_messaging_wp/Topics-in-High-Performance-Messaging.htm
+    - title: Top 10 Performance Mistakes
+      description: Digest of the top 10 performance related mistakes Martin Thompson has seen in production.
+      url: http://www.infoq.com/articles/top-10-performance-mistakes
+    - title: The USE method
+      description: The Utilization Saturation and Errors (USE) Method is a methodology for analyzing the performance of any system. Brendan Gregg.
+      url: http://www.brendangregg.com/usemethod.html
+    - title: An introduction to distributed systems
+      description: Kyle Kingsbury (author of Jepsen).
+      url: https://github.com/aphyr/distsys-class
+    - title: Using JDK 9 Memory Order Modes
+      description: For expert programmers familiar with Java concurrency, but unfamiliar with the memory order modes available in JDK 9 provided by VarHandles.
+      url: http://gee.cs.oswego.edu/dl/html/j9mm.html
+    - title: CPU Utilization is Wrong
+      description: Measure instructions per cycle (IPC) for CPU utilization. Brendan Gregg.
+      url: http://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html
+    - title: "Linux Load Averages: Solving the Mystery"
+      description: Brendan Gregg.
+      url: http://www.brendangregg.com/blog/2017-08-08/linux-load-averages.html
+    - title: What every programmer should know about solid-state drives
+      description: Emmanuel Goossaert.
+      url: http://codecapsule.com/2014/02/12/coding-for-ssds-part-6-a-summary-what-every-programmer-should-know-about-solid-state-drives/
+    - title: Quick Tips for Fast Code on the JVM
+      description: Daniel Spiewak.
+      url: https://gist.github.com/djspiewak/464c11307cabc80171c90397d4ec34ef
+  - title: Communities
+    description: Active discussions.
+    links:
+    - title: concurrency-interest
+      description: Discussion list for JSR-166.
+      url: http://altair.cs.oswego.edu/mailman/listinfo/concurrency-interest
+    - title: hotspot-compiler-dev
+      description: Technical discussion about the development of the HotSpot bytecode compilers.
+      url: http://mail.openjdk.java.net/mailman/listinfo/hotspot-compiler-dev
+    - title: hotspot-dev
+      description: HotSpot development mailing list.
+      url: http://mail.openjdk.java.net/mailman/listinfo/hotspot-dev
+    - title: hotspot-gc-dev
+      description: Technical discussion about the development of the HotSpot garbage collectors.
+      url: http://mail.openjdk.java.net/mailman/listinfo/hotspot-gc-dev
+    - title: mechanical-sympathy
+      description: Discussing how to code sympathetically to and measure the underlying stack/platform so good performance can be extracted.
+      url: "https://groups.google.com/forum/#!forum/mechanical-sympathy"
+    - title: Performance Java User's Group
+      description: For expert Java *developers* who want to push their systems to the next level
+      url: https://plus.google.com/u/0/communities/107178245817384004088/
+    - title: Virtual Machine Meetup 2017
+      description: Venue for discussing the latest research and developments in the area of managed language execution.
+      url: http://vmmeetup.github.io/2017/
+  - title: Media
+    description: Videos, podcasts and other media related to JVMs
+    links:
+    - title: FOSDEM 2018
+      description: FOSDEM 2018 Free Java devroom.
+      url: https://fosdem.org/2018/schedule/track/free_java/
+    - title: JFokus 2018
+      description: The GC edition. Shenandoah, ZGC, Zing, Fibers, Falcon etc.
+      url: https://www.youtube.com/playlist?list=PL2ekzZZrxVUkhrcMKuPMbiKoghc777plr
+    - title: G1 Garbage Collector in Java 8/9
+      description: Kirk Pepperdine.
+      url: http://nighthacking.com/g1-gc-with-kirk-pepperdine/
+    - title: "Extreme Profiling: Digging Into Hotspots"
+      description: Nitsan Wakart.
+      url: https://youtu.be/7PkkxDaFDj8?list=PLKuh52zVrL6l6jzeSwNce77yLdfKmHAgD
+    - title: Java vs. C Performance
+      description: Cliff Click.
+      url: http://www.infoq.com/presentations/java-vs-c-performance
+    - title: Why JNI is slow?
+      description: Cliff Click
+      url: https://www.youtube.com/watch?v=LoyBTqkSkZk
+    - title: A Crash Course in Modern Hardware
+      description: Cliff Click
+      url: https://www.youtube.com/watch?v=OFgxAFdxYAQ
+    - title: Java Profiling from the Ground Up
+      description: Nitsan Wakart.
+      url: https://www.youtube.com/watch?v=_6vJyciXkwo
+    - title: The Illusion of Execution
+      description: Nitsan Wakart.
+      url: https://www.youtube.com/watch?v=3g9R-RVIkOE
+    - title: Mythbusting Modern Hardware to Gain 'Mechanical Sympathy'
+      description: Martin Thompson.
+      url: https://www.youtube.com/watch?v=MC1EKLQ2Wmg
+    - title: Designing for Performance
+      description: Martin Thompson.
+      url: https://www.youtube.com/watch?v=fDGWWpHlzvw
+    - title: How NOT to Measure Latency
+      description: Gil Tene.
+      url: https://www.youtube.com/watch?v=lJ8ydIuPFeU
+    - title: JVM Language Summit 2015
+      description: JVM Language Summit 2015.
+      url: http://openjdk.java.net/projects/mlvm/jvmlangsummit/
+    - title: JVM Language Summit 2016
+      description: JVM Language Summit 2016.
+      url: https://www.youtube.com/playlist?list=PLX8CzqL3ArzUY6rQAQTwI_jKvqJxrRrP_
+    - title: JVM Language Summit 2017
+      description: JVM Language Summit 2017.
+      url: https://www.youtube.com/playlist?list=PLX8CzqL3ArzXJ2EGftrmz4SzS6NRr6p2n
+    - title: Bits of advice for VM writers
+      description: Cliff Click.
+      url: https://www.youtube.com/watch?v=vzzABBxo44g
+    - title: Understanding Java garbage collection ...
+      description: Gil Tene.
+      url: https://www.youtube.com/watch?v=_e5hujoTkgY
+    - title: Faster Object Arrays
+      description: Gil Tene at GOTO Conferences.
+      url: https://www.youtube.com/watch?v=bZuPTCaciLU
+    - title: Java Memory Model Pragmatics
+      description: Aleksey Shipilev.
+      url: https://www.youtube.com/watch?v=TxqsKzxyySo
+    - title: With GC Solved, What Else Makes a JVM Pause?
+      description: John Cuthbertson.
+      url: https://www.youtube.com/watch?v=Y39kllzX1P8
+    - title: JVM Mechanics
+      description: Douglas Hawkins.
+      url: https://vimeo.com/120533011
+    - title: Give me 15 minutes and I'll change your view of Linux tracing
+      description: Brendan Gregg.
+      url: https://www.youtube.com/watch?v=GsMs3n8CB6g
+    - title: "Kernel Recipes 2017: Performance Analysis with BPF"
+      description: Brendan Gregg.
+      url: https://www.slideshare.net/brendangregg/kernel-recipes-2017-performance-analysis-with-bpf
+    - title: Shenandoah deep talk
+      description: Aleksey Shipilëv slightly-deeper-than-usual Shenandoah talk from Virtual Machine Meetup 2017.
+      url: https://shipilev.net/talks/vmm-Sep2017-shenandoah.pdf
+    - title: "Shenandoah: The Garbage Collector That Could"
+      description: "Aleksey Shipilev - Devoxx 2017/11"
+      url: https://www.youtube.com/watch?v=VCeHkcwfF9Q
+    - title: Analyzing and Debugging the Java HotSpot VM at the OS Level
+      description: Volker Simonis.
+      url: https://www.youtube.com/watch?v=k7IX_diKCEo
+    - title: Cliff Click podcast 2017/09/16
+      description: Programming and Performance Intro.
+      url: http://www.cliffc.org/blog/2017/09/16/programming-and-performance-intro/
+    - title: Cliff Click podcast 2017/09/16
+      description: Bugs and Coding Styles.
+      url: http://www.cliffc.org/blog/2017/09/16/of-bugs-and-coding-styles/
+    - title: Cliff Click podcast 2017/09/18
+      description: Java vs C/C++.
+      url: http://www.cliffc.org/blog/2017/09/18/java-vs-cc-the-podcast/
+    - title: Cliff Click podcast 2017/09/21
+      description: Debugging Data Races.
+      url: http://www.cliffc.org/blog/2017/09/21/debugging-data-races/
+    - title: Cliff Click podcast 2017/09/24
+      description: Fast Bytecodes for Funny Languages.
+      url: http://www.cliffc.org/blog/2017/09/24/fast-bytecodes-for-funny-languages/
+    - title: Cliff Click podcast 2017/09/28
+      description: Struct of Arrays vs Array of Structs.
+      url: http://www.cliffc.org/blog/2017/09/28/struct-of-arrays-vs-array-of-structs/
+    - title: Cliff Click podcast 2017/10/04
+      description: The 3 Hardest Problems in Programming.
+      url: http://www.cliffc.org/blog/2017/10/04/the-3-hardest-problems-in-programming/
+    - title: Cliff Click podcast 2017/11/05
+      description: Modern Hardware Performance and Cache Lines.
+      url: http://cliffc.org/blog/2017/11/05/modern-hardware-performance-cache-lines/
+    - title: Cliff Click podcast 2017/11/09
+      description: Queuing In Practice.
+      url: http://cliffc.org/blog/2017/11/09/queuing-in-practice/
+    - title: Which technique do programming language parsers and interpreters use?
+      description: Cliff Click.
+      url: https://www.quora.com/Which-technique-do-programming-language-parsers-and-interpreters-use/answer/Cliff-Click-1?srid=dZAx
+    - title: Everything about Stack Traces and Heap Dumps
+      description: Andrei Pangin.
+      url: https://vimeo.com/233820012
+    - title: Fast and safe production monitoring of JVM with BPF tools
+      description: Sasha Goldshtein.
+      url: http://s.sashag.net/velny17-jvm
+    - title: The Future of the Linux Page Cache
+      description: Matthew Wilcox.
+      url: https://www.youtube.com/watch?time_continue=1&v=xxWaa-lPR-8
+  - title: People
+    description: People that share hard-earned, often undocumented, knowledge and data of the inner workings of the JVM
+    links:
+    - title: Aleksey Shipilëv
+      description: Developing Oracle/Open JDK/Hotspot and other Java-related technologies.
+      url: http://shipilev.net/
+    - title: Andrey Breslav
+      description: Lead Language Designer of Kotlin @ JetBrains.
+      url: https://twitter.com/abreslav
+    - title: Brian Goetz
+      description: Java Language Architect at Oracle.
+      url: https://twitter.com/BrianGoetz
+    - title: Ben Christensen
+      description: Facebook, Netflix, Apple engineering.
+      url: https://twitter.com/benjchristensen
+    - title: Brendan Gregg
+      description: Cloud performance, kernel engineer, speaker, author.
+      url: http://www.brendangregg.com
+    - title: Charles Nutter
+      description: JRuby guy.
+      url: https://twitter.com/headius
+    - title: Claes Redestad
+      description: Working with OpenJDK stuff @ Oracle.
+      url: https://twitter.com/cl4es
+    - title: Cliff Click
+      description: Creator of the HotSpot Server Compiler.
+      url: http://www.cliffc.org/blog/
+    - title: Dave Dice
+      description: Senior research scientist in the Scalable Synchronization Research Group within Oracle.
+      url: https://blogs.oracle.com/dave/
+    - title: Dávid Karnok
+      description: RxJava committer that blogs about advanced RxJava.
+      url: http://akarnokd.blogspot.se/
+    - title: Doug Lea
+      description: Author of the Java memory model.
+      url: http://g.oswego.edu/
+    - title: Gil Tene
+      description: Azul Systems.
+      url: https://twitter.com/giltene
+    - title: Heinz Kabutz
+      description: Author of 250+ Java Specialists' Newsletters.
+      url: https://twitter.com/heinzkabutz
+    - title: Ivan Krylov
+      description: JVM expert.
+      url: https://twitter.com/JohnWings
+    - title: Jake Wharton
+      description: Square, Google, open source hacker.
+      url: https://twitter.com/JakeWharton
+    - title: John Rose
+      description: HotSpot developer.
+      url: https://blogs.oracle.com/jrose/
+    - title: Jonas Bonér
+      description: Founder & CTO of Lightbend.
+      url: https://twitter.com/jboner
+    - title: Lukas Eder
+      description: Blogger. Author of JOOQ.
+      url: https://twitter.com/lukaseder
+    - title: Marcus Lagergren
+      description: Java language team alumnus.
+      url: https://twitter.com/lagergren
+    - title: Mark Reinhold
+      description: Chief Architect, Java Platform Group, Oracle.
+      url: https://twitter.com/mreinhold
+    - title: Martin Thompson
+      description: Pasty faced performance gangster.
+      url: http://mechanical-sympathy.blogspot.se/
+    - title: Martijn Verburg
+      description: Java Champion.
+      url: https://twitter.com/karianna
+    - title: Kirk Pepperdine
+      description: Working in high performance and distributed computing for nearly 20 years.
+      url: https://twitter.com/javaperftuning
+    - title: Nitsan Wakart
+      description: Azul Systems.
+      url: http://psy-lob-saw.blogspot.se/2014/03/where-is-my-safepoint.html
+    - title: Norman Maurer
+      description: Netty developer.
+      url: https://twitter.com/normanmaurer
+    - title: Paul Phillips
+      description: Forever undisputed SLOC Scala compiler dev.
+      url: https://twitter.com/contrarivariant
+    - title: Per Liden
+      description: Hacking on the HotSpot JVM at Oracle.
+      url: https://twitter.com/perliden
+    - title: Peter Lawrey
+      description: Innovative developer of high performance Java systems for competitive advantage.
+      url: https://twitter.com/PeterLawrey
+    - title: Rafael Winterhalter
+      description: Author of ByteBuddy.
+      url: https://twitter.com/rafaelcodes
+    - title: Richard Warburton
+      description: Developer, Speaker, Author.
+      url: https://twitter.com/RichardWarburto
+    - title: Richard Startin
+      description: Performance Analyst, developer, blogger.
+      url: http://richardstartin.uk/
+    - title: Ron Pressler
+      description: Parallel Universe. Leading Fibers and Continuations for the JVM.
+      url: https://twitter.com/pressron
+    - title: Stephen Colebourne
+      description: Java Champion. Occasional blogger and speaker. Best known for Joda projects and JSR-310.
+      url: https://twitter.com/jodastephen
+    - title: Todd L. Montgomery
+      description: Ex-CTO, Ex-NASA researcher, network geek, messaging middleware designer.
+      url: https://twitter.com/toddlmontgomery
+    - title: Stéphane Maldini
+      description: Project Reactor Lead @Pivotal.
+      url: https://twitter.com/smaldini
+    - title: Stuart Marks
+      description: Doctor Deprecator. Java/JDK/OpenJDK developer
+      url: https://twitter.com/stuartmarks
+    - title: Vladimir Ivanov
+      description: hacking HotSpot JVM @ Oracle.
+      url: https://twitter.com/iwan0www
+    - title: Viktor Klang
+      description: Deputy CTO at Typesafe Inc.
+      url: https://twitter.com/viktorklang
