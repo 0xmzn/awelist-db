@@ -46,7 +46,7 @@
     description: Free remote desktop app with practically no limit on the number of devices, owned by Google, so needs a Google account.
     url: https://remotedesktop.google.com/
   - title: Google AI Studio
-    description: Get free access to Gemini 3.5 Flash, Gemini 3 Flash and Gemma 4 models. The free tier for Flash offers 5 requests per minute, 20 requests per day, and 250k input tokens per minute. Meanwhile the free tier for Gemma 4 offers 30 requests per minute, 14.4k requests per day, but (only) 16k input tokens per minute.
+    description: Free access to a selection of Gemini and Gemma models, subject to daily and per-minute rate limits.
     url: https://aistudio.google.com/
   - title: Full, detailed list
     description: ""
@@ -519,6 +519,9 @@
   - title: huggingface.co
     description: Build, train, and deploy NLP models for Pytorch, TensorFlow, and JAX. Free up to 30k input characters/mo.
     url: https://huggingface.co
+  - title: HyJobs
+    description: European job postings API from 11 countries. Free plan 500 postings per month.
+    url: https://hyjobs.io
   - title: Insomnia
     description: Open-source API client for designing and testing APIs, it supports REST and GraphQL
     url: https://insomnia.rest
@@ -529,7 +532,7 @@
     description: Access over 70 (cloud)platforms such as Exact Online, Twinfield, ActiveCampaign or Visma using Invantive SQL or OData4 (typically Power BI or Power Query). Includes data replication and exchange. Free plan for developers and implementation consultants. Free for specific platforms with limitations in data volumes.
     url: https://cloud.invantive.com/
   - title: IP Geolocation API by ipwho.org
-    description: 2,000 free requests per day. Fast, enterprise grade API at non-enterprise prices. Trusted by developers, corporate, government and education clients. Servers in 12+ regions.
+    description: 2,000 free requests per day, with every data field and no credit card. $10 a month (billed yearly) buys 250,000 requests per day. Fast, enterprise grade API at non-enterprise prices. Trusted by developers, startups, enterprises, agencies and public-sector teams in 100+ countries. Runs from 16 cities on 6 continents.
     url: https://ipwho.org/
   - title: IP Geolocation API
     description: "IP Geolocation API from Abstract - Allows 1,000 free requests."
@@ -606,6 +609,9 @@
   - title: LoginLlama
     description: A login security API to detect fraudulent and suspicious logins and notify your customers. Free for 1,000 logins per month.
     url: https://loginllama.app
+  - title: MailPeel
+    description: AI email parser that turns forwarded emails into structured JSON for webhooks, Google Sheets, CSV, REST API, and MCP. Free tier includes 50 emails/month, 2 parsers, 1 Google Sheet, and 2 read-only API keys, no credit card required.
+    url: https://mailpeel.com
   - title: Market Data API
     description: Provides real-time and historical financial data for stocks, options, mutual funds, and more. The Free Forever API tier allows for 100 daily API requests at no charge.
     url: https://www.marketdata.app
@@ -636,6 +642,9 @@
   - title: NASdisks Drive Data API
     description: Free, no-key, CORS-enabled API for NAS HDD/SSD specifications, per-model CMR/SMR classification, and annualized failure rates derived from Backblaze Drive Stats. Returns JSON or CSV, CC BY 4.0, no signup.
     url: https://www.nasdisks.com/data/
+  - title: NetAPI
+    description: "Domain list data API. Without a key: 1,000 requests/day to the free JSON methods (rank in its Top 1M, checks against its compromised-domain, compromised-IP and adult-site lists, zone figures) and a search of newly registered domains. A free account adds domain and reverse IP lookups (50/day). The Top 1M and the threat lists are free daily downloads under CC BY 4.0."
+    url: https://netapi.com/help/api/
   - title: Network Data Labs
     description: An IP geolocation API with accuracy radius and confidence level, ASN, and Tor, known VPN, privacy relay and hosting signals. The free plan includes 1,000 requests per day.
     url: https://www.networkdatalabs.com
@@ -765,6 +774,9 @@
   - title: URLpipe
     description: "Read any page after its JavaScript runs: Markdown, screenshots, metadata, console errors and Lighthouse audits. Free 1000 credits per month."
     url: https://urlpipe.dev
+  - title: Valinvo
+    description: API that creates and validates XRechnung, ZUGFeRD / Factur-X and Peppol BIS invoices. Free for 100 documents a month with a free key, or 2 invoices a day without a key.
+    url: https://valinvo.bmk-hub.com
   - title: vatcheckapi.com
     description: Simple and free VAT number validation API. 150 free validations per month.
     url: https://vatcheckapi.com
@@ -1769,6 +1781,9 @@
   - title: webpushr
     description: "Web Push Notifications - Free for upto 10k subscribers, unlimited push notifications, in-browser messaging"
     url: https://www.webpushr.com/
+  - title: WolfSMS
+    description: Let AI agents like Claude and ChatGPT read and send SMS from your own Android phone or iPhone. Free to use with 1 phone and unlimited agents.
+    url: https://usewolfsms.com
   - title: vask
     description: Realtime messaging service, Pusher-compatible. Dev tier is limited to local development only and free with 100 concurrent connections, 1,000,000 broadcasts/month, unlimited client events, 32kb message size.
     url: https://vask.dev
@@ -2869,9 +2884,15 @@
   - title: pythonanywhere.com
     description: Cloud Python app hosting. Beginner account is free, 1 Python web application at your-username.pythonanywhere.com domain, 512 MB private file storage, one MySQL database
     url: https://www.pythonanywhere.com/
+  - title: Railway
+    description: Deploy containers, databases, sandboxes, etc. Free plan includes $5 in monthly credits, 3 web services (1 vCPU, 0.5GB RAM each), 0.5GB volume storage & 10GB bucket storage (higher resources limits during 1st month)
+    url: https://railway.com/
   - title: Ravion
     description: Deploy web services, databases, and more on your own AWS account with a Git push style workflow. The Individuals plan is free for one user with up to 50 modules, 2,000 pipeline minutes and $20 of AI tokens per month. AWS costs are billed through AWS, but you can use credits and the AWS free tier.
     url: https://www.ravion.com/
+  - title: Reverhost
+    description: Host Docker apps, Postgres databases and S3 storage. Free plan includes 5 apps (0.5 vCPU, 256MB RAM each), 5 databases (128MB each), 5 buckets (256MB each) and 150 build minutes/month. Apps sleep after 60 minutes idle.
+    url: https://reverhost.com/
   - title: Runsite
     description: European PaaS with automated deployments from GitHub for web services or static sites (1 web 0.1 vCPU/256 MB free), managed PostgreSQL and Valkey(Redis) (30 days for free), Transactional Email (3,000 emails/month free), S3 compatible storage (5 GB/free), all what you need for start your web site. Servers located in Germany.
     url: https://runsite.app/
@@ -2896,6 +2917,9 @@
   - title: YepCode
     description: All-in-one platform to connect APIs and services in a serverless environment. It brings all the agility and benefits of NoCode tools but with all the power of using programming languages. The free tier includes [1.000 yeps](https://yepcode.io/pricing/).
     url: https://yepcode.io
+  - title: ZexaHosting
+    description: Deploy Python or Node.js applications on a Swiss infrastructure for absolutely free, no credit card needed. The free tier gives you 0.25vCPU 256MiB RAM and 2GiB Storage, perfect for a simple bot. If we see interest, we will release paid plans as well. One app per user, suspended after 7 days turned off.
+    url: https://zexahost.org
 - title: BaaS
   links:
   - title: Activepieces
@@ -3147,6 +3171,9 @@
   - title: nip.io
     description: Free DNS service that when queried with a hostname with an embedded IP address returns that IP address.
     url: https://nip.io/
+  - title: xip.nz
+    description: Free public wildcard DNS for local development and testing provided by [BTIT](https://btit.nz) and hosted in Wellington, New Zealand. A hostname such as `app.192-168-1-42.xip.nz` resolves to `192.168.1.42`. No account or API key required.
+    url: https://xip.nz/
   - title: zilore.com
     description: Free DNS hosting for 5 domains.
     url: https://zilore.com/en/dns
@@ -3181,15 +3208,21 @@
   - title: filebase.com
     description: S3 Compatible Object Storage Powered by Blockchain. 5 GB free storage for an unlimited duration.
     url: https://filebase.com/
+  - title: Hoody
+    description: Cloud Linux machines for AI & dev; 3 always-on computers with 2 vCPU, 3GB RAM & 20GB disk each for free (limited stock), no card required; desktop GUI, shell, etc. included
+    url: https://hoody.com/
   - title: InstaBox
-    description: "Cloud Linux machine for AI agents and developers, running on Firecracker microVMs with Docker and common toolchains preinstalled. Free plan: one 4 vCPU / 8 GiB machine, 20 GiB disk, 5 snapshots and 100 GiB egress per month, no credit card required. Not a persistent VPS: a free machine pauses after 30 minutes idle and runs at most 8 hours per session."
+    description: "Cloud Linux machine for AI agents and developers, running on Firecracker microVMs with Docker and common toolchains preinstalled. Free plan: one 4 vCPU / 8 GiB machine, 20 GiB workspace disk, 16GiB root disk, 5 snapshots and 100 GiB egress per month, no credit card required. Not a persistent VPS: a free machine pauses after 30 minutes idle and runs at most 8 hours per session."
     url: https://instabox.sh/
   - title: Modal
-    description: AI-driven IaaS; offers $30 of free monthly credits; first TB-month of persistent storage never costs credits
+    description: AI-driven IaaS; offers $30 of free monthly credits; first TB-month of persistent storage never costs credits; GPU access needs a credit card
     url: https://modal.com
   - title: Out Plane
-    description: "Cloud sandboxes for coding agents (Hangars) plus app hosting in Germany. Free: Hangars, cloud machines where agents like Claude Code, Codex and Cursor run, with no credit card required; the agent uses your own plan or API key. App hosting is paid, from $9/month with a 14-day free trial."
+    description: "Cloud sandboxes for coding agents (Hangars) plus app hosting in Germany. Free: Hangars, cloud machines where agents like Claude Code, Codex and Cursor run; the agent uses your own plan or API key. App hosting is paid, from $9/month with a 14-day free trial. (Card may be required.)"
     url: https://outplane.com
+  - title: Upstash Box
+    description: Cloud microVMs for agents; 5 CPU-hrs per month & 10 concurrent boxes, each with 2 vCPU, 4GB RAM, 10GB disk & 1h idle sleep
+    url: https://upstash.com/box
 - title: Managed Data Services
   links:
   - title: 8base.com
@@ -3235,13 +3268,13 @@
     description: Managed native Graph DBMS / analytics platform with a Cypher query language and a REST API. Limits on graph size (200k nodes, 400k relationships).
     url: https://neo4j.com/cloud/aura/
   - title: Neon
-    description: Managed Postgres, 0.5 GB of storage per project, 100 projects, 10 branches per project, 100 CU-hours of compute per project per month, autoscaling up to 2 CU, scales to zero after 5 minutes. Includes S3-compatible Object Storage with 5 GB per project that branches with the database. 5 GB of network transfer per project, shared across all products.
+    description: Managed Postgres, 1 GB of storage per project, 100 projects, 10 branches per project, 100 CU-hours of compute per project per month, autoscaling up to 2 CU, scales to zero after 5 minutes. Includes S3-compatible Object Storage with 5 GB per project that branches with the database. 5 GB of network transfer per project, shared across all products.
     url: https://neon.com
   - title: Nile
     description: A Postgres platform for B2B apps. Unlimited databases, Always available with no shutdown, 1GB of storage (total), 50 million query tokens, autoscaling, unlimited vector embeddings
     url: https://www.thenile.dev/
   - title: Prisma Postgres
-    description: Super fast hosted Postgres (PostgreSQL 17) built on unikernels and running on bare metal, with zero cold starts. Free plan includes 1.01 GB storage, 200k operations per month and 50 databases, no credit card required. Works with any Postgres client or ORM.
+    description: Super fast hosted Postgres (PostgreSQL 17) built on unikernels and running on bare metal, with zero cold starts. Free plan includes 2 GB storage, 200k operations per month and 50 databases, no credit card required. Works with any Postgres client or ORM.
     url: https://prisma.io/postgres
   - title: Qdrant
     description: Vector Database for embedding data, single node cluster with 0.5 vCPU, 1GB RAM, and 4GB disk.
@@ -3268,11 +3301,14 @@
     description: A serverless managed ClickHouse with connection-less data ingest over HTTP and lets you publish SQL queries as managed HTTP APIs. There is no time limit on free-tier, 10GB storage + 1000 API requests per day.
     url: https://tinybird.co
   - title: Turso by ChiselStrike
-    description: Turso is SQLite Developer Experience in an Edge Database. Turso provides a Free Forever starter plan, 9 GB of total storage, Up to 500 databases, Up to 3 locations, 1 billion row reads per month, and Local development support with SQLite.
+    description: Turso is SQLite Developer Experience in an Edge Database. Turso provides a Free Forever starter plan, 5 GB of total storage, Up to 100 databases, Up to 3 locations, 500M row reads per month, and Local development support with SQLite.
     url: https://turso.tech/
   - title: Upstash
     description: Serverless Redis with free tier up to 500K monthly commands, 256MB max database size, and 20 concurrent connections
     url: https://upstash.com/
+  - title: YugabyteDB AMP (aka Aeon)
+    description: Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB RAM & 100GB disk
+    url: https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/
 - title: Tunneling, WebRTC, Web Socket Servers and Other Routers
   links:
   - title: cname.dev
@@ -3684,6 +3720,9 @@
   - title: uploadcare.com
     description: "Uploadcare provides the media pipeline with the ultimate toolkit based on cutting-edge algorithms. All features are available for developers absolutely for free: File Uploading API and UI, Image CDN and Origin Services, Adaptive Delivery, and Smart Compression. The free tier has 3000 uploads, 3 GB traffic, and 3 GB storage."
     url: https://uploadcare.com/hub/developers/
+  - title: UrlChart
+    description: Legacy Google Image Charts compatible PNG rendering API (including QR codes). Free tier includes 1,000 unique renders/month per IP (edge cache hits uncounted), no signup, API key, or watermark, up to 1000 px / 1 MP.
+    url: https://urlchart.com
   - title: VaocherApp QR Code Generator
     description: Easily create custom QR codes for gift cards, gift vouchers, and promotions. Support custom styling, color, logo...
     url: https://www.vaocherapp.com/qr-code-generator

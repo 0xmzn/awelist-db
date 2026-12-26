@@ -1,9 +1,4 @@
-- title: Commercial Honepots
-  links:
-  - title: honerix
-    description: Honerix is a distributed system for capturing web-based attacks. Honerix works by simulating vulnerable applications, with the goal of pushing attackers into deploying their malicious payload.
-    url: https://www.honerix.com
-- title: Honeypots
+- title: Related Lists
   links:
   - title: awesome-pcaptools
     description: Useful in network traffic analysis.
@@ -11,889 +6,877 @@
   - title: awesome-malware-analysis
     description: Some overlap here for artifact analysis.
     url: https://github.com/rshipp/awesome-malware-analysis
-  - title: CyberBriefing IOC Feeds API
-    description: REST API with 63K+ active IOCs from 20+ feeds. Useful for cross-referencing honeypot-captured IPs and domains against known malicious indicators. Free tier available.
-    url: https://cyberbriefing.info
-- title: Honeypots
+- title: Commercial Honeypots
   links:
-  - title: Acra
-    description: "Effective SQL database protection suite: strong selective encryption, SQL injections prevention, intrusion detection system based on using honeypots/poison records in the database."
-    url: https://github.com/cossacklabs/acra
-  - title: Delilah
-    description: An Elasticsearch Honeypot written in Python.
-    url: https://github.com/Novetta/delilah
-  - title: ESPot
-    description: An Elasticsearch honeypot written in NodeJS, to capture every attempts to exploit CVE-2014-3120.
-    url: https://github.com/mycert/ESPot
-  - title: Elastic honey
-    description: A Simple Elasticsearch Honeypot.
-    url: https://github.com/jordan-wright/elastichoney
-  - title: HoneyMysql
-    description: A simple Mysql honeypot project.
-    url: https://github.com/xiaoxiaoleo/HoneyMysql
-  - title: MongoDB-HoneyProxy
-    description: A MongoDB honeypot proxy.
-    url: https://github.com/Plazmaz/MongoDB-HoneyProxy
-  - title: NoSQLpot
-    description: The NoSQL Honeypot Framework.
-    url: https://github.com/torque59/nosqlpot
-  - title: mysql-honeypotd
-    description: Low interaction MySQL honeypot written in C.
-    url: https://github.com/sjinks/mysql-honeypotd
-  - title: MysqlPot
-    description: A mysql honeypot, still very very early stage.
-    url: https://github.com/schmalle/MysqlPot
-  - title: pghoney
-    description: Low-interaction Postgres Honeypot.
-    url: https://github.com/betheroot/pghoney
-  - title: sticky_elephant
-    description: medium interaction postgresql honeypot.
-    url: https://github.com/betheroot/sticky_elephant
-  - title: Delilah
-    description: Elasticsearch Honeypot written in Python (originally from Novetta).
-    url: https://github.com/SecurityTW/delilah
-  - title: ESPot
-    description: Elasticsearch honeypot written in NodeJS, to capture every attempts to exploit CVE-2014-3120.
-    url: https://github.com/mycert/ESPot
-  - title: ElasticPot
-    description: An Elasticsearch Honeypot.
-    url: https://gitlab.com/bontchev/elasticpot
-  - title: Elastic honey
-    description: Simple Elasticsearch Honeypot.
-    url: https://github.com/jordan-wright/elastichoney
-  - title: MongoDB-HoneyProxy
-    description: MongoDB honeypot proxy.
-    url: https://github.com/Plazmaz/MongoDB-HoneyProxy
-  - title: NoSQLpot
-    description: Honeypot framework built on a NoSQL-style database.
-    url: https://github.com/torque59/nosqlpot
-  - title: mysql-honeypotd
-    description: Low interaction MySQL honeypot written in C.
-    url: https://github.com/sjinks/mysql-honeypotd
-  - title: MysqlPot
-    description: MySQL honeypot, still very early stage.
-    url: https://github.com/schmalle/MysqlPot
-  - title: pghoney
-    description: Low-interaction Postgres Honeypot.
-    url: https://github.com/betheroot/pghoney
-  - title: sticky_elephant
-    description: Medium interaction postgresql honeypot.
-    url: https://github.com/betheroot/sticky_elephant
-  - title: RedisHoneyPot
-    description: High Interaction Honeypot Solution for Redis protocol.
-    url: https://github.com/cypwnpwnsocute/RedisHoneyPot
-  - title: Ethereum-honey-pot
-    description: Tool hacking-back hackers who tried to steal tokens.
-    url: https://github.com/jeremyfritzen/Ethereum-honey-pot
-  - title: Krawl
-    description: Lightweight deception server and anti‑crawler that deploys realistic fake web applications with low‑hanging vulnerabilities and randomly generated decoy data.
-    url: https://github.com/BlessedRebuS/Krawl
-  - title: Cloud Active Defense
-    description: "Cloud active defense lets you deploy decoys right into your cloud applications, putting adversaries into a dilemma: to hack or not to hack?"
-    url: https://github.com/SAP/cloud-active-defense?tab=readme-ov-file
-  - title: Express honeypot
-    description: RFI & LFI honeypot using nodeJS and express.
-    url: https://github.com/christophe77/express-honeypot
-  - title: EoHoneypotBundle
-    description: Honeypot type for Symfony2 forms.
-    url: https://github.com/eymengunay/EoHoneypotBundle
-  - title: FCaptcha
-    description: Self-hosted CAPTCHA that acts as an inline honeypot, detecting bots and vision AI agents through 40+ behavioral signals, headless browser fingerprinting, and SHA-256 proof of work.
-    url: https://github.com/WebDecoy/FCaptcha
-  - title: Glastopf
-    description: Web Application Honeypot.
-    url: https://github.com/mushorg/glastopf
-  - title: Google Hack Honeypot
-    description: Designed to provide reconnaissance against attackers that use search engines as a hacking tool against your resources.
-    url: http://ghh.sourceforge.net
-  - title: HellPot
-    description: Honeypot that tries to crash the bots and clients that visit it's location.
-    url: https://github.com/yunginnanet/HellPot
-  - title: Laravel Application Honeypot
-    description: Simple spam prevention package for Laravel applications.
-    url: https://github.com/msurguy/Honeypot
-  - title: Lophiid
-    description: Distributed web application honeypot to interact with large scale exploitation attempts.
-    url: https://github.com/mrheinen/lophiid/
-  - title: Nodepot
-    description: NodeJS web application honeypot.
-    url: https://github.com/schmalle/Nodepot
-  - title: PasitheaHoneypot
-    description: RestAPI honeypot.
-    url: https://github.com/Marist-Innovation-Lab/PasitheaHoneypot
-  - title: Servletpot
-    description: Web application Honeypot.
-    url: https://github.com/schmalle/servletpot
-  - title: Shadow Daemon
-    description: Modular Web Application Firewall / High-Interaction Honeypot for PHP, Perl, and Python apps.
-    url: https://shadowd.zecure.org/overview/introduction/
-  - title: StrutsHoneypot
-    description: Struts Apache 2 based honeypot as well as a detection module for Apache 2 servers.
-    url: https://github.com/Cymmetria/StrutsHoneypot
-  - title: WebTrap
-    description: Designed to create deceptive webpages to deceive and redirect attackers away from real websites.
-    url: https://github.com/IllusiveNetworks-Labs/WebTrap
-  - title: basic-auth-pot (bap)
-    description: HTTP Basic Authentication honeypot.
-    url: https://github.com/bjeborn/basic-auth-pot
-  - title: bwpot
-    description: Breakable Web applications honeyPot.
-    url: https://github.com/graneed/bwpot
-  - title: django-admin-honeypot
-    description: Fake Django admin login screen to notify admins of attempted unauthorized access.
-    url: https://github.com/dmpayton/django-admin-honeypot
-  - title: drupo
-    description: Drupal Honeypot.
-    url: https://github.com/d1str0/drupot
-  - title: flux
-    description: Dynamic Web Honeypot with Canary Token Integration that is being actively maintained by LLMs.
-    url: https://github.com/andrewmichaelsmith/flux
-  - title: galah
-    description: an LLM-powered web honeypot using the OpenAI API.
-    url: https://github.com/0x4D31/galah
-  - title: honeyhttpd
-    description: Python-based web server honeypot builder.
-    url: https://github.com/bocajspear1/honeyhttpd
-  - title: honeyup
-    description: An uploader honeypot designed to look like poor website security.
-    url: https://github.com/LogoiLab/honeyup
-  - title: modpot
-    description: Modpot is a modular web application honeypot framework and management application written in Golang and making use of gin framework.
-    url: https://github.com/referefref/modpot
-  - title: nginx-honeypot
-    description: A simple honeypot based on NGINX configuration that logs and blocks bots scanning for vulnerabilities.
-    url: https://github.com/GetPageSpeed/nginx-honeypot
-  - title: owa-honeypot
-    description: A basic flask based Outlook Web Honey pot.
-    url: https://github.com/joda32/owa-honeypot
-  - title: phpmyadmin_honeypot
-    description: Simple and effective phpMyAdmin honeypot.
-    url: https://github.com/gfoss/phpmyadmin_honeypot
-  - title: shockpot
-    description: WebApp Honeypot for detecting Shell Shock exploit attempts.
-    url: https://github.com/threatstream/shockpot
-  - title: smart-honeypot
-    description: PHP Script demonstrating a smart honey pot.
-    url: https://github.com/freak3dot/smart-honeypot
-  - title: Snare
-    description: Super Next generation Advanced Reactive honeypot.
-    url: https://github.com/mushorg/snare
-  - title: Tanner
-    description: Evaluating SNARE events.
-    url: https://github.com/mushorg/tanner
-  - title: stack-honeypot
-    description: Inserts a trap for spam bots into responses.
-    url: https://github.com/CHH/stack-honeypot
-  - title: tomcat-manager-honeypot
-    description: Honeypot that mimics Tomcat manager endpoints. Logs requests and saves attacker's WAR file for later study.
-    url: https://github.com/helospark/tomcat-manager-honeypot
-  - title: HonnyPotter
-    description: WordPress login honeypot for collection and analysis of failed login attempts.
-    url: https://github.com/MartinIngesen/HonnyPotter
-  - title: HoneyPress
-    description: Python based WordPress honeypot in a Docker container.
-    url: https://github.com/kungfuguapo/HoneyPress
-  - title: wp-smart-honeypot
-    description: WordPress plugin to reduce comment spam with a smarter honeypot.
-    url: https://github.com/freak3dot/wp-smart-honeypot
-  - title: WebDecoy
-    description: Zero-configuration WordPress plugin with invisible honeypot fields, behavioral analysis, and SHA-256 proof-of-work challenges to detect bots, headless browsers, and automation frameworks.
-    url: https://github.com/WebDecoy/wordpress-plugin
-  - title: wordpot
-    description: WordPress Honeypot.
-    url: https://github.com/gbrindisi/wordpot
-  - title: Python-Honeypot
-    description: OWASP Honeypot, Automated Deception Framework.
-    url: https://github.com/OWASP/Python-Honeypot
-  - title: ADBHoney
-    description: Low interaction honeypot that simulates an Android device running Android Debug Bridge (ADB) server process.
-    url: https://github.com/huuck/ADBHoney
-  - title: AMTHoneypot
-    description: Honeypot for Intel's AMT Firmware Vulnerability CVE-2017-5689.
-    url: https://github.com/packetflare/amthoneypot
-  - title: ddospot
-    description: NTP, DNS, SSDP, Chargen and generic UDP-based amplification DDoS honeypot.
-    url: https://github.com/aelth/ddospot
-  - title: dionaea
-    description: Home of the dionaea honeypot.
-    url: https://github.com/DinoTools/dionaea
-  - title: dhp
-    description: Simple Docker Honeypot server emulating small snippets of the Docker HTTP API.
-    url: https://github.com/ciscocsirt/dhp
-  - title: DolosHoneypot
-    description: SDN (software defined networking) honeypot.
-    url: https://github.com/Marist-Innovation-Lab/DolosHoneypot
-  - title: Ensnare
-    description: Easy to deploy Ruby honeypot.
-    url: https://github.com/ahoernecke/ensnare
-  - title: GenAIPot
-    description: The first A.I based open source honeypot. supports POP3 and SMTP protocols and generates content using A.I based on user description.
-    url: https://github.com/ls1911/GenAIPot
-  - title: Helix
-    description: K8s API Honeypot with Active Defense Capabilities.
-    url: https://github.com/Zeerg/helix-honeypot
-  - title: honeycomb_plugins
-    description: Plugin repository for Honeycomb, the honeypot framework by Cymmetria.
-    url: https://github.com/Cymmetria/honeycomb_plugins
-  - title: honeyntp
-    description: NTP logger/honeypot.
-    url: https://github.com/fygrave/honeyntp
-  - title: honeypot-camera
-    description: Observation camera honeypot.
-    url: https://github.com/alexbredo/honeypot-camera
-  - title: honeypot-ftp
-    description: FTP Honeypot.
-    url: https://github.com/alexbredo/honeypot-ftp
-  - title: honeypots
-    description: 25 different honeypots in a single pypi package! (dns, ftp, httpproxy, http, https, imap, mysql, pop3, postgres, redis, smb, smtp, socks5, ssh, telnet, vnc, mssql, elastic, ldap, ntp, memcache, snmp, oracle, sip and irc).
-    url: https://github.com/qeeqbox/honeypots
-  - title: honeytrap
-    description: Advanced Honeypot framework written in Go that can be connected with other honeypot software.
-    url: https://github.com/honeytrap/honeytrap
-  - title: HoneyPy
-    description: Low interaction honeypot.
-    url: https://github.com/foospidy/HoneyPy
-  - title: Honeygrove
-    description: Multi-purpose modular honeypot based on Twisted.
-    url: https://github.com/UHH-ISS/honeygrove
-  - title: Honeyport
-    description: Simple honeyport written in Bash and Python.
-    url: https://github.com/securitygeneration/Honeyport
-  - title: Honeyprint
-    description: Printer honeypot.
-    url: https://github.com/glaslos/honeyprint
-  - title: Lyrebird
-    description: Modern high-interaction honeypot framework.
-    url: https://hub.docker.com/r/lyrebird/honeypot-base/
-  - title: MICROS honeypot
-    description: Low interaction honeypot to detect CVE-2018-2636 in the Oracle Hospitality Simphony component of Oracle Hospitality Applications (MICROS).
-    url: https://github.com/Cymmetria/micros_honeypot
-  - title: node-ftp-honeypot
-    description: FTP server honeypot in JS.
-    url: https://github.com/christophe77/node-ftp-honeypot
-  - title: pyrdp
-    description: RDP man-in-the-middle and library for Python 3 with the ability to watch connections live or after the fact.
-    url: https://github.com/gosecure/pyrdp
-  - title: rdppot
-    description: RDP honeypot
-    url: https://github.com/kryptoslogic/rdppot
-  - title: RDPy
-    description: Microsoft Remote Desktop Protocol (RDP) honeypot implemented in Python.
-    url: https://github.com/citronneur/rdpy
-  - title: SMB Honeypot
-    description: High interaction SMB service honeypot capable of capturing wannacry-like Malware.
-    url: https://github.com/r0hi7/HoneySMB
-  - title: Tom's Honeypot
-    description: Low interaction Python honeypot.
-    url: https://github.com/inguardians/toms_honeypot
-  - title: Trapster Commmunity
-    description: Modural and easy to install Python Honeypot, with comprehensive alerting
-    url: https://github.com/0xBallpoint/trapster-community
-  - title: troje
-    description: Honeypot that runs each connection with the service within a separate LXC container.
-    url: https://github.com/dutchcoders/troje/
-  - title: WebLogic honeypot
-    description: Low interaction honeypot to detect CVE-2017-10271 in the Oracle WebLogic Server component of Oracle Fusion Middleware.
-    url: https://github.com/Cymmetria/weblogic_honeypot
-  - title: WhiteFace Honeypot
-    description: Twisted based honeypot for WhiteFace.
-    url: https://github.com/csirtgadgets/csirtg-honeypot
+  - title: Anantis TrapEye
+    description: Enterprise decoys emulating 10+ protocols (SSH with a sandboxed shell, SMB, RDP, FTP) with an AI tarpit to detect lateral movement.
+    url: https://anantis.io/
+  - title: DECTRAX
+    description: Enterprise active cyber deception and distributed honeypot platform providing decoy services, canary credentials/tokens, automated containment, and high-fidelity threat telemetry.
+    url: https://dectrax.com
+  - title: honerix
+    description: Distributed system for capturing web-based attacks. Honerix works by simulating vulnerable applications, with the goal of pushing attackers into deploying their malicious payload.
+    url: https://www.honerix.com
+  - title: OffSeq Mirage
+    description: Honeypot console for sensors on your own network, with attacker clustering, campaign attribution, session replay and fleet-wide context. Free plan with one honeypot.
+    url: https://mirage.offseq.com
+  - title: Whatoblock
+    description: Commercial network of HoneyBot sensors (HTTP/S, SMB, SSH, RDP, Telnet) that classifies attacking IPs as scanners, botnet C2, proxies, Tor exits and DDoS sources and publishes them as firewall-ready blocklists. Free tier available.
+    url: https://whatoblock.com/
+  - title: Cymmetria Mazerunner
+    description: Leads attackers away from real targets and creates a footprint of the attack.
+    url: ttps://cymmetria.com/products/mazerunner/
+- title: Honeypots
+  subcategories:
+  - title: Database Honeypots
+    links:
+    - title: Acra
+      description: "Effective SQL database protection suite: strong selective encryption, SQL injections prevention, intrusion detection system based on using honeypots/poison records in the database."
+      url: https://github.com/cossacklabs/acra
+    - title: Delilah
+      description: Elasticsearch Honeypot written in Python (originally from Novetta).
+      url: https://github.com/SecurityTW/delilah
+    - title: Elastic honey
+      description: A simple Elasticsearch Honeypot.
+      url: https://github.com/jordan-wright/elastichoney
+    - title: ElasticPot
+      description: An Elasticsearch Honeypot.
+      url: https://gitlab.com/bontchev/elasticpot
+    - title: ESPot
+      description: An Elasticsearch honeypot written in NodeJS, to capture every attempt to exploit CVE-2014-3120.
+      url: https://github.com/mycert/ESPot
+    - title: Hedgerow
+      description: Field-level encryption proxy for PostgreSQL and MongoDB that sends a webhook alert when planted canary records are read.
+      url: https://github.com/benc-data/hedgerow
+    - title: HoneyMysql
+      description: A simple MySQL honeypot project.
+      url: https://github.com/xiaoxiaoleo/HoneyMysql
+    - title: MongoDB-HoneyProxy
+      description: A MongoDB honeypot proxy.
+      url: https://github.com/Plazmaz/MongoDB-HoneyProxy
+    - title: mysql-honeypotd
+      description: Low interaction MySQL honeypot written in C.
+      url: https://github.com/sjinks/mysql-honeypotd
+    - title: MysqlPot
+      description: A MySQL honeypot, still very early stage.
+      url: https://github.com/schmalle/MysqlPot
+    - title: NoSQLpot
+      description: The NoSQL Honeypot Framework.
+      url: https://github.com/torque59/nosqlpot
+    - title: pghoney
+      description: Low-interaction Postgres Honeypot.
+      url: https://github.com/betheroot/pghoney
+    - title: RedisHoneyPot
+      description: High Interaction Honeypot Solution for Redis protocol.
+      url: https://github.com/cypwnpwnsocute/RedisHoneyPot
+    - title: "sticky\\_elephant"
+      description: Medium interaction PostgreSQL honeypot.
+      url: https://github.com/betheroot/sticky_elephant
+  - title: Web Honeypots
+    links:
+    - title: basic-auth-pot (bap)
+      description: HTTP Basic Authentication honeypot.
+      url: https://github.com/bjeborn/basic-auth-pot
+    - title: bwpot
+      description: Breakable Web applications honeyPot.
+      url: https://github.com/graneed/bwpot
+    - title: Cloud Active Defense
+      description: "Cloud active defense lets you deploy decoys right into your cloud applications, putting adversaries into a dilemma: to hack or not to hack?"
+      url: https://github.com/SAP/cloud-active-defense
+    - title: django-admin-honeypot
+      description: Fake Django admin login screen to notify admins of attempted unauthorized access.
+      url: https://github.com/dmpayton/django-admin-honeypot
+    - title: drupo
+      description: Drupal Honeypot.
+      url: https://github.com/d1str0/drupot
+    - title: Express honeypot
+      description: RFI &amp; LFI honeypot using nodeJS and express.
+      url: https://github.com/christophe77/express-honeypot
+    - title: flux
+      description: Dynamic Web Honeypot with Canary Token Integration.
+      url: https://github.com/andrewmichaelsmith/flux
+    - title: Glastopf
+      description: Web Application Honeypot.
+      url: https://github.com/mushorg/glastopf
+    - title: Google Hack Honeypot
+      description: Designed to provide reconnaissance against attackers that use search engines as a hacking tool against your resources. ⚠ site down
+      url: http://ghh.sourceforge.net
+    - title: HellPot
+      description: Honeypot that tries to crash the bots and clients that visit its location.
+      url: https://github.com/yunginnanet/HellPot
+    - title: honeyhttpd
+      description: Python-based web server honeypot builder.
+      url: https://github.com/bocajspear1/honeyhttpd
+    - title: honeyup
+      description: An uploader honeypot designed to look like poor website security.
+      url: https://github.com/LogoiLab/honeyup
+    - title: iis-honeypot
+      description: Low-interaction IIS honeypot for NemesIIS CVE-2026-142748, logs exploit attempts as JSON, publishes IoCs and sample logs, optional AbuseIPDB/Spamhaus reporting.
+      url: https://github.com/gncnpk/nemesiis-honeypot
+    - title: Lophiid
+      description: Distributed web application honeypot to interact with large scale exploitation attempts.
+      url: https://github.com/mrheinen/lophiid/
+    - title: mir4ge-nginx
+      description: "nginx module that sets honeypot traps for web scanners and AI pentest agents: believable decoy files, 404-burst detection, payload signatures and silent tarpit bans."
+      url: https://github.com/b44x/mir4ge-nginx
+    - title: MirageMesh
+      description: Self-hosted HTTP honeypot monitoring with authenticated sensors, durable offline spooling, and scoped incident review.
+      url: https://github.com/Parsa-Emami/Miragemesh
+    - title: modpot
+      description: Modular web application honeypot framework and management application written in Golang, making use of gin framework.
+      url: https://github.com/referefref/modpot
+    - title: Net Ward
+      description: Local reverse proxy that answers known scanner probes with decoy responses and logs them, shielding small HTTP services.
+      url: https://github.com/Dragon-Lady/netward-standalone
+    - title: nginx-honeypot
+      description: A simple honeypot based on NGINX configuration that logs and blocks bots scanning for vulnerabilities.
+      url: https://github.com/GetPageSpeed/nginx-honeypot
+    - title: nginx-scanner-trap
+      description: "One-script honeypot for existing nginx servers: the first probe of paths like /.env or /.git gets the bot banned on all ports via fail2ban and nftables."
+      url: https://github.com/gistrec/nginx-scanner-trap
+    - title: Nodepot
+      description: NodeJS web application honeypot.
+      url: https://github.com/schmalle/Nodepot
+    - title: owa-honeypot
+      description: A basic flask based Outlook Web Honeypot.
+      url: https://github.com/joda32/owa-honeypot
+    - title: PasitheaHoneypot
+      description: RestAPI honeypot.
+      url: https://github.com/Marist-Innovation-Lab/PasitheaHoneypot
+    - title: "phpmyadmin\\_honeypot"
+      description: Simple and effective phpMyAdmin honeypot.
+      url: https://github.com/gfoss/phpmyadmin_honeypot
+    - title: Python-Honeypot
+      description: OWASP Honeypot, Automated Deception Framework.
+      url: https://github.com/OWASP/Python-Honeypot
+    - title: sanadamaru
+      description: Dependency-free decoy endpoints and fake API keys for Python ASGI/WSGI apps.
+      url: https://github.com/mamorune-com/sanadamaru
+    - title: Servletpot
+      description: Web application Honeypot.
+      url: https://github.com/schmalle/servletpot
+    - title: Shadow Daemon
+      description: Modular Web Application Firewall / High-Interaction Honeypot for PHP, Perl, and Python apps.
+      url: https://shadowd.zecure.org/overview/introduction/
+    - title: shockpot
+      description: WebApp Honeypot for detecting Shell Shock exploit attempts.
+      url: https://github.com/threatstream/shockpot
+    - title: smart-honeypot
+      description: PHP Script demonstrating a smart honey pot.
+      url: https://github.com/freak3dot/smart-honeypot
+    - title: StrutsHoneypot
+      description: Struts Apache 2 based honeypot as well as a detection module for Apache 2 servers.
+      url: https://github.com/Cymmetria/StrutsHoneypot
+    - title: tomcat-manager-honeypot
+      description: Honeypot that mimics Tomcat manager endpoints. Logs requests and saves attacker's WAR file for later study.
+      url: https://github.com/helospark/tomcat-manager-honeypot
+    - title: WebTrap
+      description: Designed to create deceptive webpages to deceive and redirect attackers away from real websites.
+      url: https://github.com/IllusiveNetworks-Labs/WebTrap
+    - title: Snare
+      description: Super Next generation Advanced Reactive honeypot.
+      url: https://github.com/mushorg/snare
+    - title: Tanner
+      description: Evaluating SNARE events.
+      url: https://github.com/mushorg/tanner
+    - title: HonnyPotter
+      description: WordPress login honeypot for collection and analysis of failed login attempts.
+      url: https://github.com/MartinIngesen/HonnyPotter
+    - title: HoneyPress
+      description: Python based WordPress honeypot in a Docker container.
+      url: https://github.com/kungfuguapo/HoneyPress
+    - title: WebDecoy
+      description: Zero-configuration WordPress plugin with invisible honeypot fields, behavioral analysis, and SHA-256 proof-of-work challenges to detect bots, headless browsers, and automation frameworks.
+      url: https://github.com/WebDecoy/wordpress-plugin
+    - title: wordpot
+      description: WordPress Honeypot.
+      url: https://github.com/gbrindisi/wordpot
+    - title: EoHoneypotBundle
+      description: Honeypot type for Symfony2 forms.
+      url: https://github.com/eymengunay/EoHoneypotBundle
+    - title: FCaptcha
+      description: Self-hosted CAPTCHA that acts as an inline honeypot, detecting bots and vision AI agents through 40+ behavioral signals, headless browser fingerprinting, and SHA-256 proof of work.
+      url: https://github.com/WebDecoy/FCaptcha
+    - title: Laravel Application Honeypot
+      description: Simple spam prevention package for Laravel applications.
+      url: https://github.com/msurguy/Honeypot
+    - title: stack-honeypot
+      description: Inserts a trap for spam bots into responses.
+      url: https://github.com/CHH/stack-honeypot
+    - title: wp-smart-honeypot
+      description: WordPress plugin to reduce comment spam with a smarter honeypot.
+      url: https://github.com/freak3dot/wp-smart-honeypot
+  - title: AI / LLM Honeypots
+    links:
+    - title: Adaptive AI Honeypot System
+      description: ML-driven adaptive honeypot with attacker behavioural profiling and reinforcement learning.
+      url: https://github.com/Varunpoojari/Adaptive_AI_Honeypot_System
+    - title: agent-trap
+      description: Web deception kit that detects, fingerprints and attributes AI agents and scanners with a deterministic fake admin maze and per-visitor canary credentials (Docker, Express, Next.js, Cloudflare Workers).
+      url: https://github.com/iam1980/agent-trap
+    - title: agent-canary
+      description: "Canary tripwires for AI coding agents: inert decoy MCP tools (fake wire transfer, prod-secrets reader, sudo shell) plus unique canary tokens planted in honeypot files; any touch is a zero-false-positive signal that the agent was hijacked by prompt injection."
+      url: https://github.com/DorianChn/agent-canary
+    - title: galah
+      description: An LLM-powered web honeypot using the OpenAI API.
+      url: https://github.com/0x4D31/galah
+    - title: GenAIPot
+      description: The first A.I based open source honeypot. Supports POP3 and SMTP protocols and generates content using A.I based on user description.
+      url: https://github.com/ls1911/GenAIPot
+    - title: HoneyGPT
+      description: LLM-powered SSH/Telnet honeypot on Cowrie that analyzes attacker intent in real time and returns intent-tailored, stateful responses to prolong engagement at low cost, while logging attack behavior for analysis (Computer Networks 2026).
+      url: https://github.com/zyw-286/HoneyGPT
+    - title: Krawl
+      description: Lightweight deception server and anti-crawler that deploys realistic fake web applications with low-hanging vulnerabilities and randomly generated decoy data.
+      url: https://github.com/BlessedRebuS/Krawl
+    - title: MIRAGE Agent Testbed
+      description: Public, zero-egress live AI-agent and MCP honeypot testbed exposing MCP (2025-06-18), OpenAI/Anthropic/Ollama APIs, an llms.txt canary labyrinth, and a pure-Python emulated A100 SSH shell with probe scripts.
+      url: https://github.com/olus85/mirage-agent-testbed
+    - title: OpenAIPot
+      description: OpenAI API compatible honeypot gateway that serves lure API keys and prompt injection to attackers while passing valid requests through.
+      url: https://github.com/referefref/OpenAIPot
+    - title: PromptPot
+      description: Low interaction honeypot imitating HTTP APIs of local LLM/AI services (Ollama, LM Studio, vLLM, Gradio, ComfyUI) and logging full requests including prompts, standalone or alongside T-Pot.
+      url: https://github.com/ta-061/promptpot
+    - title: TuringPot
+      description: Web honeypot that detects AI agents and autonomous offensive frameworks by timing how quickly visitors solve puzzles, logging source IPs and JA4 fingerprints.
+      url: https://github.com/tracebit-com/turingpot
+  - title: Service Honeypots
+    links:
+    - title: ADBHoney
+      description: Low interaction honeypot that simulates an Android device running Android Debug Bridge (ADB) server process.
+      url: https://github.com/huuck/ADBHoney
+    - title: AMTHoneypot
+      description: Honeypot for Intel's AMT Firmware Vulnerability CVE-2017-5689.
+      url: https://github.com/packetflare/amthoneypot
+    - title: Artillery
+      description: Open-source blue team tool designed to protect Linux and Windows operating systems through multiple methods.
+      url: https://github.com/BinaryDefense/artillery
+    - title: beelzebub
+      description: A secure honeypot framework, extremely easy to configure by yaml 🚀
+      url: https://github.com/mariocandela/beelzebub
+    - title: cupspot-2024-47177
+      description: CUPS (IPP) honeypot for detecting exploitation attempts against CVE-2024-47177.
+      url: https://github.com/referefref/cupspot-2024-47177
+    - title: ddospot
+      description: NTP, DNS, SSDP, Chargen and generic UDP-based amplification DDoS honeypot.
+      url: https://github.com/aelth/ddospot
+    - title: dhp
+      description: Simple Docker Honeypot server emulating small snippets of the Docker HTTP API.
+      url: https://github.com/ciscocsirt/dhp
+    - title: dionaea
+      description: Home of the dionaea honeypot.
+      url: https://github.com/DinoTools/dionaea
+    - title: DolosHoneypot
+      description: SDN (software defined networking) honeypot.
+      url: https://github.com/Marist-Innovation-Lab/DolosHoneypot
+    - title: Echidra
+      description: Open-source multi-protocol honeypot with SSH, HTTP, FTP, and Telnet decoys, MITRE ATT&amp;CK-based attacker behavior classification, threat intelligence, and a live dashboard.
+      url: https://github.com/Qyleron/EchidraOSS
+    - title: Ensnare
+      description: Easy to deploy Ruby honeypot.
+      url: https://github.com/ahoernecke/ensnare
+    - title: ESP-Watchtower
+      description: Autonomous low-cost hardware sentinel and canary honeypot for ESP8266 emulating Telnet, HTTP, and RTSP services with LittleFS persistence and Discord alerting.
+      url: https://github.com/prasadabhishek/esp-watchtower
+    - title: "honeycomb\\_plugins"
+      description: Plugin repository for Honeycomb, the honeypot framework by Cymmetria.
+      url: https://github.com/Cymmetria/honeycomb_plugins
+    - title: honeydb
+      description: Multi-service honeypot that is easy to deploy and configure. Can be configured to send interaction data to HoneyDB's centralized collectors for access via REST API.
+      url: https://honeydb.io/downloads
+    - title: honeyntp
+      description: NTP logger/honeypot.
+      url: https://github.com/fygrave/honeyntp
+    - title: honeypot-camera
+      description: Observation camera honeypot.
+      url: https://github.com/alexbredo/honeypot-camera
+    - title: honeypot-ftp
+      description: FTP Honeypot.
+      url: https://github.com/alexbredo/honeypot-ftp
+    - title: honeypots
+      description: 25 different honeypots in a single pypi package! (dns, ftp, httpproxy, http, https, imap, mysql, pop3, postgres, redis, smb, smtp, socks5, ssh, telnet, vnc, mssql, elastic, ldap, ntp, memcache, snmp, oracle, sip and irc).
+      url: https://github.com/qeeqbox/honeypots
+    - title: honeyport
+      description: Simple honeyport written in Bash and Python.
+      url: https://github.com/securitygeneration/Honeyport
+    - title: Honeyprint
+      description: Printer honeypot.
+      url: https://github.com/glaslos/honeyprint
+    - title: honeytrap
+      description: Advanced Honeypot framework written in Go that can be connected with other honeypot software. *(the older tillmannw/honeytrap is listed under Historic)*
+      url: https://github.com/honeytrap/honeytrap
+    - title: HoneyPy
+      description: Low interaction honeypot.
+      url: https://github.com/foospidy/HoneyPy
+    - title: Honeygrove
+      description: Multi-purpose modular honeypot based on Twisted.
+      url: https://github.com/UHH-ISS/honeygrove
+    - title: Helix
+      description: K8s API Honeypot with Active Defense Capabilities.
+      url: https://github.com/Zeerg/helix-honeypot
+    - title: Lyrebird
+      description: Modern high-interaction honeypot framework.
+      url: https://hub.docker.com/r/lyrebird/honeypot-base/
+    - title: MICROS honeypot
+      description: Low interaction honeypot to detect CVE-2018-2636 in the Oracle Hospitality Simphony component of Oracle Hospitality Applications (MICROS).
+      url: https://github.com/Cymmetria/micros_honeypot
+    - title: node-ftp-honeypot
+      description: FTP server honeypot in JS.
+      url: https://github.com/christophe77/node-ftp-honeypot
+    - title: pyrdp
+      description: RDP man-in-the-middle and library for Python 3 with the ability to watch connections live or after the fact.
+      url: https://github.com/gosecure/pyrdp
+    - title: rdppot
+      description: RDP honeypot.
+      url: https://github.com/kryptoslogic/rdppot
+    - title: RDPy
+      description: Microsoft Remote Desktop Protocol (RDP) honeypot implemented in Python.
+      url: https://github.com/citronneur/rdpy
+    - title: SMB Honeypot
+      description: High interaction SMB service honeypot capable of capturing wannacry-like Malware.
+      url: https://github.com/r0hi7/HoneySMB
+    - title: Spip-Go
+      description: Network sensor written in Go that listens on all TCP ports and captures full attack payloads (TLS included), with low-interaction Redis and Telnet responders to elicit second-stage requests.
+      url: https://github.com/honeylabshq/Spip-Go
+    - title: Tom's Honeypot
+      description: Low interaction Python honeypot.
+      url: https://github.com/inguardians/toms_honeypot
+    - title: troje
+      description: Honeypot that runs each connection with the service within a separate LXC container.
+      url: https://github.com/dutchcoders/troje/
+    - title: WebLogic honeypot
+      description: Low interaction honeypot to detect CVE-2017-10271 in the Oracle WebLogic Server component of Oracle Fusion Middleware.
+      url: https://github.com/Cymmetria/weblogic_honeypot
+  - title: SSH Honeypots
+    links:
+    - title: BeeFlag
+      description: SSH and HTTP honeypot with a live dashboard, session replay and static analysis of uploaded files.
+      url: https://github.com/alexandru-rusuu/beeflag
+    - title: Blacknet
+      description: Multi-head SSH honeypot system.
+      url: https://github.com/morian/blacknet
+    - title: cowrie
+      description: Cowrie SSH Honeypot (based on kippo).
+      url: https://github.com/cowrie/cowrie
+    - title: cowrie2neo
+      description: Parse cowrie honeypot logs into a neo4j database.
+      url: https://github.com/xlfe/cowrie2neo
+    - title: DShield docker
+      description: Docker container running cowrie with DShield output enabled.
+      url: https://github.com/xme/dshield-docker
+    - title: endlessh
+      description: SSH tarpit that slowly sends an endless banner. (docker image)
+      url: https://github.com/skeeto/endlessh
+    - title: go-sshoney
+      description: SSH Honeypot.
+      url: https://github.com/ashmckenzie/go-sshoney
+    - title: go0r
+      description: Simple ssh honeypot in Golang.
+      url: https://github.com/fzerorubigd/go0r
+    - title: gohoney
+      description: SSH honeypot written in Go.
+      url: https://github.com/PaulMaddox/gohoney
+    - title: hived
+      description: Golang-based honeypot.
+      url: https://github.com/sahilm/hived
+    - title: hnypots-agent)
+      description: SSH Server in Go that logs username and password combinations.
+      url: https://github.com/joshrendek/hnypots-agent
+    - title: honeypot.go
+      description: SSH Honeypot written in Go.
+      url: https://github.com/mdp/honeypot.go
+    - title: honeyssh
+      description: Credential dumping SSH honeypot with statistics.
+      url: https://github.com/ppacher/honeyssh
+    - title: HonSSH
+      description: Logs all SSH communications between a client and server.
+      url: https://github.com/tnich/honssh
+    - title: HUDINX
+      description: Tiny interaction SSH honeypot engineered in Python to log brute force attacks and, most importantly, the entire shell interaction performed by the attacker.
+      url: https://github.com/Cryptix720/HUDINX
+    - title: InnerWarden
+      description: Security agent with built-in SSH and HTTP honeypots featuring an LLM-powered interactive fake shell that captures credentials and attacker commands.
+      url: https://github.com/InnerWarden/innerwarden
+    - title: Kippo
+      description: Medium interaction SSH honeypot.
+      url: https://github.com/desaster/kippo
+    - title: "Kippo\\_JunOS"
+      description: Kippo configured to be a backdoored netscreen.
+      url: https://github.com/gregcmartin/Kippo_JunOS
+    - title: Kojoney2
+      description: Low interaction SSH honeypot written in Python and based on Kojoney by Jose Antonio Coret.
+      url: https://github.com/madirish/kojoney2
+    - title: Kotivahdit toolkit
+      description: Lightweight telnet/SSH/HTTP tarpits, fake Docker API, bait-file web trap and a detection-resistant LLM honeypot shim that answers fingerprinting probes with an isolated real shell.
+      url: https://github.com/kotivahdit/toolkit
+    - title: Longitudinal Analysis of SSH Cowrie Honeypot Logs
+      description: Python based command line tool to analyze cowrie logs over time.
+      url: https://github.com/deroux/longitudinal-analysis-cowrie
+    - title: LongTail Log Analysis @ Marist College
+      description: Analyzed SSH honeypot logs.
+      url: http://longtail.it.marist.edu/honey/
+    - title: Malbait
+      description: Simple TCP/UDP honeypot implemented in Perl.
+      url: https://github.com/batchmcnulty/Malbait
+    - title: MIMIC
+      description: "Medium-to-high interaction SSH honeypot in Rust that runs as a pure in-memory state machine, with no real shell or filesystem access - enforced at compile time."
+      url: https://github.com/Kevin1S1/mimic-ssh-honeypot
+    - title: MockSSH
+      description: Mock an SSH server and define all commands it supports (Python, Twisted).
+      url: https://github.com/ncouture/MockSSH
+    - title: ShardLure
+      description: Wraps Cowrie to cluster attackers into identities by HASSH fingerprint, enrich them against threat-intel feeds, and share captured payloads to MalwareBazaar/URLhaus.
+      url: https://github.com/hett-patell/ShardLure
+    - title: ssh-auth-logger
+      description: Low/zero interaction SSH authentication logging honeypot.
+      url: https://github.com/JustinAzoff/ssh-auth-logger
+    - title: ssh-auth-logger
+      description: Simple SSH and Telnet authentication logging honeypot with automatic AbuseIPDB reporting. Evolution of [ssh-auth-logger](https://github.com/JustinAzoff/ssh-auth-logger).
+      url: https://github.com/GAS85/ssh-auth-logger
+    - title: ssh-honey-gateway
+      description: SSH gateway that forwards connections with matching credentials or keys to deception environments and all others to the real server.
+      url: https://github.com/referefref/ssh-honey-gateway
+    - title: ssh-honeypot
+      description: Fake sshd that logs IP addresses, usernames, and passwords.
+      url: https://github.com/droberson/ssh-honeypot
+    - title: ssh-honeypot
+      description: Modified version of the OpenSSH deamon that forwards commands to Cowrie where all commands are interpreted and returned.
+      url: https://github.com/amv42/sshd-honeypot
+    - title: ssh-honeypotd
+      description: Low-interaction SSH honeypot written in C.
+      url: https://github.com/sjinks/ssh-honeypotd
+    - title: sshForShits
+      description: Framework for a high interaction SSH honeypot.
+      url: https://github.com/traetox/sshForShits
+    - title: sshesame
+      description: Fake SSH server that lets everyone in and logs their activity.
+      url: https://github.com/jaksi/sshesame
+    - title: sshhipot
+      description: High-interaction MitM SSH honeypot.
+      url: https://github.com/magisterquis/sshhipot
+    - title: sshlowpot
+      description: Yet another no-frills low-interaction SSH honeypot in Go.
+      url: https://github.com/magisterquis/sshlowpot
+    - title: sshsyrup
+      description: Simple SSH Honeypot with features to capture terminal activity and upload to asciinema.org.
+      url: https://github.com/mkishere/sshsyrup
+    - title: twisted-honeypots
+      description: SSH, FTP and Telnet honeypots based on Twisted.
+      url: https://github.com/lanjelot/twisted-honeypots
+  - title: Spam Traps
+    links:
+    - title: honeypot
+      description: The Project Honey Pot un-official PHP SDK.
+      url: https://github.com/jadb/honeypot
+    - title: Mail::SMTP::Honeypot
+      description: Perl module that appears to provide the functionality of a standard SMTP server.
+      url: https://metacpan.org/pod/release/MIKER/Mail-SMTP-Honeypot-0.11/Honeypot.pm
+    - title: Mailoney
+      description: SMTP honeypot written in python.
+      url: https://github.com/phin3has/mailoney
+    - title: mailoney-ng
+      description: Fork of Mailoney rewritten for current async libraries, with detection mitigation, daemonisation and extended logging.
+      url: https://github.com/referefref/mailoney-ng
+    - title: SendMeSpamIDS.py
+      description: Simple SMTP fetch all IDS and analyzer.
+      url: https://github.com/johestephan/VerySimpleHoneypot
+    - title: Shiva
+      description: Spam Honeypot with Intelligent Virtual Analyzer.
+      url: https://github.com/shiva-spampot/shiva
+    - title: Shiva The Spam Honeypot Tips And Tricks For Getting It Up And Running
+      description: ""
+      url: https://www.pentestpartners.com/security-blog/shiva-the-spam-honeypot-tips-and-tricks-for-getting-it-up-and-running/
+    - title: SMTPLLMPot
+      description: A super simple SMTP Honeypot built using GPT3.5
+      url: https://github.com/referefref/SMTPLLMPot
+    - title: SpamHAT
+      description: Spam Honeypot Tool.
+      url: https://github.com/miguelraulb/spamhat
+    - title: Spamhole
+      description: ""
+      url: http://www.spamhole.net/
+    - title: spamd
+      description: ""
+      url: http://man.openbsd.org/cgi-bin/man.cgi?query=spamd%26apropos=0%26sektion=0%26manpath=OpenBSD+Current%26arch=i386%26format=html
+  - title: ICS/SCADA Honeypots
+    links:
+    - title: Conpot
+      description: ICS/SCADA honeypot. *(duplicate conpot.org entry removed)*
+      url: https://github.com/mushorg/conpot
+    - title: GasPot
+      description: Veeder Root Gaurdian AST, common in the oil and gas industry.
+      url: https://github.com/sjhilt/GasPot
+    - title: gridpot
+      description: Open source tools for realistic-behaving electric grid honeynets.
+      url: https://github.com/sk4ld/gridpot
+    - title: HoneyPLC
+      description: Mimics multiple PLC devices, including Siemens and Rockwell.
+      url: https://github.com/sefcom/honeyplc
+    - title: SCADA Honeynet
+      description: Building Honeypots for Industrial Networks. ⚠ site down, see Historic
+      url: http://scadahoneynet.sourceforge.net
+    - title: scada-honeynet (Digital Bond)
+      description: Mimics many of the services from a popular PLC and better helps SCADA researchers understand potential risks of exposed control system devices. ⚠ site down, see Historic
+      url: http://www.digitalbond.com/blog/2007/07/24/scada-honeynet-article-in-infragard-publication/
+  - title: IoT and Router Honeypots
+    links:
+    - title: Honeypot-32764
+      description: Honeypot for router backdoor (TCP 32764).
+      url: https://github.com/knalli/honeypot-for-tcp-32764
+    - title: HoneyThing
+      description: TR-069 Honeypot.
+      url: https://github.com/omererdem/honeything
+    - title: Kako
+      description: Honeypots for a number of well known and deployed embedded device vulnerabilities.
+      url: https://github.com/darkarnium/kako
+    - title: potd
+      description: "Highly scalable low- to medium-interaction SSH/TCP honeypot designed for OpenWrt/IoT devices leveraging several Linux kernel features, such as namespaces, seccomp and thread capabilities."
+      url: https://github.com/lnslbrty/potd
+    - title: telnet-iot-honeypot
+      description: Python telnet honeypot for catching botnet binaries.
+      url: https://github.com/Phype/telnet-iot-honeypot
+    - title: WAPot
+      description: Honeypot that can be used to observe traffic directed at home routers.
+      url: https://github.com/lcashdol/WAPot
+  - title: Client Honeypots (Honeyclients)
+    links:
+    - title: Capture-HPC-Linux
+      description: ""
+      url: https://redmine.honeynet.org/projects/linux-capture-hpc/wiki
+    - title: Capture-HPC-NG
+      description: ""
+      url: https://github.com/CERT-Polska/HSN-Capture-HPC-NG
+    - title: Capture-HPC
+      description: High interaction client honeypot (also called honeyclient).
+      url: https://projects.honeynet.org/capture-hpc
+    - title: CWSandbox / GFI Sandbox
+      description: ""
+      url: https://www.gfi.com/products-and-solutions/all-products
+    - title: HoneyBOT
+      description: ""
+      url: http://www.atomicsoftwaresolutions.com/
+    - title: HoneyC
+      description: ""
+      url: https://projects.honeynet.org/honeyc
+    - title: HoneySpider Network
+      description: Highly-scalable system integrating multiple client honeypots to detect malicious websites.
+      url: https://github.com/CERT-Polska/hsn2-bundle
+    - title: HoneyWeb
+      description: Web interface created to manage and remotely share Honeyclients resources.
+      url: https://code.google.com/archive/p/gsoc-honeyweb/
+    - title: Jsunpack-n
+      description: ""
+      url: https://github.com/urule99/jsunpack-n
+    - title: MonkeySpider
+      description: ""
+      url: http://monkeyspider.sourceforge.net
+    - title: PhoneyC
+      description: Python honeyclient (later replaced by Thug).
+      url: https://github.com/honeynet/phoneyc
+    - title: Pwnypot
+      description: High Interaction Client Honeypot.
+      url: https://github.com/shjalayeri/pwnypot
+    - title: Rumal
+      description: "Thug's Rumāl: a Thug's dress and weapon."
+      url: https://github.com/thugs-rumal/
+    - title: Shelia
+      description: Client-side honeypot for attack detection.
+      url: https://www.cs.vu.nl/~herbertb/misc/shelia/
+    - title: Thug Distributed Task Queuing
+      description: ""
+      url: https://thug-distributed.readthedocs.io/en/latest/index.html
+    - title: Thug
+      description: Python-based low-interaction honeyclient.
+      url: https://buffer.github.io/thug/
+    - title: Trigona
+      description: ""
+      url: https://www.honeynet.org/project/Trigona
+    - title: URLQuery
+      description: ""
+      url: https://urlquery.net/
+    - title: YALIH (Yet Another Low Interaction Honeyclient)
+      description: Low-interaction client honeypot designed to detect malicious websites through signature, anomaly, and pattern matching techniques.
+      url: https://github.com/Masood-M/yalih
+  - title: Honeytokens
+    links:
+    - title: AgentDecoy
+      description: "Web decoys and honeytokens for the AI-agent era: fake .env files, AI API keys, MCP configs and admin logins that log and label scripts versus AI agents (Express, Next.js, Cloudflare Workers, Firebase, PHP)."
+      url: https://github.com/KyleClouthier/agentdecoy
+    - title: BaitGuard
+      description: Windows bait-file guard that plants decoy wallets, browser credential stores and documents, and freezes any process that touches them.
+      url: https://github.com/socialtommy/BaitGuard
+    - title: CanaryTokens
+      description: Self-hostable honeytoken generator and reporting dashboard; demo version available at CanaryTokens.org.
+      url: https://github.com/thinkst/canarytokens
+    - title: Compass
+      description: Plants honeytokens (decoy AWS IAM keys, database passwords, SSH keys, S3 objects) in AWS workloads as Terraform pull requests and alerts when one is used; see the [guide to AWS canary credentials](https://beamreach.ai/docs/aws-canary-credentials.html).
+      url: https://github.com/beamreach-ai/compass
+    - title: dcept
+      description: Tool for deploying and detecting use of Active Directory honeytokens.
+      url: https://github.com/secureworks/dcept
+    - title: Decoy
+      description: Self-hosted canary tokens and honeypot services in a single Go binary; web tokens, document beacons, and traps that log every credential tried.
+      url: https://github.com/nizartuanku/decoy
+    - title: decoy-kit
+      description: Self-hosted generator and listener for honeytoken files (.env, kubeconfig, MCP client config, .git-credentials, .npmrc, SSH config) that alert when their credentials are used against your own domain.
+      url: https://github.com/falsetrailhq/decoy-kit
+    - title: Honeybits
+      description: Simple tool designed to enhance the effectiveness of your traps by spreading breadcrumbs and honeytokens across your production servers and workstations to lure the attacker toward your honeypots.
+      url: https://github.com/0x4D31/honeybits
+    - title: HoneyLambda
+      description: Simple, serverless application designed to create and monitor URL honeytokens, on top of AWS Lambda and Amazon API Gateway.
+      url: https://github.com/0x4D31/honeylambda
+    - title: Honeytokens as Code
+      description: MCP server, agent skill and CLI that let AI coding agents plant AWS canary keys and webhook honeytokens in repositories, with CloudTrail, Slack and Discord alerts.
+      url: https://github.com/Dradradre/honeytokens-as-code
+    - title: honeyku
+      description: Heroku-based web honeypot that can be used to create and monitor fake HTTP endpoints (i.e. honeytokens).
+      url: https://github.com/0x4D31/honeyku
+    - title: Lure
+      description: Self-hosted credential honeytokens that alert when a decoy credential is used.
+      url: https://github.com/SilentMesh-Systems/Lure
+    - title: Tracebit Community Edition
+      description: Online free canary tokens (AWS, SSH, Email, Web).
+      url: https://tracebit.com/
+  - title: Anti-Honeypot / Honeypot Detection
+    links:
+    - title: canarytokendetector
+      description: Tool for detection and nullification of Thinkst CanaryTokens.
+      url: https://github.com/referefref/canarytokendetector
+    - title: honeydet
+      description: Signature based honeypot detector tool written in Golang.
+      url: https://github.com/referefref/honeydet
+    - title: "kippo\\_detect"
+      description: Offensive component that detects the presence of the kippo honeypot.
+      url: https://github.com/andrew-morris/kippo_detect
+    - title: potsnitch
+      description: Honeypot detection toolkit with protocol fingerprinting for 25+ honeypot types.
+      url: https://github.com/f0rw4rd/potsnitch
+  - title: Dynamic Deception and Moving Target Defense
+    links:
+    - title: howls-moving-docker
+      description: Moving target defence orchestration for Docker containers.
+      url: https://github.com/referefref/howls-moving-docker
+    - title: Mimicry
+      description: Dynamic deception tool that actively deceives an attacker during exploitation and post-exploitation.
+      url: https://github.com/chaitin/mimicry
+    - title: proxmox-moving-castle
+      description: Moving target defence orchestration for Proxmox LXC containers and VMs.
+      url: https://github.com/referefref/proxmox-moving-castle
+    - title: sinon
+      description: Automates burn-in of Windows deception hosts (user personalisation, application installs, web browsing) so they look lived-in.
+      url: https://github.com/referefref/sinon
+  - title: Other and Specialty Honeypots
+    links:
+    - title: arctic-swallow
+      description: Low interaction honeypot.
+      url: https://github.com/ajackal/arctic-swallow
+    - title: Bluepot
+      description: Bluetooth honeypot.
+      url: https://github.com/andrewmichaelsmith/bluepot
+    - title: "ciscoasa\\_honeypot"
+      description: A low interaction honeypot for the Cisco ASA component capable of detecting CVE-2018-0101, a DoS and remote code execution vulnerability.
+      url: https://github.com/cymmetria/ciscoasa_honeypot
+    - title: CitrixHoneypot
+      description: Detect and log CVE-2019-19781 scan and exploitation attempts.
+      url: https://github.com/MalwareTech/CitrixHoneypot
+    - title: Damn Simple Honeypot (DSHP)
+      description: Honeypot framework with pluggable handlers.
+      url: https://github.com/naorlivne/dshp
+    - title: dicompot
+      description: DICOM Honeypot.
+      url: https://github.com/nsmfoo/dicompot
+    - title: Droidbox
+      description: Dynamic analysis of Android apps.
+      url: https://github.com/pjlopez/droidbox
+    - title: FortiGate SSL-VPN Honeypot
+      description: Mimics FortiGate SSL-VPN devices to capture brute-force attempts, symlink exploit probes, and malicious IP telemetry.
+      url: https://github.com/PeterGabaldon/Fortigate.VPN-SSL.Honeypot
+    - title: fapro
+      description: Fake Protocol Server.
+      url: https://github.com/fofapro/fapro
+    - title: glutton
+      description: All eating honeypot.
+      url: https://github.com/mushorg/glutton
+    - title: go-HoneyPot
+      description: Honeypot server written in Go.
+      url: https://github.com/Mojachieee/go-HoneyPot
+    - title: go-emulators
+      description: Honeypot Golang emulators.
+      url: https://github.com/kingtuna/go-emulators
+    - title: Heralding
+      description: Credentials catching honeypot.
+      url: https://github.com/johnnykv/heralding
+    - title: HoneyWRT
+      description: Low interaction Python honeypot designed to mimic services or ports that might get targeted by attackers.
+      url: https://github.com/CanadianJeff/honeywrt
+    - title: HoneySat
+      description: Mimics multiple satellite missions.
+      url: https://github.com/HoneySat/honeysat-deploy
+    - title: Honeypot (Discord)
+      description: A Discord honeypot that uses decoy channels to detect and automatically remove malicious accounts.
+      url: https://github.com/RiskyMH/Honeypot
+    - title: Hontel
+      description: Telnet Honeypot.
+      url: https://github.com/stamparm/hontel
+    - title: imap-honey
+      description: IMAP honeypot written in Golang.
+      url: https://github.com/yvesago/imap-honey
+    - title: IPP Honey
+      description: A honeypot for the Internet Printing Protocol.
+      url: https://gitlab.com/bontchev/ipphoney
+    - title: KFSensor
+      description: Windows based honeypot Intrusion Detection System (IDS).
+      url: http://www.keyfocus.net/kfsensor/
+    - title: LaBrea
+      description: Takes over unused IP addresses, and creates virtual servers that are attractive to worms, hackers, and other denizens of the Internet. ⚠ site down, see Historic
+      url: http://labrea.sourceforge.net/labrea-info.html
+    - title: Log4Pot
+      description: A honeypot for the Log4Shell vulnerability (CVE-2021-44228).
+      url: https://github.com/thomaspatzke/Log4Pot
+    - title: Masscanned
+      description: Let's be scanned. A low-interaction honeypot focused on network scanners and bots. It integrates very well with IVRE to build a self-hosted alternative to GreyNoise.
+      url: https://github.com/ivre/masscanned
+    - title: medpot
+      description: HL7 / FHIR honeypot.
+      url: https://github.com/schmalle/medpot
+    - title: miniprint
+      description: A medium interaction printer honeypot.
+      url: https://github.com/sa7mon/miniprint
+    - title: MTPot
+      description: Open Source Telnet Honeypot, focused on Mirai malware.
+      url: https://github.com/Cymmetria/MTPot
+    - title: mwcollectd
+      description: Versatile malware collection daemon, uniting the best features of nepenthes and honeytrap.
+      url: https://www.openhub.net/p/mwcollectd
+    - title: NOVA
+      description: Uses honeypots as detectors, looks like a complete system.
+      url: https://github.com/DataSoft/Nova
+    - title: OpenCanary
+      description: Modular and decentralised honeypot daemon that runs several canary versions of services that alerts when a service is (ab)used.
+      url: https://github.com/thinkst/opencanary
+    - title: OpenFlow Honeypot (OFPot)
+      description: Redirects traffic for unused IPs to a honeypot, built on POX.
+      url: https://github.com/upa/ofpot
+    - title: portlurker
+      description: Port listener in Rust with protocol guessing and safe string display.
+      url: https://github.com/bartnv/portlurker
+    - title: proxea
+      description: "Self-hosted defensive reverse proxy built on active deception: honeypot paths, canary URLs, credential canaries, ghost tarpits, and an infinite poison maze for hostile crawlers."
+      url: https://github.com/proxea/proxea
+    - title: SIREN
+      description: "Semi-Intelligent HoneyPot Network - HoneyNet Intelligent Virtual Environment."
+      url: https://github.com/blaverick62/SIREN
+    - title: TelnetHoney
+      description: Simple telnet honeypot.
+      url: https://github.com/balte/TelnetHoney
+    - title: UDPot Honeypot
+      description: Simple UDP/DNS honeypot scripts.
+      url: https://github.com/jekil/UDPot
+    - title: Yet Another Fake Honeypot (YAFH)
+      description: Simple honeypot written in Go.
+      url: https://github.com/fnzv/YAFH
+  - title: Botnet C2 Tools
+    links:
+    - title: dnsMole
+      description: Analyses DNS traffic and potentially detect botnet command and control server activity, along with infected hosts.
+      url: https://code.google.com/archive/p/dns-mole/
+    - title: Hale
+      description: Botnet command and control monitor.
+      url: https://github.com/pjlantz/Hale
+- title: Threat Intelligence Feeds
+  links:
+  - title: BlackDome
+    description: Attacker IP blocklist from BlackDome's own honeypots, as plain text or JSON. Free with an account, 72 hours behind live; live data is paid. The IP lookup and attack map need no account.
+    url: https://blackdome.ai/products/threat-intel
+  - title: CyberBriefing IOC Feeds API
+    description: REST API with 63K+ active IOCs from 20+ feeds. Useful for cross-referencing honeypot-captured IPs and domains against known malicious indicators. Free tier available. ⚠ site unreachable when checked
+    url: https://cyberbriefing.info
+  - title: jamesbrine.com.au
+    description: CVE exploitation intelligence, daily IP threat feeds and STIX2 reports from a global honeypot sensor network.
+    url: https://www.jamesbrine.com.au
+  - title: OffSeq Mirage Feed
+    description: Free daily attacker IPs, exploited CVEs, payload URLs and fingerprints from the OffSeq Mirage honeypot fleet, in firewall, SIEM, STIX 2.1 and MISP formats, CC BY 4.0.
+    url: https://feeds.offseq.com/
+  - title: SiberKapan
+    description: Open-source threat intelligence platform operating its own honeypot network (HoneypotKapan) alongside FortiGate and nginx sensors, focused on threats targeting Turkish infrastructure. Official MISP default feed provider. Free IP/domain/malware-hash feeds in MISP, TAXII, STIX, TXT and JSON formats.
+    url: https://siberkapan.org
+- title: Deployment and Management Platforms
+  links:
+  - title: Community Honey Network
+    description: CHN aims to make deployments of honeypots and honeypot management tools easy and flexible. The default deployment method uses Docker Compose and Docker to deploy with a few simple commands.
+    url: https://communityhoneynetwork.readthedocs.io/en/stable/
+  - title: Dataforge Honeypot
+    description: Simple and effective honeypot system with real world penetration test experience. Single node at no charge.
+    url: https://github.com/carlvon1800/honeypot-detector
+  - title: Deceptionfield
+    description: Self-hosted, multi-tenant deception platform with network and endpoint decoys, canary tokens and honey cloud and identity credentials.
+    url: https://github.com/ahmadjehad2000/deceptionfield
   - title: DemonHunter
     description: Low interaction honeypot server.
     url: https://github.com/RevengeComing/DemonHunter
-  - title: canarytokendetector
-    description: Tool for detection and nullification of Thinkst CanaryTokens
-    url: https://github.com/referefref/canarytokendetector
-  - title: honeydet
-    description: Signature based honeypot detector tool written in Golang
-    url: https://github.com/referefref/honeydet
-  - title: kippo_detect
-    description: Offensive component that detects the presence of the kippo honeypot.
-    url: https://github.com/andrew-morris/kippo_detect
-  - title: potsnitch
-    description: Honeypot detection toolkit with protocol fingerprinting for 25+ honeypot types.
-    url: https://github.com/f0rw4rd/potsnitch
-  - title: Conpot
-    description: ICS/SCADA honeypot.
-    url: https://github.com/mushorg/conpot
-  - title: GasPot
-    description: Veeder Root Gaurdian AST, common in the oil and gas industry.
-    url: https://github.com/sjhilt/GasPot
-  - title: SCADA honeynet
-    description: Building Honeypots for Industrial Networks.
-    url: http://scadahoneynet.sourceforge.net
-  - title: gridpot
-    description: Open source tools for realistic-behaving electric grid honeynets.
-    url: https://github.com/sk4ld/gridpot
-  - title: scada-honeynet
-    description: Mimics many of the services from a popular PLC and better helps SCADA researchers understand potential risks of exposed control system devices.
-    url: http://www.digitalbond.com/blog/2007/07/24/scada-honeynet-article-in-infragard-publication/
-  - title: HoneyPLC
-    description: Mimics multiple PLC devices, including Siemenens and Rockewell
-    url: https://github.com/sefcom/honeyplc
-  - title: HoneySat
-    description: Mimics multiple satellite missions
-    url: https://github.com/HoneySat/honeysat-deploy
-  - title: CitrixHoneypot
-    description: Detect and log CVE-2019-19781 scan and exploitation attempts.
-    url: https://github.com/MalwareTech/CitrixHoneypot
-  - title: Damn Simple Honeypot (DSHP)
-    description: Honeypot framework with pluggable handlers.
-    url: https://github.com/naorlivne/dshp
-  - title: dicompot
-    description: DICOM Honeypot.
-    url: https://github.com/nsmfoo/dicompot
-  - title: IPP Honey
-    description: A honeypot for the Internet Printing Protocol.
-    url: https://gitlab.com/bontchev/ipphoney
-  - title: Log4Pot
-    description: A honeypot for the Log4Shell vulnerability (CVE-2021-44228).
-    url: https://github.com/thomaspatzke/Log4Pot
-  - title: Masscanned
-    description: Let's be scanned. A low-interaction honeypot focused on network scanners and bots. It integrates very well with IVRE to build a self-hosted alternative to GreyNoise.
-    url: https://github.com/ivre/masscanned
-  - title: medpot
-    description: HL7 / FHIR honeypot.
-    url: https://github.com/schmalle/medpot
-  - title: NOVA
-    description: Uses honeypots as detectors, looks like a complete system.
-    url: https://github.com/DataSoft/Nova
-  - title: OpenFlow Honeypot (OFPot)
-    description: Redirects traffic for unused IPs to a honeypot, built on POX.
-    url: https://github.com/upa/ofpot
-  - title: OpenCanary
-    description: Modular and decentralised honeypot daemon that runs several canary versions of services that alerts when a service is (ab)used.
-    url: https://github.com/thinkst/opencanary
-  - title: ciscoasa_honeypot
-    description: A low interaction honeypot for the Cisco ASA component capable of detecting CVE-2018-0101, a DoS and remote code execution vulnerability.
-    url: https://github.com/cymmetria/ciscoasa_honeypot
-  - title: miniprint
-    description: A medium interaction printer honeypot.
-    url: https://github.com/sa7mon/miniprint
-  - title: FortiGate SSL-VPN Honeypot
-    description: Mimics FortiGate SSL-VPN devices to capture brute-force attempts, symlink exploit probes, and malicious IP telemetry.
-    url: https://github.com/PeterGabaldon/Fortigate.VPN-SSL.Honeypot
-  - title: Hale
-    description: Botnet command and control monitor.
-    url: https://github.com/pjlantz/Hale
-  - title: dnsMole
-    description: Analyses DNS traffic and potentionaly detect botnet command and control server activity, along with infected hosts.
-    url: https://code.google.com/archive/p/dns-mole/
-  - title: ipv6-attack-detector
-    description: Google Summer of Code 2012 project, supported by The Honeynet Project organization.
-    url: https://github.com/mzweilin/ipv6-attack-detector/
-  - title: Frida
-    description: Inject JavaScript to explore native apps on Windows, Mac, Linux, iOS and Android.
-    url: https://www.frida.re
-  - title: HIHAT
-    description: Transform arbitrary PHP applications into web-based high-interaction Honeypots.
-    url: http://hihat.sourceforge.net/
-  - title: Kippo-Malware
-    description: Python script that will download all malicious files stored as URLs in a Kippo SSH honeypot database.
-    url: https://bruteforcelab.com/kippo-malware
-  - title: Community Honey Network
-    description: CHN aims to make deployments honeypots and honeypot management tools easy and flexible. The default deployment method uses Docker Compose and Docker to deploy with a few simple commands.
-    url: https://communityhoneynetwork.readthedocs.io/en/stable/
+  - title: Docker honeynet
+    description: Several Honeynet tools set up for Docker containers.
+    url: https://github.com/sreinhardt/Docker-Honeynet
+  - title: Dockerpot
+    description: Docker based honeypot.
+    url: https://github.com/mrschyte/dockerpot
+  - title: honey_ports
+    description: Very simple but effective docker deployed honeypot to detect port scanning in your environment.
+    url: https://github.com/run41/honey_ports
+  - title: honeyfs
+    description: Tool to create artificial file systems for medium/high interaction honeypots.
+    url: https://github.com/referefref/honeyfs
+  - title: HoneyWire
+    description: A fully distributed, self-hosted, zero-agent deception platform built on hardened distroless containers. Turn any linux box into a canary in under 60 seconds.
+    url: https://github.com/andreicscs/HoneyWire
+  - title: Manuka
+    description: Docker based honeypot (Dionaea and Kippo).
+    url: https://github.com/andrewmichaelsmith/manuka
+  - title: Melissae
+    description: Self-hosted honeypot fleet with distributed sensors (SSH, Telnet, FTP, HTTP, Modbus, MQTT and CVE decoys) reporting over mTLS to a central manager with rule-based scoring, attacker campaign clustering, shell session replay and STIX 2.1 export.
+    url: https://github.com/ilostmypassword/Melissae-Honeypot-Framework
+  - title: mhn-core-docker
+    description: Core elements of the Modern Honey Network implemented in Docker.
+    url: https://github.com/MattCarothers/mhn-core-docker
   - title: Modern Honey Network
     description: Multi-snort and honeypot sensor management, uses a network of VMs, small footprint SNORT installations, stealthy dionaeas, and a centralized server for management.
     url: https://github.com/threatstream/mhn
-  - title: Tracexploit
-    description: Replay network packets.
-    url: https://code.google.com/archive/p/tracexploit/
-  - title: LogAnon
-    description: Log anonymization library that helps having anonymous logs consistent between logs and network captures.
-    url: http://code.google.com/archive/p/loganon/
-  - title: Mimicry
-    description: Mimicry is a dynamic deception tool that actively deceives an attacker during exploitation and post-exploitation.
-    url: https://github.com/chaitin/mimicry
-  - title: Honeypot-32764
-    description: Honeypot for router backdoor (TCP 32764).
-    url: https://github.com/knalli/honeypot-for-tcp-32764
-  - title: WAPot
-    description: Honeypot that can be used to observe traffic directed at home routers.
-    url: https://github.com/lcashdol/WAPot
-  - title: Honeymole
-    description: Deploy multiple sensors that redirect traffic to a centralized collection of honeypots.
-    url: https://web.archive.org/web/20100326040550/http://www.honeynet.org.pt:80/index.php/HoneyMole
-  - title: mitmproxy
-    description: Allows traffic flows to be intercepted, inspected, modified, and replayed.
-    url: https://mitmproxy.org/
-  - title: Sysdig
-    description: Open source, system-level exploration allows one to capture system state and activity from a running GNU/Linux instance, then save, filter, and analyze the results.
-    url: https://sysdig.com/opensource/
-  - title: Fibratus
-    description: Tool for exploration and tracing of the Windows kernel.
-    url: https://github.com/rabbitstack/fibratus
-  - title: Ghost-usb
-    description: Honeypot for malware that propagates via USB storage devices.
-    url: https://github.com/honeynet/ghost-usb-honeypot
-  - title: Kippo2MySQL
-    description: Extracts some very basic stats from Kippo’s text-based log files and inserts them in a MySQL database.
-    url: https://bruteforcelab.com/kippo2mysql
-  - title: Kippo2ElasticSearch
-    description: Python script to transfer data from a Kippo SSH honeypot MySQL database to an ElasticSearch instance (server or cluster).
-    url: https://bruteforcelab.com/kippo2elasticsearch
-  - title: Passive Network Audit Framework (pnaf)
-    description: Framework that combines multiple passive and automated analysis techniques in order to provide a security assessment of network platforms.
-    url: https://github.com/jusafing/pnaf
-  - title: Antivmdetect
-    description: Script to create templates to use with VirtualBox to make VM detection harder.
-    url: https://github.com/nsmfoo/antivmdetection
-  - title: VMCloak
-    description: Automated Virtual Machine Generation and Cloaking for Cuckoo Sandbox.
-    url: https://github.com/hatching/vmcloak
-  - title: vmitools
-    description: C library with Python bindings that makes it easy to monitor the low-level details of a running virtual machine.
-    url: http://libvmi.com/
-  - title: "Hexgolems - Pint Debugger Backend"
-    description: Debugger backend and LUA wrapper for PIN.
-    url: https://github.com/hexgolems/pint
-  - title: "Hexgolems - Schem Debugger Frontend"
-    description: Debugger frontend.
-    url: https://github.com/hexgolems/schem
-  - title: Androguard
-    description: Reverse engineering, Malware and goodware analysis of Android applications and more.
-    url: https://github.com/androguard/androguard
-  - title: APKinspector
-    description: Powerful GUI tool for analysts to analyze the Android applications.
-    url: https://github.com/honeynet/apkinspector/
-  - title: Honeyperl
-    description: "Honeypot software based in Perl with plugins developed for many functions like : wingates, telnet, squid, smtp, etc."
-    url: https://sourceforge.net/projects/honeyperl/
+  - title: PHARM
+    description: Manage, report, and analyze your distributed Nepenthes instances.
+    url: http://www.nepenthespharm.com/
   - title: T-Pot
-    description: All in one honeypot appliance from telecom provider T-Mobile
+    description: All in one honeypot appliance from telecom provider Deutsche Telekom. *(moved out of "Low interaction honeypot")*
     url: https://github.com/dtag-dev-sec/tpotce
-  - title: beelzebub
-    description: A secure honeypot framework, extremely easy to configure by yaml 🚀
-    url: https://github.com/mariocandela/beelzebub
-  - title: HFlow2
-    description: Data coalesing tool for honeynet/network analysis.
-    url: https://projects.honeynet.org/hflow
-  - title: Amun
-    description: Vulnerability emulation honeypot.
-    url: http://amunhoney.sourceforge.net
-  - title: Artillery
-    description: Open-source blue team tool designed to protect Linux and Windows operating systems through multiple methods.
-    url: https://github.com/BinaryDefense/artillery
-  - title: Bait and Switch
-    description: Redirects all hostile traffic to a honeypot that is partially mirroring your production system.
-    url: http://baitnswitch.sourceforge.net
-  - title: Bifrozt
-    description: Automatic deploy bifrozt with ansible.
-    url: https://github.com/Ziemeck/bifrozt-ansible
-  - title: Conpot
-    description: Low interactive server side Industrial Control Systems honeypot.
-    url: http://conpot.org/
-  - title: Heralding
-    description: Credentials catching honeypot.
-    url: https://github.com/johnnykv/heralding
-  - title: HoneyWRT
-    description: Low interaction Python honeypot designed to mimic services or ports that might get targeted by attackers.
-    url: https://github.com/CanadianJeff/honeywrt
-  - title: Honeyd
-    description: "See [honeyd tools](#honeyd-tools)."
-    url: https://github.com/provos/honeyd
-  - title: Honeysink
-    description: Open source network sinkhole that provides a mechanism for detection and prevention of malicious traffic on a given network.
-    url: http://www.honeynet.org/node/773
-  - title: Hontel
-    description: Telnet Honeypot.
-    url: https://github.com/stamparm/hontel
-  - title: KFSensor
-    description: Windows based honeypot Intrusion Detection System (IDS).
-    url: http://www.keyfocus.net/kfsensor/
-  - title: LaBrea
-    description: Takes over unused IP addresses, and creates virtual servers that are attractive to worms, hackers, and other denizens of the Internet.
-    url: http://labrea.sourceforge.net/labrea-info.html
-  - title: MTPot
-    description: Open Source Telnet Honeypot, focused on Mirai malware.
-    url: https://github.com/Cymmetria/MTPot
-  - title: SIREN
-    description: "Semi-Intelligent HoneyPot Network - HoneyNet Intelligent Virtual Environment."
-    url: https://github.com/blaverick62/SIREN
-  - title: TelnetHoney
-    description: Simple telnet honeypot.
-    url: https://github.com/balte/TelnetHoney
-  - title: UDPot Honeypot
-    description: Simple UDP/DNS honeypot scripts.
-    url: https://github.com/jekil/UDPot
-  - title: Yet Another Fake Honeypot (YAFH)
-    description: Simple honeypot written in Go.
-    url: https://github.com/fnzv/YAFH
-  - title: arctic-swallow
-    description: Low interaction honeypot.
-    url: https://github.com/ajackal/arctic-swallow
-  - title: fapro
-    description: Fake Protocol Server.
-    url: https://github.com/fofapro/fapro
-  - title: glutton
-    description: All eating honeypot.
-    url: https://github.com/mushorg/glutton
-  - title: go-HoneyPot
-    description: Honeypot server written in Go.
-    url: https://github.com/Mojachieee/go-HoneyPot
-  - title: go-emulators
-    description: Honeypot Golang emulators.
-    url: https://github.com/kingtuna/go-emulators
-  - title: honeymail
-    description: SMTP honeypot written in Golang.
-    url: https://github.com/sec51/honeymail
-  - title: honeytrap
-    description: Low-interaction honeypot and network security tool written to catch attacks against TCP and UDP services.
-    url: https://github.com/tillmannw/honeytrap
-  - title: imap-honey
-    description: IMAP honeypot written in Golang.
-    url: https://github.com/yvesago/imap-honey
-  - title: mwcollectd
-    description: Versatile malware collection daemon, uniting the best features of nepenthes and honeytrap.
-    url: https://www.openhub.net/p/mwcollectd
-  - title: potd
-    description: "Highly scalable low- to medium-interaction SSH/TCP honeypot designed for OpenWrt/IoT devices leveraging several Linux kernel features, such as namespaces, seccomp and thread capabilities."
-    url: https://github.com/lnslbrty/potd
-  - title: portlurker
-    description: Port listener in Rust with protocol guessing and safe string display.
-    url: https://github.com/bartnv/portlurker
-  - title: slipm-honeypot
-    description: Simple low-interaction port monitoring honeypot.
-    url: https://github.com/rshipp/slipm-honeypot
-  - title: telnet-iot-honeypot
-    description: Python telnet honeypot for catching botnet binaries.
-    url: https://github.com/Phype/telnet-iot-honeypot
-  - title: telnetlogger
-    description: Telnet honeypot designed to track the Mirai botnet.
-    url: https://github.com/robertdavidgraham/telnetlogger
-  - title: vnclowpot
-    description: Low interaction VNC honeypot.
-    url: https://github.com/magisterquis/vnclowpot
-  - title: Honeycomb
-    description: Automated signature creation using honeypots.
-    url: http://www.icir.org/christian/honeycomb/
-  - title: CC2ASN
-    description: Simple lookup service for AS-numbers and prefixes belonging to any given country in the world.
-    url: http://www.cc2asn.com/
+  - title: Trapster Community
+    description: Modular and easy to install Python Honeypot, with comprehensive alerting. *(fixed "Commmunity" typo)*
+    url: https://github.com/0xBallpoint/trapster-community
+- title: Data Collection and Sharing
+  links:
+  - title: HPFeeds
+    description: Lightweight authenticated publish-subscribe protocol.
+    url: https://github.com/rep/hpfeeds/
   - title: HPfriends
     description: Honeypot data-sharing platform.
     url: "http://hpfriends.honeycloud.net/#/home"
   - title: "hpfriends - real-time social data-sharing"
     description: Presentation about HPFriends feed system
     url: https://heipei.io/sigint-hpfriends/
-  - title: HPFeeds
-    description: Lightweight authenticated publish-subscribe protocol.
-    url: https://github.com/rep/hpfeeds/
-  - title: PHARM
-    description: Manage, report, and analyze your distributed Nepenthes instances.
-    url: http://www.nepenthespharm.com/
-  - title: Impost
-    description: Network security auditing tool designed to analyze the forensics behind compromised and/or vulnerable daemons.
-    url: http://impost.sourceforge.net/
-  - title: honeyfs
-    description: Tool to create artificial file systems for medium/high interaction honeypots.
-    url: https://github.com/referefref/honeyfs
-  - title: Modern Honeynet Network
-    description: Streamlines deployment and management of secure honeypots.
-    url: http://threatstream.github.io/mhn/
-  - title: Wireshark Extensions
-    description: Apply Snort IDS rules and signatures against packet capture files using Wireshark.
-    url: https://www.honeynet.org/project/WiresharkExtensions
-  - title: CWSandbox / GFI Sandbox
-    description: ""
-    url: https://www.gfi.com/products-and-solutions/all-products
-  - title: Capture-HPC-Linux
-    description: ""
-    url: https://redmine.honeynet.org/projects/linux-capture-hpc/wiki
-  - title: Capture-HPC-NG
-    description: ""
-    url: https://github.com/CERT-Polska/HSN-Capture-HPC-NG
-  - title: Capture-HPC
-    description: High interaction client honeypot (also called honeyclient).
-    url: https://projects.honeynet.org/capture-hpc
-  - title: HoneyBOT
-    description: ""
-    url: http://www.atomicsoftwaresolutions.com/
-  - title: HoneyC
-    description: ""
-    url: https://projects.honeynet.org/honeyc
-  - title: HoneySpider Network
-    description: Highly-scalable system integrating multiple client honeypots to detect malicious websites.
-    url: https://github.com/CERT-Polska/hsn2-bundle
-  - title: HoneyWeb
-    description: Web interface created to manage and remotely share Honeyclients resources.
-    url: https://code.google.com/archive/p/gsoc-honeyweb/
-  - title: Jsunpack-n
-    description: ""
-    url: https://github.com/urule99/jsunpack-n
-  - title: MonkeySpider
-    description: ""
-    url: http://monkeyspider.sourceforge.net
-  - title: PhoneyC
-    description: Python honeyclient (later replaced by Thug).
-    url: https://github.com/honeynet/phoneyc
-  - title: Pwnypot
-    description: High Interaction Client Honeypot.
-    url: https://github.com/shjalayeri/pwnypot
-  - title: Rumal
-    description: "Thug's Rumāl: a Thug's dress and weapon."
-    url: https://github.com/thugs-rumal/
-  - title: Shelia
-    description: Client-side honeypot for attack detection.
-    url: https://www.cs.vu.nl/~herbertb/misc/shelia/
-  - title: Thug
-    description: Python-based low-interaction honeyclient.
-    url: https://buffer.github.io/thug/
-  - title: Thug Distributed Task Queuing
-    description: ""
-    url: https://thug-distributed.readthedocs.io/en/latest/index.html
-  - title: Trigona
-    description: ""
-    url: https://www.honeynet.org/project/Trigona
-  - title: URLQuery
-    description: ""
-    url: https://urlquery.net/
-  - title: YALIH (Yet Another Low Interaction Honeyclient)
-    description: Low-interaction client honeypot designed to detect malicious websites through signature, anomaly, and pattern matching techniques.
-    url: https://github.com/Masood-M/yalih
-  - title: Deception Toolkit
-    description: ""
-    url: http://www.all.net/dtk/dtk.html
-  - title: IMHoneypot
-    description: ""
-    url: https://github.com/mushorg/imhoneypot
-  - title: peepdf
-    description: Powerful Python tool to analyze PDF documents.
-    url: https://github.com/jesparza/peepdf
-  - title: HoneyBrid
-    description: ""
-    url: http://honeybrid.sourceforge.net
-  - title: Blacknet
-    description: Multi-head SSH honeypot system.
-    url: https://github.com/morian/blacknet
-  - title: Cowrie
-    description: Cowrie SSH Honeypot (based on kippo).
-    url: https://github.com/cowrie/cowrie
-  - title: DShield docker
-    description: Docker container running cowrie with DShield output enabled.
-    url: https://github.com/xme/dshield-docker
-  - title: endlessh
-    description: SSH tarpit that slowly sends an endless banner. ([docker image](https://hub.docker.com/r/linuxserver/endlessh))
-    url: https://github.com/skeeto/endlessh
-  - title: HonSSH
-    description: Logs all SSH communications between a client and server.
-    url: https://github.com/tnich/honssh
-  - title: HUDINX
-    description: Tiny interaction SSH honeypot engineered in Python to log brute force attacks and, most importantly, the entire shell interaction performed by the attacker.
-    url: https://github.com/Cryptix720/HUDINX
-  - title: InnerWarden
-    description: Security agent with built-in SSH and HTTP honeypots featuring an LLM-powered interactive fake shell that captures credentials and attacker commands.
-    url: https://github.com/InnerWarden/innerwarden
-  - title: Kippo
-    description: Medium interaction SSH honeypot.
-    url: https://github.com/desaster/kippo
-  - title: Kippo_JunOS
-    description: Kippo configured to be a backdoored netscreen.
-    url: https://github.com/gregcmartin/Kippo_JunOS
-  - title: Kojoney2
-    description: Low interaction SSH honeypot written in Python and based on Kojoney by Jose Antonio Coret.
-    url: https://github.com/madirish/kojoney2
-  - title: Kojoney
-    description: Python-based Low interaction honeypot that emulates an SSH server implemented with Twisted Conch.
-    url: http://kojoney.sourceforge.net/
-  - title: Longitudinal Analysis of SSH Cowrie Honeypot Logs
-    description: Python based command line tool to analyze cowrie logs over time.
-    url: https://github.com/deroux/longitudinal-analysis-cowrie
-  - title: LongTail Log Analysis @ Marist College
-    description: Analyzed SSH honeypot logs.
-    url: http://longtail.it.marist.edu/honey/
-  - title: Malbait
-    description: Simple TCP/UDP honeypot implemented in Perl.
-    url: https://github.com/batchmcnulty/Malbait
-  - title: MockSSH
-    description: Mock an SSH server and define all commands it supports (Python, Twisted).
-    url: https://github.com/ncouture/MockSSH
-  - title: cowrie2neo
-    description: Parse cowrie honeypot logs into a neo4j database.
-    url: https://github.com/xlfe/cowrie2neo
-  - title: go-sshoney
-    description: SSH Honeypot.
-    url: https://github.com/ashmckenzie/go-sshoney
-  - title: go0r
-    description: Simple ssh honeypot in Golang.
-    url: https://github.com/fzerorubigd/go0r
-  - title: gohoney
-    description: SSH honeypot written in Go.
-    url: https://github.com/PaulMaddox/gohoney
-  - title: hived
-    description: Golang-based honeypot.
-    url: https://github.com/sahilm/hived
-  - title: hnypots-agent)
-    description: SSH Server in Go that logs username and password combinations.
-    url: https://github.com/joshrendek/hnypots-agent
-  - title: honeypot.go
-    description: SSH Honeypot written in Go.
-    url: https://github.com/mdp/honeypot.go
-  - title: honeyssh
-    description: Credential dumping SSH honeypot with statistics.
-    url: https://github.com/ppacher/honeyssh
-  - title: hornet
-    description: Medium interaction SSH honeypot that supports multiple virtual hosts.
-    url: https://github.com/czardoz/hornet
-  - title: ssh-auth-logger
-    description: Low/zero interaction SSH authentication logging honeypot.
-    url: https://github.com/JustinAzoff/ssh-auth-logger
-  - title: ssh-honeypot
-    description: Fake sshd that logs IP addresses, usernames, and passwords.
-    url: https://github.com/droberson/ssh-honeypot
-  - title: ssh-honeypot
-    description: Modified version of the OpenSSH deamon that forwards commands to Cowrie where all commands are interpreted and returned.
-    url: https://github.com/amv42/sshd-honeypot
-  - title: ssh-honeypotd
-    description: Low-interaction SSH honeypot written in C.
-    url: https://github.com/sjinks/ssh-honeypotd
-  - title: sshForShits
-    description: Framework for a high interaction SSH honeypot.
-    url: https://github.com/traetox/sshForShits
-  - title: sshesame
-    description: Fake SSH server that lets everyone in and logs their activity.
-    url: https://github.com/jaksi/sshesame
-  - title: sshhipot
-    description: High-interaction MitM SSH honeypot.
-    url: https://github.com/magisterquis/sshhipot
-  - title: sshlowpot
-    description: Yet another no-frills low-interaction SSH honeypot in Go.
-    url: https://github.com/magisterquis/sshlowpot
-  - title: sshsyrup
-    description: Simple SSH Honeypot with features to capture terminal activity and upload to asciinema.org.
-    url: https://github.com/mkishere/sshsyrup
-  - title: twisted-honeypots
-    description: SSH, FTP and Telnet honeypots based on Twisted.
-    url: https://github.com/lanjelot/twisted-honeypots
-  - title: DShield Web Honeypot Project
-    description: ""
-    url: https://sites.google.com/site/webhoneypotsite/
-  - title: Honeysnap
-    description: ""
-    url: https://projects.honeynet.org/honeysnap/
-  - title: Honeywall
-    description: ""
-    url: https://projects.honeynet.org/honeywall/
-  - title: HoneyDrive
-    description: ""
-    url: https://www.honeynet.org/tags/honeydrive/
-  - title: Honeeepi
-    description: Honeypot sensor on a Raspberry Pi based on a customized Raspbian OS.
-    url: https://redmine.honeynet.org/projects/honeeepi/wiki
-  - title: TestDisk & PhotoRec
-    description: ""
-    url: https://www.cgsecurity.org/
-  - title: Capture BAT
-    description: ""
-    url: https://www.honeynet.org/node/315
-  - title: DAVIX
-    description: The DAVIX Live CD.
-    url: https://www.secviz.org/node/89
-  - title: Mail::SMTP::Honeypot
-    description: Perl module that appears to provide the functionality of a standard SMTP server.
-    url: https://metacpan.org/pod/release/MIKER/Mail-SMTP-Honeypot-0.11/Honeypot.pm
-  - title: Mailoney
-    description: SMTP honeypot written in python.
-    url: https://github.com/phin3has/mailoney
-  - title: SendMeSpamIDS.py
-    description: Simple SMTP fetch all IDS and analyzer.
-    url: https://github.com/johestephan/VerySimpleHoneypot
-  - title: Shiva
-    description: Spam Honeypot with Intelligent Virtual Analyzer.
-    url: https://github.com/shiva-spampot/shiva
-  - title: Shiva The Spam Honeypot Tips And Tricks For Getting It Up And Running
-    description: ""
-    url: https://www.pentestpartners.com/security-blog/shiva-the-spam-honeypot-tips-and-tricks-for-getting-it-up-and-running/
-  - title: SMTPLLMPot
-    description: A super simple SMTP Honeypot built using GPT3.5
-    url: https://github.com/referefref/SMTPLLMPot
-  - title: SpamHAT
-    description: Spam Honeypot Tool.
-    url: https://github.com/miguelraulb/spamhat
-  - title: Spamhole
-    description: ""
-    url: http://www.spamhole.net/
-  - title: honeypot
-    description: The Project Honey Pot un-official PHP SDK.
-    url: https://github.com/jadb/honeypot
-  - title: spamd
-    description: ""
-    url: http://man.openbsd.org/cgi-bin/man.cgi?query=spamd%26apropos=0%26sektion=0%26manpath=OpenBSD+Current%26arch=i386%26format=html
-  - title: Cymmetria Mazerunner
-    description: Leads attackers away from real targets and creates a footprint of the attack.
-    url: ttps://cymmetria.com/products/mazerunner/
-  - title: Bluepot
-    description: ""
-    url: https://github.com/andrewmichaelsmith/bluepot
-  - title: Droidbox
-    description: ""
-    url: https://code.google.com/archive/p/droidbox/
-  - title: Docker honeynet
-    description: Several Honeynet tools set up for Docker containers.
-    url: https://github.com/sreinhardt/Docker-Honeynet
-  - title: Dockerized Thug
-    description: Dockerized [Thug](https://github.com/buffer/thug) to analyze malicious web content.
-    url: https://hub.docker.com/r/honeynet/thug/
-  - title: Dockerpot
-    description: Docker based honeypot.
-    url: https://github.com/mrschyte/dockerpot
-  - title: Manuka
-    description: Docker based honeypot (Dionaea and Kippo).
-    url: https://github.com/andrewmichaelsmith/manuka
-  - title: honey_ports
-    description: Very simple but effective docker deployed honeypot to detect port scanning in your environment.
-    url: https://github.com/run41/honey_ports
-  - title: mhn-core-docker
-    description: Core elements of the Modern Honey Network implemented in Docker.
-    url: https://github.com/MattCarothers/mhn-core-docker
-  - title: Quechua
-    description: ""
-    url: https://bitbucket.org/zaccone/quechua
-  - title: Artemnesia VoIP
-    description: ""
-    url: http://artemisa.sourceforge.net
-  - title: SentryPeer
-    description: Protect your SIP Servers from bad actors.
-    url: https://github.com/SentryPeer/SentryPeer
-  - title: HoneyThing
-    description: TR-069 Honeypot.
-    url: https://github.com/omererdem/honeything
-  - title: Kako
-    description: Honeypots for a number of well known and deployed embedded device vulnerabilities.
-    url: https://github.com/darkarnium/kako
-  - title: CanaryTokens
-    description: Self-hostable honeytoken generator and reporting dashboard; demo version available at [CanaryTokens.org](https://canarytokens.org/generate).
-    url: https://github.com/thinkst/canarytokens
-  - title: Honeybits
-    description: Simple tool designed to enhance the effectiveness of your traps by spreading breadcrumbs and honeytokens across your production servers and workstations to lure the attacker toward your honeypots.
-    url: https://github.com/0x4D31/honeybits
-  - title: Honeyλ (HoneyLambda)
-    description: Simple, serverless application designed to create and monitor URL honeytokens, on top of AWS Lambda and Amazon API Gateway.
-    url: https://github.com/0x4D31/honeylambda
-  - title: dcept
-    description: Tool for deploying and detecting use of Active Directory honeytokens.
-    url: https://github.com/secureworks/dcept
-  - title: honeyku
-    description: Heroku-based web honeypot that can be used to create and monitor fake HTTP endpoints (i.e. honeytokens).
-    url: https://github.com/0x4D31/honeyku
-  - title: Tracebit Community Edition
-    description: online free canary tokens (AWS, SSH, Email, Web)
-    url: https://community.tracebit.com
+  - title: Kippo-Malware
+    description: Python script that will download all malicious files stored as URLs in a Kippo SSH honeypot database.
+    url: https://bruteforcelab.com/kippo-malware
+  - title: Kippo2ElasticSearch
+    description: Python script to transfer data from a Kippo SSH honeypot MySQL database to an ElasticSearch instance (server or cluster).
+    url: https://bruteforcelab.com/kippo2elasticsearch
+  - title: Kippo2MySQL
+    description: Extracts some very basic stats from Kippo's text-based log files and inserts them in a MySQL database.
+    url: https://bruteforcelab.com/kippo2mysql
 - title: Honeyd Tools
   links:
   - title: Honeycomb
-    description: ""
-    url: http://www.honeyd.org/tools.php
-  - title: Honeyview
-    description: ""
-    url: http://honeyview.sourceforge.net/
-  - title: Honeyd2MySQL
-    description: ""
-    url: https://bruteforcelab.com/honeyd2mysql
-  - title: Honeyd-Viz
-    description: ""
-    url: https://bruteforcelab.com/honeyd-viz
+    description: Automated signature creation using honeypots.
+    url: http://www.icir.org/christian/honeycomb/
   - title: Honeydsum.pl
     description: ""
     url: https://github.com/DataSoft/Honeyd/blob/master/scripts/misc/honeydsum-v0.3/honeydsum.pl
@@ -908,12 +891,6 @@
   - title: Cuckoo
     description: Leading open source automated malware analysis system.
     url: https://cuckoosandbox.org/
-  - title: Pylibemu
-    description: Libemu Cython wrapper.
-    url: https://github.com/buffer/pylibemu
-  - title: RFISandbox
-    description: PHP 5.x script sandbox built on top of [funcall](https://pecl.php.net/package/funcall).
-    url: https://monkey.org/~jose/software/rfi-sandbox/
   - title: dorothy2
     description: Malware/botnet analysis framework written in Ruby.
     url: https://github.com/m4rco-/dorothy2
@@ -923,18 +900,69 @@
   - title: libemu
     description: Shellcode emulation library, useful for shellcode detection.
     url: https://github.com/buffer/libemu
+  - title: Pylibemu
+    description: Libemu Cython wrapper.
+    url: https://github.com/buffer/pylibemu
+  - title: RFISandbox
+    description: PHP 5.x script sandbox built on top of [funcall](https://pecl.php.net/package/funcall).
+    url: https://monkey.org/~jose/software/rfi-sandbox/
   - title: Hybrid Analysis
     description: Free malware analysis service powered by Payload Security that detects and analyzes unknown threats using a unique Hybrid Analysis technology.
     url: https://www.hybrid-analysis.com
   - title: Joebox Cloud
     description: Analyzes the behavior of malicious files including PEs, PDFs, DOCs, PPTs, XLSs, APKs, URLs and MachOs on Windows, Android and Mac OS X for suspicious activities.
     url: https://jbxcloud.joesecurity.org/login
-  - title: VirusTotal
-    description: Analyze suspicious files and URLs to detect types of malware, and automatically share them with the security community.
-    url: https://www.virustotal.com/
   - title: malwr.com
     description: Free malware analysis service and community.
     url: https://malwr.com/
+  - title: VirusTotal
+    description: Analyze suspicious files and URLs to detect types of malware, and automatically share them with the security community.
+    url: https://www.virustotal.com/
+  - title: Fibratus
+    description: Tool for exploration and tracing of the Windows kernel.
+    url: https://github.com/rabbitstack/fibratus
+  - title: Frida
+    description: Inject JavaScript to explore native apps on Windows, Mac, Linux, iOS and Android.
+    url: https://www.frida.re
+  - title: Sysdig
+    description: Open source, system-level exploration allows one to capture system state and activity from a running GNU/Linux instance, then save, filter, and analyze the results.
+    url: https://sysdig.com/opensource/
+  - title: mitmproxy
+    description: Allows traffic flows to be intercepted, inspected, modified, and replayed.
+    url: https://mitmproxy.org/
+  - title: Tracexploit
+    description: Replay network packets.
+    url: https://code.google.com/archive/p/tracexploit/
+  - title: LogAnon
+    description: Log anonymization library that helps having anonymous logs consistent between logs and network captures.
+    url: https://code.google.com/archive/p/loganon/
+  - title: Antivmdetect
+    description: Script to create templates to use with VirtualBox to make VM detection harder.
+    url: https://github.com/nsmfoo/antivmdetection
+  - title: VMCloak
+    description: Automated Virtual Machine Generation and Cloaking for Cuckoo Sandbox.
+    url: https://github.com/hatching/vmcloak
+  - title: vmitools
+    description: C library with Python bindings that makes it easy to monitor the low-level details of a running virtual machine.
+    url: http://libvmi.com/
+  - title: Passive Network Audit Framework (pnaf)
+    description: Framework that combines multiple passive and automated analysis techniques in order to provide a security assessment of network platforms.
+    url: https://github.com/jusafing/pnaf
+  - title: Androguard
+    description: Reverse engineering, Malware and goodware analysis of Android applications and more.
+    url: https://github.com/androguard/androguard
+  - title: APKinspector
+    description: Powerful GUI tool for analysts to analyze the Android applications.
+    url: https://github.com/honeynet/apkinspector/
+  - title: "Hexgolems - Pint Debugger Backend"
+    description: Debugger backend and LUA wrapper for PIN.
+    url: https://github.com/hexgolems/pint
+  - title: "Hexgolems - Schem Debugger Frontend"
+    description: Debugger frontend.
+    url: https://github.com/hexgolems/schem
+  - title: TestDisk &amp; PhotoRec
+    description: ""
+    url: https://www.cgsecurity.org/wiki/TestDisk_Download
 - title: Data Tools
   links:
   - title: DionaeaFR
@@ -943,6 +971,12 @@
   - title: Django-kippo
     description: Django App for kippo SSH Honeypot.
     url: https://github.com/jedie/django-kippo
+  - title: honeyalarmg2
+    description: Simplified UI for showing honeypot alarms.
+    url: https://github.com/schmalle/honeyalarmg2
+  - title: honeypotDisplay
+    description: Flask website which displays data gathered from an SSH Honeypot.
+    url: https://github.com/Joss-Steward/honeypotDisplay
   - title: Shockpot-Frontend
     description: Full featured script to visualize statistics from a Shockpot honeypot.
     url: https://github.com/GovCERT-CZ/Shockpot-Frontend
@@ -952,24 +986,21 @@
   - title: Wordpot-Frontend
     description: Full featured script to visualize statistics from a Wordpot honeypot.
     url: https://github.com/GovCERT-CZ/Wordpot-Frontend
-  - title: honeyalarmg2
-    description: Simplified UI for showing honeypot alarms.
-    url: https://github.com/schmalle/honeyalarmg2
-  - title: honeypotDisplay
-    description: Flask website which displays data gathered from an SSH Honeypot.
-    url: https://github.com/Joss-Steward/honeypotDisplay
   - title: Acapulco
     description: Automated Attack Community Graph Construction.
     url: https://github.com/hgascon/acapulco
-  - title: Afterglow Cloud
-    description: ""
-    url: https://github.com/ayrus/afterglow-cloud
   - title: Afterglow
     description: ""
     url: http://afterglow.sourceforge.net/
+  - title: Afterglow Cloud
+    description: ""
+    url: https://github.com/ayrus/afterglow-cloud
   - title: Glastopf Analytics
     description: Easy honeypot statistics.
     url: https://github.com/katkad/Glastopf-Analytics
+  - title: HpfeedsHoneyGraph
+    description: Visualization app to visualize hpfeeds logs.
+    url: https://github.com/yuchincheng/HpfeedsHoneyGraph
   - title: HoneyMalt
     description: Maltego tranforms for mapping Honeypot systems.
     url: https://github.com/SneakersInc/HoneyMalt
@@ -979,27 +1010,92 @@
   - title: HoneyStats
     description: Statistical view of the recorded activity on a Honeynet.
     url: https://sourceforge.net/projects/honeystats/
-  - title: HpfeedsHoneyGraph
-    description: Visualization app to visualize hpfeeds logs.
-    url: https://github.com/yuchincheng/HpfeedsHoneyGraph
   - title: IVRE
-    description: Network recon framework, published by @cea-sec & @ANSSI-FR. Build your own, self-hosted and fully-controlled alternatives to Criminalip / Shodan / ZoomEye / Censys and GreyNoise, run your Passive DNS service, collect and analyse network intelligence from your sensors, and much more!
+    description: Network recon framework, published by @cea-sec &amp; @ANSSI-FR. Build your own, self-hosted and fully-controlled alternatives to Criminalip / Shodan / ZoomEye / Censys and GreyNoise, run your Passive DNS service, collect and analyse network intelligence from your sensors, and much more!
     url: https://github.com/ivre/ivre
-  - title: Kippo stats
-    description: Mojolicious app to display statistics for your kippo SSH honeypot.
-    url: https://github.com/mfontani/kippo-stats
   - title: Kippo-Graph
     description: Full featured script to visualize statistics from a Kippo SSH honeypot.
     url: https://bruteforcelab.com/kippo-graph
-  - title: The Intelligent HoneyNet
-    description: Create actionable information from honeypots.
-    url: https://github.com/jpyorre/IntelligentHoneyNet
+  - title: Kippo stats
+    description: Mojolicious app to display statistics for your kippo SSH honeypot.
+    url: https://github.com/mfontani/kippo-stats
   - title: ovizart
     description: Visual analysis for network traffic.
     url: https://github.com/oguzy/ovizart
   - title: SSH-Radar
     description: Real-time monitoring and visualization of failed SSH login attempts with geolocation and Grafana dashboards.
     url: https://github.com/antonsatt/ssh-radar
+  - title: The Intelligent HoneyNet
+    description: Create actionable information from honeypots.
+    url: https://github.com/jpyorre/IntelligentHoneyNet
+  - title: Bear Builds Honeynet
+    description: One year of scrubbed honeypot events from a single sensor (SSH, MySQL, VPN and web panels, plus emulated AI and developer tools such as Ollama, MCP and the Docker and Kubernetes APIs), with IP blocklists and credential wordlists, under CC BY 4.0.
+    url: https://github.com/beartester34/bearbuilds-honeynet
+- title: Historic / Unmaintained
+  links:
+  - title: Amun
+    description: Vulnerability emulation honeypot. ⚠ site down
+    url: http://amunhoney.sourceforge.net
+  - title: Bait and Switch
+    description: Redirects all hostile traffic to a honeypot that is partially mirroring your production system. ⚠ site down
+    url: http://baitnswitch.sourceforge.net
+  - title: Bifrozt
+    description: Automatic deploy bifrozt with ansible.
+    url: https://github.com/Ziemeck/bifrozt-ansible
+  - title: Ghost-usb
+    description: Honeypot for malware that propagates via USB storage devices.
+    url: https://github.com/honeynet/ghost-usb-honeypot
+  - title: HFlow2
+    description: Data coalescing tool for honeynet/network analysis. ⚠ site down
+    url: https://projects.honeynet.org/hflow
+  - title: HIHAT
+    description: Transform arbitrary PHP applications into web-based high-interaction Honeypots. ⚠ site down
+    url: http://hihat.sourceforge.net/
+  - title: honeytrap (original)
+    description: Low-interaction honeypot and network security tool written to catch attacks against TCP and UDP services. Superseded by honeytrap/honeytrap.
+    url: https://github.com/tillmannw/honeytrap
+  - title: Honeyperl
+    description: "Honeypot software based in Perl with plugins developed for many functions like: wingates, telnet, squid, smtp, etc."
+    url: https://sourceforge.net/projects/honeyperl/
+  - title: Honeymole
+    description: Deploy multiple sensors that redirect traffic to a centralized collection of honeypots.
+    url: https://web.archive.org/web/20100326040550/http://www.honeynet.org.pt:80/index.php/HoneyMole
+  - title: HoneyDrive
+    description: ""
+    url: https://www.honeynet.org/tags/honeydrive/
+  - title: Honeywall
+    description: ""
+    url: https://projects.honeynet.org/honeywall/
+  - title: Google Hack Honeypot
+    description: see Web Honeypots. ⚠ site down
+    url: http://ghh.sourceforge.net
+  - title: scada-honeynet
+    description: Building Honeypots for Industrial Networks. ⚠ site down
+    url: http://scadahoneynet.sourceforge.net
+  - title: scada-honeynet (Digital Bond article)
+    description: ⚠ site down
+    url: http://www.digitalbond.com/blog/2007/07/24/scada-honeynet-article-in-infragard-publication/
+  - title: Honeysink
+    description: Open source network sinkhole. ⚠ 404
+    url: http://www.honeynet.org/node/773
+  - title: LaBrea
+    description: ⚠ site down
+    url: http://labrea.sourceforge.net/labrea-info.html
+  - title: Conpot (old project site)
+    description: superseded by the GitHub repo in ICS/SCADA.
+    url: http://conpot.org/
+  - title: Honeycomb
+    description: Automated signature creation using honeypots (site still up, project ancient).
+    url: http://www.icir.org/christian/honeycomb/
+  - title: ipv6-attack-detector
+    description: Google Summer of Code 2012 project, supported by The Honeynet Project organization.
+    url: https://github.com/mzweilin/ipv6-attack-detector/
+  - title: SentryPeer
+    description: "Protect your SIP Servers from bad actors. *(kept: actually active; move to Service Honeypots if preferred)*"
+    url: https://github.com/sentrypeer/sentrypeer
+  - title: Artemnesia VoIP
+    description: SIP Server honeypot. 🔎 no link in source, please supply
+    url: https://github.com/
 - title: Guides
   links:
   - title: "T-Pot: A Multi-Honeypot Platform"
@@ -1011,6 +1107,9 @@
   - title: The Security Canary Maturity Model
     description: ""
     url: https://tracebit.com/blog/the-security-canary-maturity-model
+  - title: HoneypotFind
+    description: Static analyses, YARA rules and IOC feeds from multi-protocol honeypot captures.
+    url: https://github.com/ryzetv7505/HoneypotFind
   - title: Dionaea and EC2 in 20 Minutes
     description: Tutorial on setting up Dionaea on an EC2 instance.
     url: http://andrewmichaelsmith.com/2012/03/dionaea-honeypot-on-ec2-in-20-minutes/
@@ -1020,6 +1119,9 @@
   - title: honeypotpi
     description: Script for turning a Raspberry Pi into a HoneyPot Pi.
     url: https://github.com/free5ty1e/honeypotpi
+  - title: "Running a DNS Honeypot: 24 Hours of Data"
+    description: Unbound-based DNS honeypot with live public Prometheus/Loki/Grafana threat dashboards.
+    url: https://github.com/tg12/dns-honeypot
   - title: Honeypot research papers
     description: PDFs of research papers on honeypots.
     url: https://github.com/shbhmsingh72/Honeypot-Research-Papers
@@ -1032,6 +1134,12 @@
   - title: "'It's Not Paranoia If They're Really After You': When Announcing Deception Technology Can Change Attacker Decisions"
     description: ""
     url: https://scholarspace.manoa.hawaii.edu/items/88cd00a5-914f-456e-a322-01c22fd5b7d7
+  - title: Warden Lab Notes
+    description: High-interaction honeypot study with aggregate data and a redacted replay of AI agent activity.
+    url: https://github.com/oumuamuawarden/warden-lab-notes
   - title: "When to Deceive: A Cross-Layer Stackelberg Game Framework for Strategic Timing of Cyber Deception"
     description: ""
     url: https://arxiv.org/pdf/2505.21244
+  - title: What scanners look for on a new website
+    description: Web honeypot observations covering the files automated scanners request and how those requests are counted.
+    url: https://cybersecurity.acidripp.com/en/research/what-scanners-look-for/

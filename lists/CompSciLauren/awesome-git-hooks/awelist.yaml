@@ -27,6 +27,9 @@
     - title: format-code
       description: Run command to format code and re-add any files modified after formatting. <img width="14" src="bash-icon.png" alt="Bash Icon">
       url: https://github.com/CompSciLauren/awesome-git-hooks/blob/master/pre-commit-hooks/format-code.hook
+    - title: omerta
+      description: Fail commit if a value of your `.env` file(s), such as an API key, is in the staged changes. <img width="14" src="bash-icon.png" alt="Bash Icon">
+      url: https://github.com/CompSciLauren/awesome-git-hooks/blob/master/pre-commit-hooks/omerta.hook
     - title: search-term
       description: Fail commit if a specific term is found in the code. <img width="14" src="bash-icon.png" alt="Bash Icon">
       url: https://github.com/CompSciLauren/awesome-git-hooks/blob/master/pre-commit-hooks/search-term.hook
@@ -81,6 +84,12 @@
   - title: pre-commit
     description: A framework for managing and maintaining multi-language pre-commit hooks.
     url: https://github.com/pre-commit/pre-commit
+  - title: gethooky
+    description: A language agnostic git hook manager.
+    url: https://github.com/ezpieco/gethooky
+  - title: safeclone
+    description: Finds and quarantines Git hooks and dangerous `.git/config` entries (such as `core.fsmonitor` and filter drivers) shipped inside untrusted repos and zipped take-home assignments, before you run any git command.
+    url: https://github.com/hamarshehmhmd/safeclone
 - title: Written Guides
   links:
   - title: Git hooks documentation at git-scm.com

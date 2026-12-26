@@ -76,6 +76,9 @@
   - title: esp_uMQTT_broker
     description: A basic MQTT Broker on the ESP8266.
     url: https://github.com/martin-ger/esp_mqtt
+  - title: FlashMQ
+    description: High-performance, multi-threaded MQTT broker written in C++, supporting MQTT 3.1, 3.1.1 and 5.
+    url: https://github.com/halfgaar/FlashMQ
   - title: hbmqtt Broker
     description: Python MQTT broker using asyncio.
     url: https://github.com/beerfactory/hbmqtt
@@ -85,12 +88,18 @@
   - title: hrotti
     description: A MQTT broker written in Go.
     url: https://github.com/alsm/hrotti
+  - title: IndiMQ
+    description: MQTT 3.1.1 and 5 broker in Rust with clustering, persistence, a SQL rule engine, Sparkplug B, MQTT-SN, QUIC and a web dashboard.
+    url: https://github.com/kovaiedge/indiMQ
   - title: Keel MQTT Gateway
     description: Distributed, cloud-native MQTT broker in Go built on mochi-mqtt, using Raft for strongly-consistent session ownership and ACL, with a gossip-backed routing table (Olric).
     url: https://github.com/keel-iot/keel-mqtt-gateway
   - title: KMQTT
     description: Kotlin Multiplatform MQTT broker, both embeddable and standalone.
     url: https://github.com/davidepianca98/KMQTT
+  - title: LocalBro
+    description: High-performance open-source MQTT 3.1.1 and 5.0 broker written in Rust, optimized for embedded Linux and single-board computers, with a mouse-enabled TUI for configuration and management, CLI, and daemon mode.
+    url: https://github.com/Ksiw/LocalBro
   - title: Moquette
     description: Java MQTT lightweight broker.
     url: https://github.com/moquette-io/moquette
@@ -174,6 +183,9 @@
   - title: flespi
     description: Free and secure cloud MQTT broker with private namespaces, MQTT 3.1.1 and MQTT 5.0 support and gorgeous limits.
     url: https://flespi.com/mqtt-broker
+  - title: GMQ
+    description: Hosted multi-tenant MQTT 5 broker in the EU, written in C. Mutual TLS with a certificate per device, a certificate authority and isolated namespace per account, and a free plan.
+    url: https://greatmqtt.com
   - title: Google Cloud IoT
     description: Cloud managed MQTT service.
     url: https://cloud.google.com/solutions/iot/
@@ -286,6 +298,9 @@
   - title: mqtt-mirror
     description: Mirror MQTT traffic from one broker to another. Available as a CLI tool, Helm chart or Docker image.
     url: https://github.com/4nte/mqtt-mirror
+  - title: MQTT Pilot
+    description: Open-source desktop MQTT 5.0 / 3.1.1 client with a live topic tree, telemetry charts, broker $SYS metrics, auto-reply rules, and multi-device simulation for Windows, macOS, and Linux.
+    url: https://github.com/onlytl/mqtt-pilot
   - title: mqtt_recorder
     description: Simple cli tool for recording and replaying MQTT messages.
     url: https://github.com/rpdswtk/mqtt_recorder
@@ -337,6 +352,9 @@
   - title: MQTT Explorer
     description: Tool to visualize your MQTT topics in a topic hierarchy, a MQTT swiss-army knife.
     url: https://mqtt-explorer.com/
+  - title: MQTT Explorer Rust
+    description: Independent Rust and GPUI reimplementation inspired by Thomas Nordquist's original MQTT Explorer, with MQTT 3.1.1/5.0 support, a live topic tree, charts, local message history, and optional local CLI/MCP integration.
+    url: https://github.com/HanHan666666/MQTT-Explorer-Rust
   - title: MQTT TUI
     description: Simple lightweight terminal based MQTT monitor and publisher.
     url: https://github.com/EdJoPaTo/mqttui
@@ -358,6 +376,9 @@
   - title: SimpleMQTT
     description: A Slack app to send messages from Slack to MQTT brokers with slash commands.
     url: https://simplemqtt.theoi.de/
+  - title: sinqtt
+    description: MQTT to InfluxDB bridge written in Rust that maps topics and JSON payloads to points, configured in one YAML file.
+    url: https://github.com/hardwario/sinqtt
   - title: Spitfire
     description: Self-hosted distributed load testing platform with a web UI; simulates thousands of MQTT devices (QoS 0/1/2 publish, subscribe, request-reply) alongside HTTP, Kafka and other protocols. Commercial, with a free edition.
     url: https://usespitfire.com/guides/mqtt-load-testing
@@ -367,6 +388,9 @@
   - title: TrailTransfer
     description: MQTT-controlled rclone worker for edge file transfers with a local policy and a hash-chained, independently verifiable evidence journal.
     url: https://github.com/RainerGewalt/trailtransfer
+  - title: Voltrus MQTT Explorer
+    description: MQTT client for macOS with topic table, tree and history, Sparkplug B decoding and an embedded test broker; open source (GPL-3.0).
+    url: https://voltrus.id/mqtt-explorer/
   - title: Wireshark-MQTT
     description: MQTT dissector for Wireshark.
     url: https://github.com/menudoproblema/Wireshark-MQTT
@@ -647,6 +671,9 @@
       - title: OpenProfalux
         description: ESP32 and CC1101 firmware exposing sub-GHz roller shutters and gates (Somfy RTS, CAME, KeeLoq) over MQTT, with Home Assistant discovery.
         url: https://github.com/Isno-Open/OpenProfalux
+      - title: OpenXtraflame
+        description: ESP32 firmware for Extraflame and Micronova pellet stoves that replaces the vendor cloud with local MQTT control, with Home Assistant discovery.
+        url: https://github.com/Isno-Open/OpenXtraflame
       - title: Sonoff-Tasmota
         description: Firmware for ESP8266 devices with web-based configuration. ≈500 devices supported (not only Sonoffs).
         url: https://github.com/arendst/Tasmota
@@ -670,6 +697,9 @@
     - title: tagbridge
       description: Config-driven Modbus and OPC UA to MQTT gateway with Sparkplug B and Unified Namespace output.
       url: https://github.com/DanShinde/tagbridge
+    - title: TrailSource
+      description: Read-only OPC UA adapter that publishes every observation over MQTT as a hash-chained record that can be verified offline, and records address-space changes and data gaps.
+      url: https://github.com/RainerGewalt/trailsource
   - title: Telephony, PBX
     links:
     - title: agi-mqtt
@@ -790,6 +820,9 @@
     - title: Bambuddy
       description: Self-hosted management tool for Bambu Lab 3D printers using MQTT, with real-time monitoring, scheduling, and Home Assistant integration.
       url: https://github.com/maziggy/bambuddy
+    - title: Beacon Cooked
+      description: Local Bluetooth gateway for Tuya Beacon lights with an optional MQTT bridge and Home Assistant discovery. No cloud account needed.
+      url: https://github.com/MadeinTaly/beacon-cooked
     - title: can2mqtt
       description: "CAN-Bus - MQTT Bridge (also works vice versa)."
       url: https://github.com/c3re/can2mqtt
@@ -955,6 +988,9 @@
     - title: harmony-api
       description: A simple server allowing you to query/control multiple local Harmony Home Hubs over HTTP or MQTT.
       url: https://github.com/maddox/harmony-api
+    - title: Herald
+      description: Open-source TV overlay receiver for Android TV, Google TV, Fire TV, LG webOS and Samsung Tizen that displays notification cards, live cameras, and remote-control replies over MQTT.
+      url: https://github.com/iwinties/herald
     - title: htd2mqtt
       description: Bridge between an HTD Lync audio system and MQTT.
       url: https://github.com/TheOriginalAndrobot/htd2mqtt
@@ -1021,6 +1057,9 @@
     - title: anpr2mqtt
       description: Listen for images on file server, analyze and create Home Assistant entities via MQTT Discovery.
       url: https://anpr2mqtt.rhizomatics.org.uk
+    - title: aumrie
+      description: Kitchen and pantry perception with local vision-language models that publishes the live inventory and take/put events to MQTT, with Home Assistant discovery. Early prototype; its perception has not been evaluated against human-checked labels.
+      url: https://github.com/darg-labs/aumrie
     - title: bt-mqtt-gateway
       description: "Easily extensible Bluetooth to MQTT gateway, currently supports: EQ3 smart thermostat, Xiaomi Mi Scale, Linak Desk, MySensors and Xiaomi Mi Flora plant sensor."
       url: https://github.com/zewelor/bt-mqtt-gateway
