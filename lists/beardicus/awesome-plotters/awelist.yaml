@@ -1,0 +1,949 @@
+- title: Getting Started
+  description: A short selection of resources to help you get started with pen plotters.
+  links:
+  - title: What is a pen plotter 2022?
+    description: Nice video introduction to modern plotters in 2022.
+    url: https://www.youtube.com/watch?v=J1NpYzETm3M
+  - title: An Intro to Pen Plotters
+    description: Good info on getting started with old HPGL plotters.
+    url: https://medium.com/quarterstudio/an-intro-to-pen-plotters-29b6bd4327ba
+  - title: An Introduction to Pen Plotting
+    description: Another getting started article with modern pen plotters.
+    url: https://mrmrs.cc/writing/pen-plotting-intro/
+  - title: "Pen Plotter Programming: The Basics"
+    description: Some basics of programming vector paths, including sorting, joining, and simplifying.
+    url: https://medium.com/@fogleman/pen-plotter-programming-the-basics-ec0407ab5929
+  - title: Pen Plotter Art & Algorithms
+    description: A two-part intro to creating generative graphics for plotting.
+    url: https://mattdesl.svbtle.com/pen-plotter-1
+  - title: How to Draw Generative Art with an Axidraw Pen Plotter
+    description: Lots of nice tips, not all specific to the Axidraw, plus some pen reviews and handy 3d-printed tools.
+    url: https://www.dirtalleydesign.com/blogs/news/how-to-draw-prints-with-an-axidraw-pen-plotter
+- title: Hardware
+  subcategories:
+  - title: Plotters
+    description: Pen plotters available to build or purchase, historical information, and restoration projects.
+    links:
+    - title: AxiDraw
+      description: Pen plotter from Evil Mad Scientist.
+      url: https://shop.evilmadscientist.com/productsmenu/846
+    - title: NextDraw
+      description: The new AxiDraw, now from Bantam Tools.
+      url: https://bantamtools.com/collections/bantam-tools-nextdraw
+    - title: ArtFrame
+      description: Beefy flatbed pen plotters from Bantam Tools.
+      url: https://bantamtools.com/collections/artframe
+    - title: Line-us
+      description: A cute little kickstarted robotic drawing arm.
+      url: https://www.line-us.com
+    - title: Drawing Robot
+      description: 3d-Printable AxiDraw clone w/ Arduino CNC Shield controller running grbl firmware.
+      url: https://www.thingiverse.com/thing:2349232
+    - title: 4xiDraw
+      description: Yet another 3d-printable AxiDraw clone w/ Arduino CNC Shield controller running grbl firmware.
+      url: https://www.instructables.com/id/4xiDraw/
+    - title: WaterColorBot
+      description: XY art robot and software to plot with watercolor paints.
+      url: https://watercolorbot.com
+    - title: EggBot
+      description: Pen plotter for egg-shaped and spherical objects.
+      url: https://egg-bot.com
+    - title: HP Pen Plotters
+      description: Vintage desktop and floor-standing pen plotters from the creator of the HPGL standard. Model 7475A is very common and can usually be found on eBay.
+      url: https://www.hpmuseum.net/exhibit.php?class=4&cat=24
+    - title: Roland Pen Plotters
+      description: Vintage flatbed HPGL pen plotters. Search eBay for "roland dxy".
+      url: https://www.youtube.com/watch?v=6_pwzqPk6Gg
+    - title: Blot
+      description: An open-source DIY pen plotter from Hack Club with a browser-based editor for generative art.
+      url: https://blot.hackclub.com
+    - title: BrachioGraph
+      description: A cheap and simple plotter made from sticks, servos, and a Raspberry Pi running Python. Here's [video of a BrachioGraph talk at PyCon UK](https://www.youtube.com/watch?v=u4Jh1daCl60) from the creator.
+      url: https://www.brachiograph.art
+    - title: Arduino CNC Drawing Machine
+      description: A fairly simple 3d-printed AxiDraw-style plotter with good video documentation.
+      url: https://www.diymachines.co.uk/arduino-cnc-drawing-machine
+    - title: PlotterXY
+      description: A coreXY plotter made from extrusion, 3d-printed parts, and an inexpensive 3d-printer control board.
+      url: https://github.com/jamescarruthers/PlotterXY
+    - title: NextDraw
+      description: The [Bantam Tools](https://www.bantamtools.com) successor to the popular AxiDraw pen plotter.
+      url: https://store.bantamtools.com/collections/bantam-tools-nextdraw
+    - title: openBrushograph
+      description: Open source 3d-printable XY gantry and Z-stage designed for automated brush and pen painting.
+      url: https://github.com/openBrushograph/openBrushograph_hardware
+    - title: Lego-Pen-Plotter
+      description: Pen plotter built entirely of LEGO and programmed with PyBricks and Python.
+      url: https://github.com/Jormono1/Lego-Pen-Plotter
+    - title: Makelangelo 5
+      description: Polargraph robot that draws on a wall, window, or easel.
+      url: https://www.marginallyclever.com/products/makelangelo-5/
+    - title: Reviving the Apple 410 Color Plotter
+      description: ""
+      url: https://www.nycresistor.com/2017/12/13/reviving-the-apple-410-color-plotter/
+    - title: Apple-410
+      description: Apple 410 Color Plotter documentation, drivers, and ROM dumps.
+      url: https://github.com/phooky/Apple-410
+  - title: Motor Controllers
+    description: Hardware for driving stepper motors and controlling pen plotters.
+    links:
+    - title: grblShield
+      description: All the stepper motor control hardware needed to turn an [Arduino](https://www.arduino.cc) into a G-code-based motion controller using the grbl firmware. ([adafruit](https://www.adafruit.com/product/1750))
+      url: https://github.com/synthetos/grblShield
+    - title: TinyG
+      description: More featureful and robust 6-axis G-code-based motion control hardware. ([adafruit](https://www.adafruit.com/product/1749))
+      url: https://github.com/synthetos/TinyG
+    - title: Arduino CNC Shield
+      description: Grbl-compatible stepper motor control shield for Arduino, similar to the grblShield.
+      url: https://blog.protoneer.co.nz/arduino-cnc-shield
+    - title: Raspberry Pi CNC Hat
+      description: Raspberry Pi add-on board w/ stepper controllers and a microcontroller running grbl. Interfaces with the Pi's serial pins.
+      url: https://wiki.protoneer.co.nz/Raspberry_Pi_CNC
+    - title: EBB Driver Board
+      description: USB-based dual stepper motor controller board, originally designed for the EggBot.
+      url: https://shop.evilmadscientist.com/productsmenu/188
+  - title: Accessories and Adapters
+    description: Cables, serial adapters, and replacement parts.
+    links:
+    - title: WiFi232
+      description: Wifi to RS-232 serial via a DB25 plug. Control your serial plotter wirelessly.
+      url: http://biosrhythm.com/?page_id=1453
+    - title: Plotter Cable Pinout
+      description: Schematic for a plotter cable that will work for most HP and Roland plotters. Search eBay or Amazon for `DB9 to DB25 Serial Null Modem Cable` or similar to find them for sale.
+      url: http://sites.music.columbia.edu/cmc/chiplotle/plotter_cable.pdf
+    - title: PlotAdapter
+      description: "\"Serial-GPIB converter for HP Plotters\", uses an Arduino microcontroller to convert serial HPGL to the GPIB/HP-IB expected by some older HP plotters."
+      url: https://github.com/rhalkyard/plotadapter
+    - title: Replacement Pen Carousel Turret Carriage Holder for HP 7475A Plotter
+      description: 3d printed replacement part.
+      url: https://obsoletetech.us/products/replacement-pen-carousel-turret-carriage-holder-for-hp-7475a-plotter
+    - title: Replacement Geneva Drive Wheel Gear for HP 7475A Plotter Pen Carousel
+      description: 3d printed replacement for a commonly-busted part.
+      url: https://obsoletetech.us/products/replacement-geneva-drive-wheel-gear-for-hp-7475a-plotter-pen-carousel
+  - title: Pens
+    description: Pen adapters, mounts, and recommendations.
+    links:
+    - title: Sharpie Fine Point Plotter Adapter
+      description: 3d-printed adapter to fit a standard Sharpie in an HP-GL plotter.
+      url: https://www.printables.com/model/156721-sharpie-fine-point-plotter-adapter
+    - title: Parametric 3d-Printable Plotter Pen Adapter
+      description: Adjustable model to print adapters for various pens.
+      url: "https://openjscad.xyz/#https://gist.githubusercontent.com/beardicus/d668c0f6b96be53d16dc/raw/plotter-pen-adapter.jscad"
+    - title: Plotter Pen STL Models
+      description: Accurate STL models of both short and long standard plotter pens.
+      url: https://www.printables.com/model/156722-plotter-pen
+    - title: Pens for AxiDraw
+      description: List of pens suitable for general plotter abuse.
+      url: https://wiki.evilmadscientist.com/Pens_for_AxiDraw
+    - title: Pens for EggBot
+      description: "Egg- and glass-focused pen recommendations but still generally applicable information."
+      url: https://wiki.evilmadscientist.com/Pen_choices
+    - title: "JetPens - The Best White Ink Pens"
+      description: A comprehensive review of many white ink pens, with pictures of their coverage characteristics.
+      url: https://www.jetpens.com/blog/The-Best-White-Ink-Pens/pt/340
+- title: Software
+  subcategories:
+  - title: HPGL
+    description: HPGL is a text-based protocol used by most old pen plotters and many new vinyl cutters.
+    links:
+    - title: Chiplotle
+      description: Python library for generating HPGL and interfacing with serial plotters.
+      url: https://github.com/drepetto/chiplotle
+    - title: Chiplotle3
+      description: Chiplotle fork updated for Python 3.x compatibility.
+      url: https://github.com/cyprienh/chiplotle3
+    - title: HPGL Reference Guide
+      description: HTML-based HPGL Reference.
+      url: https://www.isoplotec.co.jp/HPGL/eHPGL.htm
+    - title: HP 7475A Interfacing and Programming Manual
+      description: Scanned PDF manual that contains a full HPGL reference.
+      url: https://archive.org/details/HP7475AInterfacingandProgrammingManual
+    - title: djipco/hpgl
+      description: A Node.js library to communicate with HPGL-compatible plotters and printers.
+      url: https://github.com/djipco/hpgl
+    - title: hp2xx
+      description: GNU tool to convert HPGL into other vector and raster formats. Can also be used as a previewing in X11.
+      url: https://www.gnu.org/software/hp2xx
+    - title: vec
+      description: Example C code for generating HPGL, with a turtle graphics interface.
+      url: https://github.com/anachrocomputer/vec
+    - title: d3-hpgl
+      description: An adapter for the HTML Canvas API so you can output HPGL using the popular [D3](https://d3js.org) library.
+      url: https://github.com/aubergene/d3-hpgl
+    - title: HPGL Viewer
+      description: An HPGL Viewer using JavaScript and HTML5 canvas.
+      url: https://github.com/drskullster/HPGLViewer
+    - title: HPGL Sender
+      description: A web interface for previewing HPGL and sending it to your plotter.
+      url: https://github.com/LgHS/hpgl-sender
+    - title: HPGLGraphics
+      description: A Processing library for writing HPGL files.
+      url: https://github.com/ciaron/HPGLGraphics
+    - title: processing2hpgl
+      description: A Processing library that allows for direct communication with HPGL pen plotters from within a Processing sketch.
+      url: https://github.com/awdriggs/processing2hpgl
+  - title: G-code
+    description: G-code is a text-based standard for controlling CNC machines. Though it was designed for industrial machines, its use in many hobbyist 3d printer firmwares has made it ubiquitous in small-scale DIY projects as well.
+    links:
+    - title: grbl
+      description: A high-performance G-code interpreting firmware for the Atmega 328 microcontroller and Arduino.
+      url: https://github.com/grbl/grbl
+    - title: cncjs
+      description: A web-based interface controlling CNC machines running grbl, TinyG, or other G-code-based firmware.
+      url: https://github.com/cncjs/cncjs
+    - title: node-gcode
+      description: Node.js G-code interpreter and simulator.
+      url: https://github.com/ryansturmer/node-gcode
+    - title: svg2gcode
+      description: Node.js command line utility for converting SVG to G-code.
+      url: https://github.com/em/svg2gcode
+    - title: svg2gcode
+      description: Python utility for fast SVG to G-code conversion.
+      url: https://github.com/vishpat/svg2gcode
+    - title: jscut
+      description: A web-based utility for converting SVG to G-code.
+      url: http://jscut.org/
+    - title: Universal-G-Code-Sender
+      description: Java-based grbl-compatible cross-platform G-code sender.
+      url: https://github.com/winder/Universal-G-Code-Sender
+    - title: ChiliPeppr Hardware Fiddle
+      description: Modular web-based workspaces to visualize G-code and control hardware.
+      url: http://chilipeppr.com
+    - title: gcode-generative-for-processing
+      description: Processing library, aiming to create gcode from simple shapes. (Designed for usage with the Creality CR10)
+      url: https://github.com/o0morgan0o/gcode-generative-for-processing
+    - title: gcodeplot
+      description: Python utility to convert SVG and HPGL to G-code for a 3-axis CNC machine.
+      url: https://github.com/arpruss/gcodeplot
+    - title: fabnodes
+      description: Blender add-on to export geometry node toolpaths as G-code.
+      url: https://extensions.blender.org/add-ons/fabnodes/
+  - title: Plotter Control
+    description: Software for controlling plotter hardware.
+    links:
+    - title: axidraw
+      description: Official AxiDraw extensions for Inkscape.
+      url: https://github.com/evil-mad/axidraw
+    - title: axi
+      description: Unofficial Python library for the AxiDraw v3.
+      url: https://github.com/fogleman/axi
+    - title: bCNC
+      description: Cross-platform G-code sender and CNC control software for grbl.
+      url: https://github.com/vlachoudis/bCNC
+    - title: xy
+      description: Utilities for the Makeblock XY Plotter Robot Kit.
+      url: https://github.com/fogleman/xy
+    - title: LaserGRBL
+      description: Laser-optimized Windows GUI for grbl controllers. Could be repurposed for DIY pen plotters that use a solenoid for pen up/down movements.
+      url: https://github.com/arkypita/LaserGRBL
+    - title: Line-us Inkscape Plugin
+      description: Sends drawings to the Line-us plotter directly from Inkscape.
+      url: https://github.com/Line-us/Inkscape-Plugin
+    - title: Line-us API Examples
+      description: Example code for the Line-us plotter's G-code-based API.
+      url: https://github.com/Line-us/Line-us-Programming
+    - title: "@beardicus/line-us"
+      description: JavaScript library for controlling the Line-us machine from Node or the browser.
+      url: https://github.com/beardicus/line-us
+    - title: PenPlotter
+      description: Polargraph controller that uses repetier firmware.
+      url: https://github.com/RickMcConney/PenPlotter
+    - title: Makelangelo-firmware
+      description: Firmware for the Makelangelo polargraph robot.
+      url: https://github.com/MarginallyClever/Makelangelo-firmware
+    - title: RoboPaint
+      description: Software for the WaterColorBot.
+      url: https://github.com/evil-mad/robopaint
+    - title: AxiTurtle
+      description: Turtle graphics for AxiDraw in Processing.
+      url: https://github.com/ralphcrutzen/AxiTurtle
+    - title: GRBL-Plotter
+      description: Plotter-optimized Windows GUI for grbl controller with SVG and DXF import, and flexible pen up/down control.
+      url: https://github.com/svenhb/GRBL-Plotter
+    - title: saxi
+      description: Driver and library for the AxiDraw. Uses constant-acceleration motion planning and automatically resizes to paper.
+      url: https://github.com/nornagon/saxi
+    - title: MP2300-Tools
+      description: Software for converting HPGL to Graphtec's GPGL format, as well as CAD files for a Graphtec plotter pen adapter.
+      url: https://github.com/Jan--Henrik/MP2300-Tools
+    - title: Inkcut
+      description: Application for controlling 2D plotters, cutters, engravers, and CNC machines.
+      url: https://github.com/inkcut/inkcut
+    - title: plottie
+      description: Command-line tool for controlling Silhouette plotters and cutters with SVG input.
+      url: https://github.com/mossblaser/plottie
+    - title: py_silhouette
+      description: Python library for controlling Silhouette plotters and cutters.
+      url: https://github.com/mossblaser/py_silhouette
+    - title: pypenwriter
+      description: Python script to convert and send SVG drawings to the Panasonic PenWriter family of typewriter plotters.
+      url: https://github.com/Lana-chan/pypenwriter
+  - title: Vector Creation
+    description: Tools to create vector artwork from scratch or by conversion from other formats.
+    links:
+    - title: Inkscape
+      description: Popular cross-platform open source vector graphics editor.
+      url: https://inkscape.org
+    - title: p5.js
+      description: "\"JavaScript library that makes coding accessible for artists, designers, educators, and beginners\"."
+      url: https://p5js.org
+    - title: Paper.js
+      description: "\"The Swiss Army Knife of Vector Graphics Scripting\"."
+      url: http://paperjs.org
+    - title: ln
+      description: Vector-based 3D renderer written in Go.
+      url: https://github.com/fogleman/ln
+    - title: autotrace
+      description: Converts bitmap images to vector graphics.
+      url: https://github.com/autotrace/autotrace
+    - title: stipplegen
+      description: Creates interesting stippled drawings from bitmap images. ([blog post](https://www.evilmadscientist.com/2012/stipplegen2))
+      url: https://github.com/evil-mad/stipplegen
+    - title: SquiggleDraw
+      description: "\"SquiggleDraw will create a SVG file from an image, using the brightness to change the amplitude of sine waves\"."
+      url: https://github.com/gwygonik/SquiggleDraw/commits/master
+    - title: svgurt
+      description: Web-based PNG to SVG creative noodler.
+      url: https://svgurt.com
+    - title: maptrace
+      description: Produce watertight polygonal vector maps by tracing raster images.
+      url: https://github.com/mzucker/maptrace
+    - title: Drawbot_image_to_gcode_v2
+      description: Creates G-code for use on drawbots.
+      url: https://github.com/Scott-Cooper/Drawbot_image_to_gcode_v2
+    - title: blackstripes
+      description: Turns a PNG image into a SVG line drawing.
+      url: https://github.com/fullscreennl/blackstripes-python-extensions
+    - title: penplot
+      description: A development environment for plotter art in JavaScript.
+      url: https://github.com/mattdesl/penplot
+    - title: penkit
+      description: A Python library for creating line-based SVG graphics.
+      url: https://github.com/paulgb/penkit
+    - title: generativeExamples
+      description: Example Processing code that generates plottable PDFs.
+      url: https://github.com/digitalcoleman/generativeExamples
+    - title: Let's make map
+      description: Web-based tool to export an SVG map from Mapzen tiles.
+      url: https://svg-exporter.netlify.app
+    - title: LineDream
+      description: A generative art library for Python that can export SVGs.
+      url: https://linedream.marcrleonard.com/
+    - title: SuperformulaSVG for web
+      description: A generative line art web app.
+      url: https://jasonwebb.github.io/SuperformulaSVG-for-web
+    - title: scribbleplot
+      description: Scribbly image transformations in Processing.
+      url: https://github.com/bleeptrack/scribbleplot
+    - title: Maker.js
+      description: Library for creating 2D vector drawings for CNC and laser cutter machines.
+      url: https://maker.js.org
+    - title: Turtletoy
+      description: Browser-based JavaScript turtle graphics API with SVG export.
+      url: https://turtletoy.net
+    - title: cozyvec
+      description: Web/Standalone terminal environment for plotter art and tweet plots.
+      url: https://github.com/brubsby/cozyvec
+    - title: makio135/plotter
+      description: An [Observable](https://observablehq.com/) notebook collection full of plotter-oriented work.
+      url: https://observablehq.com/collection/@makio135/plotter
+    - title: PlotterFun
+      description: Browser-based Image to SVG converter similar to SquiggleDraw.
+      url: https://mitxela.com/plotterfun/
+    - title: SVG.js
+      description: Dependency-free lightweight library for creating, manipulating, and animating SVG.
+      url: https://svgjs.dev/
+    - title: Components AI
+      description: Experimental computational design platform for exploring generative space.
+      url: https://components.ai/
+    - title: DrawingBotV3
+      description: Cross-platform software for converting images to line drawings.
+      url: https://github.com/SonarSonic/DrawingBotV3
+    - title: linedraw
+      description: Python tool to convert images to sketchy vector line drawings.
+      url: https://github.com/LingDong-/linedraw
+    - title: plotter.vision
+      description: Interactive website for hidden line removal of STL files to generate plottable SVG. Also supports Red/Blue 3D glasses.
+      url: https://plotter.vision/
+    - title: plotting-maps
+      description: A simple web tool to create OpenStreetMap SVG maps for plotting.
+      url: https://github.com/piebro/plotting-maps
+    - title: ThreadPlotter
+      description: "\"A toolkit for the design and fabrication of delicate punch needle embroidery using X-Y plotters\"."
+      url: https://github.com/LiciaHe/threadPlotter
+    - title: PINTR
+      description: Plottable random line drawings from your images.
+      url: https://javier.xyz/pintr
+    - title: REVDANCATT Plotter Tools
+      description: A bunch of web-based pen plotter tools with SVG output.
+      url: https://revdancatt.com/penplotter/
+    - title: Flow Lines
+      description: A tool for generating flow line representations using SVG paths / polylines.
+      url: https://msurguy.github.io/flow-lines/
+    - title: UJI
+      description: A web-based generative art thing with SVG export.
+      url: https://doersino.github.io/uji/
+    - title: Rad Lines
+      description: A web-based radial lines vector generation tool with SVG export.
+      url: https://msurguy.github.io/rad-lines/
+    - title: Peak Map
+      description: A web-based tool to generate ridge line charts from map data.
+      url: https://anvaka.github.io/peak-map/
+  - title: Vector Utilities
+    description: Tools to manipulate and optimize vector-based file formats.
+    links:
+    - title: svgsort
+      description: Path planning for plotting SVG files, reduces time spent moving with the pen up.
+      url: https://github.com/inconvergent/svgsort
+    - title: svgoutline
+      description: Python library to extract strokes and outlines from SVGs as line segments.
+      url: https://github.com/mossblaser/svgoutline
+    - title: svgo
+      description: Node.js-based tool for optimizing SVG files.
+      url: https://github.com/svg/svgo
+    - title: Polargraph Optimizer
+      description: Optimize drawing plan for a polargraph.
+      url: https://github.com/ezheidtmann/polargraph-optimizer
+    - title: penkit-optimize
+      description: An SVG optimizer that uses a vehicle routing solver to minimize plot time.
+      url: https://github.com/paulgb/penkit/tree/master/optimizer
+    - title: svg-crowbar
+      description: Chrome-only bookmarklet for extracting SVG from an HTML document.
+      url: https://github.com/NYTimes/svg-crowbar
+    - title: vpype
+      description: Plotter-focused Python-based CLI utility for generating and manipulating SVGs, including scaling and optimizing paths.
+      url: https://github.com/abey79/vpype
+    - title: SVG Cropper
+      description: A browser-based tool to crop SVGs using different primitives, custom shapes, or other SVGs.
+      url: https://msurguy.github.io/svg-cropper-tool/
+  - title: Fonts
+    description: Single-line vector fonts or "engraving fonts".
+    links:
+    - title: Summary of single line fonts
+      description: Good information and links to other resources and fonts.
+      url: http://imajeenyus.com/computer/20150110_single_line_fonts/index.shtml
+    - title: Hershey Vector Font
+      description: "`.fnt` format of vector fonts from the 60s. Includes a good overview of the original data format of the fonts."
+      url: http://paulbourke.net/dataformats/hershey
+    - title: hershey-fonts
+      description: C library and original font data for the Hershey fonts.
+      url: https://github.com/kamalmostafa/hershey-fonts
+    - title: svg-fonts
+      description: Single-line fonts in an SVG format, mainly for use with the [Hershey Text](https://gitlab.com/oskay/hershey-text) Inkscape plugin.
+      url: https://gitlab.com/oskay/svg-fonts
+    - title: CNC Text Tool
+      description: Browser-based Hershey Text tool with export to SVG.
+      url: https://msurguy.github.io/cnc-text-tool/
+    - title: hf2gcode
+      description: Generates G-code from text with a Hershey font.
+      url: https://github.com/Andy1978/hf2gcode
+    - title: "FifteenTwenty: Commodore 1520 plotter font"
+      description: "[Blog post](https://scruss.com/blog/2016/04/23/fifteentwenty-commodore-1520-plotter-font/) about the creation of this font from the original ROM."
+      url: https://github.com/scruss/FifteenTwenty
+    - title: "Pulling Teeth From a Corpse: Extracting the Vector Font From the Apple 410 Color Plotter"
+      description: ""
+      url: https://www.nycresistor.com/2017/12/29/pulling-teeth-from-a-corpse-extracting-the-vector-font-from-the-apple-410-color-plotter/
+- title: Inspiration, Instruction, and Research
+  description: Blog posts, articles, tutorials, galleries, videos, et cetera.
+  links:
+  - title: On Generative Algorithms
+    description: Nice 13-part walkthrough of interesting algorithms.
+    url: https://inconvergent.net/generative
+  - title: Roland DG DXY-990
+    description: Quickstart guide for a Roland flatbed plotter.
+    url: https://hackaday.io/project/12276-roland-dg-dxy-990
+  - title: The Cohen-Sutherland Line Clipping Algorithm
+    description: Detailed explanation and examples of an interesting algorithm.
+    url: https://sighack.com/post/cohen-sutherland-line-clipping-algorithm
+  - title: Vera Molnár
+    description: OG plotter artist.
+    url: https://www.surfacemag.com/articles/vera-molnar-in-thinking-machines-at-moma
+  - title: Hektor
+    description: The original cable-based drawbot from 2002.
+    url: http://juerglehni.com/works/hektor
+  - title: Surface Projection
+    description: Deep dive into surface projection and hidden line removal using Python and penplot.
+    url: https://nb.paulbutler.org/surface-projection/
+  - title: Fractal Generation with L-Systems
+    description: Techniques for creating line-based fractal graphics.
+    url: https://nb.paulbutler.org/l-systems/
+  - title: Introduction to TSP art
+    description: Resources for traveling salesman problem (single path) art.
+    url: https://wiki.evilmadscientist.com/TSP_art
+  - title: Hidden wireframe removal
+    description: Discussion and links to code for wireframe removal of STL files.
+    url: https://trmm.net/Hidden_Wireframe
+  - title: The Best XY Plotters in 2020
+    description: Good overview of the AxiDraw and its clones, plus some DIY options.
+    url: https://all3dp.com/2/pen-plotters-best-xy-plotters/
+  - title: Orbis Tertius
+    description: An immersive digital installation with plotter output of Martian topography.
+    url: https://www.glkitty.com/pages/orbistertius.html
+  - title: "Tech Tangents: Plotting For The First Time - HP 7470A"
+    description: Nice video showing an HP 7470A operated from an HP 85 computer.
+    url: https://www.youtube.com/watch?v=tk4c4WMZJZ8
+  - title: "CuriousMarc: HP 7475A Plotter and HPGL Demo"
+    description: Video of an HP 7475A plotting some demos.
+    url: https://www.youtube.com/watch?v=Tr7Mbw9gLpk
+  - title: "CuriousMarc: Refilling or Replacing Vintage HP Plotter Pens"
+    description: Video showing how to open, clean, and refill vintage HP plotter pens.
+    url: https://www.youtube.com/watch?v=h-oj4HrTH14
+  - title: Commodore 1520 Plotter Demonstration
+    description: Video of the Commodore 1520 plotter in action, including a cover-off shot of the mechanism.
+    url: https://www.youtube.com/watch?v=QwPTluBvKLU
+  - title: "Tech Tangents: Gold Standard Plotter - HP 7475A"
+    description: Video with some HPGL and plotter history, plus operating an HP 7475A from an IBM 5160 microcomputer.
+    url: https://www.youtube.com/watch?v=8785ktWD7vQ
+  - title: "curiousmarc.com: HP 7475A Plotter"
+    description: A great collection of info, ephemera, plot files, three YouTube videos, and a 3d-printable replacement part for the HP 7475A.
+    url: https://www.curiousmarc.com/computing/hp-7475a-plotter
+  - title: From Lettering Guides to CNC Plotters
+    description: "\"A Brief History of Technical Lettering Tools\"."
+    url: https://www.typotheque.com/articles/from-lettering-guides-to-cnc-plotters
+  - title: Building an interactive plotter art installation
+    description: Nice writeup (with videos) of an interactive plotter art exhibit at SIGGRAPH 2023.
+    url: https://lostpixels.io/writings/building-interactive-plotter-art
+  - title: Taxan KPL 710 Demo Plot
+    description: A handheld recording of the Taxan KPL 710 running its demo plot.
+    url: https://www.youtube.com/watch?v=Xms3sZONQjo
+  - title: Sweet-P Six Shooter SP-600 Plotter Demonstration
+    description: A recording of the Sweet-P SP-600 running its demo plot.
+    url: https://www.youtube.com/watch?v=xE9LVOMbKxk
+  - title: Bottle Plotter
+    description: Blog post about building a cylindrical pen plotter for drawing on wine bottles.
+    url: https://vgnotepad.blogspot.com/2024/04/bottle-plotter.html
+  - title: Buildlog.net Atari 1020 Plotter Retrofit
+    description: Blog post and video about converting an Atari 1020 plotter to use a ESP32-based GRBL controller.
+    url: https://www.buildlog.net/blog/2019/10/inktober-project-2019-post-5/
+  - title: Texas Instruments HX-1000 Plotter Photos
+    description: Photo gallery of the plotter's exterior, interior, and packaging.
+    url: http://www.hexbus.com/TI-99_4A_Home_Computer_Page/Hexbus_HX-1000_Printer_Plotter.html
+  - title: Making cheap HP plotter pens
+    description: Blog post mainly about using vinyl cutter parts as pen holders.
+    url: https://scruss.com/blog/2014/04/06/making-cheap-hp-plotter-pens-yet-another-hp-gl-viewer/
+  - title: Marcel Schwittlick and The Long Run
+    description: Interview with Marcel, and lots of photos and videos of his work and workspace.
+    url: https://www.artxcode.io/journal/marcel-schwittlick-the-long-run
+  - title: Lars Wander and Mixing Paint With Code
+    description: Interview with Lars Wander, plus art and videos.
+    url: https://www.artxcode.io/journal/lars-wander-interview
+  - title: Flatulence, Crystals, and Happy Little Accidents by Nick Fitzgerald (RustConf 2019)
+    description: A RustConf talk with very little Rust, more about the creative process of generative art and pen plotters.
+    url: https://www.youtube.com/watch?v=Ho3xr4b60Zg
+  - title: "Recreating Retro Plotter Art, by Sher Minn (Plotter People #1)"
+    description: Conference talk with lots of great computer and plotter history.
+    url: https://www.youtube.com/watch?v=OR_TzMFhv50
+  - title: 20+ Questions About My Plotter Painting Practice
+    description: Q&A blog post with lots of details about more painterly plotting.
+    url: https://www.eyesofpanda.com/project/plotter_painting_q_a/
+  - title: "How to Watercolor Paint with a Robotic Drawing Machine: An Interview with Licia He"
+    description: ""
+    url: https://www.dirtalleydesign.com/blogs/news/how-to-watercolor-painting-with-a-robotic-drawing-machine-an-interview-with-licia-he
+  - title: 300 Days with Plotters
+    description: Blog post by Licia He about a successful 100 day plotting challenge.
+    url: https://liciahe.medium.com/300-days-with-plotters-14159ab64034
+  - title: Roland DXY 1300 Plotter Self Test
+    description: ""
+    url: https://www.youtube.com/watch?v=BMVq8vuH4sw
+  - title: Vintage Aritma 0507 Plotter drawing Sierpinski triangles in one stroke
+    description: Aritma Minigraf 0507 video.
+    url: https://www.youtube.com/watch?v=kfL3K8mQp5I
+  - title: Plotter (Artima Minigraf 0507)
+    description: ""
+    url: https://www.youtube.com/watch?v=Xso0gfLp8IE&t=34s
+  - title: https://jiristepanovsky.cz/project.php?p=13plotter
+    description: Blog post on the Aritma Minigraf 0507 plotter from Czechoslovakia.
+    url: https://jiristepanovsky.cz/project.php?p=13plotter
+  - title: Another drawing on Aritma Minigraf 0507
+    description: ""
+    url: https://www.youtube.com/watch?v=EwFyIusdH7g
+  - title: Aritma Minigraf 0507 Plotting Space Shuttle
+    description: ""
+    url: https://www.youtube.com/watch?v=YY0ivdyhLpo
+  - title: Drawing an Etch-Mask Directly onto a PCB using a Vintage Plotter
+    description: The video description has some interesting details about this plotter.
+    url: https://www.youtube.com/watch?v=nkxiFXCnbj8&t=131s
+  - title: OrCAD 386 and a plotter Colorgraf Aritma 512
+    description: Article about using a Colorgraf 512 plotter with OrCAD 386 for making printed circuit boards.
+    url: http://simandl.cz/stranky/elektro/spoje/pcb.htm
+  - title: Early Computer Art in the 50s and 60s
+    description: Good art history lesson with lots of plotter-relevant artists.
+    url: https://www.amygoodchild.com/blog/computer-art-50s-and-60s
+  - title: Coding My Handwriting
+    description: Great exploration of creating handwriting with p5.js and some custom tools.
+    url: https://www.amygoodchild.com/blog/cursive-handwriting-in-javascript
+- title: Manuals, Ephemera, Papers, and Patents
+  description: Scanned plotter manuals, marketing ephemera, academic papers, and patents. Thank you to the [Internet Archive](https://archive.org) for hosting most of these.
+  subcategories:
+  - title: Manuals
+    description: Sorted alphabetically by company name and product name.
+    links:
+    - title: Apple Color Plotter User's Manual
+      description: ""
+      url: https://archive.org/details/AppleColorPlotter
+    - title: Aritma Colorgraf 512
+      description: Website with scanned schematics and manual.
+      url: http://simandl.cz/stranky/elektro/colorgraf/colorgraf_a.htm
+    - title: Atari 1020 Color Printer Owner's Guide (1982)
+      description: A higher-quality scan is also available as [a PDF on buildlog.net](https://www.buildlog.net/blog/wp-content/uploads/2019/09/atari-1020-color-printer-owners-guide.pdf)
+      url: https://archive.org/details/atari-1020-color-printer
+    - title: Atari 1020 Color Printer Field Service Manual (1983)
+      description: ""
+      url: https://archive.org/details/atari1020colorprinterfieldservicemanualrev.011983atari
+    - title: CalComp Artisan Plus 1023/1025/1026 User's Guide (1990)
+      description: ""
+      url: https://archive.org/details/calcomp-artisan-plus-1023-1025-1026-users-guide
+    - title: Programming CalComp Pen Plotters (1968)
+      description: ""
+      url: https://archive.org/details/bitsavers_calcompProlottersJun68_2464236
+    - title: Commodore 1520 Printer Plotter Manual (1983)
+      description: ""
+      url: https://archive.org/details/1520PrinterPlotterUsersManualStyleA
+    - title: Commodore 1520 Printer Plotter Manual
+      description: ""
+      url: https://archive.org/details/1520PrinterPlotterusersManualStyleB
+    - title: Control Data 165/165-2 Plotter Manual
+      description: ""
+      url: https://archive.org/details/bitsavers_cdc160139c_4086972
+    - title: Esterline Angus Spartan X-Y Recorder Instruction Manual
+      description: Rev 1178.
+      url: https://archive.org/details/manualsplus_03665
+    - title: Esterline Angus Spartan X-Y Recorder Instruction Manual (1980)
+      description: Revs 1080, 1178, 0480.
+      url: https://archive.org/details/manualsplus_03659
+    - title: Esterline Angus Model XY530 Recorder Instruction Manual
+      description: ""
+      url: https://archive.org/details/manualsplus_03657
+    - title: Esterline Angus Model XY575 Recorder Instruction Manual (1976)
+      description: ""
+      url: https://archive.org/details/manualsplus_03641
+    - title: Fluke 1771A Intelligent Digital Plotter User's Manual (1983)
+      description: ""
+      url: https://archive.org/details/manualsplus_03096
+    - title: Gerber GS750 Plus User Manual (1995) (manualslib)
+      description: ""
+      url: https://www.manualslib.com/manual/465193/Gerber-Gs750-Plus.html
+    - title: Gerber Signmaker IVB User's Manual (1983) (manualslib)
+      description: ""
+      url: https://www.manualslib.com/manual/464167/Gerber-Signmaker-Ivb.html
+    - title: Graphtec Pen Plotter MP303 Series Service Manual (2004)
+      description: ""
+      url: https://archive.org/details/manualzilla-id-5807113
+    - title: Houston Instrument DMP-160 Plotter Operation Manual
+      description: ""
+      url: https://archive.org/details/houston-instrument-dmp-160-series-plotters-operation-manual
+    - title: Houston Instrument DM/PL Command Language (1984)
+      description: ""
+      url: https://archive.org/details/hi-dmpl-command-language
+    - title: Houston Instrument DMP-40V Operation Manual (1988)
+      description: ""
+      url: https://archive.org/details/dmp-40v
+    - title: Houston Instrument HIPLOT DMP-51/52 Operation Manual (1985)
+      description: ""
+      url: https://archive.org/details/hi-dmp-51-52-operation-manual
+    - title: Houston Instrument Interface Notes for DM/PL Intelligent Plotters (1983)
+      description: ""
+      url: https://archive.org/details/hi-interface-notes-dm-pl-plotters
+    - title: Houston Instrument Stand Assembly Procedure DMP-50 Series Plotter
+      description: ""
+      url: https://archive.org/details/hi-stand-assembly-procedure-dmp-50-series-plotter
+    - title: Houston Instrument DMP-60 Series Plotters Operation Manual (1990)
+      description: ""
+      url: https://archive.org/details/houston-instruments-dmp-60-manual
+    - title: HP 7470A Interconnection Guide
+      description: ""
+      url: https://archive.org/details/manualzilla-id-7029812
+    - title: HP 7470A Operator's Manual (manualslib)
+      description: ""
+      url: https://www.manualslib.com/manual/1089592/Hp-7470a.html
+    - title: HP 7475A Graphics Plotter Operation and Interconnection Manual
+      description: ""
+      url: https://archive.org/details/HP7475AOperationManual
+    - title: HP-75 Plotter ROM External Reference Specification (1982) (PDF)
+      description: ""
+      url: https://literature.hpcalc.org/community/hp75-plotter-ers.pdf
+    - title: HP 7570A DraftPro Plotter Hardware Support Manual
+      description: ""
+      url: https://archive.org/details/7570adraftproplotterhardwaresupportmanual0757090000201pagesdec86
+    - title: HP 7580B Drafting Plotter Service Manual (1986)
+      description: ""
+      url: https://archive.org/details/hp-7580-b-plotter-service-manual
+    - title: HP 7585B Drafting Plotter Service Manual (1983)
+      description: ""
+      url: https://archive.org/details/bitsavers_hpplotter0_18190273
+    - title: HP DraftPro Plotter User's Guide (1986)
+      description: ""
+      url: https://archive.org/details/draftproplotterusersguide0757090017163pagesmay86
+    - title: HP DraftPro Plotter Programmers Reference (1986)
+      description: ""
+      url: https://archive.org/details/draftproprogrammersreference0757090001387pagessep86
+    - title: Mutoh ET202 Scriber (German)
+      description: ""
+      url: https://archive.org/details/mutoh-et202-leichtgemacht
+    - title: Olivetti PL10 Microplotter User Guide (1983)
+      description: ""
+      url: https://archive.org/details/olivettipl10microplotter
+    - title: Olivetti P6060 Programming Manual (1979) (Italian)
+      description: ""
+      url: https://archive.org/details/olivettip6060prestazionigrafiche
+    - title: Philips X-Y Flat Bed Recorder PM 8120 (1971)
+      description: ""
+      url: https://archive.org/details/manualsplus_03520
+    - title: Radio Shack TRS-80 Plotter Printer Manual
+      description: ""
+      url: https://archive.org/details/Plotter_Printer_19xx_Radio_Shack
+    - title: Radio Shack TRS-80 Color Graphic Printer Operation Manual
+      description: ""
+      url: https://archive.org/details/cgp-115_operation_manual
+    - title: Radio Shack TRS-80 Color Graphic Printer Service Manual
+      description: ""
+      url: https://archive.org/details/cgp-115-service-manual
+    - title: Roland DXY-880 Operation Manual (1984)
+      description: ""
+      url: https://archive.org/details/RolandDXY880PlotterOperationManual
+    - title: Roland DXY-980 Operation Manual (1985)
+      description: ""
+      url: https://archive.org/details/rolanddxy980operationmanual
+    - title: Roland DXY-990 Operation Manual (1986)
+      description: ""
+      url: https://archive.org/details/roland-dxy-990
+    - title: Roland DXY-1300 -1200 -1100 Command Reference Manual
+      description: ""
+      url: https://archive.org/details/rolanddxy130012001100commandreferencemanualaf
+    - title: Roland DXY-1350A -1150A User's Manual (1997) (manualslib)
+      description: ""
+      url: https://www.manualslib.com/manual/884553/Roland-Dxy_1350.html
+    - title: Roland DPX-2000 User's Manual
+      description: ""
+      url: https://archive.org/details/roland-dpx-2000-manual
+    - title: Roland DPX-3300 Operation Manual (GitHub)
+      description: ""
+      url: https://github.com/sismoke/Roland-DPX-3300/blob/master/manual/DPX-3300.pdf
+    - title: Roland DPX-3300 Service Notes (1987)
+      description: ""
+      url: https://archive.org/details/dpx-3300-service-manual
+    - title: Roland DPX-3300 Schematics (1987)
+      description: ""
+      url: https://archive.org/details/dpx-3300-schematics
+    - title: Roland DPX-3700A DPX-2700A User's Manual (Roland Direct Download)
+      description: ""
+      url: https://downloadcenter.rolanddg.com/contents/manuals/DPX-3700A+2700A_USE_E_R8.pdf
+    - title: Roland XY Plotter DXY-1350A DXY-1150A User's Manual (1997)
+      description: ""
+      url: https://archive.org/details/manualzilla-id-5691908
+    - title: Rotring Tubular Plotter Points Practical Tips and Information
+      description: ""
+      url: https://archive.org/details/rotingtubularplotterpointprakticaltipsandinformation
+    - title: Rotring NC-scriber CS 50 Operating Instructions (1989)
+      description: ""
+      url: https://archive.org/details/rotring_NC-scriber_CS_50_Operating_Instructions
+    - title: SEGA SP-400 Operation Manual
+      description: This doesn't present as a flippable book on the archive, but the original page scans are still available for download.
+      url: https://archive.org/details/sega-sp-400
+    - title: Sekonic SPL-450+/SPL-455 User Manual (1990) (German)
+      description: ""
+      url: https://archive.org/details/sekonicspl450spl455
+    - title: Siemens C1613 Plotter Manual (German)
+      description: ""
+      url: https://archive.org/details/SiemensC1613Manual
+    - title: Silver Reed Colour PenGraph EB-50 Operating Manual (1984)
+      description: ""
+      url: https://archive.org/details/silver-reed-colour-pengraph-eb-50-operating-manual
+    - title: Taxan X-Y Plotter KPL 710 Instruction Manual
+      description: ""
+      url: https://pzwiki.wdka.nl/mediadesign/File:Taxan_kpl710_x-y_plotter.pdf
+    - title: Tectronix 4662 Interactive Digital Plotter User Manual (1976)
+      description: ""
+      url: https://archive.org/details/bitsavers_tektronix42InteractiveDigitalPlotterUserManualNov1_40423494
+    - title: Tectronix HC100 Instruction Manual (1987)
+      description: ""
+      url: https://archive.org/details/manualsonline-id-212d14c3-7d2f-4e64-906f-1a22e86d1f35/
+    - title: Panasonic RK-P400C 4-Color Graphic Penwriter Manual
+      description: ""
+      url: https://archive.org/details/panasonic-rk-p-400-c-manual
+    - title: "Panasonic Penwriter Manual Excerpt: RS232 Protocol Section"
+      description: ""
+      url: https://archive.org/details/panasonicpenwriterprotocol
+    - title: (Unknown Brand) LP 2002 Photo Plotter Attachment Operating Manual (German)
+      description: Also see [Martin Bircher's thread](https://mastodon.social/@artandtech/109382879937442706) with pictures of this device.
+      url: https://archive.org/details/lp-2002-betriebsanleitung/
+  - title: Ephemera
+    description: Vintage advertising, marketing materials, and promotional videos.
+    links:
+    - title: Time Share Peripherals TSP-212 Brochure
+      description: ""
+      url: https://archive.org/details/TNM_Time_Share_Peripherals_-_TSP-212_plotting_sys_20170630_0194
+    - title: Hewlett-Packard Journal Volume 29 Number 1
+      description: Multiple articles about the development of the HP Model 9872A and 7221A pen plotters.
+      url: https://archive.org/details/Hewlett-Packard_Journal_Vol._29_No._1_1977-09_Hewlett-Packard
+    - title: Hewlett-Packard Journal Volume 32 Number 10
+      description: Multiple articles about the development of the HP Model 7580A plotter.
+      url: https://archive.org/details/Hewlett-Packard_Journal_Vol._32_No._10_1981-10_Hewlett-Packard
+    - title: Hewlett-Packard Journal Volume 32 Number 11
+      description: Multiple articles about the development of the HP Model 7580A plotter.
+      url: https://archive.org/details/Hewlett-Packard_Journal_Vol._32_No._11_1981-11_Hewlett-Packard
+    - title: Hewlett-Packard Journal Volume 33 Number 12 (1982)
+      description: Multiple articles about the HP Model 7470A plotter.
+      url: https://archive.org/details/Hewlett-Packard_Journal_Vol._33_No._12_1982-12_Hewlett-Packard
+    - title: CalComp Precision Graphics System 900/728 Brochure (1970)
+      description: ""
+      url: https://archive.org/details/TNM_CalComp_-_Precision_graphics_system_900-728_20170630_0196
+    - title: Digital Plotting Newsletter (1967)
+      description: ""
+      url: https://archive.org/details/TNM_Digital_Plotting_Newsletter_march-april_1967__20171014_0114
+    - title: Versatec Printers and Plotters Brochure (1977)
+      description: ""
+      url: https://archive.org/details/TNM_Versatec_printers_and_plotters_-_Versatec_a_X_20180227_0009
+    - title: Versatec Printer/Plotters, Plotters and Output Systems (1981)
+      description: ""
+      url: https://archive.org/details/TNM_Printer-plotters_plotters_and_output_systems__20171113_0057
+    - title: Roland Users Group Volume 2 Number 4 (1984)
+      description: _Computers and Plotters Take the Place of Drafting Tables and Pencils_ article on page 36 (PDF page 40).
+      url: https://archive.org/details/RolandUsersGroupVolume2Number41984/page/n39/mode/2up
+    - title: Omega-t Systems FasPlot Plotter Brochure
+      description: ""
+      url: https://archive.org/details/TNM_Omega-t_Systems_-_FasPlot_Plotter_20170630_0254
+    - title: Commodore Computer Plotter CBM 8075 Brochure (German)
+      description: ""
+      url: https://archive.org/details/Plotter_CBM8075_198x_Commodore_DE
+    - title: Strobe Model 100 Graphics Plotter Brochure (1980)
+      description: ""
+      url: https://archive.org/details/TNM_Strope_Model_100_graphics_plotter_-_Strobe_In_20180506_0009
+    - title: Roland DG Plotter Ad in Byte Magazine Vol 12 No 4 (1987)
+      description: ([via @OldTechAdverts](https://twitter.com/OldTechAdverts/status/1454558415355850755))
+      url: https://archive.org/details/byte-magazine-1987-04/page/n159/mode/2up
+    - title: Auerbach On Digital Plotters And Image Digitizers (1972)
+      description: A book about plotters and digitizers.
+      url: https://archive.org/details/auerbachondigitalplottersandimagedigitizers
+    - title: CalComp Graphics Products Brochure (1981)
+      description: ""
+      url: https://archive.org/details/TNM_CalComp_graphics_products_plotters_and_printe_20171101_0032
+    - title: CalComp Plotters in 1968
+      description: Promotional video showing a flatbed CalComp plotter and its output.
+      url: https://www.youtube.com/watch?v=AAc4VLR6-Dg
+    - title: Houston Instrument DMP-41 and DMP-42 Plotters Brochure
+      description: ""
+      url: https://archive.org/details/hi-dmp-41-42-brochure
+    - title: Houston Instrument DMP-51/52 Series Brochure
+      description: ""
+      url: https://archive.org/details/hi-dmp-51-52-brochure
+    - title: Houston Instrument Omnigraphic Plotter Brochure
+      description: ""
+      url: https://archive.org/details/TNM_Omnigraphic_Plotter_20171016_0228
+    - title: Sweet-P Plotter Brochure and Price List
+      description: Four-page color marketing brochure with attached suggested retail price list.
+      url: https://archive.org/details/bitsavers_enterCompuersonalPlotterprricelistBrochure_4929854
+    - title: IEEE Electronic Systems News Autumn (1985)
+      description: Review of the three-color Penman robotic plotter.
+      url: https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=5345111
+    - title: Apple II Business Graphics Film (1982)
+      description: There's a Strobe Model 100 Graphics Plotter drawing bar charts at 4:57.
+      url: https://archive.org/details/apple-ii-business-graphics
+    - title: Elektor Magazine Selbstbauplotter MONDRIAN II (1990) (German)
+      description: Also see [a model of this plotter on GrabCAD](https://grabcad.com/library/plotter-mondrian-1).
+      url: https://archive.org/details/elektor_202310
+    - title: IBM 7374 and 7375 Color Plotter Brochure (PDF)
+      description: ""
+      url: https://www.1000bit.it/ad/bro/ibm/IBM737xColorPlotters.pdf
+  - title: Papers
+    description: Academic papers about pen plotters, art, and related topics.
+    links:
+    - title: Toward Aesthetic Guidelines for Paintings with the Aid of a Computer (1975) (paywall)
+      description: Vera Molnar.
+      url: https://www.jstor.org/stable/1573236
+    - title: Pen Plotter as a Low-Cost Platform for Rapid Device Prototyping with Solution-Processable Nanomaterials (2023) (PDF)
+      description: ""
+      url: https://onlinelibrary.wiley.com/doi/pdf/10.1002/adem.202300226
+    - title: Preparation of V2O5 Thin Film by Sol–Gel Technique and Pen Plotter Printing
+      description: ""
+      url: https://www.proquest.com/docview/2791602751?sourcetype=Scholarly%20Journals
+    - title: "PatternPortrait: Draw Me Like One of Your Scribbles (2024)"
+      description: ""
+      url: https://arxiv.org/abs/2401.13001
+    - title: Can I teach a robot to replicate a line art (2019)
+      description: ""
+      url: https://arxiv.org/abs/1910.07860
+    - title: "Tools, Tricks, and Hacks: Exploring Novel Digital Fabrication Workflows on #PlotterTwitter"
+      description: Research paper on the novel workflows of the plotter community ([Video Summary](https://www.youtube.com/watch?v=xqhT-8ElJ68)).
+      url: https://dl.acm.org/doi/abs/10.1145/3411764.3445653
+    - title: Vera Molnar's Computer Paintings
+      description: ""
+      url: https://www.researchgate.net/publication/338896073_Vera_Molnar's_Computer_Paintings
+  - title: Patents
+    description: Patents related to plotter technology.
+    links:
+    - title: Adaptor for universal X-Y plotter pen
+      description: ""
+      url: https://patents.google.com/patent/US4943817
+- title: Courses
+  description: In-depth courses and tutorials about plotters and generative art.
+  links:
+  - title: Painting with Plotters
+    description: A work-in-progress course by Licia He.
+    url: https://www.eyesofpanda.com/project/painting_with_plotters/
+- title: Community
+  description: Where to find other plotter and drawbot friends.
+  links:
+  - title: PlotterArt Subreddit
+    description: ""
+    url: https://www.reddit.com/r/PlotterArt
+  - title: AxiDraw Subreddit
+    description: ""
+    url: https://www.reddit.com/r/axidraw
+  - title: Generative Art Subreddit
+    description: ""
+    url: https://www.reddit.com/r/generative
+  - title: Plotter People
+    description: In-person meetups (SF and NYC so far) with talks and plotter art galleries.
+    url: https://plotterpeople.github.io/
+  - title: DrawingBots Discord Forum
+    description: Discord forum with an active community.
+    url: https://discordapp.com/invite/XHP3dBg
+  - title: PlotterFiles
+    description: Community for sharing SVG files for plotters.
+    url: https://plotterfiles.com/
+- title: Plotter Art For Sale
+  description: Artists selling plotter art online.
+  links:
+  - title: Adam Fuhrer
+    description: ""
+    url: https://adamfuhrer.bigcartel.com
+  - title: AndyMakes
+    description: ""
+    url: https://shop.andymakes.com/
+  - title: Arjan van der Meij
+    description: ""
+    url: https://dutchplottr.nl/en/
+  - title: EmergentDesign
+    description: ""
+    url: https://emergentdesign.bigcartel.com/products
+  - title: inconvergent
+    description: ""
+    url: http://buy.inconvergent.net
+  - title: Ingrid Burrington
+    description: ""
+    url: https://wares.lifewinning.com
+  - title: Michael Fogleman
+    description: ""
+    url: https://www.michaelfogleman.com/plotter
+  - title: Michelle Chandra
+    description: ""
+    url: https://www.dirtalleydesign.com/
+  - title: Paul Rickards
+    description: ""
+    url: https://shop.paulrickards.com
+  - title: Pedro Alcocer
+    description: ""
+    url: https://store.pedroalcocer.com/
+- title: Other Awesomes
+  description: Related awesome lists for further exploration.
+  links:
+  - title: awesome-generative-art
+    description: ""
+    url: https://github.com/kosmos/awesome-generative-art
+  - title: awesome-creative-coding
+    description: ""
+    url: https://github.com/terkelg/awesome-creative-coding
+  - title: awesome-3d-engines-for-plotters
+    description: ""
+    url: https://github.com/msurguy/awesome-3d-engines-for-plotters
