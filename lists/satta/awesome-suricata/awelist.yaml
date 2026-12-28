@@ -193,6 +193,9 @@
   - title: Agentic Attack Detections
     description: Suricata rules for AI agent attack frameworks (ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes), each tested with a replayed flow.
     url: https://github.com/ThreatDefence/agentic-attack-detections
+  - title: Vetter
+    description: Hourly IP blocklists built from attacks on the publisher's infrastructure and decoy sensors, loaded into Suricata as an IP reputation file (free, no account).
+    url: https://vetter.sh/setup/suricata/
 - title: Rule/Security Content Management and Handling
   links:
   - title: sidallocation.org
@@ -250,6 +253,9 @@
   - title: NIDS in a Box
     description: Docker Compose stack combining Suricata with CrowdSec-driven firewall blocking, Vector/VictoriaLogs log storage and Grafana dashboards.
     url: https://github.com/matijazezelj/nib
+  - title: IA-N Pare-feu
+    description: Suricata-based (IPS) firewall for small businesses, with CrowdSec, DNS filtering and a web UI.
+    url: https://github.com/ElectroniSafe/ia-n-pare-feu
 - title: Training
   links:
   - title: Experimental Suricata Training Environment

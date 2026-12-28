@@ -59,9 +59,6 @@
   - title: awesome-terraform-compliance
     description: Curated list of tools, frameworks, and resources for Terraform compliance and security.
     url: https://github.com/antonbabenko/awesome-terraform-compliance
-  - title: Telegram (Ukrainian speak community)
-    description: ""
-    url: https://t.me/terraform_ukraine
 - title: Books
   links:
   - title: Big Little Book On Terraform
@@ -107,13 +104,19 @@
     description: ""
     url: https://www.terraformupandrunning.com/
   - title: The Terraform Book
-    description: ""
+    description: "skull:"
     url: https://terraformbook.com/
 - title: Learning and Studying
   links:
+  - title: "BytePatterns: Terraform Associate (004) practice exam"
+    description: "Free timed 57-question practice exam for the HashiCorp Terraform Associate (004) exam, no signup, with every answer option explained. Further exams are paid. :heavy_dollar_sign:"
+    url: https://bytepatterns.com/certifications/terraform-associate
   - title: Terraform Academy
-    description: Interactive Terraform / IaC learning platform with hands-on labs, certification prep (HashiCorp, AWS, GCP, Azure, Docker, Kubernetes, GitOps), AI coaching, and progress tracking. See also the [SRE Pro Tips blog](https://www.terraformacademy.app/protips/?cat=sre-pro-tips) and the mobile/PWA apps below.
+    description: Interactive Terraform / IaC learning platform with hands-on labs, certification prep (HashiCorp, AWS, GCP, Azure, Docker, Kubernetes, GitOps), AI coaching, and progress tracking. See also the [SRE Pro Tips blog](https://www.terraformacademy.app/protips/?cat=sre-pro-tips) and the mobile apps below. It also installs as a web app that works offline.
     url: https://www.terraformacademy.app
+  - title: "IT Playbook: Terraform on AWS"
+    description: "Text course in 13 chapters with audio narration covering state, modules, providers, testing, CI and production operations, with AWS as the example provider. A [Google Cloud edition](https://itplaybook.org/courses/terraform-gcp-deep-dive/index.html) covers the same ground on GCP. Chapter 1 of each is free without an account. :heavy_dollar_sign:"
+    url: https://itplaybook.org/courses/terraform-aws-deep-dive/index.html
   - title: Terraform Terminal Simulator
     description: Practice init, plan, and apply in a simulated terminal in the browser. Free and open source, no signup.
     url: https://devops-daily.com/games/terraform-terminal-simulator
@@ -132,9 +135,6 @@
   - title: Terraform Academy — Android
     description: Native Android app for the Terraform Academy learning platform with the same labs, cert prep, and AI coaching as the iOS and web versions.
     url: https://play.google.com/store/apps/details?id=com.terraformacade1.app
-  - title: Terraform Academy — PWA / Web App
-    description: Installable Progressive Web App version of Terraform Academy. Works offline, installs to home screen on any platform, and syncs progress with the mobile apps.
-    url: https://www.terraformacademy.app/
 - title: Tutorials and Blog Posts
   subcategories:
   - title: Beginner Guides
@@ -150,7 +150,7 @@
       url: https://section411.com/2019/07/hello-world/
     - title: Terraform Security Guide
       description: Blog post describing security best practices when working with Terraform
-      url: https://sysdig.com/blog/terraform-security-best-practices/
+      url: https://www.sysdig.com/blog/terraform-security-best-practices
     - title: Building a SaaS API? Don't Forget Your Terraform Provider
       description: Why you should write a terraform provider
       url: https://www.speakeasy.com/blog/build-terraform-providers
@@ -212,6 +212,12 @@
     - title: How to Build an AWS Account Vending Machine
       description: Automated, self-service AWS account lifecycle management using Terraform stacks orchestrated by StackGuardian, with SSM-based allocation, EventBridge cleanup triggers, and Tirith policy enforcement.
       url: https://medium.com/@StackGuardian/how-to-build-an-aws-account-vending-machine-by-stackguardian-f2895e35a27b
+    - title: "Terraform for Indie Hackers: Just Enough Infrastructure as Code"
+      description: Four-file setup for one Hetzner Cloud server with cloud-init, a cloud firewall and Cloudflare DNS records, with Kamal handling app deploys.
+      url: https://hboon.com/terraform-for-indie-hackers-just-enough-infrastructure-as-code/
+    - title: "Terraform moved blocks: refactor into a module and switch count to for_each without a destroy"
+      description: Plan output with and without moved blocks, run on Terraform 1.17.2 with the local provider.
+      url: https://runbook-lab.pages.dev/posts/terraform-moved-block-module-count-to-for-each/
   - title: Multi-Environment Configuration
     links:
     - title: "Terraform Design Patterns: the Terrafile"
@@ -219,7 +225,7 @@
       url: https://web.archive.org/web/20260213070554/https://bensnape.com/2016/01/14/terraform-design-patterns-the-terrafile/
     - title: Terraform, VPC, and why you want a tfstate file per env
       description: Some gotchas surrounding using Terraform in large projects with multiple environments and how to avoid them.
-      url: https://charity.wtf/2016/03/30/terraform-vpc-and-why-you-want-a-tfstate-file-per-env/
+      url: https://charity.wtf/p/terraform-vpc-and-why-you-want-a-tfstate-file-per-env
     - title: Using Pipelines to Manage Environments with Infrastructure as Code
       description: Explains different approaches for building a pipeline to handle infrastructure changes moving from one environment to the next.
       url: https://medium.com/@kief/https-medium-com-kief-using-pipelines-to-manage-environments-with-infrastructure-as-code-b37285a1cbf5
@@ -271,14 +277,14 @@
       description: Illustrates how to use remote state to share data between Terraform configurations.
       url: https://web.archive.org/web/20230927082422/https://jamesmckay.net/2016/09/sharing-data-between-terraform-configurations/
     - title: The Segment AWS Stack
-      description: Shows the behind the scenes of the infrastructure powered by Terraform that solved [The Million Dollar Engineering Problem](https://segment.com/blog/the-million-dollar-eng-problem/) at [Segment](https://segment.com/).
+      description: Shows the behind the scenes of the infrastructure powered by Terraform that solved [The Million Dollar Engineering Problem](https://web.archive.org/web/20221207170844/https://segment.com/blog/the-million-dollar-eng-problem/) at [Segment](https://segment.com/).
       url: https://web.archive.org/web/20250322120753/https://segment.com/blog/the-segment-aws-stack/
     - title: Top 3 Terraform Testing Strategies for Ultra-Reliable Infrastructure-as-Code
       description: ""
       url: https://www.contino.io/insights/top-3-terraform-testing-strategies-for-ultra-reliable-infrastructure-as-code
     - title: Two Weeks with Terraform
       description: Some hard-earned experience from using Terraform in the wild, and some operational wisdom.
-      url: https://charity.wtf/2016/02/23/two-weeks-with-terraform/
+      url: https://charity.wtf/p/two-weeks-with-terraform
     - title: "Terraform: Beyond the Basics with AWS"
       description: Explanation of a demo using Terraform to provision a sample AWS architecture.
       url: https://aws.amazon.com/blogs/apn/terraform-beyond-the-basics-with-aws/
@@ -420,6 +426,15 @@
   - title: Azure Verified Modules
     description: Official Microsoft-owned collection of verified Terraform modules for Azure, codifying WAF best practices for consistent infrastructure deployment.
     url: https://azure.github.io/Azure-Verified-Modules/
+  - title: azure-integration-platform
+    description: Layered azurerm modules for Azure integration platforms (Service Bus, Function Apps, Key Vault, API Management, Logic Apps), with mocked `terraform test` examples and OIDC pipelines for GitHub Actions and Azure DevOps.
+    url: https://github.com/rozekszymon/azure-integration-platform
+  - title: terraform-azurerm-firewall-forced-tunneling
+    description: Azure Firewall with forced tunneling, KMS and Entra ID bypass routes, IP Groups and baseline FQDN policies, structured to avoid the route table / firewall dependency cycle.
+    url: https://github.com/dwoitzik/terraform-azurerm-firewall-forced-tunneling
+  - title: terraform-azurerm-hub-spoke
+    description: Azure hub and spoke network with NSGs, centralized Private DNS zones linked to every VNet, and lifecycle handling for DeployIfNotExists policy changes.
+    url: https://github.com/dwoitzik/terraform-azurerm-hub-spoke
   - title: terraform-azurerm-iis
     description: Install IIS Server on Azure VM instance.
     url: https://github.com/ghostinthewires/terraform-azurerm-iis-install
@@ -520,6 +535,9 @@
   - title: cloudsmith
     description: "Managed package hoster for internal and external clients. :heavy_dollar_sign:"
     url: https://docs.cloudsmith.com/formats/terraform-modules-repository
+  - title: Depot Packages
+    description: "Managed private registry for Terraform and OpenTofu modules and providers, with caching for public provider downloads. :heavy_dollar_sign:"
+    url: https://depot.dev/docs/packages/terraform
   - title: Terramantle
     description: A private Terraform/OpenTofu registry with deep module insights, dependency mapping, and state visibility.
     url: https://terramantle.dev
@@ -559,6 +577,9 @@
     - title: terraform-provider-atlas
       description: Provider for [Atlas](https://atlasgo.io/).
       url: https://github.com/ariga/terraform-provider-atlas
+    - title: terraform-provider-autotouch
+      description: Provider for [Autotouch AI](https://www.autotouch.ai) to manage B2B leads, companies, and API authentication checks.
+      url: https://github.com/Autotouch-AI/terraform-provider-autotouch
     - title: terraform-provider-aws (compliance.tf)
       description: AWS provider for Terraform and OpenTofu by compliance.tf. Runs the unmodified `hashicorp/aws` provider and checks `aws_*` resources against compliance controls before apply. Warns by default; can fail the run in CI.
       url: https://github.com/compliancetf/terraform-provider-aws
@@ -601,6 +622,9 @@
     - title: terraform-provider-featureflip
       description: "Provider for [Featureflip](https://featureflip.io/) feature flags: projects, environments, flags, targeting rules, segments and SDK keys."
       url: https://github.com/canopy-labs/terraform-provider-featureflip
+    - title: terraform-provider-ffxf
+      description: "Provider for [FFxF](https://ffxf.net): VMs, private networks, firewalls and load balancers in Montréal, Canada. Terraform + OpenTofu."
+      url: https://github.com/ffxfnet/terraform-provider-ffxf
     - title: terraform-provider-github
       description: Provider for GitHub.
       url: https://github.com/integrations/terraform-provider-github
@@ -631,12 +655,21 @@
     - title: terraform-provider-keycloak
       description: Provider to manage the settings of your [Keycloak](https://www.keycloak.org/) identity provider server.
       url: https://github.com/keycloak/terraform-provider-keycloak
+    - title: terraform-provider-levelrail
+      description: Terraform and OpenTofu provider for Levelrail, a self-hosted deployment platform.
+      url: https://github.com/glincker/terraform-provider-levelrail
     - title: terraform-provider-linode
       description: Provider for Linode.
-      url: https://github.com/btobolaski/terraform-provider-linode
+      url: https://github.com/linode/terraform-provider-linode
+    - title: terraform-provider-noderings
+      description: Provider for the [NodeRings](https://noderings.com) infrastructure marketplace.
+      url: https://github.com/noderings/terraform-provider-noderings
     - title: terraform-provider-nxip
       description: "Provider for [nxip](https://nx-ip.com), IPAM with pool-based CIDR allocation across cloud and on-premise. :heavy_dollar_sign:"
       url: https://github.com/uk-sw/terraform-provider-nxip
+    - title: terraform-provider-odinex
+      description: "Provider for [Odinex Cloud](https://odinex.cloud) servers, volumes, networks, firewalls and load balancers. :heavy_dollar_sign:"
+      url: https://github.com/odinex-cloud/terraform-provider-odinex
     - title: terraform-provider-openstack
       description: Plugin for OpenStack.
       url: https://github.com/terraform-provider-openstack/terraform-provider-openstack
@@ -646,18 +679,27 @@
     - title: terraform-provider-phare
       description: Terraform provider for [Phare](https://phare.io).
       url: https://github.com/phare/terraform-provider-phare
+    - title: terraform-provider-phase
+      description: Provider for [Phase](https://phase.dev/), an open-source secrets manager.
+      url: https://github.com/phasehq/terraform-provider-phase
     - title: terraform-provider-planetscale
       description: Terraform provider for [PlanetScale](https://planetscale.com) (Vitess & Postgres).
       url: https://github.com/planetscale/terraform-provider-planetscale
     - title: terraform-provider-pingdom
       description: "Provider to manage Pingdom resources. :skull:"
       url: https://github.com/russellcardullo/terraform-provider-pingdom
+    - title: terraform-provider-probectl
+      description: "Manage synthetic tests and SNMP trap alert routes in [probectl](https://github.com/ctlplne/probectl/blob/main/deploy/terraform/README.md#native-probectl-provider)."
+      url: https://github.com/ctlplne/probectl/tree/main/cmd/terraform-provider-probectl
     - title: terraform-provider-qovery
       description: "Provider for [Qovery](https://www.qovery.com/): manage Kubernetes clusters, environments, applications, databases, Helm charts and Terraform services on AWS, GCP, Azure and Scaleway. Also published in the [OpenTofu registry](https://search.opentofu.org/provider/qovery/qovery)."
       url: https://github.com/Qovery/terraform-provider-qovery
     - title: terraform-provider-rancher2
       description: Provider for Rancher v2.
       url: https://github.com/rancher/terraform-provider-rancher2
+    - title: terraform-provider-runcrate
+      description: "Provider for [Runcrate](https://www.runcrate.ai/): manage on-demand GPU instances, SSH keys, firewall rules, storage volumes, and managed HTTPS links on Terraform and OpenTofu."
+      url: https://github.com/runcrateai/terraform-provider-runcrate
     - title: terraform-provider-scalr
       description: Provider for [Scalr](https://www.scalr.com/)
       url: https://github.com/Scalr/terraform-provider-scalr
@@ -676,12 +718,27 @@
     - title: terraform-provider-spotinst
       description: Provider for spotinst.
       url: https://github.com/spotinst/terraform-provider-spotinst
+    - title: terraform-provider-statusdrift
+      description: "Provider for [StatusDrift](https://statusdrift.com) uptime monitoring: monitors, incidents, status pages and on-call schedules."
+      url: https://github.com/apptlysoft/terraform-provider-statusdrift
     - title: terraform-provider-stripe
       description: Provider for Stripe.
       url: https://github.com/franckverrot/terraform-provider-stripe
+    - title: terraform-provider-systeam
+      description: "Provider for [SysChecks](https://syschecks.com) uptime monitoring: checks, on-call schedules, escalation policies and status pages as code. Works with Terraform and OpenTofu. :heavy_dollar_sign:"
+      url: https://github.com/systeampl/terraform-provider-systeam
+    - title: terraform-provider-trstctl
+      description: Manage certificate profiles and application secrets in [trstctl](https://github.com/ctlplne/trstctl/blob/main/docs/terraform-provider.md).
+      url: https://github.com/ctlplne/trstctl/tree/main/clients/terraform
+    - title: terraform-provider-twelvehappy
+      description: "Provider for [12happy](https://www.12hpy.com) uptime monitoring: monitors, alert channels, status pages and maintenance windows as code."
+      url: https://github.com/12happyhq/terraform-provider-twelvehappy
     - title: terraform-provider-ucloud
       description: Provider to manage UCloud resources.
       url: https://github.com/ucloud/terraform-provider-ucloud
+    - title: terraform-provider-underpass
+      description: "Provider for the [Underpass](https://getunderpass.com/) mesh VPN: auth keys, access rules, settings, DNS and machines."
+      url: https://github.com/GetUnderpass/terraform-provider-underpass
     - title: terraform-provider-uptimerobot
       description: "Provider to manage uptimerobot resources. :skull:"
       url: https://github.com/louy/terraform-provider-uptimerobot
@@ -714,6 +771,9 @@
     - title: terraform-provider-proxmox
       description: Terraform Proxmox provider.
       url: https://github.com/Telmate/terraform-provider-proxmox
+    - title: terraform-provider-s3-orchestrator
+      description: Terraform provider for s3-orchestrator, managing virtual buckets and their compression and encryption, users, credentials and grants on a deployment that orchestrates data across S3-compatible providers.
+      url: https://github.com/afreidah/s3-orchestrator/tree/main/terraform/terraform-provider-s3-orchestrator
     - title: terraform-provider-seerr
       description: Terraform provider for Seerr (Overseerr/Jellyseerr).
       url: https://github.com/Josh-Archer/terraform-provider-seerr
@@ -726,18 +786,6 @@
     - title: terraform-provider-value
       description: Value Provider for Terraform.
       url: https://github.com/pseudo-dynamic/terraform-provider-value
-    - title: terraform-provider-multipass
-      description: Terraform provider for Multipass.
-      url: https://github.com/todoroff/terraform-provider-multipass
-    - title: terraform-provider-openrouter
-      description: "Manage OpenRouter as code: workspaces, guardrails, spend-limited API keys, and org members. Terraform + OpenTofu."
-      url: https://github.com/cloudopsworks/terraform-provider-openrouter
-    - title: terraform-provider-plancost
-      description: Terraform provider for Azure cost estimation and cost guardrails.
-      url: https://github.com/plancost/terraform-provider-plancost
-    - title: terraform-provider-coolify
-      description: Terraform provider for Coolify.
-      url: https://github.com/coolify-terraform/terraform-provider-coolify
     - title: terraform-provider-appstore
       description: Terraform provider for Apple App Store Connect.
       url: https://github.com/elevenode/terraform-provider-appstore
@@ -750,11 +798,26 @@
     - title: terraform-provider-seekrit
       description: Manage seekrit apps, environments, groups, service tokens, key grants and secrets. Write-only arguments and ephemeral resources keep secret values out of state.
       url: https://github.com/seekritdev/terraform-provider-seekrit
+    - title: terraform-provider-nemo
+      description: Deploys applications made of containers on Docker hosts, with Compose or Swarm, as versioned bundles built from compose files. Terraform + OpenTofu.
+      url: https://github.com/sntns/terraform-provider-nemo
+    - title: terraform-provider-netcup
+      description: "Terraform provider for netcup: DNS on CCP and CloudDNS, and existing servers via the SCP REST API."
+      url: https://github.com/hornc-greedy/terraform-provider-netcup
+    - title: terraform-provider-swarm
+      description: Inits or adopts a Docker Swarm cluster and keeps its nodes' roles, labels and availability. Terraform + OpenTofu.
+      url: https://github.com/sntns/terraform-provider-swarm
 - title: Testing
   links:
   - title: clarity
     description: "A declarative test framework for Terraform for unit testing. :skull:"
     url: https://github.com/xchapter7x/clarity
+  - title: cloudemu
+    description: Local emulator for AWS, Azure, GCP, OCI and Kubernetes APIs; point the Terraform providers at it to plan and apply without a cloud account.
+    url: https://github.com/stackshy/cloudemu
+  - title: HomeCloud
+    description: Self-hosted, AWS-compatible cloud in a single binary. Point the `hashicorp/aws` provider at it to apply, test and destroy AWS configurations against local containers and VMs.
+    url: https://github.com/solinode/homecloud
   - title: kitchen-terraform
     description: "Provides a set of Test Kitchen plugins which enable a system to use Test Kitchen to converge a Terraform configuration and verify the resulting Terraform state with InSpec controls. :skull:"
     url: https://github.com/newcontext-oss/kitchen-terraform
@@ -778,6 +841,9 @@
   - title: AirIAM
     description: AirIAM is a tool for AWS IAM to least privilege Terraform execution framework.
     url: https://github.com/bridgecrewio/AirIAM
+  - title: applygate
+    description: Hook for AI coding agents (Claude Code, Codex) that blocks or asks before Terraform and cloud commands run, and a plan check that judges saved plans in CI for destroyed databases, lost protection and IAM wildcards. Also available as a [GitHub Action](https://github.com/Flurit/applygate/blob/main/docs/ci.md). Pre-1.0, and not a sandbox.
+    url: https://github.com/Flurit/applygate
   - title: asdf
     description: HashiCorp plugin for the [asdf](https://github.com/asdf-vm/asdf) version manager
     url: https://github.com/asdf-community/asdf-hashicorp
@@ -801,13 +867,16 @@
     url: https://azurenamingconventions.com/
   - title: balcony
     description: CLI tool for easy AWS API reads. Also generates Terraform import-blocks, and actual Terraform Resource code.
-    url: https://oguzhan-yilmaz.github.io/balcony/
+    url: https://balcony.og-y.com/
   - title: bare-devcontainer/templates
     description: Security-focused Terraform dev container with terraform-ls and rebuild-friendly caching. The base image is available at [bare-devcontainer/images](https://github.com/bare-devcontainer/images/tree/main/src/terraform).
     url: https://github.com/bare-devcontainer/templates/tree/main/src/terraform
   - title: blast radius
     description: "Interactive visualizations of Terraform dependency graphs. :skull:"
     url: https://github.com/28mm/blast-radius
+  - title: c3x
+    description: Open source cost estimation for Terraform, OpenTofu, Terragrunt and CloudFormation, in the CLI and as a pull request comment. No account or API key; works offline.
+    url: https://github.com/c3xdev/c3x
   - title: cf-terraforming
     description: A command line utility to facilitate terraforming your existing Cloudflare resources.
     url: https://github.com/cloudflare/cf-terraforming
@@ -820,12 +889,21 @@
   - title: cloud-audit
     description: AWS security auditing CLI with remediation engine that generates Terraform code for fixing misconfigurations.
     url: https://github.com/gebalamariusz/cloud-audit
+  - title: cloud-drift-report
+    description: Read-only CLI that compares a live AWS account with Terraform/OpenTofu state or CloudFormation stacks, ranks drift by risk, lists resources no IaC manages with generated `import` blocks, and flags idle resources. Outputs Markdown, HTML, JSON and SARIF; also runs as a GitHub Action.
+    url: https://github.com/orchesterra/cloud-drift-report
   - title: CloudBurn
     description: AWS cost policy checks for Terraform and CloudFormation in CI and live AWS accounts.
     url: https://github.com/towardsthecloud/cloudburn
+  - title: CloudForge Terraform Validator
+    description: Browser-based HCL syntax and static checks with SARIF export, without initializing providers.
+    url: https://cloud4ge.com/tools/terraform-validator
   - title: Coder
     description: Coder provisions software development environments on your infrastructure via Terraform.
     url: https://coder.com/
+  - title: Compass
+    description: Maps an AWS account to the Terraform state and module that manages each resource, and opens pull requests with generated configuration and import blocks for unmanaged or drifted resources. [Install guide](https://beamreach.ai/compass/install.html).
+    url: https://github.com/beamreach-ai/compass
   - title: coretech/terrafile
     description: "Systematically manage external modules from Github for use in Terraform (written in Go). :skull:"
     url: https://github.com/coretech/terrafile
@@ -880,6 +958,9 @@
   - title: hclgrep
     description: Syntax based grep for HCL(v2).
     url: https://github.com/magodo/hclgrep
+  - title: Hozo
+    description: Browser-based AWS diagram editor that writes Terraform (awscc and aws providers), CloudFormation and CDK from the diagram. Generated code is checked with `terraform validate` in CI.
+    url: https://github.com/unz47/hozo
   - title: hq
     description: command-line HCL processor
     url: https://github.com/miller-time/hq
@@ -889,6 +970,12 @@
   - title: Infracost
     description: Cloud cost estimates for Terraform in your CLI and pull requests.
     url: https://github.com/infracost/infracost
+  - title: InfraForge Terraform plan check
+    description: "Free browser-based check of a terraform plan or its JSON that lists the changes to read before applying: data-holding resources replaced or destroyed, resources destroyed because they left the code, and access opened to the internet."
+    url: https://infraforge.agency/tools/terraform-plan-check/
+  - title: Infraglass
+    description: "Reads a Terraform plan and ranks the changes to review: stateful resources replaced or deleted, failed checks, drift, broad IAM statements and the blast radius of each change. Local, read-only, with a CI gate and GitHub Action."
+    url: https://github.com/ityashag/infraglass
   - title: inframap
     description: Read your tfstate or HCL to generate a graph specific for each provider, showing only the resources that are most important/relevant.
     url: https://github.com/cycloidio/inframap
@@ -898,12 +985,18 @@
   - title: InfraSketch
     description: Free browser-based tool to visualize Terraform HCL and Docker Compose as architecture diagrams. Supports AWS & Azure. No signup, no credentials needed.
     url: https://infrasketch.cloud
+  - title: Ironlined AWS egress analyzer
+    description: Checks Terraform plan JSON locally for broad outbound rules, gateway endpoints and potential NAT processing savings.
+    url: https://github.com/Ironlined/aws-readiness-tools/blob/main/guides/egress-plan.md
   - title: json2hcl
-    description: "Convert JSON to HCL and vice versa. :ghost:"
+    description: "Convert JSON to HCL and vice versa. :ghost: :skull:"
     url: https://github.com/kvz/json2hcl
   - title: k2tf
     description: Kubernetes YAML to Terraform HCL converter.
     url: https://github.com/sl1pm4t/k2tf
+  - title: kadet-hub
+    description: Catalog of Kapitan generators, including Terraform generators for AWS, AzureRM, Google Cloud and Open Telekom Cloud, published as OCI artifacts with SBOMs.
+    url: https://kadet-hub.org
   - title: Kapitan
     description: Generates Terraform/OpenTofu JSON and other infrastructure configuration from inventory-driven templates.
     url: https://github.com/kapicorp/kapitan
@@ -916,12 +1009,18 @@
   - title: library.tf
     description: Library.tf is built and designed to not just provide you with all of the registry information for Terraform and OpenTofu but to provide all of the insights you need to make decisions. Quickly find modules or providers that are supported and maintained and not full of bugs.
     url: https://library.tf
+  - title: Loom
+    description: Self-hosted memory and code index for coding agents. Resolves Terraform and Terragrunt references and local module sources, among other languages.
+    url: https://github.com/ClickHouse/loom
   - title: modulestf
     description: "Agent skills for Claude Code and Codex that review, fix and maintain reusable Terraform modules by the rules of terraform-aws-modules. Rules: [modules.tf/rules](https://modules.tf/rules/)."
     url: https://github.com/modulestf/modulestf
   - title: mtf-facts
     description: Offline Go CLI that parses Terraform module trees and reports rule results, findings with evidence, and interface and provider schema diffs. Works as a standalone module linter.
     url: https://github.com/modulestf/facts
+  - title: oxid
+    description: Pre-1.0 open-source engine written in Rust that runs Terraform and OpenTofu configurations with the same providers, without the terraform binary. State is kept in SQLite or PostgreSQL with a lock per resource, and state and run history can be queried with read-only SQL.
+    url: https://github.com/ops0-ai/oxid
   - title: para
     description: "The missing 3rd-party plugin manager and a \"Swiss army knife\" for Terraform/Terragrunt - just 1 tool to facilitate all workflows. :skull:"
     url: https://github.com/paraterraform/para
@@ -949,6 +1048,9 @@
   - title: prettyplan
     description: "Prettyplan ([available online here](https://chrislewisdev.github.io/prettyplan/)) is a small tool to help you view large Terraform plans with ease. :ghost:"
     url: https://github.com/chrislewisdev/prettyplan
+  - title: provlift
+    description: Upgrade provider version constraints across every module in a repository, respecting ceilings declared by shared modules, and regenerate lock files for each target platform. Supports OpenTofu.
+    url: https://github.com/provlift/provlift
   - title: pug
     description: The terminal user interface for terraform power users.
     url: https://github.com/leg100/pug
@@ -961,6 +1063,9 @@
   - title: regula
     description: Evaluates Terraform infrastructure-as-code for potential AWS, Azure, and Google Cloud security misconfigurations and compliance violations prior to deployment.
     url: https://github.com/fugue/regula
+  - title: rds-pg14-audit
+    description: Scans Terraform, CDK, and CloudFormation for AWS RDS PostgreSQL 11 to 14 instances and estimates their Extended Support surcharges.
+    url: https://github.com/stephanet88/rds-pg14-audit
   - title: redc
     description: Next-generation red team infrastructure automation tool built on Terraform, supporting multi-cloud deployment (Alibaba Cloud, Tencent Cloud, AWS, etc.) with one-command deployment for creating, configuring, and destroying red team environments.
     url: https://github.com/wgpsec/redc
@@ -995,7 +1100,7 @@
     description: AI-powered security analysis for Terraform-generated IAM policies and CloudFormation, explaining why a permission is risky and how to fix it. Free tier, CLI and GitHub Action.
     url: https://github.com/shieldly-io/cli
   - title: Shisho
-    description: Lightweight static analyzer for Terraform.
+    description: "Lightweight static analyzer for Terraform. :skull:"
     url: https://github.com/flatt-security/shisho
   - title: Speakeasy
     description: Generate a terraform provider from an OpenAPI specification.
@@ -1007,7 +1112,7 @@
     description: Self-hosted AWS asset ledger with attribute-level drift detection between tfstate and live AWS state, scheduled scans, and middleware EOL alerts.
     url: https://github.com/MR-TABATA/SyncVey
   - title: tads-boilerplate
-    description: The power of Ansible and Terraform + the simplicity of Docker Swarm = Infrastructure as Code and DevOps best practices.
+    description: "The power of Ansible and Terraform + the simplicity of Docker Swarm = Infrastructure as Code and DevOps best practices. :skull:"
     url: https://github.com/Thomvaill/tads-boilerplate
   - title: tau
     description: "Tau is a thin wrapper on top of terraform to manage multiple deployments, dependencies, and secrets. :skull:"
@@ -1030,6 +1135,9 @@
   - title: terracove
     description: Recursively test a directory tree for Terraform diffs and coverage.
     url: https://elementtech.github.io/terracove/
+  - title: Terradart
+    description: Define infrastructure in Dart, synthesize standard Terraform JSON, and plan or apply with OpenTofu or Terraform.
+    url: https://github.com/nozomi-koborinai/terradart
   - title: TerraDepot
     description: Terraform state repository, based on the default http remote backend. Allows the central administration of tfstates on AWS S3.
     url: https://github.com/derBroBro/TerraDepot
@@ -1049,10 +1157,10 @@
     description: Get notified when actions are taken in the AWS Console.
     url: https://github.com/cloudandthings/terraform-aws-clickops-notifier
   - title: terraform-bundle
-    description: Easily builds bundles containing a Terraform binary as well as provider binaries. Useful for CI and air-gapped Terraform Enterprise.
+    description: "Easily builds bundles containing a Terraform binary as well as provider binaries. Useful for CI and air-gapped Terraform Enterprise. :skull:"
     url: https://github.com/hashicorp/terraform/tree/main/tools/terraform-bundle
   - title: terraform-cdk
-    description: CDK (Cloud Development Kit) for Terraform allows developers to use familiar programming languages to define cloud infrastructure and provision it through HashiCorp Terraform.
+    description: "CDK (Cloud Development Kit) for Terraform allows developers to use familiar programming languages to define cloud infrastructure and provision it through HashiCorp Terraform. :skull:"
     url: https://github.com/hashicorp/terraform-cdk
   - title: terraform-cleaner
     description: Tiny utility which detects unused variables in your terraform modules.
@@ -1081,6 +1189,9 @@
   - title: terraform-plan-parser
     description: "Command line utility and JavaScript API for parsing stdout from `terraform plan` and converting it to JSON. :ghost:"
     url: https://github.com/lifeomic/terraform-plan-parser
+  - title: Terraform Plan Viewer
+    description: Browser-based viewer for Terraform plan and state JSON that processes files locally.
+    url: https://freetools.nife.io/terraform-plan-viewer/
   - title: terraform-provisioner
     description: Tool for managing multiple provisions of the same Terraform scripts.
     url: https://github.com/shuaibiyy/terraform-provisioner
@@ -1090,6 +1201,9 @@
   - title: terraform-repl
     description: A terraform console wrapper for a better interactive console experience.
     url: https://github.com/paololazzari/terraform-repl
+  - title: terraform-ui
+    description: Terminal UI for reviewing Terraform and OpenTofu plans as a tree, with risk levels and targeted apply.
+    url: https://github.com/lmarqs/terraform-ui
   - title: Terraform-Visual
     description: A simple but powerful tool to visualize Terraform plan.
     url: https://github.com/hieven/terraform-visual
@@ -1113,7 +1227,7 @@
     url: https://github.com/pwillis-els/terraformsh
   - title: terragrunt-atlantis-config
     description: Generate Atlantis config for Terragrunt projects.
-    url: https://github.com/transcend-io/terragrunt-atlantis-config
+    url: https://github.com/dbccompany/terragrunt-atlantis-config
   - title: terragrunt
     description: Terragrunt is a thin wrapper for Terraform that provides extra tools for keeping your Terraform configurations DRY, working with multiple Terraform modules, and managing remote state.
     url: https://github.com/gruntwork-io/terragrunt
@@ -1136,7 +1250,7 @@
     description: Terrars is a tool for building Terraform stacks in Rust. This is an alternative to the CDK.
     url: https://github.com/andrewbaxter/terrars
   - title: terrascan
-    description: Collection of security and best practice test for static code analysis of terraform templates
+    description: "Collection of security and best practice test for static code analysis of terraform templates :skull:"
     url: https://github.com/tenable/terrascan
   - title: terrascope
     description: Build orchestrator for terraform monorepos.
@@ -1160,7 +1274,7 @@
     description: A Pre-terraform routine that speedups terraform modules download for bulky blueprints.
     url: https://github.com/hayorov/terraform-init-booster
   - title: tf-profile
-    description: Profiler for Terraform runs. Generate global stats, resource-level stats or visualizations.
+    description: "Profiler for Terraform runs. Generate global stats, resource-level stats or visualizations. :skull:"
     url: https://github.com/datarootsio/tf-profile/
   - title: tf-summarize
     description: A command-line utility to print the summary of the terraform plan
@@ -1211,7 +1325,7 @@
     description: A Terraform state migration tool for GitOps.
     url: https://github.com/minamijoyo/tfmigrate
   - title: tfmigrator
-    description: Go library and CLI to migrate Terraform Configuration and State
+    description: "Go library and CLI to migrate Terraform Configuration and State :skull:"
     url: https://github.com/tfmigrator/cli
   - title: tfmodcache
     description: Local, shared module cache for Terraform and OpenTofu; `terraform init` stops re-downloading modules it already has. I am the author.
@@ -1268,13 +1382,13 @@
     description: tfvaultenv reads secrets from HashiCorp Vault and outputs environment variables for various Terraform providers with those secrets.
     url: https://github.com/oulman/tfvaultenv
   - title: tfwrapper
-    description: Rubygem providing rake tasks for running Hashicorp Terraform sanely.
+    description: "Rubygem providing rake tasks for running Hashicorp Terraform sanely. :skull:"
     url: https://github.com/manheim/tfwrapper
   - title: tfmcp
     description: A CLI tool that helps you interact with Terraform via the Model Context Protocol (MCP), allowing AI assistants like Claude to manage and operate Terraform environments.
     url: https://github.com/nwiizo/tfmcp
   - title: tgf
-    description: Terragrunt frontend for executing Terragrunt/Terraform through Docker.
+    description: "Terragrunt frontend for executing Terragrunt/Terraform through Docker. :skull:"
     url: https://github.com/coveooss/tgf
   - title: threatcl
     description: Documenting your Threat Models with HCL
@@ -1294,6 +1408,9 @@
   - title: validIaC
     description: ValidIaC combines the best open-source tools to help ensure Terraform best practices, hygiene & security.
     url: https://github.com/gofireflyio/validiac
+  - title: VPC Subnet Planner
+    description: Browser-based planner that lays out VPC subnets per availability zone, checks the CIDR against ranges already in use, and exports the AWS plan as Terraform that derives each subnet with `cidrsubnet()`.
+    url: https://jhooq.com/tools/vpc-subnet-planner/
   - title: xterrafile
     description: "Systematically manage external modules from the module registry, git, or local directories for use in Terraform (written in Go). :skull:"
     url: https://github.com/devopsmakers/xterrafile
@@ -1309,6 +1426,9 @@
   subcategories:
   - title: CI
     links:
+    - title: neptune
+      description: Runs Terraform and OpenTofu plan and apply on pull requests in GitHub Actions, with stack locks in GCS or S3.
+      url: https://github.com/devopsfactory-io/neptune
     - title: opentofu-updater-action
       description: GitHub Action that keeps OpenTofu/Terraform providers, modules, Helm charts and container images up to date by opening pull requests.
       url: https://github.com/drumandbytes/opentofu-updater-action
@@ -1321,6 +1441,9 @@
     - title: terraform-risk-assessor
       description: GitHub Action that analyses Terraform plan changes with AI and comments a risk assessment on pull requests.
       url: https://github.com/Liam-Johnston/terraform-risk-assessor
+    - title: terragrunt-plan-summary
+      description: "GitHub Action that summarizes a `terragrunt run --all plan` in one pull request comment from the JSON plans: per-unit changes, the reason for each replacement or destroy, security-sensitive AWS changes, protected resources and units whose plan failed. Also on the [GitHub Marketplace](https://github.com/marketplace/actions/terragrunt-plan-summary)."
+      url: https://github.com/leohori/terragrunt-plan-summary
   - title: VS Code Extensions
     links:
     - title: HashiCorp Terraform
@@ -1332,6 +1455,9 @@
     - title: tf-nav
       description: Terraform Navigation Extension to created an index of resources by type of file with an easy to navigate treeview.
       url: https://marketplace.visualstudio.com/items?itemName=owenrumney.tf-nav
+    - title: TerraformGuard
+      description: VS Code extension that flags risky Terraform and cloud IAM settings offline as you edit.
+      url: https://github.com/loaitayem/terraformguard-hcl-audit
 - title: Libraries
   links:
   - title: hcl-rs
@@ -1357,6 +1483,9 @@
     url: https://github.com/tree-sitter-grammars/tree-sitter-hcl
 - title: Boilerplates
   links:
+  - title: Cloud Reference Architectures
+    description: The same architecture problems solved on AWS, Azure, Google Cloud and on-premises. Ten of the 32 cases include Terraform for the three clouds, tested offline with `terraform test` and mock providers.
+    url: https://github.com/antoniopaya22/cloud-reference-architectures
   - title: Solo-Engineer Stack
     description: Single Terraform repo wiring up Vercel + Supabase + Cloudflare + DigitalOcean as the indie-SaaS platform. One `terraform apply` provisions a Next.js project, a Supabase project with env vars piped to Vercel, a Cloudflare zone with R2 and Workers KV, and a DigitalOcean droplet with monitoring.
     url: https://github.com/sarmakska/terraform-stack
@@ -1380,21 +1509,27 @@
   - title: Terrakube
     description: Open Source alternative to Terraform Enterprise with private registry, remote state, custom flows, scheduled workspaces, and visual states.
     url: https://docs.terrakube.io
-  - title: Digger
-    description: "Open Source Alternative to Terraform Cloud - Run Terraform plan & apply jobs in your CI."
-    url: https://digger.dev
+  - title: OpenTaco
+    description: "(formerly Digger) - Open Source Alternative to Terraform Cloud - Run Terraform plan & apply jobs in your CI."
+    url: https://github.com/diggerhq/digger
   - title: cloud-concierge
     description: Open Source, codify unmanaged resources as Terraform, detect drift, and cloud cost and security analysis, delivered as a Pull Request.
     url: https://github.com/dragondrop-cloud/cloud-concierge
-  - title: Stack-Lifecycle-Deployment
-    description: OpenSource solution that defines and manages the complete lifecycle of resources used and provisioned into a cloud.
+  - title: Stack Lifecycle Deployment
+    description: Open source, self-hosted portal to plan, approve, deploy, detect drift and destroy Terraform, OpenTofu, Pulumi, CloudFormation, CDK, Ansible, Helm and Kustomize stacks, with workflows, schedules, cost estimates and an MCP server.
     url: https://github.com/D10S0VSkY-OSS/Stack-Lifecycle-Deployment
   - title: Burrito
     description: "TACoS Kubernetes Operator - \"ArgoCD for Terraform\""
     url: https://github.com/padok-team/burrito
-  - title: Terrateam
-    description: Open-source alternative to Terraform Cloud/Enterprise, GitOps-first with native GitHub integration and designed for scale, security, and reliability.
-    url: https://terrateam.io
+  - title: Stategraph Orchestration
+    description: "(formerly Terrateam) - Plans, approves and applies Terraform and OpenTofu changes from pull requests, on your own GitHub Actions or GitLab CI runners. [Open source](https://github.com/stategraph/stategraph)."
+    url: https://stategraph.com/product/orchestration
+  - title: Nojam
+    description: "Self-hosted orchestrator that plans and applies Terraform and OpenTofu changes to HashiCorp Vault and OpenBao from pull requests. Applies only the approved plan, with a short-lived Vault credential for each job, holds destructive Vault changes for a person, and keeps a hash-chained audit log. Closed source; free Community edition. :heavy_dollar_sign:"
+    url: https://nojam.io
+  - title: Stackorder
+    description: Open-source Terraform and OpenTofu orchestrator on GitHub Actions that plans affected stacks on pull requests and applies them in dependency waves without storing state or cloud credentials on the server.
+    url: https://github.com/stackorder/stackorder
 - title: "Managed Terraform Platforms :heavy_dollar_sign:"
   links:
   - title: compliance.tf
@@ -1407,11 +1542,11 @@
     description: "Alternative to Terraform Cloud by leveraging your CI tool. Firefly platform also scans your cloud to asses the IaC coverage & drift detection. :heavy_dollar_sign:"
     url: https://www.firefly.ai/
   - title: Scalr
-    description: "Alternative to Terraform Enterprise with OPA integration, organizational structure, custom hooks, native integrations with other DevOps platforms, and centralized reporting. :heavy_dollar_sign:"
-    url: https://www.scalr.com/
-  - title: Stategraph
-    description: "Terraform and OpenTofu without the state file bottleneck. Replace the flat state file with a real database. Teams plan in parallel, state is queryable via SQL, and plans run in seconds instead of minutes. :heavy_dollar_sign:"
-    url: https://stategraph.com
+    description: "Scalr is a drop-in upgrade to Terraform Cloud. :heavy_dollar_sign:"
+    url: https://scalr.com
+  - title: Stategraph Infrastructure as a Database
+    description: "Keeps Terraform and OpenTofu state in PostgreSQL as a graph instead of a file, so that teams can run plans and applies in parallel and query the state. :heavy_dollar_sign:"
+    url: https://stategraph.com/product/infrastructure-as-a-database
   - title: env0
     description: "Alternative to Terraform Cloud/Enterprise with OPA integration, custom flows and Terragrunt support :heavy_dollar_sign:"
     url: https://www.env0.com/
@@ -1424,13 +1559,16 @@
   - title: StackGuardian
     description: "Infrastructure codification and orchestration platform that converts existing cloud resources into IaC, featuring policy-driven workflows with Tirith, OPA, and Checkov, with support for private runtimes and no-code templates. :heavy_dollar_sign:"
     url: https://stackguardian.io/
+  - title: ops0
+    description: "Cloud operations platform that discovers existing AWS, Azure, Google Cloud and Kubernetes resources, generates Terraform or OpenTofu code for unmanaged ones, detects drift, and runs plans through policy checks and approvals. :heavy_dollar_sign:"
+    url: https://ops0.com/
 - title: Terraform Enterprise Tooling
   links:
   - title: terraform-enterprise-cli
-    description: Terraform Enterprise Command Line Interface.
+    description: "Terraform Enterprise Command Line Interface. :skull:"
     url: https://github.com/skierkowski/terraform-enterprise-cli
   - title: terraform-enterprise-client
-    description: Terraform Enterprise API Ruby Client and Command Line tool.
+    description: "Terraform Enterprise API Ruby Client and Command Line tool. :skull:"
     url: https://github.com/skierkowski/terraform-enterprise-client
   - title: terraform-enterprise-migrator
     description: Script for migrating Terraform Enterprise environments from Legacy to new version of Terraform Enterprise.

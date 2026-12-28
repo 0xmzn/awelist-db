@@ -388,6 +388,9 @@
     url: https://github.com/brianaung/compl.nvim
 - title: AI
   links:
+  - title: dusk1644/agent-buffer.nvim
+    description: Run any CLI agent as a native terminal buffer, with built-in agent-to-agent messaging and coordination.
+    url: https://github.com/dusk1644/agent-buffer.nvim
   - title: coder/claudecode.nvim
     description: Claude Code integration using the WebSocket-based MCP protocol, with selection and diagnostics context sharing plus inline diffs.
     url: https://github.com/coder/claudecode.nvim
@@ -478,9 +481,6 @@
   - title: milanglacier/minuet-ai.nvim
     description: Minuet offers code completion from LLM providers including OpenAI (compatible), Gemini, Claude, Ollama, Deepseek and more providers, with support for nvim-cmp, blink.cmp and virtual-text frontend.
     url: https://github.com/milanglacier/minuet-ai.nvim
-  - title: pyman666/agent-buffer.nvim
-    description: Run any CLI coding agent as a native terminal buffer.
-    url: https://github.com/pyman666/agent-buffer.nvim
   - title: yetone/avante.nvim
     description: Chat with your code as if you are in Cursor AI IDE.
     url: https://github.com/yetone/avante.nvim
@@ -577,6 +577,12 @@
   - title: folke/sidekick.nvim
     description: AI sidekick with Copilot Next Edit Suggestions and an integrated terminal for AI CLI tools.
     url: https://github.com/folke/sidekick.nvim
+  - title: drealform/contrepoint.nvim
+    description: Apply AI-generated code from the Contrepoint app one change at a time, so you understand and decide what lands.
+    url: https://github.com/drealform/contrepoint.nvim
+  - title: akyTheDev/iz.nvim
+    description: "Review loop for AI coding agents: stage hunks to approve them, send line comments to the agent, and check its replies in the diff."
+    url: https://github.com/akyTheDev/iz.nvim
 - title: Programming Languages Support
   links:
   - title: alessio-vivaldelli/java-creator-nvim
@@ -714,6 +720,9 @@
   - title: anirbanchakraborty-dev/swara
     description: LilyPond support with its own Tree-sitter grammar and LSP server.
     url: https://github.com/anirbanchakraborty-dev/swara
+  - title: eddygarcas/zig-did-you-mean.nvim
+    description: Learn Zig as you write it.
+    url: https://github.com/eddygarcas/zig-did-you-mean.nvim
   subcategories:
   - title: Golang
     links:
@@ -937,6 +946,9 @@
     - title: ice345/markdown-table-wrap.nvim
       description: Render wide Markdown tables with wrapped cells in full-document, inline, or floating views, without rewriting the source.
       url: https://github.com/ice345/markdown-table-wrap.nvim
+    - title: WINSDK/leaf-md.nvim
+      description: Terminal Markdown reader following the style from `leaf`, with block-letter headings, math formulas, Mermaid diagrams, and images through the kitty graphics protocol.
+      url: https://github.com/WINSDK/leaf-md.nvim
 - title: Language
   links:
   - title: assetfeed/assetfeed.nvim
@@ -975,6 +987,9 @@
   - title: refine-sh/refine.nvim
     description: Grammar and fluency checks with a local LLM, powered by the `Refine` app for macOS.
     url: https://github.com/refine-sh/refine.nvim
+  - title: cxwx/cxrefine.nvim
+    description: Grammar and fluency checks with your own OpenAI-compatible endpoint, a free alternative to the `Refine` app.
+    url: https://github.com/cxwx/cxrefine.nvim
 - title: Syntax
   links:
   - title: nvim-treesitter/nvim-treesitter
@@ -1574,9 +1589,12 @@
 - title: Colorscheme
   description: "Each colorscheme will have one or more of the tags listed below. If a tag is missing then it is not supported:"
   links:
-  - title: pyman666/loong.nvim
+  - title: dusk1644/loong.nvim
     description: "**_`[TS][LSP][L/D][Lua]`_** Traditional Chinese Han-style colorscheme."
-    url: https://github.com/pyman666/loong.nvim
+    url: https://github.com/dusk1644/loong.nvim
+  - title: vishnupeas/patagonia.nvim
+    description: "**_`[TS][LSP][L/D][Lua]`_** Purple colorscheme with gold accents, with a matching lualine theme."
+    url: https://github.com/vishnupeas/patagonia.nvim
   - title: alibi85/blade-runner.nvim
     description: "**_`[TS][LSP][Lua]`_** Neon-noir dark colorscheme with optional selective bloom shaders."
     url: https://github.com/alibi85/blade-runner.nvim
@@ -1832,6 +1850,9 @@
   - title: thesimonho/kanagawa-paper
     description: "**_`[TS][LSP][L/D][Lua]`_** Remixed light and dark Kanagawa colourschemes with muted colors."
     url: https://github.com/thesimonho/kanagawa-paper
+  - title: karawangdev/Karawang-theme
+    description: "**_`[TS][LSP][L/D][Lua]`_** Dual-climate colorscheme inspired by Karawang geography."
+    url: https://github.com/karawangdev/Karawang-theme
   - title: kevinm6/kurayami.nvim
     description: "**_`[TS][LSP][Lua]`_** Dark only theme with Tree-sitter support."
     url: https://github.com/kevinm6/kurayami.nvim
@@ -2349,6 +2370,9 @@
   - title: hawknewton/matrix-splash.nvim
     description: Customizable Matrix-inspired splash screen.
     url: https://github.com/hawknewton/matrix-splash.nvim
+  - title: shellheim/ashaar.nvim
+    description: Random Urdu couplets in Roman script for the footer of an `alpha` start screen.
+    url: https://github.com/shellheim/ashaar.nvim
 - title: Icon
   links:
   - title: nvim-tree/nvim-web-devicons
@@ -2744,6 +2768,9 @@
   - title: tariksucu/converter-studio.nvim
     description: Convert the current file to another format with your locally installed tools or through the Converter Studio desktop app or cloud.
     url: https://github.com/tariksucu/converter-studio.nvim
+  - title: UniRate-API/unirate.nvim
+    description: Convert currencies and look up live exchange rates, or replace the number under the cursor with its converted amount, using the [UniRate API](https://unirateapi.com).
+    url: https://github.com/UniRate-API/unirate.nvim
   subcategories:
   - title: CSV Files
     links:
@@ -3001,6 +3028,9 @@
   - title: MisanthropicBit/neotest-busted
     description: Neotest adapter for running busted tests using your editor as a Lua interpreter.
     url: https://github.com/MisanthropicBit/neotest-busted
+  - title: ajmal-amirzad/neotest-kotlin
+    description: Neotest adapter for running and debugging Kotlin's Kotest, kotlin.test and JUnit tests in Gradle and Maven projects.
+    url: https://github.com/ajmal-amirzad/neotest-kotlin
   - title: mr-u0b0dy/crazy-coverage.nvim
     description: Display code coverage.
     url: https://github.com/mr-u0b0dy/crazy-coverage.nvim
@@ -3135,6 +3165,9 @@
   - title: GeorgeKiritsis/folio.nvim
     description: Edit Jupyter notebooks with Vim motions, and run cells on a Jupyter kernel.
     url: https://github.com/GeorgeKiritsis/folio.nvim
+  - title: MarDSoul/sh-runner.nvim
+    description: Run code blocks from `.norg` and `.md` files via custom shell scripts.
+    url: https://github.com/MarDSoul/sh-runner.nvim
 - title: Neovim Lua Development
   links:
   - title: saghen/blink.lib
@@ -3224,6 +3257,9 @@
   - title: jrop/morph.nvim
     description: A React-like renderer for building interactive buffers/TUIs.
     url: https://github.com/jrop/morph.nvim
+  - title: olimorris/agentsdk.nvim
+    description: SDK for connecting plugins to LLMs and agents, over HTTP and ACP.
+    url: https://github.com/olimorris/agentsdk.nvim
 - title: Fennel
   links:
   - title: aileot/nvim-thyme
@@ -3478,9 +3514,6 @@
   - title: smoka7/hop.nvim
     description: Hop is an EasyMotion-like plugin allowing you to jump anywhere in a document with as few keystrokes as possible.
     url: https://github.com/smoka7/hop.nvim
-  - title: ggandor/lightspeed.nvim
-    description: A Sneak-like plugin offering unparalleled navigation speed via ahead-of-time displayed labels, that eliminate the pause between entering the search pattern and selecting the target.
-    url: https://github.com/ggandor/lightspeed.nvim
   - title: ggandor/leap.nvim
     description: A refined successor of Lightspeed, aiming to establish a widely accepted standard interface extension for moving around in Vim-like editors.
     url: https://github.com/ggandor/leap.nvim
@@ -3964,6 +3997,9 @@
   - title: LongYinStudio/suda.nvim
     description: Transparent, "sudo-like" privilege elevation without virtual URI hacks.
     url: https://github.com/LongYinStudio/suda.nvim
+  - title: neur1n/mcursor.nvim
+    description: Extend native multicursor editing with commands to mark or skip search matches.
+    url: https://github.com/neur1n/mcursor.nvim
   subcategories:
   - title: Comment
     links:
@@ -4517,6 +4553,9 @@
   - title: clang-engineer/dadbod-vertica.nvim
     description: Vertica adapter for [vim-dadbod](https://github.com/tpope/vim-dadbod) via the official `vsql` client, with schema-tree integration for `vim-dadbod-ui`.
     url: https://github.com/clang-engineer/dadbod-vertica.nvim
+  - title: luigimorel/schemalint.nvim
+    description: An adapter for [schemalint](https://github.com/kristiandupont/schemalint), the PostgreSQL database-schema linter.
+    url: https://github.com/luigimorel/schemalint.nvim
 - title: Pre-made Configuration
   links:
   - title: tokiory/neovim-boilerplate

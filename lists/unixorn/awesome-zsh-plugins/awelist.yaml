@@ -40,6 +40,9 @@
   - title: gh-source
     description: "![GitHub last commit](https://img.shields.io/github/last-commit/Yarden-zamir/gh-source) ![GitHub Repo stars](https://img.shields.io/github/stars/Yarden-zamir/gh-source)"
     url: https://github.com/Yarden-zamir/gh-source
+  - title: immunity
+    description: "![GitHub last commit](https://img.shields.io/github/last-commit/wispsy/immunity) ![GitHub Repo stars](https://img.shields.io/github/stars/wispsy/immunity)"
+    url: https://github.com/wispsy/immunity
   - title: lazy.zsh
     description: "![GitHub last commit](https://img.shields.io/github/last-commit/stanleyndachi/lazy.zsh) ![GitHub Repo stars](https://img.shields.io/github/stars/stanleyndachi/lazy.zsh)"
     url: https://github.com/stanleyndachi/lazy.zsh
@@ -861,6 +864,9 @@
   - title: calc (sam-programs)
     description: Allows you to run math calculations with no prefixes.
     url: https://github.com/Sam-programs/zsh-calc
+  - title: calcium
+    description: Lets you type = `2 * (3 + 4)` at the prompt and get an answer, without quoting the expression yourself. The calculation is done by an external program, either `qalc` or `numbat`.
+    url: https://github.com/Samsu-F/zsh-calcium
   - title: calibre-zaw-source
     description: "[Calibre - E-book management](https://calibre-ebook.com/) source for [zaw](https://github.com/zsh-users/zaw)"
     url: https://github.com/junkblocker/calibre-zaw-source
@@ -960,6 +966,9 @@
   - title: cleanzsh
     description: Lightweight theme. Includes decorators for user, working directory, Git branch, and runtime versions (Ruby, Node, Python, PHP, Bun) with compact Nerd Font icons.
     url: https://github.com/diegoos/cleanzsh
+  - title: cli-nic
+    description: Explains the flags you type. As you edit a docker, kubectl, helm or mvn command, a tooltip appears above the prompt and disappears when you press Enter. Your shell, theme and config stay as they are.
+    url: https://github.com/DiThomas/cli-nic
   - title: clipboard
     description: Adds a cross-platform helper function to access the system clipboard. Works on macOS, X11 (and Wayland) and Cygwin.
     url: https://github.com/zpm-zsh/clipboard
@@ -1080,6 +1089,9 @@
   - title: ctrl-z
     description: Enhances the default CTRL+Z behavior using [fzf](https://github.com/junegunn/fzf). It allows you to visually browse, resume, or terminate suspended background jobs directly from your terminal prompt.
     url: https://github.com/Zile995/zsh-ctrl-z
+  - title: Cue
+    description: Adds IDE-style command, option, and path suggestions to ZSH in a native macOS popup.
+    url: https://github.com/8starlabs/cue
   - title: curl-edit
     description: Automatically open pasted cURL commands in an editor before executing them.
     url: https://github.com/AndrewHany/zsh-curl-edit
@@ -1089,9 +1101,6 @@
   - title: cwebp
     description: Converts common image formats (JPG, PNG, GIF, BMP, TIFF) to WebP format using Google's `cwebp` tool in batch mode.
     url: https://github.com/adi-li/zsh-cwebpb
-  - title: Cue
-    description: Adds IDE-style command, option, and path suggestions to ZSH in a native macOS popup.
-    url: https://github.com/8starlabs/cue
   - title: cycle-fav-dirs
     description: Cycles through your favourite directories.
     url: https://github.com/cibinmathew/cycle-fav-dirs
@@ -2280,6 +2289,9 @@
   - title: maven-plugin
     description: A fork of the [oh-my-zsh](https://ohmyz.sh/) maven plugin.
     url: https://github.com/KyleChamberlin/zsh_maven_plugin
+  - title: meant.sh
+    description: Turns plain English into shell commands using macOS's on-device AI.
+    url: https://github.com/meant-sh/meant
   - title: media-sync
     description: A plugin to facilitate copying media between two `rclone` locations.
     url: https://github.com/redxtech/zsh-media-sync
@@ -2583,6 +2595,9 @@
   - title: patina
     description: A blazingly fast ZSH syntax highlighter written in Rust.
     url: https://github.com/michel-kraemer/zsh-patina
+  - title: pay-respects
+    description: Command suggestions, command-not-found and thefuck replacement written in Rust.
+    url: https://github.com/iffse/pay-respects
   - title: pctl
     description: Toggle the environment variables for proxying.
     url: https://github.com/ytet5uy4/pctl
@@ -2607,6 +2622,9 @@
   - title: perlbrew
     description: Installs [perlbrew](https://perlbrew.pl/) if not already installed and initializes it for your shell.
     url: https://github.com/tfiala/zsh-perlbrew/
+  - title: pesadao
+    description: Learns how long your builds, tests, and other terminal commands usually take. If a run is unusually slow, it alerts you while the command is still running. Use the report to see recent timings and compare runs.
+    url: https://github.com/romajs/pesadao-zsh-plugin
   - title: pew
     description: Sets up and manages Python virtualenvs using [pew](https://github.com/berdario/pew) and automatically switches virtualenvs as you move directories.
     url: https://github.com/shosca/zsh-pew
@@ -3735,6 +3753,9 @@
   - title: wslpath
     description: Convert a Windows path on the WSL ZSH command line by pressing Tab. Pasting or dragging a path into the terminal does not change it. The plugin uses WSL's wslpath and only replaces the path if the file or directory exists.
     url: https://github.com/Tenko-Star/zsh-wslpath
+  - title: xdg
+    description: XDG directory environment plugin for ZSH. Adds package path helper functions.
+    url: https://github.com/johnstonskj/zsh-xdg-plugin
   - title: xdg-basedirs
     description: sets up the XDG base directories according to the [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/latest/). This plugin ensures that your environment is configured properly for storing user data, cache,and configuration files.
     url: https://github.com/krahlos/xdg-basedirs
@@ -3936,9 +3957,6 @@
   - title: zservice-py3http
     description: Serve a given directory with Python 3's http server from the standard library.
     url: https://github.com/z-shell/zservice-py3http
-  - title: zshcp
-    description: A lightweight and intuitive clipboard management plugin for ZSH that enhances your command-line workflow with easy copy-paste operations.
-    url: https://github.com/0mykull/zshcp
   - title: zsh-dev-navigator
     description: A minimal ZSH plugin that lets you quickly jump into your development directories with a single command.
     url: https://github.com/dvigo/zsh-dev-navigator
@@ -3990,7 +4008,10 @@
   - title: zshange_directory_recent
     description: Change to a recent directory. Requires [fzf]( https://github.com/junegunn/fzf).
     url: https://github.com/Kjeldgaard/zshange_directory_recent
-  - title: zshcp
+  - title: zshcp (0mykull)
+    description: A lightweight and intuitive clipboard management plugin for ZSH that enhances your command-line workflow with easy copy-paste operations.
+    url: https://github.com/0mykull/zshcp
+  - title: zshcp (michaelsousajr
     description: A lightweight and intuitive clipboard management plugin for Zsh that enhances your command-line workflow with easy copy-paste operations.
     url: https://github.com/michaelsousajr/zshcp
   - title: zshmarks
@@ -4143,6 +4164,9 @@
   - title: cod
     description: A completion demon for `bash`/`fish`/`zsh` which creates completion functions on the fly when it sees you run something with `--help`.
     url: https://github.com/dim-an/cod
+  - title: code-completion
+    description: "Tab completion for code, the [Visual Studio Code CLI](https://code.visualstudio.com/docs/configure/command-line), in ZSH. Completion only: no aliases, no wrapper functions."
+    url: https://github.com/feRpicoral/zsh-code-completion
   - title: codeception
     description: Adds command completion for the Codeception Testing Framework.
     url: https://github.com/shengyou/codeception-zsh-plugin
@@ -4296,6 +4320,9 @@
   - title: gentoo
     description: Provides ZSH completion support to various Gentoo tools that lack completion scripts upstream.
     url: https://github.com/gentoo/zsh-completion
+  - title: gh
+    description: Adds tab completions for `gh` command.
+    url: https://github.com/johnstonskj/zsh-gh-plugin
   - title: git-annex
     description: Allows tab completion for most git-annex commands.
     url: https://github.com/Schnouki/git-annex-zsh-completion
@@ -5618,6 +5645,9 @@
   - title: fluent-git
     description: Displays time of last command execution, error code, hostname, username, `git` status, kubernetes cluster and namespace, path and ssh connection status.
     url: https://github.com/RobertKozak/fluent-git
+  - title: fluffless-prompt
+    description: A quiet theme — directory, `git` state (branch, dirty, ahead/behind), SSH identity, command duration, failure/status and a small clock. No boxes, no glyph soup, no retro phosphor cosplay. Warm neutrals. Dense and calm. Made for people who like their terminal readable, not theatrical.
+    url: https://github.com/Mark44928/FlufflessPrompt
   - title: flux
     description: A no-nonsense minimalist theme with `git` status decorations.
     url: https://github.com/jmg-duarte/flux-zsh
@@ -5783,6 +5813,9 @@
   - title: glimmer
     description: Includes `git` branch, time and user@host decorators.
     url: https://github.com/martnu/glimmer
+  - title: glintline
+    description: A two-line ZSH prompt with a glint of color, plus matching themes for your terminal. Includes decorators for current directory, `git` status, python venv, user@host when using an `ssh` connection and the exit status of the last command.
+    url: https://github.com/yshaish1/glintline
   - title: gn-z11
     description: Includes decorators for `git` status and the last command's exit status.
     url: https://github.com/xxidbr9/zsh_GN-z11-theme
@@ -8060,49 +8093,3 @@
   - title: zpm
     description: Most of these plugins can be installed by adding `zpm load "githubuser/reponame"` to your `.zshrc` file.
     url: https://github.com/zpm-zsh/zpm
-- title: Other Resources
-  subcategories:
-  - title: ZSH Tools
-    links:
-    - title: argcomplete
-      description: Generates tab completions for programs written using Python's `argparse` module.
-      url: https://github.com/kislyuk/argcomplete
-    - title: carapace
-      description: "Completion generator for Bash, Elvish, Fish, Oil, Powershell, Xonsh and ZSH. Note - this does not automatically generate completions on demand, you have to explicitly run it to generate completions for a command."
-      url: https://github.com/rsteube/carapace
-    - title: cgen
-      description: Generate shell completions for Fish, Bash, and ZSH and man-pages from a single YAML file. No more hand-writing separate completion files for every shell.
-      url: https://github.com/acristoffers/cgen
-    - title: completion-generator
-      description: Tries to read the list of options from the help text of programs and generate a completion function automatically. Note that this doesn't do it automatically, you have to explicitly call the generator to create a completion script.
-      url: https://github.com/RobSis/zsh-completion-generator
-    - title: completion-generators
-      description: Has a table of tool names and the commands for outputting completion scripts for those tools. On every load, will check that table and run the completion command for every tool found in your `$PATH` and save its output to a file `toolname`. If the path of this repo is in `$fpath`, completions will work immediately.
-      url: https://github.com/zetlen/zsh-completion-generators
-    - title: complgen
-      description: Generates completion scripts for bash/fish/ZSH from a man-page/EBNF-like grammar. The resulting standalone scripts require only the target shell to be present.
-      url: https://github.com/adaszko/complgen
-    - title: crazy-complete
-      description: Every program should have autocompletion in the shell to enhance user experience and productivity. `crazy-complete` helps solve this task by generating robust and reliable autocompletion scripts.
-      url: https://github.com/crazy-complete/crazy-complete
-    - title: manpage-completion-generator
-      description: Generats ZSH completions from man pages. Requires [create_manpage_completions.py](https://github.com/fish-shell/fish-shell/blob/master/share/tools/create_manpage_completions.py) which is installed by the fish shell
-      url: https://github.com/umlx5h/zsh-manpage-completion-generator
-    - title: oclif completion generator
-      description: Generates shell completions for commands lacking them.
-      url: https://github.com/MunifTanjim/oclif-plugin-completion
-    - title: oh-plugin
-      description: Helps you install plugins for [oh-my-zsh](https://ohmyz.sh) by typing `oh-plugin install repository_address`.
-      url: https://github.com/mbergo/oh-plugin
-    - title: ohmyzsh-gui
-      description: A desktop app for Oh My Zsh plugins, themes, and .zshrc. Every change is previewed, backed up, and syntax-checked with `zsh -n` before Apply. Supports macOS, Windows and Linux.
-      url: https://github.com/a1024053774/ohmyzsh-gui
-    - title: rust-zsh-plugin-cli
-      description: This tool scaffolds ZSH plugins with best practices built-in, including function tracking for clean unloading, optional alias support, autoloaded functions, and CI/CD workflows for shellcheck and shellspec. Choose from minimal, simple, or complete templates to match your plugin's complexity.
-      url: https://github.com/johnstonskj/rust-zsh-plugin-cli
-    - title: shell-color-prompt-tool
-      description: Helps you create a custom prompt for `ZSH` or `bash`.
-      url: https://github.com/kyletimmermans/shell-color-prompt-tool
-    - title: shellSpec
-      description: A full-featured BDD unit testing framework for das
-      url: https://github.com/shellspec/shellspec
