@@ -121,6 +121,9 @@
     - title: gTTS
       description: Python library and CLI tool for converting text to speech using Google Translate TTS.
       url: https://github.com/pndurette/gTTS
+    - title: mlx-audio
+      description: Run text-to-speech and speech-to-text models locally on Apple Silicon with MLX.
+      url: https://github.com/Neywa-Labs/mlx-audio
     - title: funasr
       description: Industrial-grade speech recognition toolkit with speaker diarization and emotion detection.
       url: https://github.com/modelscope/FunASR
@@ -190,6 +193,9 @@
     - title: mlflow
       description: An open-source platform for tracking experiments, managing models, and evaluating LLM apps.
       url: https://github.com/mlflow/mlflow
+    - title: wandb
+      description: A platform for tracking machine learning experiments and visualizing results.
+      url: https://github.com/wandb/wandb
   - title: Natural Language Processing
     description: Libraries for working with human languages.
     links:
@@ -218,7 +224,7 @@
       description: Paranoid text spacing.
       url: https://github.com/vinta/pangu.py
   - title: Computer Vision
-    description: Libraries for image and video analysis, object detection, and OCR.
+    description: "Libraries for image and video analysis, object detection, and OCR. Also see [Image Processing](#image-processing)."
     links:
     - title: opencv-python
       description: Open Source Computer Vision Library.
@@ -290,7 +296,7 @@
       description: A framework for building reactive, full-stack web applications entirely with Python.
       url: https://github.com/reflex-dev/reflex
   - title: Web APIs
-    description: Libraries for building RESTful, GraphQL, and RPC APIs.
+    description: "Libraries for building RESTful, GraphQL, and RPC APIs. Also see [Web Frameworks](#web-frameworks)."
     links:
     - title: django-rest-framework
       description: A powerful and flexible toolkit to build web APIs.
@@ -341,7 +347,7 @@
       description: A pre-fork WSGI server with a native ASGI worker, ported from Ruby's Unicorn project.
       url: https://github.com/benoitc/gunicorn
     - title: waitress
-      description: Multi-threaded, powers Pyramid.
+      description: A pure-Python WSGI server with no dependencies that runs on Unix and Windows.
       url: https://github.com/Pylons/waitress
   - title: WebSocket
     description: Libraries for working with WebSocket.
@@ -437,7 +443,7 @@
       description: "A suite of open source business apps: CRM, e-commerce, accounting, inventory, and thousands of community modules."
       url: https://github.com/odoo/odoo
   - title: Static Site Generators
-    description: A static site generator is software that takes text and templates as input and produces HTML files as output.
+    description: "A static site generator is software that takes text and templates as input and produces HTML files as output. Also see [Documentation](#documentation)."
     links:
     - title: pelican
       description: Static site generator that supports Markdown and reST syntax.
@@ -467,7 +473,7 @@
       description: Yet another URL library.
       url: https://github.com/aio-libs/yarl
   - title: Web Scraping
-    description: Libraries to automate web scraping and extract web content.
+    description: "Libraries to automate web scraping and extract web content. Also see [HTML Manipulation](#html-manipulation)."
     links:
     - title: browser-use
       description: Make websites accessible for AI agents with easy browser automation.
@@ -506,7 +512,7 @@
       description: Yet another Gmail/SMTP client.
       url: https://github.com/kootenpv/yagmail
   - title: ORM
-    description: Libraries that implement Object-Relational Mapping or data mapping techniques.
+    description: "Libraries that implement Object-Relational Mapping or data mapping techniques. Also see [Database Drivers](#database-drivers) and [Database](#database)."
     links:
     - title: sqlalchemy
       description: The Python SQL Toolkit and Object Relational Mapper.
@@ -531,12 +537,12 @@
       url: https://github.com/MongoEngine/mongoengine
     - title: beanie
       description: An asynchronous Python object-document mapper (ODM) for MongoDB.
-      url: https://github.com/BeanieODM/beanie
+      url: https://github.com/BeaniePlatform/beanie
     - title: django-mongodb-backend
       description: Official MongoDB database backend for Django.
       url: https://github.com/mongodb/django-mongodb-backend
   - title: Database Drivers
-    description: Libraries for connecting and operating databases.
+    description: "Libraries for connecting and operating databases. Also see [ORM](#orm) and [Database](#database)."
     links:
     - title: pymysql
       description: A pure-Python MySQL and MariaDB client library, based on PEP 249.
@@ -583,11 +589,14 @@
     - title: pymongo
       description: The official Python client for MongoDB.
       url: https://github.com/mongodb/mongo-python-driver
+    - title: neo4j
+      description: The official Python driver for the Neo4j graph database.
+      url: https://github.com/neo4j/neo4j-python-driver
     - title: cassandra-driver
       description: The Python driver for Apache Cassandra.
       url: https://github.com/apache/cassandra-python-driver
   - title: Database
-    description: In-process databases usable directly from Python.
+    description: "In-process databases usable directly from Python. Also see [ORM](#orm) and [Database Drivers](#database-drivers)."
     links:
     - title: duckdb
       description: An in-process SQL OLAP database management system, optimized for analytics and fast queries, similar to SQLite but for analytical workloads.
@@ -814,9 +823,21 @@
     - title: networkx
       description: High-productivity software for complex networks.
       url: https://github.com/networkx/networkx
+    - title: igraph
+      description: A Python library for creating, analyzing, and visualizing graphs and networks.
+      url: https://github.com/igraph/python-igraph
     - title: shapely
       description: Manipulation and analysis of geometric objects in the Cartesian plane.
       url: https://github.com/shapely/shapely
+    - title: trimesh
+      description: Loads, analyzes, and edits triangular meshes, such as STL files.
+      url: https://github.com/mikedh/trimesh
+    - title: cadquery
+      description: A parametric CAD scripting framework built on Open Cascade.
+      url: https://github.com/CadQuery/cadquery
+    - title: build123d
+      description: A Pythonic CAD library derived from CadQuery.
+      url: https://github.com/build123d/build123d
     - title: colour-science
       description: Implementing a comprehensive number of colour theory transformations and algorithms.
       url: https://github.com/colour-science/colour
@@ -883,15 +904,18 @@
     - title: vulture
       description: A tool for finding and analyzing dead Python code.
       url: https://github.com/jendrikseipp/vulture
+    - title: deptry
+      description: A tool that finds unused, missing, and transitive dependencies in a project.
+      url: https://github.com/osprey-oss/deptry
     - title: complexipy
       description: Cognitive complexity analysis for Python code, written in Rust.
       url: https://github.com/rohaquinlop/complexipy
-    - title: prospector
-      description: A tool to analyze Python code.
-      url: https://github.com/prospector-dev/prospector
     - title: pre-commit
       description: A framework for managing and maintaining multi-language pre-commit hooks.
       url: https://github.com/pre-commit/pre-commit
+    - title: prek
+      description: A fast Git hook manager that runs existing pre-commit configs, written in Rust.
+      url: https://github.com/j178/prek
     - title: ruff
       description: An extremely fast Python linter and code formatter.
       url: https://github.com/astral-sh/ruff
@@ -899,22 +923,25 @@
       description: The uncompromising Python code formatter.
       url: https://github.com/psf/black
     - title: isort
-      description: A Python utility / library to sort imports.
+      description: A tool and library for sorting and grouping Python imports.
       url: https://github.com/PyCQA/isort
-    - title: pylint
-      description: A fully customizable source code analyzer.
-      url: https://github.com/pylint-dev/pylint
     - title: flake8
       description: A wrapper around `pycodestyle`, `pyflakes` and McCabe.
       url: https://github.com/PyCQA/flake8
     - title: awesome-flake8-extensions
       description: ""
       url: https://github.com/DmytroLitvinov/awesome-flake8-extensions
+    - title: pylint
+      description: A fully customizable source code analyzer.
+      url: https://github.com/pylint-dev/pylint
     - title: bandit
       description: A tool designed to find common security issues in Python code.
       url: https://github.com/PyCQA/bandit
+    - title: libcst
+      description: A syntax tree parser for writing codemods that keep comments and formatting.
+      url: https://github.com/Instagram/LibCST
     - title: rope
-      description: Rope is a Python refactoring library.
+      description: A Python refactoring library for renaming, moving, and extracting code.
       url: https://github.com/python-rope/rope
     - title: ast-grep-cli
       description: A CLI tool for structural code search, linting, and rewriting based on syntax trees.
@@ -928,23 +955,20 @@
     - title: pyright
       description: Full-featured static type checker for Python from Microsoft, the engine behind Pylance.
       url: https://github.com/microsoft/pyright
-    - title: basedpyright
-      description: A pyright fork with stricter defaults and Pylance features in its language server.
-      url: https://github.com/DetachHead/basedpyright
     - title: pyrefly
       description: A fast type checker and language server for Python.
       url: https://github.com/pyrefly-org/pyrefly
   - title: Testing
-    description: Libraries for testing codebases and generating test data. Also see [awesome-python-testing](https://github.com/cleder/awesome-python-testing).
+    description: "Libraries for testing codebases. Also see [Mocking and Test Data](#mocking-and-test-data) and [awesome-python-testing](https://github.com/cleder/awesome-python-testing)."
     links:
     - title: pytest
-      description: A mature full-featured Python testing tool.
+      description: A mature, full-featured Python testing tool.
       url: https://github.com/pytest-dev/pytest
     - title: awesome-pytest
       description: ""
       url: https://github.com/augustogoulart/awesome-pytest
     - title: hypothesis
-      description: Hypothesis is an advanced QuickCheck-style property-based testing library.
+      description: An advanced QuickCheck-style property-based testing library.
       url: https://github.com/HypothesisWorks/hypothesis
     - title: robotframework
       description: A generic test automation framework.
@@ -962,10 +986,10 @@
       description: Python bindings for [Selenium](https://selenium.dev/) [WebDriver](https://selenium.dev/documentation/webdriver/).
       url: https://github.com/SeleniumHQ/selenium
     - title: stagehand
-      description: A fast and token-efficient browser automation SDK to extract data and perform self-healing actions on web pages.
+      description: A browser automation SDK that mixes AI actions and data extraction with scripted steps.
       url: https://github.com/browserbase/stagehand
     - title: seleniumbase
-      description: Python framework for web automation & testing, with stealth options.
+      description: A Python framework for web automation and testing, with stealth options.
       url: https://github.com/seleniumbase/SeleniumBase
     - title: locust
       description: Scalable user load testing tool written in Python.
@@ -973,33 +997,54 @@
     - title: pytest-benchmark
       description: A pytest fixture for benchmarking code.
       url: https://github.com/ionelmc/pytest-benchmark
+    - title: asv
+      description: A tool for benchmarking Python code and tracking performance over time.
+      url: https://github.com/airspeed-velocity/asv
     - title: schemathesis
       description: Automatic property-based testing of web APIs from OpenAPI, GraphQL, or gRPC specs.
       url: https://github.com/schemathesis/schemathesis
+    - title: testcontainers
+      description: Throwaway Docker containers for tests that need a real database or message broker.
+      url: https://github.com/testcontainers/testcontainers-python
+    - title: syrupy
+      description: A pytest plugin that compares test output with saved snapshots.
+      url: https://github.com/syrupy-project/syrupy
+    - title: inline-snapshot
+      description: Snapshot testing that writes expected values into your test code.
+      url: https://github.com/15r10nk/inline-snapshot
+    - title: coverage
+      description: Code coverage measurement.
+      url: https://github.com/coveragepy/coveragepy
+  - title: Mocking and Test Data
+    description: "Libraries for mocking dependencies and generating test data. Also see [Testing](#testing)."
+    links:
     - title: unittest.mock
       description: (Python standard library) A mocking and patching library.
       url: https://docs.python.org/3/library/unittest.mock.html
-    - title: responses
-      description: A utility library for mocking out the requests Python library.
-      url: https://github.com/getsentry/responses
-    - title: vcrpy
-      description: Record and replay HTTP interactions in your tests.
-      url: https://github.com/kevin1024/vcrpy
-    - title: respx
-      description: Mock HTTPX with awesome request patterns and response side effects.
-      url: https://github.com/lundberg/respx
+    - title: moto
+      description: Mock AWS services in tests that use boto3.
+      url: https://github.com/getmoto/moto
+    - title: fakeredis
+      description: An in-memory fake Redis for testing redis-py and valkey-py code without a server.
+      url: https://github.com/cunla/fakeredis-py
     - title: time-machine
       description: Travel through time in your tests by mocking the current time at the C level.
       url: https://github.com/adamchainz/time-machine
+    - title: responses
+      description: A utility library for mocking out the requests Python library.
+      url: https://github.com/getsentry/responses
+    - title: respx
+      description: Mock HTTPX with request patterns and response side effects.
+      url: https://github.com/lundberg/respx
+    - title: vcrpy
+      description: Record and replay HTTP interactions in your tests.
+      url: https://github.com/kevin1024/vcrpy
     - title: factory-boy
       description: A test fixtures replacement for Python.
       url: https://github.com/FactoryBoy/factory_boy
     - title: polyfactory
       description: A mock data generation library based on type hints (continuation of `pydantic-factories`).
       url: https://github.com/litestar-org/polyfactory
-    - title: coverage
-      description: Code coverage measurement.
-      url: https://github.com/coveragepy/coveragepy
     - title: faker
       description: A Python package that generates fake data.
       url: https://github.com/joke2k/faker
@@ -1009,6 +1054,9 @@
   - title: Debugging Tools
     description: Libraries for debugging code.
     links:
+    - title: pdb
+      description: (Python standard library) An interactive source-code debugger, started by `breakpoint()`.
+      url: https://docs.python.org/3/library/pdb.html
     - title: debugpy
       description: A Debug Adapter Protocol debugger for Python, used by VS Code's Python Debugger extension.
       url: https://github.com/microsoft/debugpy
@@ -1024,15 +1072,18 @@
     - title: icecream
       description: Inspect variables, expressions, and program execution with a single, simple function call.
       url: https://github.com/gruns/icecream
+    - title: profiling.sampling
+      description: (Python standard library) A sampling profiler that attaches to running programs, for Python 3.15+.
+      url: https://docs.python.org/3/library/profiling.sampling.html
     - title: py-spy
       description: A sampling profiler for Python programs. Written in Rust.
       url: https://github.com/benfred/py-spy
-    - title: memray
-      description: Tracks memory allocations in Python code, native extensions, and the interpreter itself.
-      url: https://github.com/bloomberg/memray
     - title: pyinstrument
       description: A statistical wall-clock profiler with low overhead and readable call-tree output.
       url: https://github.com/joerick/pyinstrument
+    - title: memray
+      description: Tracks memory allocations in Python code, native extensions, and the interpreter itself.
+      url: https://github.com/bloomberg/memray
     - title: scalene
       description: A high-performance, high-precision CPU, GPU, and memory profiler for Python.
       url: https://github.com/plasma-umass/scalene
@@ -1041,7 +1092,7 @@
       url: https://github.com/django-commons/django-debug-toolbar
     - title: django-silk
       description: Live profiling and inspection of HTTP requests and database queries for Django.
-      url: https://github.com/jazzband/django-silk
+      url: https://github.com/django-commons/django-silk
     - title: flask-debugtoolbar
       description: A port of the django-debug-toolbar to Flask.
       url: https://github.com/pallets-eco/flask-debugtoolbar
@@ -1049,19 +1100,25 @@
     description: "Task runners and software build tools. If you're looking for Python packaging/build tools, see [Package Management](#package-management)."
     links:
     - title: invoke
-      description: A tool for managing shell-oriented subprocesses and organizing executable Python code into CLI-invokable tasks.
+      description: Runs shell commands and organizes Python functions into command-line tasks.
       url: https://github.com/pyinvoke/invoke
     - title: poethepoet
       description: A task runner that defines tasks in pyproject.toml and works with poetry or uv.
       url: https://github.com/nat-n/poethepoet
+    - title: rust-just
+      description: A command runner that keeps a project's commands in a justfile.
+      url: https://github.com/casey/just
+    - title: doit
+      description: A task runner that skips tasks whose inputs haven't changed.
+      url: https://github.com/pydoit/doit
+    - title: meson
+      description: A build system for compiled code, including Python extensions through meson-python.
+      url: https://github.com/mesonbuild/meson
     - title: scons
       description: A cross-platform substitute for Make, with build files written in Python.
       url: https://github.com/SCons/scons
-    - title: doit
-      description: A task runner and build tool.
-      url: https://github.com/pydoit/doit
   - title: Documentation
-    description: Libraries for generating project documentation.
+    description: "Libraries for generating project documentation. Also see [Static Site Generators](#static-site-generators)."
     links:
     - title: sphinx
       description: A Python documentation generator.
@@ -1069,12 +1126,12 @@
     - title: awesome-sphinxdoc
       description: ""
       url: https://github.com/ygzgxyz/awesome-sphinxdoc
-    - title: mkdocs-material
-      description: A documentation framework and Material Design theme built on MkDocs.
-      url: https://github.com/squidfunk/mkdocs-material
     - title: zensical
       description: A static site generator for documentation, from the Material for MkDocs team.
       url: https://github.com/zensical/zensical
+    - title: mkdocs-material
+      description: A documentation framework and Material Design theme built on MkDocs.
+      url: https://github.com/squidfunk/mkdocs-material
     - title: pdoc
       description: Auto-generates API documentation for Python projects.
       url: https://github.com/mitmproxy/pdoc
@@ -1114,18 +1171,24 @@
     - title: chalice
       description: A Python serverless microframework for AWS.
       url: https://github.com/aws/chalice
-    - title: psutil
-      description: A cross-platform process and system utilities module.
-      url: https://github.com/giampaolo/psutil
+    - title: opentelemetry-sdk
+      description: Collect and export traces, metrics, and logs from Python applications.
+      url: https://github.com/open-telemetry/opentelemetry-python
+    - title: prometheus-client
+      description: The official Prometheus client, for exposing metrics from Python applications.
+      url: https://github.com/prometheus/client_python
     - title: sentry-sdk
       description: Sentry SDK for Python.
       url: https://github.com/getsentry/sentry-python
-    - title: supervisor
-      description: Supervisor process control system for UNIX.
-      url: https://github.com/Supervisor/supervisor
     - title: flower
       description: A real-time monitor and web admin for Celery task queues.
       url: https://github.com/mher/flower
+    - title: psutil
+      description: A cross-platform process and system utilities module.
+      url: https://github.com/giampaolo/psutil
+    - title: supervisor
+      description: Supervisor process control system for UNIX.
+      url: https://github.com/Supervisor/supervisor
     - title: sh
       description: A full-fledged subprocess replacement for Python.
       url: https://github.com/amoffat/sh
@@ -1151,13 +1214,13 @@
       description: Python bindings for MPI.
       url: https://github.com/mpi4py/mpi4py
   - title: Task Queues
-    description: Libraries for working with task queues.
+    description: "Libraries for working with task queues. Also see [Job Schedulers](#job-schedulers)."
     links:
     - title: celery
       description: An asynchronous task queue/job queue based on distributed message passing.
       url: https://github.com/celery/celery
     - title: rq
-      description: Simple job queues for Python.
+      description: Simple job queues for Python, backed by Redis or Valkey.
       url: https://github.com/rq/rq
     - title: dramatiq
       description: A fast and reliable background task processing library for Python 3.
@@ -1184,7 +1247,7 @@
       description: A framework for building async services over Kafka, RabbitMQ, NATS, MQTT, and Redis.
       url: https://github.com/ag2ai/faststream
   - title: Job Schedulers
-    description: Libraries for scheduling jobs.
+    description: "Libraries for scheduling jobs. Also see [Task Queues](#task-queues)."
     links:
     - title: apscheduler
       description: A light but powerful in-process task scheduler that lets you schedule functions.
@@ -1232,7 +1295,7 @@
       description: Cross-vendor API to manipulate network devices.
       url: https://github.com/napalm-automation/napalm
   - title: CLI Development
-    description: Libraries for building command-line applications.
+    description: "Libraries for building command-line applications. Also see [CLI Tools](#cli-tools)."
     links:
     - title: argparse
       description: (Python standard library) Command-line option and argument parsing.
@@ -1274,7 +1337,7 @@
       description: A package to create full-screen text UIs (from interactive forms to ASCII animations).
       url: https://github.com/peterbrittain/asciimatics
   - title: CLI Tools
-    description: Useful CLI-based tools.
+    description: "Useful CLI-based tools. Also see [CLI Development](#cli-development)."
     links:
     - title: pgcli
       description: PostgreSQL CLI with autocompletion and syntax highlighting.
@@ -1346,11 +1409,14 @@
       description: Cross-platform GUI framework for building modern apps in pure Python.
       url: https://github.com/flet-dev/flet
   - title: Text Processing
-    description: Libraries for parsing and manipulating plain text.
+    description: Libraries for parsing and manipulating plain text, and for comparing text or Python objects.
     links:
     - title: difflib
       description: (Python standard library) Helpers for computing deltas.
       url: https://docs.python.org/3/library/difflib.html
+    - title: deepdiff
+      description: Finds differences between nested Python objects, such as dicts and lists.
+      url: https://github.com/qlustered/deepdiff
     - title: charset-normalizer
       description: Universal character encoding detector, and a dependency of requests.
       url: https://github.com/jawah/charset_normalizer
@@ -1372,18 +1438,15 @@
     - title: pyparsing
       description: A Python library for creating PEG parsers.
       url: https://github.com/pyparsing/pyparsing
-    - title: sqlparse
-      description: A non-validating SQL parser.
-      url: https://github.com/andialbrecht/sqlparse
     - title: sqlglot
       description: A no-dependency SQL parser, transpiler, optimizer, and engine.
       url: https://github.com/tobymao/sqlglot
+    - title: lark
+      description: A parsing toolkit for context-free grammars.
+      url: https://github.com/lark-parser/lark
     - title: phonenumbers
       description: Parsing, formatting, storing and validating international phone numbers.
       url: https://github.com/daviddrysdale/python-phonenumbers
-    - title: parsy
-      description: Easy, generic parser combinator library for creating parsers.
-      url: https://github.com/python-parsy/parsy
     - title: python-slugify
       description: A Python slugify library that translates unicode to ASCII.
       url: https://github.com/un33k/python-slugify
@@ -1393,8 +1456,11 @@
     - title: shortuuid
       description: A generator library for concise, unambiguous and URL-safe UUIDs.
       url: https://github.com/skorokithakis/shortuuid
+    - title: python-ulid
+      description: "A Python implementation of ULIDs: sortable, URL-safe IDs with a timestamp prefix."
+      url: https://github.com/mdomke/python-ulid
   - title: HTML Manipulation
-    description: Libraries for working with HTML and XML.
+    description: "Libraries for working with HTML and XML. Also see [Web Scraping](#web-scraping)."
     links:
     - title: lxml
       description: A very fast, easy-to-use and versatile library for handling HTML and XML.
@@ -1432,6 +1498,9 @@
     - title: xlsxwriter
       description: A Python module for creating Excel .xlsx files.
       url: https://github.com/jmcnamara/XlsxWriter
+    - title: python-calamine
+      description: A fast, Rust-backed reader for Excel (.xls/.xlsx) files.
+      url: https://github.com/dimastbk/python-calamine
     - title: python-docx
       description: Creates, reads, and updates Microsoft Word (.docx) files.
       url: https://github.com/python-openxml/python-docx
@@ -1529,7 +1598,7 @@
       description: A RAR archive reader with a zipfile-like API.
       url: https://github.com/markokr/rarfile
   - title: Image Processing
-    description: Libraries for manipulating images.
+    description: "Libraries for manipulating images. Also see [Computer Vision](#computer-vision)."
     links:
     - title: pillow
       description: Pillow is the friendly [PIL](https://pillow.readthedocs.io/en/stable/about.html) fork.
@@ -1549,6 +1618,9 @@
     - title: qrcode
       description: A pure Python QR Code generator.
       url: https://github.com/lincolnloop/python-qrcode
+    - title: segno
+      description: A pure-Python QR Code generator with no dependencies and wide output-format support.
+      url: https://github.com/heuer/segno
     - title: python-barcode
       description: Create barcodes in Python with no extra dependencies.
       url: https://github.com/WhyNotHugo/python-barcode
@@ -1624,6 +1696,21 @@
     - title: pyodide
       description: Python distribution for the browser and Node.js based on WebAssembly.
       url: https://github.com/pyodide/pyodide
+  - title: C and C++ Bindings
+    description: "Libraries for calling C and C++ code from Python. Also see Cython in [Implementations](#implementations)."
+    links:
+    - title: ctypes
+      description: (Python standard library) Calls functions in C shared libraries.
+      url: https://docs.python.org/3/library/ctypes.html
+    - title: cffi
+      description: Calls C libraries from Python using C-like declarations.
+      url: https://github.com/python-cffi/cffi
+    - title: pybind11
+      description: A header-only library for exposing C++ code to Python.
+      url: https://github.com/pybind/pybind11
+    - title: nanobind
+      description: C++ bindings with smaller binaries and faster builds than pybind11.
+      url: https://github.com/wjakob/nanobind
   - title: Built-in Classes Enhancement
     description: Libraries for enhancing Python built-in classes.
     links:
@@ -1709,7 +1796,7 @@
       description: A modern datetime library, type-safe and DST-safe, in Rust or pure Python.
       url: https://github.com/ariebovenberg/whenever
   - title: Environment Management
-    description: Libraries for Python version and virtual environment management.
+    description: "Libraries for Python version and virtual environment management. Also see [Package Management](#package-management)."
     links:
     - title: virtualenv
       description: A tool to create isolated Python environments.
@@ -1724,7 +1811,7 @@
       description: A polyglot tool version manager that installs Python versions and can read .python-version files.
       url: https://github.com/jdx/mise
   - title: Package Management
-    description: Libraries for package and dependency management.
+    description: "Libraries for package and dependency management. Also see [Environment Management](#environment-management)."
     links:
     - title: pip
       description: The package installer for Python.
@@ -1790,7 +1877,7 @@
       description: A tool used to obfuscate Python scripts, bind obfuscated scripts to a fixed machine or expire obfuscated scripts.
       url: https://github.com/dashingsoft/pyarmor
   - title: Configuration Files
-    description: Libraries for storing and parsing configuration options.
+    description: Libraries for storing and parsing configuration options and secrets.
     links:
     - title: configparser
       description: (Python standard library) INI file parser.
@@ -1807,6 +1894,12 @@
     - title: dynaconf
       description: Dynaconf is a configuration manager with plugins for Django and Flask.
       url: https://github.com/dynaconf/dynaconf
+    - title: keyring
+      description: Stores and reads passwords in the operating system's keychain.
+      url: https://github.com/jaraco/keyring
+    - title: hvac
+      description: A Python client for HashiCorp Vault.
+      url: https://github.com/hvac/hvac
   - title: Cryptography
     description: Libraries for cryptographic primitives and secure protocols.
     links:

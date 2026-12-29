@@ -195,6 +195,9 @@
   - title: saas-mrr-cohort-nrr-cli
     description: Zero-dependency, 100% offline Node.js CLI and ESM library for SaaS MRR/ARR waterfalls ($0.00 reconciliation), acquisition-month NRR/GRR cohort matrices, Stripe/Chargebee/Paddle CSV normalization, customer concentration (HHI), and Rule of 40 unit economics. `MIT` `Node.js`
     url: https://github.com/hanzili/saas-mrr-cohort-nrr-cli
+  - title: ad-math-utils
+    description: "Zero-dependency JavaScript/TypeScript and Python library for e-commerce ad math: break-even ROAS, target CPA, A/B test sample size, and cost-cap budget checks. `MIT` `TypeScript/Python`"
+    url: https://github.com/HMadae/ad-math-utils
 - title: Real-time
   links:
   - title: GoAccess
@@ -205,6 +208,9 @@
     url: https://visitorping.com/
 - title: Website analytics
   links:
+  - title: Macaron
+    description: Website analytics for traffic sources and exit pages, with [server-confirmed signup attribution](https://macaron.sh/docs/signup-attribution) for Better Auth and optional Stripe revenue by source. `©` `SaaS`
+    url: https://macaron.sh/
   - title: KISSS
     description: Very minimalistic (KISS) website statistics tool. ([Source Code](https://github.com/kis3/kis3)) `MIT` `Go`
     url: https://kis3.dev
@@ -226,6 +232,9 @@
   - title: AgentCake
     description: A self-hosted AI agent traffic analytics platform. It records each visit as a session replay. `MIT` `Self-Hosted` `Python`
     url: https://github.com/tartini-ai/agent-traffic-analytics
+  - title: Wildcard
+    description: Website visitor identification and AI agent detection that shows which humans and AI agents visit a B2B site and which pages they view. `©` `SaaS`
+    url: https://trywildcard.ai/
 - title: Endpoints
   links:
   - title: Census
@@ -245,36 +254,60 @@
   - title: AuditorIA
     description: Free automated SEO audit for local businesses. Detects HTTPS, meta tags, Schema markup, viewport, and phone visibility in 30 seconds. No registration required. `©` `SaaS`
     url: https://landing-five-dusky-44.vercel.app
+  - title: SearchApi
+    description: "Real-time SERP API: Google web, Maps, Shopping, News, Images and Trends, plus Bing, YouTube, Amazon and other engines, returned as structured JSON with organic positions, ads, AI Overviews and related questions, for rank tracking, keyword research and competitor monitoring. Also offers an MCP server for AI agents. `©` `SaaS`"
+    url: https://www.searchapi.io/
   - title: Serposcope
     description: Serposcope is a free and open-source rank tracker to monitor websites ranking in Google and improve your SEO performances. ([Source Code](https://github.com/serphacker/serposcope)) `MIT` `Java`
     url: https://serposcope.serphacker.com/
+  - title: Moz Domain Authority Scraper
+    description: Bulk checker that returns Domain Authority, Spam Score, linking root domains and top linking pages for a pasted list of domains. Runs on Apify and needs no Moz login. `©` `SaaS`
+    url: https://apify.com/getascraper/moz-scraper
   - title: gsc-hub
     description: "Local self-hosted multi-account hub for Google Search Console: all sites from several Google accounts in one table, aggregated queries and pages, per-site SEO analytics. ([Source Code](https://github.com/izzipizzy/gsc-hub)) `MIT` `Self-Hosted` `TypeScript`"
     url: https://github.com/izzipizzy/gsc-hub
+  - title: SitePulse SEO
+    description: Browser-local technical SEO, WCAG 2.2 AA accessibility, Schema.org JSON-LD, SPF/DKIM/DMARC DNS deliverability, and IndexNow auditing workbench with free live checks and no signup required. `©` `SaaS`
+    url: https://sitepulse.windseed.app/
   - title: FeedPulse
     description: "Free SEO checkers: domain authority, domain rating, SERP position, Google index status, page speed, plus a schema generator. Also serves embeddable traffic and visitor-country widgets. No signup, no paid tier. `©` `SaaS`"
     url: https://feed-pulse.com
   - title: Vaneform
     description: "Free website traffic lookup: estimated monthly visits, traffic sources, top countries, search keywords and similar sites for any domain, no signup required. `©` `SaaS`"
     url: https://vaneform.com/
+  - title: Plainprobe Website SEO & AI Readiness Audit
+    description: Bulk audit of SEO, broken links and AI-crawler readiness (robots.txt rules for GPTBot, ClaudeBot and others, llms.txt), with scores out of 100 and a ranked fix list. `©` `SaaS`
+    url: https://apify.com/plainprobe/website-seo-ai-readiness-audit
   - title: SiteData
     description: website traffic estimation, reverse AdSense lookup, Google Ads advertiser analysis, and Domain Rating lookup. `©` `SaaS`
     url: https://sitedata.dev/
   - title: GeoBuddy
     description: "AI search analytics: tracks whether ChatGPT, Claude, Gemini and Perplexity mention your brand, with rank, share of voice and competitor tracking; free check without signup."
     url: https://geobuddy.co/
+  - title: AI SEO Lab Notes AI crawler check
+    description: "Free check of whether ChatGPT, Claude and Perplexity can read a page: reads the site's robots.txt, the page, llms.txt and the sitemap once each and lists which AI crawlers and assistant fetchers are allowed or blocked. No signup. `©` `SaaS`"
+    url: https://aiseolabnotes.com/check/
   - title: LLM Pulse
     description: AI search analytics for tracking brand mentions, citations, sentiment, and competitor share of voice across ChatGPT, Perplexity, Gemini, Google AI Overviews, and Google AI Mode. `©` `SaaS`
     url: https://llmpulse.ai/
+  - title: HoneyLog
+    description: "Analytics built from your server and CDN logs: shows every AI crawler, bot and human hitting your site, including the requests JavaScript analytics never sees, plus what Googlebot crawls, fake bots and errors. `©` `SaaS`"
+    url: https://honeylog.io/
   - title: SenseGap
     description: "Analytics for the AI crawlers and agents that visit a website (GPTBot, ClaudeBot, PerplexityBot, ChatGPT-User and others): checks bots against their published IP ranges or forward-confirmed reverse DNS where available and marks the rest unverified, shows which pages AI reads and how many visitors AI sends. The bot list and verification rules are open source. ([Demo](https://sensegap.com/demo), [Source Code](https://github.com/tudortotolici/sensegap)) `©` `SaaS`"
     url: https://sensegap.com/
   - title: WebDecoy for WordPress
     description: Local AI crawler and referral analytics. Reports crawler requests reaching WordPress separately from visits referred by AI assistants. The local dashboard works without an account or API key. ([Demo](https://wordpress.org/plugins/webdecoy/?preview=1), [Source Code](https://github.com/WebDecoy/wordpress-plugin)) `GPL-2.0-or-later` `PHP`
     url: https://wordpress.org/plugins/webdecoy/
+  - title: SearchBastion
+    description: "SEO, GEO/AEO, and click-quality analytics platform: scores traffic quality (0-100), flags bot/VPN/datacenter click fraud, unifies GSC, GA4, Microsoft Clarity, and Cloudflare data, and offers 17+ free no-signup diagnostic tools. ([Tracking Script](https://github.com/Vdom328/searchbastion-tracking)) `©` `SaaS`"
+    url: https://searchbastion.com/en
   - title: NotFair
     description: Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads, connecting to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP. Covers site audits, keyword research, meta tags, schema markup, GEO optimization, wasted-spend detection, and creative analysis. ([Source Code](https://github.com/nowork-studio/NotFair)) `MIT`
     url: https://github.com/nowork-studio/NotFair
+  - title: BirchSeek
+    description: "SEO writer that starts from Google Search Console: finds the queries where a site ranks 11 to 30, reads the pages that rank for each one today, and checks each factual claim in the draft against the page it cites. Also tracks AI search visibility (Business plan and up) and has a remote MCP server for agents. `©` `SaaS`"
+    url: https://birchseek.com/
   - title: MessGEO
     description: AI search analytics that tracks how brands appear in ChatGPT, Gemini, Copilot, Google AI Mode and AI Overviews, with daily prompt tracking, share of voice and competitor comparison. `©` `SaaS`
     url: https://messgeo.com/
@@ -290,8 +323,17 @@
   - title: Marmalade
     description: "Open-source AI visibility tracker: asks ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI the questions your buyers ask, records which brands each answer names and cites, and ranks the pages to write or fix. ([Source Code](https://github.com/AlexjComeau/marmalade)) `MIT` `Self-Hosted` `Python`"
     url: https://github.com/AlexjComeau/marmalade
+  - title: SupaSEO
+    description: SEO rank tracker, Google Maps local visibility, technical site audit, and 12-engine AI citation & GEO visibility tracker with 7-day free trial.
+    url: https://supaseo.dev
+  - title: GSC & GA4 Custom Regex Filters
+    description: Copy-paste RE2 regex filters for Google Search Console & GA4 (EN & TR) with an interactive web tool, structured `patterns.json`, and an AI agent `SKILL.md`. ([Source Code](https://github.com/meyiLNET/gsc-custom-regex-filters)) `Open Source` `Web`
+    url: https://meyilnet.github.io/gsc-custom-regex-filters/
 - title: Privacy focused analytics
   links:
+  - title: Privatus Analytics
+    description: Privacy-friendly, cookie-free web analytics. No cookies, fingerprinting or stored IP addresses, and known bots are filtered out. `©` `SaaS`
+    url: https://privatusanalytics.com
   - title: DotRelay
     description: Under-2 KB (1,836 B gzipped) cookie-less web analytics on Cloudflare's edge with built-in server-side Meta CAPI and TikTok Events API conversion relay, WhatsApp click tracking, and a hosted remote MCP server. ([Source Code](https://github.com/getdotrelay/tracker)) `©` `SaaS`
     url: https://dotrelay.app/
@@ -343,9 +385,15 @@
   - title: Offen
     description: Offen is a fair and open web analytics tool. Gain insights while your users have full access to their data. Lightweight, self hosted and free. ([Demo](https://www.offen.dev/try-demo/), [Source Code](https://github.com/offen/offen)) `Apache-2.0` `Go/Docker`
     url: https://www.offen.dev/
+  - title: Quite a Few
+    description: Free, cookie-free web analytics served from a subdomain of your own site. Counts AI crawlers from your server and checks each against its company's published IP list. ([Demo](https://quiteafew.com/demo)) `©` `SaaS`
+    url: https://quiteafew.com/
   - title: Freshlytics
     description: Privacy respecting, cookie free and low resource usage analytics platform. `MIT` `Docker/Nodejs`
     url: https://github.com/sheshbabu/freshlytics
+  - title: StatsRaven
+    description: Self-hosted, chat-first analytics in one Rust binary. Query your logs, visits, product events and agent traces in plain language with your own LLM key, or ask the same questions from Claude and other MCP clients through its MCP server. `©` `Self-Hosted` `Rust`
+    url: https://statsraven.com
   - title: Kindmetrics
     description: Clean privacy-focused website analytics. ([Source Code](https://github.com/kindmetrics/kindmetrics)) `MIT` `Crystal`
     url: https://kindmetrics.io/
@@ -355,6 +403,9 @@
   - title: piratepx
     description: Just a little analytics insight for your personal or indie project. 100% free and open source. ([Demo](https://app.piratepx.com/shared/bGQbUJ-YADC_xIGZaYmyqp-J_PD6O1pkCdHmYdIjUvs53ExsImlzFeou4MCuZRbH), [Source](https://github.com/piratepx/app)) `MIT` `Nodejs`
     url: https://www.piratepx.com/
+  - title: Publytics
+    description: "Cookieless, GDPR-friendly web analytics for publishers and newsrooms: quality pageviews (pages actually read), authors, categories and custom dimensions. `©` `SaaS` `EU`"
+    url: https://publytics.net/
   - title: Piwik PRO
     description: A privacy-friendly alternative to Google Analytics with built-in consent management. Hosted in EU, in your private cloud or on-premises. `©` `SaaS` `Self-Hosted`
     url: https://piwik.pro/
@@ -424,6 +475,9 @@
   - title: Pomelo Analytics
     description: Web analytics for one or many websites, with no measurement cookie and data hosted in Europe. ([Demo](https://app.pomeloanalytics.com/en/demo)) `©` `SaaS`
     url: https://www.pomeloanalytics.com/en/
+  - title: Turba Digital
+    description: "Cookieless web analytics with GA3-style reports: goals, funnels, user flow and segments. Has an MCP server for AI assistants. `©` `SaaS`"
+    url: https://turba.digital/
 - title: Heatmap analytics
   links:
   - title: Crazyegg
@@ -450,6 +504,9 @@
   - title: AnyReplay
     description: session replay with click and scroll heatmaps for websites and tap heatmaps for React Native and Flutter apps (app screens report scroll depth as figures, not as a map), with on-demand translation of the recorded interface. `©` `SaaS`
     url: https://anyreplay.com/
+  - title: PulsePanda
+    description: web analytics with session replay, click and scroll heatmaps, funnels and surveys in one script. Free plan with 1,000 sessions a month. `©` `SaaS`
+    url: https://pulsepanda.dev/
 - title: Analytics layers
   links:
   - title: Keen.io
@@ -458,6 +515,9 @@
   - title: Popcorn Metrics
     description: visual editor to capture events and send to other platforms. `©` `SaaS`
     url: http://www.popcornmetrics.com/
+  - title: TagZ
+    description: Scans a website's tracking tags (GA4, GTM, Meta, TikTok, Microsoft, consent) and reports missing or duplicate tags, tags that fire but send nothing, and what leaves the browser before and after the consent choice. Free scan without signup; paid plans re-check on a schedule. `©` `SaaS`
+    url: https://tagz.site/
   - title: Segment
     description: helps you integrate multiple app analytics tool with one piece of code. `©` `SaaS`
     url: https://segment.com/
@@ -467,12 +527,18 @@
   - title: Analytics npm package
     description: A lightweight, extendable analytics library designed to work with any third-party analytics provider to track page views, custom events, & identify users. Works in browsers & node.js. `©` `SaaS`
     url: https://getanalytics.io/
+  - title: Ellisium Consent Mode v2 Check
+    description: Free, no-signup check that loads a page in a headless browser and shows what GA4, Google Ads and the Meta Pixel send before consent, after Accept and after Reject, plus the Consent Mode v2 defaults. Tracking hits are intercepted, never sent. `©` `SaaS`
+    url: https://ellisium.io/tools/consent-mode-check
   - title: AnalyticsProof
     description: "Automated tracking QA: replays recorded website journeys and alerts when a step's dataLayer push or GA4 hit changes, and checks which tools send data before cookie consent or after rejection. Free plan. `©` `SaaS` `EU`"
     url: https://analyticsproof.com/
   - title: hypequery
     description: Open-source embedded analytics layer for ClickHouse. Define metrics and dimensions once in TypeScript or Python, then serve them as type-safe queries, authenticated HTTP APIs, React hooks and MCP tools for AI agents from your own backend. ([Source Code](https://github.com/hypequery/hypequery)) `Apache-2.0` `TypeScript/Python`
     url: https://hypequery.com
+  - title: geo-consent
+    description: "Region-aware cookie consent and Google Consent Mode v2: consent-first regions, Global Privacy Control, GTM loading only after consent, a React or script banner and a GTM template. ([Demo](https://anvionixlabs.github.io/geo-consent/), [Source Code](https://github.com/AnvionixLabs/geo-consent)) `MIT` `TypeScript`"
+    url: https://github.com/AnvionixLabs/geo-consent
   - title: Trackingplan
     description: Digital analytics agent that audits the tracking your site sends (hits, dataLayer, consent and tag manager changes) and answers questions about it, showing the queries behind each answer. Has an MCP server for AI assistants. `©` `SaaS`
     url: https://www.trackingplan.com/
@@ -548,6 +614,9 @@
   - title: Apparent
     description: "mobile app analytics for iOS and Android makers: live activity from its own SDK plus App Store Connect, Google Play and RevenueCat, all apps on one page. `©` `SaaS`"
     url: https://apparent.fyi/
+  - title: IAP Break-Even
+    description: Estimates cash payback and maximum cost per install for subscription apps from conversion and churn assumptions, with optional local import of RevenueCat transaction exports. ([Calculator](https://dot1226.github.io/iap-break-even/cpi/)) `MIT` `TypeScript`
+    url: https://github.com/Dot1226/iap-break-even
 - title: App store analytics
   links:
   - title: Appfigures
@@ -580,6 +649,9 @@
   - title: GamerScroll
     description: Free, no-login site that saves App Store and Google Play top-grossing and free game charts (US, Japan, Korea, Taiwan, China) and Steam concurrent players every day, with per-game rank history, country × store chart pages, and embeddable rank badges. `©` `SaaS`
     url: https://gamerscroll.com/
+  - title: Appcanto
+    description: "Unified mobile app revenue and analytics platform combining App Store Connect, Google Play, AdMob, AdSense, and GA4 in one dashboard and a hosted remote Streamable HTTP MCP server (21 tools: 12 read-only Finance + 9 Admin via Personal Bearer token) for payouts, ASO keyword ranks, subscriptions, installs, and user reviews. ([MCP Server](https://github.com/Younkyum/appcanto-mcp)) `©` `SaaS`"
+    url: https://appcanto.com/
 - title: Attribution tracking
   links:
   - title: Adjust
@@ -615,6 +687,9 @@
   - title: UTM Redirect Hop Checker
     description: "Browser tool for campaign attribution QA: identifies where a captured redirect drops or changes a UTM parameter from a local Chromium HAR or TSV, without crawling the live URL. `©` `SaaS`"
     url: https://kit.chcbz.net/tools/redirect-utm-hop-check/
+  - title: SpokesX Video Ad ROAS & UTM Calculator
+    description: free browser-only break-even CPA, net ROAS, creative refresh cadence, and CSV/JSON campaign UTM builder for short-form video ads, with nothing leaving the browser. `©` `SaaS`
+    url: https://www.spokesx.com/tools/short-form-video-ad-roas-calculator
   - title: Appy
     description: Smart links and mobile SDKs for deep linking, install attribution, and in-app event and revenue tracking. SDK features require an Enterprise plan. `©` `SaaS`
     url: https://appy.to/
@@ -630,6 +705,9 @@
   - title: 500Toolbox UTM Link Builder
     description: free UTM campaign URL builder with platform presets, live preview, auto formatting and bulk variants for any analytics platform that reads UTM parameters. `©` `SaaS`
     url: https://www.500toolbox.com/tools/marketing/utm-link-builder
+  - title: Field Note Tools UTM Builder
+    description: free GA4 campaign URL builder that checks required fields, flags inconsistent values such as capital letters and spaces, and replaces any existing UTM tags while keeping other query parameters. No sign-up, runs in the browser. `©` `SaaS`
+    url: https://fieldnote-tools.site/en/web/utm-builder/
 - title: Social media analytics
   description: Often there is no clear differentiation between social media management and analytics as most the tools provide analytics.
   links:
@@ -660,6 +738,9 @@
   - title: Hootsuite
     description: Social media management dashbaord. `©` `SaaS`
     url: https://hootsuite.com/
+  - title: OffMedian
+    description: Find public X posts that outperform the author's usual reach by comparing views with the median for their recent posts. `©` `SaaS`
+    url: https://offmedian.com/
   - title: SocialBu
     description: AI-powered social media management and analytics platform with scheduling, monitoring, and automation. `©` `SaaS`
     url: https://socialbu.com/
@@ -687,6 +768,9 @@
   - title: twtData
     description: X (Twitter) follower, following and tweet exports to CSV, plus an X trends archive by country. `©` `SaaS`
     url: https://twtdata.com/
+  - title: FanOwl
+    description: "Social media data API: public profiles, posts, comments, transcripts and ad libraries from TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Threads as JSON, with a hosted MCP server. `©` `SaaS`"
+    url: https://fanowl.dev
   - title: LurkAPI
     description: "Social media data API: public profiles, follower counts, posts and comments from TikTok, Instagram, YouTube, X, Reddit and 11 more platforms as JSON. `©` `SaaS`"
     url: https://lurkapi.com
@@ -705,6 +789,9 @@
   - title: Nolyn Reels Views Checker
     description: Adds views, likes and comments to a supplied list of Instagram Reel links. `©` `SaaS`
     url: https://www.nolyn.ai/tools/instagram-reels-views-checker
+  - title: TranscriptFetch
+    description: Transcript API for YouTube, TikTok and Instagram videos with timestamps, plus YouTube search, channel and playlist listings, as JSON. `©` `SaaS`
+    url: https://transcriptfetch.com
 - title: Developer analytics
   links:
   - title: Aidealy
@@ -754,12 +841,18 @@
   - title: DataPallas
     description: Business intelligence platform with interactive dashboards, pivot tables and pixel-perfect report generation. `SSPL-1.0` `Source Available`
     url: https://github.com/flowkraft/datapallas
+  - title: FlashBoard
+    description: Embed PostgreSQL dashboards in Next.js with per-tenant viewer sessions, or render the same metric in React and ECharts. ([Source Code](https://github.com/NexusFox88/FlashBoard)) `MIT` `TypeScript` `Self-Hosted`
+    url: https://nexusfox88.github.io/FlashBoard/nextjs-postgres-embedded-analytics/
   - title: Freeboard
     description: open source real-time dashboard builder for IOT and other web mashups. `©` `SaaS`
     url: https://github.com/Freeboard/freeboard
   - title: Geckoboard
     description: dashboard for key metrics in one place. `©` `SaaS`
     url: https://www.geckoboard.com/
+  - title: Rybbit Mobile
+    description: Unofficial Android and iOS client for Rybbit that shows dashboards, sessions, goals, funnels and Core Web Vitals from a self-hosted or cloud instance; sends anonymous usage statistics unless turned off in Settings. ([Source Code](https://github.com/nks-hub/rybbit-app)) `GPL-3.0` `Dart`
+    url: https://github.com/nks-hub/rybbit-app
   - title: GoatCounter Dashboard
     description: Modern analytics dashboard for GoatCounter with interactive charts, choropleth world map, and demo mode. Single HTML file, no build step, no server. ([Demo](https://abhishekhsingh.github.io/goatcounter-dashboard), [Source Code](https://github.com/abhishekhsingh/goatcounter-dashboard)) `MIT` `JavaScript`
     url: https://github.com/abhishekhsingh/goatcounter-dashboard
