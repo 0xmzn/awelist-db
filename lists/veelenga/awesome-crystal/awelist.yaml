@@ -20,7 +20,7 @@
     url: https://github.com/unn4m3d/crystaledge
   - title: crystalg
     description: A Generic Algorithm Library
-    url: https://github.com/tobyapi/crystalg
+    url: https://github.com/tobiasgsmollett/crystalg
   - title: crystalline
     description: A collection of containers and algorithms
     url: https://github.com/jtomschroeder/crystalline
@@ -83,9 +83,6 @@
     url: https://github.com/spider-gazelle/verhoeff
 - title: Blockchain
   links:
-  - title: Axentro
-    description: A custom blockchain platform
-    url: https://github.com/Axentro/Axentro
   - title: Cocol
     description: A minimal blockchain testbed
     url: https://github.com/cocol-project/cocol
@@ -136,9 +133,6 @@
   - title: pcap.cr
     description: Bindings for libpcap
     url: https://github.com/maiha/pcap.cr
-  - title: pledge.cr
-    description: Bindings for OpenBSD's `pledge(2)`
-    url: https://github.com/chris-huxtable/pledge.cr
   - title: serialport.cr
     description: Bindings for [libserialport](https://github.com/sigrokproject/libserialport) library
     url: https://github.com/Sija/serialport.cr
@@ -392,7 +386,7 @@
     url: https://github.com/splattael/hashids.cr
   - title: prime
     description: A prime number generator
-    url: https://github.com/wontruefree/prime
+    url: https://github.com/jkthorne/prime
 - title: Database Drivers/Clients
   links:
   - title: couchdb.cr
@@ -401,6 +395,9 @@
   - title: cryomongo
     description: MongoDB driver
     url: https://github.com/elbywan/cryomongo
+  - title: crystal-click
+    description: ClickHouse client with Native TCP, HTTP and offline MergeTree reads
+    url: https://github.com/skuznetsov/crystal-click
   - title: crystal-db
     description: Common db api
     url: https://github.com/crystal-lang/crystal-db
@@ -422,20 +419,12 @@
   - title: crystal-sqlite3
     description: SQLite3 bindings
     url: https://github.com/crystal-lang/crystal-sqlite3
-  - title: leveldb
-    description: Crystal bindings for LevelDB
-    url: https://github.com/crystal-community/leveldb
   - title: rocksdb.cr
     description: RocksDB client
     url: https://github.com/maiha/rocksdb.cr
   - title: surrealdb.cr
     description: Unoffical SurrealDB HTTP & Websocket Client
     url: https://github.com/yorci/surrealdb.cr
-- title: Database Tools
-  links:
-  - title: migrate
-    description: A simpler database migration tool with transactions
-    url: https://github.com/vladfaust/migrate.cr
 - title: Debugging
   links:
   - title: backtracer.cr
@@ -449,15 +438,9 @@
   - title: Athena Dependency Injection
     description: Robust dependency injection service container framework
     url: https://github.com/athena-framework/dependency-injection
-  - title: Crystal-DI
-    description: Lightweight DI Container
-    url: https://github.com/funk-yourself/crystal-di
   - title: HardWire
     description: A compile-time non-intrusive dependency injection system
-    url: https://github.com/jerometwell/hardwire
-  - title: syringe
-    description: A simple and basic dependency injection shard for crystal
-    url: https://github.com/Bonemind/syringe
+    url: https://github.com/rwnx/hardwire
 - title: Email
   links:
   - title: carbon
@@ -477,9 +460,6 @@
   - title: asdf-crystal
     description: Plugin for asdf version manager
     url: https://github.com/marciogm/asdf-crystal
-  - title: crenv
-    description: Crystal version manager
-    url: https://github.com/crenv/crenv
   - title: rcm.cr
     description: Redis Cluster Manager
     url: https://github.com/maiha/rcm.cr
@@ -531,10 +511,10 @@
     url: https://github.com/kemalcr/kemal-session
   - title: mochi
     description: "Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more"
-    url: https://github.com/awcrotwell/mochi
+    url: https://github.com/andrewc910/mochi
   - title: motion.cr
     description: Object oriented frontend library for Amber
-    url: https://github.com/awcrotwell/motion.cr
+    url: https://github.com/andrewc910/motion.cr
   - title: multi-auth
     description: Standardized multi-provider OAuth2 authentication (inspired by omniauth)
     url: https://github.com/msa7/multi_auth
@@ -596,8 +576,8 @@
 - title: HTML Builders
   links:
   - title: blueprint
-    description: Write reusable and testable HTML templates in plain Crystal
-    url: https://github.com/gunbolt/blueprint
+    description: Write reusable and testable view templates (HTML, SVG, Forms) in plain Crystal.
+    url: https://codeberg.org/gunbolt/blueprint
   - title: form_builder.cr
     description: Dead simple HTML form builder for Crystal with built-in support for many popular UI libraries such as Bootstrap
     url: https://github.com/westonganger/form_builder.cr
@@ -620,9 +600,6 @@
   - title: Cable
     description: An ActionCable "port" to Crystal, framework agnostic, 100% compatible with the ActionCable JS Client
     url: https://github.com/cable-cr/cable
-  - title: cossack
-    description: Simple flexible HTTP client
-    url: https://github.com/crystal-community/cossack
   - title: crest
     description: Simple HTTP and REST client, inspired by the Ruby's RestClient gem
     url: https://github.com/mamantoha/crest
@@ -638,12 +615,6 @@
   - title: halite
     description: Crystal HTTP Requests with a chainable REST API, built-in sessions and loggers
     url: https://github.com/icyleaf/halite
-  - title: http-multiserver.cr
-    description: Mounting multiple servers via routes (a.k.a. URL mapping)
-    url: https://github.com/vladfaust/http-multiserver.cr
-  - title: http-params-serializable
-    description: HTTP params (de)serialization, applicable to URL queries and URL-encoded forms
-    url: https://github.com/vladfaust/http-params-serializable
   - title: http-protection
     description: Protection against typical web attacks
     url: https://github.com/rogeriozambon/http-protection
@@ -690,9 +661,6 @@
   - title: charly
     description: Charly Programming Language
     url: https://github.com/charly-lang
-  - title: cltk
-    description: A crystal port of the Ruby Language Toolkit
-    url: https://github.com/ziprandom/cltk
   - title: crisp
     description: Lisp dialect implemented with Crystal
     url: https://github.com/rhysd/Crisp
@@ -719,9 +687,6 @@
   - title: crystal-i18n
     description: An internationalization library inspired by Ruby-I18n
     url: https://github.com/crystal-i18n/i18n
-  - title: i18n.cr
-    description: Internationalization shard
-    url: https://github.com/vladfaust/i18n.cr
   - title: Lens
     description: A multiformat internationalization (i18n) shard for Crystal. Supports Gettext, Ruby YAML, etc.
     url: https://github.com/syeopite/lens
@@ -781,18 +746,12 @@
   - title: burocracia.cr
     description: burocracia.cr the dependecyless shard to validate, generate and format Brazilian burocracias such as CPF, CNPJ and CEP
     url: https://github.com/vinibrsl/burocracia.cr
-  - title: callbacks
-    description: Expressive callbacks module
-    url: https://github.com/vladfaust/callbacks.cr
   - title: circuit_breaker
     description: Implementation of the circuit breaker pattern
     url: https://github.com/TPei/circuit_breaker
   - title: cpf_cnpj
     description: Provide utilities for validating and formatting CPF and CNPJ identifiers
     url: https://codeberg.org/gunbolt/cpf_cnpj
-  - title: CrSignals
-    description: Signals/slots notification library
-    url: https://github.com/firejox/CrSignals
   - title: crystal-binary_parser
     description: Binary parser
     url: https://github.com/DanSnow/crystal-binary_parser
@@ -1148,9 +1107,6 @@
   - title: minitest.cr
     description: Library for unit tests and assertions
     url: https://github.com/ysbaddaden/minitest.cr
-  - title: mocks.cr
-    description: Mocking library for Crystal
-    url: https://github.com/waterlink/mocks.cr
   - title: selenium.cr
     description: Selenium client for interacting with web pages for browser automation
     url: https://github.com/crystal-loot/selenium.cr
@@ -1189,18 +1145,9 @@
   - title: crystal-consul
     description: Consul API client
     url: https://github.com/rogerwelin/crystal-consul
-  - title: crystal-darksky
-    description: Wrapper for the [Dark Sky](https://darksky.net) API
-    url: https://github.com/sb89/crystal-darksky
-  - title: crystal-swapi
-    description: Star Wars API (SWAPI) wrapper
-    url: https://github.com/sb89/crystal-swapi
   - title: crystal_slack
     description: A tool that parses Slack slash commands or send incoming web hooks
     url: https://github.com/manastech/crystal_slack
-  - title: GDAX
-    description: GDAX REST and WebSocket API Wrapper with request signing
-    url: https://github.com/mccallofthewild/gdax
   - title: gitlab.cr
     description: GitLab API wrapper
     url: https://github.com/icyleaf/gitlab.cr
@@ -1213,9 +1160,6 @@
   - title: kube-client.cr
     description: Kubernetes API Client
     url: https://github.com/spoved/kube-client.cr
-  - title: mixpanel-crystal
-    description: A library for sending events to Mixpanel
-    url: https://github.com/petoem/mixpanel-crystal
   - title: mollie.cr
     description: "[Mollie](https://www.mollie.com/en/) Payments API wrapper (Creditcard, PayPal, Apple Pay, Sofort, Klarna, ...)"
     url: https://github.com/wout/mollie.cr
@@ -1234,9 +1178,6 @@
   - title: tmdb.cr
     description: The Movie DB (TMDb) api wrapper
     url: https://github.com/mmacia/tmdb.cr
-  - title: twitter-crystal
-    description: A library to access the Twitter API
-    url: https://github.com/sferik/twitter-crystal
   - title: web_finger
     description: A WebFinger (https://tools.ietf.org/html/rfc7033) client
     url: https://github.com/toddsundsted/web_finger
@@ -1256,9 +1197,6 @@
   - title: Athena Validator
     description: Robust & flexible validation framework
     url: https://github.com/athena-framework/validator
-  - title: validations
-    description: Validations mixin
-    url: https://github.com/vladfaust/validations.cr
   - title: validator
     description: Data check and validation
     url: https://github.com/Nicolab/crystal-validator
@@ -1404,12 +1342,6 @@
     url: http://shards.info/
 - title: Tools
   links:
-  - title: ast_helper
-    description: Helper tool to debug parser and formatter
-    url: https://github.com/bcardiff/crystal-ast-helper
-  - title: crystal-base
-    description: CentOS base docker image for Crystal development
-    url: https://github.com/ruivieira/crystal-base
   - title: crystal-dash-docset
     description: "[Dash](https://kapeli.com/dash) docset generator"
     url: https://github.com/Sija/crystal-dash-docset
@@ -1436,9 +1368,6 @@
       url: https://github.com/weirdbricks/krikri
   - title: Editor Plugins
     links:
-    - title: acmecrystal
-      description: Reformats crystal code in acme
-      url: https://github.com/ilanpillemer/acmecrystal
     - title: crystal-tools
       description: Enables built in tools in Crystal compiler
       url: https://atom.io/packages/crystal-tools
@@ -1457,9 +1386,6 @@
     - title: lite-plugin-crystal
       description: Crystal support for the [Lite-XL](https://lite-xl.com/en/) editor
       url: https://github.com/Tamnac/lite-plugin-crystal
-    - title: crystal-spacemacs-layer
-      description: Spacemacs contribution layer for Crystal
-      url: https://github.com/juanedi/crystal-spacemacs-layer
     - title: sublime-crystal
       description: Crystal syntax highlighting for sublime Text
       url: https://github.com/crystal-lang-tools/sublime-crystal
@@ -1469,9 +1395,6 @@
     - title: vim-crystal
       description: Vim filetype support for Crystal
       url: https://github.com/vim-crystal/vim-crystal
-    - title: vim-slang
-      description: Vim filetype support for Slang Templating Engine
-      url: https://github.com/elorest/vim-slang
     - title: vscode-crystal-lang
       description: Formatter, linter and syntax highlighting for `cr` and `ecr` files
       url: https://github.com/crystal-lang-tools/vscode-crystal-lang

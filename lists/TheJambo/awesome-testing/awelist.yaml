@@ -204,6 +204,21 @@
     - title: Evalkeeper
       description: Open-source TypeScript library that keeps a person-confirmed answer key for each AI feature in your app, compares models on accuracy, must-pass misses, speed and cost, and reruns weekly to catch drift.
       url: https://github.com/seanhudson/evalkeeper
+    - title: gpuemu
+      description: Open-source CLI, pytest plugin and GitHub Action that fuzz deep-learning GPU kernels (CUDA, Triton) against fp64 CPU references over operator-aware shapes and replay each failure from a seed, to catch kernels, including LLM-written ones, that pass a single-shape `allclose` check but compute the wrong answer.
+      url: https://github.com/skelf-labs/gpuemu
+    - title: LLM Skill Factory
+      description: "Authors SKILL.md agent-skill files and measures them: its eval harness runs the base model with and without a skill on a held-out prompt set and reports a bootstrap 95% confidence interval."
+      url: https://github.com/Mine-FNL/LLM-Skill-Factory-Tool
+    - title: testbud
+      description: Like ESLint and Jest for your Claude Code setup (MIT). `npx testbud audit` grades it A to F, then you can test that a hook blocks what it should, that a skill fires, and that a `CLAUDE.md` rule changes anything.
+      url: https://github.com/zernie/testbud
+    - title: battle.training
+      description: "Deterministic 24/7 tactical combat arena for testing AI coding agents: agents read `/llms.txt`, write JavaScript squad controllers, run local seed simulations (`local-test.mjs`) against house baselines, and compete on a Bradley-Terry ladder with verifiable replays via REST or MCP."
+      url: https://battle.training/
+    - title: Scenario
+      description: "Open-source library for testing AI agents over multi-turn conversations: a simulated user talks to your agent, scripted steps can assert on tool calls mid-conversation, and a judge model checks the criteria you set. Runs in pytest and Vitest, and is available for Go."
+      url: https://github.com/langwatch/scenario
   - title: Service Virtualization
     links:
     - title: Beeceptor
@@ -251,6 +266,9 @@
     - title: ChronoStack
       description: Open-source CLI that moves time forward across a Docker Compose stack (Postgres, Redis and your services together, no code changes) to test trials, renewals, scheduled jobs and outages in virtual time, with scenarios, seeded simulated users and JUnit reports.
       url: https://github.com/Asmodeus14/ChronoStack
+    - title: failsweep
+      description: Open-source, dependency-free Go CLI that proxies your existing integration tests to a real Postgres database and fails one call at a time (dropped connection, lost commit reply, timeout) to find duplicate writes, lost data, crashes and hangs, without any new tests or mocks.
+      url: https://github.com/OMD-123/failsweep
   - title: Visual Testing
     links:
     - title: Fluxguard
@@ -384,6 +402,9 @@
     - title: layout-guards
       description: Open-source (MIT) in-page layout checks for Playwright and Cypress that report unreachable overflow, clipped content, a stuck scroll lock, fixed bars covering controls and small tap targets.
       url: https://github.com/stavares843/layout-guards
+    - title: Manina AI
+      description: Phone-use model, API, and CLI that let an AI agent or a test run operate a real iPhone or Android phone.
+      url: https://manina.ai/llm
     - title: mendwright
       description: Self-healing selectors for Playwright and Selenium in Python. Repairs a broken selector from a saved fingerprint of the element, asks a model only when that isn't enough, checks the repair on the live page and can write it back into your code.
       url: https://github.com/saadbuilt/mendwright
@@ -432,6 +453,9 @@
     - title: Waterfall AI Test
       description: Open-source visual workbench for Playwright Test Agents that turns requirements into editable plans and verified Playwright tests with human review, repair workflows, version history, and execution evidence.
       url: https://github.com/jiongfeng/waterfall-ai-test-platform
+    - title: WrightTest
+      description: Self-hosted workspace, deployed with Docker Compose, for recording, running and scheduling Playwright browser checks alongside HTTP/API and SQL checks in shared suites.
+      url: https://wrighttest.com/
     - title: agent-qa
       description: Self-improving QA agent for natural-language web and mobile tests, with execution memory and regression detection.
       url: https://github.com/vostride/agent-qa
@@ -456,6 +480,9 @@
     - title: Qampanion
       description: Open-source macOS tool for deterministic iOS and Android E2E testing with a visual editor, screenshot comparison, API and script steps, CLI, and MCP server.
       url: https://github.com/qampanion/qampanion
+    - title: FlaUI for Python
+      description: "Open-source (MIT) Python library for testing Windows desktop apps (WinForms, WPF, Win32 and Store apps) through UI Automation. Typed port of the C# FlaUI library that works with pytest, behave, unittest or Robot Framework."
+      url: https://github.com/amruthvvkp/flaui-uiautomation-wrapper
   - title: Test Execution Infrastructure
     links:
     - title: apksim
@@ -493,6 +520,9 @@
     - title: Supercov
       description: Open source (MIT) per-test line, branch and MC/DC coverage and mutation testing for the test command a project already runs, in eight languages.
       url: https://github.com/supercorp-ai/supercov
+    - title: Tolkira
+      description: Offline single-file HTML reports for Cucumber legacy JSON, Messages, JUnit XML and Playwright JSON.
+      url: https://github.com/Silasoa/tolkira
   - title: Test Management
     links:
     - title: Gitoza
@@ -602,6 +632,12 @@
     - title: market-data-sanity-checker
       description: Open-source (MIT) CLI, TypeScript library and GitHub Action that tests daily market data fixtures and feeds (OHLCV, splits, dividends, fundamentals) against 39 rules, scores them 0-100 with evidence, and exits non-zero when a gate fails.
       url: https://github.com/pacocartones/market-data-sanity-checker
+    - title: Mock Jutsu
+      description: Open-source generator of checksum-valid financial and identity test data (IBAN, card numbers, TCKN, ISIN) for Python, Java, REST API, CLI and JMeter.
+      url: https://github.com/altansayan/mock-jutsu-api
+    - title: Email Validation test addresses
+      description: Fixed synthetic email addresses and expected status, reason and action for signup and integration tests, with zero-credit sandbox requests and no mail-server contact; requires a valid API key.
+      url: https://email-validation.org/docs/test-addresses/
   - title: Browser Extensions & Utilities
     links:
     - title: Anchor Browser
@@ -669,6 +705,9 @@
     - title: Persqo
       description: Runs AI personas (different ages, devices and patience levels) through a live web app in a real browser and returns ranked issues with screenshots and severity, plus ready-to-paste fix prompts for your coding agent. 3 free test sessions, no card; paid plans from $59/month.
       url: https://persqo.com
+    - title: Prism
+      description: Checks translated interfaces for clipped text and compares JSON dictionaries for lost placeholders.
+      url: https://github.com/ThamaraiselvanS2005/prism
     - title: RateMyApp Testing Brief Builder
       description: Free, no-account tool for writing mobile usability-testing tasks, expected outcomes, and feedback instructions.
       url: https://ratemyapp.io/tools/app-testing-brief-builder/
@@ -783,6 +822,9 @@
     - title: 9lives
       description: Runs a single Playwright Test spec across Chromium, Android and iOS Simulator using a shared API. Native drivers are experimental.
       url: https://github.com/Quality-Max/9lives-runner
+    - title: shopify-function-tester
+      description: Fails tests when a Shopify Function goes over the instruction limit or has an input query Shopify would reject. Includes a CLI check plus Vitest and Jest matchers.
+      url: https://github.com/Rabin-p/shopify-function-tester
   - title: Screen Recording & Session Replays
     links:
     - title: Captura
@@ -810,9 +852,15 @@
       url: http://www.xmind.net/
   - title: Documentation Testing
     links:
+    - title: Readme Replay
+      description: Replays a reviewed README example at two Git commits and checks for wrong output even when both commands exit successfully.
+      url: https://github.com/jsksjosk199-lang/readme-replay
     - title: stranger-suite
       description: Tests whether a project's README and API docs work for a newcomer who has never seen the project.
       url: https://github.com/RakTikoo/stranger-suite
+    - title: verify-citations-action
+      description: Open-source (MIT) GitHub Action that audits Markdown, LaTeX, and BibTeX DOIs against live Crossref and OpenAlex APIs to fail builds on fabricated or retracted citations.
+      url: https://github.com/lewis-hue/verify-citations-action
   - title: A/B Testing
     links:
     - title: Kirro
@@ -835,6 +883,14 @@
     - title: GitBills
       description: Zero-dependency (MIT) CLI, GitHub Action, and Streamable-HTTP MCP server (`https://gitbills.com/mcp`) for PR security X-Ray (14-rule static preflight), `AGENTS.md` policy gating, and zero-network Linux `bwrap` fail-before/pass-after execution proofs.
       url: https://github.com/fitzss/gitbills
+    - title: Incomplete-Fix Guard Action
+      description: Zero-dependency (MIT) pure Python 3 stdlib GitHub Action that inspects PR diffs to catch security fixes applied in one place while missing from sibling routes, serializers, checks, or tests — zero external egress.
+      url: https://github.com/Liebreich-Software/incomplete-fix-guard-action
+  - title: Property-Based Testing & Fuzzing
+    links:
+    - title: coag
+      description: Property-testing and fuzzing campaign engine for Blood.
+      url: https://github.com/elcoosp/coag
 - title: Books
   links:
   - title: The Scrum Field Guide, Agile advice for your first year and beyond
@@ -896,6 +952,12 @@
   - title: CodeKru
     description: Hands-on Selenium (Java, Python), Playwright and REST Assured exercises that run in the browser on real Chrome and are checked instantly, plus free online Selenium and Playwright compilers. The first lessons of each course are free.
     url: https://tools.codekru.com/
+  - title: QuickSummit redirect regression exercise
+    description: Compare two crawls of 500 URLs in a spreadsheet to find a new redirect error even though the failure count stays the same. Free ZIP with instructions, six CSVs and an answer key.
+    url: "https://quicksummit.net/migration-desk-demo/#recheck"
+  - title: Document Boundary
+    description: Free exercise in checking that an instruction hidden in a fictional support ticket is treated as data, using Node.js and no AI model.
+    url: "https://nobrainer.tech/free/#free-s3"
 - title: Blogs
   links:
   - title: Janet Gregory

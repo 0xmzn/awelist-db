@@ -133,6 +133,12 @@
     - title: "`@traceai/genkit`"
       description: Span processor that sends Genkit's OpenTelemetry spans for flows, models and tools to Future AGI for tracing.
       url: https://docs.futureagi.com/docs/integrations/traceai/genkit
+    - title: "`taintwall`"
+      description: "Guard for Genkit tool calls (`genkitGuard`, `guardGenkitTools` from `taintwall/adapters/genkit`): after a tool that the policy marks as a taint source returns outside text, policy-routed tool calls that write or send data wait for a person's approval of that exact call (unless marked `safeWhenTainted`). Text and data parts of tool results are redacted; media parts pass through."
+      url: https://github.com/avinashgaurav/taintwall/blob/main/docs/adapters.md
+    - title: "`genkitx-automatio`"
+      description: Tools to give a task to an Automatio AI agent, search the web, read a page and take a screenshot.
+      url: https://github.com/automatio-co/automatio-js/tree/main/packages/genkit
   - title: "Python - Official"
     links:
     - title: "`google-genai`"
@@ -199,6 +205,9 @@
     - title: "`opentelemetry`"
       description: Plugin for OpenTelemetry to monitor Genkit applications.
       url: https://github.com/xavidop/genkit-opentelemetry-go
+    - title: "`langwatch`"
+      description: Go package that sends Genkit's OpenTelemetry spans for flows, models and tools to LangWatch for tracing.
+      url: https://langwatch.ai/docs/integration/go/integrations/genkit
   - title: "Dart - Official"
     links:
     - title: "`genkit`"
