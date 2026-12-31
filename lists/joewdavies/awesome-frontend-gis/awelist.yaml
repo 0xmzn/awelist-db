@@ -3,6 +3,9 @@
   - title: Mapping
     description: "Libraries for creating web maps:"
     links:
+    - title: 3DTilesRendererJS
+      description: Renders 3D Tiles in Three.js and Babylon.js.
+      url: https://github.com/NASA-AMMOS/3DTilesRendererJS
     - title: antvis L7
       description: Large-scale WebGL-powered Geospatial Data Visualization.
       url: https://github.com/antvis/L7
@@ -54,6 +57,9 @@
     - title: Leaflet-Geoman
       description: Drawing, editing and snapping plugin for Leaflet.
       url: https://github.com/geoman-io/leaflet-geoman
+    - title: leaflet-geosearch
+      description: Search control and geocoding providers for Leaflet, with OpenStreetMap, Photon, Esri, Google and more.
+      url: https://github.com/smeijer/leaflet-geosearch
     - title: Leaflet.markercluster
       description: Marker clustering plugin for Leaflet.
       url: https://github.com/Leaflet/Leaflet.markercluster
@@ -63,6 +69,9 @@
     - title: maplibre
       description: It originated as an open-source fork of mapbox-gl-js, before their switch to a non-OSS license in December 2020.
       url: https://github.com/maplibre/maplibre-gl-js
+    - title: maplibre-contour
+      description: Renders contour lines from elevation tiles in MapLibre GL JS.
+      url: https://github.com/onthegomap/maplibre-contour
     - title: MapTalks.js
       description: An open-source JavaScript library for integrated 2D/3D maps.
       url: https://github.com/maptalks/maptalks.js
@@ -147,6 +156,9 @@
     - title: geoviz
       description: A d3-compatible JavaScript library for designing thematic maps.
       url: https://github.com/riatelab/geoviz
+    - title: h3-js
+      description: JavaScript version of H3, a hexagon-based geospatial indexing system.
+      url: https://github.com/uber/h3-js
     - title: JSTS
       description: JavaScript Topology Suite.
       url: https://github.com/bjornharrtell/jsts
@@ -156,6 +168,9 @@
     - title: loaders.gl
       description: Loaders for geospatial and 3D formats such as MVT, Shapefile, 3D Tiles, LAS/LAZ and COG.
       url: https://github.com/visgl/loaders.gl
+    - title: Mailwoman
+      description: Browser and Node.js neural postal-address parser and offline geocoder running via WebGPU/WebAssembly and SQLite, with a MapLibre GL JS geocoder control.
+      url: https://github.com/sister-software/mailwoman
     - title: math.gl
       description: JavaScript math library focused on Geospatial and 3D use cases.
       url: https://github.com/uber-web/math.gl
@@ -177,6 +192,12 @@
     - title: statsbreaks
       description: Split a quantitative dataset into classes for thematic mapping.
       url: https://github.com/riatelab/statsbreaks
+    - title: Supercluster
+      description: Very fast point clustering for browsers and Node.js.
+      url: https://github.com/mapbox/supercluster
+    - title: togeojson
+      description: Converts KML, GPX, and TCX to GeoJSON.
+      url: https://github.com/placemark/togeojson
     - title: topoJSON
       description: Convert GeoJSON to TopoJSON for use in D3 maps.
       url: https://github.com/topojson/topojson
@@ -198,6 +219,9 @@
   - title: Remote Sensing
     description: "Resources for frontend earth observation and remote sensing:"
     links:
+    - title: Copernicus Browser
+      description: Explore, compare, and download Sentinel satellite imagery.
+      url: https://browser.dataspace.copernicus.eu/
     - title: EOSDIS Worldview
       description: Interactive interface for browsing global, full-resolution satellite imagery.
       url: https://github.com/nasa-gibs/worldview
@@ -270,6 +294,9 @@
     - title: Ookla internet speed data
       description: Global network performance metrics.
       url: https://github.com/teamookla/ookla-open-data
+    - title: OpenAddresses
+      description: Global collection of open address, building, and parcel data.
+      url: https://openaddresses.io/
     - title: OpenAerialMap
       description: Open service for accessing licensed imagery.
       url: https://openaerialmap.org/
@@ -282,6 +309,9 @@
     - title: Open Topography
       description: High-resolution topography data and tools.
       url: https://opentopography.org/
+    - title: Overture Maps
+      description: Open global data for buildings, places, transportation, and boundaries.
+      url: https://overturemaps.org/
     - title: Sentinel Hub custom scripts
       description: Repository of custom scripts for Sentinel Hub.
       url: https://github.com/sentinel-hub/custom-scripts
@@ -495,8 +525,8 @@
   - title: biblical-atlas
     description: A map and a timeline of the Bible that move with a single date, from Adam to John on Patmos, with every fact linked to its source. Open-source static site built with MapLibre GL, in Spanish.
     url: https://biblical-atlas.geiser.cloud/
-  - title: Castlemap
-    description: The world's 7,044 great castles, fortresses and palaces on one night map, built from Wikidata.
+  - title: CastleMap
+    description: The world's great castles, fortresses, palaces and ruins on one night map, each with a page of its own, built from Wikidata.
     url: https://thecastlemap.com/
   - title: China Culture Literati Journeys
     description: Interactive historical GIS and spatio-temporal storytelling map tracing the lifetime journeys and exile routes of classical Chinese thinkers.
@@ -519,9 +549,6 @@
   - title: Europe Beach Map
     description: Every notable European beach on one map, with sea temperature, sand and best season for each.
     url: https://europebeachmap.com/
-  - title: FilmMap
-    description: "Where films and television were actually shot: 15,272 filming locations across 161 countries, each one traced to a Wikidata statement."
-    url: https://thefilmmap.com/
   - title: Forest Fires Map
     description: Interactive web map of forest fires.
     url: https://forest-fires-map.vercel.app/
@@ -540,9 +567,18 @@
   - title: Map of the Roman transport network
     description: The Stanford Geospatial Network Model of the Roman World.
     url: https://orbis.stanford.edu/
+  - title: MarineTraffic
+    description: Live global map of ship positions and vessel traffic from AIS data.
+    url: https://www.marinetraffic.com/
+  - title: Movie Scene Map
+    description: "Where films and television were actually shot: 40,786 places across 192 countries, each one traced to its source."
+    url: https://moviescenemap.com/
   - title: Old Maps Online
     description: Browse historical places and search for old maps with timeline.
     url: https://www.oldmapsonline.org/
+  - title: Open Infrastructure Map
+    description: Power, telecoms, oil, gas, and water infrastructure from OpenStreetMap.
+    url: https://openinframap.org/
   - title: OpenHistoricalMap
     description: Collaborative time-slider map of the world's historical features, built on the OpenStreetMap stack.
     url: https://www.openhistoricalmap.org/
@@ -576,9 +612,15 @@
   - title: WebGL Wind
     description: A WebGL-powered visualization of wind power. Capable of rendering up to 1 million wind particles at 60fps.
     url: https://github.com/mapbox/webgl-wind
+  - title: World Train Map
+    description: "The passenger train routes that run today, worldwide: 1,602 routes in 120 countries, from high-speed lines to night trains and heritage railways, each with its facts."
+    url: https://worldtrainmap.com/
 - title: Web apps
   description: "Plug-and-play geospatial web apps:"
   links:
+  - title: Allmaps
+    description: Curate, georeference, and explore digitised historical maps from IIIF collections.
+    url: https://allmaps.org/
   - title: bboxFinder
     description: Helper page for finding bbox values from a map.
     url: http://bboxfinder.com/
@@ -627,12 +669,18 @@
   - title: Maputnik
     description: Free and open visual editor for Mapbox GL styles.
     url: https://github.com/maputnik/editor
+  - title: Overpass Turbo
+    description: Query OpenStreetMap with the Overpass API and view the results on a map.
+    url: https://overpass-turbo.eu/
   - title: Peak Map
     description: Visualizes elevation of any area on the map with filled area charts.
     url: https://github.com/anvaka/peak-map
   - title: Pharos AI
     description: Open-source real-time intelligence dashboard for geopolitical conflict tracking with interactive DeckGL/MapLibre geospatial visualization. ([Source Code](https://github.com/Juliusolsson05/pharos-ai))
     url: https://conflicts.app
+  - title: Placemark
+    description: Web-based editor, converter, and visualization tool for geospatial data.
+    url: https://play.placemark.io/
   - title: Pumperly
     description: Open-source fuel price comparison and EV charging route planner using MapLibre GL JS, PostGIS, Valhalla routing, and Photon geocoding.
     url: https://github.com/GeiserX/pumperly
@@ -660,6 +708,9 @@
   - title: Dicopal.js
     description: Discrete color palettes for JavaScript.
     url: https://github.com/riatelab/dicopal.js
+  - title: Scientific colour maps
+    description: Perceptually uniform, colour-blind-friendly palettes by Fabio Crameri.
+    url: https://www.fabiocrameri.ch/colourmaps/
   - title: Textures.js
     description: JavaScript library for creating SVG patterns, designed for data visualization.
     url: https://github.com/riccardoscalco/textures
@@ -681,6 +732,9 @@
   - title: Material Symbols
     description: Over 2,990 glyphs in a single font file with a wide range of design variants.
     url: https://fonts.google.com/icons?icon.query=map
+  - title: Temaki
+    description: Map icon set that expands on Maki.
+    url: https://github.com/rapideditor/temaki
 - title: Videos
   description: "Videos of web mapping presentations and tutorials:"
   links:

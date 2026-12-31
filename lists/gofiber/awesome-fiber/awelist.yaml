@@ -116,7 +116,7 @@
       description: Premade storage drivers that implement the Storage interface, designed to be used with various Fiber middlewares.
       url: https://github.com/gofiber/storage
     - title: template
-      description: This package contains 8 template engines that can be used with Fiber v1.10.x Go version 1.13 or higher is required.
+      description: Ace, Amber, Django, Handlebars, HTML, Jet, Jinja, Mustache, Pug and Slim template engines for Fiber.
       url: https://github.com/gofiber/template
   - title: Contrib
     description: List of third party middlewares and maintained by the Fiber team and community.
@@ -133,6 +133,9 @@
     - title: coraza
       description: Web application firewall middleware for Fiber powered by Coraza.
       url: https://github.com/gofiber/contrib/tree/main/v3/coraza
+    - title: failsafe
+      description: Overload protection middleware for Fiber powered by failsafe-go.
+      url: https://github.com/gofiber/contrib/tree/main/v3/failsafe
     - title: fgprof
       description: Fiber profiling support via fgprof.
       url: https://github.com/gofiber/contrib/tree/main/v3/fgprof
@@ -157,6 +160,9 @@
     - title: opa
       description: Open Policy Agent (OPA) middleware support for Fiber.
       url: https://github.com/gofiber/contrib/tree/main/v3/opa
+    - title: openfeature
+      description: Feature flag middleware for Fiber built on the OpenFeature SDK.
+      url: https://github.com/gofiber/contrib/tree/main/v3/openfeature
     - title: otel
       description: OpenTelemetry middleware support for Fiber.
       url: https://github.com/gofiber/contrib/tree/main/v3/otel
@@ -169,6 +175,9 @@
     - title: pydanticai
       description: Serves pydantic-ai-go agents over AG-UI, the Vercel AI SDK protocol, JSON or as an MCP server.
       url: https://github.com/gofiber/contrib/tree/main/v3/pydanticai
+    - title: resumable
+      description: Middleware for uploads that continue after a dropped connection, built on the tus protocol and powered by tusd.
+      url: https://github.com/gofiber/contrib/tree/main/v3/resumable
     - title: sentry
       description: Error monitoring and reporting integration for Fiber with Sentry.
       url: https://github.com/gofiber/contrib/tree/main/v3/sentry
@@ -202,93 +211,18 @@
   - title: Third Party
     description: List of middlewares that are created by the Fiber community.
     links:
-    - title: shareed2k/fiber_tracing
-      description: Middleware trace requests on Fiber framework with OpenTracing API.
-      url: https://github.com/shareed2k/fiber_tracing
-    - title: shareed2k/fiber_limiter
-      description: Limiter using Redis as store for rate limit with two algorithms for choosing sliding window, gcra leaky bucket.
-      url: https://github.com/shareed2k/fiber_limiter
-    - title: ansrivas/fiberprometheus
-      description: Prometheus middleware for gofiber.
-      url: https://github.com/ansrivas/fiberprometheus
-    - title: sacsand/gofiber-firebaseauth
-      description: Fiber Firebase Auth Middleware.
-      url: https://github.com/sacsand/gofiber-firebaseauth
-    - title: aschenmaker/fiber-health-check
-      description: Health-check middleware support health-check for Fiber️ framework.
-      url: https://github.com/aschenmaker/fiber-health-check
-    - title: elastic/apmfiber
-      description: APM Agent for Go Fiber.
-      url: https://github.com/elastic/apm-agent-go/tree/master/module/apmfiber
-    - title: eozer/fiber_ldapauth
-      description: LDAP Authentication Middleware for Fiber.
-      url: https://github.com/eozer/fiber_ldapauth
-    - title: fugue-labs/gollem
-      description: Handler adapter that wraps a gollem AI agent as a Fiber handler with SSE streaming support.
-      url: https://github.com/fugue-labs/gollem/tree/main/contrib/fiberhandler
-    - title: DavidHoenisch/fiber-coraza
-      description: Coraza WAF middleware for Fiber, providing web application firewall protection with ModSecurity-compatible rules.
-      url: https://github.com/DavidHoenisch/fiber-coraza
-    - title: darkweak/souin
-      description: HTTP cache, RFC compliant, alternative to Varnish available as a middleware.
-      url: https://github.com/darkweak/souin
-    - title: witer33/fiberpow
-      description: Anti DDoS/Bot Middleware with a customizable Proof Of Work challenge.
-      url: https://github.com/witer33/fiberpow
-    - title: beyer-stefan/gofiber-minifier
-      description: Minifying middleware for HTML5, CSS3, and JavaScript.
-      url: https://github.com/beyer-stefan/gofiber-minifier
-    - title: joffref/opa-middleware
-      description: Provides an OPA middleware integration for fiber.
-      url: https://github.com/Joffref/opa-middleware
-    - title: vladfr/fiber-servertiming
-      description: A middleware to add Server-Timing headers based on the W3C Server-Timing Spec.
-      url: https://github.com/vladfr/fiber-servertiming
-    - title: airbrake/gobrake
-      description: An Airbrake middleware that reports performance data (route stats).
-      url: https://github.com/airbrake/gobrake/tree/master/examples/fiber
     - title: samber/slog-fiber
       description: A logger middleware that uses Go slog library.
       url: https://github.com/samber/slog-fiber
-    - title: mikhail-bigun/fiberlogrus
-      description: A logger middleware that uses logrus and its structured logging features.
-      url: https://github.com/mikhail-bigun/fiberlogrus
-    - title: Idan-Fishman/fiber-bind
-      description: Request schema validator middleware that validates sources such as the request body, query string parameters, route parameters and even form files.
-      url: https://github.com/Idan-Fishman/fiber-bind
-    - title: rodrigoodhin/fiper
-      description: "FiPer is a library that provides Fiber with Role Based Access Control (RBAC) using JWT and with database persistence using two ORM libraries are supported: Gorm and Bun."
-      url: https://gitlab.com/rodrigoodhin/fiper
-    - title: zeiss/fiber-goth
-      description: Simple middleware to integrate authentication to your Fiber applications.
-      url: https://github.com/ZEISS/fiber-goth
-    - title: zeiss/fiber-authz
-      description: A middleware to secure routes in Fiber with a defined RBAC model.
-      url: https://github.com/ZEISS/fiber-authz
     - title: zeiss/fiber-htmx
       description: A middleware for using HTMX in Fiber.
       url: https://github.com/ZEISS/fiber-htmx
-    - title: jsorb84/ssefiber
-      description: A basic SSE Implementation for Fiber.
-      url: https://github.com/jsorb84/ssefiber
-    - title: streamerd/fibergun
-      description: A GunDB middleware for Fiber. Enables easy integration of GunDB, a decentralized database.
-      url: https://github.com/streamerd/fibergun
     - title: apitally/apitally-go
       description: Simple API monitoring tool for Fiber. Tracks API usage, errors, and performance, and includes request logging and alerting features.
       url: https://github.com/apitally/apitally-go
-    - title: newrelic/go-agent
-      description: Official New Relic middleware for Fiber that manages instrumentation for New Relic monitoring.
-      url: https://github.com/newrelic/go-agent/tree/master/v3/integrations/nrfiber
-    - title: narmadaweb/limiter
-      description: A high-performance Redis-backed rate limiter middleware for Fiber, supporting fixed window, sliding window, and token bucket algorithms.
-      url: https://github.com/narmadaweb/limiter
-    - title: narmadaweb/gonify
-      description: Fiber Minifying middleware for HTML5, CSS3, JavaScript, Json, XML and SVG.
-      url: https://github.com/narmadaweb/gonify
-    - title: oaswrap/fiberopenapi
-      description: Fiber adapter for OpenAPI 3.x specification generation with automatic route documentation.
-      url: https://github.com/oaswrap/spec/tree/main/adapter/fiberopenapi
+    - title: oaswrap/fiberv3openapi
+      description: Fiber v3 adapter for OpenAPI 3.x specification generation with automatic route documentation.
+      url: https://github.com/oaswrap/spec/tree/main/adapter/fiberv3openapi
     - title: Guard-Core/fiber-guard
       description: Security middleware for Fiber with IP filtering, rate limiting with automatic bans, attack pattern detection and security headers.
       url: https://github.com/Guard-Core/fiber-guard
@@ -298,45 +232,9 @@
   - title: gofiber/boilerplate
     description: Official fiber boilerplate.
     url: https://github.com/gofiber/boilerplate
-  - title: fiber-boilerplate
-    description: A boilerplate for the Fiber web framework.
-    url: https://github.com/thomasvvugt/fiber-boilerplate
-  - title: sujit-baniya/fiber-boilerplate
-    description: Boilerplate on the top of fiber web framework with many middlewares and features.
-    url: https://github.com/sujit-baniya/fiber-boilerplate
-  - title: goravel/fiber
-    description: Laravel similar boilerplate with support for Fiber.
-    url: https://github.com/goravel/fiber
-  - title: create-go-app/fiber-go-template
-    description: Fiber backend template for Create Go App CLI.
-    url: https://github.com/create-go-app/fiber-go-template
-  - title: efectn/fiber-boilerplate
-    description: Simple and scalable boilerplate to build powerful and organized REST projects with Fiber.
-    url: https://github.com/efectn/fiber-boilerplate
-  - title: embedmode/fiberseed
-    description: Fiber boilerplate api with many middlewares.
-    url: https://github.com/embedmode/fiberseed
-  - title: GalvinGao/gofiber-template
-    description: A production-ready, container-first opinionated gofiber project template. Config by envvars, DI by go.uber.org/fx, Database by uptrace/bun, with out-of-the-box MVC folder structure and CI/CD support.
-    url: https://github.com/GalvinGao/gofiber-template
-  - title: mikhail-bigun/go-app-template
-    description: Clean architecture Go application boilerplate with enriched Fiber implementation.
-    url: https://github.com/mikhail-bigun/go-app-template
-  - title: felipeafonso/go-htmx-starter
-    description: A front-end opinionated boilerplate for Go + HTMX development, using Tailwind and Vite for Bundling and Hot Reloading.
-    url: https://github.com/FelipeAfonso/go-htmx-starter
-  - title: amrebada/go-modules
-    description: Nest JS like structure for Go Fiber.
-    url: https://github.com/amrebada/go-modules
-  - title: ingeniousambivert/fiber-bootstrapped
-    description: A toolkit for Go projects embracing a service-centric architecture, inspired by the principles of FeathersJS.
-    url: https://github.com/ingeniousambivert/fiber-bootstrapped
-  - title: sebajax/go-vertical-slice-architecture
-    description: Vertical Slice Architecture code archetype using Fiber and Uber dig. A maintainable, and scalable code organization.
-    url: https://github.com/sebajax/go-vertical-slice-architecture
-  - title: go-rat/fiber-skeleton
-    description: Fiber skeleton to powers web projects, support wire-based dependency injection.
-    url: https://github.com/go-rat/fiber-skeleton
+  - title: libtnb/fiber-skeleton
+    description: Modular monolith skeleton for Fiber v3 with compile-time dependency injection.
+    url: https://github.com/libtnb/fiber-skeleton
   - title: rachmanzz/fiber-starter
     description: A Go backend boilerplate using Fiber v3, PostgreSQL (pgx v5), and SQLC.
     url: https://github.com/rachmanzz/fiber-starter
@@ -346,60 +244,48 @@
   - title: gofiber/recipes
     description: Official Fiber cookbook.
     url: https://github.com/gofiber/recipes
-  - title: kiyonlin/fiblar-demo
-    description: Fiber v1 + angular demo.
-    url: https://github.com/kiyonlin/fiblar-demo
-  - title: koddr/tutorial-go-fiber-rest-api
-    description: Tutorial for building a restful api with fiber.
-    url: https://github.com/koddr/tutorial-go-fiber-rest-api
-  - title: firebase007/go-rest-api-with-fiber
-    description: Demo project with fiber, logging, basicAuth and postgresql.
-    url: https://github.com/firebase007/go-rest-api-with-fiber
-  - title: chawk/go_fiber_quickstart
-    description: Fiber quick start example project.
-    url: https://github.com/chawk/go_fiber_quickstart
-  - title: EricLau1/go-fiber-auth-api
-    description: Golang Authentication API with Fiber MongoDB and JWT.
-    url: https://github.com/EricLau1/go-fiber-auth-api
-  - title: alpody/golang-fiber-realworld-example-app
-    description: Example real world backend API built with Fiber, Gorm, Swagger.
-    url: https://github.com/alpody/golang-fiber-realworld-example-app
-  - title: kubestellar/console
-    description: AI-powered multi-cluster Kubernetes dashboard built on Fiber, with real-time observability and CNCF integrations.
-    url: https://github.com/kubestellar/console
-  - title: paundraP/golang-starter-template
-    description: Golang REST API with authentication, authorization, and integrated payment gateway support.
-    url: https://github.com/paundraP/Go-Starter-Template
 - title: Tools
   description: Several tools to make Fiber usage easier.
   links:
-  - title: Alibaba/opentelemetry-go-auto-instrumentation
-    description: A tool to monitor fiber application without changing any code with OpenTelemetry APIs.
-    url: https://github.com/alibaba/opentelemetry-go-auto-instrumentation
-  - title: deepmap/oapi-codegen
-    description: Generate Go client and server boilerplate from OpenAPI 3 specifications.
-    url: https://github.com/deepmap/oapi-codegen
-  - title: go-dawn/dawn
-    description: Dawn is an opinionated web framework that provides rapid development capabilities which on top of Fiber.
-    url: https://github.com/go-dawn/dawn
+  - title: alibaba/loongsuite-go
+    description: Adds OpenTelemetry instrumentation to Fiber applications at compile time, without code changes.
+    url: https://github.com/alibaba/loongsuite-go
   - title: gofiber/cli
     description: Official Fiber command line interface for project generation, live reloading and version migration.
     url: https://github.com/gofiber/cli
   - title: gofiber/skills
     description: Official agent skills that help coding agents write Fiber v3 code.
     url: https://github.com/gofiber/skills
-  - title: keploy/keploy
-    description: Records real traffic to a Fiber app and replays it as tests with mocked SQL, Redis, and HTTP calls.
-    url: https://github.com/keploy/keploy
+  - title: goravel/fiber
+    description: Fiber HTTP driver for Goravel, a Laravel-style Go framework.
+    url: https://github.com/goravel/fiber
   - title: MUlt1mate/protoc-gen-httpgo
-    description: A protoc plugin that generates Fiber HTTP server and client code from proto files.
+    description: A protoc plugin that generates Fiber v3 HTTP server code from proto files.
     url: https://github.com/MUlt1mate/protoc-gen-httpgo
-  - title: ryanbekhen/feserve
-    description: Feserve is a lightweight application or Docker image to serve frontend and load balancer applications.
-    url: https://github.com/ryanbekhen/feserve
-  - title: tompston/gomakeme
-    description: Generate boilerplate + endpoints for Fiber or Gin REST APIs.
-    url: https://github.com/tompston/gomakeme
+  - title: oapi-codegen/oapi-codegen
+    description: Generate Go client and server boilerplate from OpenAPI 3 specifications.
+    url: https://github.com/oapi-codegen/oapi-codegen
+- title: Fiber v2
+  description: Projects that only support Fiber v2, which is deprecated.
+  links:
+  - title: ansrivas/fiberprometheus
+    description: Prometheus middleware. For Fiber v3, use the contrib prometheus module.
+    url: https://github.com/ansrivas/fiberprometheus
+  - title: elastic/apmfiber
+    description: Elastic APM agent for Fiber, in maintenance mode.
+    url: https://github.com/elastic/apm-agent-go/tree/main/module/apmfiber
+  - title: FelipeAfonso/go-htmx-starter
+    description: Front-end starter for Go and HTMX, using Tailwind and Vite.
+    url: https://github.com/FelipeAfonso/go-htmx-starter
+  - title: GalvinGao/gofiber-template
+    description: Container-first project template with go.uber.org/fx and uptrace/bun.
+    url: https://github.com/GalvinGao/gofiber-template
+  - title: narmadaweb/gonify
+    description: Minifies HTML5, CSS3, JavaScript, JSON, XML and SVG responses.
+    url: https://github.com/narmadaweb/gonify
+  - title: newrelic/go-agent
+    description: Official New Relic middleware. For Fiber v3, use the contrib newrelic module.
+    url: https://github.com/newrelic/go-agent/tree/master/v3/integrations/nrfiber
 - title: Articles
   description: Articles about Fiber written by the community.
   links:
@@ -427,9 +313,6 @@
   - title: Fiber v1.9.6 How to improve performance by 817% and stay fast, flexible and friendly?
     description: ""
     url: https://dev.to/koddr/fiber-v1-9-5-how-to-improve-performance-by-817-and-stay-fast-flexible-and-friendly-2dp6
-  - title: Create a travel list app with Go, Fiber, Angular, MongoDB and Google Cloud Secret Manager
-    description: ""
-    url: https://blog.yongweilun.me/create-a-travel-list-app-with-go-fiber-angular-mongodb-and-google-cloud-secret-manager-ck9fgxy0p061pcss1xt1ubu8t
   - title: Building a Basic REST API in Go using Fiber
     description: ""
     url: https://tutorialedge.net/golang/basic-rest-api-go-fiber/
